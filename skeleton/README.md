@@ -58,6 +58,13 @@ Claude Opus read the aligned pairs of the blocks: a random sample of 100 where t
 - The French renderings of Wolff's labels misrendered the Latin in none of the 200 pairs read.
 - The verdicts are in `audit/skeleton-*-2026-11-29.json`.
 
+## In the viewer
+
+`tools/skeleton/view_extract.py` writes `<a>__<b>.view.json` beside each map. The viewer of the later text reads it.
+- The contents rail shows a stripe per source beside each chapter. Its length is the share of the chapter's sections in a block. The dark part has a reuse row of that source within 3 sections of the aligned place; the light part has none.
+- Under a section in a block with no such row, a note: "in order with …". These are the places where the map adds to the reuse tables.
+- A click on a stripe opens a dot plot of the chapter against that source. Grey: the nearest section by label, outside any block. Blue: aligned, no reuse row. Green: aligned and confirmed by a reuse row. Orange: a reuse row away from the aligned place. A click on a dot opens the section.
+
 ## Limits
 
 - The matching is lexical, on short strings. Two labels of one topic in other words can be missed. Generic labels can match by chance; the shuffle test controls for that only at the level of whole chains.

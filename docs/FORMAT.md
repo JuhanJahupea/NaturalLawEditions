@@ -264,6 +264,17 @@ The ordered list of what a text treats, section by section, and maps that align 
   - `chains` and `chainsKept`: the counts before and after the shuffle test.
 
   `tools/skeleton/align.py` writes it. `tools/reports/skeleton_report.py` writes the data report and dot plot.
+- `skeleton/<a>__<b>.view.json` (`nle-skeleton-view/1`): the part of a map the viewer reads. `tools/skeleton/view_extract.py` writes it from the map and the two skeletons.
+  - `bOrder`: `b`'s section ids in order.
+  - `bLabel`: `b`'s labels, the French rendering for a Latin text, cut to 140 characters.
+  - `aligned` {a id: [b id, `a` or `i`, block]}: the aligned place of each `a` section inside a block. `a`: the section is an anchor of the block; `i`: placed by interpolation between two anchors.
+  - `best` {a id: [b id, cosine]}: the nearest `b` section.
+  - `blocks` [first a, last a, first b, last b].
+
+  The viewer loads the view files of the maps whose `from` is the edition (catalogue key `skeletons`). It draws three things:
+  - a stripe per map beside each chapter in the contents rail: the share of the chapter's sections in a block, darker where a reuse row of that source sits within 3 sections of the aligned place;
+  - a note under a section that stands in a block with no such row: "in order with …";
+  - a dot plot per chapter and source (`viewer/?ed=<edition>&view=skeleton&ch=<chapter>&to=<text id>`): the edition's sections down, the source's sections across. A click on a stripe opens it.
 
 ## Genealogies of issues (`issues/<id>.json`)
 
