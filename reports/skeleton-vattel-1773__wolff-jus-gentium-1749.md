@@ -13,9 +13,9 @@ The map compares printed labels and first sentences only; it does not read the r
 | In a block | 310 | 152 | 138 |
 | Not in a block | – | 289 | 235 |
 
-Rows: the match rows of `reuse/vattel-1773__wolff-jus-gentium-1749.json` that name a §.
+Rows: the match rows of `reuse/vattel-1773__wolff-jus-gentium-1749.json` that name a section of wolff-jus-gentium-1749 (a note counts for its section).
 
-## Calibration against the reuse rows
+## Against the reuse rows
 
 - Chapters: in 47 of 48 chapters of vattel-1773 with both a match row and an aligned section, the main chapter of wolff-jus-gentium-1749 by the map is the main chapter by the rows (98%).
 - Sections: 751 sections have a match row. 462 of them lie in a block. For 374 (50% of the 751) the aligned § is within 10 §§ of a row's §.

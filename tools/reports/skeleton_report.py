@@ -20,9 +20,9 @@ rows = collections.defaultdict(list)
 RT = os.path.join(ROOT, 'reuse', '%s__%s.json' % (A_ID, B_ID))
 if os.path.exists(RT):
     for r in json.load(open(RT))['rows']:
-        m = re.fullmatch(r'§ (\d+)', (r.get('locus') or '').strip())
-        if r.get('status') == 'match' and m and r['unit'] in ia and '§ %s' % m.group(1) in ib:
-            rows[ia[r['unit']]].append(ib['§ %s' % m.group(1)])
+        loc = re.sub(r',\s*n\..*$', '', (r.get('locus') or '').strip())       # a note's locus counts for its §
+        if r.get('status') == 'match' and r['unit'] in ia and loc in ib:
+            rows[ia[r['unit']]].append(ib[loc])
 TOL = 3
 cls = collections.Counter(); per = {}
 for i in range(len(SA)):
@@ -111,9 +111,9 @@ if rows:
     md += ['| | Row to the aligned place (±%d) | Row elsewhere | No row |' % TOL, '|---|---|---|---|',
            '| In a block | %d | %d | %d |' % (cls[(True, 'aligned')], cls[(True, 'elsewhere')], cls[(True, 'none')]),
            '| Not in a block | – | %d | %d |' % (cls[(False, 'elsewhere')], cls[(False, 'none')]), '',
-           'Rows: the match rows of `reuse/%s__%s.json` that name a §.' % (A_ID, B_ID), '']
+           'Rows: the match rows of `reuse/%s__%s.json` that name a section of %s (a note counts for its section).' % (A_ID, B_ID, B_ID), '']
 if calib:
-    md += ['## Calibration against the reuse rows', '',
+    md += ['## Against the reuse rows', '',
            '- Chapters: in %d of %d chapters of %s with both a match row and an aligned section, the main chapter of %s by the map is the main chapter by the rows (%.0f%%).' % (calib['chapterAgree'], calib['chapters'], A_ID, B_ID, 100 * calib['chapterAgree'] / max(1, calib['chapters'])),
            '- Sections: %d sections have a match row. %d of them lie in a block. For %d (%.0f%% of the %d) the aligned § is within 10 §§ of a row\'s §.' % (calib['sectionsWithRow'], calib['withRowInBlock'], calib['within10'], 100 * calib['within10'] / max(1, calib['sectionsWithRow']), calib['sectionsWithRow']), '']
 if hand:

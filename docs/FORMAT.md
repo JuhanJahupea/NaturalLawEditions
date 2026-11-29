@@ -17,6 +17,7 @@ editions/<edition id>/
   passes/<name>.json            later passes that replace part of what the working edition built (see below)
   provenance/                   inputs kept to check the text against; superseded/ holds the rows a pass replaced
 reuse/<from>__<to>.json         reuse table between two texts
+skeleton/                       skeletons of texts and skeleton maps between two texts
 texts/<text id>/                source texts made for the collection, with a README on copy and method
 tools/                          conversion and checks
 ```
@@ -241,6 +242,28 @@ A working edition is converted once from its `data.json`. A later pass replaces 
 - `editions/vattel-defense-1741/provenance/divergences.json` (`nle-layer-items/1`): the items of the Défense's divergence layer before the edition build (fields as in the comments layers: `unit`, `text`, `locus`, `sourceId`, `relation`, `severity`, `question`, `comment`, `passage`, `sourcePassage`, `confidence`, `family`). `tools/transcription/def41_div_write.py` writes it.
 - `editions/vattel-defense-1741/provenance/citations.json` (`nle-citations/1`): the gold set of the Défense, every explicit citation in its text and notes. Each of `citations`: `unit`, `where` (`text` or `note (a)`), `raw` (the words as printed), `author`, `work`, `locus`, `container` (where the cited text is printed, if Vattel says), `kind` (`reference` or `quotation`), `resolved` (an Ibid. or bare page resolved from context), `note`. `summary` counts by author and work; `wolff` lists the Wolff loci by work. `tools/transcription/gold_def41.py` builds it.
 - `versions`: the edition versions the text was built or written against. The collection page and the report page mark a report whose editions have a newer version: a data report is then built again, an essay read again.
+
+## Skeletons (`skeleton/`)
+
+The ordered list of what a text treats, section by section, and maps that align two such lists. A map shows borrowed structure (the order of topics) whether or not the two texts share wording. `skeleton/README.md` gives the method and its accuracy.
+
+- `skeleton/<text id>.json` (`nle-skeleton/1`): `nodes` in the order of the text. Each node has:
+  - `id`: the unit id for an edition; for a source text, the locus as the reuse tables write it;
+  - `level` (1 division, 2 chapter, 3 section) and `parent`;
+  - `label`: the summary printed beside the section, cleaned; where the print has none, the section's first sentence;
+  - `labelSource`: `margin`, `title` or `lead`;
+  - `lang`;
+  - `lead`: the first sentence;
+  - for a Latin text, `labelFr` and `leadFr`: French renderings by a model reader, with `labelFrSource` `model`.
+- `skeleton/<a>__<b>.json` (`nle-skeleton-map/1`): a later text `a` against an earlier text `b`.
+  - `method`: the parameters.
+  - `anchors` [a id, b id, cosine]: the `k` nearest `b` sections of each `a` section.
+  - `blocks`: runs of `a` sections that follow runs of `b` sections in the same order. Each has `chain`, `a` and `b` (first and last id), `aIndex`, `bIndex`, `score`, `p` (share of shuffles whose best chain scores as high), `transposed` and `pairs` [a id, b id, cosine].
+  - `insertions`: `a` sections in no block.
+  - `omissions`: `b` sections in no block's span.
+  - `chains` and `chainsKept`: the counts before and after the shuffle test.
+
+  `tools/skeleton/align.py` writes it. `tools/reports/skeleton_report.py` writes the data report and dot plot.
 
 ## Genealogies of issues (`issues/<id>.json`)
 
