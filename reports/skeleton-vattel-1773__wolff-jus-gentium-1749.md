@@ -52,6 +52,10 @@ A paragraph table made by hand (2026-10-31) pairs 25 paragraphs of the Prélimin
 | 25 | § 24 | § 24 |
 | 27 | § 25, § 26 | § 25 |
 
+## Accuracy
+
+Claude Opus read a random sample of 100 aligned pairs from the blocks (labels, first sentences, chapter titles; `audit/skeleton-vattel-1773__wolff-jus-gentium-1749-2026-11-29.json`): same topic 41, a part of it (narrower or broader) 20, a neighbouring topic 34, another topic 5. The French renderings of Wolff's labels were wrong in 0.
+
 ## Limits
 
 - The labels are the printed summaries; where a section has none, its first sentence. For a Latin text the labels and first sentences were put into French by a model reader (`tools/skeleton/SKELETON_FR_PROMPT.md`); matching rests on that rendering.

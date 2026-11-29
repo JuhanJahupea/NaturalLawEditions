@@ -120,6 +120,12 @@ if hand:
     ok = sum(1 for h in hand if h[3]); md += ['## Against the hand table of the Préliminaires', '',
         'A paragraph table made by hand (2026-10-31) pairs %d paragraphs of the Préliminaires with paragraphs of Wolff\'s Prolegomena as borrowed or changed. The map puts %d of them within one § of the hand table\'s §; %d have no aligned §.' % (len(hand), ok, sum(1 for h in hand if h[2] is None)), '',
         '| Prelim. § | Hand table | Map |', '|---|---|---|'] + ['| %d | %s | %s |' % (n, ', '.join('§ %d' % s for s in ss), ('§ %d' % g) if g else '–') for n, ss, g, _ in hand] + ['']
+import glob as _g
+au = sorted(_g.glob(os.path.join(ROOT, 'audit', 'skeleton-%s__%s-*.json' % (A_ID, B_ID))))
+if au:
+    V = collections.Counter(v['verdict'] for v in json.load(open(au[-1]))['verdicts']); n = sum(V.values())
+    md += ['## Accuracy', '', 'Claude Opus read a random sample of %d aligned pairs from the blocks (labels, first sentences, chapter titles; `%s`): same topic %d, a part of it (narrower or broader) %d, a neighbouring topic %d, another topic %d. The French renderings of Wolff\'s labels were wrong in %d.' % (
+        n, os.path.relpath(au[-1], ROOT), V['same'], V['narrower'] + V['broader'], V['related'], V['different'], sum(1 for v in json.load(open(au[-1]))['verdicts'] if v.get('frWrong'))), '']
 md += ['## Limits', '', '- The labels are the printed summaries; where a section has none, its first sentence. For a Latin text the labels and first sentences were put into French by a model reader (`tools/skeleton/SKELETON_FR_PROMPT.md`); matching rests on that rendering.',
        '- Matching is by shared vocabulary of short strings. Two labels of one topic in different words can be missed; generic labels can match by chance, which the shuffle test controls only at the level of whole chains.',
        '- Method parameters: %s.' % ', '.join('%s %s' % (k, v) for k, v in M['method'].items())]
