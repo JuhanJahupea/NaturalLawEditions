@@ -14,6 +14,7 @@ index.html              landing page
 viewer/                 one viewer for every edition: viewer/?ed=<edition id>#<unit id>; the list of reuse rows: viewer/?ed=<edition id>&view=list[&ch=<chapter>]
 editions/<id>/          one folder per edition: manifest, text, layers, changelog, provenance
 reuse/                  reuse tables between texts
+skeleton/               skeletons of texts and skeleton maps between them (borrowed order of topics, with or without shared wording); skeleton/README.md
 texts/<id>/             transcriptions of source texts made for the collection
 audit/                  audits of the editions' data, with every verdict
 reports/                data reports and essays: reports/index.json lists them, reports/?r=<id> shows one; tools/reports/ builds the data reports
@@ -39,6 +40,8 @@ Each edition was converted from its working edition's `data.json` by `tools/conv
 ## Accuracy
 
 A random sample of 400 reuse rows was read by Claude Opus (`audit/README.md`). Of the rows at status match, 84% (Vattel) and 94% (Burlamaqui) were right; most of the rest were weak (the source states a doctrine other writers state too); about 1% were wrong. Rows at status possible, shown with "Possible matches", were right in 35–40% of cases. Weak match rows are now possible. Vattel's tables for Pufendorf and Burlamaqui, where most weak rows were, were read again row by row: of 494 match rows, 148 are right, 338 weak (now possible) and 8 wrong (rejected). A label check read 210 rows whose word overlap sits far from their label's and changed 158 labels. A second sample of match rows no audit had read puts right match rows at 89% in both editions, with none wrong. A recall check of 24 random sections of Vattel found that the tables hold about a third of the reuse of Wolff, Grotius and Pufendorf a reader would defend; 341 rows were added from it and from the passages the audits named. Every match row of Vattel's *Essai* was read by a second reader: 170 of 198 are right, 28 weak (now possible), none wrong.
+
+Skeleton maps align the printed section summaries of two texts, without the reuse tables, to show borrowed order (`skeleton/README.md`). Claude Opus read a sample of the aligned pairs. Against the *Jus gentium*, 61 of 100 treat the same topic as Vattel's section or a part of it, 34 a neighbouring topic, and 5 another. The null pair, Burlamaqui against the *Jus gentium*, gives no block.
 
 ## Source texts
 

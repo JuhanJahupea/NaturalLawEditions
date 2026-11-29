@@ -20,6 +20,10 @@ Rows: the match rows of `reuse/burlamaqui-1747__pufendorf-devoirs-barbeyrac-1756
 - Chapters: in 4 of 5 chapters of burlamaqui-1747 with both a match row and an aligned section, the main chapter of pufendorf-devoirs-barbeyrac-1756 by the map is the main chapter by the rows (80%).
 - Sections: 99 sections have a match row. 24 of them lie in a block. For 24 (24% of the 99) the aligned § is within 10 §§ of a row's §.
 
+## Accuracy
+
+Claude Opus read a random sample of 24 aligned pairs from the blocks (labels, first sentences, chapter titles; `audit/skeleton-burlamaqui-1747__pufendorf-devoirs-barbeyrac-1756-2026-11-29.json`): same topic 7, a part of it (narrower or broader) 6, a neighbouring topic 10, another topic 1. The French renderings of Wolff's labels were wrong in 0.
+
 ## Limits
 
 - The labels are the printed summaries; where a section has none, its first sentence. For a Latin text the labels and first sentences were put into French by a model reader (`tools/skeleton/SKELETON_FR_PROMPT.md`); matching rests on that rendering.

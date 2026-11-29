@@ -20,6 +20,10 @@ Rows: the match rows of `reuse/vattel-1773__grotius-barbeyrac-1724.json` that na
 - Chapters: in 2 of 2 chapters of vattel-1773 with both a match row and an aligned section, the main chapter of grotius-barbeyrac-1724 by the map is the main chapter by the rows (100%).
 - Sections: 338 sections have a match row. 30 of them lie in a block. For 28 (8% of the 338) the aligned § is within 10 §§ of a row's §.
 
+## Accuracy
+
+Claude Opus read a random sample of 22 aligned pairs from the blocks (labels, first sentences, chapter titles; `audit/skeleton-vattel-1773__grotius-barbeyrac-1724-2026-11-29.json`): same topic 9, a part of it (narrower or broader) 3, a neighbouring topic 10, another topic 0. The French renderings of Wolff's labels were wrong in 0.
+
 ## Limits
 
 - The labels are the printed summaries; where a section has none, its first sentence. For a Latin text the labels and first sentences were put into French by a model reader (`tools/skeleton/SKELETON_FR_PROMPT.md`); matching rests on that rendering.

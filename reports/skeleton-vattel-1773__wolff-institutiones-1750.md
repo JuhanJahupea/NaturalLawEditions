@@ -20,6 +20,10 @@ Rows: the match rows of `reuse/vattel-1773__wolff-institutiones-1750.json` that 
 - Chapters: in 23 of 24 chapters of vattel-1773 with both a match row and an aligned section, the main chapter of wolff-institutiones-1750 by the map is the main chapter by the rows (96%).
 - Sections: 170 sections have a match row. 51 of them lie in a block. For 45 (26% of the 170) the aligned § is within 10 §§ of a row's §.
 
+## Accuracy
+
+Claude Opus read a random sample of 100 aligned pairs from the blocks (labels, first sentences, chapter titles; `audit/skeleton-vattel-1773__wolff-institutiones-1750-2026-11-29.json`): same topic 15, a part of it (narrower or broader) 49, a neighbouring topic 31, another topic 5. The French renderings of Wolff's labels were wrong in 0.
+
 ## Limits
 
 - The labels are the printed summaries; where a section has none, its first sentence. For a Latin text the labels and first sentences were put into French by a model reader (`tools/skeleton/SKELETON_FR_PROMPT.md`); matching rests on that rendering.
