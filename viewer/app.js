@@ -4,7 +4,8 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const fill=(t,o)=>String(t??'').replace(/\{(\w+)\}/g,(m,k)=>o[k]??'');
 const QS=new URLSearchParams(location.search);
-let VIEW=QS.get('view')==='list'?'list':'text',LTAB='out',LCH=QS.get('ch')||'';
+let VIEW=['list','skeleton'].includes(QS.get('view'))?QS.get('view'):'text',LTAB='out',LCH=QS.get('ch')||'',SKTO=QS.get('to')||'';
+const SK=[];   // skeleton maps of this edition (catalogue.json skeletons): {to, path, fam, d}
 let TP=null,CAT=null,ED='',BASE='',M=null,V={},RU={},DIVS={},TITLES={},FAMS=[],FAMI={},FN={},st={};
 const LAYS=[],LAY={},MAN={},GL={};
 const LANG={la:'Latin',grc:'Greek',en:'English',it:'Italian',es:'Spanish',de:'German',nl:'Dutch',pt:'Portuguese',he:'Hebrew'};
@@ -24,6 +25,7 @@ async function load(){
  const E=edEntry(ED);
  if(!E){fail('Choose an edition:'+CAT.editions.map(e=>`<a href="?ed=${encodeURIComponent(e.id)}">${esc(e.author)}, ${esc(e.short||e.title)}</a>`).join(''));return false}
  BASE='../'+E.path;
+ SK.push(...(CAT.skeletons||[]).filter(x=>x.from===ED&&x.blocks).map(x=>({to:x.to,path:'../'+x.path.replace(/\.json$/,'.view.json'),fam:'',d:null})));
  M=prepMan(await getJSON(BASE+'edition.json'));V=M.viewer||{};RU=M.reuse||{};MAN[ED]=M;
  const out=(CAT.reuse||[]).filter(t=>t.from===ED),inc=(CAT.reuse||[]).filter(t=>(t.to===ED||t.repeats===ED)&&t.from!==ED),files=M.layers.filter(l=>l.file);
  const linked=[...new Set([...inc.map(t=>t.from),...out.map(t=>t.to),...out.map(t=>t.repeats)])].filter(id=>id&&id!==ED&&edEntry(id));
@@ -118,7 +120,7 @@ const tpLabel=p=>'Title page'+(((TP&&TP.pages)||[]).length>1?', '+((V.volumes||{
 function tpHTML(p){const L=p.lines.map(([t,c])=>c==='rule'?'<hr class="tpr">':`<div class="tl ${c}">${esc(t).replace(/&lt;r&gt;(.*?)&lt;\/r&gt;/g,'<span class="rm">$1</span>')}</div>`).join('');
  return `<section class="tp" id="title-${esc(p.vol)}"><div class="chead">${esc(tpLabel(p))}</div><div class="tpg"><div class="tpt">${L}</div><figure class="tpi"><a href="${esc(p.source[1])}" title="Open the scan at the library"><img src="${esc(BASE+p.image)}" alt="${esc(tpLabel(p))}: scan" loading="lazy"></a><figcaption><a href="${esc(p.source[1])}">${esc(p.source[0])}</a></figcaption></figure></div></section>`}
 function rail(){let h='',last='';CH.forEach(c=>{const tp=tpBefore(c.secs[0].id);if(c.book!==last){if(tp)h+=`<a class="tpl" href="#title-${esc(tp.vol)}">${esc(tpLabel(tp))}</a>`;h+=`<h3>${esc(DIVS[c.book].label)}</h3>`;last=c.book}else if(tp)h+=`<a class="tpl" href="#title-${esc(tp.vol)}">${esc(tpLabel(tp))}</a>`
- const t=ctitle(c);h+=`<a href="#${c.secs[0].id}" data-ch="${c.key}" data-t="${esc(t)}"><span class="n">${DIVS[c.book].chapters?'ch. '+c.chap:''}</span><span>${esc(t)}</span><span class="meter"><b></b></span></a>`;
+ const t=ctitle(c);h+=`<a href="#${c.secs[0].id}" data-ch="${c.key}" data-t="${esc(t)}"><span class="n">${DIVS[c.book].chapters?'ch. '+c.chap:''}</span><span>${esc(t)}</span><span class="meter"><b></b></span><span class="skm"></span></a>`;
  if(DIVS[c.book].railUnits)h+=c.secs.map(s=>`<a class="ru" href="#${s.id}" data-u="${s.id}"><span class="n">${esc(DIVS[c.book].unitMark||'')} ${s.para}</span><span>${esc(incipit(s))}</span><span class="meter"><b></b></span></a>`).join('')});$('rail').innerHTML=h;meters()}
 // the opening words of a unit, after its printed number
 function incipit(s){const t=plainOf(s).replace(/^\s*\d+\s*\.\s*/,'').replace(/\s+/g,' ');return t.length>48?t.slice(0,48).replace(/\s\S*$/,'')+' …':t}
@@ -132,7 +134,54 @@ function meters(){const C={};SEC.forEach(s=>{if(s.kind!=='heading')C[s.id]=[cove
  const bar=(a,c,n)=>{const p=n?c/n:0;a.querySelector('.meter b').style.width=(c?Math.max(6,Math.round(100*p)):0)+'%';return Math.round(100*p)};
  document.querySelectorAll('.rail a[data-t]').forEach(a=>{const c=CH.find(x=>x.key===a.dataset.ch);const cv=c.secs.reduce((x,s)=>x+C[s.id][0],0),ln=c.secs.reduce((x,s)=>x+C[s.id][1],0);
   const n=c.secs.length,m=c.secs.filter(secOn).length;a.title=`${a.dataset.t} · ${bar(a,cv,ln)}% of the text under ${parts} shown by the current filters · ${m} of ${n} ${V.unitsWord||'units'} with something shown`});
+ skelMeters();skelNotes();
  document.querySelectorAll('.rail a[data-u]').forEach(a=>{const s=byId[a.dataset.u];if(!C[s.id])return;a.title=`${lbl(s.id)} · ${bar(a,...C[s.id])}% of the text under ${parts} shown by the current filters`})}
+// skeleton maps (skeleton/<a>__<b>.view.json): the order of topics an edition shares with a source, with or without wording
+async function loadSk(){if(!SK.length)return;
+ await Promise.all(SK.map(x=>getJSON(x.path).then(d=>{x.d=d;x.bi=Object.fromEntries(d.bOrder.map((b,i)=>[b,i]));
+  const c={},w={};ROWS.forEach(r=>{if(r&&r.to===x.to){c[r.fam]=(c[r.fam]||0)+1;w[r.work]=(w[r.work]||0)+1}});x.fam=Object.keys(c).sort((a,b)=>c[b]-c[a])[0]||'';
+  x.name=(Object.keys(w).sort((a,b)=>w[b]-w[a])[0]||textShort(x.to)).replace(/\s*\([^)]*\)\s*$/,'')}).catch(()=>{})));
+ meters();if(VIEW==='skeleton')skelView()}
+// the maps whose source the filters show
+const skOn=()=>SK.filter(x=>x.d&&st.src&&(!x.fam||st.fams[x.fam]));
+const skLoc=l=>String(l||'').replace(/,\s*n\..*$/,'').trim();
+// is the aligned place of a unit confirmed by a reuse row to that source within three sections?
+function skRow(x,uid){const a=x.d.aligned[uid];if(!a)return null;const k=x.bi[a[0]];
+ return (rowsBySec[uid]||[]).filter(r=>r.to===x.to&&r.status==='match').find(r=>{const j=x.bi[skLoc(r.locus)];return j!=null&&Math.abs(j-k)<=3})||null}
+function skelMeters(){const on=skOn().slice(0,3);
+ document.querySelectorAll('.rail a[data-ch] .skm').forEach(el=>{const c=CH.find(x=>x.key===el.closest('a').dataset.ch);if(!c){el.innerHTML='';return}
+  el.innerHTML=on.map(x=>{const ids=c.secs.map(s=>s.id),inb=ids.filter(u=>x.d.aligned[u]),g=inb.filter(u=>skRow(x,u)).length,n=ids.length;if(!inb.length)return '';
+   const js=inb.map(u=>x.bi[x.d.aligned[u][0]]).sort((a,b)=>a-b),b0=x.d.bOrder[js[0]],b1=x.d.bOrder[js[js.length-1]];
+   const tip=`${x.name}: ${inb.length} of ${n} sections in the order of ${b0}${b1!==b0?' – '+b1:''}; ${g} confirmed by a reuse row. Click for the plot.`;
+   return `<i class="sk" data-skto="${esc(x.to)}" data-skch="${esc(c.key)}" title="${esc(tip)}"${x.fam?` style="--c:var(--f${x.fam})"`:''}><b class="g" style="width:${100*g/n}%"></b><b class="o" style="width:${100*(inb.length-g)/n}%"></b></i>`}).join('')})}
+// a note in the foot of each unit placed by a map with no reuse row at its aligned place
+function skelNotes(){const on=skOn();document.querySelectorAll('#page .skn').forEach(el=>{const u=el.dataset.skn;
+ el.innerHTML=on.map(x=>{const a=x.d.aligned[u];if(!a||skRow(x,u))return '';
+  return `<span title="${esc('Skeleton map: this section stands in the order of the source here, but no reuse row ties it to that place. '+(x.d.bLabel[a[0]]||''))}">in order with ${esc(x.name)} ${a[1]==='i'?'≈ ':''}${esc(a[0])}</span>`}).join('')})}
+// the plot of one chapter against one source: viewer/?ed=<id>&view=skeleton&ch=<chapter>&to=<source>
+function skelView(){const c=CH.find(x=>x.key===LCH)||CH.find(x=>x.key===st.chap)||CH[0];LCH=c.key;
+ const maps=SK.filter(x=>x.d),x=maps.find(m=>m.to===SKTO)||maps[0];
+ const head=`<div class="chead">${esc(M.short)} · skeleton map</div><h1 class="ctitle">${esc(chLabel(c))}</h1>`;
+ if(!x){$('page').innerHTML=head+'<p class="lsub">No skeleton map for this edition.</p>';return}
+ SKTO=x.to;viewChrome();document.querySelectorAll('.rail a').forEach(a=>a.classList.toggle('on',a.dataset.ch===c.key));
+ const A=c.secs.filter(s=>s.kind!=='heading');let idx=[];const nb_=[];A.forEach(s=>{const al=x.d.aligned[s.id],be=x.d.best[s.id];if(al)idx.push(x.bi[al[0]]);if(be)nb_.push(x.bi[be[0]]);(rowsBySec[s.id]||[]).filter(r=>r.to===x.to&&visRow(r)).forEach(r=>{const j=x.bi[skLoc(r.locus)];if(j!=null)idx.push(j)})});if(!idx.length)idx=nb_;
+ const sel=`<select id="skto" class="edsel" aria-label="Source">${maps.map(m=>`<option value="${esc(m.to)}"${m===x?' selected':''}>${esc(m.name||m.to)}</option>`).join('')}</select>`;
+ const back=`<a href="#${A.length?A[0].id:''}" data-skgo="${A.length?A[0].id:''}">Back to the text</a>`;
+ if(!idx.length){$('page').innerHTML=head+`<div class="lbar">${sel}</div><p class="lsub">Nothing in this chapter is aligned with ${esc(x.name)}. ${back}</p>`;$('skto').onchange=e=>{SKTO=e.target.value;skelView()};return}
+ idx.sort((a,b)=>a-b);let lo=Math.max(0,idx[0]-8),hi=Math.min(x.d.bOrder.length-1,idx[idx.length-1]+8);if(hi-lo>200){const md=idx[idx.length>>1];lo=Math.max(0,md-100);hi=Math.min(x.d.bOrder.length-1,md+100)}
+ const W=Math.max(420,Math.min(980,$('page').clientWidth||700)),H=Math.max(260,Math.min(720,(hi-lo+1)*12+60)),L=110,T=20,R=10,B=30;
+ const sx=i=>L+(A.length>1?i*(W-L-R)/(A.length-1):(W-L-R)/2),sy=j=>T+(hi>lo?(j-lo)*(H-T-B)/(hi-lo):(H-T-B)/2);
+ const dot=(i,j,cls,r,tip,u)=>j<lo||j>hi?'':`<a href="#${esc(u)}" data-skgo="${esc(u)}"><circle class="${cls}" cx="${sx(i).toFixed(1)}" cy="${sy(j).toFixed(1)}" r="${r}"><title>${esc(tip)}</title></circle></a>`;
+ let g='',ticks='';const step=Math.max(1,Math.ceil((hi-lo+1)/24));for(let j=lo;j<=hi;j+=step)ticks+=`<text x="${L-6}" y="${(sy(j)+4).toFixed(1)}" text-anchor="end">${esc(x.d.bOrder[j])}</text>`;
+ const xs=Math.max(1,Math.ceil(A.length/16));A.forEach((s,i)=>{if(i%xs===0)ticks+=`<text x="${sx(i).toFixed(1)}" y="${H-10}" text-anchor="middle">${esc(s.para||s.id)}</text>`;
+  const lab=s.margin||incipit(s),be=x.d.best[s.id],al=x.d.aligned[s.id];
+  if(be)g+=dot(i,x.bi[be[0]],'kb',2.2,`${lbl(s.id)}: ${lab} | nearest by label: ${be[0]}: ${x.d.bLabel[be[0]]||''}`,s.id);
+  (rowsBySec[s.id]||[]).filter(r=>r.to===x.to&&visRow(r)).forEach(r=>{const j=x.bi[skLoc(r.locus)];if(j==null)return;const near=al&&Math.abs(j-x.bi[al[0]])<=3;if(!near)g+=dot(i,j,'ko',2.6,`${lbl(s.id)}: reuse row to ${r.locus}, away from the aligned place`,s.id)});
+  if(al)g+=dot(i,x.bi[al[0]],skRow(x,s.id)?'kg':'kl',3.4,`${lbl(s.id)}: ${lab} | ${al[1]==='i'?'≈ ':''}${al[0]}: ${x.d.bLabel[al[0]]||''}${skRow(x,s.id)?' (confirmed by a reuse row)':' (no reuse row here)'}`,s.id)});
+ const leg=[['kb','nearest by label'],['kl','in a block, no reuse row'],['kg','in a block, confirmed by a reuse row'],['ko','reuse row away from the aligned place']].map(([k,t])=>`<span class="skl"><svg width="10" height="10"><circle class="${k}" cx="5" cy="5" r="4"/></svg> ${t}</span>`).join('');
+ const nb=A.filter(s=>x.d.aligned[s.id]).length;
+ $('page').innerHTML=head+`<div class="lbar">${sel}</div><p class="lsub">${nb} of ${A.length} sections of this chapter stand in the order of ${esc(x.name)} (${esc(x.d.bOrder[lo])} – ${esc(x.d.bOrder[hi])} shown). Labels only: the map compares the printed summaries and first sentences, not the reuse rows. Click a dot to read the section. ${back}</p><div class="skleg">${leg}</div><svg class="skplot" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Skeleton map">${ticks}${g}</svg>`;
+ $('skto').onchange=e=>{SKTO=e.target.value;skelView()}}
 // render chapter
 function cite(s){const d=DIVS[s.book]||{},pg=s.pages[0];
  return fill(d.cite,{prefix:V.citePrefix,n:s.para,chap:s.chap,unnum:s.unnum?V.citeUnnumbered:'',page:pg?fill(V.citePage,{vol:((V.volumes||{})[pg.vol]||{}).label||pg.vol,printed:pg.printed||'?'}):''})}
@@ -148,7 +197,7 @@ function secHTML(s){const vars=s.vars||[];const unplaced=vars.filter(v=>!v.place
  const del=unplaced.map(v=>`<div class="del"><b style="font:12px var(--ui)">${esc(v.type)}</b> · ${esc(v.content)}${v.otherPassage?`<br>${esc(LV.otherTag)}: <i>${esc(v.otherPassage)}</i>`:''}${v.otherLink?` · <a href="${v.otherLink}">${esc(LV.otherLinkLabel)}</a>`:''}</div>`).join('');
  return `<section class="sec" id="${s.id}"><div class="sh">${s.para?`<span class="no">${esc((DIVS[s.book]||{}).unitMark||'')} ${s.para}</span>`:''}${s.unnum?`<span class="unn" title="${esc(V.unnumberedTitle)}">${esc(V.unnumberedLabel)}</span>`:''}${(s.div||[]).length?`<button class="dvc" data-dv="${s.id}" title="${esc(LC.chipTitle)}: ${s.div.length}">${esc(LC.chip)} ${s.div.length}</button>`:''}<button class="dots" data-s="${s.id}" aria-label="Show sources for ${lbl(s.id)}">${famDots(s)}</button>
  <span class="tools">${s.en?`<button data-en="${s.id}">${esc(LAY.translation.label)}</button>`:''}<button data-copy="${s.id}">Copy citation</button><button data-link="${s.id}">Link</button></span>${s.margin?`<span class="marg">${esc(s.margin)}</span>`:''}</div>
- <div class="tx">${s.html}</div>${notes}${gls}${dvs}${del}<div class="foot">${pages}${cb}${vt}${ri}</div></section>`}
+ <div class="tx">${s.html}</div>${notes}${gls}${dvs}${del}<div class="foot">${pages}${cb}${vt}${ri}<span class="skn" data-skn="${s.id}"></span></div></section>`}
 function glLead(t){const w=t.split(/\s+/);return w.length>8?w.slice(0,6).join(' ')+' …':t}
 function layerClasses(){const p=$('page');p.classList.toggle('nogl',!layerOn('glosses'));p.classList.toggle('chg',layerOn('variants'));p.classList.toggle('nodiv',!layerOn('comments'));p.classList.toggle('noen',!layerOn('translation'))}
 function show(chKey,target,keep){const c=CH.find(x=>x.key===chKey)||CH[0];st.chap=c.key;save();
@@ -239,10 +288,10 @@ function rowsTable(id,rows,cols){const t=TBL[id]=TBL[id]||{sort:cols[0],dir:1};t
  return `<div class="rtw"><table class="rt" data-t="${esc(id)}"><thead><tr>${cols.map(c=>`<th data-sort="${c}" aria-sort="${t.sort===c?(t.dir>0?'ascending':'descending'):'none'}">${COLS[c].label}</th>`).join('')}</tr></thead>
  <tbody>${v.map(([,r])=>`<tr data-i="${ix.get(r)}">${cols.map(c=>`<td class="c-${c}">${COLS[c].html(r)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`}
 // list view: viewer/?ed=<id>&view=list
-function viewChrome(){const q=new URLSearchParams(location.search),v=VIEW;if(v==='list')q.set('view','list');else q.delete('view');if(v==='list'&&LCH)q.set('ch',LCH);else q.delete('ch');
+function viewChrome(){const q=new URLSearchParams(location.search),v=VIEW;if(v!=='text')q.set('view',v);else q.delete('view');if(v!=='text'&&LCH)q.set('ch',LCH);else q.delete('ch');if(v==='skeleton'&&SKTO)q.set('to',SKTO);else q.delete('to');
  history.replaceState(null,'','?'+q.toString()+(v==='text'&&st.sel?'#'+st.sel:''));$('vText').setAttribute('aria-pressed',v==='text');$('vList').setAttribute('aria-pressed',v==='list');
- document.body.classList.toggle('listing',v==='list')}
-function setView(v){VIEW=v;viewChrome();if(v==='list')listView();else go(st.sel&&byId[st.sel]?st.sel:V.start||CH[0].secs[0].id)}
+ document.body.classList.toggle('listing',v!=='text')}
+function setView(v){VIEW=v;viewChrome();if(v==='list')listView();else if(v==='skeleton')skelView();else go(st.sel&&byId[st.sel]?st.sel:V.start||CH[0].secs[0].id)}
 // a chapter's label for menus: division, chapter, title
 const chLabel=c=>{const d=DIVS[c.book]||{};return (d.chapters?`${d.label.split(' · ')[0]}, ch. ${c.chap}: `:'')+ctitle(c)};
 function listView(){const C=CH.find(c=>c.key===LCH);if(!C)LCH='';
@@ -332,7 +381,10 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-close]')){$('pa
  const th=e.target.closest('th[data-sort]');if(th){resort(th);return}
  const lt=e.target.closest('[data-ltab]');if(lt){LTAB=lt.dataset.ltab;listView();return}
  const cl=e.target.closest('[data-chlist]');if(cl){e.preventDefault();LCH=cl.dataset.chlist;setView('list');edInfo();return}
- const rc=e.target.closest('.rail a[data-ch]');if(rc&&VIEW==='list'){e.preventDefault();LCH=rc.dataset.ch;viewChrome();listView();if(innerWidth<=760)$('rail').dataset.open='false';return}
+ const sk=e.target.closest('[data-skto]');if(sk){e.preventDefault();e.stopPropagation();LCH=sk.dataset.skch;SKTO=sk.dataset.skto;setView('skeleton');if(innerWidth<=760)$('rail').dataset.open='false';return}
+ const sg=e.target.closest('[data-skgo]');if(sg){e.preventDefault();VIEW='text';viewChrome();go(sg.dataset.skgo);return}
+ const rc=e.target.closest('.rail a[data-ch]');if(rc&&VIEW==='skeleton'){e.preventDefault();LCH=rc.dataset.ch;viewChrome();skelView();return}
+ if(rc&&VIEW==='list'){e.preventDefault();LCH=rc.dataset.ch;viewChrome();listView();if(innerWidth<=760)$('rail').dataset.open='false';return}
  const rl=e.target.closest('a[data-row]');if(rl){e.preventDefault();const id=rl.getAttribute('href').slice(1);go(id,true);select(id,[Number(rl.dataset.row)]);$('panel').dataset.open='true';return}
  const al=e.target.closest('[data-all]');if(al){select(al.dataset.all);return}
  const en=e.target.closest('[data-en]');if(en){showEN(en.dataset.en,null);return}
@@ -402,7 +454,9 @@ function init(){
  $('vText').onclick=()=>{if(VIEW!=='text')setView('text')};$('vList').onclick=()=>{if(VIEW!=='list'){setView('list');edInfo()}};
  applyW();rail();
  const hr=decodeURIComponent(location.hash.slice(1)),h0=resolve(hr);
- if(VIEW==='list'){if(h0)st.sel=h0;setView('list');edInfo()}
+ loadSk();
+ if(VIEW==='skeleton'){if(h0)st.sel=h0;viewChrome();$('page').innerHTML='<div class="msg">Loading the skeleton map…</div>'}
+ else if(VIEW==='list'){if(h0)st.sel=h0;setView('list');edInfo()}
  else if(/^title-/.test(hr))go(hr);
  else if(h0)go(h0);else if(st.sel&&byId[st.sel])go(st.sel);else go(V.start||CH[0].secs[0].id);
  if(innerWidth>1100){$('panel').dataset.open='true'}}
