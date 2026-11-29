@@ -274,7 +274,7 @@ The ordered list of what a text treats, section by section, and maps that align 
   The viewer loads the view files of the maps whose `from` is the edition (catalogue key `skeletons`). It draws three things:
   - a stripe per map beside each chapter in the contents rail: the share of the chapter's sections in a block, darker where a reuse row of that source sits within 3 sections of the aligned place;
   - a note under a section that stands in a block with no such row: "in order with …";
-  - a dot plot per chapter and source (`viewer/?ed=<edition>&view=skeleton&ch=<chapter>&to=<text id>`): the edition's sections down, the source's sections across. A click on a stripe opens it.
+  - a dot plot per chapter and source (`viewer/?ed=<edition>&view=skeleton&ch=<chapter>&to=<text id>`): the edition's sections across, the source's sections down. A click on a stripe opens it.
 
 ## Genealogies of issues (`issues/<id>.json`)
 
