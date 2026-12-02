@@ -191,6 +191,9 @@ h2.lh{font:18px var(--display);margin:26px 0 8px}
 .cmp .fr{color:var(--mut);margin-bottom:4px}
 mark.tf{background:none;border-bottom:2px solid #c0762b;color:inherit;cursor:help}
 mark.tf.s3{border-bottom-color:#b0412e;border-bottom-width:3px}
+.tx mark.tf{border-bottom:0;background:linear-gradient(transparent 82%,rgba(192,118,43,.35) 82%)}
+.onotes{margin-top:6px}.onotes summary{font:12.5px var(--ui);color:var(--mut);cursor:pointer}.onotes .notes{margin-top:4px}
+.q.en{border-left-color:var(--line)}.ennote{font-size:12.5px}
 .tfl{font:12.5px/1.45 var(--ui);margin:4px 0 0;padding:4px 8px;background:var(--soft);border-radius:3px}
 .tfl b{font-weight:600;color:#a0561c}
 .enhd{color:var(--mut);font-size:12.5px}
@@ -220,6 +223,31 @@ body.listing .page{max-width:min(1100px,100%)}
 .rt .fam{font:600 10.5px var(--ui);color:var(--paper);background:var(--c);border-radius:8px;padding:0 5px}
 @media (max-width:1100px){.app{grid-template-columns:var(--wr,230px) 6px minmax(0,1fr)}.gut[data-g=p]{display:none}.panel{position:fixed;right:0;top:0;bottom:0;width:min(420px,100%);z-index:10;box-shadow:-6px 0 20px rgba(0,0,0,.18);padding-top:calc(14px + env(safe-area-inset-top,0px))}.panel[data-open=false]{display:none}.only-narrow{display:inline-block}}
 @media (max-width:760px){.gut{display:none}.only-phone{display:inline-block}.filt{display:flex;flex-wrap:wrap;gap:8px;flex-basis:100%}.filt[data-open=false]{display:none}.brand{font-size:17px}.bar input[type=search]{flex:1 1 140px}.app{grid-template-columns:minmax(0,1fr)}.rail{position:fixed;left:0;top:0;bottom:0;width:min(300px,88%);z-index:10;box-shadow:6px 0 20px rgba(0,0,0,.18);padding-top:calc(14px + env(safe-area-inset-top,0px))}.rail[data-open=false]{display:none}.read{padding-inline:16px}.tx{text-align:left}}
+/* heritage graph (list view, Sources used) */
+.her{margin:0 0 12px}.her summary{font:13px var(--ui);color:var(--mut);cursor:pointer;margin-bottom:4px}
+.hplot{display:block;max-width:100%;height:auto;font:11.5px var(--ui)}
+.hplot .hn text{fill:var(--fg)}.hplot .hr{fill:transparent}.hplot .hn[data-hsel]:hover .hr,.hplot .hn.on .hr{fill:var(--accent-soft)}.hplot .hl{stroke:var(--soft);stroke-width:1}
+.hplot .hc{fill:var(--mut);pointer-events:none}.hplot .hc.me{fill:var(--fg)}.hplot .hn.me text{font-weight:600}
+.hplot .hc.orig,.hplot .hc.other,.hplot .hc.anc{fill:var(--bg);stroke:var(--mut);stroke-width:1.3}
+.hplot .hn[data-hsel]{cursor:pointer}.hplot .hn[data-hsel]:hover text,.hplot .hn.on text{fill:var(--accent)}.hplot .hn.on text{font-weight:600}
+.hplot .hy{fill:var(--mut);font-size:10.5px}.hplot .hg{stroke:var(--soft);stroke-width:1}
+.he{fill:none;stroke:var(--mut)}.he.reuse{stroke-opacity:.5;stroke-linecap:round}.he.trans{stroke-dasharray:6 3}.he.witness{stroke-dasharray:1.5 3;stroke-linecap:round}
+.he.table{stroke-opacity:.45}.he.repeats{stroke-dasharray:8 3 2 3}.he.order{stroke-dasharray:4 3;stroke-opacity:.8}
+.hleg{display:flex;flex-wrap:wrap;gap:4px 14px;font:12px var(--ui);color:var(--mut)}.hleg span{display:inline-flex;align-items:center;gap:5px}
+/* options: parts the reader hides (html.nx-<key>), text size (html.sz-<size>) */
+.popopen .bar{z-index:12}
+.optpop .ogh{font:600 11px var(--ui);color:var(--mut);text-transform:uppercase;letter-spacing:.06em;margin:2px 0 4px}.optpop .tg{color:var(--fg);white-space:normal;padding:2px 0}
+.optpop .orow{display:flex;align-items:center;justify-content:space-between;gap:8px}.optpop .orow .seg{margin:3px 0}
+.nx-marg .sh .marg,.nx-notes #page .notes,.nx-notes #page .onotes,.nx-pb #page .tx .pb,.nx-tools .sh .tools,.nx-dots .sh .dots,.nx-dots .sh .dvc,.nx-foot #page .foot,.nx-skn .foot .skn,.nx-tp #page .tp,.nx-tp .rail a.tpl,.nx-meter .rail .meter,.nx-skm .rail .skm,.nx-ru .rail a.ru{display:none!important}
+.nx-col .u{text-decoration-color:var(--accent)}
+.nx-tf .tx mark.tf{background:none;cursor:auto}
+.sz-s .tx,.sz-s .notes{font-size:14.5px}.sz-l .tx{font-size:18.5px}.sz-l .notes{font-size:16px}
+@media (min-width:761px){.nx-rail .app{grid-template-columns:minmax(0,1fr) 6px var(--wp,400px)}.nx-rail .gut[data-g=r]{display:none}
+ .optpop{left:auto;right:0}
+ .nx-rail .rail{position:fixed;left:0;top:var(--barh,0);bottom:0;width:min(320px,88%);z-index:10;box-shadow:6px 0 20px rgba(0,0,0,.18)}.nx-rail .rail[data-open=false]{display:none}.nx-rail #railBtn{display:inline-block}}
+@media (min-width:761px) and (max-width:1100px){.nx-rail .app{grid-template-columns:minmax(0,1fr)}}
+@media (min-width:1101px){.nx-panel .app{grid-template-columns:var(--wr,260px) 6px minmax(0,1fr)}.nx-rail.nx-panel .app{grid-template-columns:minmax(0,1fr)}.nx-panel .gut[data-g=p]{display:none}
+ .nx-panel .panel{position:fixed;right:0;top:var(--barh,0);bottom:0;width:min(420px,100%);z-index:10;box-shadow:-6px 0 20px rgba(0,0,0,.18)}.nx-panel .panel[data-open=false]{display:none}.nx-panel #panelBtn,.nx-panel .panel .only-narrow{display:inline-block}}
 @media (prefers-reduced-motion:no-preference){.sec.flash .tx{animation:fl 1.2s ease-out}@keyframes fl{from{background:var(--accent-soft)}to{background:transparent}}}
 </style>
 </head><body>
@@ -228,6 +256,7 @@ body.listing .page{max-width:min(1100px,100%)}
   <div class="bar">
     <a class="brand" id="brand" href="../" title="All editions">Natural Law Editions</a>
     <div class="seg vt" role="group" aria-label="View"><button id="vText" aria-pressed="true">Text</button><button id="vList" aria-pressed="false" title="Every reuse row of this edition as a sortable list">List</button></div>
+    <div class="seg vt" id="focW" role="group" aria-label="Text shown" hidden><button id="fOrig" aria-pressed="true">Original</button><button id="fEn" aria-pressed="false">English</button></div>
     <button class="btn only-narrow" id="railBtn" aria-controls="rail">Contents</button>
     <input type="search" id="q" placeholder="Search" aria-label="Search the text or go to a section">
     <button class="btn only-phone" id="filtBtn" aria-controls="filt">Filters</button>
@@ -239,6 +268,10 @@ body.listing .page{max-width:min(1100px,100%)}
     <div class="srcw" id="layW">
       <button class="btn srcbtn" id="layBtn" aria-expanded="false" aria-controls="layPop" title="Which layers the text shows">Layers <span class="srcn" id="layN"></span></button>
       <div class="srcpop laypop" id="layPop" hidden></div>
+    </div>
+    <div class="srcw" id="optW">
+      <button class="btn srcbtn" id="optBtn" aria-expanded="false" aria-controls="optPop" title="What the interface shows">Options <span class="srcn" id="optN"></span></button>
+      <div class="srcpop laypop optpop" id="optPop" hidden></div>
     </div>
     </div>
     <button class="btn only-narrow" id="panelBtn" aria-controls="panel">Panel</button>

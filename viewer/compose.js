@@ -7,18 +7,20 @@
   // part: {text, i:[[a,b]], xr:[[a,b,target]]}
   // reuse: [[a,b,rowId]]; vars: [[a,b,variantId]]; breaks: {pos: html}; famOf: rowId -> family key
   // gloss: [[a,b,glossId]] (optional): foreign-language passages with a translation (layer kind glosses)
-  function renderPart(part, reuse, vars, breaks, famOf, gloss) {
+  // flag: [[a,b,flagId]] (optional): translation problems, marked in a translation shown as the text
+  function renderPart(part, reuse, vars, breaks, famOf, gloss, flag) {
     const t = part.text, n = t.length;
-    const ital = new Uint8Array(n), ref = new Array(n).fill(''), addv = new Array(n).fill(''), gl = new Array(n).fill('');
+    const ital = new Uint8Array(n), ref = new Array(n).fill(''), addv = new Array(n).fill(''), gl = new Array(n).fill(''), fl = new Array(n).fill('');
     const cover = new Array(n);
     for (const [a, b] of part.i || []) for (let k = a; k < b && k < n; k++) ital[k] = 1;
     for (const [a, b, x] of part.xr || []) for (let k = a; k < b && k < n; k++) ref[k] = x;
     for (const [a, b, v] of vars) for (let k = a; k < b && k < n; k++) addv[k] = v;
     for (const [a, b, id] of reuse) for (let k = a; k < b && k < n; k++) (cover[k] = cover[k] || []).push(id);
     for (const [a, b, g] of gloss || []) for (let k = a; k < b && k < n; k++) gl[k] = g;
+    for (const [a, b, f] of flag || []) for (let k = a; k < b && k < n; k++) fl[k] = f;
     const ckey = new Array(n);
     for (let k = 0; k < n; k++) ckey[k] = cover[k] ? cover[k].sort((x, y) => x - y).join(',') : '';
-    const sig = k => ckey[k] + '|' + addv[k] + '|' + ref[k] + '|' + ital[k] + '|' + gl[k];
+    const sig = k => ckey[k] + '|' + addv[k] + '|' + ref[k] + '|' + ital[k] + '|' + gl[k] + '|' + fl[k];
     let out = '', i = 0;
     while (i < n) {
       if (breaks[i] !== undefined) out += breaks[i];
@@ -34,13 +36,14 @@
       }
       if (addv[i]) h = `<span class="var" data-v="${addv[i]}">${h}</span>`;
       if (gl[i]) h = `<span class="gl" data-g="${gl[i]}">${h}</span>`;
+      if (fl[i]) h = `<mark class="tf" data-tf="${fl[i]}">${h}</mark>`;
       out += h; i = j;
     }
     if (breaks[n] !== undefined) out += breaks[n];
     return out;
   }
 
-  // unit: a record of text.json; marks: {reuse:{part:[[a,b,id]]}, vars:{part:[[a,b,vid]]}, old:{part:{pos:[html]}}, gloss:{part:[[a,b,gid]]}}
+  // unit: a record of text.json; marks: {reuse:{part:[[a,b,id]]}, vars:{part:[[a,b,vid]]}, old:{part:{pos:[html]}}, gloss:{part:[[a,b,gid]]}, flag:{part:[[a,b,fid]]}}
   // pageBreak: HTML template for a page break, with {vol}, {scan} and {printed}
   const PB = '<span class="pb" data-pg="{vol}:{scan}"> {vol} p. {printed} </span>';
   function composeUnit(unit, marks, famOf, pageBreak) {
@@ -54,7 +57,7 @@
       pbAt[at] = (pageBreak || PB).replace(/\{(vol|scan|printed)\}/g, (m, k) => k === 'printed' ? esc(printed) : k === 'vol' ? vol : scan);
     const pos = new Set([...Object.keys(oldT), ...Object.keys(pbAt)].map(Number));
     for (const p of pos) { for (const h of oldT[p] || []) add(tb, p, h); if (pbAt[p]) add(tb, p, pbAt[p]); }
-    const html = renderPart(unit, get(marks.reuse, 't'), get(marks.vars, 't'), tb, famOf, get(marks.gloss, 't'));
+    const html = renderPart(unit, get(marks.reuse, 't'), get(marks.vars, 't'), tb, famOf, get(marks.gloss, 't'), get(marks.flag, 't'));
     const notes = (unit.notes || []).map((nt, ni) => {
       const p = 'n' + ni, nb = {};
       const oldN = (marks.old && marks.old[p]) || {};
