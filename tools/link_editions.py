@@ -1,7 +1,8 @@
 # Give each row of a reuse table whose `to` text is an edition the unit of that edition that holds the source passage.
 # Usage: python tools/link_editions.py   (after the converters; rewrites the tables in reuse/ in place)
 # Method: the row's page id gives the scan; the candidate units are those printed on that scan or the next; the passage
-# picks among them by shared 5-letter sequences (accents folded, long s and f read as one letter, as in the OCR).
+# picks among them by shared 5-letter sequences (accents folded, long s and f read as one letter, as in the OCR). A page id
+# with no scan number, or no unit on that scan, is matched against every unit of the edition.
 import collections, json, os, re, unicodedata
 from nle import ROOT, load
 
@@ -41,11 +42,14 @@ for entry in cat['reuse']:
     for r in tb['rows']:
         r = {k: v for k, v in r.items() if k not in ('toUnit', 'toScore')}
         m = re.search(r'\.(?:pdf|p|s)(\d+)$', r['page'])
-        link = {}
+        link = {}; q = grams(key(r['source'])); cand = []
         if m:
-            scan = int(m.group(1)); q = grams(key(r['source']))
+            scan = int(m.group(1))
             cand = [(sum(1 for g in q if g in G[uid]) / max(1, len(q)), d == 0, uid)
                     for d in (0, 1, -1) for uid in on_scan.get(scan + d, [])]
+        if not cand:   # a page id with no scan number (e.g. a unit id of an older pass): every unit of the edition
+            cand = [(sum(1 for g in q if g in G[uid]) / max(1, len(q)), False, uid) for uid in G]
+        if True:
             if cand:
                 best = max(cand); scores.append(best[0])
                 if best[0] >= MIN_SCORE: link = {'toUnit': best[2], 'toScore': round(best[0], 2)}
