@@ -19,3 +19,7 @@ Planned work, in order of priority. Each item names what it would add and how to
 
 1. Recall. Candidates came from a character model; a passage of one or two words, or one the model missed, has no gloss. A reader of a sample of units without candidates would measure what is missing.
 2. Section numbers in `source` that the edition does not print (some Cicero loci) come from the readers' knowledge. Check them against the texts.
+
+## The Natural Law and Enlightenment Classics
+
+The plan for the 42 titles of Liberty Fund's series is in `docs/NLEC_PLAN.md`. The titles and their sources are in `docs/nlec-titles.json`.
