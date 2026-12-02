@@ -1,6 +1,6 @@
-# Transcription instructions (Vattel, *Essai sur le fondement du droit naturel*, in *Le loisir philosophique*, Genève 1747)
+# Transcription instructions (Vattel, pieces of *Le loisir philosophique*, Genève 1747)
 
-You are transcribing scanned pages of an 18th-century French book: Emer de Vattel's *Essai sur le fondement du droit naturel, et sur le premier principe de l'obligation où se trouvent tous les hommes, d'en observer les loix*, printed in *Le loisir philosophique, ou pièces diverses de philosophie, de morale et d'amusement* (Genève 1747; siglum LOI47). Small octavo pages; numbered paragraphs (1., 2., …); footnotes at the foot. Read each page image with the Read tool and write one JSON file per page. Work only from the image. Never paraphrase, modernize or complete text from memory, even when you know the work.
+You are transcribing scanned pages of an 18th-century French book: pieces of Emer de Vattel's *Le loisir philosophique, ou pièces diverses de philosophie, de morale et d'amusement* (Genève 1747; siglum LOI47). The *Essai sur le fondement du droit naturel, et sur le premier principe de l'obligation où se trouvent tous les hommes, d'en observer les loix* (pp. 3–70) and the *Dissertation sur cette question: Si la loi naturelle peut porter la société à sa perfection, sans le secours des loix politiques* (pp. 71–94). Small octavo pages; numbered paragraphs (1., 2., …); footnotes at the foot. Read each page image with the Read tool and write one JSON file per page. Work only from the image. Never paraphrase, modernize or complete text from memory, even when you know the work.
 
 ## Images and effort
 - Page image: `<WORK>/scans/img/LOI47/p<NNNN>.jpg` (NNNN = PDF page, 4 digits), trimmed to the printed area. Read it once.
@@ -18,7 +18,7 @@ You are transcribing scanned pages of an 18th-century French book: Emer de Vatte
 - Latin: as printed. Illegible or damaged: [?] for one uncertain character, [...] for lost words, [word?] for a guess.
 
 ## Zones
-- head: running head line verbatim ("ESSAI SUR LE", "DROIT NATUREL, &c."). page: printed page number as string, or "".
+- head: running head line verbatim ("ESSAI SUR LE", "DROIT NATUREL, &c.", "DISSERTATION", "SUR LES LOIX NATURELLES."). A first page has an ornament and the page number only: head "". page: printed page number as string, or "".
 - body: main text, with a marker line "<<§ n>>" where a numbered paragraph starts, i.e. where an arabic number "13." opens a paragraph (→ <<§ 13>>). Keep the printed "13." after the marker. On the first page put the title before the first marker, as printed (with its line breaks). Note calls exactly as printed: "(1)", "(a)", "*".
 - notes: the footnotes in reading order. One entry per note: {"mark": "(1)", "text": "..."}. Numbered notes (1), (2) are Vattel's remarks; lettered notes (a), (b) are references. A note continued from the previous page (it starts mid-sentence): mark "cont".
 - catch: catchword under the main text (often after the signature line), or "". catch_notes: catchword under the notes, or "". sig: signature mark at the foot ("A ii", "B"), or "".

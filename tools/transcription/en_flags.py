@@ -15,11 +15,17 @@ if mode == 'batches':
 else:
     lf, d = sys.argv[2:4]; L = json.load(open(lf))
     pairs = {(it['sid'], pr['k']): pr for f in glob.glob(d + '/in/*.json') for it in json.load(open(f)) for pr in it['pairs']}
+    ORDER = [(it['sid'], pr['k']) for f in sorted(glob.glob(d + '/in/*.json')) for it in json.load(open(f)) for pr in it['pairs']]
+    SEQ = {x: j for j, x in enumerate(ORDER)}
     T = {'mistranslation', 'shift', 'omission', 'addition', 'terminology', 'false friend'}; fl = collections.defaultdict(list); bad = collections.Counter()
     for f in sorted(glob.glob(d + '/out/*.json')):
         for x in json.load(open(f))['flags']:
             pr = pairs.get((x['sid'], x['k']))
-            if not pr or (x['fr'] and x['fr'] not in pr['fr']) or (x['en'] and x['en'] not in pr['en']) or x['type'] not in T: bad['dropped'] += 1; continue
+            # the English of a pair can stand in the pair before or after it, where the aligner was off by one sentence
+            # (also across a unit boundary: the Dialogue's units are pages, and a sentence can run over two)
+            i = SEQ.get((x['sid'], x['k']), -9)
+            near = lambda e: any(e in (pairs.get(ORDER[j]) or {}).get('en', '') for j in (i, i - 1, i + 1) if 0 <= j < len(ORDER))
+            if not pr or (x['fr'] and x['fr'] not in pr['fr']) or (x['en'] and not near(x['en'])) or x['type'] not in T: bad['dropped'] += 1; continue
             fl[x['sid']].append({'k': x['k'], 'fr': x['fr'], 'en': x['en'], 'type': x['type'], 'sev': int(x.get('severity', x.get('sev', 1))), 'note': x['note']})
     for sid, u in L['units'].items(): u['flags'] = sorted(fl.get(sid, []), key=lambda f: f['k'])
     with open(lf, 'w', encoding='utf-8') as f: json.dump(L, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')

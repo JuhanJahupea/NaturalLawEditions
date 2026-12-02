@@ -1,17 +1,18 @@
 {
   "format": "nle-edition/1",
   "id": "vattel-essai-1747",
-  "version": "1.2",
-  "changed": "2026-11-22",
+  "version": "1.3",
+  "changed": "2026-12-02",
   "author": "Emer de Vattel",
-  "title": "Essai sur le fondement du droit naturel, et sur le premier principe de l'obligation où se trouvent tous les hommes, d'en observer les loix",
-  "short": "Essai sur le fondement du droit naturel · 1747",
-  "imprint": "In Le loisir philosophique, ou pièces diverses de philosophie, de morale et d'amusement. Dresde: George Conrad Walther, 1747, pp. 3–70",
+  "title": "Essai sur le fondement du droit naturel; Dissertation sur cette question: Si la loi naturelle peut porter la société à sa perfection, sans le secours des loix politiques; Dialogue entre le Prince de ******* & son Confident, sur quelques parties essentielles de l'Administration publique",
+  "short": "Essai, Dissertation, Dialogue · 1747–1765",
+  "imprint": "Le loisir philosophique, ou pièces diverses de philosophie, de morale et d'amusement. Dresde: George Conrad Walther, 1747, pp. 3–94; Amusemens de littérature, de morale et de politique. La Haye: Pierre Gosse Junior et Daniel Pinet, 1765, pp. 20–48",
   "date": "1747",
   "lang": "fr",
   "witness": {
-    "copy": "BCU Lausanne copy, Google Books scan (id 130TAAAAQAAJ), 332 PDF pages",
-    "contents": "Essai, pdf 19–86, printed pp. 3–70: title and §§ 1–41 (the print has no § 28 and no § 32)"
+    "copy": "BCU Lausanne copy of Le loisir philosophique, Google Books scan (id 130TAAAAQAAJ), 332 PDF pages; BCU Lausanne copy of the Amusemens, Google Books scan (id 230TAAAAQAAJ), 126 PDF pages",
+    "contents": "Essai, pdf 19–86, printed pp. 3–70: title and §§ 1–41 (the print has no § 28 and no § 32). Dissertation, pdf 87–110, printed pp. 71–94: title and §§ 1–20. Dialogue, Amusemens pdf 30–58, printed pp. 20–48: title and one unit per page.",
+    "note": "The Amusemens (La Haye 1765) reissue the Mélanges de littérature, de morale et de politique (Neuchâtel 1760): 'an identical copy' (Kapossy and Whatmore, History of European Ideas 34, 2008); its first text page keeps the caption title 'Melanges de morale et de politique'."
   },
   "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/vattel-loisir-1747/LOI47.json); reading text with long s resolved and line-end hyphens joined. Catchwords, running heads and signatures are left out.",
   "text": "text.json",
@@ -23,23 +24,60 @@
       "key": "E",
       "label": "Essai",
       "chapterTitle": "Essai sur le fondement du droit naturel",
-      "unitLabel": "§ {n}",
+      "unitLabel": "Essai § {n}",
       "unitMark": "§",
       "cite": "{prefix}, § {n}{page}.",
+      "railUnits": true
+    },
+    {
+      "key": "Diss",
+      "label": "Dissertation",
+      "chapterTitle": "Dissertation sur cette question: Si la loi naturelle peut porter la société à sa perfection, sans le secours des loix politiques",
+      "unitLabel": "Diss. § {n}",
+      "unitMark": "§",
+      "cite": "Vattel, « Dissertation sur cette question : Si la loi naturelle peut porter la société à sa perfection, sans le secours des loix politiques », Le loisir philosophique (Dresde 1747), § {n}{page}.",
+      "railUnits": true
+    },
+    {
+      "key": "Dial",
+      "label": "Dialogue",
+      "chapterTitle": "Dialogue entre le Prince de ******* & son Confident, sur quelques parties essentielles de l'Administration publique",
+      "unitLabel": "Dial. p. {n}",
+      "unitMark": "p.",
+      "cite": "Vattel, « Dialogue entre le Prince de ******* & son Confident, sur quelques parties essentielles de l'Administration publique », Amusemens de littérature, de morale et de politique (La Haye 1765), p. {n}.",
       "railUnits": true
     }
   ],
   "layers": [
-    {"id": "divergences", "file": "layers/divergences.json", "kind": "comments", "label": "Divergences", "default": true, "tooltip": "Places where a source answers the question of the section and Vattel answers it differently: he could have used the source, and made a different or opposite point. Shown as notes under the section.", "chip": "≠", "chipTitle": "A source answers this question differently", "sourceTag": "source", "baseTag": "Vattel", "family": "W"},
+    {
+      "id": "divergences",
+      "file": "layers/divergences.json",
+      "kind": "comments",
+      "label": "Divergences",
+      "default": true,
+      "tooltip": "Places where a source answers the question of the section and Vattel answers it differently: he could have used the source, and made a different or opposite point. Shown as notes under the section.",
+      "chip": "≠",
+      "chipTitle": "A source answers this question differently",
+      "sourceTag": "source",
+      "baseTag": "Vattel",
+      "family": "W"
+    },
     {
       "id": "english",
       "file": "layers/english.json",
       "kind": "translation",
       "label": "English",
-      "panelNote": "Hochstrasser's translation (Liberty Fund, 2008), p. {page}, made from the 1863 reprint. Sentence alignment by machine.",
+      "panelNote": "Liberty Fund (2008), p. {page}: Hochstrasser's translation of the Essai and the Dissertation, made from the 1863 reprint; Goodwin's of the Dialogue. Sentence alignment by machine.",
       "toggle": false
     },
-    {"id": "glosses", "file": "layers/glosses.json", "kind": "glosses", "label": "Translations", "default": true, "tooltip": "English translations of the Latin, Greek and other foreign-language passages, by Claude Opus. Dotted underline in the text: hover to read; the list follows each section."}
+    {
+      "id": "glosses",
+      "file": "layers/glosses.json",
+      "kind": "glosses",
+      "label": "Translations",
+      "default": true,
+      "tooltip": "English translations of the Latin, Greek and other foreign-language passages, by Claude Opus. Dotted underline in the text: hover to read; the list follows each section."
+    }
   ],
   "reuse": {
     "baseTag": "Vattel",
@@ -88,13 +126,20 @@
         "label": "Burlamaqui",
         "color": "#7a3e8f",
         "dark": "#c69ad2"
+      },
+      {
+        "key": "V",
+        "label": "Vattel",
+        "sourceLabel": "Vattel, Le droit des gens",
+        "color": "#6a4c93",
+        "dark": "#b9a1e0"
       }
     ]
   },
   "viewer": {
-    "brand": "Essai sur le fondement du droit naturel · 1747",
+    "brand": "Vattel: Essai, Dissertation, Dialogue",
     "start": "E.1",
-    "searchPlaceholder": "Search, or go to § 13",
+    "searchPlaceholder": "Search, or go to § 13, Diss. 5, Dial. 27",
     "unitsWord": "§§",
     "citePrefix": "Vattel, « Essai sur le fondement du droit naturel », Le loisir philosophique (Dresde 1747)",
     "citePage": ", p. {printed}",
@@ -105,9 +150,24 @@
     "pageBreak": "<span class=\"pb\" data-pg=\"{scan}\"> p. {printed} </span>",
     "goto": [
       {
-        "re": "^(?:§\\s*)?(\\d+)$",
+        "re": "^diss\\.?\\s*(?:§\\s*)?(\\d+)$",
+        "id": "Diss.{1}"
+      },
+      {
+        "re": "^dial\\.?\\s*(?:p\\.\\s*)?(\\d+)$",
+        "id": "Dial.{1}"
+      },
+      {
+        "re": "^(?:essai\\s*)?(?:§\\s*)?(\\d+)$",
         "id": "E.{1}"
       }
-    ]
+    ],
+    "volumes": {
+      "AMU65": {
+        "label": "Amusemens",
+        "pageMark": "Amusemens",
+        "pageLink": "https://books.google.com/books?id=230TAAAAQAAJ&pg=PA{printed}"
+      }
+    }
   }
 }

@@ -7,7 +7,8 @@
  "table": {
   "pass": "editions/vattel-essai-1747/passes/wolff-philosophia-practica-1738.json",
   "steps": {
-   "R": "Reading pass: Claude Opus read each section of the Essai with the source and wrote the rows"
+   "R": "Reading pass: Claude Opus read each section of the Essai with the source and wrote the rows",
+   "R2": "Reading pass of 2026-12-02: Claude Opus read each section of the Dissertation and each page of the Dialogue with the source and wrote the rows"
   },
   "description": "Reuse of the source in the edition, found by Claude Opus reading the whole edition with the source (candidate pages by vocabulary for the French sources; Wolff searched by the reader). status match: confidence >= 0.5; possible: 0.3-0.5. Source passages are quoted from the transcription (long s as s, line-end hyphens joined).",
   "sourceLabel": "source (transcription)"
@@ -3120,6 +3121,1382 @@
     "verdict": "right",
     "reason": "Vattel answers Barbeyrac with Wolff's § 119 argument: the motive is joined to the action so that our will cannot separate it, otherwise no necessity would remain.",
     "date": "2026-11-20"
+   }
+  },
+  {
+   "id": 1088,
+   "unit": "Diss.3",
+   "at": [
+    [
+     "t",
+     3,
+     145
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 114",
+   "page": "PPU1.pdf123",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "La perfection d'une chose en général, consistant dans l'harmonie, ou dans l'accord de tout ce qui setrouve en elle, pour concourir au même but",
+   "source": "Quamobrem cum inter se consentiant, quæ ad idem aliquod obtinendum tendunt, ipsaque perfectio requirat consensum eorum, quæ ad eam requiruntur (§. 503. Ontol.)",
+   "french": "Puisque s'accordent entre elles les choses qui tendent à obtenir une même fin, et que la perfection elle-même requiert l'accord de ce qui est requis pour elle (§ 503 de l'Ontologie)",
+   "reason": "Vattel's definition of perfection as the accord of everything in a thing tending to one end is Wolff's (Ontol. § 503), which PPU1 § 114 restates: things agree that tend to one end, and perfection requires their agreement.",
+   "links": [
+    [
+     "MDZ scan 123",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=123"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff's definition of perfection as the agreement of everything in a thing that tends to one end (Ontol. § 503, restated in PPU § 114).",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1089,
+   "unit": "Diss.4",
+   "at": [
+    [
+     "t",
+     263,
+     345
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 220",
+   "page": "PPU1.pdf198",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.55,
+   "status": "possible",
+   "step": "R2",
+   "passage": "il n'est personne qui puisse se procurer ces avantages, sans le secours des autres",
+   "source": "Nemo hominum solus se statumque suum perficere potest ; sed unusquisque aliorum indiget auxilio , nec nisi conjunctis viribus perfectio ista obtineri potest.",
+   "french": "Aucun homme ne peut seul se perfectionner, lui et son état ; chacun a besoin du secours des autres, et cette perfection ne peut s'obtenir que par des forces réunies.",
+   "reason": "Wolff's § 220 (indigentia hominum): no man can perfect himself and his state alone, each needs the help of others; Vattel renders 'aliorum indiget auxilio' as 'sans le secours des autres'.",
+   "links": [
+    [
+     "MDZ scan 198",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=198"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That no one can meet his needs without others' help, which leads to society, is the stock sociability premise; Wolff's specific 'se perficere' is not in Vattel's sentence.",
+    "date": "2026-12-02",
+    "statusWas": "match"
+   }
+  },
+  {
+   "id": 1090,
+   "unit": "Diss.4",
+   "at": [
+    [
+     "t",
+     711,
+     782
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 374",
+   "page": "PPU1.pdf317",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.45,
+   "status": "match",
+   "step": "R2",
+   "passage": "afin que rien ne l'empéche d'avancer sa propre perfection & son bonheur",
+   "source": "Beatitudo philosophica seu summum bonum hominis est non impeditus progressus ad majores continuo perfectiones.",
+   "french": "La béatitude philosophique, ou souverain bien de l'homme, est un progrès non empêché vers des perfections toujours plus grandes.",
+   "reason": "Vattel's end of society, that nothing hinder man from advancing his perfection and happiness, echoes Wolff's definition of beatitude as an unhindered progress to ever greater perfections.",
+   "links": [
+    [
+     "MDZ scan 317",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=317"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "'que rien ne l'empeche d'avancer sa propre perfection & son bonheur' renders Wolff's definition of the highest good as unhindered progress to greater perfection, a specific Wolffian notion.",
+    "date": "2026-12-02",
+    "statusWas": "possible"
+   }
+  },
+  {
+   "id": 1091,
+   "unit": "Diss.5",
+   "at": [
+    [
+     "t",
+     141,
+     284
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 131",
+   "page": "PPU1.pdf139",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "possible",
+   "step": "R2",
+   "passage": "il faut qu'il y ait des règles de conduite, fondées sur de sages raisons, & auxquelles tous les membres se soumettent. Ces règles sont des Loix",
+   "source": "Lex dicitur regula, juxta quam actiones nostras determinare obligamur.",
+   "french": "On appelle loi une règle selon laquelle nous sommes obligés de déterminer nos actions.",
+   "reason": "Vattel defines laws as rules of conduct to which members must submit, following Wolff's definition of a law as a rule by which we are obliged to determine our actions (§ 131).",
+   "links": [
+    [
+     "MDZ scan 139",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=139"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Calling laws rules of conduct that members must follow is a stock definition; the Wolffian wording (obligamur, determinare actiones) that Vattel uses in Essai § 2 is absent here.",
+    "date": "2026-12-02",
+    "statusWas": "match"
+   }
+  },
+  {
+   "id": 1092,
+   "unit": "Diss.5",
+   "at": [
+    [
+     "t",
+     185,
+     213
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 132",
+   "page": "PPU1.pdf140",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "fondées sur de sages raisons",
+   "source": "Leges habere debent suas rationes.",
+   "french": "Les lois doivent avoir leurs raisons.",
+   "reason": "Vattel's requirement that the rules be founded on wise reasons matches Wolff's § 132 that laws must have their reasons.",
+   "links": [
+    [
+     "MDZ scan 140",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=140"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Wolff's doctrine that laws must have their reasons is reduced in Vattel to the passing phrase 'fondées sur de sages raisons', too common to show dependence.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1093,
+   "unit": "Diss.5",
+   "at": [
+    [
+     "t",
+     285,
+     372
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 148",
+   "page": "PPU1.pdf148",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Nous en connoissons de deux sortes; la Loi naturelle, & les Loix politiques ou civiles.",
+   "source": "Lex omnis aut naturalis est, aut positiva.",
+   "french": "Toute loi est ou naturelle ou positive.",
+   "reason": "Vattel's twofold division of laws follows Wolff's § 148 (every law is natural or positive), with civil law as the human positive law of § 149-150.",
+   "links": [
+    [
+     "MDZ scan 148",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=148"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The division of laws into natural and positive or civil is a stock distinction.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1094,
+   "unit": "Diss.6",
+   "at": [
+    [
+     "t",
+     3,
+     136
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 135",
+   "page": "PPU1.pdf141",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "R2",
+   "passage": "La Loi naturelle consiste dans des règles de conduite, fondées sur la nature des choses, & particulierement sur la nature de l'homme.",
+   "source": "Lex naturalis est, quæ rationem sufficientem in ipsa hominis rerumque essentia atque natura agnoscit.",
+   "french": "La loi naturelle est celle qui a sa raison suffisante dans l'essence et la nature mêmes de l'homme et des choses.",
+   "reason": "Vattel's definition joins Wolff's law as rule (§ 131) to his § 135 definition of natural law as having its sufficient reason in the nature of man and things ('hominis rerumque essentia atque natura').",
+   "links": [
+    [
+     "MDZ scan 141",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=141"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff's § 135 definition, natural law grounded in the nature of man and of things, with § 131's 'rule' and the same 'man and things' pairing.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1095,
+   "unit": "Diss.6",
+   "at": [
+    [
+     "t",
+     137,
+     171
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 259",
+   "page": "PPU1.pdf228",
+   "inNote": false,
+   "label": "translation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "R2",
+   "passage": "Nous la connoissons par la raison.",
+   "source": "Lex naturæ nobis innotescit per rationem.",
+   "french": "La loi de nature nous est connue par la raison.",
+   "reason": "Direct rendering of Wolff's § 259 proposition.",
+   "links": [
+    [
+     "MDZ scan 228",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=228"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Exact rendering of Wolff's § 259 proposition, and the next sentence follows its demonstration (reason perceives the agreement of actions with the nature of man and things).",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1096,
+   "unit": "Diss.6",
+   "at": [
+    [
+     "t",
+     172,
+     335
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 188",
+   "page": "PPU1.pdf176",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "R2",
+   "passage": "Cette faculté de l'ame nous découvre la convenance, ou la disconvenance, qui se trouve entre les actions libres, & la nature des choses & de l'homme en particulier",
+   "source": "naturam hominis, & ad eandem refert omnes actiones liberas, quarum committendarum potentiam physicam habet, alias eidem convenire, alias vero disconvenire deprehendet",
+   "french": "[si l'on considère l'essence et la] nature de l'homme, et qu'on y rapporte toutes les actions libres qu'on a le pouvoir physique d'accomplir, on découvrira que les unes lui conviennent et que les autres lui disconviennent",
+   "reason": "Wolff's note to § 188: whoever refers all free actions to the essence and nature of man finds that some agree with it and others disagree; Vattel's convenance/disconvenance between free actions and the nature of man and things.",
+   "links": [
+    [
+     "MDZ scan 176",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=176"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff's note to § 188: free actions referred to man's nature are found to agree or disagree with it; Vattel's 'convenance ou disconvenance' between free actions and the nature of man and things.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1097,
+   "unit": "Diss.6",
+   "at": [
+    [
+     "t",
+     548,
+     603
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 124",
+   "page": "PPU1.pdf133",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.45,
+   "status": "match",
+   "step": "R2",
+   "passage": "rapports qui sont le bien & le mal, le bon & le mauvais",
+   "source": "Patet adeo fontem bonitatis ac malitiæ intrinsecæ esse ipsam hominis rerumque essentiam atque naturam",
+   "french": "Il est donc clair que la source de la bonté et de la malice intrinsèques est l'essence et la nature mêmes de l'homme et des choses",
+   "reason": "Wolff makes the nature of man and things the source of the intrinsic goodness and badness of actions (§ 124); Vattel identifies good and evil with the relations of actions to that nature.",
+   "links": [
+    [
+     "MDZ scan 133",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=133"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's identification of good and evil with the relations of actions to the nature of man and things restates Wolff § 124, which makes that nature the source of intrinsic goodness and badness.",
+    "date": "2026-12-02",
+    "statusWas": "possible"
+   }
+  },
+  {
+   "id": 1098,
+   "unit": "Diss.6",
+   "at": [
+    [
+     "t",
+     605,
+     694
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 127",
+   "page": "PPU1.pdf136",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "R2",
+   "passage": "Elle nous apprend que nous sommes obligés de pratiquer le prémier, & d'éviter le dernier.",
+   "source": "Homo per ipsam essentiam & naturam suam rerumque obligatur ad actiones intrinsece bonas committendas , intrinsece vero malas omittendas.",
+   "french": "L'homme est obligé, par son essence et sa nature mêmes et par celles des choses, à accomplir les actions intrinsèquement bonnes et à omettre les actions intrinsèquement mauvaises.",
+   "reason": "Wolff's § 127: man is obliged by his own nature and that of things to do intrinsically good actions and omit bad ones; Vattel's obligation to practise the good and avoid the evil.",
+   "links": [
+    [
+     "MDZ scan 136",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=136"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel restates Wolff § 127: man is obliged by his nature and that of things to do intrinsically good actions and omit bad ones.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1099,
+   "unit": "Diss.6",
+   "at": [
+    [
+     "t",
+     695,
+     789
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 278",
+   "page": "PPU1.pdf242",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.55,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Enfin nous ne pouvons douter qu'en agissant ainsi, nous ne remplissions la volonté du Créateur",
+   "source": "Patet adeo secundum voluntatem divinam vivere, qui vivit secundum legem naturæ.",
+   "french": "Il est donc clair que celui qui vit selon la loi de nature vit selon la volonté divine.",
+   "reason": "Wolff § 278: to direct one's actions by the law of nature is the same as to conform them to the divine will; Vattel's acting thus fulfils the Creator's will.",
+   "links": [
+    [
+     "MDZ scan 242",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=242"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That acting by natural law fulfils God's will is a stock claim; nothing in Vattel's wording is specific to Wolff § 278.",
+    "date": "2026-12-02",
+    "statusWas": "match"
+   }
+  },
+  {
+   "id": 1100,
+   "unit": "Diss.6",
+   "at": [
+    [
+     "t",
+     791,
+     880
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 275",
+   "page": "PPU1.pdf240",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "qui nous en a imposé la Loi, par cela même qu'il à établi les choses telles qu'elles sont",
+   "source": "evidens est quod hominem talem creaverit, ut naturaliter obligatus sit, eumque naturaliter obligatum esse voluerit.",
+   "french": "il est évident qu'il a créé l'homme tel qu'il soit naturellement obligé, et qu'il a voulu qu'il fût naturellement obligé.",
+   "reason": "Wolff § 275 (God author of natural obligation): by creating man and things with such a nature God willed man to be naturally obliged; Vattel's Creator imposes the law by establishing things as they are.",
+   "links": [
+    [
+     "MDZ scan 240",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=240"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff § 275 makes God the author of natural obligation because he created man and things with their nature, the argument behind Vattel's Creator imposing the law by establishing things as they are.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1101,
+   "unit": "Diss.7",
+   "at": [
+    [
+     "t",
+     3,
+     65
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 136",
+   "page": "PPU1.pdf142",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Les anciens avoient la même idée que nous de la Loi naturelle.",
+   "source": "Idem vult Cicero, quando : Ipsa natura, inquit, constitutum jus est.",
+   "french": "Cicéron veut dire la même chose quand il dit : le droit est établi par la nature elle-même.",
+   "reason": "Wolff too, right after defining natural law, appeals to Cicero to show the ancients held the same notion.",
+   "links": [
+    [
+     "MDZ scan 142",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=142"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Appealing to Cicero for the ancients' idea of natural law is common; Wolff and Vattel quote different passages for different points.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1102,
+   "unit": "Diss.7",
+   "at": [
+    [
+     "t",
+     314,
+     517
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 280",
+   "page": "PPU1.pdf243",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Et le même Philosophe, avec les plus sages de l'antiquité, rapporte toute la Loi naturelle à cette règle générale, que l'homme doit vivre d'une maniere convenable à sa nature, naturæ convenienter vivere.",
+   "source": "Patet itaque secundum rationem vivere, naturæ suæ convenienter seu vitam hominis vivere, secundum legem naturæ vivere & secundum voluntatem divinam vivere esse unum idemque.",
+   "french": "Il est donc clair que vivre selon la raison, vivre conformément à sa nature ou vivre la vie d'un homme, vivre selon la loi de nature et vivre selon la volonté divine sont une seule et même chose.",
+   "reason": "Wolff § 280 equates living according to reason, 'naturæ suæ convenienter' vivere, and living by the law of nature, and reduces the ancients' formulas to his principle; Vattel reduces all natural law to 'naturæ convenienter vivere'.",
+   "links": [
+    [
+     "MDZ scan 243",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=243"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "'Naturae convenienter vivere' is the Stoic formula Vattel credits to Cicero and the ancients; Wolff § 280 equates it with his principle but nothing specific shows Vattel took it from Wolff.",
+    "date": "2026-12-02",
+    "statusWas": "match"
+   }
+  },
+  {
+   "id": 1103,
+   "unit": "Diss.7",
+   "at": [
+    [
+     "t",
+     518,
+     627
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 187",
+   "page": "PPU1.pdf175",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "En effet, on peut déduire de la nature de l'homme, tous ses devoirs ou tous les préceptes de la Loi naturelle",
+   "source": "Ultima adeo legum naturalium omnium ratio est hominis rerumque essentia atque natura.",
+   "french": "La raison dernière de toutes les lois naturelles est donc l'essence et la nature de l'homme et des choses.",
+   "reason": "Wolff § 187: all natural laws resolve finally into the essence and nature of man and things, from which they are demonstrated; Vattel's deduction of all precepts from man's nature (his geometrical analogy is not in the sources).",
+   "links": [
+    [
+     "MDZ scan 175",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=175"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Deducing all natural duties from human nature is common doctrine; Wolff § 187 adds nothing specific, and the geometrical analogy is Vattel's.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1104,
+   "unit": "Diss.8",
+   "at": [
+    [
+     "t",
+     3,
+     57
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 205",
+   "page": "PPU1.pdf188",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.45,
+   "status": "match",
+   "step": "R2",
+   "passage": "Il paroît dès-là, que la loi naturelle s'etend à tout.",
+   "source": "Quamvis autem obligationem naturalem extendamus ultra terminos, quibus vulgo coërcetur",
+   "french": "Bien que nous étendions l'obligation naturelle au-delà des bornes dans lesquelles on la renferme d'ordinaire",
+   "reason": "Wolff § 205 (margin 'Legis naturalis amplitudo') extends natural obligation beyond its usual bounds to every kind of action, as Vattel extends natural law to everything.",
+   "links": [
+    [
+     "MDZ scan 188",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=188"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's claim that natural law extends to all actions and always commands the better course is Wolff's specific doctrine in § 205 (extension beyond the usual bounds, 'quod melius praeferre teneamur').",
+    "date": "2026-12-02",
+    "statusWas": "possible"
+   }
+  },
+  {
+   "id": 1105,
+   "unit": "Diss.8",
+   "at": [
+    [
+     "t",
+     58,
+     202
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 189",
+   "page": "PPU1.pdf177",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "R2",
+   "passage": "Puisqu'elle nous prescrit de faire toujours ce qui est le plus convenable à notre nature, il n'est aucune rencontre où elle puisse nous manquer.",
+   "source": "Homo igitur studere debet, ut, quicquid agat, recte agat. Vnde nulla nominari potest actio humana, in qua non aliqua spectari possit naturalis obligatio",
+   "french": "L'homme doit donc s'appliquer à bien faire tout ce qu'il fait. D'où l'on ne peut nommer aucune action humaine dans laquelle on ne puisse considérer quelque obligation naturelle",
+   "reason": "Wolff's note to § 189 (law obliges to actions agreeing with our nature): no human action can be named in which some natural obligation does not appear; Vattel: no occasion where natural law fails us.",
+   "links": [
+    [
+     "MDZ scan 177",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=177"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff's note to § 189 (no human action without some natural obligation) is Vattel's point that natural law reaches every case, followed as in Wolff by the duty to prefer the better (§ 192); the wording differs.",
+    "date": "2026-12-02",
+    "labelWas": "close paraphrase"
+   }
+  },
+  {
+   "id": 1106,
+   "unit": "Diss.8",
+   "at": [
+    [
+     "t",
+     203,
+     290
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 192",
+   "page": "PPU1.pdf177",
+   "inNote": false,
+   "label": "translation",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "R2",
+   "passage": "Car par-tout où il y aura un meilleur parti à prendre, elle nous ordonne de le choisir.",
+   "source": "Lex naturæ nos etiam obligat ad id, quod altero melius est, eidem præferendum.",
+   "french": "La loi de nature nous oblige aussi à préférer ce qui est meilleur qu'une autre chose à cette autre chose.",
+   "reason": "Wolff § 192: the law of nature obliges us to prefer the better to the less good (lex naturae perfectiva).",
+   "links": [
+    [
+     "MDZ scan 177",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=177"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff's § 192 proposition that natural law obliges us to prefer the better (lex naturae perfectiva) is rendered in Vattel's argument that natural law covers every case.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1107,
+   "unit": "Diss.8",
+   "at": [
+    [
+     "t",
+     291,
+     405
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 61",
+   "page": "PPU1.pdf77",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "match",
+   "step": "R2",
+   "passage": "Et s'il étoit possible de trouver des cas d'une parfaite indifférence, il seroit inutile qu'aucune Loi en décidât.",
+   "source": "Quæ de actionum in se indifferentium bonitate & malitia hic demonstrantur, probe notanda veniunt, ne Lex naturæ intra arctiores limites coerceatur, quam par est",
+   "french": "Ce qui est démontré ici de la bonté et de la malice des actions indifférentes en soi doit être soigneusement remarqué, afin que la loi de nature ne soit pas renfermée dans des bornes plus étroites qu'il ne convient",
+   "reason": "Wolff warns that actions indifferent in themselves become good or bad by their circumstances, lest natural law be confined within narrower bounds; Vattel doubts there are cases of perfect indifference left outside the law.",
+   "links": [
+    [
+     "MDZ scan 77",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=77"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's claim that natural law extends to everything, leaving no case of perfect indifference to legislate, follows Wolff § 61: actions indifferent in themselves become good or bad by circumstances, so natural law is not to be confined.",
+    "date": "2026-12-02",
+    "statusWas": "possible"
+   }
+  },
+  {
+   "id": 1108,
+   "unit": "Diss.9",
+   "at": [
+    [
+     "t",
+     3,
+     180
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 142",
+   "page": "PPU1.pdf145",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "R2",
+   "passage": "Enfin observons encore, que la Loi naturelle étant essentielle à l'homme, fondée sur sa nature & sur celle des choses, elle est éternelle, immuable, & prescrite par le Créateur.",
+   "source": "Obligatio, quæ a lege naturæ venit, necessaria & immutabilis est, ipsaque lex naturæ necessaria est ac immutabilis.",
+   "french": "L'obligation qui vient de la loi de nature est nécessaire et immuable, et la loi de nature elle-même est nécessaire et immuable.",
+   "reason": "Wolff § 142 (from §§ 130, 136): natural law, posited with the essence and nature of man and things, is necessary and immutable; Vattel derives eternity and immutability from the law being founded on the nature of man and things.",
+   "links": [
+    [
+     "MDZ scan 145",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=145"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff § 142 proves natural law necessary and immutable because it is posited with the essence and nature of man and things; Vattel compresses that proof into one sentence with Wolff's 'nature of man and of things' formula.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1109,
+   "unit": "Diss.9",
+   "at": [
+    [
+     "t",
+     410,
+     496
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 151",
+   "page": "PPU1.pdf150",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "R2",
+   "passage": "D'où il suit manifestement, qu'aucune Loi ne peut être contraire à celle de la nature.",
+   "source": "Lex positiva nos obligare nequit ad ea, quæ legi naturali repugnant.",
+   "french": "Une loi positive ne peut nous obliger à ce qui répugne à la loi naturelle.",
+   "reason": "Wolff § 151 derives, as Vattel does ('D'où il suit'), from the immutability of natural law that no positive law can oblige against it.",
+   "links": [
+    [
+     "MDZ scan 150",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=150"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff § 151 derives from the immutability of natural law that no positive law can oblige against it, the same inference and nearly the same sentence as Vattel's 'D'où il suit'.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1110,
+   "unit": "Diss.10",
+   "at": [
+    [
+     "t",
+     193,
+     281
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 291",
+   "page": "PPU1.pdf251",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "R2",
+   "passage": "munies d'une obligation positive, par le moyen des peines attachées à leur inobservation",
+   "source": "Sanctione pœnali introducitur obligatio positiva.",
+   "french": "La sanction pénale introduit une obligation positive.",
+   "reason": "Vattel's 'obligation positive' introduced by penalties, and his later 'sanction pénale', are Wolff's 'obligatio positiva' and 'sanctio pœnalis' (§§ 289-291).",
+   "links": [
+    [
+     "MDZ scan 251",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=251"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's 'obligation positive' introduced by penalties is Wolff's technical 'sanctione poenali introducitur obligatio positiva' (§ 291).",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1111,
+   "unit": "Diss.10",
+   "at": [
+    [
+     "t",
+     395,
+     450
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 150",
+   "page": "PPU1.pdf149",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "les Loix politiques coïncident, dans le fonds avec elle",
+   "source": "Materia adeo legis naturalis, divinæ atque civilis eadem esse potest.",
+   "french": "La matière de la loi naturelle, de la loi divine et de la loi civile peut donc être la même.",
+   "reason": "Wolff § 150 (with the theft example): the same precept can be natural, divine and civil, so that the matter of natural and civil law is the same; Vattel's civil laws coincide in substance with natural law.",
+   "links": [
+    [
+     "MDZ scan 149",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=149"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff's point that natural and civil law can share the same matter, with civil law adding only a new obligation (§§ 149-150), is Vattel's civil laws coinciding with natural law in substance and differing only in form and sanction.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1112,
+   "unit": "Diss.10",
+   "at": [
+    [
+     "t",
+     635,
+     774
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 150",
+   "page": "PPU1.pdf150",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "Qu'elles sont munies de l'autorité civile, & accompagnées de l'obligation positive, que la sanction pénale ajoute à l'obligation naturelle.",
+   "source": "naturalis tantummodo obligatio efficitur fortior, quatenus ad motivum actionis committendæ, vel omittendæ ab ipsa hominis rerumque natura desumto novum superaccedit, quod inde derivari minime poterat.",
+   "french": "l'obligation naturelle devient seulement plus forte, en tant qu'au motif de faire ou d'omettre l'action, tiré de la nature même de l'homme et des choses, s'en ajoute un nouveau qui ne pouvait en être dérivé.",
+   "reason": "Wolff § 150: when natural law becomes civil, the natural obligation stays and a new motive is added to it; Vattel's positive obligation added to the natural one.",
+   "links": [
+    [
+     "MDZ scan 150",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=150"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff § 150: when natural law is made positive the natural obligation stays and a new motive is added; Vattel's positive obligation added by penal sanction to the natural obligation uses the same Wolffian frame.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1113,
+   "unit": "Diss.12",
+   "at": [
+    [
+     "t",
+     526,
+     711
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 363",
+   "page": "PPU1.pdf309",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "Elle produiroit infailliblement cet effet si les hommes étoient tels qu'ils devroient être; si n'abusant jamais de leur liberté, ils s'efforçoient de vivre convenablement à leur nature.",
+   "source": "Quodsi homines rationis ductum secuti suas determinarent actiones; nullis opus esset pœnis, nec opus esset præmiis, tanquam motivis , sine quibus cessaret recte agendi voluntas.",
+   "french": "Si les hommes déterminaient leurs actions en suivant la conduite de la raison, on n'aurait besoin ni de peines ni de récompenses comme motifs sans lesquels cesserait la volonté de bien agir.",
+   "reason": "Wolff's note to § 363: if men followed reason no penalties or rewards would be needed; Vattel's 'si les hommes étoient tels qu'ils devroient être' is the same counterfactual on which his whole argument turns.",
+   "links": [
+    [
+     "MDZ scan 309",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=309"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff's note to § 363 (if men followed reason no penalties would be needed; the wicked obey only from fear, with Horace's 'oderunt peccare') is the counterfactual and contrast of Diss. 12-15, which quote the same Horace lines.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1114,
+   "unit": "Diss.13",
+   "at": [
+    [
+     "t",
+     980,
+     1131
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 268",
+   "page": "PPU1.pdf236",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "Sans s'assujettir à l'autorité d'un Gouvernement, tous se reconnoîtront obligés, par cette Loi qu'ils tiennent de la nature, à procurer le bien commun.",
+   "source": "Quamobrem qui ratione valet ac utitur legem naturæ cognoscit, cumque rationem ejus sufficientem in seipso deprehendat ( §. 135. ), non opus est, ut quamdiu rationis ductum sequitur, alius ipsi legem ferat.",
+   "french": "C'est pourquoi celui qui a l'usage de la raison et s'en sert connaît la loi de nature, et comme il en trouve en lui-même la raison suffisante, il n'est pas besoin, tant qu'il suit la conduite de la raison, qu'un autre lui donne une loi.",
+   "reason": "Wolff § 268 (homo ratione utens sibimetipsi lex est): whoever uses reason knows the law of nature and needs no other legislator; Vattel's thousand reasonable persons who obey natural law without any government illustrate this proposition.",
+   "links": [
+    [
+     "MDZ scan 236",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=236"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff § 268 (a man using reason knows natural law and needs no other legislator, doing what law requires without fear or hope) is the premise of Vattel's society of reasonable people living under natural law without government; Vattel reads this stretch of Wolff (§§ 259, 142, 363).",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1115,
+   "unit": "Diss.14",
+   "at": [
+    [
+     "t",
+     126,
+     773
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 364",
+   "page": "PPU1.pdf309",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "R2",
+   "passage": "Deux choses rendent la Loi naturelle inefficace à leur égard, 1°. a plupart ne connoissent point, dans tous les cas, ce qu'elle décide, soit qu'ils manquent des lumieres nécessaires, soit que les passions & les préjugés leur fassent illusion, & les jettent dans l'erreur, en leur représentant comme légitime, ou indifférent ce qui est criminel. Il est même des circonstances délicates, dans lesquelles la prévention la plus légére écarte un honnête-homme de la vérité, sans qu'il s'en apperçoive. 2°. Les hommes ne sont pas toujours assez éclairés sur leurs véritables intérêts, pour être sensibles aux motifs dont la Loi naturelle est accompagnée",
+   "source": "Qui intrinsecam actionum bonitatem & malitiam vel ignorat, vel motivum volitionis ac nolitionis quacunque de causa insufficiens experitur; is nonnisi metu pœnarum & spe præmiorum adduci potest, ut actiones legi naturæ conformes committat, difformes omittat.",
+   "french": "Celui qui ignore la bonté et la malice intrinsèques des actions, ou qui, pour quelque cause que ce soit, éprouve que le motif de vouloir ou de ne pas vouloir est insuffisant, ne peut être amené que par la crainte des peines et l'espérance des récompenses à faire les actions conformes à la loi de nature et à omettre celles qui lui sont contraires.",
+   "reason": "Wolff § 364 (margin: 'ii, in quibus naturalis obligatio inefficax') names the same two cases, ignorance of the intrinsic goodness of actions and motives felt as insufficient, as the reason why only penalties can move such men; Vattel's 'inefficace' and his 1°/2° follow it.",
+   "links": [
+    [
+     "MDZ scan 309",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=309"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff § 364 names the same two cases (ignorance of what natural law requires, motives felt as insufficient) in which natural obligation is inefficacious, matching Vattel's 1°/2°.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1116,
+   "unit": "Diss.14",
+   "at": [
+    [
+     "t",
+     891,
+     1074
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 337",
+   "page": "PPU1.pdf288",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Deux choses portent un homme raisonnable à l'observation de cette Loi. 1°. L'obéissance qu'il doit à son Créateur. 2°. Les avantages qui sont une suite naturelle de cette observation.",
+   "source": "Virtuosus motivis utitur intrinseca actionum bonitate & malitia & motivis ab attributis Dei desumtis.",
+   "french": "L'homme vertueux se sert comme motifs de la bonté et de la malice intrinsèques des actions, et de motifs tirés des attributs de Dieu.",
+   "reason": "Wolff § 337 gives the virtuous man two motives, the intrinsic goodness of actions (which brings natural rewards, § 319) and motives taken from God's attributes; Vattel's two motives are obedience to the Creator and the natural advantages of observance.",
+   "links": [
+    [
+     "MDZ scan 288",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=288"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "A pair of motives, divine and from the natural fruits of virtue, is stock (Pufendorf DNG VII.i.11 and Devoirs II.12.3 pair them likewise); Wolff's intrinsic goodness and attributes of God do not match it closely.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1117,
+   "unit": "Diss.14",
+   "at": [
+    [
+     "t",
+     1075,
+     1218
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 319",
+   "page": "PPU1.pdf276",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "La vertu orne l'ame & l'ennoblit par sa beauté, & elle est toujours dans ses effets & dans ses conséquences, plus solidement utile que le vice.",
+   "source": "Actiones intrinsece bonæ præmia naturalia habent.",
+   "french": "Les actions intrinsèquement bonnes ont des récompenses naturelles.",
+   "reason": "Wolff § 319: intrinsically good actions carry natural rewards, the basis of Vattel's claim that virtue is always more useful than vice.",
+   "links": [
+    [
+     "MDZ scan 276",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=276"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That virtue is in its consequences more useful than vice is a commonplace; Wolff's natural rewards add no specific link.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1118,
+   "unit": "Diss.14",
+   "at": [
+    [
+     "t",
+     1219,
+     1256
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 351",
+   "page": "PPU1.pdf299",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "R2",
+   "passage": "Oderunt peccare boni, virtutis amore.",
+   "source": "Oderunt peccare mali formidine pœna: Oderunt peccare boni virtutis amore.",
+   "french": "Les méchants haïssent le péché par crainte de la peine ; les bons haïssent le péché par amour de la vertu.",
+   "reason": "Wolff (§ 351) cites the couplet 'Oderunt peccare mali formidine poenae / boni virtutis amore' in the same context (virtue versus fear of punishment); Vattel splits it, using the 'boni' half here and the 'mali' half in § 15.",
+   "links": [
+    [
+     "MDZ scan 299",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=299"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "The 'boni virtutis amore' half of Wolff's couplet (§ 351), used as Wolff uses it for the virtuous who obey from love of virtue; Vattel splits the couplet between the two steps of Wolff's argument.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1119,
+   "unit": "Diss.14",
+   "at": [
+    [
+     "t",
+     2015,
+     2145
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 363",
+   "page": "PPU1.pdf308",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "Une raison si belle & si efficace dans l'esprit d'un homme sage, deviendroit ridicule aux yeux d'un misérable, abruti par le vice.",
+   "source": "Quamobrem motiva, quibus nititur naturalis obligatio (§. 128.), quæ a lege naturæ venit (§. 141.), non sufficiunt ipsi, ut velit eas committere actiones, quas committendas præcipit lex naturæ, & omittere eas, quas prohibet.",
+   "french": "C'est pourquoi les motifs sur lesquels repose l'obligation naturelle, qui vient de la loi de nature, ne lui suffisent pas pour qu'il veuille faire les actions que la loi de nature commande et omettre celles qu'elle défend.",
+   "reason": "Wolff § 363: for the man given to vice, the motives on which natural obligation rests do not suffice; Vattel's wise man/vicious man contrast restates this.",
+   "links": [
+    [
+     "MDZ scan 308",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=308"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff § 363 (after contrasting the motives of the virtuous and the vicious) holds that the motives of natural obligation do not suffice the man given to vice, the point Vattel dramatises with his wise man and vicious wretch.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1120,
+   "unit": "Diss.15",
+   "at": [
+    [
+     "t",
+     2264,
+     2432
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 301",
+   "page": "PPU1.pdf260",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "R2",
+   "passage": "& qui ajoute à l'obligation naturelle, trop foible pour la plupart des hommes, une obligation nouvelle & positive, par le moyen des peines attachées à la désobéissance.",
+   "source": "Sed cum obligationi naturali satisfaciant pauci, positiva obligatio eidem superaddenda , ut lex a pluribus servetur.",
+   "french": "Mais comme peu de gens satisfont à l'obligation naturelle, il faut y ajouter une obligation positive, afin que la loi soit observée par le plus grand nombre.",
+   "reason": "Wolff (note to § 301): because few satisfy natural obligation, a positive obligation must be added to it ('superaddenda') through penalties; Vattel translates this ('ajoute à l'obligation naturelle, trop foible pour la plupart des hommes, une obligation nouvelle & positive').",
+   "links": [
+    [
+     "MDZ scan 260",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=260"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff's note to § 301 (few satisfy natural obligation, so positive obligation must be added) is reworded rather than translated: 'trop foible pour la plupart des hommes' for 'satisfaciant pauci', with penalties added.",
+    "date": "2026-12-02",
+    "labelWas": "translation"
+   }
+  },
+  {
+   "id": 1121,
+   "unit": "Diss.15",
+   "at": [
+    [
+     "t",
+     2433,
+     2494
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 363",
+   "page": "PPU1.pdf308",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "R2",
+   "passage": "C'est le seul motif qui puisse fléchir la volonté des méchans",
+   "source": "Vitio deditus nonnisi metu pœnarum & spe præmiorum adduci potest, ut actiones legi naturæ conformes committat, difformes omittat.",
+   "french": "L'homme adonné au vice ne peut être amené que par la crainte des peines et l'espérance des récompenses à faire les actions conformes à la loi de nature et à omettre celles qui lui sont contraires.",
+   "reason": "Wolff § 363: the man given to vice can be brought to observe natural law only by fear of penalties and hope of rewards; Vattel condenses this into 'le seul motif'.",
+   "links": [
+    [
+     "MDZ scan 308",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=308"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff § 363 says the vicious can be moved only by fear of penalties and adds 'malos esse qui peccare oderunt formidine poenae', which Vattel condenses and then quotes.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1122,
+   "unit": "Diss.15",
+   "at": [
+    [
+     "t",
+     2496,
+     2533
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 351",
+   "page": "PPU1.pdf299",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "R2",
+   "passage": "Oderunt peccare mali, formidine pœnæ.",
+   "source": "Oderunt peccare mali formidine pœna: Oderunt peccare boni virtutis amore.",
+   "french": "Les méchants haïssent le péché par crainte de la peine ; les bons haïssent le péché par amour de la vertu.",
+   "reason": "Second half of the couplet Wolff quotes at § 351 and recalls in § 363 ('malos esse, qui peccare oderunt formidine poenae') at the very point where he derives positive obligation by penalties; Vattel places it at the same step.",
+   "links": [
+    [
+     "MDZ scan 299",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=299"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "The 'mali formidine poenae' half of the couplet Wolff quotes (§ 351, recalled in § 363), placed, as in Wolff, where penalties and positive obligation are needed for those whom reason does not guide.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1123,
+   "unit": "Diss.16",
+   "at": [
+    [
+     "t",
+     4,
+     177
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 150",
+   "page": "PPU1.pdf148",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "R2",
+   "passage": "Mais si en établissant une autorité publique, on fait à la Loi naturelle, les deux changemens, ou les deux additions, que nous venons de toucher, elle devient Loi politique.",
+   "source": "Et, si voluntate hominis vel hominum plurium obligamur ad id, ad quod lege naturali obligamur; lex naturæ abit in humanam, seu, simul est lex humana.",
+   "french": "Et si nous sommes obligés, par la volonté d'un homme ou de plusieurs, à ce à quoi la loi naturelle nous oblige, la loi de nature passe en loi humaine, c'est-à-dire qu'elle est en même temps loi humaine.",
+   "reason": "Wolff § 150: when a human will obliges us to what natural law already obliges us to, the law of nature 'abit in humanam' (civil law, as his example of theft forbidden under penalty shows) without ceasing to be natural; Vattel's natural law that 'devient Loi politique' once public authority adds its two changes renders this.",
+   "links": [
+    [
+     "MDZ scan 148",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=148"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff's 'lex naturae abit in humanam' when a human will adds obligation to what natural law prescribes is Vattel's natural law that 'devient Loi politique' once public authority adds its changes.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1124,
+   "unit": "Diss.17",
+   "at": [
+    [
+     "t",
+     242,
+     361
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 291",
+   "page": "PPU1.pdf251",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "R2",
+   "passage": "2°. Etablir une autorité publique, & ajouter, par le moyen des peines, une obligation positive à l'obligation naturelle",
+   "source": "Sanctione pœnali introducitur obligatio positiva.",
+   "french": "La sanction pénale introduit une obligation positive.",
+   "reason": "Wolff § 291: the penal sanction introduces a positive obligation (defined § 290 against natural obligation); Vattel's 'ajouter, par le moyen des peines, une obligation positive à l'obligation naturelle' keeps Wolff's terms.",
+   "links": [
+    [
+     "MDZ scan 251",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=251"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's 'ajouter, par le moyen des peines, une obligation positive à l'obligation naturelle' renders Wolff's 'sanctione poenali introducitur obligatio positiva' in other syntax with an addition, not as a translation.",
+    "date": "2026-12-02",
+    "labelWas": "translation"
+   }
+  },
+  {
+   "id": 1125,
+   "unit": "Diss.18",
+   "at": [
+    [
+     "t",
+     4,
+     95
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 151",
+   "page": "PPU1.pdf150",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Nous avons déja observé que celles-ci ne doivent jamais être contraires à la Loi naturelle.",
+   "source": "Lex positiva nos obligare nequit ad ea, quæ legi naturali repugnant.",
+   "french": "Une loi positive ne peut nous obliger à ce qui répugne à la loi naturelle.",
+   "reason": "Wolff § 151: a positive law cannot oblige to what contradicts natural law; Vattel recalls the principle (from his §§ 9-10) before allowing necessary deviations.",
+   "links": [
+    [
+     "MDZ scan 150",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=150"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That positive law cannot contradict natural law is a stock principle; nothing ties Vattel's recall of his own §§9-10 to Wolff § 151.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 1126,
+   "unit": "Diss.20",
+   "at": [
+    [
+     "t",
+     4,
+     189
+    ]
+   ],
+   "family": "W",
+   "work": "Wolff, Philosophia practica universalis I (1738)",
+   "locus": "§ 270",
+   "page": "PPU1.pdf237",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Une bonne Philosophie est le seul moyen de parvenir à une exacte & solide connoissance de la Loi naturelle, connoissance si nécessaire à quiconque veut être bien instruit dans le droit.",
+   "source": "Apparet adeo necessitas methodo demonstrativa leges naturales , seu omnem juris naturalis theoriam in systema veri nominis redigendi",
+   "french": "On voit par là la nécessité de réduire, par la méthode démonstrative, les lois naturelles, c'est-à-dire toute la théorie du droit naturel, en un véritable système.",
+   "reason": "Wolff § 270: natural law must be put into a true demonstrative system; Vattel's 'bonne Philosophie' as the only way to exact knowledge of natural law reflects Wolff's programme.",
+   "links": [
+    [
+     "MDZ scan 237",
+     "https://www.digitale-sammlungen.de/en/view/bsb10008634?page=237"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel's 'bonne Philosophie' as the way to know natural law is only generally related to Wolff's call for a demonstrative system; the specific method is absent.",
+    "date": "2026-12-02"
    }
   }
  ]

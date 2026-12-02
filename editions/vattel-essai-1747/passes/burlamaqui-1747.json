@@ -7,7 +7,8 @@
  "table": {
   "pass": "editions/vattel-essai-1747/passes/burlamaqui-1747.json",
   "steps": {
-   "R": "Reading pass: Claude Opus read each section of the Essai with the source and wrote the rows"
+   "R": "Reading pass: Claude Opus read each section of the Essai with the source and wrote the rows",
+   "R2": "Reading pass of 2026-12-02: Claude Opus read each section of the Dissertation and each page of the Dialogue with the source and wrote the rows"
   },
   "description": "Reuse of the source in the edition, found by Claude Opus reading the whole edition with the source (candidate pages by vocabulary for the French sources; Wolff searched by the reader). status match: confidence >= 0.5; possible: 0.3-0.5. Source passages are quoted from the transcription (long s as s, line-end hyphens joined).",
   "sourceLabel": "source (transcription)"
@@ -2352,6 +2353,691 @@
     "verdict": "right",
     "reason": "Both texts give the same Barbeyrac sentence ('Car afin que la nécessité ait lieu ... au gré de celui qui y est soumis'), nearly word for word.",
     "date": "2026-11-20"
+   }
+  },
+  {
+   "id": 5068,
+   "unit": "Diss.3",
+   "at": [
+    [
+     "t",
+     3,
+     256
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. VIII § 6",
+   "page": "BUR47.p282",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "La perfection d'une chose en général, consistant dans l'harmonie, ou dans l'accord de tout ce qui setrouve en elle, pour concourir au même but; il faut voir quel est le but de la société, si l'on veut connoître précisément en quoi consiste sa perfection",
+   "source": "cette harmonie ou cet accord merveilleux, qui se trouve naturellement entre le juste, l'honnête & l'utile, fait toute la beauté de la Vertu, & nous apprend en même tems en quoi consiste la perfection de l'homme",
+   "reason": "Both explain perfection by an 'harmonie ou accord' and speak of knowing 'en quoi consiste' the perfection; Burlamaqui applies it to man, Vattel to society, probably both from the Wolffian notion.",
+   "links": [
+    [
+     "Zotero p. 282",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=282"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel's definition of perfection as harmony toward one end is the Wolffian stock definition; Burlamaqui's harmony of the just, honest and useful is a different use of the word.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 5069,
+   "unit": "Diss.4",
+   "at": [
+    [
+     "t",
+     3,
+     128
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. II § 3",
+   "page": "BUR47.p187",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "L'homme désire naturellement la perfection & le bonheur, & il est doué d'intelligence & d'une volonté libre, pour s'y élever.",
+   "source": "Mais l'homme étant une créature intelligente & libre, capable de discernement & de choix ; les moyens que Dieu employe pour le conduire à sa destination, doivent être proportionnés à sa nature, c'est-à-dire tels que l'homme y entre & y concoure par ses propres actions.",
+   "reason": "Both ground man's pursuit of the perfection and happiness God intends for him in his being intelligent and free, so that he must reach it by his own actions.",
+   "links": [
+    [
+     "Zotero p. 187",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=187"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Perfection and happiness as man's end, reached through intelligence and free will, is a shared premise of the Wolff-Burlamaqui school; nothing specific links the two 1747 passages.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 5070,
+   "unit": "Diss.4",
+   "at": [
+    [
+     "t",
+     711,
+     817
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. II § 3",
+   "page": "BUR47.p188",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "afin que rien ne l'empéche d'avancer sa propre perfection & son bonheur, en répondant aux vues du Créateur",
+   "source": "pour répondre à ses vues, pour avancer notre bonheur",
+   "reason": "Shared wording: man is to 'avancer' his happiness and so 'répondre aux vues' of the Creator, whose ends are man's perfection and happiness.",
+   "links": [
+    [
+     "Zotero p. 188",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=188"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "'Avancer notre bonheur' and 'répondre aux vues' of the Creator are common moral idiom (frequent in Burlamaqui), used here in different arguments.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 5071,
+   "unit": "Diss.6",
+   "at": [
+    [
+     "t",
+     695,
+     881
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. V § 7",
+   "page": "BUR47.p242",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "Enfin nous ne pouvons douter qu'en agissant ainsi, nous ne remplissions la volonté du Créateur, qui nous en a imposé la Loi, par cela même qu'il à établi les choses telles qu'elles sont.",
+   "source": "les conseils & les maximes de la Raison nous obligent, non-seulement parce qu'ils sont en eux-mêmes très convenables, & qu'ils ont leur fondement dans la nature & dans les rélations lations immuables des choses ; mais encore par l'autorité de l'Etre Suprême, qui intervient ici, en nous faisant connoître clairement qu'il veut que nous les observions, par cela même qu'il est l'auteur de cette nature des choses & des rélations qu'elles ont entr'elles.",
+   "reason": "Same double ground of obligation, the nature and relations of things known by reason and God's will, who wills their observance 'par cela même qu'il est l'auteur de cette nature des choses'; Vattel: 'par cela même qu'il à établi les choses telles qu'elles sont'.",
+   "links": [
+    [
+     "Zotero p. 242",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=242"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Both ground obligation in the nature and relations of things and in God's will, who wills their observance 'par cela même' that he made things as they are.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 5072,
+   "unit": "Diss.6",
+   "at": [
+    [
+     "t",
+     695,
+     789
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. II § 3",
+   "page": "BUR47.p188",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Enfin nous ne pouvons douter qu'en agissant ainsi, nous ne remplissions la volonté du Créateur",
+   "source": "qui peut douter que notre Créateur ne veuille que nous prenions le vrai chemin ; & qu'au lieu d'agir témérairement & au hazard, nous agissions en Créatures raisonnables",
+   "reason": "Shared wording within the same argument: 'qui peut douter que notre Créateur ne veuille' / 'nous ne pouvons douter ... la volonté du Créateur', and 'agir en Créatures raisonnables' / Vattel's 'agir en Etres raisonnables' just before.",
+   "links": [
+    [
+     "Zotero p. 188",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=188"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Inferring God's will from acting as rational creatures is the stock bridge in natural-law writing; the shared phrases are common, and Burlamaqui's teleological argument differs from Vattel's Wolffian one.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 5073,
+   "unit": "Diss.9",
+   "at": [
+    [
+     "t",
+     31,
+     180
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. V § 10",
+   "page": "BUR47.p245",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "la Loi naturelle étant essentielle à l'homme, fondée sur sa nature & sur celle des choses, elle est éternelle, immuable, & prescrite par le Créateur.",
+   "source": "les Loix Naturelles, quoique établies par la volonté de Dieu, ne sont pas l'effet d'une Volonté arbitraire, mais qu'elles ont leur fondement dans la nature des choses & dans les rapports qui sont entr'elles. Il suit de-là que les Loix Naturelles sont immuables",
+   "reason": "Same inference: natural laws, though established by God, are founded on the nature of things and therefore immutable; Burlamaqui adds eternity in § 11.",
+   "links": [
+    [
+     "Zotero p. 245",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=245"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Both say natural law, though established by God, is grounded in the nature of things and therefore immutable and eternal, and both back it with Institutes I.2.11, so the passage and its prooftext are shared.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 5074,
+   "unit": "Diss.9",
+   "at": [
+    [
+     "t",
+     181,
+     229
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. V § 11",
+   "page": "BUR47.p246",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "C'étoit le sentiment des jurisconsultes Romains.",
+   "source": "L'immutabilité des Loix Naturelles a été reconnuë de tous ceux qui ont raisonné avec quelque justesse. Voy. Instit. Lib. I. Tit. II. § 11.",
+   "reason": "Burlamaqui, like Vattel, backs the eternity and immutability of natural law with Institutes I.2.11; both follow Barbeyrac's note on Pufendorf II.3.5, whose opening words Burlamaqui copies.",
+   "links": [
+    [
+     "Zotero p. 246",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=246"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both echo Barbeyrac's note on Pufendorf II.3.5 but take different parts of it, so the overlap with Burlamaqui is only the stock Institutes I.2.11 reference for immutability.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 5075,
+   "unit": "Diss.12",
+   "at": [
+    [
+     "t",
+     972,
+     1104
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. II § 3",
+   "page": "BUR47.p186",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.3,
+   "status": "possible",
+   "step": "R2",
+   "passage": "on verroit dans le monde moral, dans la société humaine, le même ordre & la même harmonie, que nous admirons dans le monde matériel.",
+   "source": "EN considérant le bel ordre que la Sagesse suprême a établi dans le Monde physique, on ne sauroit se persuader qu'elle ait abandonné au hazard & au dérégle­ment le Monde spirituel ou moral.",
+   "reason": "Both set the order of the physical world against the moral world; Burlamaqui uses it to prove God gave moral laws, Vattel to picture society if the law were obeyed, so only the image is shared.",
+   "links": [
+    [
+     "Zotero p. 186",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=186"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The comparison of order in the physical and the moral world is a common image, used here for different ends (Burlamaqui to prove God's moral laws, Vattel to picture obedient society).",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 5076,
+   "unit": "Diss.14",
+   "at": [
+    [
+     "t",
+     1075,
+     1218
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. XII § 5",
+   "page": "BUR47.p332",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "La vertu orne l'ame & l'ennoblit par sa beauté, & elle est toujours dans ses effets & dans ses conséquences, plus solidement utile que le vice.",
+   "source": "nous voyons généralement que la la Vertu, c'est-à-dire, l'observation des Loix Naturelles, est par elle-même une source de satisfaction intérieure, & que par ses effets elle est infiniment avantageuse, soit à chaque particulier, soit à la Société humaine en général ; au lieu que le Vice a des effets bien différens.",
+   "reason": "Burlamaqui (1747) likewise holds that virtue is by its effects far more advantageous than vice ('par ses effets ... au lieu que le Vice'); a common Stoic-Wolffian claim, but close in wording.",
+   "links": [
+    [
+     "Zotero p. 332",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=332"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That virtue is by its effects more advantageous than vice is a Stoic commonplace; the shared wording ('par ses effets') is slight.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 5077,
+   "unit": "Diss.14",
+   "at": [
+    [
+     "t",
+     1257,
+     1361
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. XII § 12",
+   "page": "BUR47.p340",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.3,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Mais l'expérience ne prouve que trop, combien peu ces deux motifs ont d'empire sur le commun des hommes.",
+   "source": "CEPENDANT il faut avouer que cette prémiére Sanction ne paroît pas encore suffisante, pour donner aux conseils de la Raison tout le poids & toute l'autorité que doivent avoir de véritables Loix.",
+   "reason": "Burlamaqui also finds the natural sanction (the advantages of virtue) insufficient, though he concludes to a future life, not to civil laws.",
+   "links": [
+    [
+     "Zotero p. 340",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=340"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both find natural motives insufficient, but Burlamaqui argues from virtue going unrewarded in this life and concludes to a future life, Vattel from men's passions and concludes to civil laws.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 5078,
+   "unit": "Diss.15",
+   "at": [
+    [
+     "t",
+     4,
+     198
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. XII § 13",
+   "page": "BUR47.p343",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Il a donc été nécessaire, pour le bien de la société de rémédier à ces inconvéniens, & de suppléer à ce qui manque à la Loi naturelle, non en elle-même, mais eû égard à la corruption des hommes.",
+   "source": "Les Législateurs & les Politiques l'ont bien compris, en tâchant, comme ils le font, d'y suppléer autant qu'il est en leur pouvoir. Ils ont publié un Droit Civil, qui tend à fortifier le Droit Naturel ; ils y ont dénoncé des peines au Crime, & promis des récompenses à la Vertu ; ils ont dressé des Tribunaux. C'est là sans doute un nouvel appui pour la Justice, & c'est le meilleur moyen que l'on puisse employer humainement pour remédier aux inconvéniens dont nous avons parlé.",
+   "reason": "Burlamaqui (1747): legislators 'supply' what natural law lacks by civil law and penalties, 'pour remédier aux inconvéniens'; Vattel uses the same pair of words ('rémédier à ces inconvéniens, & de suppléer'), though Burlamaqui then judges the remedy insufficient.",
+   "links": [
+    [
+     "Zotero p. 343",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=343"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That civil law with penalties supplies what natural law lacks is a commonplace; 'remedier aux inconveniens' is a stock phrase, and Burlamaqui then judges the remedy insufficient.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 5079,
+   "unit": "Diss.15",
+   "at": [
+    [
+     "t",
+     1459,
+     1518
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. XII § 13",
+   "page": "BUR47.p343",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.3,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Le Magistrat intègre pourroit aisément tomber dans l'erreur",
+   "source": "5°. Quelque intégrité qu'ait un Magistrat, il échape bien des choses à sa sa vigilance",
+   "reason": "Burlamaqui lists the limits of even an upright magistrate ('Quelque intégrité qu'ait un Magistrat'); shared wording, but used for a different conclusion.",
+   "links": [
+    [
+     "Zotero p. 343",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=343"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both note that even an upright magistrate is fallible, but Burlamaqui uses it for the limits of human justice, Vattel for the need for fixed rules; a commonplace.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 5080,
+   "unit": "Dial.21",
+   "at": [
+    [
+     "t",
+     872,
+     990
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. II § 3",
+   "page": "BUR47.p186",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "match",
+   "step": "R2",
+   "passage": "Cependant je crois pouvoir les réduire sous deux chefs généraux, la Gloire de l'Etre Suprême & le Bonheur de la Nation",
+   "source": "La fin que Dieu s'est proposée par rapport à ses créatures, & en particulier par rap-rapport à l'homme, ne peut être, d'un côté, que sa Gloire ; & de l'autre, que la perfection & le bonheur de ses créatures, autant que leur nature ou leur constitution les en rend capables.",
+   "reason": "Burlamaqui reduces God's end to two heads, his Glory and the happiness of his creatures; the Prince reduces the end of government to the same pair, God's glory and the nation's happiness.",
+   "links": [
+    [
+     "Zotero p. 186",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=186"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "The Prince's two ends (God's glory, the nation's happiness), which the Count then calls inseparable, follow Burlamaqui II.ii.3: God's two ends, his glory and his creatures' happiness, which 'se combinent & se réunissent parfaitement'.",
+    "date": "2026-12-02",
+    "statusWas": "possible"
+   }
+  },
+  {
+   "id": 5081,
+   "unit": "Dial.22",
+   "at": [
+    [
+     "t",
+     100,
+     221
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. I ch. X § 2",
+   "page": "BUR47.p142",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.5,
+   "status": "rejected",
+   "step": "R2",
+   "passage": "Vous pouvez la simplifier encore cette grande fin, puisque ces deux objets sont inséparables & découlent l'un de l'autre.",
+   "source": "Ainsi, ces deux fins de la Loi ne doivent point être séparées. L'une est naturellement liée à l'autre ; ce n'est que le bonheur des Sujets qui fait la satisfaction & la gloire du Souverain.",
+   "reason": "Burlamaqui's two ends of law, the subjects' happiness and the sovereign's glory, 'ne doivent point être séparées. L'une est naturellement liée à l'autre'; the Count says the same of glory and happiness as the two ends of government ('inséparables & découlent l'un de l'autre').",
+   "links": [
+    [
+     "Zotero p. 142",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=142"
+    ]
+   ],
+   "audit": {
+    "verdict": "wrong",
+    "reason": "Burlamaqui's two inseparable ends are the subjects' happiness and the sovereign's glory; the Count's are the glory of God and the nation's happiness (closer to Burlamaqui II.ii.3), so the passages make different points.",
+    "date": "2026-12-02",
+    "statusWas": "match"
+   }
+  },
+  {
+   "id": 5082,
+   "unit": "Dial.22",
+   "at": [
+    [
+     "t",
+     969,
+     1062
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. II § 5",
+   "page": "BUR47.p190",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "match",
+   "step": "R2",
+   "passage": "s'il nous donne des Loix, c'est en Pére infiniment bon & sage ; c'est pour nôtre propre bien.",
+   "source": "cela même doit faire comprendre que le Créateur, infiniment plus sage & meilleur que nous, aura sans doute suivi la même méthode. Si un bon Pére de famille ne néglige pas de diriger ses enfans par son autorité & ses conseils, pour mettre l'ordre dans sa maison ; peut-on s'imaginer que le Pére commun des hommes néglige de leur donner le même secours ?",
+   "reason": "Burlamaqui argues that God, 'infiniment plus sage & meilleur', gives men laws as a good father directs his children, for their happiness; Vattel's 'Pére infiniment bon & sage' giving laws 'pour nôtre propre bien' condenses this.",
+   "links": [
+    [
+     "Zotero p. 190",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=190"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Continuing the sequence of Burlamaqui II.ii.3-5 (God's two ends, their union), Vattel gives Burlamaqui's argument that God, an infinitely wise and good father, gives men laws for their own happiness.",
+    "date": "2026-12-02",
+    "statusWas": "possible"
+   }
+  },
+  {
+   "id": 5083,
+   "unit": "Dial.23",
+   "at": [
+    [
+     "t",
+     38,
+     228
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. IV § 21",
+   "page": "BUR47.p229",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "pour toute Créature raisonnable, sans exception, les voies de la saine Religion & celles du vrai bonheur sont une seule & même chose ; la pratique de la Vertu est l'art de se rendre heureux.",
+   "source": "quiconque est bien pénétré des sentimens de piété, de justice & de bienveuillance que la Religion & la Sociabilité exigent, travaille à se rendre lui-même heureux ; parce que dans le plan de la Providence, le bonheur personnel de chacun se trouve inséparablement lié, d'un côté avec la Religion, & de l'autre avec le bonheur commun de la Société dont il fait partie",
+   "reason": "Burlamaqui ties each person's happiness inseparably to religion and the common good, so that piety and virtue are the way 'à se rendre heureux'; Vattel states the identity of religion's and happiness's ways in similar terms.",
+   "links": [
+    [
+     "Zotero p. 229",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=229"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The identity of virtue, religion and happiness is common eudaimonist stock, which Vattel says could be shown; Burlamaqui II.iv.21 makes a different point about how duties are linked.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 5084,
+   "unit": "Dial.27",
+   "at": [
+    [
+     "t",
+     508,
+     555
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. IV § 20",
+   "page": "BUR47.p228",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Elle en est, au contraire, le plus ferme appui.",
+   "source": "la Religion ne trouve sa place dans un Traité de Droit Naturel, qu'entant qu'elle est le plus ferme appui de la Société.",
+   "reason": "Burlamaqui, reporting Pufendorf, calls religion 'le plus ferme appui de la Société'; Vattel uses the same phrase of religion and the state.",
+   "links": [
+    [
+     "Zotero p. 228",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=228"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "'Le plus ferme appui' is a stock phrase, and religion as the support of society a commonplace; the two passages share nothing more.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 5085,
+   "unit": "Dial.28",
+   "at": [
+    [
+     "t",
+     612,
+     874
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. I ch. X § 3",
+   "page": "BUR47.p143",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "rejected",
+   "step": "R2",
+   "passage": "Contente de forcer tout le monde à plier la tête sous le joug , elle n'est point arrêtée par la crainte de faire des hypocrites. Mais la vraie Religion ne veut que le bonheur des hommes; elle dédaigne les conquêtes forcées, & ne prétend règner que sur les cœurs.",
+   "source": "En un mot, le Souverain commande à des Etres raisonnables ; c'est sur ce pié-là qu'il traite avec eux ; toutes ses Ordonnances ont le Sceau de la Raison ; il veut régner sur les cœurs ; & s'il employe quelquefois la force",
+   "reason": "Burlamaqui's paragraph denies that laws are made to impose a 'joug' and says the good sovereign aims at his subjects' happiness and 'veut régner sur les cœurs'; Vattel uses 'joug', happiness and 'règner sur les cœurs' for true religion against forced conversion.",
+   "links": [
+    [
+     "Zotero p. 143",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=143"
+    ]
+   ],
+   "audit": {
+    "verdict": "wrong",
+    "reason": "Burlamaqui says laws are not a yoke and the sovereign rules hearts while still using force; Vattel condemns forced conversion in religion; the common phrases ('joug', 'regner sur les coeurs') are rhetorical stock, and the point differs.",
+    "date": "2026-12-02",
+    "statusWas": "possible"
+   }
+  },
+  {
+   "id": 5086,
+   "unit": "Dial.30",
+   "at": [
+    [
+     "n0",
+     0,
+     59
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. VIII § 4",
+   "page": "BUR47.p281",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "Voyez Ciceron, de Offic. Lib. II. Cap. 3. & L. III. Cap. 3.",
+   "source": "De Officiis. Lib. II. Cap. 3. & Lib. III. Cap. 3.",
+   "reason": "Vattel's footnote gives the same two Cicero references, in the same order and the same arabic chapter numbers, as Burlamaqui's note on this very remark.",
+   "links": [
+    [
+     "Zotero p. 281",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=281"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's note gives the same two references, with the same arabic chapter numbers, that Burlamaqui gives for the same Cicero remark (Socrates condemning those who first separated the useful from the honest).",
+    "date": "2026-12-02",
+    "labelWas": "close paraphrase"
+   }
+  },
+  {
+   "id": 5087,
+   "unit": "Dial.30",
+   "at": [
+    [
+     "t",
+     171,
+     275
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit naturel (1747)",
+   "locus": "Part. II ch. VIII § 4",
+   "page": "BUR47.p281",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "R2",
+   "passage": "SOCRATES & CICERON blâmoient souverainement ceux qui les prémiers avoient distingué l'utile de l'honnête",
+   "source": "C'est une belle & judicieuse remarque de CICÉRON (a). «Le langage & les opinions des hommes «se sont (dit-il) beaucoup écartés de la vérité & de la «droite Raison, en séparant l'honnête de l'utile, & en se «persuadant qu'il y a des choses honnêtes qui ne sont «pas utiles, & qu'il y en a d'autres qui sont utiles, sans «être honnêtes. C'est là une vraye peste pour la vie «humaine. Aussi voyons - nous que SOCRATE détestoit «ces Sophistes, qui les prémiers ont séparé dans leur «opinion deux choses qui se trouvent réellement join- «tes dans la Nature (1).",
+   "reason": "Both pair Cicero (Off. II.3) with Socrates condemning those who first (\"les prémiers\") separated the honest from the useful, Vattel's wording following Burlamaqui's French rendering closely.",
+   "links": [
+    [
+     "Zotero p. 281",
+     "zotero://open-pdf/library/items/XKNMUHV3?page=281"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Both pair Socrates and Cicero against those who first ('les prémiers') separated the useful from the honest, and Vattel's note cites exactly Burlamaqui's pair of references, De Off. II.3 and III.3.",
+    "date": "2026-12-02"
    }
   }
  ]

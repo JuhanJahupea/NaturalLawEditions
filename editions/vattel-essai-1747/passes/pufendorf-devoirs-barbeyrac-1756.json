@@ -7,7 +7,8 @@
  "table": {
   "pass": "editions/vattel-essai-1747/passes/pufendorf-devoirs-barbeyrac-1756.json",
   "steps": {
-   "R": "Reading pass: Claude Opus read each section of the Essai with the source and wrote the rows"
+   "R": "Reading pass: Claude Opus read each section of the Essai with the source and wrote the rows",
+   "R2": "Reading pass of 2026-12-02: Claude Opus read each section of the Dissertation and each page of the Dialogue with the source and wrote the rows"
   },
   "description": "Reuse of the source in the edition, found by Claude Opus reading the whole edition with the source (candidate pages by vocabulary for the French sources; Wolff searched by the reader). status match: confidence >= 0.5; possible: 0.3-0.5. Source passages are quoted from the transcription (long s as s, line-end hyphens joined).",
   "sourceLabel": "source (transcription)"
@@ -2925,6 +2926,1081 @@
     "verdict": "right",
     "reason": "Word-for-word end of the quoted Leibniz Jugement § 16.",
     "date": "2026-11-20"
+   }
+  },
+  {
+   "id": 2083,
+   "unit": "Diss.6",
+   "at": [
+    [
+     "t",
+     337,
+     508
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Réflexions du traducteur § 15",
+   "page": "DEV56T2.p266",
+   "inNote": false,
+   "label": "open disagreement",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "elle nous convainc de plus, que si nous voulons agir en Etres raisonnables, nous devons observer soigneusement ces différens rapports des actions avec la nature des choses",
+   "source": "Qu'il y ait tel ou tel rapport d'Egalité & de Proportion, de Convenance ou de Disconvenance, dans la nature des choses, cela seul ne nous engage qu'à reconnoître ce rapport: il faut quelque chose de plus pour gêner notre liberté, pour nous assujettir à régler nos actions d'une certaine maniére.",
+   "reason": "Barbeyrac holds that relations of convenance or disconvenance only oblige us to recognise them and that 'il faut quelque chose de plus'; Vattel, in the same vocabulary of 'rapports', answers that reason 'de plus' convinces us we must observe them (implicit rejection).",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n265/mode/1up"
+    ]
+   ],
+   "sourcePart": "reflexions",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel openly answers this Barbeyrac passage in Essai § 36, but Diss. § 6 only states his own view and does not take Barbeyrac up.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2084,
+   "unit": "Diss.10",
+   "at": [
+    [
+     "t",
+     91,
+     190
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Liv. II ch. XII § 3",
+   "page": "DEV56T2.p133",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Celles-ci sont des règles de conduite, établies par l'autorité publique, pour le bien de la société",
+   "source": "LES Loix Civiles doivent toutes tendre au bien de l'Etat , & ne rien renfermer qui ne s'y rapporte.",
+   "reason": "Vattel's definition of civil laws follows Pufendorf's chapter (II.12.1-4): ordinances of the sovereign, aimed at the good of the State, made effective by penal sanction.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n132/mode/1up"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "A stock definition: civil laws aim at the good of the state.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2085,
+   "unit": "Diss.10",
+   "at": [
+    [
+     "t",
+     680,
+     773
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Liv. II ch. XII § 4",
+   "page": "DEV56T2.p134",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "accompagnées de l'obligation positive, que la sanction pénale ajoute à l'obligation naturelle",
+   "source": "Loix Civiles consiste dans la Sanction Pénale qui les accompagne ; c'est-àdire , (1) dans la détermination des peines qui doivent être infligées par le Magistrat à quiconque fera ce que la Loi défend , ou négligera de faire ce qu'elle ordonne.",
+   "reason": "Pufendorf (Devoirs II.12.4): the force of civil laws lies in the 'Sanction Pénale qui les accompagne', the penalties fixed for breaking them; Vattel's civil laws 'accompagnées' of the obligation that the 'sanction pénale' adds.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n133/mode/1up"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Devoirs II.12.3-4: most men are not held by fear of God or the utility of natural law, so sovereigns give natural rules civil force through the penal sanction that accompanies civil laws; Vattel's same two motives and 'sanction pénale' follow.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2086,
+   "unit": "Diss.11",
+   "at": [
+    [
+     "t",
+     4,
+     242
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Réflexions du traducteur § 4",
+   "page": "DEV56T2.p221",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Comme il est impossible de réduire la Loi naturelle en règles générales, dirigées au bien de la société & accommodées aux circonstances, sans lui faire souffrir quelques légers changemens, ou quelques déviations, dans les cas particuliers",
+   "source": "y ayant peu de Loix Civiles qui n'ajoûtent ou ne changent quelque chose au Droit Naturel.",
+   "reason": "Barbeyrac's Réflexions note that almost every civil law adds to or changes something in natural law, the point Vattel makes before quoting the Digest.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n220/mode/1up"
+    ]
+   ],
+   "sourcePart": "reflexions",
+   "audit": {
+    "verdict": "weak",
+    "reason": "That civil laws add to or change natural law is the stock Digest definition, which Vattel quotes directly; Barbeyrac's remark serves a different point about teaching.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2087,
+   "unit": "Diss.13",
+   "at": [
+    [
+     "t",
+     4,
+     126
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Préface de l'auteur § 8",
+   "page": "DEV56T1.p72",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.3,
+   "status": "rejected",
+   "step": "R2",
+   "passage": "Quand je dis, si les hommes étoient tels qu'ils devroient être, je ne demande point qu'ils fussent au dessus de l'humanité",
+   "source": "ainsi on n'avoit que faire de les retenir dans leur devoir par la crainte des peines.",
+   "reason": "Pufendorf's preface: men in the state of innocence would need no penalties; Vattel specifies that his hypothesis requires nothing above humanity, apparently to keep it apart from that case.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_dDKCHraV9BoC/page/n71/mode/1up"
+    ]
+   ],
+   "sourcePart": "pufendorf_preface",
+   "audit": {
+    "verdict": "wrong",
+    "reason": "Pufendorf's preface is about the state of innocence, where penalties are not needed; Vattel only says his hypothesis asks nothing above human nature.",
+    "date": "2026-12-02",
+    "statusWas": "possible"
+   }
+  },
+  {
+   "id": 2088,
+   "unit": "Diss.14",
+   "at": [
+    [
+     "t",
+     1257,
+     1361
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Liv. II ch. XII § 3",
+   "page": "DEV56T2.p133",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "R2",
+   "passage": "Mais l'expérience ne prouve que trop, combien peu ces deux motifs ont d'empire sur le commun des hommes.",
+   "source": "car la plupart des Hommes sont si méchans , que la crainte d'une Divinité , & la vuë même de l'utilité manifeste de la Loi Naturelle , ne suffisent pas pour empêcher qu'ils ne soient portés à la violer.",
+   "reason": "Devoirs II.12.3: most men are so wicked that the fear of God and the evident utility of natural law do not suffice; these are exactly Vattel's two motives (obedience to the Creator, natural advantages) declared ineffective.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n132/mode/1up"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Devoirs II.12.3 declares the fear of God and the evident utility of natural law insufficient for most men, exactly Vattel's two motives, leading in both to civil laws.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2089,
+   "unit": "Diss.14",
+   "at": [
+    [
+     "t",
+     1362,
+     1609
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Liv. II ch. V § 9",
+   "page": "DEV56T2.p70",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "match",
+   "step": "R2",
+   "passage": "La plupart ne pensent guéres à Dieu dans les accès de leurs passions; ou s'ils y pensent, en des occasions plus tranquilles, sa bonté leur fait illusion, & ils se flatent qu'après avoir satisfait leurs désirs, ils obtiendront aisément leur pardon.",
+   "source": "frein capable de tenir en bride toutes sortes de gens. Car l'Education & la Coutume étouffent dans l'esprit de plusieurs les lumiéres les plus pures de la Raison: desorte que, tout occupés du présent, ils ne pensent presque point à l'avenir; & uniquement touchés de ce qui frappe leurs sens ils ne portent guéres leurs vues plus haut.",
+   "reason": "Devoirs II.5.9, the abridged form of the same argument: fear of God is no curb for most men, who think only of the present.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n69/mode/1up"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Devoirs II.5.9 argues that the fear of God is no curb for most men, who think only of the present, and that civil society supplies a sensible means of repression, the same step in Vattel's argument.",
+    "date": "2026-12-02",
+    "statusWas": "possible"
+   }
+  },
+  {
+   "id": 2090,
+   "unit": "Diss.15",
+   "at": [
+    [
+     "t",
+     139,
+     305
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Réflexions du traducteur § 6",
+   "page": "DEV56T2.p230",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "non en elle-même, mais eû égard à la corruption des hommes. Pour que cette Loi parfaite en soi, devienne suffisante pour régler une société d'hommes, tels qu'ils sont",
+   "source": "L'Anonyme confond manifestement le Devoir avec les effets ou les motifs de son observation, la force qu'à le Devoir par lui-même, avec celle qu'il a sur les esprits des Hommes, de la maniére que la plupart d'entr'eux sont faits.",
+   "reason": "Barbeyrac (Réflexions § 6) separates the force a duty has in itself from its hold on men 'de la maniére que la plupart d'entr'eux sont faits'; Vattel's law 'parfaite en soi' but insufficient for men 'tels qu'ils sont' makes the same distinction.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n229/mode/1up"
+    ]
+   ],
+   "sourcePart": "reflexions",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Barbeyrac distinguishes the force of duty from its hold on men in a debate on obligation; Vattel's law perfect in itself but insufficient for men as they are is a generic distinction.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2091,
+   "unit": "Diss.15",
+   "at": [
+    [
+     "t",
+     307,
+     423
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Liv. II ch. XII § 6",
+   "page": "DEV56T2.p137",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "il faut 1°. qu'elle puisse être connue de tout le monde, & qu'elle ait un sens fixe & le même pour tous les membres.",
+   "source": "d'obscur dans les maximes du Droit Naturel , ou dans leur application : & les Particuliers sont tenus de se conformer à ces décisions faites par Autorité publique , quand même ils ne les trouveroient pas bien justes.",
+   "reason": "Devoirs II.12.6: civil laws settle what is obscure in natural law or its application, and citizens must follow these public decisions; Vattel asks that the law have one fixed meaning for all.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n136/mode/1up"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Pufendorf's civil laws settling obscure points of natural law overlaps Vattel's call for one fixed, known meaning, but that argument is common stock (and closer to Locke's 'settled, known law').",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2092,
+   "unit": "Diss.15",
+   "at": [
+    [
+     "t",
+     1585,
+     1926
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Discours sur le bénéfice des loix § 2",
+   "page": "DEV56T2.p384",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Les Loix civiles ont prévenu cet abus, en déterminant un âge, avant lequel un homme est mineur ; c'est-à-dire qu'il est censé incapable de contracter; & elles ont fixé l'époque de sa majorité, au tems où l'expérience fait voir que les sujets de l'Etat ont communément atteint le degré de raison suffisant pour régir eux-mêmes leurs affaires.",
+   "source": "Les priviléges des Mineurs, par rapport à la nullité des engagemens contractés sans l'approbation de leurs Curateurs, sont sans-contredit trèssagement établis ; & il ne seroit pas à propos que les Juges y pussent apportter des exceptions. Mais la bonnefoi n'en demande-t-elle aucune ? Ne voit-on pas quelquefois des Jeunesgens, qui, avant l'âge de Majorité fixé par les Loix",
+   "reason": "Barbeyrac (Discours sur le bénéfice des loix) calls the privileges of minors and the age of majority fixed by law very wisely established though some youths are mature earlier; Vattel's example makes the same point.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n383/mode/1up"
+    ]
+   ],
+   "sourcePart": "discours",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Barbeyrac's praise of the legal age of majority is the same stock example, and his own point (good faith may require exceptions) is not Vattel's.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2093,
+   "unit": "Diss.16",
+   "at": [
+    [
+     "t",
+     4,
+     177
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Liv. II ch. XII § 3",
+   "page": "DEV56T2.p133",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "match",
+   "step": "R2",
+   "passage": "Mais si en établissant une autorité publique, on fait à la Loi naturelle, les deux changemens, ou les deux additions, que nous venons de toucher, elle devient Loi politique.",
+   "source": "Il faut donc , avant toutes choses , que les Souverains donnent force entiére de Loi Civile à tout autant qu'il se peut de ces Régles de l'Honnête , afin qu'on les observe du-moins extérieurement",
+   "reason": "Devoirs II.12.3: sovereigns should give the force of civil law to as many rules of natural law as possible; natural law turned into civil law by public authority, as in Vattel.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n132/mode/1up"
+    ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Devoirs II.12.3 has sovereigns give natural law the force of civil law because most men are not restrained by fear of God or by the law's manifest utility; Vattel's Diss. 14-16 follow this argument to the same result.",
+    "date": "2026-12-02",
+    "statusWas": "possible"
+   }
+  },
+  {
+   "id": 2094,
+   "unit": "Diss.18",
+   "at": [
+    [
+     "t",
+     96,
+     314
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Discours sur le bénéfice des loix § 2",
+   "page": "DEV56T2.p375",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "Il est seulement des cas, dans lesquels elles peuvent s'en écarter par une déviati-on nécessaire; parce qu'il seroit impossible de faire autrement, sans renoncer à tous les avantages que ces Loix procurent à la société",
+   "source": "Mais en matiére même de ce qui est du ressort des Loix Civiles, les choses ne sauroient être toujours réglées de la maniére la plus conforme en tout & par-tout aux Loix invariables de la Justice.",
+   "reason": "Barbeyrac (Discours sur le bénéfice des loix § 2): even within their sphere civil laws cannot always conform to the invariable rules of justice; Vattel's 'déviation nécessaire' of civil laws, and his lawsuit example, follow this discourse.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n374/mode/1up"
+    ]
+   ],
+   "sourcePart": "discours",
+   "audit": {
+    "verdict": "right",
+    "reason": "Barbeyrac's Discours § 2 argues civil laws, even within their sphere, cannot always follow justice because exact enforcement is impossible and lawsuits are the greater evil; Vattel's 'déviation nécessaire' and lesser of two evils follow the same argument.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2095,
+   "unit": "Diss.18",
+   "at": [
+    [
+     "t",
+     725,
+     1073
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Discours sur le bénéfice des loix § 2",
+   "page": "DEV56T2.p379",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "R2",
+   "passage": "Il est certain que par la Loi naturelle un homme qui s'est reconnu débiteur d'une somme, grande ou petite, ou qui l'a reçue en dépôt, & qui a promis verbalement de la payer ou de la rendre, n'est pas moins obligé à s'en acquiter, que s'il s'y étoit engagé par écrit. Cependant la Loi Françoise décide sagement, qu'on ne pourra point l'y contraindre",
+   "source": "c'est d'effectuer ponctuellement ce à quoi l'on s'est engagé envers autrui avec connoissance, avec une pleine liberté, & sans qu'il y ait d'ailleurs dans la chose même rien qui soit capable d'annuller l'engagement. On n'a pas néanmoins jugé à propos de contraindre toujours à garder la foi donnée, & on a eu de bonnes raisons d'en user ainsi.",
+   "reason": "Same case in Barbeyrac's Discours: keeping one's word is a strict natural duty, yet the laws rightly do not always compel it (promises not in due form); Vattel applies it to verbal promises under the 1667 ordinance.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n378/mode/1up"
+    ]
+   ],
+   "sourcePart": "discours",
+   "audit": {
+    "verdict": "right",
+    "reason": "Barbeyrac's Discours § 2: keeping one's word is a strict natural duty, yet the laws rightly do not always compel it; Vattel's verbal debt under the 1667 ordinance is this case.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2096,
+   "unit": "Diss.18",
+   "at": [
+    [
+     "t",
+     1075,
+     1216
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Discours sur le bénéfice des loix § 2",
+   "page": "DEV56T2.p375",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "R2",
+   "passage": "parce qu'il est plus salutaire de prévenir une multitude de Procès, qu'il n'est nuisible de priver un particulier d'une somme qui lui est due",
+   "source": "D'ailleurs, il importe beaucoup de diminuer le nombre des Procès, autant qu'on le peut ; leur multiplication étant toujours un grand mal, & un plus grand mal que la liberté qu'on laisse de n'observer les régles de la Justice que jusqu'à un certain point.",
+   "reason": "Same comparison of two evils: multiplying lawsuits is a greater evil than letting some rules of justice go unenforced (Barbeyrac) / preventing lawsuits is more salutary than depriving one creditor of his due (Vattel).",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n374/mode/1up"
+    ]
+   ],
+   "sourcePart": "discours",
+   "audit": {
+    "verdict": "right",
+    "reason": "Same lesser-evil reasoning from Barbeyrac's Discours § 2 (fewer lawsuits outweigh incomplete enforcement of justice), applied by Vattel to the 1667 ordinance; the wording differs beyond 'procès'.",
+    "date": "2026-12-02",
+    "labelWas": "close paraphrase"
+   }
+  },
+  {
+   "id": 2097,
+   "unit": "Diss.18",
+   "at": [
+    [
+     "t",
+     1218,
+     1353
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Discours sur le bénéfice des loix § 2",
+   "page": "DEV56T2.p380",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "R2",
+   "passage": "d'ailleurs, c'est au créancier qui connoît la Loi, à prendre ses précautions, & s'il les néglige, il n'est pas en droit de se plaindre.",
+   "source": "ne reconnoître pour valables les Promesses & les Conventions, que quand elles sont faites d'une certaine maniére, ou au sujet de certaines choses. C'est alors à chacun à prendre ses précautions",
+   "reason": "Barbeyrac: laws may recognise promises only when made in a certain form; 'C'est alors à chacun à prendre ses précautions'; Vattel: 'c'est au créancier qui connoît la Loi, à prendre ses précautions'.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n379/mode/1up"
+    ]
+   ],
+   "sourcePart": "discours",
+   "audit": {
+    "verdict": "right",
+    "reason": "Barbeyrac's Discours: when laws recognise promises only in a set form, 'c'est alors à chacun à prendre ses précautions'; Vattel says the same of the creditor under the 1667 ordinance.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2098,
+   "unit": "Diss.19",
+   "at": [
+    [
+     "t",
+     105,
+     223
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Discours sur la permission des loix",
+   "page": "DEV56T2.p302",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "nous ne devons point nous imaginer que celles-là nous suffisent, & que nous puissions négliger l'étude de la derniere.",
+   "source": "c'est un préjugé aussi ordinaire, de s'imaginer que la connoissance & l'observation des Loix doit faire toute l'étude, &, pour ainsi dire, le non plus ultra, d'un Jurisconsulte, d'un Homme de Justice, d'un Avocat, & en général de tous ceux qui se mêlent de quelque Emploi qui a du rapport aux Loix.",
+   "reason": "Barbeyrac's Discours sur la permission des loix opens by rejecting the prejudice ('s'imaginer') that knowing the civil laws is all a lawyer needs; Vattel warns against imagining civil laws suffice and neglecting natural law.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n301/mode/1up"
+    ]
+   ],
+   "sourcePart": "discours",
+   "audit": {
+    "verdict": "right",
+    "reason": "Barbeyrac opens the Discours sur la permission des loix by rejecting the prejudice ('s'imaginer') that knowing the laws is all a lawyer's study, setting the ancients' philosophy against it; Vattel argues the same about neglecting the study of natural law.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2099,
+   "unit": "Diss.19",
+   "at": [
+    [
+     "t",
+     317,
+     473
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Discours sur la permission des loix",
+   "page": "DEV56T2.p307",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Le Législateur qui veut donner de bonnes Loix à un état, doit connoître parfaitement la Loi naturelle, & se règler sur ses decisions, toujours infaillibles.",
+   "source": "Les Peuples, qui ont voulu se donner des Loix eux-mêmes, ont souvent recherché & suivi le conseil (b) des Philosophes, comme de ceux qu'ils croyoient les plus versés dans l'étude des maximes de la Raison, qui doivent être le fondement de tout Droit Civil.",
+   "reason": "Barbeyrac: lawgivers sought the advice of philosophers versed in the maxims of reason, 'qui doivent être le fondement de tout Droit Civil'; Vattel: the legislator must know natural law, the true source of right.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n306/mode/1up"
+    ]
+   ],
+   "sourcePart": "discours",
+   "audit": {
+    "verdict": "weak",
+    "reason": "That natural law should be the foundation of civil law and known to legislators is common stock; Barbeyrac's point about peoples consulting philosophers is not Vattel's.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2100,
+   "unit": "Diss.19",
+   "at": [
+    [
+     "t",
+     474,
+     600
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Discours sur la permission des loix, n. 4",
+   "page": "DEV56T2.p304",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "C'est - là la vrai source du droit, comme les anciens l'ont trèsbien observé. Repetam, dit Ciceron (a) stirpem juris à natura.",
+   "source": "Constituendi vero Juris ab illâ summâ Lege capiamus exordium",
+   "reason": "Barbeyrac quotes the sentence of Cicero, De legibus I.6 ('Constituendi vero juris ab illa summa lege capiamus exordium') next to the one Vattel quotes ('repetam stirpem juris a natura'), for the same point that natural law is the source of civil law.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n303/mode/1up"
+    ]
+   ],
+   "sourcePart": "discours",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both cite De legibus I.6 for natural law as the source of civil law, but Vattel quotes another sentence and uses De legibus directly elsewhere, so Barbeyrac's note shows no dependence.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2101,
+   "unit": "Diss.19",
+   "at": [
+    [
+     "t",
+     818,
+     882
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Discours sur la permission des loix",
+   "page": "DEV56T2.p314",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "La connoissance en est même nécessaire aux simples particuliers.",
+   "source": "Mais cependant il faut être sur ses gardes , & consulter toujours , autant qu'on le peut , les idées de la Justice & de l'Equité, dont chacun a les semences en soi-même.",
+   "reason": "Barbeyrac: private persons must still consult the ideas of justice and equity beyond the civil laws; Vattel: knowledge of natural law is needed even by private persons.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n313/mode/1up"
+    ]
+   ],
+   "sourcePart": "discours",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both say private persons must look beyond the civil laws, but Barbeyrac argues this because civil laws may be unjust, Vattel because the legislator cannot foresee every case.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2102,
+   "unit": "Diss.20",
+   "at": [
+    [
+     "t",
+     4,
+     189
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Discours sur la permission des loix",
+   "page": "DEV56T2.p302",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Une bonne Philosophie est le seul moyen de parvenir à une exacte & solide connoissance de la Loi naturelle, connoissance si nécessaire à quiconque veut être bien instruit dans le droit.",
+   "source": "Ils faisoient (2) profession d'une Philosophie solide, qui embrassoit toute l'étendue de la Justice & de l'Equité",
+   "reason": "Barbeyrac: the Roman jurists professed a solid philosophy embracing all justice and equity (with Ulpian's 'veram philosophiam' in the note); Vattel makes sound philosophy the only way to the natural law a lawyer needs.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n301/mode/1up"
+    ]
+   ],
+   "sourcePart": "discours",
+   "audit": {
+    "verdict": "weak",
+    "reason": "That jurisprudence needs philosophy is commonplace; Vattel argues it from Cicero, Barbeyrac from Ulpian, with only 'solide' in common.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2103,
+   "unit": "Dial.21",
+   "at": [
+    [
+     "t",
+     312,
+     395
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Liv. II ch. XI § 3",
+   "page": "DEV56T2.p123",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "La Couronne n'est point un Bénéfice, destiné à l'avantage particulier du Possesseur",
+   "source": "puisqu'on ne leur a conféré l'Autorité Souveraine, qu'afin qu'elles s'en servent pour procurer & maintenir l'Utilité Publique, qui est le but naturel de l'établissement des Sociétés Civiles. Un Souverain ne doit donc rien tenir pour avantageux à lui-même, s'il ne l'est aussi à l'Etat.",
+   "reason": "Pufendorf's chapter on the sovereign's duties (Devoirs II.11.3) denies that sovereignty is conferred for the holder's own advantage, the point the Prince makes about the crown.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n122/mode/1up"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That sovereignty is an office for the public good, not the holder's benefit, is a stock maxim of the mirror-for-princes literature.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2104,
+   "unit": "Dial.21",
+   "at": [
+    [
+     "t",
+     398,
+     700
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Liv. II ch. XI § 2",
+   "page": "DEV56T2.p122",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "je la considère comme une Charge, aussi difficile qu'elle est importante. LE COMTE. Ah ! mon cher Prince, (vous me permettez cette expression ; il n'en est point de plus agréable à vôtre Cœur), dès que vous avez cette idée de la Royauté, je suis assuré que vous en remplirez parfaitement les fonctions.",
+   "source": "qui pourroient les empêcher de se rendre capables d'un Emploi si important, ou d'en remplir exactement les fonctions.",
+   "reason": "Devoirs II.11.2 calls the sovereign's office 'un Emploi si important' and, a few lines on, 'un Emploi si difficile', and speaks of filling its functions; Vattel's 'Charge, aussi difficile qu'elle est importante' and 'remplirez parfaitement les fonctions' echo both.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n121/mode/1up"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Calling kingship an important and difficult office whose functions must be filled is stock phrasing.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2105,
+   "unit": "Dial.22",
+   "at": [
+    [
+     "t",
+     969,
+     1062
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Réflexions du traducteur § 16",
+   "page": "DEV56T2.p275",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "s'il nous donne des Loix, c'est en Pére infiniment bon & sage ; c'est pour nôtre propre bien.",
+   "source": "Quiconque a une véritable idée de DIEU, sait qu'il est Bon aussi-bien que Grand, & que sa volonté est nécessairement conforme à ses Perfections; sage & sainte par conséquent, & qui ne peut rien vouloir non seulement que de juste, mais encore qui ne soit pour notre bien. Desorte que, lors même que DIEU veut que nous fassions des choses indifférentes en elle-mêmes, on doit lui obéir comme à un bon Pére, & nullement comme à un Tyran.",
+   "reason": "Barbeyrac's Réflexions § 16 make God's good and wise will aim only at 'notre bien' and have us obey him 'comme à un bon Pére', the same three elements as Vattel's sentence.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n274/mode/1up"
+    ]
+   ],
+   "sourcePart": "reflexions",
+   "audit": {
+    "verdict": "weak",
+    "reason": "That God needs nothing and gives laws as a good father for our own good is a theological commonplace.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2106,
+   "unit": "Dial.23",
+   "at": [
+    [
+     "t",
+     562,
+     815
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Liv. II ch. I § 9",
+   "page": "DEV56T2.p20",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Si les hommes vivoient sans Loix, sans forme de Gouvernement, chacun à sa fantaisie, la raison & l'expérience nous montrent également, que la Religion ne sçauroit se faire entendre, être étudiée, goûtée, pratiquée, au milieu de cette horrible confusion.",
+   "source": "Dans l'Etat de Nature, on ne trouve que Passions qui régnent en liberté, que Guerres , que Craintes , que Pauvreté, que Solitude , qu'Horreur, que Barbarie, qu'Ignorance, que Férocité: dans une Société Civile, on voit régner la Raison, la Paix, la Sûreté, les Richesses, l'Ordre, la Beauté, la Douceur du commerce, la Politesse, les Sciences, l'Amitié.",
+   "reason": "Pufendorf's (Hobbesian) contrast between the horror and ignorance of life without civil society and the peace, security, order and learning of civil society underlies Vattel's contrast, though Vattel applies it to religion.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n19/mode/1up"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The Hobbesian contrast between the state of nature and civil society is common stock, and Vattel applies it to religion, which Pufendorf does not.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2107,
+   "unit": "Dial.27",
+   "at": [
+    [
+     "t",
+     508,
+     555
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Liv. I ch. IV § 9",
+   "page": "DEV56T1.p216",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Elle en est, au contraire, le plus ferme appui.",
+   "source": "il est bon de faire voir un peu en détail l'usage de la (1) Religion dans la Vie Humaine ; d'où il paroîtra , qu'elle est le principal & le plus ferme ciment de la Société.",
+   "reason": "Pufendorf (Devoirs I.4.9) makes religion 'le plus ferme ciment de la Société' civil and natural; Vattel's 'le plus ferme appui' of the state is the same claim in near wording.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_dDKCHraV9BoC/page/n215/mode/1up"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Religion as the firmest support of society is a commonplace; 'le plus ferme' alone does not show dependence.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2108,
+   "unit": "Dial.28",
+   "at": [
+    [
+     "t",
+     0,
+     131
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Liv. I ch. I § 7, n. 1",
+   "page": "DEV56T1.p100",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "que l'orgueil & l'esprit de domination ne l'animent, bien plûtôt que le zèle d'une Religion, qui ne respire que douceur & charité ?",
+   "source": "c'est lorsque des gens, qui persécutent les autres pour cause de Religion, & qui déclarent qu'ils croyent y être obligés par un principe de Conscience, font voir d'ailleurs par leur conduite qu'ils n'ont guéres à cœur ni la Vertu, ni la Religion.",
+   "reason": "Barbeyrac's note on the erring conscience (Devoirs I.1.7 n. 1) holds that persecutors show by their conduct that they care little for religion, the inference Vattel draws about the persecuting doctor.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_dDKCHraV9BoC/page/n99/mode/1up"
+    ]
+   ],
+   "sourcePart": "barbeyrac_note",
+   "audit": {
+    "verdict": "weak",
+    "reason": "That persecutors are moved by pride rather than religion is a tolerationist commonplace; Barbeyrac's note on the erring conscience has no wording or argument specific to Vattel's passage.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2109,
+   "unit": "Dial.29",
+   "at": [
+    [
+     "t",
+     641,
+     688
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Liv. II ch. XI § 3",
+   "page": "DEV56T2.p122",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Le bonheur de mon Peuple, voilà ma grande règle",
+   "source": "LE Bien du Peuple est la Souveraine Loi : c'est aussi la maxime générale que les Puissances doivent avoir",
+   "reason": "The Prince restates the maxim 'Salus populi suprema lex' that Pufendorf sets at the head of the sovereign's duties (Devoirs II.11.3) as the general rule of princes.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n121/mode/1up"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "'Salus populi suprema lex' is a universal commonplace; nothing specific links the Prince's rule to Devoirs II.11.3.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2110,
+   "unit": "Dial.33",
+   "at": [
+    [
+     "t",
+     73,
+     196
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Liv. II ch. XI § 11",
+   "page": "DEV56T2.p129",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Cependant les richesses sont bien nécessaires pour la défense même du Royaume ; elles sont une grande partie de ses forces.",
+   "source": "la force d'un Etat consiste dans les richesses , aussi-bien que dans la valeur des Citoyens",
+   "reason": "The Prince restates Pufendorf's maxim (Devoirs II.xi.11) that a state's strength lies in riches as well as in its citizens' valour; the Count then limits it by setting brave, frugal armies against revenue.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n128/mode/1up"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The Prince's maxim that riches are a large part of a state's strength is offered as one 'no one doubts', a commonplace not tied to Pufendorf's sentence.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2111,
+   "unit": "Dial.35",
+   "at": [
+    [
+     "t",
+     202,
+     505
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Liv. II ch. XI § 13",
+   "page": "DEV56T2.p131",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Comment, avec de pareilles dispositions, soutiendront - elles la Gloire de nos Péres, endurcis aux travaux, infatigables dans le champ d'honneur ; & lorsque la paix les obligeoit à poser les armes, ne cherchant leurs amusemens que dans des jeux & des éxercices, où ils retrouvoient l'image des Combats ?",
+   "source": "le Souverain doit prendre garde que le courage de ses Sujets ne s'amollisse , & pour cet effet les former & les exercer aux travaux & aux fonctions militaires",
+   "reason": "Same point in Devoirs II.xi.13: the sovereign must keep courage from softening by training subjects to labours and military exercises, which Vattel's forefathers 'endurcis aux travaux' and practising 'jeux & éxercices' embody.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n130/mode/1up"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Luxury softening courage and the value of military exercises are commonplaces; Vattel's nostalgic picture of the forefathers shares no specific with Devoirs II.11.13.",
+    "date": "2026-12-02"
+   }
+  },
+  {
+   "id": 2112,
+   "unit": "Dial.39",
+   "at": [
+    [
+     "t",
+     640,
+     886
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Liv. II ch. XI § 11",
+   "page": "DEV56T2.p130",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Tout ce que le Luxe tire du déhors , rien n'empêche que je n'en interdise l'usage. LE COMTE. Je ne vois point d'objection contre un règlement si sage. Par-là vous épargnerez au Royaume tout l'argent que ces marchandises étrangéres en font sortir.",
+   "source": "il faut encore rendre les Citoyens ménagers , en reprimant , par de bonnes Loix Somptuaires , les dépenses superfluës , & principalement celles qui font passer aux Etrangers les richesses des Sujets de l'Etat.",
+   "reason": "Pufendorf's sumptuary laws (Devoirs II.xi.11) aim chiefly at expenses that send the subjects' wealth abroad; the Prince's first remedy bans foreign luxury goods to keep that money in the realm.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n129/mode/1up"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Checking luxury expenses that send money abroad is a mercantilist commonplace; nothing ties the Prince's ban on foreign luxury goods to Devoirs II.11.11 in particular.",
+    "date": "2026-12-02",
+    "statusWas": "match"
+   }
+  },
+  {
+   "id": 2113,
+   "unit": "Dial.41",
+   "at": [
+    [
+     "t",
+     274,
+     437
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Devoirs de l'homme et du citoyen (Barbeyrac 1756)",
+   "locus": "Liv. II ch. XI § 11",
+   "page": "DEV56T2.p130",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Il est des moyens indirects , plus doux , plus convenables aux circonstances , & que je croirois aussi surs dans leur effet. Je mets au prémier rang vôtre éxemple.",
+   "source": "Le Prince lui-même doit en montrer l'exemple , qui est d'une plus grande efficace que toutes les Loix du Monde.",
+   "reason": "The same maxim in the Devoirs (II.xi.11): the prince's own example works better against luxury than any law, which is Vattel's preferred indirect means.",
+   "links": [
+    [
+     "archive.org",
+     "https://archive.org/details/bub_gb_unXpgRJJud0C/page/n129/mode/1up"
+    ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That the prince's example works better against luxury than laws is a commonplace (Tacitus, Montaigne, Fénelon), and Vattel backs it with Montaigne, not the Devoirs.",
+    "date": "2026-12-02"
    }
   }
  ]

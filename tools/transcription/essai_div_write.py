@@ -11,6 +11,8 @@ from paths import ROOT, WORK
 from merge_find import find
 from corpus import unroman
 sd, vd, date = sys.argv[1:4]; WRITE = '--write' in sys.argv
+# --add: the new items join those already in each divergences pass file (the Dissertation and the Dialogue, 2026-12-02)
+ADD = '--add' in sys.argv
 arg = lambda k: sys.argv[sys.argv.index(k) + 1] if k in sys.argv else None
 DROP = {d['key']: d for d in json.load(open(arg('--drop')))['drop']} if arg('--drop') else {}
 ED = 'vattel-essai-1747'
@@ -121,5 +123,9 @@ for c, its in items.items():
     P = {'format': 'nle-pass/1', 'edition': ED, 'text': TID[c], 'date': date,
          'source': SOURCE[c] + ', from the transcription: pairs screened by one model, kept or rejected by a second', 'items': its}
     print(c, len(its), dict(collections.Counter(d['relation'] for d in its)), 'families', dict(collections.Counter(d['family'] for d in its)))
-    if WRITE: json.dump(P, open('%s/editions/%s/passes/divergences-%s.json' % (ROOT, ED, TID[c]), 'w'), ensure_ascii=False, indent=1)
+    fn = '%s/editions/%s/passes/divergences-%s.json' % (ROOT, ED, TID[c])
+    if ADD and os.path.exists(fn):
+        P = json.load(open(fn)); P['items'] = P['items'] + its
+        P['source'] += '; the Dissertation and the Dialogue added %s' % date
+    if WRITE: json.dump(P, open(fn, 'w'), ensure_ascii=False, indent=1)
 print(tot, 'items; dropped', dict(fails))
