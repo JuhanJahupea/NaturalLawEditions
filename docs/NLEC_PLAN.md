@@ -63,7 +63,7 @@ No. is the number in `docs/nlec-titles.json`.
 |---|---|---|---|---|
 | 1 | 39 | Wolff, *Jus gentium* (1749) | Halle 1749 | Transcribed (849 pages), working French, skeleton maps; 3,153 Vattel rows point to it. Liberty Fund translates the 1764 edition. |
 | 2 | 20 | Burlamaqui, *Principes du droit politique* (1751) | Geneva 1751 | MDZ OCR; 382 Vattel rows and 84 Burlamaqui 1747 rows point to it. Completes Liberty Fund's volume, whose other half is Burlamaqui 1747. |
-| 3 | 28 | Vattel, the early pieces Liberty Fund prints with *The Law of Nations* | the first prints | The *Essai* is an edition. |
+| 3 | 28 | Vattel, the early pieces Liberty Fund prints with *The Law of Nations* | 1747; 1765 (= 1760) | Done 2026-12-02: the *Dissertation* and the *Dialogue* joined the *Essai* edition (version 1.3). |
 | 4 | 8 | Pufendorf, *De officio hominis et civis* (1673) | Lund 1673 | Barbeyrac's French transcribed (958 scans). |
 | 5 | 14 | Grotius, *De jure belli ac pacis* (1625) | 1625 or 1646 | Barbeyrac's French transcribed (1,099 scans). |
 | 6 | 29 | Heineccius, *Elementa juris naturae et gentium* (1738) | Halle 1738 | Nothing. |
@@ -126,12 +126,14 @@ The main loop (the session that runs the agents, writes the scripts and builds) 
 
 Page and § counts of books 2–15 are estimates, to be measured at step 0.
 
+Measured on rank 3 (the Dissertation and the Dialogue, 53 pages, 49 units, 2026-12-02): 4.9M agent tokens in 21 agents, against an estimate of 2M. Transcription and second reading 0.9M; English flags 0.3M; glosses 0.1M; reuse reading by Claude Opus 1.5M; second reading of every new row 0.9M; divergence screen and verification 1.2M. The main loop: 0.8M written to the cache, 0.2M output, 110M read from the cache. The Essai's pipeline (Opus readers, a second reader for every row, a divergence screen) costs about 2.5 times the rates above per unit: estimates for books that use it should be raised by that much.
+
 | Rank | Book | Size (est.) | Agent tokens (est.) |
 |---|---|---|---|
 | — | Before the first book: builder, OLL tool, language pairs | — | main loop only |
 | 1 | Wolff, *Jus gentium* | 849 pages, 1,068 §§ (measured) | 10–13M |
 | 2 | Burlamaqui, *Droit politique* | ~500 pages, ~600 §§ | ~13M |
-| 3 | Vattel, early pieces | ~100 pages | ~2M |
+| 3 | Vattel, early pieces | 53 pages, 49 units (measured) | done 2026-12-02: 4.9M |
 | 4 | Pufendorf, *De officio* | ~340 pages, ~560 §§ | ~10M |
 | 5 | Grotius, *De jure belli ac pacis* | ~900 pages, ~1,800 units | ~20M |
 | 6 | Heineccius, *Elementa* | ~450 pages, ~700 §§ | ~13M |

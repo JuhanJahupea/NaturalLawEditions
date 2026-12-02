@@ -2,6 +2,20 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.3 (2026-12-02)
+
+The edition holds the three early essays Liberty Fund prints with *The Law of Nations* (2008). The id `vattel-essai-1747` stays; the title widens. No unit id changes.
+
+- New division `Diss`: the *Dissertation sur cette question: Si la loi naturelle peut porter la société à sa perfection, sans le secours des loix politiques* (*Le loisir philosophique*, 1747, pp. 71–94): title (Diss.0) and §§ 1–20. Transcribed from the same copy as the Essai (`texts/vattel-loisir-1747/LOI47.json`, scans 87–110), read again by a second reader against the images: 23 changes in 3,308 words, no word misread.
+- New division `Dial`: the *Dialogue entre le Prince de ******* & son Confident, sur quelques parties essentielles de l'Administration publique* (*Amusemens de littérature, de morale et de politique*, La Haye 1765, pp. 20–48; the sheets of the *Mélanges*, Neuchâtel 1760): title (Dial.0) and one unit per printed page (Dial.20–48); each of the 64 speeches opens a paragraph. `texts/vattel-amusemens-1765/AMU65.json`; second reading: 18 changes in 5,162 words, one word misread.
+- The Amusemens title page; each title page has a label. The Loisir title page now shows (it stood before E.0, a heading).
+- English: Hochstrasser's Dissertation and Goodwin's Dialogue (Liberty Fund, pp. 773–796), aligned by sentence (the Dialogue by its speeches); 168 translation flags (Dissertation 52, Dialogue 116; severity 3: 6).
+- Reuse: 172 rows written by Claude Opus readers, then read by a second reader: Dissertation 54 match, 49 possible; Dialogue 21 match, 57 possible; 3 rejected. Barbeyrac's Pufendorf 73, Wolff, *Philosophia practica universalis* 39, Barbeyrac's *Devoirs* 30, Burlamaqui 1747 18, Barbeyrac's Grotius 9.
+- New table to Vattel's *Droit des gens* (`vattel-1773`, family V): 12 rows of the Vattel 1773 table that fall on the Dialogue's pages, turned round (*Le droit des gens*, end of 1757, precedes the Dialogue); 9 match after the second reading. Vattel 1773's sections now list the Dialogue under "reused in".
+- Divergences: 17 more (Dissertation 8, Dialogue 9; severity 3: 3), screened on the source sections the reuse rows point to and kept by a second reader.
+- Translations of 14 Latin passages (g6–g19): Cicero, Justinian, the Digest, Pliny, the Horace verses Wolff quotes, Montaigne's Latin.
+- Unit labels name the piece: Essai § 13, Diss. § 5, Dial. p. 27. Go-to box: "13", "Diss. 5", "Dial. 27".
+
 ## 1.2 (2026-11-22)
 
 - New layer `divergences`: 43 places where a source answers the question of a section and Vattel answers it differently (36 diverges, 7 partly; severity 3: 17, 2: 23, 1: 3), in 24 sections. By author: Barbeyrac 18 (his *Réflexions*, his notes to Pufendorf and Grotius, his preface to Pufendorf), Burlamaqui 8, Pufendorf 8, Wolff 5, Grotius 4. Claude Opus screened 614 pairs of an Essai section and a source section; a second reader kept 60 of the 67 flagged pairs; a third merged 17 notes that repeated another. Machine judgements, not checked by hand (`audit/README.md`).
