@@ -35,7 +35,12 @@
    "passage": "Il anime l'Industrie, il excite le Génie & les Talens",
    "source": "animer l'industrie , exciter les talens",
    "reason": "Same formulation of the state animating industry and exciting talents. (From the Vattel 1773 table, turned round: Le droit des gens appeared at the end of 1757, before the Dialogue.)",
-   "links": []
+   "links": [],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel reuses his own Droit des gens I § 76 formula 'animer l'industrie, exciter les talens'.",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": 9001,
@@ -83,7 +88,12 @@
    "passage": "c'est la grande fin de tout juste Gouvernement",
    "source": "c'est la grande fin de la loi naturelle",
    "reason": "Both present the happiness (of the people) as the great end of government and natural law, with the same 'grande fin' formulation. (From the Vattel 1773 table, turned round: Le droit des gens appeared at the end of 1757, before the Dialogue.)",
-   "links": []
+   "links": [],
+   "audit": {
+    "verdict": "weak",
+    "reason": "'Grande fin' is Vattel's habitual phrase, and Droit des gens I § 110 makes happiness the end of natural law, not the double end of government; I § 116 is closer.",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": 9003,
@@ -107,7 +117,12 @@
    "passage": "les voies de la saine Religion & celles du vrai bonheur sont une seule & même chose ; la pratique de la Vertu est l'art de se rendre heureux",
    "source": "la vertu est le véritable et le seul chemin qui conduit au bonheur ; en sorte que ses maximes ne sont autre chose que l'art de vivre heureux",
    "reason": "Both state that practising virtue is the art of being happy, and then pass from individuals to the nation/state. (From the Vattel 1773 table, turned round: Le droit des gens appeared at the end of 1757, before the Dialogue.)",
-   "links": []
+   "links": [],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's own Droit des gens I § 115 makes virtue 'l'art de vivre heureux' and then turns to the nation, as the Dialogue does with 'l'art de se rendre heureux'.",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": 9004,
@@ -131,7 +146,12 @@
    "passage": "Le desir de plaire à Dieu doit être, sans-doute, le grand motif qui anime tout Etre intelligent, & nous devons tous manifester ce motif dans nos actions",
    "source": "une disposition de l'ame, en vertu de laquelle on rapporte à Dieu toutes ses actions, et on se propose , dans tout ce qu'on fait, de plaire à l'Etre suprême",
    "reason": "Both define piety as referring all one's actions to the desire of pleasing God/the Supreme Being. (From the Vattel 1773 table, turned round: Le droit des gens appeared at the end of 1757, before the Dialogue.)",
-   "links": []
+   "links": [],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's own definition of piety in Droit des gens I § 125 (referring all actions to pleasing the Supreme Being) recurs as the Count's account of glorifying God.",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": 9005,
@@ -174,12 +194,18 @@
    "inNote": false,
    "label": "shared argument",
    "confidence": 0.35,
-   "status": "possible",
+   "status": "match",
    "step": "X",
    "passage": "Il n'appartient qu'à l'erreur, à la mauvaise foi, de s'appuyer sur la violence & la contraînte.",
    "source": "C'est un principe fanatique, une source de maux et d'injustices criantes , de s'imaginer que de foibles mortels doivent se charger de la cause de Dieu , soutenir sa gloire par la force",
    "reason": "Both hold that the prince protects religion but must not defend it by violence and coercion; zeal of this kind is fanatical. (From the Vattel 1773 table, turned round: Le droit des gens appeared at the end of 1757, before the Dialogue.)",
-   "links": []
+   "links": [],
+   "audit": {
+    "verdict": "right",
+    "reason": "Same sequence in Vattel's own Droit des gens I.133: the prince must protect religion and repress its enemies, but must not defend it by force, which is fanaticism.",
+    "date": "2026-12-02",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9007,
@@ -198,12 +224,18 @@
    "inNote": false,
    "label": "shared argument",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "match",
    "step": "X",
    "passage": "Il n'appartient qu'à l'erreur, à la mauvaise foi, de s'appuyer sur la violence & la contraînte.",
    "source": "le souverain ne peut faire violence à son peuple, ni le contraindre en pareille matiere",
    "reason": "Both deny that the prince may use violence/compulsion in religion, since religion has no efficacy unless it reigns in hearts. (From the Vattel 1773 table, turned round: Le droit des gens appeared at the end of 1757, before the Dialogue.)",
-   "links": []
+   "links": [],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel himself, in Droit des gens I § 136, denies the sovereign any use of violence or constraint in religion, since religion has no effect unless it reigns in hearts, the same argument and image as the Dialogue.",
+    "date": "2026-12-02",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9008,
@@ -227,7 +259,12 @@
    "passage": "On ne connoissoit point la distinction d'Ecclésiastiques & de Laïques. Les Sénateurs étoient Pontifes",
    "source": "Les Romains ( nous les citerons souvent ) les sages Romains prenoient dans le sénat le grand-pontife et les principaux ministres des autels : Ils ignorérent la distinction d'ecclésiastiques et de laiques",
    "reason": "Same point that the sages Romains made senators pontiffs and knew no distinction between ecclesiastics and laymen. (From the Vattel 1773 table, turned round: Le droit des gens appeared at the end of 1757, before the Dialogue.)",
-   "links": []
+   "links": [],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel repeats his own point from Droit des gens I § 143 that the Romans took pontiffs from the Senate and knew no distinction between clergy and laity, in nearly the same words.",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": 9009,
@@ -246,12 +283,18 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "match",
    "step": "X",
    "passage": "Pére commun des hommes, que de procurer le bonheur d'un nombre infini de ses Créatures",
    "source": "il n'y a rien de plus agréable au pere commun des hommes , que de garantir une nation de sa ruine",
    "reason": "Same formula that nothing is more agreeable to the common Father of men than preserving/benefiting civil society, though applied to different issues. (From the Vattel 1773 table, turned round: Le droit des gens appeared at the end of 1757, before the Dialogue.)",
-   "links": []
+   "links": [],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's own formula 'rien de plus agreable au pere commun des hommes, que de...' recurs in Droit des gens I.152, in both places making the welfare of the state the thing God most approves.",
+    "date": "2026-12-02",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9010,
@@ -275,7 +318,12 @@
    "passage": "Elle vole de la toilette au champ de bataille",
    "source": "elle vole aux combats",
    "reason": "Both praise the French nobility's martial honour as a 'beau feu' that flies to battle in the champ d'honneur. (From the Vattel 1773 table, turned round: Le droit des gens appeared at the end of 1757, before the Dialogue.)",
-   "links": []
+   "links": [],
+   "audit": {
+    "verdict": "right",
+    "reason": "Droit des gens I § 180 says of the French nobility that 'ce beau feu' makes it 'vole aux combats' in the 'champ d'honneur', the same image and words the Dialogue uses.",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": 9011,
@@ -299,7 +347,12 @@
    "passage": "la pratique de la Vertu est l'art de se rendre heureux",
    "source": "la morale n'est autre chose que l'art de se rendre heureux",
    "reason": "Same formula: morality/virtue is the art of making oneself happy, tied to the claim that individual and national happiness coincide with duty. (From the Vattel 1773 table, turned round: Le droit des gens appeared at the end of 1757, before the Dialogue.)",
-   "links": []
+   "links": [],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's own formula recurs: morality / the practice of virtue is 'l'art de se rendre heureux', in both cases tied to happiness coinciding with duty.",
+    "date": "2026-12-02"
+   }
   }
  ]
 }

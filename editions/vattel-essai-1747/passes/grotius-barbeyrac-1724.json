@@ -1565,7 +1565,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.5,
-   "status": "match",
+   "status": "possible",
    "step": "R2",
    "passage": "Cette faculté de l'ame nous découvre la convenance, ou la disconvenance, qui se trouve entre les actions libres, & la nature des choses & de l'homme en particulier",
    "source": "il consiste dans certains principes de (1) la Droite Raison, qui nous sont connoître qu'une Action est moralement honnête (2) ou deshonnête, selon la convenance ou la disconvenance nécessaire qu'elle a",
@@ -1579,7 +1579,13 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n101/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "'Convenance ou disconvenance' of actions with nature is the stock Grotian definition used throughout French natural-law writing (and by Vattel in Wolffian form), so nothing ties this passage to Grotius I.1.10 itself.",
+    "date": "2026-12-02",
+    "statusWas": "match"
+   }
   },
   {
    "id": 4041,
@@ -1612,7 +1618,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n104/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Grounding good and evil in the convenance or disconvenance of actions with the nature of things is the stock rationalist definition, not specific to Barbeyrac's note.",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": 4042,
@@ -1645,7 +1656,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n457/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The minority example (no natural fixed age, civil law fixes one) is shared stock, given more closely by Pufendorf III.6.4, so nothing ties Vattel to Grotius II.11.5.",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": 4043,
@@ -1664,7 +1680,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "R2",
    "passage": "Cependant cette même partie de la Philosophie, est aujourd'hui la plus négligée.",
    "source": "le premier qui aît été fait pour réduire en Systême la plus belle & la plus utile des Sciences Humaines, mais malheureusement la plus négligée.",
@@ -1678,7 +1694,13 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n9/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's paragraph has Barbeyrac's three superlatives for the science of natural law ('la plus belle & la plus utile... mais malheureusement la plus négligée'): most useful, 'pulcherrima pars', most neglected.",
+    "date": "2026-12-02",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 4044,
@@ -1711,7 +1733,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n322/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That sovereignty, though prized, is a heavy charge is a commonplace; Grotius uses it in an argument about presumed abandonment that Vattel does not share.",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": 4045,
@@ -1744,7 +1771,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n115/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Imploring the secular arm against religious adversaries is a stock phrase and charge; Barbeyrac's historical note on the Arians has no specific link to Vattel's advice.",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": 4046,
@@ -1777,7 +1809,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n116/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That error relies on violence while truth persuades is a patristic and tolerationist commonplace; nothing ties Vattel to Grotius's report of Athanasius.",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": 4047,
@@ -1810,7 +1847,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n116/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That truth and piety use persuasion, not constraint, is a toleration commonplace (here Athanasius's maxim).",
+    "date": "2026-12-02"
+   }
   },
   {
    "id": 4048,
@@ -1843,7 +1885,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n112/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That true religion contains nothing harmful to society is an apologetic commonplace; Grotius uses it against persecuting Christians, not as the Prince's maxim on the public good.",
+    "date": "2026-12-02"
+   }
   }
  ]
 }
