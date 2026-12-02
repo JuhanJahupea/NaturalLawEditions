@@ -128,10 +128,12 @@ Page and § counts of books 2–15 are estimates, to be measured at step 0.
 
 Measured on rank 3 (the Dissertation and the Dialogue, 53 pages, 49 units, 2026-12-02): 4.9M agent tokens in 21 agents, against an estimate of 2M. Transcription and second reading 0.9M; English flags 0.3M; glosses 0.1M; reuse reading by Claude Opus 1.5M; second reading of every new row 0.9M; divergence screen and verification 1.2M. The main loop: 0.8M written to the cache, 0.2M output, 110M read from the cache. The Essai's pipeline (Opus readers, a second reader for every row, a divergence screen) costs about 2.5 times the rates above per unit: estimates for books that use it should be raised by that much.
 
+Measured on rank 1, phases 1–2 (Wolff, *Jus gentium*, 2026-12-02): the edition, its links and the English layer took no agents. The reuse pass took 5.7M agent tokens in 42 agents: a pilot of 48 §§ against Grotius and Pufendorf 0.5M; Claude Sonnet judges on 626 §§ against Grotius 3.5M (about 5,600 a §); Claude Opus second reading of 516 rows 1.5M (about 2,800 a row); the *Institutiones* reader and the re-placing of 6 rows 0.2M. The pilot showed Pufendorf rows weak, and the Pufendorf pass was not run.
+
 | Rank | Book | Size (est.) | Agent tokens (est.) |
 |---|---|---|---|
 | — | Before the first book: builder, OLL tool, language pairs | — | main loop only |
-| 1 | Wolff, *Jus gentium* | 849 pages, 1,068 §§ (measured) | 10–13M |
+| 1 | Wolff, *Jus gentium* | 849 pages, 1,068 §§ (measured) | 10–13M; phases 1–2 done 2026-12-02: 5.7M |
 | 2 | Burlamaqui, *Droit politique* | ~500 pages, ~600 §§ | ~13M |
 | 3 | Vattel, early pieces | 53 pages, 49 units (measured) | done 2026-12-02: 4.9M |
 | 4 | Pufendorf, *De officio* | ~340 pages, ~560 §§ | ~10M |

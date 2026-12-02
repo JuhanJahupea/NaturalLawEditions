@@ -17,12 +17,15 @@ for bl in M['blocks']:
         for a in range(a0, (a1 if a1 > a0 else a0) + 1):
             aligned.setdefault(a, round(b0 + (b1 - b0) * (a - a0) / (a1 - a0)) if a1 > a0 else b0)
 rows = collections.defaultdict(list)
+# a unit id of the later text's edition as its skeleton id, where they differ (Wolff: JG.777 and Prol.5 are § 777 and § 5)
+SKID = {'wolff-jus-gentium-1749': lambda x: re.sub(r'^(?:JG|Prol)\.(\d+)$', r'§ \1', x)}
 RT = os.path.join(ROOT, 'reuse', '%s__%s.json' % (A_ID, B_ID))
 if os.path.exists(RT):
     for r in json.load(open(RT))['rows']:
         loc = re.sub(r',\s*n\..*$', '', (r.get('locus') or '').strip())       # a note's locus counts for its §
-        if r.get('status') == 'match' and r['unit'] in ia and loc in ib:
-            rows[ia[r['unit']]].append(ib[loc])
+        u = SKID.get(A_ID, lambda x: x)(r['unit'])
+        if r.get('status') == 'match' and u in ia and loc in ib:
+            rows[ia[u]].append(ib[loc])
 TOL = 3
 cls = collections.Counter(); per = {}
 for i in range(len(SA)):

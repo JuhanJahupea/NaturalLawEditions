@@ -8,6 +8,18 @@ The map compares printed labels and first sentences only; it does not read the r
 
 62 of 1067 sections of wolff-jus-gentium-1749 lie in a block; 26 of 1000 sections of grotius-barbeyrac-1724 lie in a block's span.
 
+| | Row to the aligned place (±3) | Row elsewhere | No row |
+|---|---|---|---|
+| In a block | 21 | 18 | 23 |
+| Not in a block | – | 228 | 777 |
+
+Rows: the match rows of `reuse/wolff-jus-gentium-1749__grotius-barbeyrac-1724.json` that name a section of grotius-barbeyrac-1724 (a note counts for its section).
+
+## Against the reuse rows
+
+- Chapters: in 1 of 1 chapters of wolff-jus-gentium-1749 with both a match row and an aligned section, the main chapter of grotius-barbeyrac-1724 by the map is the main chapter by the rows (100%).
+- Sections: 267 sections have a match row. 39 of them lie in a block. For 28 (10% of the 267) the aligned § is within 10 §§ of a row's §.
+
 ## Limits
 
 - The labels are the printed summaries; where a section has none, its first sentence. For a Latin text the labels and first sentences were put into French by a model reader (`tools/skeleton/SKELETON_FR_PROMPT.md`); matching rests on that rendering.
