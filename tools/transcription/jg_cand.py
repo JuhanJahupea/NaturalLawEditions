@@ -5,7 +5,7 @@
 #   GRO24:<locus>, e.g. "GRO24:Liv. II ch. IV § 15", "GRO24:Discours préliminaire § 17"; PUF34:<locus>.
 # Candidates per Jus gentium unit and source:
 #   (1) cited: the loci of Grotius Wolff cites ("lib. 2. c. 4. §. 15.", "l. c. §. 22.", "§. 17. 23. Proleg."), resolved
-#       against the last full reference before them;
+#       against the last full reference before them; his Prolegomena §§ are Barbeyrac's § + 1;
 #   (2) bridge: loci of the source that Vattel 1773 reuses in a section where he also reuses this § of Wolff (the rows of
 #       reuse/vattel-1773__*.json, not rejected), the three most frequent;
 #   (3) skeleton: the two nearest sections by the skeleton map's anchors (French labels and first sentences), cosine 0.10 or more.
@@ -82,7 +82,9 @@ for u in U:
         elif kind == 'lcc' and last: last = (last[0], int(m.group(1))); CITED[u['id']].append(loc(last[0], last[1], int(m.group(2))))
         elif kind in ('lcs', 'bare') and last: CITED[u['id']].append(loc(last[0], last[1], int(m.group(1))))
         elif kind == 'pro':
-            for n in re.findall(r'\d+', m.group(1)): CITED[u['id']].append('GRO24:Discours préliminaire § %s' % n)
+            # Wolff numbers the Prolegomena as the Latin editions do, one below Barbeyrac's Discours préliminaire
+            # (his "Proleg. §. 46." is Barbeyrac's § 47)
+            for n in re.findall(r'\d+', m.group(1)): CITED[u['id']].append('GRO24:Discours préliminaire § %d' % (int(n) + 1))
 # (2) the Vattel bridge
 V2J = collections.defaultdict(set)
 for r in json.load(open(os.path.join(ROOT, 'reuse', 'vattel-1773__wolff-jus-gentium-1749.json')))['rows']:
