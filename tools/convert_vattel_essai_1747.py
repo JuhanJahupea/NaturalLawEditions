@@ -1,6 +1,8 @@
-# Convert Vattel's Essai sur le fondement du droit naturel (Le loisir philosophique, Genève 1747) into the collection format
-# (docs/FORMAT.md). Usage: python tools/convert_vattel_essai_1747.py <data.json>
-# data.json is built from the page transcription by tools/transcription/essai_data.py (texts/vattel-loisir-1747/LOI47.json).
+# Convert Vattel's early essays into the collection format (docs/FORMAT.md): the Essai sur le fondement du droit naturel and
+# the Dissertation (Le loisir philosophique, 1747), and the Dialogue entre le Prince de ******* & son Confident (Amusemens,
+# 1765). Usage: python tools/convert_vattel_essai_1747.py <data.json>
+# data.json is built from the page transcriptions by tools/transcription/essai_data.py (texts/vattel-loisir-1747/LOI47.json,
+# texts/vattel-amusemens-1765/AMU65.json).
 # The edition has no working-edition reuse rows: every table comes from a pass (editions/vattel-essai-1747/passes/).
 import collections, os, sys
 from nle import ROOT, Split, apply_row_edits, dump, load, load_pass, provenance, update_catalogue, write_tables, write_text
@@ -28,9 +30,9 @@ TEXTS = [
 EXTRA = {'burlamaqui-1747': {'toLayer': "The burlamaqui-1747 edition's transcription (editions/burlamaqui-1747/text.json)."}}
 
 def unit_head(s):
-    rec = {'id': s['id'], 'div': 'E', 'chap': 0, 'n': s['para'], 'kind': 'heading' if s['para'] == 0 else 'section'}
+    rec = {'id': s['id'], 'div': s['id'].split('.')[0], 'chap': 0, 'n': s['para'], 'kind': 'heading' if s['para'] == 0 else s.get('kind', 'section')}
     if s['margin']: rec['margin'] = s['margin']
-    rec['pages'] = [{'scan': p['scan'], 'printed': p['printed']} for p in s['pages']]
+    rec['pages'] = [dict({'scan': p['scan'], 'printed': p['printed']}, **({'vol': p['vol']} if p.get('vol') else {})) for p in s['pages']]
     return rec
 
 SECS = D['sections']; ROWS = D['rows']; assert not ROWS
@@ -55,9 +57,9 @@ if div:
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
 cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
 assert replaced == 0
-provenance(ED, 'texts/vattel-loisir-1747/LOI47.json via tools/transcription/essai_data.py', [('data.json', DATA)])
+provenance(ED, 'texts/vattel-loisir-1747/LOI47.json and texts/vattel-amusemens-1765/AMU65.json via tools/transcription/essai_data.py', [('data.json', DATA)])
 entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'authorShort': 'Vattel', 'title': MAN['title'], 'short': MAN['short'],
-         'imprint': MAN['imprint'], 'date': MAN['date'], 'lang': MAN['lang'], 'status': 'working edition', 'menu': 'Vattel, Essai 1747'}
+         'imprint': MAN['imprint'], 'date': MAN['date'], 'lang': MAN['lang'], 'status': 'working edition', 'menu': 'Vattel, early essays'}
 used = {c['to'] for c in cat_reuse}
 update_catalogue(entry, [t for t in TX if t['id'] in used], cat_reuse)
 print('units', len(X.units), dict(collections.Counter(u['kind'] for u in X.units)), 'notes', sum(len(u.get('notes', [])) for u in X.units),

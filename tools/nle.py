@@ -359,7 +359,8 @@ def update_catalogue(edition, texts, reuse):
     """Add or replace the edition, the source texts it names, and its reuse tables.
     The result does not depend on the order the converters run in: tables follow the order of the editions,
     texts the order in which the tables first name them; a text named by two projects keeps both sigla.
-    Texts that no reuse table names any more are dropped."""
+    Texts that no reuse table names any more are dropped. A text already in the catalogue keeps its entry (fields added or
+    edited since, such as first and original, are not overwritten); a converter only adds its sigla."""
     cp = os.path.join(ROOT, 'catalogue.json'); cat = load(cp)
     eds = cat['editions']; i = next((k for k, e in enumerate(eds) if e['id'] == edition['id']), None)
     if i is None: eds.append(edition)
@@ -367,7 +368,10 @@ def update_catalogue(edition, texts, reuse):
     have = {t['id']: t for t in cat['texts']}
     for t in texts:
         old = have.get(t['id'], {})
-        have[t['id']] = dict(t, sigla=sorted(set(old.get('sigla', [])) | set(t['sigla'])))
+        new = dict(old) if old else dict(t)
+        for k, v in t.items(): new.setdefault(k, v)
+        new['sigla'] = sorted(set(old.get('sigla', [])) | set(t['sigla']))
+        have[t['id']] = new
     rank = {e['id']: k for k, e in enumerate(eds)}
     cat['reuse'] = sorted([c for c in cat['reuse'] if c['from'] != edition['id']] + reuse, key=lambda c: rank[c['from']])
     # a source text stays in the catalogue while a reuse table names it; an edited text is listed under editions

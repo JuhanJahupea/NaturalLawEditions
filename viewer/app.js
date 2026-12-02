@@ -45,7 +45,8 @@ async function load(){
  if(QS.get('asbuilt'))for(let i=0;i<outT.length;i++){const a=outT[i].addedSteps;if(outT[i].pass)outT[i]=await getJSON(BASE+'provenance/superseded/'+ED+'__'+outT[i].to+'.json').catch(()=>({to:outT[i].to,rows:[]}));else if(a)outT[i]=Object.assign({},outT[i],{rows:outT[i].rows.filter(r=>!a.includes(r.step))})}
  if(M.titlePage)TP=await getJSON(BASE+M.titlePage).catch(()=>null);
  build(T,data,outT,incT);return true}
-const pageLink=p=>{const vol=(V.volumes||{})[p.vol]||{};return V.pageLink?fill(V.pageLink.url,Object.assign({},vol,p)):''};
+// a page's scan link: the volume's own template (volumes.<vol>.pageLink) or the edition's
+const pageLink=p=>{const vol=(V.volumes||{})[p.vol]||{},u=vol.pageLink||(V.pageLink&&V.pageLink.url);return u?fill(u,Object.assign({},vol,p)):''};
 function famColors(fams){const L=fams.map(f=>`--f${f.key}:${f.color}`).join(';'),D=fams.map(f=>`--f${f.key}:${f.dark||f.color}`).join(';');
  const s=document.createElement('style');s.textContent=`:root{${L}}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){${D}}}:root[data-theme="dark"]{${D}}`;document.head.appendChild(s)}
 // a reuse row in the viewer's internal shape
@@ -131,7 +132,7 @@ function edMenu(){const s=$('edSel');if(!s)return;s.innerHTML=CAT.editions.map(e
 // rail
 // title pages (titlepage.json): one per volume, shown before the unit it precedes
 const tpBefore=id=>((TP&&TP.pages)||[]).find(p=>p.before===id);
-const tpLabel=p=>'Title page'+(((TP&&TP.pages)||[]).length>1?', '+((V.volumes||{})[p.vol]||{label:p.vol}).label.replace(/^/,'t. '):'');
+const tpLabel=p=>p.label||'Title page'+(((TP&&TP.pages)||[]).length>1?', '+((V.volumes||{})[p.vol]||{label:p.vol}).label.replace(/^/,'t. '):'');
 function tpHTML(p){const L=p.lines.map(([t,c])=>c==='rule'?'<hr class="tpr">':`<div class="tl ${c}">${esc(t).replace(/&lt;r&gt;(.*?)&lt;\/r&gt;/g,'<span class="rm">$1</span>')}</div>`).join('');
  return `<section class="tp" id="title-${esc(p.vol)}"><div class="chead">${esc(tpLabel(p))}</div><div class="tpg"><div class="tpt">${L}</div><figure class="tpi"><a href="${esc(p.source[1])}" title="Open the scan at the library"><img src="${esc(BASE+p.image)}" alt="${esc(tpLabel(p))}: scan" loading="lazy"></a><figcaption><a href="${esc(p.source[1])}">${esc(p.source[0])}</a></figcaption></figure></div></section>`}
 function rail(){let h='',last='';CH.forEach(c=>{const tp=tpBefore(c.secs[0].id);if(c.book!==last){if(tp)h+=`<a class="tpl" href="#title-${esc(tp.vol)}">${esc(tpLabel(tp))}</a>`;h+=`<h3>${esc(DIVS[c.book].label)}</h3>`;last=c.book}else if(tp)h+=`<a class="tpl" href="#title-${esc(tp.vol)}">${esc(tpLabel(tp))}</a>`
@@ -201,7 +202,7 @@ function skelView(){const c=CH.find(x=>x.key===LCH)||CH.find(x=>x.key===st.chap)
 function cite(s){const d=DIVS[s.book]||{},pg=s.pages[0];
  return fill(d.cite,{prefix:V.citePrefix,n:s.para,chap:s.chap,unnum:s.unnum?V.citeUnnumbered:'',page:pg?fill(V.citePage,{vol:((V.volumes||{})[pg.vol]||{}).label||pg.vol,printed:pg.printed||'?'}):''})}
 function secHTML(s){const vars=s.vars||[];const unplaced=vars.filter(v=>!v.placed);const LV=LAY.variants||{},LC=LAY.comments||{};
- const pages=s.pages.map(p=>`<a href="${p.z}" title="${esc(fill(V.pageLink&&V.pageLink.title,p))}">${p.vol?p.vol+' ':''}p. ${esc(p.printed||'s'+p.scan)}</a>`).join(' ');
+ const pages=s.pages.map(p=>`<a href="${p.z}" title="${esc(fill(V.pageLink&&V.pageLink.title,p))}">${p.vol?esc(((V.volumes||{})[p.vol]||{}).pageMark??p.vol)+' ':''}p. ${esc(p.printed||'s'+p.scan)}</a>`).join(' ');
  const cb=s.citedBy.length?`<span>cited at ${s.citedBy.map(x=>`<a href="#${x}">${lbl(x)}</a>`).join(', ')}</span>`:'';
  const vt=vars.length?`<span>${esc(LV.label)}: ${vars.length}</span>`:'';
  const inc=IN[s.id]?[...new Set(IN[s.id].filter(visIn).map(r=>r.from+'#'+r.sec))]:[];

@@ -2,11 +2,14 @@
 # Vattel's 1747 Essai, over the whole text (one chapter). Adapted from en_align.py (Burlamaqui): Gale-Church length costs; a group of French sentences stays inside one section; an English
 # section that Nugent numbers starts at the first sentence of the French section with that number (where Nugent leaves a
 # number out, the alignment finds the boundary). Writes the translation layer in the format of the Vattel edition.
+# Optional 5th argument: the divisions to align (default E). Diss: English keys Diss.n anchor at the French Diss.n. Dial (the
+# Dialogue, one French unit per printed page): English keys DialS.k are speeches; speech k starts at the k-th speech of the
+# French (the narration, DialS.0, at the start of the first page; each later speech at a paragraph mark of the unit).
 import sys, re, json, math, collections
-ef, pf, tf, out = sys.argv[1:5]
+ef, pf, tf, out = sys.argv[1:5]; DIVS = sys.argv[5].split(',') if len(sys.argv) > 5 else ['E']
 EN = json.load(open(ef))['units']; PL = json.load(open(pf)); T = json.load(open(tf))
 units = [u for u in T['units'] if u['kind'] != 'heading']
-ABBR = r'(?:§|Liv|Ch|Chap|chap|Art|art|Mr|M|Mrs|St|Dr|p|pp|v|vol|n|Voy|Sect|sect|Lib|lib|cap|Tom|tom|ib|Ib|Id|id|ver|Ps|Matth|Rom|Cor|Gen|Exod|Deut|Prov|Eccl|Heb|Jac|Act|Joh|Luc|Marc|viz|i\.e|e\.g|&c|ch|liv|L|T|S)'
+ABBR = r'(?:COMTE|PRINCE|§|Liv|Ch|Chap|chap|Art|art|Mr|M|Mrs|St|Dr|p|pp|v|vol|n|Voy|Sect|sect|Lib|lib|cap|Tom|tom|ib|Ib|Id|id|ver|Ps|Matth|Rom|Cor|Gen|Exod|Deut|Prov|Eccl|Heb|Jac|Act|Joh|Luc|Marc|viz|i\.e|e\.g|&c|ch|liv|L|T|S)'
 def sentences(t):
     out = []; start = 0
     for m in re.finditer(r'[.!?]["»”’)]*\s+(?=[«"“A-ZÀ-ÝŒÆ(§])', t):
@@ -26,24 +29,39 @@ def cost(lf, le, c, s2=6.8):
     d = (le - lf * c) / math.sqrt(m * s2)
     p = max(1e-12, 2 * (1 - phi(abs(d))))
     return -math.log(p)
-def chapter_of(uid): return 'E'
+def chapter_of(uid): return uid.split('.')[0]
 chapters = collections.OrderedDict()
-for u in units: chapters.setdefault(chapter_of(u['id']), []).append(u['id'])
+for u in units:
+    if chapter_of(u['id']) in DIVS: chapters.setdefault(chapter_of(u['id']), []).append(u['id'])
+UP = {u['id']: u for u in units}
 layer = {}; stats = collections.Counter()
 for ch, uids in chapters.items():
-    ekeys = sorted(EN, key=lambda k: int(k.split('.')[-1]))
+    ekeys = sorted([k for k in EN if k.split('.')[0] in (ch, ch + 'S')], key=lambda k: int(k.split('.')[-1]))
     if not ekeys: stats['chapters without English'] += 1; continue
     F = []  # (unit, start, end, length)
     for uid in uids:
-        for a, b in sentences(PL[uid]): F.append((uid, a, b, b - a))
+        cuts = [k for k in UP[uid].get('para', []) if k > 0] if ch + 'S' in {k.split('.')[0] for k in EN} else []
+        for a, b in sentences(PL[uid]):
+            # a speech starts a sentence (the Dialogue: "… ainsi : LE COMTE. Voici …")
+            for k in [k for k in cuts if a < k < b]:
+                if PL[uid][a:k].strip(): F.append((uid, a, k - 1 if PL[uid][k - 1] == ' ' else k, (k - 1 if PL[uid][k - 1] == ' ' else k) - a))
+                a = k
+            F.append((uid, a, b, b - a))
     E = []; anchor = {}
-    for k in ekeys:
-        ss = sentences(EN[k]['text'])
-        if k in uids or k == 'AV': anchor[len(E)] = k
-        for a, b in ss: E.append((k, EN[k]['text'][a:b].strip()))
     first = {}
     for i, f in enumerate(F): first.setdefault(f[0], i)
-    afirst = {v: k for k, v in anchor.items()}  # unit -> English anchor index
+    # French speech starts (the Dialogue): the narration at the start of the first page, then each paragraph mark
+    spk = [(uids[0], 0)] + [(u, k) for u in uids for k in UP[u].get('para', [])] if ch + 'S' in {k.split('.')[0] for k in ekeys} else []
+    for k in ekeys:
+        ss = sentences(EN[k]['text'])
+        if k.startswith(ch + 'S.'):
+            n = int(k.split('.')[1])
+            if n < len(spk):
+                u, off = spk[n]; cand = [x for x in range(len(F)) if F[x][0] == u and F[x][1] >= off]
+                if cand: anchor[len(E)] = cand[0]
+        elif (k in uids or k == 'AV') and k in first: anchor[len(E)] = first[k]
+        for a, b in ss: E.append((k, EN[k]['text'][a:b].strip()))
+    afirst = {v: k for k, v in anchor.items()}  # French anchor index -> English anchor index
     c = sum(len(e[1]) for e in E) / max(1, sum(f[3] for f in F))
     n, m = len(F), len(E); INF = float('inf')
     D = [[INF] * (m + 1) for _ in range(n + 1)]; B = [[None] * (m + 1) for _ in range(n + 1)]; D[0][0] = 0
@@ -55,8 +73,9 @@ for ch, uids in chapters.items():
                 fu = {F[x][0] for x in range(i, i + a)}
                 if len(fu) > 1: continue
                 if any(x in anchor for x in range(j + 1, j + b)): continue  # an anchor must open its group
-                if j in anchor and b and anchor[j] in first and (a == 0 or i != first[anchor[j]]): continue
-                if a and i == first.get(F[i][0]) and F[i][0] in afirst and (b == 0 or j != afirst[F[i][0]]): continue
+                if any(x in afirst for x in range(i + 1, i + a)): continue
+                if j in anchor and b and (a == 0 or i != anchor[j]): continue
+                if a and i in afirst and (b == 0 or j != afirst[i]): continue
                 lf = sum(F[x][3] for x in range(i, i + a)); le = sum(len(E[y][1]) for y in range(j, j + b))
                 cc = D[i][j] - math.log(pr) + cost(lf, le, c)
                 if cc < D[i + a][j + b]: D[i + a][j + b] = cc; B[i + a][j + b] = (a, b)
@@ -79,7 +98,9 @@ for ch, uids in chapters.items():
             align.append([[x - base for x in fi], loc])
         src = [k for k in ekeys if k == uid] or [E[gs[0][1][0]][0]] if gs and gs[0][1] else ekeys[:1]
         k0 = src[0] if src else ekeys[0]
-        layer[uid] = {'page': EN.get(uid, EN[k0])['page'], 'sents': sents, 'notes': EN[uid]['notes'] if uid in EN else [],
+        ks = {E[y][0] for f, e in gs for y in e}   # English units whose sentences this unit holds: their notes come with it
+        nts = EN[uid]['notes'] if uid in EN else [n for k in ekeys if k in ks and E[[y for y in range(len(E)) if E[y][0] == k][0]][0] == k and min(y for y in range(len(E)) if E[y][0] == k) in {y for f, e in gs for y in e} for n in EN[k]['notes']]
+        layer[uid] = {'page': EN.get(uid, EN[k0])['page'], 'sents': sents, 'notes': nts,
                       'fr': [[F[x][1], F[x][2]] for x in fidx], 'align': align, 'flags': []}
         stats['units'] += 1; stats['1-1'] += sum(1 for f, e in align if len(f) == 1 and len(e) == 1); stats['groups'] += len(align)
         stats['fr only'] += sum(1 for f, e in align if not e); stats['en only'] += sum(1 for f, e in align if not f)
