@@ -56,8 +56,23 @@
   "reuse": {
     "baseTag": "Wolff",
     "sourceLabel": "source (transcription)",
-    "frenchLabel": "working French",
-    "families": []
+    "families": [
+      {
+        "key": "G",
+        "label": "Grotius",
+        "sourceLabel": "Grotius (Barbeyrac)",
+        "color": "#2f6b4f",
+        "dark": "#7cc4a0"
+      },
+      {
+        "key": "W",
+        "label": "Wolff, Institutiones (1750)",
+        "chip": "Institutiones",
+        "sourceLabel": "Institutiones (Latin)",
+        "color": "#b5462f",
+        "dark": "#f08a72"
+      }
+    ]
   },
   "viewer": {
     "brand": "Wolff, Jus gentium · 1749",

@@ -532,7 +532,8 @@
       "path": "reuse/vattel-1773__wolff-institutiones-1750.json",
       "from": "vattel-1773",
       "to": "wolff-institutiones-1750",
-      "rows": 334
+      "rows": 334,
+      "repeats": "wolff-jus-gentium-1749"
     },
     {
       "path": "reuse/vattel-1773__wolff-jus-naturae-8-1748.json",
@@ -789,6 +790,12 @@
       "to": "vattel-1773",
       "rows": 12,
       "toLayer": "The vattel-1773 edition's transcription (editions/vattel-1773/text.json)."
+    },
+    {
+      "path": "reuse/wolff-jus-gentium-1749__wolff-institutiones-1750.json",
+      "from": "wolff-jus-gentium-1749",
+      "to": "wolff-institutiones-1750",
+      "rows": 344
     }
   ],
   "skeletons": [
@@ -839,6 +846,22 @@
       "blocks": 0,
       "sectionsInBlocks": 0,
       "report": "reports/skeleton-burlamaqui-1747__wolff-jus-gentium-1749.md"
+    },
+    {
+      "path": "skeleton/wolff-jus-gentium-1749__grotius-barbeyrac-1724.json",
+      "from": "wolff-jus-gentium-1749",
+      "to": "grotius-barbeyrac-1724",
+      "blocks": 6,
+      "sectionsInBlocks": 62,
+      "report": "reports/skeleton-wolff-jus-gentium-1749__grotius-barbeyrac-1724.md"
+    },
+    {
+      "path": "skeleton/wolff-jus-gentium-1749__pufendorf-barbeyrac-1734.json",
+      "from": "wolff-jus-gentium-1749",
+      "to": "pufendorf-barbeyrac-1734",
+      "blocks": 0,
+      "sectionsInBlocks": 0,
+      "report": "reports/skeleton-wolff-jus-gentium-1749__pufendorf-barbeyrac-1734.md"
     }
   ]
 }
