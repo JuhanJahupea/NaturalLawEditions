@@ -2,6 +2,19 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-02)
+
+Reuse tables and skeleton maps. No unit id changes.
+
+- Grotius, *De jure belli ac pacis*, in Barbeyrac's French (1724): 508 rows in 349 §§ (match 396, possible 112). Wolff read the Latin; the readers judged his Latin against the French by sense. Barbeyrac's notes were left out.
+  - Candidates per §: the loci Wolff cites (44 references in 37 §§; his Prolegomena numbers run one below Barbeyrac's), Grotius's sections that Vattel reuses where he also reuses the § of Wolff, and the nearest sections by the skeleton map. 395 §§ had no candidate and were not read.
+  - Claude Sonnet judged 674 §§; Claude Opus read every row again: 392 kept, 111 weak (now possible), 13 dropped; 5 of the dropped rows pointed to the wrong section and were written anew against the right one.
+  - Match rows by chapter: Praefatio 4, Prolegomena 10, I 21, II 9, III 26, IV 73, V 13, VI 62, VII 130, VIII 40, IX 8. Wolff follows Grotius most closely on treaties (II.xv–xvi), reprisals (III.ii), postliminium (III.ix), truces, safe-conducts and ransom (III.xxi) and the breach of peace (III.xx).
+  - Open disagreement 47, citation 29, quotation 9. In 88 rows Wolff names Grotius for the passage (the "Attributed" option hides them).
+- Pufendorf, *De jure naturae et gentium* (Barbeyrac 1734): a pilot of 48 §§ found 14 rows, all weak and mostly rules Pufendorf takes from Grotius. Wolff never names Pufendorf. No table.
+- Wolff's *Institutiones juris naturae et gentium* (1750), Pars IV (§§ 1088–1246), the later textbook that condenses the *Jus gentium*: 344 rows (table `direction: derivative`). 274 found by shared wording (verbatim 173), 70 by a Claude Sonnet reader for the 30 §§ with no long shared wording; every § of Pars IV has a row. 121 of Vattel 1773's rows to the *Institutiones* now reach a § of the *Jus gentium* through this table.
+- Skeleton maps against Grotius (6 blocks, 62 §§: Wolff's chapter VII against Grotius III.ix–xxi) and Pufendorf (none).
+
 ## 1.0 (2026-12-02)
 
 First version. The transcription of the 1749 print (`texts/wolff-jus-gentium-1749/`) becomes an edition. Built by `tools/transcription/jg_data.py` and `tools/convert_wolff_jus_gentium_1749.py`.

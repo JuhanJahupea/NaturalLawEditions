@@ -36,11 +36,14 @@ The parameters were set on Vattel × *Jus gentium*. Four settings were tried, ea
 | Burlamaqui 1747 × Pufendorf, *Devoirs* | 2 | 66 of 304 | 24 of 99 (24%) |
 | Burlamaqui 1747 × Pufendorf, *DNG* (Barbeyrac) | 2 | 26 of 304 | 23 of 157 (15%) |
 | Burlamaqui 1747 × Wolff, *Jus gentium* (null pair) | 0 | 0 of 304 | none |
+| Wolff, *Jus gentium* × Grotius, *DGP* (Barbeyrac) | 6 | 62 of 1,067 | 28 of 267 (10%) |
+| Wolff, *Jus gentium* × Pufendorf, *DNG* (Barbeyrac) | 0 | 0 of 1,067 | no table |
 
 - Vattel follows the *Jus gentium* chapter by chapter. In 47 of 48 of his chapters, the main Wolff chapter by the map is the main chapter by the reuse rows.
 - Against the *Institutiones*, all the blocks fall in Pars IV, the law of nations (§§ 1097–1245). It condenses the *Jus gentium*.
 - Against Grotius, Vattel follows order in one place: his chapters on truces and safe-conducts (III.239–282) and Grotius's Liv. III ch. XXI.
 - Burlamaqui follows the *Devoirs* (Liv. I ch. II–IV) and the *DNG* (Liv. I ch. VI–VIII) over short runs only.
+- Wolff's *Jus gentium* follows Grotius's order in one place: his chapter VII (§§ 777–956) against Grotius III.ix–xxi. Against Pufendorf it gives no block.
 
 ## Accuracy
 

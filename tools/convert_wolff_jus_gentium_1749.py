@@ -9,8 +9,13 @@ DATA = sys.argv[1]
 ED = 'wolff-jus-gentium-1749'
 MAN = load(os.path.join(ROOT, 'editions', ED, 'edition.json'))
 D = load(DATA)
-TEXTS = []   # (siglum, text id, author, title, imprint, date, lang, layer): the sources of the reuse passes, when there are any
-EXTRA = {}
+TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse passes
+    ('GRO24', 'grotius-barbeyrac-1724', 'Hugo Grotius', 'Le droit de la guerre et de la paix, trad. Jean Barbeyrac', 'Amsterdam, 1724. 2 vols', '1724', 'fr',
+     "Vision transcription (texts/grotius-barbeyrac-1724/). Barbeyrac's notes are credited to Barbeyrac (family Bb)."),
+    ('INST', 'wolff-institutiones-1750', 'Christian Wolff', 'Institutiones juris naturae et gentium', 'Halle, 1750', '1750', 'la',
+     'Vision transcription of the Google Books scans (texts/wolff-institutiones-1750/INST.json).'),
+]
+EXTRA = {'wolff-institutiones-1750': {'direction': 'derivative'}}   # the Institutiones (1750) condense the Jus gentium
 
 def unit_head(s):
     rec = {'id': s['id'], 'div': s['div'], 'chap': s['chap'], 'n': str(s['para']) if s['div'] != 'Praef' else '0', 'kind': s.get('kind', 'section')}
