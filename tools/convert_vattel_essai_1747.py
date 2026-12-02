@@ -26,8 +26,10 @@ TEXTS = [
      'Vision transcription of the MDZ scans, §§ 948-1006 (texts/wolff-theologia-naturalis-1739/). Working French by machine.'),
     ('LOG40', 'wolff-discursus-praeliminaris-1740', 'Christian Wolff', 'Discursus praeliminaris de philosophia in genere', 'In Philosophia rationalis sive Logica, Frankfurt and Leipzig: Renger, 1740', '1740', 'la',
      'Vision transcription of the MDZ scans (texts/wolff-discursus-praeliminaris-1740/). Working French by machine.'),
+    ('VAT73', 'vattel-1773', 'Emer de Vattel', 'Le droit des gens', 'Neuchâtel, 1773', '1773', 'fr', 'The vattel-1773 edition of this collection.'),
 ]
-EXTRA = {'burlamaqui-1747': {'toLayer': "The burlamaqui-1747 edition's transcription (editions/burlamaqui-1747/text.json)."}}
+EXTRA = {'burlamaqui-1747': {'toLayer': "The burlamaqui-1747 edition's transcription (editions/burlamaqui-1747/text.json)."},
+         'vattel-1773': {'toLayer': "The vattel-1773 edition's transcription (editions/vattel-1773/text.json)."}}
 
 def unit_head(s):
     rec = {'id': s['id'], 'div': s['id'].split('.')[0], 'chap': 0, 'n': s['para'], 'kind': 'heading' if s['para'] == 0 else s.get('kind', 'section')}

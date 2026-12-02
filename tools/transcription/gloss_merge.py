@@ -6,6 +6,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT
 from merge_find import find
 d, date = sys.argv[1:3]; WRITE = '--write' in sys.argv
+# --add: the new glosses join those already in each edition's layer; ids are given again in reading order, so glosses of
+# earlier units keep theirs.
+ADD = '--add' in sys.argv
 R = ROOT
 EDS = ['vattel-1773', 'burlamaqui-1747', 'vattel-essai-1747']
 LAYER = {'id': 'glosses', 'file': 'layers/glosses.json', 'kind': 'glosses', 'label': 'Translations', 'default': True,
@@ -37,6 +40,10 @@ out = {}
 for ed in EDS:
     order = {u: i for i, u in enumerate(placed.get('_units_' + ed, {}))}
     rows = sorted(placed.get(ed, []), key=lambda g: (order[g['unit']], g['_at'][0] != 't', g['_at'][0], g['_at'][1], -(g['_at'][2] - g['_at'][1])))
+    if ADD and os.path.exists('%s/editions/%s/layers/glosses.json' % (R, ed)) and rows:
+        old = json.load(open('%s/editions/%s/layers/glosses.json' % (R, ed)))['items']
+        rows = sorted([dict(o, _at=tuple(o['at'][0]), _old=o['id']) for o in old] + rows,
+                      key=lambda g: (order[g['unit']], g['_at'][0] != 't', g['_at'][0], g['_at'][1], -(g['_at'][2] - g['_at'][1])))
     keep = []
     for g in rows:
         if any(k['unit'] == g['unit'] and k['_at'][0] == g['_at'][0] and k['_at'][1] < g['_at'][2] and g['_at'][1] < k['_at'][2] for k in keep):
@@ -60,7 +67,12 @@ if WRITE:
                             'where the edition names them; note: a misprint or a doubtful reading. Candidates found by a character-trigram model '
                             '(Latin, French, English) and Greek letters; passages fixed and translated by Claude Opus; not checked by hand.',
              'items': items}
-        with open('%s/editions/%s/layers/glosses.json' % (R, ed), 'w') as f: json.dump(L, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
+        gp = '%s/editions/%s/layers/glosses.json' % (R, ed)
+        if ADD and os.path.exists(gp):
+            L = dict(json.load(open(gp)), items=items)
+            L['description'] += (' Added %s: glosses of units with no candidates from the model, found by Claude Opus reading each unit '
+                                 '(the Dissertation and the Dialogue).' % date)
+        with open(gp, 'w') as f: json.dump(L, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
         p = '%s/editions/%s/edition.json' % (R, ed); M = json.load(open(p))
         if not any(l['id'] == 'glosses' for l in M['layers']):
             s = open(p).read()

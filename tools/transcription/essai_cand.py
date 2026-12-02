@@ -1,4 +1,5 @@
-# essai_cand.py <work> <out dir> [sections per batch]: batches for the Essai reuse readers (ESSAI_REUSE_PROMPT.md).
+# essai_cand.py <work> <out dir> [sections per batch] [divisions]: batches for the reuse readers of the early essays
+# (ESSAI_REUSE_PROMPT.md; the Dissertation and the Dialogue: EARLY_REUSE_PROMPT.md, divisions Diss,Dial).
 # Each section with its text and notes, and per French source (Pufendorf DNG and Devoirs in Barbeyrac's translation,
 # Grotius-Barbeyrac, Burlamaqui 1747) the 8 pages (units for Burlamaqui) nearest by TF-IDF cosine on folded words and word
 # pairs. Wolff's Philosophia practica universalis is Latin: the readers search it themselves, with its index of marginal
@@ -30,7 +31,8 @@ def vec(c):
     v = {k: (1 + math.log(n)) * idf.get(k, math.log(N)) for k, n in c.items()}; z = math.sqrt(sum(x * x for x in v.values())) or 1
     return {k: x / z for k, x in v.items()}
 V = [vec(f) for f in F]
-units = [u for u in json.load(open(R + '/editions/vattel-essai-1747/text.json'))['units'] if u['kind'] == 'section']
+DIVS = sys.argv[4].split(',') if len(sys.argv) > 4 else ['E']
+units = [u for u in json.load(open(R + '/editions/vattel-essai-1747/text.json'))['units'] if u['kind'] in ('section', 'page') and u['id'].split('.')[0] in DIVS]
 os.makedirs(out + '/in', exist_ok=True); os.makedirs(out + '/out', exist_ok=True)
 items = []
 for u in units:
@@ -44,4 +46,4 @@ for u in units:
 for b in range(0, len(items), per):
     json.dump({'units': items[b:b + per]}, open('%s/in/e%03d.json' % (out, b // per), 'w'), ensure_ascii=False, indent=0)
 print(len(items), 'sections', (len(items) + per - 1) // per, 'batches')
-print({it['unit']: it['candidates']['DEV56'][:3] for it in items[28:33]})
+print({it['unit']: it['candidates']['DEV56'][:3] for it in items[:3]})

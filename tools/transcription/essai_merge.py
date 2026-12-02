@@ -8,6 +8,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT, WORK
 from merge_find import find
 S, d, date = sys.argv[1:4]; WRITE = '--write' in sys.argv
+# --add: the rows go after the rows already in each pass file, with the next free ids and step R2 (the Dissertation and the
+# Dialogue, 2026-12-02); the attributions go after those already in attributions.json. Nothing already there changes.
+ADD = '--add' in sys.argv
 ONLY = set(sys.argv[sys.argv.index('--only') + 1].split(',')) if '--only' in sys.argv else None
 R = ROOT; ED = 'vattel-essai-1747'
 units = {u['id']: u for u in json.load(open('%s/editions/%s/text.json' % (R, ED)))['units']}
@@ -134,7 +137,7 @@ for it in items:
     if key in seen: fails['duplicate'] += 1; continue
     seen.add(key)
     row = {'unit': u['id'], 'at': at, 'family': fam, 'work': WORK[k], 'locus': loc, 'page': page, 'inNote': innote, 'label': lab,
-           'confidence': conf, 'status': 'match' if conf >= 0.5 else 'possible', 'step': 'R', 'passage': vp, 'source': sp}
+           'confidence': conf, 'status': 'match' if conf >= 0.5 else 'possible', 'step': 'R2' if ADD else 'R', 'passage': vp, 'source': sp}
     if k in WOLFF and it.get('french'): row['french'] = it['french']
     row['reason'] = it.get('reason', ''); row['links'] = links(k, page)
     if part: row['sourcePart'] = part
@@ -156,6 +159,13 @@ if WRITE:
     pdir = '%s/editions/%s/passes' % (R, ED); os.makedirs(pdir, exist_ok=True)
     for k, rs in rows.items():
         rs.sort(key=lambda r: (order[r['unit']], r['at'][0][0], r['at'][0][1]))
+        fn = '%s/%s.json' % (pdir, TID[k])
+        if ADD and os.path.exists(fn):
+            P = json.load(open(fn)); nxt = max([r['id'] for r in P['rows']] + [BASE[k] - 1]) + 1
+            P['rows'] += [dict({'id': nxt + i}, **r) for i, r in enumerate(rs)]
+            P['table']['steps']['R2'] = ('Reading pass of %s: Claude Opus read each section of the Dissertation and each page of the Dialogue '
+                                         'with the source and wrote the rows' % date)
+            json.dump(P, open(fn, 'w'), ensure_ascii=False, indent=1); continue
         rs = [dict({'id': BASE[k] + i}, **r) for i, r in enumerate(rs)]
         P = {'format': 'nle-pass/1', 'edition': ED, 'text': TID[k], 'date': date, 'textLayer': LAYER[k],
              'table': {'pass': 'editions/%s/passes/%s.json' % (ED, TID[k]), 'steps': {'R': 'Reading pass: Claude Opus read each section of the Essai with the source and wrote the rows'},
@@ -164,7 +174,8 @@ if WRITE:
                        'sourceLabel': 'source (transcription)'},
              'rows': rs}
         json.dump(P, open('%s/%s.json' % (pdir, TID[k]), 'w'), ensure_ascii=False, indent=1)
-    if ONLY:
+    if ADD: attrs = json.load(open('%s/attributions.json' % pdir))['attributions'] + attrs
+    elif ONLY:
         keep = [a for a in json.load(open('%s/attributions.json' % pdir))['attributions'] if a['text'] not in {TID[k] for k in ONLY}]
         attrs = keep + attrs
     json.dump({'format': 'nle-pass/1', 'edition': ED, 'date': date,
