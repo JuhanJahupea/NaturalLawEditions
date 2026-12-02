@@ -65,7 +65,7 @@ Positions are 0-based, end-exclusive offsets into the `text` of a unit or of one
 - `divisions`: one entry per division, in order: `key` (the first part of the unit id), `label`, `chapters` (true when units are grouped by chapter), `chapterTitle` for a division without chapters, `unitLabel` (`{chap}`, `{n}` from the unit id), `unitMark`, `cite` (`{prefix}`, `{chap}`, `{n}`, `{unnum}`, `{page}`), `railUnits` (true: the contents list shows each unit of the division, with its first words, under its chapter). Each chapter and each listed unit in the contents list has a bar: the share of its text (main text and notes) under the rows the current filters show.
 - `layers`: one entry per layer, with the `label` and `tooltip` of its checkbox and `default` (on unless false). A layer with a `file` is a layer file in `layers/`. A layer of `kind: "reuse"` is a view on one reuse table: `table` names it, `family` names the family its checkbox switches.
 - `reuse`: `families` (key, label, `chip`, `color`, `dark`, `sourceLabel`) and the wording of the source panel (`baseTag`, `sourceLabel`, `noteLabel`, `partLabels`, `earliest`, `nearer`).
-- `viewer`: brand line, start unit, search placeholder, `goto` patterns (a regular expression and an id template), citation prefix and page pattern, `volumes`, `pageLink` (template for a scan link), `pageBreak` (the HTML of a page-break marker). The marker carries no space outside its span: the space between the two words around a break is part of `text`, before the break's offset, so the text the viewer shows without the markers equals `text`.
+- `viewer`: brand line, start unit, search placeholder, `goto` patterns (a regular expression and an id template), citation prefix and page pattern, `volumes` (a volume may carry its own `pageLink` template and a `pageMark`, the word shown before a page number in place of the volume key), `pageLink` (template for a scan link), `pageBreak` (the HTML of a page-break marker). The marker carries no space outside its span: the space between the two words around a break is part of `text`, before the break's offset, so the text the viewer shows without the markers equals `text`.
 
 ## text.json
 
@@ -203,7 +203,7 @@ Named by `titlePage` in `edition.json`. One page per volume:
  "notes": ["..."]}
 ```
 
-- `before`: the unit the title page stands before in the viewer. `image`: the scan, relative to the edition folder; `source` names the copy and links to it.
+- `before`: the unit the title page stands before in the viewer. `label` (optional): the title page's name in the contents list, where an edition has title pages of more than one book. `image`: the scan, relative to the edition folder; `source` names the copy and links to it.
 - `lines`: the printed lines in order, each `[text, style]`. Styles: `xl` large capitals, `deco` decorated capitals, `caps` spaced capitals, `icaps` italic spaced capitals, `s` small type, `it` italic (`<r>…</r>` marks roman type inside it), `device` a description of the printer's device, `rule` an ornamental rule, `""` roman. Diplomatic: long s as ſ, small capitals as capitals.
 
 ## Reuse tables

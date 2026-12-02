@@ -1,4 +1,4 @@
-# essai_div.py <out dir> [chars per batch]: divergence screen batches for Vattel's Essai (ESSAI_DIV_SCREEN_PROMPT.md).
+# essai_div.py <out dir> [chars per batch] [divisions] [candidates per unit] [novocab]: divergence screen batches for Vattel's Essai (ESSAI_DIV_SCREEN_PROMPT.md).
 # Sources: Wolff PPU1, TN1, LOG40 (<WORK>/srcp), Pufendorf DNG and Devoirs, Grotius (<WORK>/corpus; Barbeyrac's notes, Leibniz's
 # Jugement and Barbeyrac's Réflexions with them), Burlamaqui 1747 (the edition). Candidates for a § of the Essai: the source
 # sections its reuse rows use (any status but rejected), those of the §§ on each side, and for each French source the two
@@ -10,6 +10,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT, WORK
 from corpus import unroman
 R = ROOT; out = sys.argv[1]; BUDGET = int(sys.argv[2]) if len(sys.argv) > 2 else 80000
+DIVS = sys.argv[3].split(',') if len(sys.argv) > 3 else None   # only the units of these divisions (Diss,Dial)
+CMAX = int(sys.argv[4]) if len(sys.argv) > 4 else 14             # candidates per unit
+VOCAB = not (len(sys.argv) > 5 and sys.argv[5] == 'novocab')     # novocab: only the source sections the reuse rows point to
 ED = 'vattel-essai-1747'
 CODE = {'wolff-philosophia-practica-1738': 'PPU1', 'wolff-theologia-naturalis-1739': 'TN1', 'wolff-discursus-praeliminaris-1740': 'LOG40',
         'pufendorf-barbeyrac-1734': 'PUF34', 'pufendorf-devoirs-barbeyrac-1756': 'DEV56', 'grotius-barbeyrac-1724': 'GRO24',
@@ -81,11 +84,12 @@ def near(text, code, k=2):
 cap = lambda t, n: t if len(t) <= n else t[:n] + ' [...]'
 items = []
 for i, u in enumerate(units):
+    if DIVS and u['id'].split('.')[0] not in DIVS: continue
     own = list(dict.fromkeys(k for k, _ in rows[u['id']]))
     side = list(dict.fromkeys(k for j in (i - 1, i + 1) if 0 <= j < len(units) for k, _ in rows[ids[j]] if k not in own))
     full = u['text'] + ' ' + ' '.join(n['text'] for n in u.get('notes', []))
-    tf = [k for c in ('PUF34', 'DEV56', 'GRO24', 'BUR47') for k in near(full, c) if k not in own and k not in side]
-    cand = (own + side + list(dict.fromkeys(tf)))[:max(14, len(own))]
+    tf = [k for c in ('PUF34', 'DEV56', 'GRO24', 'BUR47') for k in near(full, c) if k not in own and k not in side] if VOCAB else []
+    cand = (own + side + list(dict.fromkeys(tf)))[:max(CMAX, len(own)) if VOCAB else CMAX]
     labs = collections.defaultdict(list)
     for k, l in rows[u['id']]: labs[k].append(l)
     items.append({'vattel_id': u['id'], 'vattel_margin': u.get('margin', ''), 'vattel_text': u['text'],
