@@ -153,7 +153,7 @@ function meters(){const C={};SEC.forEach(s=>{if(s.kind!=='heading')C[s.id]=[cove
  skelMeters();skelNotes();
  document.querySelectorAll('.rail a[data-u]').forEach(a=>{const s=byId[a.dataset.u];if(!C[s.id])return;a.title=`${lbl(s.id)} · ${bar(a,...C[s.id])}% of the text under ${parts} shown by the current filters`})}
 // skeleton maps (skeleton/<a>__<b>.view.json): the order of topics an edition shares with a source, with or without wording
-async function loadSk(){if(!SK.length)return;
+async function loadSk(){if(!SK.length){if(VIEW==='skeleton')skelView();return}
  await Promise.all(SK.map(x=>getJSON(x.path).then(d=>{x.d=d;x.bi=Object.fromEntries(d.bOrder.map((b,i)=>[b,i]));
   const c={},w={};ROWS.forEach(r=>{if(r&&r.to===x.to){c[r.fam]=(c[r.fam]||0)+1;w[r.work]=(w[r.work]||0)+1}});x.fam=Object.keys(c).sort((a,b)=>c[b]-c[a])[0]||'';
   x.name=(Object.keys(w).sort((a,b)=>w[b]-w[a])[0]||textShort(x.to)).replace(/\s*\([^)]*\)\s*$/,'')}).catch(()=>{})));
