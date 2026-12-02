@@ -45,7 +45,7 @@ Three kinds of book need three variants of the steps:
    - Pufendorf, *De jure naturae et gentium*, Latin (1672 or 1688). Every Latin title of the natural law group draws on it. The collection holds Barbeyrac's French only. The passes compare through that French and a working French, as for Wolff, until a gap shows the Latin is needed.
    - Grotius, *De jure belli ac pacis*, Latin. It is also an edition (no. 14).
    - Hobbes, *De cive*; Locke, *Two Treatises* and the *Essay* in English; Shaftesbury, *Characteristicks*; Hume, *Treatise* and *Enquiries*.
-6. Cost. Count the agent calls and tokens of each step on the first two books, then put figures in this plan.
+6. Cost. See Costs below; recount on the first two books.
 
 ## Order
 
@@ -57,7 +57,7 @@ Criteria:
 
 No. is the number in `docs/nlec-titles.json`.
 
-### A. Natural law (proposed 2026-12-02, to confirm)
+### A. Natural law (confirmed 2026-12-02)
 
 | Rank | No. | Book | Base (to debate at step 0) | Done in the collection |
 |---|---|---|---|---|
@@ -100,9 +100,51 @@ Order to be proposed when group A is done.
 4. Work already done is not done again. Transcriptions, working French, reuse rows, skeleton maps and layers are used as they stand.
 5. No new printings where it can be avoided. An edition uses the printings the collection holds. A second printing comes in only when a gap or the edition debate requires it.
 
-Open:
-- Scope of collections and selections (nos. 19, 23, 34, 36, 38, 41). Proposal: what Liberty Fund prints, no more.
-- The order of group A.
+6. The order of group A.
+
+Open: scope of collections and selections (nos. 19, 23, 34, 36, 38, 41). Proposal: what Liberty Fund prints, no more.
+
+## Costs (estimates of 2026-12-02)
+
+Rates measured in this project's session log: the tokens each agent reported, by step.
+
+| Step | Measured on | Rate |
+|---|---|---|
+| Transcription (Sonnet, about 24 pages an agent) | Défense, 652 pages: 4.0M; *Psychologia rationalis*, 193 pages: 1.4M | about 6,500 tokens a page |
+| Second reading (Opus, worst and sample pages) | Défense 1.2M; *Psychologia rationalis* 0.8M | about 1M a book |
+| Gold set of cited loci | Défense, 409 §§: 0.7M | about 1,700 a § |
+| Reuse, candidates judged (Sonnet, then Opus check) | Défense, 409 §§ × 5 sources: 4.6M | about 2,300 a § and source |
+| Reuse, full reading | Vattel, 1,100 §§ × 2 sources: 20M | about 9,000 a § and source |
+| Divergences (screen and verify) | Défense, 409 §§: 1.5M | about 3,700 a § screened |
+| Glosses | three editions, 1,500 units: 1.2M | about 800 a unit |
+| Latin labels into French (skeleton) | *Jus gentium* 0.4M, *Institutiones* 0.5M | about 400 a § |
+| Skeleton sample check | five pairs | about 0.1M a pair |
+
+Not measured in this log: the working French of a Latin text and the translation flags. Estimates: about 3,000 tokens a page and 1,500 a §.
+
+The main loop (the session that runs the agents, writes the scripts and builds) is counted apart. On the Défense's four days: 3.8M tokens written to the cache, 0.4M output, 238M read from the cache.
+
+Page and § counts of books 2–15 are estimates, to be measured at step 0.
+
+| Rank | Book | Size (est.) | Agent tokens (est.) |
+|---|---|---|---|
+| — | Before the first book: builder, OLL tool, language pairs | — | main loop only |
+| 1 | Wolff, *Jus gentium* | 849 pages, 1,068 §§ (measured) | 10–13M |
+| 2 | Burlamaqui, *Droit politique* | ~500 pages, ~600 §§ | ~13M |
+| 3 | Vattel, early pieces | ~100 pages | ~2M |
+| 4 | Pufendorf, *De officio* | ~340 pages, ~560 §§ | ~10M |
+| 5 | Grotius, *De jure belli ac pacis* | ~900 pages, ~1,800 units | ~20M |
+| 6 | Heineccius, *Elementa* | ~450 pages, ~700 §§ | ~13M |
+| 7 | Cumberland, *De legibus naturae* | ~420 pages, ~400 units | ~9M |
+| 8 | Carmichael | ~500 pages, ~400 units | ~11M |
+| 9 | Hutcheson, *Institutio* (Latin from OLL) | ~350 pages, ~300 units | ~6M |
+| 10 | Pufendorf, *Elementorum* | ~400 pages, ~300 units | ~8M |
+| 11 | Thomasius, *Institutiones* | ~500 pages, ~1,100 §§ | ~20M |
+| 12 | Hutcheson, *System* (English from OLL) | ~760 pages, ~600 units | ~10M |
+| 13 | Grotius, *De jure praedae* with *Mare liberum* | ~370 pages, ~200 units | ~7M |
+| 14 | Suárez, selections | ~400 folio pages | ~11M |
+| 15 | Culverwell (English from OLL) | ~220 pages, ~300 units | ~5M |
+| | Group A | | ~160M |
 
 ## Per book
 
