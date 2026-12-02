@@ -108,7 +108,7 @@ for i, r in enumerate(rows):
                 'page': r['page'], 'inNote': False, 'label': r['label'], 'confidence': r['confidence'],
                 'status': 'match' if r['confidence'] >= 0.5 else 'possible', 'step': r['step'],
                 'passage': T[r['unit']]['text'][r['at'][0][1]:r['at'][0][2]], 'source': r['source'], 'reason': r['reason'],
-                'links': [['Google Books PDF p. %d' % scan, '']] if False else []})
+                'links': [['PDF p. %d' % scan, 'file:///C:/PhD_library/vattel-reuse/sources/Institutiones_juris_naturae_et_gentium_i.pdf#page=%d' % scan]]})   # as the Vattel table's rows
 PASS = {'format': 'nle-pass/1', 'edition': ED, 'text': 'wolff-institutiones-1750', 'date': DATE,
         'textLayer': 'Vision transcription of the Google Books scans (texts/wolff-institutiones-1750/INST.json).',
         'table': {'pass': 'editions/%s/passes/wolff-institutiones-1750.json' % ED,
