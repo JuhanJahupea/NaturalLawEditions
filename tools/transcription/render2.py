@@ -1,4 +1,4 @@
-# render2.py <pdf> <outdir>: each page trimmed to its printed area and scaled to fit 1300 x 1560 px (grayscale JPEG),
+# render2.py <pdf> <outdir> [first last]: each page (or pages first-last, 1-based) trimmed to its printed area and scaled to fit 1300 x 1560 px (grayscale JPEG),
 # plus clips.json with the page-coordinate clip of each image, for crop2.py. PDF annotations (a reader's highlights) are
 # not drawn.
 import sys, os, json
@@ -7,7 +7,9 @@ pdf, out = sys.argv[1], sys.argv[2]
 os.makedirs(out, exist_ok=True); d = fitz.open(pdf); clips = {}
 cj = os.path.join(out, 'clips.json')
 if os.path.exists(cj): clips = json.load(open(cj))
+lo, hi = (int(sys.argv[3]), int(sys.argv[4])) if len(sys.argv) > 4 else (1, d.page_count)
 for i, pg in enumerate(d, 1):
+    if not lo <= i <= hi: continue
     p = os.path.join(out, 'p%04d.jpg' % i)
     if os.path.exists(p) and str(i) in clips: continue
     r = pg.rect; z = 400 / r.width
