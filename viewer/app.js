@@ -606,11 +606,11 @@ function init(){
  $('vText').onclick=()=>{if(VIEW!=='text')setView('text')};$('vList').onclick=()=>{if(VIEW!=='list'){setView('list');edInfo()}};
  applyW();rail();
  const hr=decodeURIComponent(location.hash.slice(1)),h0=resolve(hr);
- loadSk();
  if(VIEW==='skeleton'){if(h0)st.sel=h0;viewChrome();$('page').innerHTML='<div class="msg">Loading the skeleton map…</div>'}
  else if(VIEW==='list'){if(h0)st.sel=h0;setView('list');edInfo()}
  else if(/^title-/.test(hr))go(hr);
  else if(h0)go(h0);else if(st.sel&&byId[st.sel])go(st.sel);else go(V.start||CH[0].secs[0].id);
+ loadSk();
  if(!narrowP()){$('panel').dataset.open='true'}barH()}
 // resizable frames
 // the top bar's height, for the contents and panel sheets that open below it
