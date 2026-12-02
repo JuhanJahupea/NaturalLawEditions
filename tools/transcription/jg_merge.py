@@ -86,6 +86,23 @@ for r in sorted(rows, key=lambda r: (order[r['unit']], r['at'][0][1])):
             attrs.append({'text': 'grotius-barbeyrac-1724', 'unit': r['unit'], 'page': r['page'], 'passage': r['passage'], 'source': r['source'],
                           'form': nm['form'], 'cue': nm['cue'], 'cuePart': 't', 'confidence': conf, 'reason': r['reason']})
         else: stat['cue not found'] += 1
+# rows the second reader dropped for pointing to the wrong section, written anew against the section it named
+# (<check dir>/replace/out.json, Claude Opus): step K2
+RP = os.path.join(CD, 'replace', 'out.json')
+for it in (json.load(open(RP))['rows'] if os.path.exists(RP) else []):
+    sid = it['seg']; u = T[it['unit']]; a = find(u['text'], it['passage']); b = find(SEG[sid]['text'], it['source_passage'])
+    if not a or not b: stat['replaced, not placed'] += 1; continue
+    conf = max(0.3, round(float(it['confidence']), 2)); pg = page_of(sid, b[0]); vp = u['text'][a[0]:a[1]]; sp = SEG[sid]['text'][b[0]:b[1]]
+    out.append({'id': 0, 'unit': u['id'], 'at': [['t', a[0], a[1]]], 'family': 'G', 'work': 'Grotius-Barbeyrac, Le droit de la guerre et de la paix (1724)',
+                'locus': SEG[sid]['locus'], 'page': pg, 'inNote': False, 'label': it['label'], 'confidence': conf, 'status': 'match' if conf >= 0.5 else 'possible',
+                'step': 'K2', 'passage': vp, 'source': sp, 'reason': it['reason'], 'links': links(pg)})
+    stat['replaced'] += 1
+    nm = it.get('named')
+    if isinstance(nm, dict) and nm.get('cue') in u['text']:
+        attrs.append({'text': 'grotius-barbeyrac-1724', 'unit': u['id'], 'page': pg, 'passage': vp, 'source': sp, 'form': nm.get('form', 'reference'),
+                      'cue': nm['cue'], 'cuePart': 't', 'confidence': conf, 'reason': it['reason']})
+out.sort(key=lambda r: (order[r['unit']], r['at'][0][1]))
+for i, r in enumerate(out): r['id'] = i
 print('verdicts', dict(stat), '; rows', len(out), collections.Counter(r['status'] for r in out), collections.Counter(r['label'] for r in out), '; attributions', len(attrs))
 if '--write' in sys.argv:
     pdir = os.path.join(ROOT, 'editions', ED, 'passes'); os.makedirs(pdir, exist_ok=True)
@@ -93,7 +110,8 @@ if '--write' in sys.argv:
          'textLayer': "Vision transcription of the archive.org scans (texts/grotius-barbeyrac-1724/). Barbeyrac's French: Wolff read the Latin.",
          'table': {'pass': 'editions/%s/passes/grotius-barbeyrac-1724.json' % ED,
                    'steps': {'J': "Candidates (the loci Wolff cites; Grotius's sections that Vattel reuses where he also reuses the § of Wolff; the nearest sections by the skeleton map), judged by Claude Sonnet",
-                             'K': 'Every row read again by Claude Opus: keep, weak (possible) or drop'},
+                             'K': 'Every row read again by Claude Opus: keep, weak (possible) or drop',
+                             'K2': 'Rows the second reader dropped for pointing to the wrong section of Grotius, written anew by Claude Opus against the section it named'},
                    'description': "Reuse of Grotius's De jure belli ac pacis in Wolff's Jus gentium, judged by sense across the languages: Wolff's Latin against Barbeyrac's French (1724), without Barbeyrac's notes. "
                                   'Sections with no candidate (395 of 1,069) were not read. status match: confidence >= 0.5; possible: 0.3-0.5.',
                    'sourceLabel': 'Grotius (Barbeyrac)'},
