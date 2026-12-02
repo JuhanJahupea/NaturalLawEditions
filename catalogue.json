@@ -40,21 +40,22 @@
       "lang": "fr",
       "status": "working edition",
       "menu": "Vattel, early essays"
+    },
+    {
+      "id": "wolff-jus-gentium-1749",
+      "path": "editions/wolff-jus-gentium-1749/",
+      "author": "Christian Wolff",
+      "authorShort": "Wolff",
+      "title": "Jus gentium methodo scientifica pertractatum, in quo jus gentium naturale ab eo, quod voluntarii, pactitii et consuetudinarii est, accurate distinguitur",
+      "short": "Jus gentium · 1749",
+      "imprint": "Halae Magdeburgicae: Officina Rengeriana, 1749",
+      "date": "1749",
+      "lang": "la",
+      "status": "working edition",
+      "menu": "Wolff, Jus gentium 1749"
     }
   ],
   "texts": [
-    {
-      "id": "wolff-jus-gentium-1749",
-      "sigla": [
-        "JG"
-      ],
-      "author": "Christian Wolff",
-      "title": "Jus gentium methodo scientifica pertractatum",
-      "imprint": "Halle, 1749",
-      "date": "1749",
-      "lang": "la",
-      "layer": "Vision transcription of the Google Books copy (scans 28–876); Praefatio and Prolegomena from MDZ bsb10008059 (texts/wolff-jus-gentium-1749/). Working French by machine."
-    },
     {
       "id": "wolff-institutiones-1750",
       "sigla": [
@@ -524,7 +525,8 @@
       "path": "reuse/vattel-1773__wolff-jus-gentium-1749.json",
       "from": "vattel-1773",
       "to": "wolff-jus-gentium-1749",
-      "rows": 3153
+      "rows": 3153,
+      "toLayer": "The vision transcription the wolff-jus-gentium-1749 edition is built from (texts/wolff-jus-gentium-1749/JG.json; the Praefatio from WJG_praef_prol.json)."
     },
     {
       "path": "reuse/vattel-1773__wolff-institutiones-1750.json",

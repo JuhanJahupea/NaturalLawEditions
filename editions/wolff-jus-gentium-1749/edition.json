@@ -1,0 +1,100 @@
+{
+  "format": "nle-edition/1",
+  "id": "wolff-jus-gentium-1749",
+  "version": "1.0",
+  "changed": "2026-12-02",
+  "author": "Christian Wolff",
+  "title": "Jus gentium methodo scientifica pertractatum, in quo jus gentium naturale ab eo, quod voluntarii, pactitii et consuetudinarii est, accurate distinguitur",
+  "short": "Jus gentium · 1749",
+  "imprint": "Halae Magdeburgicae: Officina Rengeriana, 1749",
+  "date": "1749",
+  "lang": "la",
+  "witness": {
+    "copy": "Google Books scan (PDF Ius_Gentium_Methodo_Scientifica_Pertract.pdf, 895 pages); the Praefatio and a check from the MDZ copy, Bayerische Staatsbibliothek, bsb10008059",
+    "contents": "Praefatio (MDZ scans 17-26, unnumbered pages); Prolegomena §§ 1-26 and capita I-IX, §§ 27-1068 (Google PDF scans 28-876, printed pp. 1-849). The print has § 392 twice (pp. 314 and 316) and no § 393.",
+    "note": "The base is the first edition. The second edition (Frankfurt and Leipzig 1764), which Drake's Carnegie translation and Liberty Fund's English follow, is not collated (docs/NLEC_PLAN.md, decisions of 2026-12-02)."
+  },
+  "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/wolff-jus-gentium-1749/JG.json, WJG_praef_prol.json); reading text with long s resolved and line-end hyphens joined. Catchwords and running heads are left out. Wolff's marginal summaries are the units' summaries.",
+  "text": "text.json",
+  "aliases": {},
+  "divisions": [
+    {
+      "key": "Praef",
+      "label": "Praefatio",
+      "chapterTitle": "Praefatio",
+      "unitLabel": "Praefatio",
+      "unitMark": "",
+      "cite": "{prefix}, Praefatio{page}."
+    },
+    {
+      "key": "Prol",
+      "label": "Prolegomena",
+      "chapterTitle": "Prolegomena",
+      "unitLabel": "§ {n}",
+      "unitMark": "§",
+      "cite": "{prefix}, § {n}{page}."
+    },
+    {
+      "key": "JG",
+      "label": "Jus gentium",
+      "chapters": true,
+      "unitLabel": "§ {n}",
+      "unitMark": "§",
+      "cite": "{prefix}, § {n}{page}."
+    }
+  ],
+  "layers": [
+    {
+      "id": "english",
+      "file": "layers/english.json",
+      "kind": "translation",
+      "label": "English",
+      "panelNote": "Drake's translation (1934), revised by Ahnert (Liberty Fund, 2017), p. {page}; made from the edition of 1764. Sentence alignment by machine.",
+      "toggle": false
+    }
+  ],
+  "reuse": {
+    "baseTag": "Wolff",
+    "sourceLabel": "source (transcription)",
+    "frenchLabel": "working French",
+    "families": []
+  },
+  "viewer": {
+    "brand": "Wolff, Jus gentium · 1749",
+    "start": "Prol.1",
+    "searchPlaceholder": "Search, or go to § 400",
+    "unitsWord": "§§",
+    "chapterWord": "Caput",
+    "citePrefix": "Wolff, Jus gentium methodo scientifica pertractatum (Halle 1749)",
+    "citePage": ", p. {printed}",
+    "pageLink": {
+      "url": "https://www.digitale-sammlungen.de/en/view/bsb10008059?page={mdz}",
+      "title": "Open the MDZ copy at the same page (p. {printed})"
+    },
+    "pageBreak": "<span class=\"pb\" data-pg=\"{scan}\"> p. {printed} </span>",
+    "volumes": {
+      "MDZ": {
+        "label": "MDZ copy",
+        "pageMark": "MDZ scan"
+      }
+    },
+    "goto": [
+      {
+        "re": "^praef",
+        "id": "Praef.1"
+      },
+      {
+        "re": "^(?:§\\s*)?(392)\\s*bis$",
+        "id": "JG.{1}bis"
+      },
+      {
+        "re": "^(?:§\\s*)?([1-9]|1\\d|2[0-6])$",
+        "id": "Prol.{1}"
+      },
+      {
+        "re": "^(?:§\\s*)?(\\d+)$",
+        "id": "JG.{1}"
+      }
+    ]
+  }
+}
