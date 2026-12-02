@@ -7,7 +7,8 @@ Version `nle/1`. All files are UTF-8 JSON.
 ```
 catalogue.json                  the collection: editions, source texts, reuse tables
 index.html                      landing page, built from catalogue.json
-viewer/index.html, app.js       shared viewer: viewer/?ed=<edition id>#<unit id>; reuse list: viewer/?ed=<edition id>&view=list
+viewer/index.html, app.js       shared viewer: viewer/?ed=<edition id>#<unit id>; reuse list: viewer/?ed=<edition id>&view=list;
+                                the translation as the text: viewer/?ed=<edition id>&focus=en
 viewer/compose.js               builds display HTML from a text and its marks
 editions/<edition id>/
   edition.json                  manifest: metadata, version, divisions, layers, viewer settings
@@ -48,12 +49,12 @@ Positions are 0-based, end-exclusive offsets into the `text` of a unit or of one
   "format": "nle-catalogue/1",
   "title": "...",
   "editions": [{"id", "path", "author", "authorShort", "title", "short", "imprint", "date", "lang", "status", "menu"}],
-  "texts":    [{"id", "sigla", "author", "title", "imprint", "date", "lang", "layer"}],
+  "texts":    [{"id", "sigla", "author", "title", "imprint", "date", "first", "original", "lang", "layer"}],
   "reuse":    [{"path", "from", "to", "rows", "toLayer", "repeats"}]
 }
 ```
 
-`editions.menu` is the edition's label in the viewer's edition menu (default: `authorShort` and `date`). `texts.sigla` are the prefixes of the page ids that name the text in the rows (two projects may use two). `texts.layer` says what text the comparison read (vision transcription, OCR and whose). Where `to` is an edition, `reuse.toLayer` says it, since the comparison read the OCR, not the edition's transcription.
+`editions.menu` is the edition's label in the viewer's edition menu (default: `authorShort` and `date`). `texts.sigla` are the prefixes of the page ids that name the text in the rows (two projects may use two). `texts.layer` says what text the comparison read (vision transcription, OCR and whose). `texts.first` (optional): the year of the first printing, where `date` is a later printing. `texts.original` (optional): for a translation, the work it translates, `{title, date, lang}` (same author). The heritage graph places a text by `first`, else `date`, and draws a translation from its `original`. Where `to` is an edition, `reuse.toLayer` says it, since the comparison read the OCR, not the edition's transcription.
 
 ## editions/&lt;id&gt;/edition.json
 
@@ -145,6 +146,16 @@ One item per comment shown under a unit. `family` (optional) gives the note the 
 - `page`: page of the printed translation. `sents`: sentences of the main text. `notes`: footnotes, not aligned.
 - `fr`: sentence spans in the unit's `text`. `align`: groups of `[[French sentence indices], [English sentence indices]]`.
 - `flags`: translation problems. `k` is the index of the alignment group.
+- English sentences may carry the page numbers of the printed translation as `<412>`. The viewer takes them out of the text and shows them as page breaks.
+
+The viewer's French/English switch (`?focus=en`) shows the translation as the text. Each unit's English is rebuilt with the marks of the original:
+- reuse rows, variants and glosses: a position inside an aligned group of French sentences goes to the same proportion of the group's English, moved to the nearest word boundary. A mark on French sentences with no English is dropped. The ends of a mark are approximate; the sentences it falls in are not.
+- paragraph breaks: at the English sentence that starts nearest the carried-over position.
+- cross-references: the target's number, found inside the aligned group.
+- translation problems: their English words, found inside the group, marked in the text.
+- notes: the English notes, not aligned and without marks; the original's notes follow when they carry marks.
+
+The reuse cards in the panel add the English sentences aligned with the row's passage. Selected English text opens the French sentences aligned with it.
 
 ### `kind: "glosses"` (`layers/glosses.json`)
 
@@ -156,6 +167,18 @@ English translations of passages in Latin, Greek and other languages than French
 
 - `at`: the passage (one range). `lang`: ISO 639 code (`la`, `grc`, `en`, ...). `text`: the passage as it stands in the unit. `source` (optional): the author and work quoted, where the edition names them. `note` (optional): a misprint, a doubtful reading, a translation choice.
 - The viewer underlines the passage (dotted), shows the translation on hover and lists the edition's translations under each section. The layer is left out of `?asbuilt=1`.
+
+## Viewer options and heritage
+
+- Options menu: the parts of the interface the reader shows or hides (summaries, notes, page breaks, section tools, counts, meters, skeleton stripes and notes, the contents column, the side panel, and so on), with theme and text size. Stored in the browser for every edition (`localStorage` key `nle:ui`). The root element carries `nx-<key>` for each hidden part.
+- Heritage graph: the list view's "Sources used" tab opens with a graph of the texts the rows draw on, one lane per text, placed by year (`first`, else `date`). Its links come from the data:
+  - reuse rows of the edition, width by count, under the filters and the chosen chapter;
+  - a translation from its `original`;
+  - earlier witnesses: a row's `earliest.witness` ("Grotius 1625" goes to the original of that year; "Barbeyrac note", "ancient: …", "modern: …") and `quoting`;
+  - `repeats`;
+  - the reuse tables of another edition between two texts of the graph (e.g. Burlamaqui 1747's tables, in Vattel's graph);
+  - skeleton maps of the edition.
+  A click on a text lists its rows only.
 
 ## Corrections (`corrections.json`)
 
