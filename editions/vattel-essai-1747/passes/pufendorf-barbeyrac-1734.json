@@ -7,7 +7,8 @@
  "table": {
   "pass": "editions/vattel-essai-1747/passes/pufendorf-barbeyrac-1734.json",
   "steps": {
-   "R": "Reading pass: Claude Opus read each section of the Essai with the source and wrote the rows"
+   "R": "Reading pass: Claude Opus read each section of the Essai with the source and wrote the rows",
+   "R2": "Reading pass of 2026-12-02: Claude Opus read each section of the Dissertation and each page of the Dialogue with the source and wrote the rows"
   },
   "description": "Reuse of the source in the edition, found by Claude Opus reading the whole edition with the source (candidate pages by vocabulary for the French sources; Wolff searched by the reader). status match: confidence >= 0.5; possible: 0.3-0.5. Source passages are quoted from the transcription (long s as s, line-end hyphens joined).",
   "sourceLabel": "source (transcription)"
@@ -2080,6 +2081,2415 @@
     "date": "2026-11-20",
     "statusWas": "possible"
    }
+  },
+  {
+   "id": 3054,
+   "unit": "Diss.4",
+   "at": [
+    [
+     "t",
+     263,
+     453
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. I § 6",
+   "page": "PUF34T2.p280",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "il n'est personne qui puisse se procurer ces avantages, sans le secours des autres. C'est ce qui a porté les hommes à former une société, dans laquelle ils se promettoient de les rencontrer.",
+   "source": "PLUSIEURS s'imaginent, que ce sont les besoins de la Vie, & le désir de la rendre plus commode & plus agréable, qui ont porté les Hommes à former des Societez Civiles. Il est certain, qu'il n'y auroit guéres d'Animal plus misérable, que l'Homme, (a) si chacun vivoit dans une entiére solitude, & destitué de tout secours d'autrui.",
+   "reason": "Vattel adopts the motive Pufendorf reports (and plays down): needs and the wish for a more commodious life 'ont porté les Hommes à former des Societez', man being miserable 'destitué de tout secours d'autrui'; he joins it to Pufendorf's own motive, security.",
+   "links": [
+    [
+     "Zotero p. 280",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=280"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n279/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3055,
+   "unit": "Diss.6",
+   "at": [
+    [
+     "t",
+     172,
+     546
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. II ch. III § 13",
+   "page": "PUF34T1.p371",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Cette faculté de l'ame nous découvre la convenance, ou la disconvenance, qui se trouve entre les actions libres, & la nature des choses & de l'homme en particulier; elle nous convainc de plus, que si nous voulons agir en Etres raisonnables, nous devons observer soigneusement ces différens rapports des actions avec la nature des choses, & sur-tout avec la nature de l'homme",
+   "source": "lors que nous soûtenons que la Loi Naturelle est fondée sur les maximes de la droite Raison, nous voulons dire par là, que l'Entendement Humain a la faculté de découvrir clairement & distinctement, en réfléchissant sur la nature & la constitution des Hommes, la nécessité qu'il y a de conformer sa conduite aux Loix Naturelles",
+   "reason": "Pufendorf (II.3.13): reason is the faculty of discovering, by reflecting on the nature of man, the necessity of conforming one's conduct to natural law; Vattel's 'faculté' that 'découvre' and convinces us we must observe these relations.",
+   "links": [
+    [
+     "Zotero p. 371",
+     "zotero://open-pdf/library/items/L42CQ82S?page=371"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n370/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3056,
+   "unit": "Diss.6",
+   "at": [
+    [
+     "t",
+     791,
+     880
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. II ch. III § 13, n. 8",
+   "page": "PUF34T1.p372",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "qui nous en a imposé la Loi, par cela même qu'il à établi les choses telles qu'elles sont",
+   "source": "cette Obligation est fondée sur ce que DIEU veut qu'on traite les choses comme elles sont.",
+   "reason": "Barbeyrac (note on II.3.13) grounds the obligation to follow the nature of things in God's will that things be treated 'comme elles sont', God being author of their nature; Vattel's 'telles qu'elles sont'.",
+   "links": [
+    [
+     "Zotero p. 372",
+     "zotero://open-pdf/library/items/L42CQ82S?page=372"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n371/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3057,
+   "unit": "Diss.7",
+   "at": [
+    [
+     "t",
+     373,
+     517
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Préface du traducteur § 27",
+   "page": "PUF34T1.p124",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "rapporte toute la Loi naturelle à cette règle générale, que l'homme doit vivre d'une maniere convenable à sa nature, naturæ convenienter vivere.",
+   "source": "Cùm ergo hoc sit extremum, congruenter naturæ convenienterque vivere &c. Ciceron, sous le nom de Caton, Stoicien, de Fin. bon. & mal. Lib. III. Cap. VII.",
+   "reason": "Barbeyrac's preface gives as the Stoics' 'grand & fondamental principe' living according to nature, citing Cicero's 'congruenter naturæ convenienterque vivere'; Vattel ascribes the same rule to Cicero and the wisest ancients.",
+   "links": [
+    [
+     "Zotero p. 124",
+     "zotero://open-pdf/library/items/L42CQ82S?page=124"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n123/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3058,
+   "unit": "Diss.7",
+   "at": [
+    [
+     "t",
+     518,
+     627
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. II ch. III § 14, n. 1",
+   "page": "PUF34T1.p374",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "En effet, on peut déduire de la nature de l'homme, tous ses devoirs ou tous les préceptes de la Loi naturelle",
+   "source": "Le nom même de Droit Naturel fait voir, que les principes en doivent être déduits de la nature de l'Homme. C'est ce que plusieurs Anciens ont reconnu. Natura enim Juris, disoit CICERON, explicata est nobis, eaque ab hominis repetenda natura. De Legib. Lib. I. Cap. V.",
+   "reason": "Barbeyrac's note: the principles of natural law 'doivent être déduits de la nature de l'Homme', as 'plusieurs Anciens' (Cicero, De Legibus I) recognised; Vattel, after the ancients and De Legibus I, says all duties can be deduced from the nature of man.",
+   "links": [
+    [
+     "Zotero p. 374",
+     "zotero://open-pdf/library/items/L42CQ82S?page=374"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n373/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3059,
+   "unit": "Diss.9",
+   "at": [
+    [
+     "t",
+     3,
+     180
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. II ch. III § 5",
+   "page": "PUF34T1.p354",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "Enfin observons encore, que la Loi naturelle étant essentielle à l'homme, fondée sur sa nature & sur celle des choses, elle est éternelle, immuable, & prescrite par le Créateur.",
+   "source": "Ainsi , posé seulement que les choses demeurent au même état qu'elles sont, & que la Nature Humaine ne reçoive aucun changement ; quoi qu'elle aît été au commencement formée de cette maniére par un pur effet de la Volonté Divine , la Loi Naturelle subsiste ferme (2) & invariable",
+   "reason": "Pufendorf (II.3.5): as long as human nature is unchanged, natural law, though made by the divine will, stays firm and invariable; his translator's note (2) here brings the Justinian text Vattel quotes next.",
+   "links": [
+    [
+     "Zotero p. 354",
+     "zotero://open-pdf/library/items/L42CQ82S?page=354"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n353/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3060,
+   "unit": "Diss.9",
+   "at": [
+    [
+     "t",
+     181,
+     409
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. II ch. III § 5, n. 2",
+   "page": "PUF34T1.p354",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "R2",
+   "passage": "C'étoit le sentiment des jurisconsultes Romains. Sed naturalia quidem jura, dit l'Empereur Justinien (a) quæ apud omnes gentes pleraque observantur, divinâ quádam providentiâ constituta, semper firma atque immutabilia permanent.",
+   "source": "L'Immutabilité des Loix Naturelles est un principe reconnu de tous ceux qui ont raisonné avec quelque justesse. Voici ce que disent les Jurisconsultes Romains. Sed naturalia quidem jura , quæ apud omnes gentes peræquè observantur , divinâ quadam providentiâ constituta , semper firma atque immutabilia permanent",
+   "reason": "Barbeyrac's note introduces the same Institutes text (I.2.11) for the immutability of natural law with 'Voici ce que disent les Jurisconsultes Romains', cut at the same point; Vattel: 'C'étoit le sentiment des jurisconsultes Romains'.",
+   "links": [
+    [
+     "Zotero p. 354",
+     "zotero://open-pdf/library/items/L42CQ82S?page=354"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n353/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3061,
+   "unit": "Diss.10",
+   "at": [
+    [
+     "t",
+     395,
+     450
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. I § 1",
+   "page": "PUF34T2.p441",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "les Loix politiques coïncident, dans le fonds avec elle",
+   "source": "Si l’on traite néanmoins ces choses à part, & qu’on écarte tout ce qui est de Droit Naturel, le Droit Civil se trouvera, pour le fond, réduit à des bornes assez étroites.",
+   "reason": "Pufendorf (VIII.1.1): set aside what belongs to natural law and civil law is 'pour le fond' reduced to narrow bounds; Vattel: civil laws coincide 'dans le fonds' with natural law.",
+   "links": [
+    [
+     "Zotero p. 441",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=441"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n440/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3062,
+   "unit": "Diss.11",
+   "at": [
+    [
+     "t",
+     366,
+     554
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. I § 1, n. 2",
+   "page": "PUF34T2.p440",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "jus civile est, quod neque in totum à naturali vel gentium recedit, nec per omnia ei inservit. Itaque cùm aliquid addimus vel detrahimus juri communi, jus proprium, i. e. civile efficimus.",
+   "source": "Jus Civile est, quod neque in totum à Naturali vel Gentium jure recedit, nec per omnia ei servit: itaque, quum aliquid AD- DIMUS vel DETRAHIMUS Juri communi, JUS PROPRIUM, id est, CIVILE, efficimus. DIGEST. Lib. I. Tit. I. De Justit. & Jure, Leg. VI.",
+   "reason": "Same Digest definition (D. 1.1.6) quoted for the same point, that civil law adds to or takes from natural law; Barbeyrac's note is a likely intermediary, though Vattel's text (no 'jure', 'i. e.') is closer to the Digest itself.",
+   "links": [
+    [
+     "Zotero p. 440",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=440"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n439/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3063,
+   "unit": "Diss.12",
+   "at": [
+    [
+     "t",
+     526,
+     711
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. I § 8",
+   "page": "PUF34T2.p285",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Elle produiroit infailliblement cet effet si les hommes étoient tels qu'ils devroient être; si n'abusant jamais de leur liberté, ils s'efforçoient de vivre convenablement à leur nature.",
+   "source": "Si tout le monde étoit de l'un ou de l'autre de ces caractéres, on n'auroit pas eû grand besoin de Societé Civile.",
+   "reason": "Pufendorf (DNG VII.1.8): if everyone were honest or at least prudent, civil society would hardly be needed; Vattel states the same hypothesis about natural law alone.",
+   "links": [
+    [
+     "Zotero p. 285",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=285"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n284/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3064,
+   "unit": "Diss.13",
+   "at": [
+    [
+     "t",
+     414,
+     568
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. I § 11",
+   "page": "PUF34T2.p289",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Qui peut douter que cette société ne fût mieux règlée, par la Loi naturelle seule, qu'aucune autre ne l'a jamais été, par le secours des Loix politiques ?",
+   "source": "Je veux que les Philosophes ne laissassent pas alors de vivre d'une maniére aussi réglée, qu'ils faisoient auparavant",
+   "reason": "Pufendorf (DNG VII.1.11) concedes that philosophers would live orderly even without laws while the common people would not; Vattel builds his society of wise persons on the same contrast.",
+   "links": [
+    [
+     "Zotero p. 289",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=289"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n288/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3065,
+   "unit": "Diss.13",
+   "at": [
+    [
+     "t",
+     1235,
+     1310
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. I § 9",
+   "page": "PUF34T2.p287",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "S'il survient des différens, ils choisiront des arbitres pour les terminer.",
+   "source": "quoi que, selon les maximes du Droit Naturel, ceux qui ont ensemble quelque différent, doivent ou s'accommoder entr'eux à l'amiable, (1) ou en remettre la décision à des Arbitres; cela ne suffit pas pour le maintien de la Paix.",
+   "reason": "Pufendorf (DNG VII.1.9) names arbitration as the natural-law remedy for disputes but judges it insufficient among ordinary men; Vattel grants it suffices among his virtuous thousand.",
+   "links": [
+    [
+     "Zotero p. 287",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=287"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n286/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3066,
+   "unit": "Diss.14",
+   "at": [
+    [
+     "t",
+     262,
+     396
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. I § 10",
+   "page": "PUF34T2.p288",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "soit qu'ils manquent des lumieres nécessaires, soit que les passions & les préjugés leur fassent illusion, & les jettent dans l'erreur",
+   "source": "On en voit très-peu, qui aient assez de pénétration pour découvrir d'eux-mêmes ce qui est véritablement avantageux pour la conservation du Genre Humain en général, & de chaque Homme en particulier; ou assez de bonne volonté, pour y conformer constamment toutes leurs actions. Il y a un grand nombre de gens si stupides, que les erreurs les plus grossiéres s'insinuent sans peine dans leur Esprit, & y prennent la place de la Raison. La plûpart se laissent emporter à l'impétuosité aveugle de leurs Passions",
+   "reason": "Pufendorf (DNG VII.1.10): few have the insight to see what natural law requires, many fall into gross errors, most are carried away by passion; Vattel gives the same causes (lack of light, passions, prejudices, error).",
+   "links": [
+    [
+     "Zotero p. 288",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=288"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n287/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3067,
+   "unit": "Diss.14",
+   "at": [
+    [
+     "t",
+     1257,
+     1361
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. IV § 3",
+   "page": "PUF34T2.p329",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "R2",
+   "passage": "Mais l'expérience ne prouve que trop, combien peu ces deux motifs ont d'empire sur le commun des hommes.",
+   "source": "Car l'expérience ne prouve que trop, que la sainteté de la foi donnée, & les lumiéres de la droite Raison, n'ont pas toutes seules assez de force pour surmonter la malice naturelle de la plûpart des gens, & pour les retenir dans leur devoir.",
+   "reason": "Same opening words and claim (DNG VII.4.3): experience shows that reason and good faith alone have too little force over most men, which is why the sovereign must threaten penalties.",
+   "links": [
+    [
+     "Zotero p. 329",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=329"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n328/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3068,
+   "unit": "Diss.14",
+   "at": [
+    [
+     "t",
+     1362,
+     1609
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. I § 11",
+   "page": "PUF34T2.p288",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "La plupart ne pensent guéres à Dieu dans les accès de leurs passions; ou s'ils y pensent, en des occasions plus tranquilles, sa bonté leur fait illusion, & ils se flatent qu'après avoir satisfait leurs désirs, ils obtiendront aisément leur pardon.",
+   "source": "Car outre que, par un effet de l'Education & de la Coûtume, qui étouffent ordinairement les lumiéres de la Raison, la Multitude ne se conduit que par instinct & par passion; la plûpart des Hommes, tout occupez du présent, ne pensent presque point à l'avenir, & uniquement touchez de ce qui frappe les Sens ne portent gueres leurs vûes plus haut. De là vient qu'un grand nombre de gens craignent beaucoup plus les peines, dont les Loix Humaines menacent ceux qui y contreviendront, que les châtimens du Ciel",
+   "reason": "Pufendorf (DNG VII.1.11): the multitude follow passion, hardly think of the future and fear human penalties more than divine ones; Vattel makes the same point about men forgetting God in their passions.",
+   "links": [
+    [
+     "Zotero p. 288",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=288"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n287/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3069,
+   "unit": "Diss.14",
+   "at": [
+    [
+     "t",
+     1781,
+     2014
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. I § 11",
+   "page": "PUF34T2.p289",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Ce seroit un plaisant moyen d'arrêter un scélérat, que de lui représenter, qu'il avilit, par ses crimes, la dignité de son être, & que la pauvreté accompagnée de la vertu, est plus solidement avantageuse, qu' une opulence criminelle.",
+   "source": "il faut connoitre bien peu les Hommes, pour s'imaginer, comme il fait, que, sans le frein des Loix, les Préceptes Moraux d'un Parménide, d'un Socrate, d'un Héraclite, d'un Platon, auroient assez de vertu pour entretenir l'Ordre & la Paix dans le monde.",
+   "reason": "Pufendorf (DNG VII.1.11), against Plutarch: philosophers' moral precepts without the curb of laws would not keep order among ordinary men; Vattel ridicules moral reasoning as a means to stop a villain.",
+   "links": [
+    [
+     "Zotero p. 289",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=289"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n288/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3070,
+   "unit": "Diss.15",
+   "at": [
+    [
+     "t",
+     424,
+     784
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. I § 10",
+   "page": "PUF34T2.p288",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "R2",
+   "passage": "C'est le moyen de prévenir les disputes & les autres inconvéniens, qui naîtroient en foule de l'ignorance, des passions & des préjugés, qui mettent une diversité si prodigieuse dans les sentimens des hommes. Il seroit trop dangereux, en mille rencontres, de laisser à chacun le soin de déterminer à sa maniere, ce que la Loi naturelle décide en tel ou tel cas.",
+   "source": "chacun n'aiant que ses propres forces pour le conserver & se défendre, prononce aussi décifivement sur les moiens, dont il doit se servir pour cet effet, & se conduit absolument à sa fantaisie. Or qui ne sait, quelle prodigieuse diversité de (1) goûts & de sentimens il y a parmi les Hommes?",
+   "reason": "DNG VII.1.10: in the state of nature each decides as he pleases, and the 'prodigieuse diversité de ... sentimens' among men breeds conflict; Vattel's 'diversité si prodigieuse dans les sentimens des hommes' and 'laisser à chacun le soin de déterminer à sa maniere' follow it.",
+   "links": [
+    [
+     "Zotero p. 288",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=288"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n287/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3071,
+   "unit": "Diss.15",
+   "at": [
+    [
+     "t",
+     1255,
+     1458
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. III ch. VI § 4",
+   "page": "PUF34T1.p585",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "Les particuliers seroient perpétuellement en dispute, pour savoir si un jeune homme est réellement en état de gérer ses affaires, ou s'il ne l'est point; & les Juges très souvent embarassés à le décider.",
+   "source": "POUR ce qui est des Enfans, comme les uns ont le Jugement formé plûtôt que les autres, on ne sauroit établir de régle générale qui détermine au juste la durée de l'âge où ils sont incapables de contracter quelque Engagement.",
+   "reason": "DNG III.6.4: since judgement matures at different ages, no general rule can say when a youth can contract; Vattel turns this into the endless disputes that would arise without a legal age.",
+   "links": [
+    [
+     "Zotero p. 585",
+     "zotero://open-pdf/library/items/L42CQ82S?page=585"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n584/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3072,
+   "unit": "Diss.15",
+   "at": [
+    [
+     "t",
+     1585,
+     1926
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. III ch. VI § 4",
+   "page": "PUF34T1.p585",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "R2",
+   "passage": "Les Loix civiles ont prévenu cet abus, en déterminant un âge, avant lequel un homme est mineur ; c'est-à-dire qu'il est censé incapable de contracter; & elles ont fixé l'époque de sa majorité, au tems où l'expérience fait voir que les sujets de l'Etat ont communément atteint le degré de raison suffisant pour régir eux-mêmes leurs affaires.",
+   "source": "aussi bien que sur les Loix Civiles, qui fixent presque par tout un certain terme plus ou moins long, selon que le Législateur a trouvé le génie de sa Nation plus ou moins tardif",
+   "reason": "Same example and solution (DNG III.6.4): civil laws fix a term of minority set according to how fast the nation's youth matures; Vattel's 'au tems où l'expérience fait voir que les sujets de l'Etat ont communément atteint le degré de raison' paraphrases it.",
+   "links": [
+    [
+     "Zotero p. 585",
+     "zotero://open-pdf/library/items/L42CQ82S?page=585"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n584/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3073,
+   "unit": "Diss.15",
+   "at": [
+    [
+     "t",
+     1927,
+     2137
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. IV § 2",
+   "page": "PUF34T2.p328",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "C'est ainsi que pour le bien & la tranquillité de la société, il a fallu tirer de la Loi naturelle, des règles générales, qui puissent être connues de tout le monde, dont le sens fût fixe & l'application aisée.",
+   "source": "Ainsi les Souverains sont obligez d'établir des Régles générales, & perpétuelles, que l'on nomme LOIX, par le moien desquelles chacun est instruit de ce qu'il doit faire ou ne pas faire dans toutes les occasions de la Vie. Et comme il y a, entre les Hommes, une prodigieuse diversité de sentimens & d'inclinations, d'où il peut naître une infinité de disputes & de quérelles",
+   "reason": "DNG VII.4.2: sovereigns must lay down general rules known to all, because the prodigious diversity of opinions breeds endless disputes; Vattel's general rules with a fixed meaning answer the same need.",
+   "links": [
+    [
+     "Zotero p. 328",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=328"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n327/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3074,
+   "unit": "Diss.15",
+   "at": [
+    [
+     "t",
+     2138,
+     2262
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. I § 11",
+   "page": "PUF34T2.p289",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "R2",
+   "passage": "2°. Il faut dans la société, une autorité qui force au respect des Loix, ceux qui ne sont pas dociles à la voix de la raison",
+   "source": "Concluons, avec QUINTILIEN, qu'il faut retenir par la Crainte, ceux que l'on ne peut ramener à leur devoir par la Raison (5).",
+   "reason": "DNG VII.1.11 ends on Quintilian: those who cannot be led to their duty by reason must be held by fear; Vattel's authority for those 'pas dociles à la voix de la raison' and his 'seul motif' (Quintilian's 'solo metu') echo it.",
+   "links": [
+    [
+     "Zotero p. 289",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=289"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n288/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3075,
+   "unit": "Diss.15",
+   "at": [
+    [
+     "t",
+     2264,
+     2432
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. IV § 3",
+   "page": "PUF34T2.p329",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "& qui ajoute à l'obligation naturelle, trop foible pour la plupart des hommes, une obligation nouvelle & positive, par le moyen des peines attachées à la désobéissance.",
+   "source": "Il n'y auroit donc pas moien de porter efficacement les Citoiens à pratiquer, & les Loix générales du Droit Naturel, & les Loix particuliéres qu'on leur impose pour le bien de l'Etat, si le Souverain ne les intimidoit en les menaçant de quelque PEINE, & s'il n'avoit en main le pouvoir de la leur infliger actuellement (a).",
+   "reason": "DNG VII.4.3: citizens cannot be brought to keep natural or civil laws unless the sovereign threatens penalties and can inflict them; the same reason for penal authority.",
+   "links": [
+    [
+     "Zotero p. 329",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=329"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n328/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3076,
+   "unit": "Diss.17",
+   "at": [
+    [
+     "t",
+     460,
+     626
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. I § 8",
+   "page": "PUF34T2.p285",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "il est démontré, que dans l'état actuel où se trouve le genre-humain, la Loi naturelle ne peut porter la société à sa perfection, sans le secours des Loix politiques.",
+   "source": "Les impressions de la Loi Naturelle ne suffisoient pas pour entretenir la paix parmi le Genre Humain.",
+   "reason": "Pufendorf's marginal summary of DNG VII.1.8 states the thesis Vattel concludes to: natural law alone did not suffice to keep peace among men, hence civil society.",
+   "links": [
+    [
+     "Zotero p. 285",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=285"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n284/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3077,
+   "unit": "Diss.18",
+   "at": [
+    [
+     "t",
+     1075,
+     1216
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. V ch. II § 3",
+   "page": "PUF34T2.p32",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "parce qu'il est plus salutaire de prévenir une multitude de Procès, qu'il n'est nuisible de priver un particulier d'une somme qui lui est due",
+   "source": "& si les Loix Romaines leur ont ôté cette force, (3) c'est qu'on a voulu étouffer dans leur naissance une infinité de procès, dont le nombre n'est que trop grand sans cela.",
+   "reason": "DNG V.2.3: Roman law denied action to bare agreements to stifle an infinity of lawsuits; the same reason for refusing action on informal promises.",
+   "links": [
+    [
+     "Zotero p. 32",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=32"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n31/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3078,
+   "unit": "Diss.19",
+   "at": [
+    [
+     "t",
+     656,
+     817
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. V ch. XII § 21",
+   "page": "PUF34T2.p177",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "ceux à qui on en confie l'exécution doivent se mettre en état de les interpréter avec équité & d'en faire une juste application, par l'étude de la Loi naturelle.",
+   "source": "Comme on ne sauroit, sur tout en matiére de Loix, ni prévoir tous les cas (g), ni les spécifier tous, à cause de leur variété infinie; il faut laisser à ceux qui sont chargez du soin d'appliquer les Loix, la liberté d'y apporter quelque exception dans les cas accompagnez de certaines circonstances particuliéres",
+   "reason": "DNG V.12.21 on equity: since laws cannot foresee all cases, those charged with applying them must be free to interpret them; Vattel asks the executors of laws to interpret them with equity through natural law.",
+   "links": [
+    [
+     "Zotero p. 177",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=177"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n176/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3079,
+   "unit": "Diss.19",
+   "at": [
+    [
+     "t",
+     883,
+     1022
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. I § 1",
+   "page": "PUF34T2.p441",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "R2",
+   "passage": "Il se présente à tout moment des cas que le Législateur n'a pu prèvoir, & dans lesquels nous n'avons d'autre guide que la Loi de la nature.",
+   "source": "Outre que, dans tous les cas où l’on ne trouve point de décision du Droit Civil, (4) on a recours aux principes de la Raison naturelle, de sorte que le Droit Naturel supplée en tout & par tout au défaut des Loix Civiles.",
+   "reason": "DNG VIII.1.1: wherever civil law gives no decision one has recourse to natural reason, so that natural law supplies every defect of the civil laws; Barbeyrac's note adds that legislators cannot foresee all cases. Vattel states both points together.",
+   "links": [
+    [
+     "Zotero p. 441",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=441"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n440/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3080,
+   "unit": "Diss.20",
+   "at": [
+    [
+     "t",
+     518,
+     746
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Préface du traducteur § 22",
+   "page": "PUF34T1.p106",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "Aussi les plus sages des anciens Philosophes convaincus que de toutes les sciences, il n'en est point de plus utile à la société que la morale, faisoient de cette partie de la Philosophie, l'objet principal de leurs méditations.",
+   "source": "Ils avoient appris de Socrate, que la Morale est la plus utile de toutes les Sciences, & celle que l'on doit le plus cultiver.",
+   "reason": "Barbeyrac's Préface (§ 22): the ancients learned from Socrates that morals are the most useful of all sciences and the one to cultivate most; Vattel says nearly the same of the wisest ancient philosophers.",
+   "links": [
+    [
+     "Zotero p. 106",
+     "zotero://open-pdf/library/items/L42CQ82S?page=106"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n105/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3081,
+   "unit": "Diss.20",
+   "at": [
+    [
+     "t",
+     747,
+     869
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Préface du traducteur § 5",
+   "page": "PUF34T1.p50",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Est-il en effet une science plus digne d'occuper les hommes, que celle qui leur apprend les moyens d'être sages & heureux?",
+   "source": "cette Science qui devoit être la grande affaire des Hommes, & l'objet de toutes leurs recherches, se trouve de tout tems extrémement négligée.",
+   "reason": "Barbeyrac's Préface (§ 5): morality should be the chief business and study of men, yet it has always been neglected; Vattel's question and his following complaint of neglect follow the same course.",
+   "links": [
+    [
+     "Zotero p. 50",
+     "zotero://open-pdf/library/items/L42CQ82S?page=50"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n49/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3082,
+   "unit": "Diss.20",
+   "at": [
+    [
+     "t",
+     1461,
+     1625
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Préface du traducteur § 20",
+   "page": "PUF34T1.p98",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Socrates autem primus Philosophiam devocavit è cœlo & in urbibus collocavit, & in Domos etiam introduxit, & coegit de vita & moribus, rebusque bonis & malis quærere",
+   "source": "Socrates mihi videtur , id quod constat inter omnes , primus à rebus occultis , & ab ipsa natura involutis, in quibus omnes ante eum Philosophi occupati fuerunt , avocavisse Philosophiam , & ad vitam communem adduxisse: ut de Virtutibus, & Vitiis , omninoque de rebus bonis , & malis , quæreret",
+   "reason": "In his history of moral philosophy Barbeyrac quotes Cicero, Acad. I.4, that Socrates first turned philosophy to virtues, vices, goods and evils, and refers to Tusc. V.4, the passage Vattel quotes.",
+   "links": [
+    [
+     "Zotero p. 98",
+     "zotero://open-pdf/library/items/L42CQ82S?page=98"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n97/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3083,
+   "unit": "Dial.23",
+   "at": [
+    [
+     "t",
+     293,
+     532
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. III § 2",
+   "page": "PUF34T2.p319",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Vous reconnoissez que la Religion ne peut fleurir, s'étendre & déployer toute son efficace parmi les hommes, qu'à l'ombre de la paix, de la sûreté & du bon ordre, dont on est redevable à l'établissement d'une Société civile bien gouvernée.",
+   "source": "que, sans l'établissement des Sociétez Civiles, l'ordre & la paix, qui sont le but du Droit Naturel, ne pourroient pas se maintenir dans le Monde",
+   "reason": "In DNG VII.3.2, the passage whose note gives Vattel's Cicero quotation, order and peace depend on 'l'établissement des Sociétez Civiles'; the next page adds that without them men could not live 'en paix & en sûreté', the triad Vattel credits to the establishment of civil society.",
+   "links": [
+    [
+     "Zotero p. 319",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=319"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n318/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3084,
+   "unit": "Dial.24",
+   "at": [
+    [
+     "n0",
+     0,
+     211
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. III § 2, n. 5",
+   "page": "PUF34T2.p320",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "De tout ce qui se voit sur la terre , rien n'est plus agréable à ce Dieu suprême, qui gouverne le Monde entier, que ces Sociétés d'hommes unis par le lien des Loix , & que l'on appelle Etats ou Sociétés Civiles.",
+   "source": "Il y a là-dessus un beau passage de CICE'RON , qui porte, qu'il n'y a rien de plus agréable à la Divinité Suprême, que les Sociétez Civiles, légitimement formées:",
+   "reason": "Vattel's French rendering in his note (a) follows the same frame as Barbeyrac's French gloss of the Cicero passage ('rien de plus agréable à la Divinité Suprême, que les Sociétez Civiles'), and both call it a 'beau passage/morceau'.",
+   "links": [
+    [
+     "Zotero p. 320",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=320"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n319/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3085,
+   "unit": "Dial.24",
+   "at": [
+    [
+     "t",
+     384,
+     566
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. III § 2, n. 5",
+   "page": "PUF34T2.p320",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "R2",
+   "passage": "Nihil est enim illi principi Deo , qui omnem hunc mundum regit , quod quidem in terris fiat , acceptius , quàm concilia cœtusque hominum jure sociati , qui Civitates appellantur (a).",
+   "source": "Nihil est illi principi Deo, qui omnem hunc mundum regit , quod quidem in terris fiat , acceptius, quam concilia cœtusque hominum, jure sociati , quæ Civitates adpellantur. Somn. Scip. Cap. III.",
+   "reason": "Vattel quotes the Somnium Scipionis sentence that Barbeyrac quotes in his note to DNG VII.3.2 for the same point (God's approval of civil societies); he names Cicero, not Barbeyrac, and his Latin adds 'enim', so the note is a likely but not certain intermediary.",
+   "links": [
+    [
+     "Zotero p. 320",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=320"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n319/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3086,
+   "unit": "Dial.24",
+   "at": [
+    [
+     "t",
+     695,
+     783
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Préface du traducteur § 9",
+   "page": "PUF34T1.p58",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Il est bien honteux à plusieurs de nos Docteurs, avec tant de secours, que n'avoit point",
+   "source": "nous donne pas lieu de croire, que l'étude de la Morale aît fait de grands progrès dans le monde pendant tout ce tems-là, malgré toutes les lumiéres de l'Evangile.",
+   "reason": "Barbeyrac's Préface § 9 argues that Christian doctors, despite the light of the Gospel, did worse in morals than the pagan philosophers; Vattel makes the same reproach to 'nos Docteurs' against Cicero.",
+   "links": [
+    [
+     "Zotero p. 58",
+     "zotero://open-pdf/library/items/L42CQ82S?page=58"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n57/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3087,
+   "unit": "Dial.25",
+   "at": [
+    [
+     "t",
+     10,
+     78
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Préface du traducteur § 10",
+   "page": "PUF34T1.p67",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "de lui paroitre si inférieurs dans leurs raisonnemens sur la Morale.",
+   "source": "pour faire voir clairement que les plus célébres Docteurs de l'Eglise des six prémiers Siécles sont de mauvais Maîtres & de pauvres Guides en matiére de Morale.",
+   "reason": "Barbeyrac's Préface §§ 9-10 concludes that the most famous Christian doctors were poor guides in morals, the judgement the Prince passes on 'nos Docteurs' compared with Cicero.",
+   "links": [
+    [
+     "Zotero p. 67",
+     "zotero://open-pdf/library/items/L42CQ82S?page=67"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n66/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3088,
+   "unit": "Dial.27",
+   "at": [
+    [
+     "t",
+     170,
+     255
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. IX § 2, n. 8",
+   "page": "PUF34T2.p426",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "La vraie Piété, la Piété éclairée ne vous tiendra point des discours vagues & obscurs",
+   "source": "Telles sont I. La Piété, qui est le fondement de toutes les Vertus, mais une Piété solide, éclairée, exemte d'hypocrisie, de superstition, & de bigoterie.",
+   "reason": "Barbeyrac's note on the sovereign's virtues (DNG VII.9.2) also asks for an 'éclairée' piety free of hypocrisy and bigotry, as Vattel sets 'la Piété éclairée' against fanaticism and hypocrisy.",
+   "links": [
+    [
+     "Zotero p. 426",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=426"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n425/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3089,
+   "unit": "Dial.27",
+   "at": [
+    [
+     "t",
+     556,
+     608
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. III § 2, n. 5",
+   "page": "PUF34T2.p320",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "Dieu, qui approuve, qui protège les Sociétés Civiles",
+   "source": "GUILLAUME BARCLAI, regarde DIEU uniquement comme l'approbateur & le protecteur de leur Souveraineté",
+   "reason": "The same note of Barbeyrac (DNG VII.3.2 n. 5) that gives Vattel's Cicero quotation ends with God as 'l'approbateur & le protecteur' of sovereignty; Vattel's God 'qui approuve, qui protège les Sociétés Civiles' follows it.",
+   "links": [
+    [
+     "Zotero p. 320",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=320"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n319/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3090,
+   "unit": "Dial.27",
+   "at": [
+    [
+     "t",
+     700,
+     759
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. III § 2",
+   "page": "PUF34T2.p320",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "aucune Maxime contraire à ces Etablissemens si salutaires ?",
+   "source": "quoi qu'il soit ailleurs qualifié (e) un établissement divin, parce que DIEU l'a approuvé comme une chose salutaire aux Hommes, qui en sont les Auteurs propres.",
+   "reason": "Pufendorf, after Grotius, calls civil government an 'établissement' that God approved as 'une chose salutaire aux Hommes'; Vattel speaks of civil societies as 'Etablissemens si salutaires' approved by God.",
+   "links": [
+    [
+     "Zotero p. 320",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=320"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n319/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3091,
+   "unit": "Dial.28",
+   "at": [
+    [
+     "t",
+     949,
+     1106
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Préface du traducteur § 9",
+   "page": "PUF34T1.p66",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.3,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Et quand - même un Ecclésiastique ne seroit pas dans la bonnefoi , si seulement il étoit sage & prudent, il se garderoit de conseiller , ou de solliciter ja-",
+   "source": "ce sont les Conciles, les Evêques, & les plus éminens Docteurs, qui ont ou sollicité ces Loix",
+   "reason": "Barbeyrac's Préface § 9 blames councils, bishops and doctors for having 'sollicité' the penal laws against dissenters; Vattel speaks of churchmen counselling or soliciting persecution.",
+   "links": [
+    [
+     "Zotero p. 66",
+     "zotero://open-pdf/library/items/L42CQ82S?page=66"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n65/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3092,
+   "unit": "Dial.30",
+   "at": [
+    [
+     "n0",
+     0,
+     59
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. II ch. III § 10, n. 3",
+   "page": "PUF34T1.p363",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Voyez Ciceron, de Offic. Lib. II. Cap. 3. & L. III. Cap. 3.",
+   "source": "De Offic. Lib. II. Cap. III. Itaque accepimus, Socratem execrari solitum eos, qui primum hac natura cohærentia [opinione?] distraxissent. Idem, Lib. III. Cap. III.",
+   "reason": "Barbeyrac's note quotes exactly the two Cicero loci (Off. II.3 and III.3, Socrates execrating 'eos qui primum ... distraxissent') that Vattel's footnote cites.",
+   "links": [
+    [
+     "Zotero p. 363",
+     "zotero://open-pdf/library/items/L42CQ82S?page=363"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n362/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3093,
+   "unit": "Dial.30",
+   "at": [
+    [
+     "t",
+     171,
+     275
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. II ch. III § 10",
+   "page": "PUF34T1.p363",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "SOCRATES & CICERON blâmoient souverainement ceux qui les prémiers avoient distingué l'utile de l'honnête",
+   "source": "il faut remarquer d'abord, après CICERON (3), que le langage & les opinions des hommes se sont beaucoup écartez de la Vérité & de la droite Raison, en distinguant l'Honnête de l'Utile, & en se persuadant qu'il y a des choses honnêtes qui ne sont pas utiles, & qu'il y en a qui sont utiles quoi qu'elles ne soient pas honnêtes. Il n'y a rien de plus pernicieux à la Société Humaine, ni de plus capable de corrompre les mœurs des Hommes qu'un tel sentiment, qui, au jugement de SOCRATE, separe ce que la Nature & la Vérité ne séparent point.",
+   "reason": "Pufendorf (DNG II.iii.10), after Cicero and Socrates, condemns distinguishing the honest from the useful as most pernicious; Vattel invokes the same two authorities for the same point, the common source of Burlamaqui's passage.",
+   "links": [
+    [
+     "Zotero p. 363",
+     "zotero://open-pdf/library/items/L42CQ82S?page=363"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n362/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3094,
+   "unit": "Dial.31",
+   "at": [
+    [
+     "t",
+     378,
+     469
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. V § 3, n. 1",
+   "page": "PUF34T2.p549",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "On dit que le Luxe est, dans un grand Etat , l'ame du comerce , de l'industrie & du travail",
+   "source": "On „ dit, que le luxe sert à nourrir les Pauvres aux dé- „ pens des Riches;",
+   "reason": "The Prince reports the apologists' claim ('On dit que le Luxe...') in the same form as Fénelon's 'On dit, que le luxe sert à nourrir les Pauvres', quoted by Barbeyrac on DNG VIII.v.3, and like Fénelon the Count goes on to refute it.",
+   "links": [
+    [
+     "Zotero p. 549",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=549"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n548/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3095,
+   "unit": "Dial.31",
+   "at": [
+    [
+     "t",
+     472,
+     575
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. V § 5",
+   "page": "PUF34T2.p553",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "une source de richesses, par le tribut, que les étrangers payent à l'élégance, aux arts de toute espèce",
+   "source": "On frustre ses voisins de ces tributs serviles, Que paioit à leur art le luxe de nos Villes.",
+   "reason": "Same image of luxury as a 'tribut' paid to foreign or native 'arts' (Boileau's lines as used by Barbeyrac in DNG VIII.v.5), here turned round into the apologists' claim that foreigners pay tribute to French arts.",
+   "links": [
+    [
+     "Zotero p. 553",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=553"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n552/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3096,
+   "unit": "Dial.32",
+   "at": [
+    [
+     "t",
+     50,
+     202
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. V § 3, n. 1",
+   "page": "PUF34T2.p549",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Je dis encore que cette dépense , pour l'ordinaire, passe les facultés de celui qui s'y livre , & qu'elle porte toûjours quelque caractère de frivolité.",
+   "source": "Tout le monde fait plus qu'il „ ne peut; les uns par faste, & pour se prévaloir „ de leurs richesses; les autres par mauvaise honte, „ & pour cacher leur pauvreté.",
+   "reason": "Vattel's definition of luxury as spending beyond rank and means echoes Fénelon's account, quoted by Barbeyrac on DNG VIII.v.3, of everyone spending more than he can to match those above him.",
+   "links": [
+    [
+     "Zotero p. 549",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=549"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n548/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3097,
+   "unit": "Dial.32",
+   "at": [
+    [
+     "t",
+     223,
+     328
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. IX § 11",
+   "page": "PUF34T2.p437",
+   "inNote": false,
+   "label": "open disagreement",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "le Luxe, tel que vous venez de le définir , occupe une infinité d'Ouvriers, les fait vivre , les enrichit",
+   "source": "Dans les Païs néanmoins, où il y a une grande abondance d'argent, & qui sont d'ailleurs fort peuplez, il est bon de tolérer les dépenses non-nécessaires, & qui approchent du luxe, pour faire rouler l'argent, & pour fournir au menu Peuple le moien de gagner sa vie",
+   "reason": "Pufendorf (DNG VII.ix.11) tolerates luxury in rich, populous countries to circulate money and let the common people earn a living; the Prince urges this for a 'grand Etat' and the Count rejects it.",
+   "links": [
+    [
+     "Zotero p. 437",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=437"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n436/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3098,
+   "unit": "Dial.32",
+   "at": [
+    [
+     "t",
+     476,
+     543
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. V § 3",
+   "page": "PUF34T2.p550",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Je pourrois vous dire qu'il en fait sortir aussi de trés - grandes.",
+   "source": "prescrit des bornes aux dépenses non-nécessaires, qui ruïnent les Familles, & appauvrissent par conséquent l'Etat, en faisant passer (a) l'argent du Païs aux Etrangers",
+   "reason": "Pufendorf's ground for sumptuary laws (DNG VIII.v.3), that luxury impoverishes the state by sending its money abroad, is the Count's first answer to the Prince.",
+   "links": [
+    [
+     "Zotero p. 550",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=550"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n549/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3099,
+   "unit": "Dial.33",
+   "at": [
+    [
+     "t",
+     73,
+     196
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. IX § 11",
+   "page": "PUF34T2.p436",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Cependant les richesses sont bien nécessaires pour la défense même du Royaume ; elles sont une grande partie de ses forces.",
+   "source": "la force d'un Etat consiste dans les richesses, aussi bien que dans la bravoure des Citoiens",
+   "reason": "Same maxim in DNG VII.ix.11 (riches and bravery as the strength of the state), which the Count reduces to its just bounds.",
+   "links": [
+    [
+     "Zotero p. 436",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=436"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n435/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3100,
+   "unit": "Dial.34",
+   "at": [
+    [
+     "t",
+     86,
+     337
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. V § 3, n. 1",
+   "page": "PUF34T2.p549",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "si nos Terres bien entretenues, bien cultivées , ne nous fourniroient pas des exportations aussi considérables, & d'un débit plus sûr, que toutes ces Manufactures soutenües par le Luxe. Or il est visible que ce Luxe fait négliger la culture des Terres",
+   "source": "comme si les Pauvres ne pou- „ voient pas gagner leur vie plus utilement, en mul- „ tipliant les fruits de la Terre, sans amollir les „ Riches par des raffinemens de volupté.",
+   "reason": "Like Fénelon (quoted by Barbeyrac on DNG VIII.v.3), the Count answers the claim that luxury feeds the poor by arguing that tilling the land would serve them and the state better, and that luxury neglects agriculture.",
+   "links": [
+    [
+     "Zotero p. 549",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=549"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n548/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3101,
+   "unit": "Dial.35",
+   "at": [
+    [
+     "t",
+     881,
+     964
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. IX § 13",
+   "page": "PUF34T2.p437",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "des mœurs efféminées ne devroient jamais amollir le courage de nos jeunes Guerriers",
+   "source": "le Souverain (1) doit avoir soin de ne pas laisser amollir le courage de ses Sujets; de les former & les exercer aux travaux & aux fonctions militaires",
+   "reason": "Pufendorf's duty of the sovereign (DNG VII.ix.13) not to let the subjects' courage soften but to harden them by labours and military exercises underlies the Count's case that luxury 'amollit le courage' of the army, with the same phrase.",
+   "links": [
+    [
+     "Zotero p. 437",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=437"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n436/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3102,
+   "unit": "Dial.38",
+   "at": [
+    [
+     "t",
+     104,
+     266
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. V § 3, n. 1",
+   "page": "PUF34T2.p549",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Tous ces raffinemens du Luxe deviennent nécessaires à une ame fondue dans ses délices : Leur perte l'affligeroit ; mais leur possession ne la rend point heureuse.",
+   "source": "Riches par des raffinemens de volupté. Toute une „ Nation s'accoutume à regarder comme les nécessitez „ de la vie, les choses superflues; ce sont tous les „ jours de nouvelles nécessitez qu'on invente",
+   "reason": "Fénelon, quoted by Barbeyrac on DNG VIII.v.3, says luxury's 'raffinemens' soften the rich and turn superfluities into necessities; Vattel's 'raffinemens du Luxe deviennent nécessaires' restates this.",
+   "links": [
+    [
+     "Zotero p. 549",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=549"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n548/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3103,
+   "unit": "Dial.39",
+   "at": [
+    [
+     "t",
+     218,
+     439
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. V § 14",
+   "page": "PUF34T2.p356",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Quand le Luxe a jetté de si profondes racines dans un Royaume , c'est une maladie invétérée , qu'il faut traiter par un sage régime ; une médecine violente pourroit jetter le Corps malade dans des convulsions dangereuses.",
+   "source": "l'Etat se trouve attaqué d'une maladie si invétérée, qu'on ne pourroit entreprendre de l'en guérir entiérement, sans le détruire",
+   "reason": "Both speak of a 'maladie invétérée' of the state that cannot be cured outright without destroying the body, so that only a gradual or accommodating remedy is possible.",
+   "links": [
+    [
+     "Zotero p. 356",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=356"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n355/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3104,
+   "unit": "Dial.39",
+   "at": [
+    [
+     "t",
+     640,
+     886
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. IX § 11",
+   "page": "PUF34T2.p437",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Tout ce que le Luxe tire du déhors , rien n'empêche que je n'en interdise l'usage. LE COMTE. Je ne vois point d'objection contre un règlement si sage. Par-là vous épargnerez au Royaume tout l'argent que ces marchandises étrangéres en font sortir.",
+   "source": "Citoiens ménagers, par de bonnes Loix (3) Somptuaires, qui défendent les dépenses superfluës & principalement celles qui font passer aux Etrangers les richesses des Sujets de l'Etat.",
+   "reason": "Same sumptuary rule in DNG VII.ix.11, directed principally at expenses 'qui font passer aux Etrangers les richesses des Sujets', which the Prince's ban on foreign luxury goods applies.",
+   "links": [
+    [
+     "Zotero p. 437",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=437"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n436/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3105,
+   "unit": "Dial.40",
+   "at": [
+    [
+     "t",
+     301,
+     419
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. V § 3",
+   "page": "PUF34T2.p551",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Marquez à chacun le nombre de Laquais ou d'autres Domestiques , qu'il lui sera permis d'entretenir, selon sa Condition",
+   "source": "4. Les Loix pour (4) régler la quantité & la qualité des choses, que chacun, ou du moins (5) certains Citoiens, peuvent posséder ou aquérir.",
+   "reason": "Vattel's one sumptuary measure taken by direct authority, fixing how many servants each may keep by rank, is a case of Pufendorf's laws regulating the quantity of things each citizen may possess (DNG VIII.v.3), listed beside laws against idleness, which Vattel also invokes.",
+   "links": [
+    [
+     "Zotero p. 551",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=551"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n550/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3106,
+   "unit": "Dial.40",
+   "at": [
+    [
+     "t",
+     708,
+     817
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. V § 3",
+   "page": "PUF34T2.p550",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "Mais il sera toûjours malaisé de règler la dépense d'un chacun , pour la table, les ameublemens , les habits.",
+   "source": "La façon, dit-il, de- „ quoy nos Loix essayent à regler les folles & vai- „ nes despenses des tables , & vestemens , semble „ estre contraire à sa fin.",
+   "reason": "Vattel's objection that it is hard to 'règler la dépense ... pour la table ... les habits' by sumptuary law echoes Montaigne, Essais I.43, as quoted by Barbeyrac in his note on sumptuary laws (DNG VIII.v.3), the chapter Vattel himself quotes on the next page.",
+   "links": [
+    [
+     "Zotero p. 550",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=550"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n549/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3107,
+   "unit": "Dial.40",
+   "at": [
+    [
+     "t",
+     708,
+     817
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. I ch. VI § 4",
+   "page": "PUF34T1.p254",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Mais il sera toûjours malaisé de règler la dépense d'un chacun , pour la table, les ameublemens , les habits.",
+   "source": "Il faut dire la même chose des Loix somptuaires (6) , qui réglent la dépense pour les Vivres , les Habits , les Bâtimens , & tout l'attirail de la Vie en général.",
+   "reason": "Pufendorf's definition of sumptuary laws as laws that 'réglent la dépense pour les Vivres, les Habits, les Bâtimens' (DNG I.vi.4) has the same construction and list as Vattel's sentence, though the wording is common.",
+   "links": [
+    [
+     "Zotero p. 254",
+     "zotero://open-pdf/library/items/L42CQ82S?page=254"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n253/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3108,
+   "unit": "Dial.40",
+   "at": [
+    [
+     "t",
+     914,
+     986
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. V § 3",
+   "page": "PUF34T2.p550",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "Aussi ne vous conseillerois - je point d'y procéder par des Ordonnances.",
+   "source": "Que les Roys commencent à quitter ces des- „ penses, ce sera fait en un mois sans Edict, & „ sans Ordonnance: nous irons tous après.",
+   "reason": "Like Montaigne in the passage Barbeyrac quotes on sumptuary laws (DNG VIII.v.3 note), Vattel advises against regulating luxury by ordinances and, on the next page, sets the king's own example in their place.",
+   "links": [
+    [
+     "Zotero p. 550",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=550"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n549/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3109,
+   "unit": "Dial.41",
+   "at": [
+    [
+     "t",
+     0,
+     92
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. IX § 11",
+   "page": "PUF34T2.p437",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "saires même dans un petit Etat, & sur - tout dans une République. Mais dans un grand Royaume",
+   "source": "Dans les Païs néanmoins, où il y a une grande abondance d'argent, & qui sont d'ailleurs fort peuplez, il est bon de tolérer les dépenses non-nécessaires, & qui approchent du luxe",
+   "reason": "Vattel's limit on sumptuary laws (fit for a small state or republic, not a great kingdom) follows the exception Pufendorf adds right after recommending them (DNG VII.ix.11): rich and populous countries should tolerate non-necessary expense.",
+   "links": [
+    [
+     "Zotero p. 437",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=437"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n436/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3110,
+   "unit": "Dial.41",
+   "at": [
+    [
+     "t",
+     148,
+     273
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. III § 17",
+   "page": "PUF34T2.p491",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "vous feriez une sorte de révolution, en attaquant brusquement toutes ces bagatelles , auxquelles les hommes sont si attachés.",
+   "source": "je ne sai si je ne leur eusse point conseillé de laisser des vices envieillis, & où nous sommes accoûtumez, plûtôt que de tenter une réformation inutile",
+   "reason": "Tiberius's answer on enforcing sumptuary laws, quoted by Pufendorf (DNG VIII.iii.17, Tacitus Ann. III.53), makes Vattel's point that a frontal attack on luxuries people are used to would be a dangerous and vain reform.",
+   "links": [
+    [
+     "Zotero p. 491",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=491"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n490/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3111,
+   "unit": "Dial.41",
+   "at": [
+    [
+     "t",
+     274,
+     437
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. IX § 11",
+   "page": "PUF34T2.p437",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "R2",
+   "passage": "Il est des moyens indirects , plus doux , plus convenables aux circonstances , & que je croirois aussi surs dans leur effet. Je mets au prémier rang vôtre éxemple.",
+   "source": "Le Prince lui-même doit en montrer l'exemple, qui est d'une plus (4) grande efficace, que toutes les Loix du monde.",
+   "reason": "Vattel puts the prince's example first among the means of curbing luxury, as Pufendorf does after sumptuary laws (DNG VII.ix.11); Barbeyrac's note 4 on this sentence points to Montaigne, Essais I.43, the chapter Vattel then quotes.",
+   "links": [
+    [
+     "Zotero p. 437",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=437"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n436/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3112,
+   "unit": "Dial.41",
+   "at": [
+    [
+     "t",
+     438,
+     549
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. IX § 11, n. 4",
+   "page": "PUF34T2.p436",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Si les Peuples ont été de tout tems empressés à suivre les goûts de leurs Maîtres , à leur plaire, à les imiter",
+   "source": "Obsequium inde in principem & æmulandi amor, validior quam pœna ex legibus, & metus.",
+   "reason": "Vattel's subjects' eagerness to please and imitate their masters renders the Tacitus line (obsequium in principem, aemulandi amor) that Barbeyrac's note 4 to DNG VII.ix.11 quotes, which also sends the reader to Montaigne I.43.",
+   "links": [
+    [
+     "Zotero p. 436",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=436"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n435/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3113,
+   "unit": "Dial.41",
+   "at": [
+    [
+     "t",
+     876,
+     1014
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. V § 3",
+   "page": "PUF34T2.p550",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Si vos Courtisans s'apperçoivent que les excès du Luxe & la frivolité vous déplaisent , on ne les verra plus se ruiner pour des bagatelles",
+   "source": "Pour rendre ces Loix Somptuaires plus efficaces, les Princes & les Magistrats doivent, (comme le dit encore Mr. de FENELON, dans l'endroit cité cidessus) par l'exemple de leur propre modération, faire honte à tous ceux qui aiment une dépense fastueuse, & encourager les sages, qui seront bien aises d'être autorisez dans une honnête frugalité.",
+   "reason": "Barbeyrac's note on sumptuary laws (DNG VIII.v.3), after Fénelon, has princes shame lavish spenders by their own moderation, as Vattel's prince is to check courtiers' luxury by showing his displeasure.",
+   "links": [
+    [
+     "Zotero p. 550",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=550"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n549/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3114,
+   "unit": "Dial.42",
+   "at": [
+    [
+     "t",
+     76,
+     170
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. V § 3, n. 1",
+   "page": "PUF34T2.p549",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Ils donneront le ton à la Noblesse, aux principaux Citoyens, & toute la Nation suivra bientôt.",
+   "source": "Les proches parens du Roi veulent imiter sa ma- „ gnificence, les Grands celle des parens du Roi: les „ gens médiocres veulent égaler les Grands;",
+   "reason": "Vattel's descending chain of imitation from court to nobility to nation is Fénelon's account of how luxury spreads down from the king, quoted by Barbeyrac in his note on sumptuary laws (DNG VIII.v.3), turned to reform.",
+   "links": [
+    [
+     "Zotero p. 549",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=549"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n548/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3115,
+   "unit": "Dial.43",
+   "at": [
+    [
+     "t",
+     685,
+     915
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. IX § 11, n. 1",
+   "page": "PUF34T2.p436",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "L'argent, répandu avec plus d'égalité, n'est - il pas toûjours dans les mains des Citoyens ? Je n'ai pas besoin de le trouver en monceaux ; il coulera en abondance jusques dans mes Coffres, quand les besoins de l'Etat l'éxigeront.",
+   "source": "ceux qui amassent du bien augmentent vos „ revenus; car tous les biens des habitans du Païs „ appartiennent comme en propre à un Prince qui „ sait bien régner.",
+   "reason": "The Isocrates passage in Barbeyrac's note to DNG VII.ix.11 makes Vattel's argument that the subjects' wealth is the well-governing prince's own resource, so he need not keep money in a few hands.",
+   "links": [
+    [
+     "Zotero p. 436",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=436"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n435/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3116,
+   "unit": "Dial.44",
+   "at": [
+    [
+     "t",
+     97,
+     297
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. IX § 11",
+   "page": "PUF34T2.p436",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "ils donneront avec joie tout ce que vous demanderez pour leur défense , & vous allez les mettre en état de donner. LE PRINCE. Oui , je voudrois leur procurer à tous les véritables commodités de la vie",
+   "source": "Mais, comme il ne peut tirer que les biens de ses Sujets les revenus dont il a besoin pour fournir aux dépenses nécessaires; & que d'ailleurs la force d'un Etat consiste dans les richesses, aussi bien que dans la bravoure des Citoiens: il ne doit rien négliger, pour procurer l'entretien & l'augmentation des biens (1) des Particuliers.",
+   "reason": "Pufendorf (DNG VII.ix.11) bases the sovereign's care for his subjects' prosperity on his drawing all his revenue from their goods, the reasoning behind Vattel's 'vous allez les mettre en état de donner'.",
+   "links": [
+    [
+     "Zotero p. 436",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=436"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n435/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3117,
+   "unit": "Dial.44",
+   "at": [
+    [
+     "t",
+     314,
+     472
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. V § 3",
+   "page": "PUF34T2.p550",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "pour leur assurer un état aisé , il faudroit les empêcher de se livrer à des fantaisies ruïneuses , de rechercher des bagatelles , si inutiles à leur bonheur.",
+   "source": "prescrit des bornes aux dépenses non-nécessaires, qui ruïnent les Familles, & appauvrissent par conséquent l'Etat, en faisant passer (a) l'argent du Païs aux Etrangers ; outre que ceux qui s'abandonnent au luxe, se mettent par là dans l'impuissance de contribuer aux dépenses nécessaires pour le Bien Public",
+   "reason": "Pufendorf's case for sumptuary laws (DNG VIII.v.3), that needless spending ruins families and leaves them unable to contribute to the state, underlies Vattel's link between curbing ruinous fancies and the subjects' ability to give.",
+   "links": [
+    [
+     "Zotero p. 550",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=550"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n549/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3118,
+   "unit": "Dial.44",
+   "at": [
+    [
+     "t",
+     538,
+     861
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. IX § 11",
+   "page": "PUF34T2.p437",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "il faut marquer les vraies limites du Luxe , & le bien distinguer des dépenses que l'on peut se permettre , & qu'il ne conviendroit pas de défendre : Car je ne voudrois point réduire mes Sujets à une sordide mesquinerie , obliger les gens riches à vivre comme s'ils étoient pauvres, & étouffer ainsi les Arts & l'Industrie.",
+   "source": "Dans les Païs néanmoins, où il y a une grande abondance d'argent, & qui sont d'ailleurs fort peuplez, il est bon de tolérer les dépenses non-nécessaires, & qui approchent du luxe, pour faire rouler l'argent, & pour fournir au menu Peuple le moien de gagner sa vie: bien entendu que l'on ne laisse pas monter le luxe à un point excessif",
+   "reason": "Pufendorf's rider to sumptuary laws (DNG VII.ix.11), tolerate non-necessary expense in a rich, populous country to keep money moving and the poor at work, short of excessive luxury, is Vattel's line between luxury and permitted spending that feeds the arts and industry.",
+   "links": [
+    [
+     "Zotero p. 437",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=437"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n436/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3119,
+   "unit": "Dial.44",
+   "at": [
+    [
+     "t",
+     688,
+     757
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Préface du traducteur § 24",
+   "page": "PUF34T1.p114",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.3,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Car je ne voudrois point réduire mes Sujets à une sordide mesquinerie",
+   "source": "L'autre Vertu, qu'il nomme MA- GNIFICENCE, régle l'usage des grandes richesses, mais elle ne consiste (tt) qu'à donner, ou à dépenser. Elle a pour extrémitez vicieuses, d'un côté une sordide Mesqu[i?]nerie; de l'autre, une Somtuosité ridicule & mal entendue.",
+   "reason": "Vattel places a permitted magnificence (next page) between luxury and 'sordide mesquinerie', the Aristotelian mean as Barbeyrac summarises it in his Préface § 24, with the same phrase; the phrase is a stock one in Barbeyrac.",
+   "links": [
+    [
+     "Zotero p. 114",
+     "zotero://open-pdf/library/items/L42CQ82S?page=114"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n113/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3120,
+   "unit": "Dial.45",
+   "at": [
+    [
+     "t",
+     91,
+     185
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. IX § 10",
+   "page": "PUF34T2.p436",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Il est une magnificence louable, quand elle ne passe point les forces de ceux qui s'y livrent.",
+   "source": "C'est une magnificence pernicieuse, que celle qu'on ne peut pas soûtenir; & l'on vit toûjours dans un assez grand éclat, lors qu'on ne doit rien à personne.",
+   "reason": "Vattel turns Pufendorf's maxim on the prince's spending (DNG VII.ix.10), magnificence is pernicious when one cannot sustain it, into its positive form: magnificence is praiseworthy when it does not exceed one's means.",
+   "links": [
+    [
+     "Zotero p. 436",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=436"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n435/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3121,
+   "unit": "Dial.45",
+   "at": [
+    [
+     "t",
+     765,
+     868
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. V § 3, n. 1",
+   "page": "PUF34T2.p549",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Les Grands vous imiteront, selon leurs forces ; tous les Citoyens suivront , à proportion de leur état.",
+   "source": "Les proches parens du Roi veulent imiter sa ma- „ gnificence, les Grands celle des parens du Roi: les „ gens médiocres veulent égaler les Grands; car qui „ est-ce qui se fait justice? les petits veulent passer „ pour médiocres. Tout le monde fait plus qu'il „ ne peut;",
+   "reason": "Vattel takes Fénelon's cascade of ruinous imitation of the king's magnificence, quoted in Barbeyrac's note on sumptuary laws (DNG VIII.v.3), and corrects it point by point ('selon leurs forces', 'à proportion de leur état' against 'Tout le monde fait plus qu'il ne peut').",
+   "links": [
+    [
+     "Zotero p. 549",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=549"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n548/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3122,
+   "unit": "Dial.46",
+   "at": [
+    [
+     "t",
+     455,
+     775
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. IX § 4, n. 2",
+   "page": "PUF34T2.p431",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Règlez les goûts de vos Sujets ; tout suivra de soi - même : Et pour règler leurs goûts , procurez leur une bonne éducation : C'est la base de toute bonne Police dans un Etat, le principe fécond de ses avantages, de ses succès ; comme une mauvaise éducation est la source impure d'où découlent tous les malheurs publics.",
+   "source": "En effet, ce ne sont pas les Ordon- „ nances , mais les Mœurs, qui servent à régler un „ Etat. Ceux qui ont eû une mauvaise éducation, „ ne sont pas scrupule de violer les Loix les plus pré- „ cises: au lieu que les gens bien élevez se confor- „ ment de bon cœur à tous les établissemens hon- „ nêtes.",
+   "reason": "The Isocrates passage in Barbeyrac's note to DNG VII.ix.4, that morals formed by education rather than ordinances govern a state and bad education breeds disorder, is the argument of Vattel's second means against luxury.",
+   "links": [
+    [
+     "Zotero p. 431",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=431"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n430/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3123,
+   "unit": "Dial.46",
+   "at": [
+    [
+     "t",
+     545,
+     629
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VII ch. IX § 4, n. 1",
+   "page": "PUF34T2.p430",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "procurez leur une bonne éducation : C'est la base de toute bonne Police dans un Etat",
+   "source": "pour jetter les fondemens d'une bonne Politique, il faut commencer par l'Education des Enfans, & les rendre aussi vertueux qu'il est possible",
+   "reason": "Barbeyrac's note to DNG VII.ix.4 (the sovereign's care for public instruction) gives Plato's maxim that education is the foundation of good policy, which Vattel states in near-identical terms ('base de toute bonne Police').",
+   "links": [
+    [
+     "Zotero p. 430",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=430"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n429/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3124,
+   "unit": "Dial.46",
+   "at": [
+    [
+     "t",
+     545,
+     775
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VI ch. II § 6, n. 1",
+   "page": "PUF34T2.p248",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.3,
+   "status": "possible",
+   "step": "R2",
+   "passage": "procurez leur une bonne éducation : C'est la base de toute bonne Police dans un Etat, le principe fécond de ses avantages, de ses succès ; comme une mauvaise éducation est la source impure d'où découlent tous les malheurs publics.",
+   "source": "Une bonne Education est la source & le fondement de la vertu & de la Probité.",
+   "reason": "Plutarch's sentence in Barbeyrac's note to DNG VI.ii.4 shares the image of good education as 'source & fondement'; Vattel applies it to the state, and the commonplace may come from elsewhere.",
+   "links": [
+    [
+     "Zotero p. 248",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=248"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n247/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3125,
+   "unit": "Dial.47",
+   "at": [
+    [
+     "t",
+     595,
+     730
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. V § 3",
+   "page": "PUF34T2.p550",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Je vous promets, Comte, que je commencerai par bannir ce bon ton de ma Cour. Le souffle du mépris fera bientôt évanouir ces puérilités.",
+   "source": "Le vray moyen, ce seroit „ d'engendrer aux hommes le mespris de l'or & de „ la soye, comme de choses vaines & inutiles:",
+   "reason": "Right after quoting Montaigne I.43, Vattel's prince adopts its remedy as Barbeyrac quotes it on sumptuary laws (DNG VIII.v.3 note): breed contempt for the trifles, starting at court, instead of forbidding them.",
+   "links": [
+    [
+     "Zotero p. 550",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=550"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n549/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 3126,
+   "unit": "Dial.47",
+   "at": [
+    [
+     "t",
+     831,
+     984
+    ]
+   ],
+   "family": "Bb",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. VIII ch. V § 3, n. 6",
+   "page": "PUF34T2.p551",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.3,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Je ferai connoître hautement, que dans tout le cours de mon règne , personne ne pourra prétendre à une place , s'il ne s'est rendu capable de la remplir.",
+   "source": "Il ne devroit pas être permis à la „ Jeunesse, qui aspire aux Emplois Politiques, Ec- „ clésiastiques, ou Militaires, de passer dans l'Oisi- „ veté le tems de leur vie le plus propre à l'étude",
+   "reason": "Le Clerc's remark, quoted by Barbeyrac on laws against idleness (DNG VIII.v.3), ties young men's claim to public posts to their using their youth for study, as Vattel's prince makes posts depend on capacity to force a better education.",
+   "links": [
+    [
+     "Zotero p. 551",
+     "zotero://open-pdf/library/items/S7XSE8FS?page=551"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur02pufe/page/n550/mode/1up"
+    ]
+   ]
   }
  ]
 }

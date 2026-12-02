@@ -7,7 +7,8 @@
  "table": {
   "pass": "editions/vattel-essai-1747/passes/grotius-barbeyrac-1724.json",
   "steps": {
-   "R": "Reading pass: Claude Opus read each section of the Essai with the source and wrote the rows"
+   "R": "Reading pass: Claude Opus read each section of the Essai with the source and wrote the rows",
+   "R2": "Reading pass of 2026-12-02: Claude Opus read each section of the Dissertation and each page of the Dialogue with the source and wrote the rows"
   },
   "description": "Reuse of the source in the edition, found by Claude Opus reading the whole edition with the source (candidate pages by vocabulary for the French sources; Wolff searched by the reader). status match: confidence >= 0.5; possible: 0.3-0.5. Source passages are quoted from the transcription (long s as s, line-end hyphens joined).",
   "sourceLabel": "source (transcription)"
@@ -1546,6 +1547,303 @@
     "reason": "'Anonyme, ou de (feu) Mr. de Leibniz' is Barbeyrac's standing formula, repeated in several notes including the Pufendorf note Vattel cites at E.26, so nothing ties it to this Grotius note.",
     "date": "2026-11-20"
    }
+  },
+  {
+   "id": 4040,
+   "unit": "Diss.6",
+   "at": [
+    [
+     "t",
+     172,
+     335
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius-Barbeyrac, Le droit de la guerre et de la paix (1724)",
+   "locus": "Liv. I ch. I § 10",
+   "page": "GRO24T1.p102",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "R2",
+   "passage": "Cette faculté de l'ame nous découvre la convenance, ou la disconvenance, qui se trouve entre les actions libres, & la nature des choses & de l'homme en particulier",
+   "source": "il consiste dans certains principes de (1) la Droite Raison, qui nous sont connoître qu'une Action est moralement honnête (2) ou deshonnête, selon la convenance ou la disconvenance nécessaire qu'elle a",
+   "reason": "Grotius' definition (I.1.10.1, continued on p. 103 'avec une Nature Raisonnable & Sociable; & par conséquent que DIEU... ordonne ou défend'): right reason shows good and evil by the convenance or disconvenance of an action with rational nature; Vattel keeps the sequence reason, convenance/disconvenance, good and evil, God's will.",
+   "links": [
+    [
+     "Zotero p. 102",
+     "zotero://open-pdf/library/items/S9FQXVJC?page=102"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n101/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 4041,
+   "unit": "Diss.6",
+   "at": [
+    [
+     "t",
+     548,
+     603
+    ]
+   ],
+   "family": "Bb",
+   "work": "Grotius-Barbeyrac, Le droit de la guerre et de la paix (1724)",
+   "locus": "Liv. I ch. I § 10, n. 14",
+   "page": "GRO24T1.p105",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "rapports qui sont le bien & le mal, le bon & le mauvais",
+   "source": "La distinction du Bien & du Mal Moral, de la Vertu & du Vice, aiant pour base la convenance ou disconvenance nécessaire que nous appercevons entre certaines idées, fondees sur la nature même des choses",
+   "reason": "Barbeyrac's note grounds moral good and evil in the necessary convenance or disconvenance perceived between ideas founded on the nature of things, as Vattel grounds good and evil in these 'rapports'.",
+   "links": [
+    [
+     "Zotero p. 105",
+     "zotero://open-pdf/library/items/S9FQXVJC?page=105"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n104/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 4042,
+   "unit": "Diss.15",
+   "at": [
+    [
+     "t",
+     1585,
+     1926
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius-Barbeyrac, Le droit de la guerre et de la paix (1724)",
+   "locus": "Liv. II ch. XI § 5",
+   "page": "GRO24T1.p458",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Les Loix civiles ont prévenu cet abus, en déterminant un âge, avant lequel un homme est mineur ; c'est-à-dire qu'il est censé incapable de contracter; & elles ont fixé l'époque de sa majorité, au tems où l'expérience fait voir que les sujets de l'Etat ont communément atteint le degré de raison suffisant pour régir eux-mêmes leurs affaires.",
+   "source": "De dire maintenant, en quel tems un Enfant commence à avoir l'usage de la Raison, c'est sur quoi on ne sauroit établir de régle fixe: mais il faut en juger par la conduite ordinaire de chaque Enfant en particulier, ou bien par ce que l'on remarque ordinairement dans chaque Païs.",
+   "reason": "Grotius (DGP II.11.5): no fixed rule for when a child has the use of reason; judge by the individual or by what is usual in each country, and civil laws annul minors' promises; the same example of minority.",
+   "links": [
+    [
+     "Zotero p. 458",
+     "zotero://open-pdf/library/items/S9FQXVJC?page=458"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n457/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 4043,
+   "unit": "Diss.20",
+   "at": [
+    [
+     "t",
+     1037,
+     1117
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius-Barbeyrac, Le droit de la guerre et de la paix (1724)",
+   "locus": "Préface du traducteur § 1",
+   "page": "GRO24T1.p10",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Cependant cette même partie de la Philosophie, est aujourd'hui la plus négligée.",
+   "source": "le premier qui aît été fait pour réduire en Systême la plus belle & la plus utile des Sciences Humaines, mais malheureusement la plus négligée.",
+   "reason": "Barbeyrac's preface to Grotius calls natural law 'la plus belle & la plus utile des Sciences Humaines, mais malheureusement la plus négligée'; Vattel pairs 'plus utile' and 'la plus négligée' in the same way.",
+   "links": [
+    [
+     "Zotero p. 10",
+     "zotero://open-pdf/library/items/S9FQXVJC?page=10"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n9/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 4044,
+   "unit": "Dial.21",
+   "at": [
+    [
+     "t",
+     158,
+     430
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius-Barbeyrac, Le droit de la guerre et de la paix (1724)",
+   "locus": "Liv. II ch. IV § 8",
+   "page": "GRO24T1.p323",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "vous semblez craindre ce que tous les hommes regardent comme le plus grand des biens, comme un état presque au dessus de la Condition humaine. LE PRINCE. La Couronne n'est point un Bénéfice, destiné à l'avantage particulier du Possesseur ; je la considère comme une Charge",
+   "source": "Pour ce qui est de la Souveraineté , quoi qu'on en fasse ordinairement beaucoup de cas , on doit savoir que (2) c'est un grand fardeau , & un emploi dont on ne peut s'aquitter mal , sans s'exposer manifestement à la colére de DIEU.",
+   "reason": "Both set the common esteem of sovereignty as a great good against the view that it is a heavy burden or charge (Grotius II.4.8).",
+   "links": [
+    [
+     "Zotero p. 323",
+     "zotero://open-pdf/library/items/S9FQXVJC?page=323"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n322/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 4045,
+   "unit": "Dial.28",
+   "at": [
+    [
+     "t",
+     240,
+     360
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius-Barbeyrac, Le droit de la guerre et de la paix (1724)",
+   "locus": "Liv. II ch. XX § 50, n. 10",
+   "page": "GRO24T2.p116",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "gardez-vous sur-tout de leur prêter l'oreille, quand ils imploreront vôtre puissance, pour persécuter leurs Adversaires.",
+   "source": "les Orthodoxes avoient été les aggresseurs: car ce furent eux qui implorérent le bras séculier de Constantin contre l'Arianisme, avant que les Ariens eussent emploié aucune voie de fait.",
+   "reason": "In Grotius II.20.50 on persecution, Barbeyrac's note blames churchmen who 'implorérent le bras séculier' against their adversaries, the conduct Vattel warns the prince against.",
+   "links": [
+    [
+     "Zotero p. 116",
+     "zotero://open-pdf/library/items/LL8RR8X3?page=116"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n115/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 4046,
+   "unit": "Dial.28",
+   "at": [
+    [
+     "t",
+     516,
+     611
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius-Barbeyrac, Le droit de la guerre et de la paix (1724)",
+   "locus": "Liv. II ch. XX § 50",
+   "page": "GRO24T2.p117",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "R2",
+   "passage": "Il n'appartient qu'à l'erreur, à la mauvaise foi, de s'appuyer sur la violence & la contraînte.",
+   "source": "l'opinion contraire à la leur, & pour attirer à leur parti par la violence, par les coups, par les prisons, ceux qu'ils n'avoient pû persuader par des discours. (11) En quoi, ajoûte-t-il, cette Hérésie fait bien voir, qu'elle n'est point pieuse, ni religieuse.",
+   "reason": "Grotius II.20.50 reports Athanasius' argument that heresy betrays itself by using violence where it cannot persuade; Vattel makes violence and constraint the mark of error.",
+   "links": [
+    [
+     "Zotero p. 117",
+     "zotero://open-pdf/library/items/LL8RR8X3?page=117"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n116/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 4047,
+   "unit": "Dial.28",
+   "at": [
+    [
+     "t",
+     875,
+     948
+    ]
+   ],
+   "family": "Bb",
+   "work": "Grotius-Barbeyrac, Le droit de la guerre et de la paix (1724)",
+   "locus": "Liv. II ch. XX § 50, n. 11",
+   "page": "GRO24T2.p117",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "R2",
+   "passage": "La Vérité se persuade ; elle n'entre point dans les ames par la violence.",
+   "source": "Il ajoûte, que c'est le propre de la Piété, d'emploier non les voies de la Contrainte, mais celles de la Persuasion",
+   "reason": "Barbeyrac's note 11 to Grotius II.20.50 states that true piety uses persuasion, not constraint, the maxim Vattel puts as 'La Vérité se persuade'.",
+   "links": [
+    [
+     "Zotero p. 117",
+     "zotero://open-pdf/library/items/LL8RR8X3?page=117"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n116/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 4048,
+   "unit": "Dial.29",
+   "at": [
+    [
+     "t",
+     480,
+     553
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius-Barbeyrac, Le droit de la guerre et de la paix (1724)",
+   "locus": "Liv. II ch. XX § 49",
+   "page": "GRO24T2.p113",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "R2",
+   "passage": "la vraie Religion ne peut jamais rien éxiger au préjudice du bien public.",
+   "source": "il n'y a rien, dis-je, dans cette sainte Doctrine, qui nuise à la Société Humaine; ou plûtôt il n'y a rien qui ne tende à l'avantage commun des Hommes.",
+   "reason": "Grotius II.20.49 argues that the Christian religion contains nothing harmful to society and everything for the common good, the principle the Prince draws from the Count's argument.",
+   "links": [
+    [
+     "Zotero p. 113",
+     "zotero://open-pdf/library/items/LL8RR8X3?page=113"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n112/mode/1up"
+    ]
+   ]
   }
  ]
 }
