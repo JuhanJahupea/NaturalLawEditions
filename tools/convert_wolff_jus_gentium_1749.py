@@ -25,6 +25,20 @@ def unit_head(s):
 
 X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'])
 write_text(ED, D['titles'], X.units)
+# divergences: from passes (editions/<ed>/passes/divergences-<text id>.json)
+div, div_sources = [], []
+for t in TEXTS:
+    P = load_pass(ED, 'divergences-' + t[1])
+    if P: div += P['items']; div_sources.append(P['source'])
+if div:
+    order = {u['id']: i for i, u in enumerate(X.units)}
+    div.sort(key=lambda d: (order[d['unit']], -d['severity']))
+    dump({'format': 'nle-layer/1', 'edition': ED, 'layer': 'divergences', 'kind': 'comments',
+          'description': "Places where Grotius answers the question of a section and Wolff answers it differently: he could have used Grotius "
+                         "(and sometimes used part of him) and made a different or opposite point. Sources: %s. "
+                         "relation: diverges or partly. severity: 3 incompatible answers, 2 different ground or a condition that changes cases, 1 a qualification. "
+                         "Machine judgements, not checked by hand." % '; '.join(div_sources),
+          'items': div}, os.path.join(ROOT, 'editions', ED, 'layers', 'divergences.json'))
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
 cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
 provenance(ED, 'texts/wolff-jus-gentium-1749/JG.json and WJG_praef_prol.json via tools/transcription/jg_data.py', [('data.json', DATA)])

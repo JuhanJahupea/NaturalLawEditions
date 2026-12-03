@@ -52,7 +52,8 @@
       "panelNote": "Drake's translation (1934), revised by Ahnert (Liberty Fund, 2017), p. {page}; made from the edition of 1764. Sentence alignment by machine.",
       "toggle": false
     },
-    {"id": "glosses", "file": "layers/glosses.json", "kind": "glosses", "label": "Translations", "default": true, "tooltip": "English translations of the German terms Wolff gives and of one Greek phrase. Dotted underline in the text: hover to read; the list follows each section."}
+    {"id": "glosses", "file": "layers/glosses.json", "kind": "glosses", "label": "Translations", "default": true, "tooltip": "English translations of the German terms Wolff gives and of one Greek phrase. Dotted underline in the text: hover to read; the list follows each section."},
+    {"id": "divergences", "file": "layers/divergences.json", "kind": "comments", "label": "Divergences", "default": true, "tooltip": "Places where Grotius answers the question of the section and Wolff answers it differently: he could have used Grotius, and made a different or opposite point. Shown as notes under the section.", "chip": "≠", "chipTitle": "Grotius answers this question differently", "sourceTag": "Grotius", "baseTag": "Wolff", "family": "G"}
   ],
   "reuse": {
     "baseTag": "Wolff",
