@@ -3,7 +3,7 @@
 # texts/burlamaqui-droit-politique-1751/<SIGLUM>.json (nle-transcription/1).
 #  - every canvas of the text has a file; printed page = canvas - offset (T1: 6, T2: 2);
 #  - markers: each Part and chapter once; in each chapter the §§ run 1..n, each once, in order; n against the chapters of
-#    the English (work/en/pdp_en.json, chapters counted in order);
+#    the English (work/en/pdp_en.json);
 #  - the catchword leads into the next page;
 #  - agreement with MDZ's OCR of the same canvas (work/scans/ocr/<SIGLUM>/NNNN.txt; words of six letters or more, long s and
 #    f as one letter, u/v and i/j as one letter, accents folded).
@@ -51,12 +51,13 @@ part = chap = 0; got = collections.OrderedDict(); last = None; probs = []
 for SIG, s, k, n in seq:
     if k == 'PART': part = n; chap = 0
     elif k == 'CHAP':
-        chap = n; key = 'P%d.%d' % (part, chap)
+        chap = n; key = 'P%d.%s' % (part, chap)
         if key in got: probs.append(('chapter twice', key, SIG, s))
         got[key] = []; last = 0
     else:
-        key = 'P%d.%d' % (part, chap)
+        key = 'P%d.%s' % (part, chap)
         if n == last: continue                                   # a marker repeated at the top of a page
+        if n == 1 and last > 2: chap = '%sbis' % chap; key = 'P%d.%s' % (part, chap); got[key] = []; last = 0   # a numbering restart
         if n != last + 1: probs.append(('§ order', key, last, n, SIG, s))
         got.setdefault(key, []).append(n); last = n
 for key, v in got.items():

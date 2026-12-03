@@ -1,0 +1,114 @@
+{
+  "format": "nle-edition/1",
+  "id": "burlamaqui-droit-politique-1751",
+  "version": "1.0",
+  "changed": "2026-12-03",
+  "author": "Jean-Jacques Burlamaqui",
+  "title": "Principes du droit politique",
+  "short": "Droit politique · 1751",
+  "imprint": "Amsterdam: Zacharie Chatelain, 1751. 2 vols",
+  "date": "1751",
+  "lang": "fr",
+  "witness": {
+    "copy": "Bayerische Staatsbibliothek, Munich: tome I bsb10040032, tome II bsb10040033 (MDZ scans)",
+    "contents": "Tome I: Parties I–III (canvases 7–309, pp. 1–303); tome II: Partie IV (canvases 3–222, pp. 1–220). The tables of chapters and the title pages are left out of the text.",
+    "note": "The base is the Amsterdam printing of 1751, the copy the collection already cited. The Geneva printing of the same year (Barrillot), which Korkman names as the original, is not collated (docs/NLEC_PLAN.md, decisions of 2026-12-02). Part II has no chapter VII in the print: chapter VI is followed by VIII; the table of tome I calls it VII. Part IV, chapter VIII, numbers its section on neutrality from § I again: those §§ are P4.8bis."
+  },
+  "transcription": "Vision transcription of the page images, one diplomatic file per canvas (texts/burlamaqui-droit-politique-1751/PDP51T1.json, PDP51T2.json); reading text with long s resolved and line-end hyphens joined. Catchwords, running heads and the half-titles over the first page of each Part are left out.",
+  "text": "text.json",
+  "aliases": {},
+  "divisions": [
+    {
+      "key": "P1",
+      "label": "Partie I · De la Société civile et de la Souveraineté en général",
+      "chapters": true,
+      "unitLabel": "I.{chap} § {n}",
+      "unitMark": "§",
+      "cite": "{prefix}, part. I, chap. {chap}, § {n}{page}."
+    },
+    {
+      "key": "P2",
+      "label": "Partie II · Des formes de gouvernement, de l'acquisition et de la perte de la Souveraineté",
+      "chapters": true,
+      "unitLabel": "II.{chap} § {n}",
+      "unitMark": "§",
+      "cite": "{prefix}, part. II, chap. {chap}, § {n}{page}."
+    },
+    {
+      "key": "P3",
+      "label": "Partie III · Des parties essentielles de la Souveraineté",
+      "chapters": true,
+      "unitLabel": "III.{chap} § {n}",
+      "unitMark": "§",
+      "cite": "{prefix}, part. III, chap. {chap}, § {n}{page}."
+    },
+    {
+      "key": "P4",
+      "label": "Partie IV · Des droits de la Souveraineté à l'égard des Etats étrangers, de la guerre et des traités",
+      "chapters": true,
+      "unitLabel": "IV.{chap} § {n}",
+      "unitMark": "§",
+      "cite": "{prefix}, part. IV, chap. {chap}, § {n}{page}."
+    }
+  ],
+  "layers": [
+    {
+      "id": "english",
+      "file": "layers/english.json",
+      "kind": "translation",
+      "label": "English",
+      "panelNote": "Thomas Nugent's translation (1752), as printed in London 1763, edited by Petter Korkman (Liberty Fund, 2006), p. {page}. Sentence alignment by machine.",
+      "toggle": false
+    }
+  ],
+  "reuse": {
+    "baseTag": "Burlamaqui",
+    "sourceLabel": "source (transcription)",
+    "noteLabel": "(Barbeyrac's note)",
+    "families": []
+  },
+  "viewer": {
+    "brand": "Burlamaqui, Droit politique · 1751",
+    "start": "P1.1.1",
+    "searchPlaceholder": "Search, or go to II.3 § 4",
+    "unitsWord": "§§",
+    "chapterWord": "Chapitre",
+    "citePrefix": "Burlamaqui, Principes du droit politique (Amsterdam 1751)",
+    "citePage": ", t. {vol}, p. {printed}",
+    "pageLink": {
+      "url": "https://www.digitale-sammlungen.de/en/view/{bsb}?page={scan}",
+      "title": "Open the MDZ copy at the same page (t. {vol}, p. {printed})"
+    },
+    "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> {vol} p. {printed} </span>",
+    "volumes": {
+      "T1": {
+        "label": "I",
+        "bsb": "bsb10040032",
+        "pageMark": "t. I"
+      },
+      "T2": {
+        "label": "II",
+        "bsb": "bsb10040033",
+        "pageMark": "t. II"
+      }
+    },
+    "goto": [
+      {
+        "re": "^(?:p(?:art)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:ch\\.?\\s*)?(\\d+(?:bis)?)[\\s.,§]+(\\d+)$",
+        "id": "P1.{1}.{2}"
+      },
+      {
+        "re": "^(?:p(?:art)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:ch\\.?\\s*)?(\\d+(?:bis)?)[\\s.,§]+(\\d+)$",
+        "id": "P2.{1}.{2}"
+      },
+      {
+        "re": "^(?:p(?:art)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:ch\\.?\\s*)?(\\d+(?:bis)?)[\\s.,§]+(\\d+)$",
+        "id": "P3.{1}.{2}"
+      },
+      {
+        "re": "^(?:p(?:art)?\\.?\\s*)?(?:4|IV)[\\s.,]+(?:ch\\.?\\s*)?(\\d+(?:bis)?)[\\s.,§]+(\\d+)$",
+        "id": "P4.{1}.{2}"
+      }
+    ]
+  }
+}
