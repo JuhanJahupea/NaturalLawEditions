@@ -8,7 +8,9 @@ from paths import ROOT, WORK
 R = ROOT
 B = WORK
 out = sys.argv[1]; os.makedirs(out + '/in', exist_ok=True)
-EDS = ['vattel-1773', 'burlamaqui-1747', 'vattel-essai-1747']
+EDS = ['vattel-1773', 'burlamaqui-1747', 'vattel-essai-1747', 'burlamaqui-droit-politique-1751']
+# optional second argument: the editions whose units are searched (default all), e.g. burlamaqui-droit-politique-1751
+ONLY = sys.argv[2].split(',') if len(sys.argv) > 2 else EDS
 norm = lambda s: re.sub(r'\s+', ' ', s.lower().replace('ſ', 's').replace('æ', 'ae').replace('œ', 'oe').replace('j', 'i').replace('v', 'u'))
 def model(texts):
     c = collections.Counter(); 
@@ -51,7 +53,7 @@ def stretches(t):
             out.append([a, b, 'grc'])
     return sorted(out)
 batches = []; cur = []; n = 0; stats = collections.Counter()
-for ed in EDS:
+for ed in ONLY:
     for u in json.load(open('%s/editions/%s/text.json' % (R, ed)))['units']:
         parts = [('t', u.get('text', ''))] + [('n%d' % i, x['text']) for i, x in enumerate(u.get('notes', []))]
         cands = []

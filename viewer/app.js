@@ -68,7 +68,9 @@ function build(T,data,tables,incoming){
   // a row of another edition whose source is this edition, or a later text that repeats this edition's unit
   let u=tb.to===ED?r.toUnit:null,via='';
   if(!u&&r.repeats&&r.repeats.edition===ED){u=r.repeats.unit;via=textShort(tb.to)+' '+(((CAT.texts||[]).find(x=>x.id===tb.to)||{}).date||'')}
-  if(!u)return;const o=Object.assign(rowObj(r,tb),{from:tb.from,toUnit:u,via});INROWS.push(o);(IN[u]=IN[u]||[]).push(o)}));
+  if(!u)return;
+  // a derivative table into this edition: this edition is the later text, and the row's edition the earlier one it repeats
+  const o=Object.assign(rowObj(r,tb),{from:tb.from,toUnit:u,via,earlier:tb.direction==='derivative'&&tb.to===ED});INROWS.push(o);(IN[u]=IN[u]||[]).push(o)}));
  const EN={};
  M.layers.forEach(l=>{const L=data[l.id];LAYS.push(l);if(!LAY[l.kind])LAY[l.kind]=l;
   if(l.kind==='variants')L.items.forEach(v=>{const e=ex(v.unit);
@@ -263,7 +265,9 @@ function select(sid,ids){const s=byId[sid];if(!s)return;st.sel=sid;save();docume
  const more=focus&&all.length>rs.length?`<p><button class="btn" data-all="${sid}">All ${all.length} sources for this section</button></p>`:'';
  const vars=(s.vars||[]).map(varCard).join('');
  const ins=focus?[]:(IN[sid]||[]).filter(visIn);
- const inH=ins.length?`<h3 class="ph">Reused in other editions</h3>`+rowsTable('in:'+sid,ins,['there','label','conf','theirs']):'';
+ const insE=ins.filter(r=>r.earlier),insL=ins.filter(r=>!r.earlier);
+ const inH=(insE.length?`<h3 class="ph">Taken from an earlier edition</h3>`+rowsTable('ine:'+sid,insE,['thence','label','conf','theirsE']):'')+
+  (insL.length?`<h3 class="ph">Reused in other editions</h3>`+rowsTable('in:'+sid,insL,['there','label','conf','theirs']):'');
  // a whole section opens with the cards folded if the reader folded them last
  const fold=!focus&&!!st.fold,cards=rs.map(r=>rowHTML(r,false,fold)).join('');
  panel(`<h2>${lbl(s.id)}</h2><div class="sub">${esc(s.margin)}</div>${foldBar(rs.length+(focus?0:(s.vars||[]).length))}${rs.length?cards:'<p class="empty">No source shown for this section with the current filters.</p>'}${more}${hidden?`<p class="empty">${hidden} more hidden by filters (possible matches, commonplaces, attributed rows, or a source or layer switched off).</p>`:''}${focus?'':vars}${inH}`);
@@ -283,6 +287,8 @@ const COLS={
  here:{label:'Unit',key:r=>unitKey(M,r.toUnit),html:r=>`<a href="#${r.toUnit}">${esc(lbl(r.toUnit))}</a>`},
  there:{label:'Reused in',key:r=>[r.from,...unitKey(MAN[r.from],r.sec)],html:r=>xref(r.from,r.sec)+(r.via?` <span class="via">through ${esc(r.via)}</span>`:'')},
  theirs:{label:'Passage reused',key:r=>r.sp,html:r=>`<span class="pas">${esc(r.sp)}</span>`},
+ thence:{label:'Taken from',key:r=>[r.from,...unitKey(MAN[r.from],r.sec)],html:r=>xref(r.from,r.sec)},
+ theirsE:{label:'Earlier passage',key:r=>r.sp,html:r=>`<span class="pas">${esc(r.sp)}</span>`},
  iunit:{label:'Unit',key:r=>unitKey(M,r.sec),html:r=>`<a href="#${r.sec}">${esc(lbl(r.sec))}</a>`},
  dvsrc:{label:'Source',key:r=>r.d.src+' '+(r.d.w||''),html:r=>`<span class="fam" style="--c:var(--f${r.d.fam||(LAY.comments||{}).family||''})">${esc(r.d.fam||(LAY.comments||{}).family||'')}</span> ${esc(r.d.src)}${r.d.w?' · '+esc(r.d.w):''}`},
  dvrel:{label:'Relation',key:r=>-(r.d.sev||0),html:r=>esc(r.d.rel||'')+(r.d.sev?` · ${r.d.sev}`:'')},

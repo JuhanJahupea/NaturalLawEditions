@@ -53,6 +53,19 @@
       "lang": "la",
       "status": "working edition",
       "menu": "Wolff, Jus gentium 1749"
+    },
+    {
+      "id": "burlamaqui-droit-politique-1751",
+      "path": "editions/burlamaqui-droit-politique-1751/",
+      "author": "Jean-Jacques Burlamaqui",
+      "authorShort": "Burlamaqui",
+      "title": "Principes du droit politique",
+      "short": "Droit politique · 1751",
+      "imprint": "Amsterdam: Zacharie Chatelain, 1751. 2 vols",
+      "date": "1751",
+      "lang": "fr",
+      "status": "working edition",
+      "menu": "Burlamaqui, Droit politique 1751"
     }
   ],
   "texts": [
@@ -79,19 +92,6 @@
       "date": "1748",
       "lang": "la",
       "layer": "Google Books OCR, cleaned. Working French by machine."
-    },
-    {
-      "id": "burlamaqui-droit-politique-1751",
-      "sigla": [
-        "BUR51",
-        "PDP51"
-      ],
-      "author": "Jean-Jacques Burlamaqui",
-      "title": "Principes du droit politique",
-      "imprint": "Amsterdam, 1751. 2 vols",
-      "date": "1751",
-      "lang": "fr",
-      "layer": "MDZ OCR (bsb10040032/33)."
     },
     {
       "id": "grotius-barbeyrac-1724",
@@ -552,8 +552,7 @@
       "path": "reuse/vattel-1773__burlamaqui-droit-politique-1751.json",
       "from": "vattel-1773",
       "to": "burlamaqui-droit-politique-1751",
-      "rows": 382,
-      "repeats": "burlamaqui-1747"
+      "rows": 382
     },
     {
       "path": "reuse/vattel-1773__grotius-barbeyrac-1724.json",
@@ -802,6 +801,24 @@
       "from": "wolff-jus-gentium-1749",
       "to": "wolff-institutiones-1750",
       "rows": 344
+    },
+    {
+      "path": "reuse/burlamaqui-droit-politique-1751__pufendorf-barbeyrac-1734.json",
+      "from": "burlamaqui-droit-politique-1751",
+      "to": "pufendorf-barbeyrac-1734",
+      "rows": 886
+    },
+    {
+      "path": "reuse/burlamaqui-droit-politique-1751__pufendorf-devoirs-barbeyrac-1756.json",
+      "from": "burlamaqui-droit-politique-1751",
+      "to": "pufendorf-devoirs-barbeyrac-1756",
+      "rows": 217
+    },
+    {
+      "path": "reuse/burlamaqui-droit-politique-1751__grotius-barbeyrac-1724.json",
+      "from": "burlamaqui-droit-politique-1751",
+      "to": "grotius-barbeyrac-1724",
+      "rows": 567
     }
   ],
   "skeletons": [
