@@ -2,7 +2,7 @@
 # Devoirs 1756) and Grotius (1724), with Barbeyrac's notes.
 #   pdp_div.py screen <out dir> [units per batch]: screen batches (PDP_DIV_SCREEN_PROMPT.md). Items: the §§ with a reuse row
 #     (match or possible) in the pass files. Candidates: the source segments of the §'s own rows (a section's text or its notes),
-#     then those of the §§ on each side; at most 8, each cut at 3000 characters. Every segment, whole: <work>/pdp_reuse/segments.json.
+#     at most 4 (most rows first), each cut at 2500 characters. Every segment, whole: <work>/pdp_reuse/segments.json.
 #   pdp_div.py verify <screen dir> <out dir>: the flagged pairs (same question, diverges or partly, confidence >= 0.5) in batches of
 #     8 for PDP_DIV_VERIFY_PROMPT.md, each with the whole segment (cut at 15000 characters).
 #   pdp_div.py write <verify dir> <date> [--write]: the kept verdicts (confidence >= 0.5) ->
@@ -33,13 +33,12 @@ if MODE == 'screen':
     items = []
     for uid in ORDER:
         if uid not in own: continue
-        i = ORDER.index(uid); cand = list(own[uid]); why = {c: 'own rows' for c in cand}
-        for nb in (ORDER[i - 1] if i else None, ORDER[i + 1] if i + 1 < len(ORDER) else None):
-            for c in own.get(nb, []):
-                if c not in why: cand.append(c); why[c] = 'rows of a neighbouring §'
-        cand = cand[:8]; u = U[uid]
+        # the §'s own source segments, most rows first, at most four (the neighbours' segments are left out: the PDP copies
+        # its sources closely, and its §§ have many rows)
+        cnt = collections.Counter({c: len(lab[(uid, c)]) for c in own[uid]})
+        cand = [c for c, _ in cnt.most_common(4)]; why = {c: 'own rows' for c in cand}; u = U[uid]
         items.append({'burlamaqui_id': uid, 'burlamaqui_text': u['text'],
-                      'candidates': [{'key': c, 'source': SEG[c]['src'], 'locus': SEG[c]['locus'] + (" (Barbeyrac's notes)" if SEG[c]['notes'] else ''), 'text': cap(SEG[c]['text'], 3000), 'reuse': lab.get((uid, c), []), 'why': why[c]} for c in cand]})
+                      'candidates': [{'key': c, 'source': SEG[c]['src'], 'locus': SEG[c]['locus'] + (" (Barbeyrac's notes)" if SEG[c]['notes'] else ''), 'text': cap(SEG[c]['text'], 2500), 'reuse': lab.get((uid, c), []), 'why': why[c]} for c in cand]})
     for b in range(0, len(items), per): json.dump(items[b:b + per], open('%s/in/d%03d.json' % (out, b // per), 'w'), ensure_ascii=False)
     print(len(items), 'items;', sum(len(x['candidates']) for x in items), 'pairs;', (len(items) + per - 1) // per, 'batches')
     sys.exit()

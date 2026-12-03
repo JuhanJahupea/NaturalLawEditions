@@ -112,6 +112,24 @@ for r in sorted(rows, key=lambda r: (order[r['unit']], r['at'][0][0], r['at'][0]
         part = next((p for p, h in [('t', U[r['unit']]['text'])] + [('n%d' % i, n['text']) for i, n in enumerate(U[r['unit']].get('notes', []))] if nm['cue'] in h), None)
         if part: attrs.append({'text': TID[k], 'unit': r['unit'], 'page': r['page'], 'passage': r['passage'], 'source': r['source'], 'form': nm['form'],
                                'cue': nm['cue'], 'cuePart': part, 'confidence': conf, 'reason': r['reason']})
+# rows the second reader marked weak or dropped and whose reason names the section that holds what Burlamaqui takes,
+# written anew against that section by Claude Opus (<check dir>/replace/out.json): step K2
+RP = os.path.join(CD, 'replace', 'out.json')
+for it in (json.load(open(RP))['rows'] if os.path.exists(RP) else []):
+    sid = it.get('seg'); u = U.get(it.get('unit'))
+    if not u or sid not in SEG: stat['K2 not placed'] += 1; continue
+    at, vp = place(u, it.get('passage', '')); b = find(SEG[sid]['text'], it.get('source_passage', ''))
+    lab = (it.get('label') or '').lower()
+    if not at or not b or lab not in LABELS: stat['K2 not placed'] += 1; continue
+    k = SEG[sid]['src']; conf = max(0.3, round(float(it.get('confidence', 0.5)), 2)); pg = page_of(sid, b[0])
+    if any(x['unit'] == u['id'] and x['page'] == pg and x['passage'] == vp for x in out[k]): stat['K2 repeat'] += 1; continue
+    row = {'unit': u['id'], 'at': at, 'family': 'Bb' if SEG[sid]['notes'] else ('G' if k == 'GRO24' else 'P'),
+           'work': WORK[k], 'locus': SEG[sid]['locus'] + ((', n. %s' % note_mark(sid, b[0]).strip('()')) if SEG[sid]['notes'] and note_mark(sid, b[0]) else ''),
+           'page': pg, 'inNote': at[0][0] != 't', 'label': lab, 'confidence': conf, 'status': 'match' if conf >= 0.5 else 'possible', 'step': 'K2',
+           'passage': vp, 'source': SEG[sid]['text'][b[0]:b[1]], 'reason': it.get('reason', ''), 'links': links(pg)}
+    if SEG[sid]['notes']: row['sourcePart'] = 'barbeyrac_note'
+    out[k].append(row); stat['K2'] += 1
+for k in out: out[k].sort(key=lambda r: (order[r['unit']], r['at'][0][0], r['at'][0][1]))
 print('verdicts', dict(stat)); print({k: (len(v), dict(collections.Counter(x['status'] for x in v))) for k, v in out.items()}, 'attributions', len(attrs))
 if '--write' in sys.argv:
     pdir = os.path.join(ROOT, 'editions', ED, 'passes'); os.makedirs(pdir, exist_ok=True)
@@ -120,7 +138,8 @@ if '--write' in sys.argv:
              'table': {'pass': 'editions/%s/passes/%s.json' % (ED, TID[k]),
                        'steps': {'S': 'Shared wording: rare word 5-grams, then word alignment (tools/transcription/pdp_shared.py)',
                                  'J': "The §§ whose source in Korkman's notes no shared wording covers, and the §§ near a source section by vocabulary, read by Claude Sonnet",
-                                 'K': 'Every J row and a sample of S rows read again by Claude Opus: keep, weak (possible) or drop'},
+                                 'K': 'Every J row and a sample of S rows read again by Claude Opus: keep, weak (possible) or drop',
+                                 'K2': 'Rows the second reader marked weak or dropped because another section holds what Burlamaqui takes (often a note of Barbeyrac, or Pufendorf summarizing Grotius), written anew against that section by Claude Opus'},
                        'description': "Reuse of the source in Burlamaqui's Principes du droit politique (1751), with Barbeyrac's notes (family Bb). "
                                       'status match: confidence >= 0.5; possible: 0.3-0.5. Source passages are quoted from the transcription.',
                        'sourceLabel': 'source (transcription)'},

@@ -9,7 +9,14 @@ DATA = sys.argv[1]
 ED = 'burlamaqui-droit-politique-1751'
 MAN = load(os.path.join(ROOT, 'editions', ED, 'edition.json'))
 D = load(DATA)
-TEXTS = []   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse passes
+TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse passes
+    ('PUF34', 'pufendorf-barbeyrac-1734', 'Samuel Pufendorf', 'Le droit de la nature et des gens, trad. Jean Barbeyrac', 'Amsterdam, 1734. 2 vols', '1734', 'fr',
+     "Vision transcription (texts/pufendorf-barbeyrac-1734/). Barbeyrac's notes are credited to Barbeyrac (family Bb)."),
+    ('DEV56', 'pufendorf-devoirs-barbeyrac-1756', 'Samuel Pufendorf', "Les devoirs de l'homme et du citoyen, trad. Jean Barbeyrac", 'Amsterdam and Leipzig: Arkstée et Merkus, 1756. 2 vols', '1756', 'fr',
+     "Vision transcription (texts/pufendorf-devoirs-barbeyrac-1756/). Stands in for the earlier printings Burlamaqui used."),
+    ('GRO24', 'grotius-barbeyrac-1724', 'Hugo Grotius', 'Le droit de la guerre et de la paix, trad. Jean Barbeyrac', 'Amsterdam, 1724. 2 vols', '1724', 'fr',
+     "Vision transcription (texts/grotius-barbeyrac-1724/). Barbeyrac's notes are credited to Barbeyrac (family Bb)."),
+]
 EXTRA = {}
 
 def unit_head(s):

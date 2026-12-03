@@ -60,13 +60,53 @@
       "panelNote": "Thomas Nugent's translation (1752), as printed in London 1763, edited by Petter Korkman (Liberty Fund, 2006), p. {page}. Sentence alignment by machine.",
       "toggle": false
     },
-    {"id": "glosses", "file": "layers/glosses.json", "kind": "glosses", "label": "Translations", "default": true, "tooltip": "English translations of the Latin, Greek and other foreign-language passages, by Claude Opus. Dotted underline in the text: hover to read; the list follows each section."}
+    {
+      "id": "glosses",
+      "file": "layers/glosses.json",
+      "kind": "glosses",
+      "label": "Translations",
+      "default": true,
+      "tooltip": "English translations of the Latin, Greek and other foreign-language passages, by Claude Opus. Dotted underline in the text: hover to read; the list follows each section."
+    }
   ],
   "reuse": {
     "baseTag": "Burlamaqui",
     "sourceLabel": "source (transcription)",
     "noteLabel": "(Barbeyrac's note)",
-    "families": []
+    "families": [
+      {
+        "key": "P",
+        "label": "Pufendorf",
+        "color": "#2c4f86",
+        "dark": "#8fb0ea"
+      },
+      {
+        "key": "Bb",
+        "label": "Barbeyrac notes",
+        "chip": "Barbeyrac",
+        "color": "#8a5a00",
+        "dark": "#e3b65a"
+      },
+      {
+        "key": "G",
+        "label": "Grotius",
+        "color": "#2f6b4f",
+        "dark": "#7cc4a0"
+      },
+      {
+        "key": "Bu",
+        "label": "Burlamaqui 1747",
+        "chip": "Burlamaqui",
+        "color": "#7a3e8f",
+        "dark": "#c69ad2"
+      },
+      {
+        "key": "V",
+        "label": "Vattel",
+        "color": "#6a4c93",
+        "dark": "#b9a1e0"
+      }
+    ]
   },
   "viewer": {
     "brand": "Burlamaqui, Droit politique · 1751",
