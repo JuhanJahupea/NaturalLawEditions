@@ -44,6 +44,8 @@ def place(u, passage):
         if f: return [[p, f[0], f[1]]], h[f[0]:f[1]]
     return None, None
 
+# a note the judges read under one § and now attached to another (texts/burlamaqui-droit-politique-1751/README.md: t. I p. 107)
+MOVED = {'P2.1.33': 'P2.1.31'}
 rows, fails = [], collections.Counter()
 for i, r in enumerate(json.load(open(os.path.join(D, 'rows_S.json')))):
     rows.append(dict(r, key='S|%d' % i, step='S', named=None, so=SEG[r['seg']]['text'].find(r['source'])))
@@ -54,6 +56,7 @@ for f in sorted(glob.glob(os.path.join(D, 'out', 'j*.json'))):
         if not u or sid not in SEG: fails['unit or segment'] += 1; continue
         if lab not in LABELS: fails['label'] += 1; continue
         at, vp = place(u, it.get('passage', ''))
+        if not at and u['id'] in MOVED: u = U[MOVED[u['id']]]; at, vp = place(u, it.get('passage', ''))
         b = find(SEG[sid]['text'], it.get('source_passage', ''))
         if not at: fails['passage'] += 1; continue
         if not b: fails['source'] += 1; continue

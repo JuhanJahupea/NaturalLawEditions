@@ -23,6 +23,7 @@ def reading(s):
     s = re.sub(r'(\w)-(</i>)?\n(<i>)?(?=[a-zàâçéèêëîïôûùüæœ])', lambda m: m.group(1) + ('' if m.group(2) and m.group(3) else (m.group(2) or '') + (m.group(3) or '')), s)
     return re.sub(r'\s*\n\s*', ' ', s)
 secs, titles, cur = [], {}, None
+CALL = {('T1', 113, '(5)'): '(2)'}   # the print marks the note (5) and its call (2) (t. I p. 107, § 31)
 part = chap = 0
 for vol in ('T1', 'T2'):
     P = json.load(open(os.path.join(ROOT, 'texts', TID, 'PDP51%s.json' % vol)))['pages']
@@ -68,7 +69,7 @@ for vol in ('T1', 'T2'):
                 last_ = next((x for x in reversed(secs) if x['notes']), None)
                 if last_: last_['notes'][-1]['raw'] += '\n' + tx
                 continue
-            host = None; bare = re.sub(r'[()\s]', '', mk)
+            host = None; bare = re.sub(r'[()\s]', '', CALL.get((vol, s, mk), mk))
             for x in reversed(secs):
                 txt = ''.join(r[1] for r in x['raw'] if r[0] == 't' and r[2:] == (vol, s))
                 if mk and (mk in txt or (bare and re.search(r'\(\s*%s\s*\)|%s' % (re.escape(bare), re.escape(mk)), txt))): host = x; break
@@ -98,7 +99,7 @@ for x in secs:
     x['html'] = re.sub(r'\s*\x00(\d+)\x00\s*', lambda m: ' ' + pbs[int(m.group(1))], out)
     x['notes'] = [{'mark': n['mark'], 'html': re.sub(r'\s+', ' ', esc(reading(n['raw']))).strip()} for n in x['notes']]
     if x['kind'] == 'heading':
-        plain = re.sub(r'<[^>]+>', '', x['html'])
+        plain = html.unescape(re.sub(r'<[^>]+>', '', re.sub(r'<span class="pb"[^>]*>.*?</span>', '', x['html']))).strip()   # titles are plain text
         titles['P%d' % x['part'] if not x['chap'] else 'P%d.%s' % (x['part'], x['chap'])] = plain
 json.dump({'sections': secs, 'rows': [], 'titles': titles}, open(OUT, 'w'), ensure_ascii=False, indent=1)
 import collections

@@ -62,7 +62,7 @@ No. is the number in `docs/nlec-titles.json`.
 | Rank | No. | Book | Base (to debate at step 0) | Done in the collection |
 |---|---|---|---|---|
 | 1 | 39 | Wolff, *Jus gentium* (1749) | Halle 1749 | Done 2026-12-03: edition `wolff-jus-gentium-1749` (version 1.2), with the English, Grotius reuse and divergences, the *Institutiones* table. Liberty Fund translates the 1764 edition, not collated. |
-| 2 | 20 | Burlamaqui, *Principes du droit politique* (1751) | Geneva 1751 | MDZ OCR; 382 Vattel rows and 84 Burlamaqui 1747 rows point to it. Completes Liberty Fund's volume, whose other half is Burlamaqui 1747. |
+| 2 | 20 | Burlamaqui, *Principes du droit politique* (1751) | Amsterdam 1751 | Done 2026-12-03: edition `burlamaqui-droit-politique-1751` (version 1.0), with the English, reuse of Barbeyrac's Pufendorf, *Devoirs* and Grotius with his notes, divergences. The base is the Amsterdam printing the collection already cited; the Geneva printing is not collated. |
 | 3 | 28 | Vattel, the early pieces Liberty Fund prints with *The Law of Nations* | 1747; 1765 (= 1760) | Done 2026-12-02: the *Dissertation* and the *Dialogue* joined the *Essai* edition (version 1.3). |
 | 4 | 8 | Pufendorf, *De officio hominis et civis* (1673) | Lund 1673 | Barbeyrac's French transcribed (958 scans). |
 | 5 | 14 | Grotius, *De jure belli ac pacis* (1625) | 1625 or 1646 | Barbeyrac's French transcribed (1,099 scans). |
@@ -130,11 +130,13 @@ Measured on rank 3 (the Dissertation and the Dialogue, 53 pages, 49 units, 2026-
 
 Measured on rank 1, phases 1–2 (Wolff, *Jus gentium*, 2026-12-02): the edition, its links and the English layer took no agents. The reuse pass took 5.7M agent tokens in 42 agents: a pilot of 48 §§ against Grotius and Pufendorf 0.5M; Claude Sonnet judges on 626 §§ against Grotius 3.5M (about 5,600 a §); Claude Opus second reading of 516 rows 1.5M (about 2,800 a row); the *Institutiones* reader and the re-placing of 6 rows 0.2M. The pilot showed Pufendorf rows weak, and the Pufendorf pass was not run. Phase 3 (2026-12-03): translation flags 1.8M (Claude Sonnet, about 1,700 a unit); divergence screen 2.0M (Claude Sonnet, about 5,700 a § screened) and verification 0.7M (Claude Opus, about 7,000 a pair); glosses in the main loop. Agents cut off by the usage limit are not counted. The book's total: 10.2M, within the estimate.
 
+Measured on rank 2 (Burlamaqui, *Principes du droit politique*, 2026-12-03): 13.8M agent tokens in 79 agents, against an estimate of 13M. Transcription of 525 pages by Claude Sonnet 3.8M (about 7,200 a page); second reading of 157 pages by Claude Opus 0.9M; translation flags 1.1M (about 1,200 a §); reuse: Claude Sonnet judges on 267 §§ 2.0M (about 7,300 a §), Claude Opus second reading of 453 rows 1.5M (about 3,300 a row), re-placing of 46 rows 0.3M; divergence screen 3.2M (Claude Sonnet, 785 §§, about 4,100 a §) and verification 0.9M (Claude Opus, 99 pairs, about 9,600 a pair); glosses 0.1M. The rows from shared wording, the English layer and the build took no agents. Burlamaqui copies Barbeyrac's texts closely: shared wording found 1,330 rows before any reader.
+
 | Rank | Book | Size (est.) | Agent tokens (est.) |
 |---|---|---|---|
 | — | Before the first book: builder, OLL tool, language pairs | — | main loop only |
 | 1 | Wolff, *Jus gentium* | 849 pages, 1,068 §§ (measured) | done 2026-12-03: 10.2M |
-| 2 | Burlamaqui, *Droit politique* | ~500 pages, ~600 §§ | ~13M |
+| 2 | Burlamaqui, *Droit politique* | 525 pages, 935 §§ (measured) | done 2026-12-03: 13.8M |
 | 3 | Vattel, early pieces | 53 pages, 49 units (measured) | done 2026-12-02: 4.9M |
 | 4 | Pufendorf, *De officio* | ~340 pages, ~560 §§ | ~10M |
 | 5 | Grotius, *De jure belli ac pacis* | ~900 pages, ~1,800 units | ~20M |

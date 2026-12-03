@@ -18,5 +18,6 @@ Scan numbers are the MDZ canvases. Printed page = canvas − 6 (tome I), canvas 
 
 - Part II has no chapter VII: chapter VI is followed by "CHAPITRE VIII" (the table of tome I calls it VII; Nugent's English also prints VIII).
 - Part IV, chapter VIII, numbers its section "De la Neutralité" from § I again (the edition's P4.8bis).
+- Tome I p. 107 (canvas 113): the note marked "(5)" is called "(2)" in Partie II ch. I § 31. The edition keeps the printed marks and attaches the note to § 31.
 - Part III, chapter V, prints "§. VIII." twice and no "§. VII.": the first is marked as § 7.
 - Some §§ lack the sign "§" ("XVII.", "XXX."): marked as printed numbers.
