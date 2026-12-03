@@ -89,11 +89,15 @@ CD, DATE = sys.argv[3], sys.argv[4]
 V = {v['key']: v for f in glob.glob(os.path.join(CD, 'out', '*.json')) for v in json.load(open(f)).get('verdicts', [])}
 out, attrs, stat = collections.defaultdict(list), [], collections.Counter()
 order = {uid: i for i, uid in enumerate(U)}
+RP = os.path.join(CD, 'replace', 'out.json')
+REPL = json.load(open(RP))['rows'] if os.path.exists(RP) else []
+RK = {it.get('key') for it in REPL if it.get('seg') in SEG}   # a weak row written anew against another section is replaced
 for r in sorted(rows, key=lambda r: (order[r['unit']], r['at'][0][0], r['at'][0][1])):
     v = V.get(r['key']); lab, conf = r['label'], r['confidence']; review = None
     if v:
         stat[r['step'] + ' ' + v['verdict']] += 1
         if v['verdict'] == 'drop': continue
+        if v['verdict'] == 'weak' and r['key'] in RK: stat['weak, replaced'] += 1; continue
         lab = (v.get('label') or lab).lower(); lab = lab if lab in LABELS else r['label']
         conf = round(float(v.get('confidence', conf)), 2)
         if v['verdict'] == 'weak': conf = min(conf, 0.45)
@@ -114,8 +118,7 @@ for r in sorted(rows, key=lambda r: (order[r['unit']], r['at'][0][0], r['at'][0]
                                'cue': nm['cue'], 'cuePart': part, 'confidence': conf, 'reason': r['reason']})
 # rows the second reader marked weak or dropped and whose reason names the section that holds what Burlamaqui takes,
 # written anew against that section by Claude Opus (<check dir>/replace/out.json): step K2
-RP = os.path.join(CD, 'replace', 'out.json')
-for it in (json.load(open(RP))['rows'] if os.path.exists(RP) else []):
+for it in REPL:
     sid = it.get('seg'); u = U.get(it.get('unit'))
     if not u or sid not in SEG: stat['K2 not placed'] += 1; continue
     at, vp = place(u, it.get('passage', '')); b = find(SEG[sid]['text'], it.get('source_passage', ''))
