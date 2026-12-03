@@ -10,7 +10,7 @@ d, date = sys.argv[1:3]; WRITE = '--write' in sys.argv
 # earlier units keep theirs.
 ADD = '--add' in sys.argv
 R = ROOT
-EDS = ['vattel-1773', 'burlamaqui-1747', 'vattel-essai-1747', 'wolff-jus-gentium-1749']
+EDS = ['vattel-1773', 'burlamaqui-1747', 'vattel-essai-1747', 'wolff-jus-gentium-1749', 'burlamaqui-droit-politique-1751']
 LAYER = {'id': 'glosses', 'file': 'layers/glosses.json', 'kind': 'glosses', 'label': 'Translations', 'default': True,
          'tooltip': 'English translations of the Latin, Greek and other foreign-language passages, by Claude Opus. '
                     'Dotted underline in the text: hover to read; the list follows each section.'}
