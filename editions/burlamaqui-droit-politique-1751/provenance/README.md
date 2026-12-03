@@ -4,4 +4,4 @@ Converted by `tools/convert_burlamaqui_droit_politique_1751.py` from `texts/burl
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 867543 | `50f2707d958f535b9c35fe914a32bc8a2fc52d10d4678178900e1842b6f961df` |
+| `data.json` | 867635 | `0bcd27daedda517877a22e09c96f8620e7269e8a33437c6dc48f9ee342a80eff` |
