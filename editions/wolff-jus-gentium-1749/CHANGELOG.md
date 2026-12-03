@@ -2,6 +2,14 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-03)
+
+New layers. No unit id changes.
+
+- Divergences from Grotius: 89 notes in 74 §§ (diverges 63, partly 26; severity 3: 28, 2: 53, 1: 8). Claude Sonnet screened the 349 §§ with a Grotius reuse row against the Grotius sections of their rows and their neighbours' (745 pairs; 112 flagged). Claude Opus read the 103 flagged pairs whole and kept 89. Many notes mark a change of ground: Wolff derives from natural law or the *civitas maxima* what Grotius grounds in the consent of peoples or custom (the voluntary law of nations, prescription, reprisals, the punishment of spies).
+- Translation flags: 461 in 325 units (terminology 177, mistranslation 172, shift 70, false friend 30, addition 8, omission 4; severity 3: 3). Claude Sonnet read the Latin of 1749 against the English pair by aligned pair. The English follows the edition of 1764: a flag notes where the difference may come from it.
+- Translations: 15 glosses of the German terms Wolff gives "idiomate patrio" (14) and of one Greek phrase.
+
 ## 1.1 (2026-12-02)
 
 Reuse tables and skeleton maps. No unit id changes.

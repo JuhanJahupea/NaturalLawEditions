@@ -10,7 +10,7 @@ d, date = sys.argv[1:3]; WRITE = '--write' in sys.argv
 # earlier units keep theirs.
 ADD = '--add' in sys.argv
 R = ROOT
-EDS = ['vattel-1773', 'burlamaqui-1747', 'vattel-essai-1747']
+EDS = ['vattel-1773', 'burlamaqui-1747', 'vattel-essai-1747', 'wolff-jus-gentium-1749']
 LAYER = {'id': 'glosses', 'file': 'layers/glosses.json', 'kind': 'glosses', 'label': 'Translations', 'default': True,
          'tooltip': 'English translations of the Latin, Greek and other foreign-language passages, by Claude Opus. '
                     'Dotted underline in the text: hover to read; the list follows each section.'}
@@ -67,6 +67,10 @@ if WRITE:
                             'where the edition names them; note: a misprint or a doubtful reading. Candidates found by a character-trigram model '
                             '(Latin, French, English) and Greek letters; passages fixed and translated by Claude Opus; not checked by hand.',
              'items': items}
+        if ed == 'wolff-jus-gentium-1749':
+            L['description'] = ('English translations of the passages in German and Greek in Wolff\'s Latin: the German terms he gives "idiomate patrio" and '
+                                'one Greek phrase. at: the passage in the unit (part, start, end); lang: ISO 639 code; text: the passage; translation: English; '
+                                'note: a gloss on the term. Found by script and word search; translated by Claude; not checked by hand.')
         gp = '%s/editions/%s/layers/glosses.json' % (R, ed)
         if ADD and os.path.exists(gp):
             L = dict(json.load(open(gp)), items=items)
