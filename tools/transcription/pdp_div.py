@@ -12,6 +12,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT, WORK
 from merge_find import find
 ED = 'burlamaqui-droit-politique-1751'; MODE = sys.argv[1]
+# screen --notes-only <out>: only the §§ that have rows to Barbeyrac's notes, with those note segments (a supplement to a
+# screen built before the note segments were found)
+NOTES_ONLY = '--notes-only' in sys.argv
+if NOTES_ONLY: sys.argv.remove('--notes-only')
 SEG = json.load(open(os.path.join(WORK, 'pdp_reuse', 'segments.json'))); PAGES = json.load(open(os.path.join(WORK, 'pdp_reuse', 'pages.json')))
 U = {u['id']: u for u in json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))['units'] if u['kind'] == 'section'}
 TID = {'PUF34': 'pufendorf-barbeyrac-1734', 'DEV56': 'pufendorf-devoirs-barbeyrac-1756', 'GRO24': 'grotius-barbeyrac-1724'}
@@ -26,8 +30,7 @@ if MODE == 'screen':
         fn = os.path.join(ROOT, 'editions', ED, 'passes', tid + '.json')
         if not os.path.exists(fn): continue
         for r in json.load(open(fn))['rows']:
-            base = r['locus'].split(', n.')[0]
-            sid = '%s:%s%s' % (k, base, '|notes' if r.get('sourcePart') == 'barbeyrac_note' else '')
+            sid = '%s:%s%s' % (k, r['locus'], '|notes' if r.get('sourcePart') == 'barbeyrac_note' else '')   # a note segment's locus names its note
             if sid in SEG and sid not in own[r['unit']]: own[r['unit']].append(sid)
             lab[(r['unit'], sid)].append(r['label'])
     items = []
@@ -35,18 +38,19 @@ if MODE == 'screen':
         if uid not in own: continue
         # the §'s own source segments, most rows first, at most four (the neighbours' segments are left out: the PDP copies
         # its sources closely, and its §§ have many rows)
-        cnt = collections.Counter({c: len(lab[(uid, c)]) for c in own[uid]})
+        cnt = collections.Counter({c: len(lab[(uid, c)]) for c in own[uid] if not NOTES_ONLY or c.endswith('|notes')})
+        if not cnt: continue
         cand = [c for c, _ in cnt.most_common(4)]; why = {c: 'own rows' for c in cand}; u = U[uid]
         items.append({'burlamaqui_id': uid, 'burlamaqui_text': u['text'],
                       'candidates': [{'key': c, 'source': SEG[c]['src'], 'locus': SEG[c]['locus'] + (" (Barbeyrac's notes)" if SEG[c]['notes'] else ''), 'text': cap(SEG[c]['text'], 2500), 'reuse': lab.get((uid, c), []), 'why': why[c]} for c in cand]})
-    for b in range(0, len(items), per): json.dump(items[b:b + per], open('%s/in/d%03d.json' % (out, b // per), 'w'), ensure_ascii=False)
+    for b in range(0, len(items), per): json.dump(items[b:b + per], open('%s/in/%s%03d.json' % (out, 'n' if NOTES_ONLY else 'd', b // per), 'w'), ensure_ascii=False)
     print(len(items), 'items;', sum(len(x['candidates']) for x in items), 'pairs;', (len(items) + per - 1) // per, 'batches')
     sys.exit()
 
 if MODE == 'verify':
     sd, out = sys.argv[2:4]; os.makedirs(out + '/in', exist_ok=True); os.makedirs(out + '/out', exist_ok=True)
     items, seen, st = [], set(), collections.Counter()
-    for f in sorted(glob.glob(sd + '/out/d*.json')):
+    for f in sorted(glob.glob(sd + '/out/d*.json')) + sorted(glob.glob(sd + '/out/n*.json')):
         for it in json.load(open(f))['items']:
             it['wolff_id'] = it.get('burlamaqui_id', it.get('wolff_id'))
             for pr in it.get('pairs', []):

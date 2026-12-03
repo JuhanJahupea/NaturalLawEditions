@@ -100,7 +100,7 @@ for r in sorted(rows, key=lambda r: (order[r['unit']], r['at'][0][0], r['at'][0]
         conf = max(conf, 0.3); review = {'step': 'K', 'verdict': v['verdict'], 'confidence': conf, 'reason': v.get('reason', ''), 'date': DATE}
     elif r['step'] == 'J': stat['J no verdict'] += 1; continue
     k = r['src']; fam = 'Bb' if r['notes'] else ('G' if k == 'GRO24' else 'P')
-    loc = r['locus'] + ((', n. %s' % note_mark(r['seg'], r['so']).strip('()')) if r['notes'] and note_mark(r['seg'], r['so']) else '')
+    loc = r['locus']   # a note segment's locus names its note ("Liv. VIII ch. VI § 7, n. 2")
     row = {'unit': r['unit'], 'at': r['at'], 'family': fam, 'work': WORK[k], 'locus': loc, 'page': r['page'], 'inNote': r['at'][0][0] != 't',
            'label': lab, 'confidence': conf, 'status': 'match' if conf >= 0.5 else 'possible', 'step': r['step'], 'passage': r['passage'],
            'source': r['source'], 'reason': r['reason'], 'links': links(r['page'])}
@@ -124,7 +124,7 @@ for it in (json.load(open(RP))['rows'] if os.path.exists(RP) else []):
     k = SEG[sid]['src']; conf = max(0.3, round(float(it.get('confidence', 0.5)), 2)); pg = page_of(sid, b[0])
     if any(x['unit'] == u['id'] and x['page'] == pg and x['passage'] == vp for x in out[k]): stat['K2 repeat'] += 1; continue
     row = {'unit': u['id'], 'at': at, 'family': 'Bb' if SEG[sid]['notes'] else ('G' if k == 'GRO24' else 'P'),
-           'work': WORK[k], 'locus': SEG[sid]['locus'] + ((', n. %s' % note_mark(sid, b[0]).strip('()')) if SEG[sid]['notes'] and note_mark(sid, b[0]) else ''),
+           'work': WORK[k], 'locus': SEG[sid]['locus'],
            'page': pg, 'inNote': at[0][0] != 't', 'label': lab, 'confidence': conf, 'status': 'match' if conf >= 0.5 else 'possible', 'step': 'K2',
            'passage': vp, 'source': SEG[sid]['text'][b[0]:b[1]], 'reason': it.get('reason', ''), 'links': links(pg)}
     if SEG[sid]['notes']: row['sourcePart'] = 'barbeyrac_note'
