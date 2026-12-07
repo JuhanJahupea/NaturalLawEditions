@@ -130,7 +130,23 @@ Measured on rank 3 (the Dissertation and the Dialogue, 53 pages, 49 units, 2026-
 
 Measured on rank 1, phases 1–2 (Wolff, *Jus gentium*, 2026-12-02): the edition, its links and the English layer took no agents. The reuse pass took 5.7M agent tokens in 42 agents: a pilot of 48 §§ against Grotius and Pufendorf 0.5M; Claude Sonnet judges on 626 §§ against Grotius 3.5M (about 5,600 a §); Claude Opus second reading of 516 rows 1.5M (about 2,800 a row); the *Institutiones* reader and the re-placing of 6 rows 0.2M. The pilot showed Pufendorf rows weak, and the Pufendorf pass was not run. Phase 3 (2026-12-03): translation flags 1.8M (Claude Sonnet, about 1,700 a unit); divergence screen 2.0M (Claude Sonnet, about 5,700 a § screened) and verification 0.7M (Claude Opus, about 7,000 a pair); glosses in the main loop. Agents cut off by the usage limit are not counted. The book's total: 10.2M, within the estimate.
 
-Measured on rank 2 (Burlamaqui, *Principes du droit politique*, 2026-12-03): 13.8M agent tokens in 79 agents, against an estimate of 13M. Transcription of 525 pages by Claude Sonnet 3.8M (about 7,200 a page); second reading of 157 pages by Claude Opus 0.9M; translation flags 1.1M (about 1,200 a §); reuse: Claude Sonnet judges on 267 §§ 2.0M (about 7,300 a §), Claude Opus second reading of 453 rows 1.5M (about 3,300 a row), re-placing of 46 rows 0.3M; divergence screen 3.2M (Claude Sonnet, 785 §§, about 4,100 a §) and verification 0.9M (Claude Opus, 99 pairs, about 9,600 a pair); glosses 0.1M. The rows from shared wording, the English layer and the build took no agents. Burlamaqui copies Barbeyrac's texts closely: shared wording found 1,330 rows before any reader.
+Measured on rank 2 (Burlamaqui, *Principes du droit politique*, 2026-12-03): 13.8M agent tokens in 79 agents, against an estimate of 13M. Transcription of 525 pages by Claude Sonnet 3.8M (about 7,200 a page); second reading of 157 pages by Claude Opus 0.9M; translation flags 1.1M (about 1,200 a §); reuse: Claude Sonnet judges on 267 §§ 2.0M (about 7,300 a §), Claude Opus second reading of 453 rows 1.5M (about 3,300 a row), re-placing of 46 rows 0.3M; divergence screen 3.2M (Claude Sonnet, 785 §§, about 4,100 a §) and verification 0.9M (Claude Opus, 99 pairs, about 9,600 a pair); glosses 0.1M. The rows from shared wording, the English layer and the build took no agents. Burlamaqui copies Barbeyrac's texts closely: shared wording found 1,330 rows before any reader. In API prices this was about $104: Opus second reading $20, Opus reuse check $27, Opus divergence verification $10.5, Sonnet transcription $16, divergence screen $17, judges $10, translation flags $4.
+
+Pilot of 2026-12-07 (`tools/transcription/pilot_score.py`, inputs in `work/pilot`). PDP batches were run again in a lean format: one plain-text input file (`lean_render.py`), one Write, no scripts (`LEAN_*_PROMPT.md`). Each ran once with Sonnet and once with Haiku, scored against the Opus results.
+
+| Step | Batches | Sonnet | Haiku | Cost a batch: original / Sonnet lean / Haiku lean |
+|---|---|---|---|---|
+| Divergence screen: Opus-kept pairs found | d009, d024, d037, d045 | 6 of 9 | 4 of 9 | $0.19 / $0.28–0.37 / $0.02–0.04 |
+| Reuse judge: Opus-kept J rows found again | j010, j022 | 15 of 19 | 7 of 19 (21 new rows) | $0.33 / $0.36–0.41 / $0.03–0.04 |
+| Reuse check: same verdict as Opus | k003 (25 rows) | 22 of 25 | 19 of 25 | $1.18 Opus / $0.34 / $0.03 |
+| Divergence verify: same verdict as Opus | v009 (8 pairs) | 7 of 8 (relation 5 of 8) | 6 of 8 (severity 3 of 8) | $1.25 Opus / $0.34 / $0.03 |
+| Transcription: word errors, 5 pages | PDP51T1 292, T2 96, 100, 147, 205 | 7 (first pass) | 12 | $0.025 / — / $0.005 a page |
+
+- Every agent paid a fixed prompt of 69,000 tokens (system prompt and tool definitions) as a cache write. It is 60–80% of a lean Sonnet batch. The 17 pilot agents started together and none read it from the cache. In earlier waves 244 agents started after another of the same model and read about 53,000 tokens of it from the cache.
+- `.claude/agents/lean-reader.md` defines an agent with Read and Write only. It loads in a new session, not in the one that wrote it. Its fixed prompt is to be measured at the start of rank 4.
+- Two Sonnet screens of the same batch agree on 6 of 9 kept divergences. The new flags of the pilot (2 Sonnet, 7 Haiku) were not verified.
+- Haiku's transcription errors are mostly the space before a comma (the print has both). Without those: 12 word errors against Sonnet's 7 in 972 words.
+- The main loop reads its whole context at every agent notification. Foreground agents sent in one message notify once.
 
 | Rank | Book | Size (est.) | Agent tokens (est.) |
 |---|---|---|---|
