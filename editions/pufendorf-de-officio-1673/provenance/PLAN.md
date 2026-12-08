@@ -51,10 +51,10 @@ Liber I: 17 chapters; Liber II: 18 chapters. DEV56 has 440 §§ in the text (Liv
 - [x] 2. Units by Liber, Caput, § (I.1.1); preface and dedication; gold set. Done 2026-12-08: 479 units (Ded, Praef, 2 book and 35 chapter headings, 440 §§). Gold set: the 328 references to the *De jure naturae et gentium* in the 1716 margins (`work/off_reuse/gold.json`). Hunter and Saunders's notes were not used.
 - [x] 3. Sources: PUF34 (the abridged work), GRO24, DEV56 as working French. Hobbes's *De cive* is not held.
 - [x] 4. Reuse: through DEV56 against PUF34 and GRO24 (shared wording, then lean judges and a Sonnet check). Done 2026-12-08: 842 rows (775 PUF34, 67 GRO24; 792 match, 50 possible). Step S 615 rows, judges 286 rows; the check read every row and dropped 59 S rows. Kept rows cover 256 of the 328 gold references (±3 §§: the margins number the §§ of 1672).
-- [ ] 5. Divergences from the *De jure naturae et gentium*: lean screen (Sonnet), verify (Opus).
+- [x] 5. Divergences from the *De jure naturae et gentium*: lean screen (Sonnet), verify (Opus). Done 2026-12-08: 589 pairs screened; 25 flagged at confidence 0.3 or more (the screen cuts each source at 3,000 characters, and its readers lowered their confidence where the cut hid the rest); 13 kept (7 PUF34, 6 GRO24). Five of the 13 had screen confidence below 0.5.
 - [x] 6. Incoming links: the tables that point to DEV56 (Burlamaqui 1747, Vattel's *Essai*, Burlamaqui 1751). Done 2026-12-08: `link_editions.py` links 386 of their rows to the Latin § that DEV56 translates (`tools/transcription/off_map.py`).
-- [ ] 7. Build; English layer and flags; glosses; catalogue; checks; changelog. Version 1.0 built 2026-12-08 with the English layer (`tools/transcription/en_align_off.py`), catalogue entry, `check_edition.js` OK, changelog. Flags and glosses to do.
-- [ ] Cost: agent calls and tokens per step.
+- [x] 7. Build; English layer and flags; glosses; catalogue; checks; changelog. Version 1.0 built 2026-12-08 with the English layer (`tools/transcription/en_align_off.py`). Version 1.1 the same day: the English in the order of the Latin, 127 translation flags, 13 Greek glosses, reuse tables, divergences, the marks of doubt settled; `check_edition.js` OK; `check_links.js` reports only the duplicate row ids of the two Wolff tables, which predate this edition.
+- [x] Cost: agent calls and tokens per step (below).
 
 ## Cost (estimate)
 
@@ -68,4 +68,11 @@ About 270 pages to transcribe (about 1.8M tokens). Total for the book about 10M 
 |---|---|---|---|
 | 1. Transcription (Claude Sonnet, `lean-reader`, about 20 pages each) | 14 | 5.47M | $7.56 |
 | 1. Second reading, 55 pages (Claude Opus, `lean-reader`) | 5 | 2.39M | $4.93 |
-| 2, 7. Units, English layer, build | main loop | — | — |
+| 2. Section order of the later text (Claude Sonnet) | 2 | 0.42M | $0.58 |
+| 4. Judges (Claude Sonnet) | 10 | 4.84M | $7.35 |
+| 4. Check of every row (Claude Sonnet) | 9 | 10.17M | $6.81 |
+| 5. Divergence screen (Claude Sonnet) | 7 | 3.14M | $4.22 |
+| 5. Divergence verify (Claude Opus) | 2 | 0.32M | $1.58 |
+| 7. Translation flags (Claude Sonnet) | 4 | 1.06M | $1.89 |
+| 2, 7. Units, English layer, glosses, marks of doubt, build | main loop | — | — |
+| Total (agents) | 53 | 27.8M | $34.92 |

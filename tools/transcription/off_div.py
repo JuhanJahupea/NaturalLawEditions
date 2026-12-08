@@ -6,7 +6,7 @@
 #   off_div.py verify <screen dir> <out dir> [min confidence, default 0.5]: the flagged pairs (same question, diverges or partly,
 #     confidence >= min) in batches of 8 for LEAN_DIV_VERIFY_PROMPT_OFF.md, each with the whole segment (cut at 15000 characters):
 #     <out>/in/vNNN.txt and .json. De officio 1673 used 0.3: the screen cuts segments at 3000 characters, and its readers lowered
-#     their confidence where the cut hid the rest of the source.
+#     their confidence where the cut hid the rest of the source. Five of the 13 pairs the verify kept had screen confidence below 0.5.
 #   off_div.py write <verify dir> <date> [--write]: the kept verdicts (confidence >= 0.5) ->
 #     editions/pufendorf-de-officio-1673/passes/divergences-<text id>.json (nle-pass/1, items of the comments layer).
 import sys, os, re, json, glob, collections, textwrap
