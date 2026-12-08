@@ -1,0 +1,137 @@
+{
+ "format": "nle-edition/1",
+ "id": "pufendorf-de-officio-1673",
+ "version": "1.0",
+ "changed": "2026-12-08",
+ "author": "Samuel Pufendorf",
+ "title": "De officio hominis et civis juxta legem naturalem libri duo",
+ "short": "De officio · 1673",
+ "imprint": "Londini Scanorum [Lund]: Adam Junghans, 1673",
+ "date": "1673",
+ "lang": "la",
+ "witness": {
+  "copy": "Biblioteca Nazionale Centrale di Roma (Google scan, archive.org bub_gb_ogpvvNQzwfwC); p. 160, which that scan lacks, from the Bamberg copy (Staatsbibliothek Bamberg, MDZ bsb11706778, canvas 192, which that copy numbers 162)",
+  "contents": "Dedication to Gustav Otto Stenbock (scans 7–13), preface \"Lectori benevolo salutem\" (14–33), Liber I and Liber II (pp. 1–240). The title page and the table of chapters (scans 34–36) are left out of the text. Google scanned four runs of leaves twice (scans 42–51, 122–133, 140–148, 201–210): those scans are not read.",
+  "note": "The base is the first edition (Lund 1673), the text Hartung's critical edition (Gesammelte Werke 2, 1997) gives and the Liberty Fund editors point to for the original form of the work. Later printings, the 1716 English and Barbeyrac's French add seven §§ to I.5 from the De jure naturae et gentium; they are not in this text. The print misnumbers nine §§: the units count the §§ in order and the printed number stays in the text."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/pufendorf-de-officio-1673/OFF73.json, OFF73B.json); reading text with long s resolved and line-end hyphens joined; \"q;\", the tildes for m and n and the sign ꝰ for -us as printed. Catchwords, signatures and running heads are left out.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Ded",
+   "label": "Dedicatio",
+   "chapterTitle": "Dedicatio",
+   "unitLabel": "Dedicatio",
+   "unitMark": "",
+   "cite": "{prefix}, dedication{page}."
+  },
+  {
+   "key": "Praef",
+   "label": "Lectori benevolo",
+   "chapterTitle": "Lectori benevolo salutem",
+   "unitLabel": "Praefatio",
+   "unitMark": "",
+   "cite": "{prefix}, preface{page}."
+  },
+  {
+   "key": "I",
+   "label": "Liber I",
+   "chapters": true,
+   "unitLabel": "I.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. I, cap. {chap}, § {n}{page}."
+  },
+  {
+   "key": "II",
+   "label": "Liber II",
+   "chapters": true,
+   "unitLabel": "II.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. II, cap. {chap}, § {n}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "Andrew Tooke's translation (1691), in its fifth edition (London 1735, the text of the fourth, 1716), edited by Ian Hunter and David Saunders (Liberty Fund, 2003), p. {page}. The 1716 editors revised Tooke from Barbeyrac's French of 1707 and took notes from it. Sentence alignment by machine.",
+   "toggle": false
+  }
+ ],
+ "reuse": {
+  "baseTag": "Pufendorf",
+  "sourceLabel": "source (transcription)",
+  "noteLabel": "(Barbeyrac's note)",
+  "families": [
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea"
+   },
+   {
+    "key": "Bb",
+    "label": "Barbeyrac notes",
+    "chip": "Barbeyrac",
+    "color": "#8a5a00",
+    "dark": "#e3b65a"
+   },
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   },
+   {
+    "key": "Bu",
+    "label": "Burlamaqui",
+    "color": "#7a3e8f",
+    "dark": "#c69ad2"
+   },
+   {
+    "key": "V",
+    "label": "Vattel",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Pufendorf, De officio · 1673",
+  "start": "I.1.1",
+  "searchPlaceholder": "Search, or go to II.3 § 4",
+  "unitsWord": "§§",
+  "chapterWord": "Caput",
+  "citePrefix": "Pufendorf, De officio hominis et civis (Lund 1673)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bub_gb_ogpvvNQzwfwC/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "OFF73": {
+    "label": "Rome copy",
+    "pageMark": ""
+   },
+   "OFF73B": {
+    "label": "Bamberg copy",
+    "pageMark": "",
+    "pageLink": "https://www.digitale-sammlungen.de/en/view/bsb11706778?page={scan}"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "I.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "II.{1}.{2}"
+   }
+  ]
+ }
+}
