@@ -4,6 +4,7 @@
 #     - Greek is set upright: the readers' <i> around Greek words is taken off (an italic span that holds Greek and Latin keeps
 #       its Latin in italics).
 #     - A space before a comma is taken out (the rules: "Do not keep an irregular space before a comma").
+#     - A Cyrillic letter typed for its Latin look-alike (с, і) is set as the Latin letter.
 #     - A numeral in small capitals read in mixed case ("vII", "xxIII") is set in capitals, as the rules ask.
 #     - "sſ" inside a word is a reader's slip for "ſſ" (posſe, eſſe, iſſ...): the print sets ſſ.
 #     - An annotation whose lemma has no <<NOTA>> line before it gets one: a line of the annotations that opens with a lemma
@@ -22,6 +23,8 @@ write = '--write' in sys.argv
 G = 'Ͱ-Ͽἀ-῿'
 FIXES = [
     # (scan, field, old, new, reason)
+    (436, 'body', 'CI \u0186 ', 'CI \u2183 ', 'the reversed C of "cIↄ Iↄ" typed as an open O'),
+    (299, 'body', 'habeat•,', 'habeat,', 'a stray dot in the scan, not in the print'),
     (676, 'body', '<<§ 7>>\nVII.', '<<§ 6>>\nVII.', 'III.23: the text numbers § VI as "VII." (the summary has VI)'),
     (676, 'body', '<<§ 8>>\nVIII.', '<<§ 7>>\nVIII.', 'III.23: the text numbers § VII as "VIII." (the summary has VII)'),
     (676, 'body', '<<§ 9>>\nIX.', '<<§ 8>>\nIX.', 'III.23: the text numbers § VIII as "IX." (the summary has VIII)'),
@@ -67,9 +70,12 @@ for s, p in P.items():
     for m in p.get('margin', []):
         w = greek_upright(m['text'])
         if w != m['text']: counts['greek upright'] += 1; m['text'] = w
-    v = p['body']; w = re.sub(r'(?<=\S) +,', ',', v)
+    v = p['body']; w = re.sub(r'(?<=\S) +,', ',', re.sub(r'(?<=\S) +,(?=[A-Za-zſæœÆŒ])', ', ', v))   # "dolo ,non": "dolo, non"
     if w != v: counts['space before comma'] += len(re.findall(r'(?<=\S) +,', v)); p['body'] = w
     for m in p.get('margin', []): m['text'] = re.sub(r'(?<=\S) +,', ',', m['text'])
+    CYR = str.maketrans('асеіорхАСЕІОРХ', 'aceiopxACEIOPX')   # Cyrillic letters the readers typed for Latin ones
+    w = p['body'].translate(CYR)
+    if w != p['body']: counts['Cyrillic letter'] += sum(a != b for a, b in zip(p['body'], w)); p['body'] = w
     MIX = r'\b[ivxlc]+[IVXLC]+\b'   # a numeral in small capitals, its first letters read as lower case ("vII", "xxIII")
     v = p['body']; w = re.sub(MIX, lambda m: m.group(0).upper(), v)
     if w != v: counts['numeral case'] += len(re.findall(MIX, v)); p['body'] = w
