@@ -1,0 +1,49 @@
+# Plan: Pufendorf, *De officio hominis et civis* (Lund 1673)
+
+Rank 4 of `docs/NLEC_PLAN.md`, series no. 8. Edition id `pufendorf-de-officio-1673`. Text id and siglum of the transcription: `pufendorf-de-officio-1673`, OFF73.
+
+## Step 0: the base
+
+Choice: the first edition, Lund 1673 (Adam Junghans), 12mo, pp. [36] + 240.
+
+Options:
+
+1. Lund 1673. The original. Hartung's critical edition (Pufendorf, *Gesammelte Werke* 2, Akademie Verlag 1997) edits the first Latin and German editions. Hunter and Saunders point readers to it for "the original form of the work" (Liberty Fund 2003, p. ix n.). The plan proposes it. A scan exists with OCR for the checks. It must be transcribed: 240 pages of text and about 30 of front matter.
+2. A later Latin printing. Pufendorf revised the *De jure naturae et gentium* for 1684; the later *De officio* printings and the English of 1716 take additions from it. The Carnegie facsimile (1927) reproduces the 1682 printing. Not chosen: the first edition is the authoritative form, and the critical edition is based on it. A later printing comes in only for a gap.
+3. Barbeyrac's French of 1756 (DEV56), already transcribed. No new transcription. Not chosen: the text would be Barbeyrac's, with his notes; it is a source text of the collection already; Liberty Fund prints Tooke's English from the Latin.
+
+DEV56 stays the working French: Barbeyrac translates § by §, and it bridges to Barbeyrac's French of Pufendorf (PUF34) and Grotius (GRO24).
+
+## Witness
+
+- Copy: Biblioteca Nazionale Centrale di Roma, Google scan, archive.org [bub_gb_ogpvvNQzwfwC](https://archive.org/details/bub_gb_ogpvvNQzwfwC), 320 PDF pages, ABBYY OCR.
+- Scans: 5 title; 7–13 dedication to Gustav Otto Stenbock; 14–33 "Lectori benevolo salutem" (the preface); 34–36 Elenchus capitum; 37–316 Liber I (p. 1) to Liber II ch. XVIII § 15 (p. 240, "FINIS. SOLI DEO GLORIA."); 1–4, 6, 317–320 covers, label, blanks.
+- Google scanned some sheets twice. Scans 42–51 repeat 32–41; 122–133 and 140–148 repeat 110–121 and 130–139; 201–210 repeat 191–200. These 41 scans are not transcribed. Found by the overlap of their OCR (8-letter sequences, 0.37–0.86).
+- After the repeats, 239 scans remain for 240 printed pages: one page to find from the transcription.
+- Second copy: none held. Needed only for the missing page and for bad pages.
+
+## English
+
+- Liberty Fund 2003: *The Whole Duty of Man, According to the Law of Nature*, tr. Andrew Tooke, 5th ed. 1735 (= 4th ed. 1716), ed. Ian Hunter and David Saunders. OLL title 888, `0217_LFeBk.pdf` (PDF pp. 45–268: Book I from p. 27, Book II from p. 166).
+- The 1716 editors revised Tooke from Barbeyrac's French of 1707 and added notes from it. Their notes (asterisks, daggers) are period text. Hunter and Saunders's notes (numbered) and their bracketed comments inside the 1716 notes stay out of the layer.
+- The 1716 margins add references to the *De jure naturae et gentium* ("L. N. N. l. 1. c. 3. §5."): a gold set for the reuse of PUF34.
+
+## Structure (from DEV56)
+
+Liber I: 17 chapters; Liber II: 18 chapters. DEV56 has 440 §§ in the text (Liv. I ch. II § 6 falls on two pages its scan lacks). The 1673 count is to be checked against it.
+
+## Checklist
+
+- [x] 0. Witness: Lund 1673, Rome copy; repeats mapped; English PDF found.
+- [ ] 1. Transcription (Claude Sonnet, `lean-reader`), QC against the OCR (`qc_shingle.py`), second reading of sample and worst pages (Claude Opus).
+- [ ] 2. Units by Liber, Caput, § (I.1.1); preface and dedication; gold set: the 1716 margin references and Hunter and Saunders's notes.
+- [ ] 3. Sources: PUF34 (the abridged work), GRO24, DEV56 as working French. Hobbes's *De cive* is not held.
+- [ ] 4. Reuse: through DEV56 against PUF34 and GRO24 (shared wording, then lean judges and a Sonnet check).
+- [ ] 5. Divergences from the *De jure naturae et gentium*: lean screen (Sonnet), verify (Opus).
+- [ ] 6. Incoming links: the tables that point to DEV56 (Burlamaqui 1747, Vattel's *Essai*, Burlamaqui 1751).
+- [ ] 7. Build; English layer and flags; glosses; catalogue; checks; changelog.
+- [ ] Cost: agent calls and tokens per step.
+
+## Cost (estimate)
+
+About 270 pages to transcribe (about 1.8M tokens). Total for the book about 10M agent tokens, $30–40 in API prices with the lean rules.
