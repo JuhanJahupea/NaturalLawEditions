@@ -1,8 +1,11 @@
-# off_map.py: helpers for the reuse and divergence passes of Pufendorf, De officio (Lund 1673; edition pufendorf-de-officio-1673).
+# off_map.py: helpers for the reuse and divergence passes and the English layer of Pufendorf, De officio (Lund 1673; edition
+# pufendorf-de-officio-1673).
 #  - dev56(uid): the loci of Barbeyrac's French (DEV56, Les devoirs de l'homme et du citoyen, 1756) that translate a Latin unit.
-#    DEV56 follows Barbeyrac's French of 1707: in I.5 it inserts §§ 3-9 (from De jure naturae et gentium II.iv) and moves Latin
-#    § 10 to its § 19, as the 1716 English does. Its loci mark only §§ 1-5 of I.13: Latin §§ 5-11 share its § 5.
-#  - latin_of_en(eid): the Latin unit of an English § (tools/transcription/en_align_off.py).
+#    DEV56 follows Barbeyrac's French of 1707, from a later text of De officio. It inserts I.5 §§ 3-9 (from De jure naturae et
+#    gentium II.iv) and moves §§ in six chapters (FR below). Its loci mark only §§ 1-5 of I.13: its § 4 holds Latin §§ 4-10, its
+#    § 5 Latin § 11. The order was read from the openings of every § by Claude Sonnet (work/off_map, LEAN_MAP_PROMPT_OFF.md).
+#  - EN: the English § (1716; it follows the same later text) of a Latin unit where the number differs; latin_of_en: the inverse.
+#    I.5, I.15 §§ 15-16 and II.3 §§ 7 and 10 are split or joined: tools/transcription/en_align_off.py.
 #  - sentences(text, abbr), align(F, E, ratio): sentence split and Gale-Church alignment (as en_align_off.py).
 import re, math
 def _rom(n):
@@ -12,23 +15,24 @@ def _rom(n):
     return out
 I5 = {1: [1], 2: [2], 10: [19], 11: [17], 12: [18]}
 I5.update({l: [l + 7] for l in range(3, 10)}); I5.update({l: [l + 7] for l in range(13, 25)})
+FR = {('I', 5): I5, ('I', 12): {12: [13], 13: [14], 14: [15], 15: [12]}, ('I', 13): {**{n: [4] for n in range(4, 11)}, 11: [5]},
+      ('I', 15): {3: [6], 4: [7], 5: [3], 6: [4], 7: [5]}, ('I', 16): {8: [9], 9: [8]}, ('II', 1): {10: [11], 11: [10]}, ('II', 3): {8: [9], 9: [10], 10: [8]}}
 def dev56(uid):
     if uid == 'Praef': return ["Préface de l'auteur § %d" % i for i in range(1, 10)]
     m = re.fullmatch(r'(I|II)\.(\d+)\.(\d+)', uid)
     if not m or m.group(3) == '0': return []
     b, c, n = m.group(1), int(m.group(2)), int(m.group(3))
-    if (b, c) == ('I', 5): ns = I5[n]
-    elif (b, c) == ('I', 13) and n >= 5: ns = [5]
-    else: ns = [n]
-    return ['Liv. %s ch. %s § %d' % (b, _rom(c), x) for x in ns]
+    return ['Liv. %s ch. %s § %d' % (b, _rom(c), x) for x in FR.get((b, c), {}).get(n, [n])]
+EN = {'I.12.12': 'I.12.13', 'I.12.13': 'I.12.14', 'I.12.14': 'I.12.15', 'I.12.15': 'I.12.12',
+      'I.15.3': 'I.15.6', 'I.15.4': 'I.15.7', 'I.15.5': 'I.15.3', 'I.15.6': 'I.15.4', 'I.15.7': 'I.15.5',
+      'I.16.8': 'I.16.9', 'I.16.9': 'I.16.8', 'II.1.10': 'II.1.11', 'II.1.11': 'II.1.10', 'II.3.8': 'II.3.9', 'II.3.9': 'II.3.10'}
 EN_I5 = {1: 1, 2: 2, **{e: 2 for e in range(3, 10)}, **{e: e - 7 for e in range(10, 17)}, 19: 10, 17: 11, 18: 12, **{e: e - 7 for e in range(20, 32)}}
+_INV = {e: l for l, e in EN.items()}
 def latin_of_en(eid):
     m = re.fullmatch(r'(I|II)\.(\d+)\.(\d+)', eid)
     if not m: return eid
-    b, c, n = m.group(1), int(m.group(2)), int(m.group(3))
-    if (b, c) == ('I', 5): return 'I.5.%d' % EN_I5[n]
-    if (b, c) == ('II', 3) and n in (9, 10): return 'II.3.%d' % (n - 1)
-    return eid
+    if (m.group(1), m.group(2)) == ('I', '5'): return 'I.5.%d' % EN_I5[int(m.group(3))]
+    return _INV.get(eid, eid)
 LA_ABBR = r'(?:§|L|N|l|lib|Lib|c|cap|Cap|p|pp|n|v|vid|Vid|seq|seqq|conf|cf|ibid|Ibid|Id|id|Tom|tom|Gen|Exod|Levit|Deut|Matth|Rom|Cor|Act|Joh|Luc|Marc|Hebr|Ps|Prov|Eccl|Cic|Off|Sen|Ep|Dig|Cod|Inst|Nov|tit|leg|art|sect|Sect|ult|pen|D|C|M|S|T|Q|Sam|Reg)'
 FR_ABBR = r'(?:§|Liv|Ch|Chap|chap|Art|art|Mr|M|Mrs|St|Dr|p|pp|v|vol|n|Voy|Sect|sect|Lib|lib|cap|Cap|Tom|tom|ib|Ib|Id|id|ver|Ps|Matth|Rom|Cor|Gen|Exod|Deut|Prov|Eccl|Heb|Jac|Act|Joh|Luc|Marc|Epit|Vid|vid|viz|&c|ch|liv|L|T|S|Advers)'
 def sentences(t, abbr):

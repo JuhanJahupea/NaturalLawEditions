@@ -6,11 +6,15 @@
 # PUF34 those of 1688); the step-S segments of the unit; the two nearest PUF34 sections and the nearest GRO24 section anywhere.
 # Writes <dir>/jNNN.json (items) and <dir>/jNNN.txt (the reader's one input file: the Latin, Barbeyrac's French of it for
 # orientation, and every candidate segment, cut at 5000 characters).
+# --only U1,U2,... --start N: only these units, batches numbered from N (a later batch, after a change of step S).
 import sys, os, re, json, math, collections, unicodedata, textwrap
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT
 import off_map as M
-D = sys.argv[1]; PER = int(sys.argv[2]) if len(sys.argv) > 2 else 5
+args = sys.argv[1:]; ONLY = None; START = 0
+if '--only' in args: i = args.index('--only'); ONLY = set(args[i + 1].split(',')); del args[i:i + 2]
+if '--start' in args: i = args.index('--start'); START = int(args[i + 1]); del args[i:i + 2]
+D = args[0]; PER = int(args[1]) if len(args) > 1 else 5
 SEG = json.load(open(os.path.join(D, 'segments.json'))); rows = json.load(open(os.path.join(D, 'rows_S.json'))); gold = json.load(open(os.path.join(D, 'gold.json')))
 FA = json.load(open(os.path.join(D, 'fr_align.json')))
 U = {u['id']: u for u in json.load(open(os.path.join(ROOT, 'editions', 'pufendorf-de-officio-1673', 'text.json')))['units']}
@@ -32,9 +36,9 @@ G_by = collections.defaultdict(list)
 for g in gold: G_by[g['unit']].append(g)
 items, why = [], collections.Counter()
 for uid, u in U.items():
-    if u['kind'] not in ('section', 'front') or uid not in FA: continue
+    if u['kind'] not in ('section', 'front') or uid not in FA or (ONLY and uid not in ONLY): continue
     ug = [g for g in G_by.get(uid, []) if not g['covered']]
-    if not ug and S_by.get(uid): continue
+    if not ug and S_by.get(uid) and not ONLY: continue
     q = vec(bag(FA[uid]['fr']))
     cand, tag = [], {}
     def add(sid, w):
@@ -53,7 +57,7 @@ NAME = {'PUF34': 'Pufendorf, Le droit de la nature et des gens (Barbeyrac 1734)'
 cap = lambda t, n: t if len(t) <= n else t[:n] + ' [... cut]'
 sizes = []
 for b in range(0, len(items), PER):
-    its = items[b:b + PER]; name = 'j%03d' % (b // PER)
+    its = items[b:b + PER]; name = 'j%03d' % (b // PER + START)
     json.dump({'items': its}, open(os.path.join(D, name + '.json'), 'w'), ensure_ascii=False, indent=1)
     out = []
     for k, it in enumerate(its):
