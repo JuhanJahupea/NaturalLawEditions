@@ -3,6 +3,7 @@
 #  1. Rules, applied to every page:
 #     - Greek is set upright: the readers' <i> around Greek words is taken off (an italic span that holds Greek and Latin keeps
 #       its Latin in italics).
+#     - A space before a comma is taken out (the rules: "Do not keep an irregular space before a comma").
 #     - "sſ" inside a word is a reader's slip for "ſſ" (posſe, eſſe, iſſ...): the print sets ſſ.
 #     - An annotation whose lemma has no <<NOTA>> line before it gets one: a line of the annotations that opens with a lemma
 #       ("<i>words</i>]"), where the line before ends a sentence or another note, starts a new note.
@@ -65,6 +66,9 @@ for s, p in P.items():
     for m in p.get('margin', []):
         w = greek_upright(m['text'])
         if w != m['text']: counts['greek upright'] += 1; m['text'] = w
+    v = p['body']; w = re.sub(r'(?<=\S) +,', ',', v)
+    if w != v: counts['space before comma'] += len(re.findall(r'(?<=\S) +,', v)); p['body'] = w
+    for m in p.get('margin', []): m['text'] = re.sub(r'(?<=\S) +,', ',', m['text'])
     v = p['body']; w = re.sub(r'(?<=[pP]o)sſ|(?<=[eiæ])sſ(?=[eiu])', 'ſſ', v)
     if w != v: counts['sſ'] += len(re.findall('sſ', v)) - len(re.findall('sſ', w)); log.append((s, 'sſ', re.findall(r'\w*sſ\w*', v))); p['body'] = w
 # --- <<NOTA>> before lemmas without one
