@@ -5,7 +5,8 @@
 #       its Latin in italics).
 #     - A space before a comma is taken out (the rules: "Do not keep an irregular space before a comma").
 #     - A Cyrillic letter typed for its Latin look-alike (с, і) is set as the Latin letter.
-#     - A numeral in small capitals read in mixed case ("vII", "xxIII") is set in capitals, as the rules ask.
+#     - A numeral in small capitals read in mixed case ("vII", "xxIII"), or in lower case after lib., libro, c., cap., l., tit.
+#       ("libro xxi"), is set in capitals, as the rules ask (the second readers found these numerals in small capitals).
 #     - "sſ" inside a word is a reader's slip for "ſſ" (posſe, eſſe, iſſ...): the print sets ſſ.
 #     - An annotation whose lemma has no <<NOTA>> line before it gets one: a line of the annotations that opens with a lemma
 #       ("<i>words</i>]"), where the line before ends a sentence or another note, starts a new note.
@@ -77,6 +78,10 @@ for s, p in P.items():
     w = p['body'].translate(CYR)
     if w != p['body']: counts['Cyrillic letter'] += sum(a != b for a, b in zip(p['body'], w)); p['body'] = w
     MIX = r'\b[ivxlc]+[IVXLC]+\b'   # a numeral in small capitals, its first letters read as lower case ("vII", "xxIII")
+    CTX = r'(\b(?:[Ll]ib|[Ll]ibro|[Cc]ap|[Cc]|[Ll]|[Tt]it)\.?\s+)([ivxl]{1,7})(?=[\s.,;:]|$)'   # "lib. xxi", "c. iv": small capitals too
+    v = p['body']; w = re.sub(CTX, lambda m: m.group(1) + m.group(2).upper(), v)
+    if w != v: counts['numeral case'] += len(re.findall(CTX, v)); p['body'] = w
+    for m in p.get('margin', []): m['text'] = re.sub(CTX, lambda x: x.group(1) + x.group(2).upper(), m['text'])
     v = p['body']; w = re.sub(MIX, lambda m: m.group(0).upper(), v)
     if w != v: counts['numeral case'] += len(re.findall(MIX, v)); p['body'] = w
     for m in p.get('margin', []):
@@ -102,6 +107,14 @@ for s in order:
                 insert(p, i, '<<NOTA>>'); L = p['body'].split('\n'); counts['NOTA added'] += 1; log.append((s, 'NOTA', ln[:40])); i += 1
             closed = True
         i += 1
+# --- kind: a page that holds annotations only (some were filed as "text")
+mode = 'TEXT'
+for s in order:
+    p = P[s]; start = mode; ms = re.findall(r'<<(\w+|§)', p['body'])
+    for k in ms: mode = 'ANN' if k in ('ANNOTATA', 'NOTA') else (mode if k == 'P' else 'TEXT')
+    first = re.sub(r'\s+', '', p['body'].split('<<')[0])
+    if p.get('kind') == 'text' and ms and set(ms) <= {'NOTA', 'ANNOTATA'} and (start == 'ANN' or not first):
+        p['kind'] = 'annotations'; counts['kind annotations'] += 1; log.append((s, 'kind', 'annotations'))
 # --- catchword written twice
 for s, p in P.items():
     L = p['body'].split('\n'); c = (p.get('catch') or '').strip()
