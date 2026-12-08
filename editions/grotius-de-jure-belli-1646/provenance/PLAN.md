@@ -32,7 +32,7 @@ Options:
 ## Checklist
 
 - [x] 0. Witness: Amsterdam 1646, Naples copy; second copy; English PDFs found.
-- [ ] 1. Transcription (Claude Sonnet, `lean-reader`), QC against the OCR, second reading of sample, worst and Greek pages (Claude Opus).
+- [x] 1. Transcription (Claude Sonnet, `lean-reader`), QC against the OCR, second reading of sample, worst and Greek pages (Claude Opus). Done 2026-12-08: `texts/grotius-de-jure-belli-1646/`, 673 scans, 385 pages read twice, 5,164 corrections; see its README.
 - [ ] 2. Units by Liber, Caput, § (I.1.1); dedication, Prolegomena; annotations; gold set: Grotius's citations of Cicero and Seneca.
 - [ ] 3. Sources: GRO24, Cicero, Seneca, Digest I.
 - [ ] 4. Reuse: Cicero and Seneca (Latin against Latin).

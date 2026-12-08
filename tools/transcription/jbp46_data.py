@@ -12,7 +12,7 @@
 #    Prolegomena's annotations go to the § that holds their lemma. Then the
 #    marginal citations of the text (mark "m"), in order.
 #  - Reading text: as tools/transcription/off73_data.py (long s as s, hyphens joined, italics kept, catchwords dropped).
-import sys, os, re, json, glob, collections, unicodedata
+import sys, os, re, json, glob, collections, unicodedata, difflib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT, WORK
 OUT = sys.argv[1]
@@ -31,7 +31,8 @@ def _helpers():
     return ns['esc'], ns['reading'], ns['balance']
 esc, reading, balance = _helpers()
 def fold(s):
-    s = re.sub(r'<[^>]+>|\[[^\]]*\]', ' ', s.replace('ſ', 's')).lower()
+    s = re.sub(r'\[[^\]]*\]', ' ', re.sub(r'<[^>]+>', '', s.replace('ſ', 's'))).lower()
+    s = s.replace('j', 'i').replace('w', 'uu').replace('v', 'u')
     s = ''.join(unicodedata.normalize('NFD', c)[0] for c in s)
     return re.sub(r'[^a-zα-ω]+', ' ', s.replace('æ', 'ae').replace('œ', 'oe')).strip()
 PAGEFIX = {320: 286, 401: 367, 465: 422}   # misprinted page numbers: pp. 286, 367, 422 print "236", "467", "412"
@@ -51,12 +52,12 @@ PROL = [   # § n of the Prolegomena: (n, scan, the words before it on its line,
     (1, 15, '', 'IVs civile ſive'), (2, 15, 'interſit humani generis. ', 'Vere enim Cicero'),
     (3, 15, '', 'Atque eo magis neceſſaria'), (4, 15, 's leges ut cogitem ?</i> ', 'In Chri-'),
     (5, 16, '', 'Cum vero fruſtra de'), (6, 16, 'lens. ', 'Verum quod hic dicit'),
-    (7, 16, 'umtum concedi non debet. ', 'Nam & cæterarum'), (8, 16, 'naturæ congruentia. ', 'Hæc vero , quam'),
+    (7, 16, 'umtum concedi non debet. ', 'Nam & cæterarum'), (8, 16, 'naturæ congruentia. ', 'Hæc vero, quam'),
     (9, 16, 'æ inter homines meritum. ', 'Ab hac juris ſignificatione'), (10, 17, 'icet, eſſe intelligitur. ', 'At-'),
     (11, 17, '', 'Et hæc quidem quæ jam'), (12, 17, 'mus. ', 'Et hæc jam alia juris'),
     (13, 17, 'robabiliter dici poteſt. ', 'Accedit quod illa quoque'), (14, 17, '', 'Sed & hiſtoria ſacra,'),
     (15, 17, 'fas eſſe. ', 'Inter homines quaſi'), (16, 17, 'neris obſequium debetur. ', 'Deinde'),
-    (17, 18, 'tas erat conſtituiſſent. ', 'Quod ergo dicitur non'), (18, 18, 'are ſolent , aut debent. ', 'Sed ſicut'),
+    (17, 18, 'tas erat conſtituiſſent. ', 'Quod ergo dicitur non'), (18, 18, 'are ſolent, aut debent. ', 'Sed ſicut'),
     (19, 18, 'facere omnino debuiſſet. ', 'Male autem à Car-'), (20, 18, 'à natura noſtra nos duci ', 'ſentimus. Quare nec'),
     (21, 19, '', 'Neque tamen quamvis'), (22, 19, 'xemplis hiſtoriæ docent. ', 'Quod vero multi quam'),
     (23, 19, 'tur. ', 'Sed ut ne repetam'), (24, 19, 'mul à jure receſſum eſt. ', 'Si'),
@@ -68,8 +69,8 @@ PROL = [   # § n of the Prolegomena: (n, scan, the words before it on its line,
     (35, 21, 'dum fuit. ', 'Liber ſecundus, cum omnes'), (36, 21, 'tura, late exſequitur. ', 'Tertius liber primum'),
     (37, 21, 'tiones. ', 'Eo autem majus viſum'), (38, 21, 'ſſaliis capita fecerunt. ', 'Vidi & ſpe-'),
     (39, 21, 'erent atque confunderent.', 'Quod his omnibus maxi-'), (40, 22, 'attigit quidem. ', 'Nos ne quid tale'),
-    (41, 22, 'ium , dicta approbantis. ', 'Vſus ſum etiam ad'), (42, 22, 'ate libera ortum habeat. ', 'Itaque hæc duo'),
-    (43, 23, 'quid jam & ſupra diximus.', 'Inter philoſophos merito'), (44, 23, 'nam tradere diſciplinam. ', 'Inter cætera , ut hoc'),
+    (41, 22, 'ium, dicta approbantis. ', 'Vſus ſum etiam ad'), (42, 22, 'ate libera ortum habeat. ', 'Itaque hæc duo'),
+    (43, 23, 'quid jam & ſupra diximus.', 'Inter philoſophos merito'), (44, 23, 'nam tradere diſciplinam. ', 'Inter cætera, ut hoc'),
     (45, 23, '', 'Non rectè autem univerſaliter'), (46, 23, 'o juſtitiæ proprium eſt. ', 'Vt redeam unde'),
     (47, 24, 'os veri ſtudio indulſit. ', 'Hiſtoriæ duplicem habent uſum'), (48, 24, 'probetur. ', 'Poetarum & oratorum'),
     (49, 24, 'ti accedat. ', 'Librorum, quos à Deo'), (50, 24, 'hriſtianorum ſcriptores. ', 'Ad percipien-'),
@@ -113,6 +114,11 @@ def close_notes():
                 l2 = ' '.join(lemma[:w])
                 t = [x for x in units if l2 and l2 in fold(reading('\n'.join(r[1] for r in x['raw'] if r[0] == 't'))) and (last is None or x['para'] >= last['para'])]
                 if t: break
+            if not t:   # the lemma's longer words close to words of the § ("Hebrai" for "Hebræi"); of three or more, one may differ
+                long = [w for w in lemma if len(w) >= 4]
+                close = lambda w, ws: any(difflib.SequenceMatcher(None, w, v).ratio() >= 0.8 for v in ws)
+                t = [x for x in units if long and (last is None or x['para'] >= last['para'])
+                     and sum(close(w, set(fold(reading('\n'.join(r[1] for r in x['raw'] if r[0] == 't'))).split())) for w in long) >= len(long) - (len(long) >= 3)]
             if not t and b == 0: problems.append('Prolegomena: lemma not found: %s' % lem)
             if not t: t = [last] if last else []
         if not t: problems.append('%s.%d: annotation with no §: %s' % (ROMB.get(b, 'Prol'), c, lem)); continue
@@ -183,16 +189,18 @@ for p in pages():
 if notes_of: close_notes()
 # summaries: item n is the margin of § n
 for (b, c), ls in summ.items():
-    items = re.split(r'\n(?=(?:<i>)?[IVXLC]+\.\s)', '\n'.join(ls))
-    items = [x for x in items if re.match(r'(?:<i>)?[IVXLC]+\.', x)]
+    items = re.split(r'\n(?=(?:<i>)?[IVXLC]+\.?(?:\s|<i>))', '\n'.join(ls))
+    items = [x for x in items if re.match(r'(?:<i>)?[IVXLC]+\.?(?:\s|<i>)', x)]
     units = {x['para']: x for x in secs if x['kind'] == 'section' and x['book'] == b and x['chap'] == c}
     for it in items:
-        k = rom(re.match(r'(?:<i>)?([IVXLC]+)\.', it).group(1)); txt = re.sub(r'^(?:<i>)?[IVXLC]+\.\s*', '', it)
+        k = rom(re.match(r'(?:<i>)?([IVXLC]+)', it).group(1)); txt = re.sub(r'^(?:<i>)?[IVXLC]+\.?\s*', '', it)
         t = re.sub(r'<[^>]+>', '', reading(txt)).strip()
         if k in units: units[k]['summary'] = t
         else: problems.append('%s.%d: summary item %d has no §' % (ROMB[b], c, k))
     if len(items) != len(units): problems.append('%s.%d: %d summary items, %d §§' % (ROMB[b], c, len(items), len(units)))
 ids = [x['id'] for x in secs]; dup = sorted({i for i in ids if ids.count(i) > 1})
+problems += ['Prol.%d: its start (%r) not found on scan %d' % (n, w, sc) for n, sc, ctx, w in PROL if 'Prol.%d' % n not in ids]
+problems += ['%s.%d.%d: its start (%r) not found on scan %d' % (ROMB[b], c, n, w, sc) for (b, c), v in SPLITS.items() for n, sc, ctx, w in v if '%s.%d.%d' % (ROMB[b], c, n) not in ids]
 for x in secs:
     out = ''; pbs = []
     for r in x.pop('raw'):

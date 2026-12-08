@@ -26,7 +26,12 @@ write = '--write' in sys.argv
 G = 'Ͱ-Ͽἀ-῿'
 FIXES = [
     # (scan, field, old, new, reason)
-    (436, 'body', 'CI \u0186 ', 'CI \u2183 ', 'the reversed C of "cIↄ Iↄ" typed as an open O'),
+    (436, 'body', 'cI\u0186 I\u0186 ', 'cI\u2183 I\u2183 ', 'the reversed C of "cIↄ Iↄ" (1583) typed as an open O'),
+    (52, 'body', 'ſtura divinæ', 'ctura divinæ', '"conje-/ctura": the catchword of p. 19 (scan 51) reads "ctura"'),
+    (456, 'body', 'ſ[?]r juſtitia', 'ſæ juſtitia', '"de cau-/ſæ juſtitia": the catchword of p. 412 (scan 455) reads "ſæ ju-"'),
+    (510, 'body', '<i>bil horum', '<i>hil horum', '"ni-/hil horum": the catchword of p. 456 (scan 509) reads "hil horum"'),
+    (36, 'body', '[Hebrew] quorum', 'חקים quorum', 'the Hebrew word as the catchword of p. 3 (scan 35) gives it'),
+    (274, 'page', '24[?]', '240', 'the last digit is not inked; p. 240 stands between pp. 239 and 241'),
     (299, 'body', 'habeat•,', 'habeat,', 'a stray dot in the scan, not in the print'),
     (676, 'body', '<<§ 7>>\nVII.', '<<§ 6>>\nVII.', 'III.23: the text numbers § VI as "VII." (the summary has VI)'),
     (676, 'body', '<<§ 8>>\nVIII.', '<<§ 7>>\nVIII.', 'III.23: the text numbers § VII as "VIII." (the summary has VII)'),
@@ -167,6 +172,7 @@ for ch in have:
         n += 1; hit = [(s, i) for s, i, r in lines[ch] if r == toroman(n)]
         if n > top and len(hit) != 1: break
         if n in have[ch]: continue
+        if len(hit) == 1 and hit[0][1] and P[hit[0][0]]['body'].split('\n')[hit[0][1] - 1].startswith('<<§'): continue   # marked as another §
         if len(hit) == 1:
             s, i = hit[0]; insert(P[s], i, '<<§ %d>>' % n); counts['§ marker added'] += 1; log.append((s, '§', '%d.%d § %d' % (ch[0], ch[1], n)))
         else: log.append((None, '§ not placed', '%d.%d § %d: %d candidates' % (ch[0], ch[1], n, len(hit))))
