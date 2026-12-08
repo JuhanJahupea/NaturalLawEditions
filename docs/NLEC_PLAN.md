@@ -64,7 +64,7 @@ No. is the number in `docs/nlec-titles.json`.
 | 1 | 39 | Wolff, *Jus gentium* (1749) | Halle 1749 | Done 2026-12-03: edition `wolff-jus-gentium-1749` (version 1.2), with the English, Grotius reuse and divergences, the *Institutiones* table. Liberty Fund translates the 1764 edition, not collated. |
 | 2 | 20 | Burlamaqui, *Principes du droit politique* (1751) | Amsterdam 1751 | Done 2026-12-03: edition `burlamaqui-droit-politique-1751` (version 1.0), with the English, reuse of Barbeyrac's Pufendorf, *Devoirs* and Grotius with his notes, divergences. The base is the Amsterdam printing the collection already cited; the Geneva printing is not collated. |
 | 3 | 28 | Vattel, the early pieces Liberty Fund prints with *The Law of Nations* | 1747; 1765 (= 1760) | Done 2026-12-02: the *Dissertation* and the *Dialogue* joined the *Essai* edition (version 1.3). |
-| 4 | 8 | Pufendorf, *De officio hominis et civis* (1673) | Lund 1673 | Barbeyrac's French transcribed (958 scans). |
+| 4 | 8 | Pufendorf, *De officio hominis et civis* (1673) | Lund 1673 | In progress: edition `pufendorf-de-officio-1673` (version 1.0, 2026-12-08), Latin transcribed (270 pages, Rome copy; p. 160 from Bamberg), with the 1716 English. Reuse, divergences and flags to follow. Barbeyrac's French transcribed (958 scans). |
 | 5 | 14 | Grotius, *De jure belli ac pacis* (1625) | 1625 or 1646 | Barbeyrac's French transcribed (1,099 scans). |
 | 6 | 29 | Heineccius, *Elementa juris naturae et gentium* (1738) | Halle 1738 | Nothing. |
 | 7 | 16 | Cumberland, *De legibus naturae* (1672) | London 1672 | Barbeyrac's French of 1744 as archive.org text. |
@@ -154,7 +154,7 @@ Pilot of 2026-12-07 (`tools/transcription/pilot_score.py`, inputs in `work/pilot
 | 1 | Wolff, *Jus gentium* | 849 pages, 1,068 §§ (measured) | done 2026-12-03: 10.2M |
 | 2 | Burlamaqui, *Droit politique* | 525 pages, 935 §§ (measured) | done 2026-12-03: 13.8M |
 | 3 | Vattel, early pieces | 53 pages, 49 units (measured) | done 2026-12-02: 4.9M |
-| 4 | Pufendorf, *De officio* | ~340 pages, 475 §§ in 36 chapters (counted in Barbeyrac's French) | ~10M; handoff: `docs/HANDOFF_RANK4.md` |
+| 4 | Pufendorf, *De officio* | 270 pages, 440 §§ in 35 chapters (measured) | ~10M; handoff: `docs/HANDOFF_RANK4.md`; so far 7.9M (transcription 5.5M, second reading 2.4M) |
 | 5 | Grotius, *De jure belli ac pacis* | ~900 pages, ~1,800 units | ~20M |
 | 6 | Heineccius, *Elementa* | ~450 pages, ~700 §§ | ~13M |
 | 7 | Cumberland, *De legibus naturae* | ~420 pages, ~400 units | ~9M |

@@ -19,8 +19,8 @@ DEV56 stays the working French: Barbeyrac translates § by §, and it bridges to
 - Copy: Biblioteca Nazionale Centrale di Roma, Google scan, archive.org [bub_gb_ogpvvNQzwfwC](https://archive.org/details/bub_gb_ogpvvNQzwfwC), 320 PDF pages, ABBYY OCR.
 - Scans: 5 title; 7–13 dedication to Gustav Otto Stenbock; 14–33 "Lectori benevolo salutem" (the preface); 34–36 Elenchus capitum; 37–316 Liber I (p. 1) to Liber II ch. XVIII § 15 (p. 240, "FINIS. SOLI DEO GLORIA."); 1–4, 6, 317–320 covers, label, blanks.
 - Google scanned some sheets twice. Scans 42–51 repeat 32–41; 122–133 and 140–148 repeat 110–121 and 130–139; 201–210 repeat 191–200. These 41 scans are not transcribed. Found by the overlap of their OCR (8-letter sequences, 0.37–0.86).
-- After the repeats, 239 scans remain for 240 printed pages: one page to find from the transcription.
-- Second copy: none held. Needed only for the missing page and for bad pages.
+- After the repeats, 239 scans remain for 240 printed pages. The Rome scan lacks p. 160.
+- Second copy: Staatsbibliothek Bamberg, MDZ bsb11706778, for p. 160 (canvas 192). That copy numbers the page 162: its pp. 160–161 carry the Rome copy's pp. 158–159, with the same page breaks.
 
 ## English
 
@@ -35,15 +35,25 @@ Liber I: 17 chapters; Liber II: 18 chapters. DEV56 has 440 §§ in the text (Liv
 ## Checklist
 
 - [x] 0. Witness: Lund 1673, Rome copy; repeats mapped; English PDF found.
-- [ ] 1. Transcription (Claude Sonnet, `lean-reader`), QC against the OCR (`qc_shingle.py`), second reading of sample and worst pages (Claude Opus).
-- [ ] 2. Units by Liber, Caput, § (I.1.1); preface and dedication; gold set: the 1716 margin references and Hunter and Saunders's notes.
+- [x] 1. Transcription (Claude Sonnet, `lean-reader`), QC against the OCR (`qc_shingle.py`), second reading of sample and worst pages (Claude Opus). Done 2026-12-08: `texts/pufendorf-de-officio-1673/README.md`.
+- [ ] 2. Units by Liber, Caput, § (I.1.1); preface and dedication; gold set: the 1716 margin references and Hunter and Saunders's notes. Units done 2026-12-08 (479: Ded, Praef, 2 book and 35 chapter headings, 440 §§); gold set to do.
 - [ ] 3. Sources: PUF34 (the abridged work), GRO24, DEV56 as working French. Hobbes's *De cive* is not held.
 - [ ] 4. Reuse: through DEV56 against PUF34 and GRO24 (shared wording, then lean judges and a Sonnet check).
 - [ ] 5. Divergences from the *De jure naturae et gentium*: lean screen (Sonnet), verify (Opus).
 - [ ] 6. Incoming links: the tables that point to DEV56 (Burlamaqui 1747, Vattel's *Essai*, Burlamaqui 1751).
-- [ ] 7. Build; English layer and flags; glosses; catalogue; checks; changelog.
+- [ ] 7. Build; English layer and flags; glosses; catalogue; checks; changelog. Version 1.0 built 2026-12-08 with the English layer (`tools/transcription/en_align_off.py`), catalogue entry, `check_edition.js` OK, changelog. Flags and glosses to do.
 - [ ] Cost: agent calls and tokens per step.
 
 ## Cost (estimate)
 
 About 270 pages to transcribe (about 1.8M tokens). Total for the book about 10M agent tokens, $30–40 in API prices with the lean rules.
+
+## Costs (measured)
+
+`python3 tools/agent_cost.py '<regex>' --since 2026-12-08`, API-equivalent prices. Tokens include cache reads.
+
+| Step | Agents | Tokens | Cost |
+|---|---|---|---|
+| 1. Transcription (Claude Sonnet, `lean-reader`, about 20 pages each) | 14 | 5.47M | $7.56 |
+| 1. Second reading, 55 pages (Claude Opus, `lean-reader`) | 5 | 2.39M | $4.93 |
+| 2, 7. Units, English layer, build | main loop | — | — |
