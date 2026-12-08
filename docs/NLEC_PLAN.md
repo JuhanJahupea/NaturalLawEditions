@@ -143,7 +143,7 @@ Pilot of 2026-12-07 (`tools/transcription/pilot_score.py`, inputs in `work/pilot
 | Transcription: word errors, 5 pages | PDP51T1 292, T2 96, 100, 147, 205 | 7 (first pass) | 12 | $0.025 / — / $0.005 a page |
 
 - Every agent paid a fixed prompt of 69,000 tokens (system prompt and tool definitions) as a cache write. It is 60–80% of a lean Sonnet batch. The 17 pilot agents started together and none read it from the cache. In earlier waves 244 agents started after another of the same model and read about 53,000 tokens of it from the cache.
-- `.claude/agents/lean-reader.md` defines an agent with Read and Write only. It loads in a new session, not in the one that wrote it. Its fixed prompt is to be measured at the start of rank 4.
+- `.claude/agents/lean-reader.md` defines an agent with Read and Write only. It loads at session start. Measured 2026-12-08: its fixed prompt is 3,853 tokens; the Haiku screen of d037 cost $0.016 with it and $0.028 without.
 - Two Sonnet screens of the same batch agree on 6 of 9 kept divergences. The new flags of the pilot (2 Sonnet, 7 Haiku) were not verified.
 - Haiku's transcription errors are mostly the space before a comma (the print has both). Without those: 12 word errors against Sonnet's 7 in 972 words.
 - The main loop reads its whole context at every agent notification. Foreground agents sent in one message notify once.
@@ -154,7 +154,7 @@ Pilot of 2026-12-07 (`tools/transcription/pilot_score.py`, inputs in `work/pilot
 | 1 | Wolff, *Jus gentium* | 849 pages, 1,068 §§ (measured) | done 2026-12-03: 10.2M |
 | 2 | Burlamaqui, *Droit politique* | 525 pages, 935 §§ (measured) | done 2026-12-03: 13.8M |
 | 3 | Vattel, early pieces | 53 pages, 49 units (measured) | done 2026-12-02: 4.9M |
-| 4 | Pufendorf, *De officio* | ~340 pages, ~560 §§ | ~10M |
+| 4 | Pufendorf, *De officio* | ~340 pages, 475 §§ in 36 chapters (counted in Barbeyrac's French) | ~10M; handoff: `docs/HANDOFF_RANK4.md` |
 | 5 | Grotius, *De jure belli ac pacis* | ~900 pages, ~1,800 units | ~20M |
 | 6 | Heineccius, *Elementa* | ~450 pages, ~700 §§ | ~13M |
 | 7 | Cumberland, *De legibus naturae* | ~420 pages, ~400 units | ~9M |
