@@ -544,6 +544,30 @@
       "date": "1740",
       "lang": "la",
       "layer": "Vision transcription of the MDZ scans (bsb10008633), §§ 1-171 (texts/wolff-discursus-praeliminaris-1740/)."
+    },
+    {
+      "id": "cicero-latin",
+      "sigla": [
+        "CIC"
+      ],
+      "author": "Marcus Tullius Cicero",
+      "title": "Speeches, rhetorical and philosophical works, letters",
+      "imprint": "Perseus Digital Library; The Latin Library",
+      "date": "1st c. BC",
+      "lang": "la",
+      "layer": "Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0); De legibus from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository."
+    },
+    {
+      "id": "seneca-latin",
+      "sigla": [
+        "SEN"
+      ],
+      "author": "Lucius Annaeus Seneca",
+      "title": "Tragedies, dialogues, De beneficiis, De clementia, Epistulae, Naturales quaestiones",
+      "imprint": "Perseus Digital Library; The Latin Library",
+      "date": "1st c. AD",
+      "lang": "la",
+      "layer": "Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0): tragedies, De beneficiis, De clementia, Epistulae; the Dialogi and Naturales quaestiones from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository."
     }
   ],
   "reuse": [
@@ -866,6 +890,18 @@
       "to": "grotius-barbeyrac-1724",
       "rows": 67,
       "repeats": "grotius-de-jure-belli-1646"
+    },
+    {
+      "path": "reuse/grotius-de-jure-belli-1646__cicero-latin.json",
+      "from": "grotius-de-jure-belli-1646",
+      "to": "cicero-latin",
+      "rows": 196
+    },
+    {
+      "path": "reuse/grotius-de-jure-belli-1646__seneca-latin.json",
+      "from": "grotius-de-jure-belli-1646",
+      "to": "seneca-latin",
+      "rows": 228
     }
   ],
   "skeletons": [

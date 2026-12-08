@@ -1,0 +1,7310 @@
+{
+ "format": "nle-pass/1",
+ "edition": "grotius-de-jure-belli-1646",
+ "text": "seneca-latin",
+ "date": "2026-12-08",
+ "textLayer": "Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0): tragedies, De beneficiis, De clementia, Epistulae; the Dialogi and Naturales quaestiones from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/grotius-de-jure-belli-1646/passes/seneca-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/jbp_shared.py)",
+   "F": "Near each mention of Seneca that no S row covers, word stems against the named work (tools/transcription/jbp_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet (every F row, every S row of fewer than eight matched words, a sample of the others): keep, weak (possible) or drop"
+  },
+  "description": "Grotius's quotations and paraphrases of Seneca in De iure belli ac pacis (1646): the text, the annotations (notes *) and the marginal citations (notes marg.). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Seneca)"
+ },
+ "rows": [
+  {
+   "id": 7000,
+   "unit": "Prol.3",
+   "at": [
+    [
+     "n1",
+     322,
+     511
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.37.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "Multa interim reges, in bello præsertim, opertis oculis donant. non sufficit homo justus unus tot armatis cupiditatibus : non potest quisquam eodem tempore & bonum virum & bonum ducem agere",
+   "source": "Multa interim reges in bello praesertim opertis oculis donant. \" Non sufficit homo iustus tot armatis cupiditatibus, non potest quisquam eodem tempore et bonum virum et bonum ducem agere",
+   "reason": "26 words shared in a run (coverage 0.96).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.37.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7001,
+   "unit": "Prol.8",
+   "at": [
+    [
+     "n0",
+     87,
+     422
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.18.1",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.94,
+   "status": "match",
+   "step": "S",
+   "passage": "Vt scias per se expetendam esse grati animi affectionem, per se fugienda res est, ingratum esse, quoniam nihil æque concordiam humani generis dissociat ac distrahit, quam hoc vitium. Nam quo alio tuti sumus,quam quod mutuis juvamur officiis ? hoc uno instructior vita, contraque incursiones subitas munitior est, beneficiorum commercio",
+   "source": "Ut scias per se expetendam esse grati animi adfectionem, per se fugienda res est ingratum esse, quoniam nihil aeque concordiam humani generis dissociat ac distrahit quam hoc vitium. Nam quo alio tuti sumus, quam quod mutuis iuvamur officiis ? Hoc uno instructior vita contraque incursiones subitas munitior est, beneficiorum commercio",
+   "reason": "48 words shared in a run (coverage 0.98).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.18.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7002,
+   "unit": "Prol.8",
+   "at": [
+    [
+     "n0",
+     424,
+     470
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.18.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "Fac nos singulos, quid sumus ? præda animalium",
+   "source": "Fac nos singulos, quid sumus ? Praeda animalium",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.18.2/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Grotius names Seneca De beneficiis 4.18 and quotes it.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7003,
+   "unit": "Prol.8",
+   "at": [
+    [
+     "n0",
+     497,
+     713
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.18.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.86,
+   "status": "match",
+   "step": "S",
+   "passage": "facillimus sanguis : quoniam cateris animalibus in tutelam sui satis virium est. Quæcunque vaga nascuntur, & actura vitam segregem, armata sunt : hominem imbecillitas cingit : non unguium vis, non dentium, terribilem",
+   "source": "facillimus sanguis. Quoniam ceteris animalibus in tutelam sui satis virium est, quaecumque vaga nascebantur et actura vitam segregem, armata sunt, hominem imbecilla cutis cingit ; non unguium vis, non dentium terribilem",
+   "reason": "23 words shared in a run (coverage 0.82).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.18.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7004,
+   "unit": "Prol.8",
+   "at": [
+    [
+     "n0",
+     734,
+     882
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.18.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "res dedit, quæ illum, obnoxium cæteris, validissimum facerent, rationem & societatem. itaque qui par esse nulli posset si diduceretur, rerum potitur",
+   "source": "res dedit, quae illum obnoxium validissimum facerent, rationem et societatem ; itaque, qui par esse nulli posset, si seduceretur, rerum potitur",
+   "reason": "18 words shared in a run (coverage 0.90).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.18.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7005,
+   "unit": "Prol.8",
+   "at": [
+    [
+     "n0",
+     884,
+     1176
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.18.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.89,
+   "status": "match",
+   "step": "S",
+   "passage": "Societas illi dominium omnium animalium dedit : Societas terris genitum in aliena natura transmisit imperium, & dominari etiam in mari jussit. Hæc morborum impetus arcuit, senectuti adminicula prospexit, solatia contra dolores dedit : hæc fortes nos facit, quod licet contra fortunam advocare",
+   "source": "Societas illi dominium omnium animalium dedit; societas terris genitum in alienae naturae transmisit imperium et dominari etiam in mari iussit ; hoc morborum impetus arcuit, senectuti adminicula prospexit, solacia contra dolores dedit ; hoc fortes nos facit, quod licet contra fortunam advocare",
+   "reason": "34 words shared in a run (coverage 0.87).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.18.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7006,
+   "unit": "Prol.8",
+   "at": [
+    [
+     "n0",
+     1192,
+     1317
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.18.4",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "unitatem generis humani, qua vita sustinetur, scindes. Tollitur autem, si efficies ut ingratus animus non per se vitandus sit",
+   "source": "unitatem generis humani, qua vita sustinetur, scindes ; tolletur autem, si efficis, ut ingratus animus non per se vitandus sit",
+   "reason": "17 words shared in a run (coverage 0.89).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.18.4/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Continuation of the quotation from Seneca De beneficiis 4.18.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7007,
+   "unit": "Prol.27",
+   "at": [
+    [
+     "t",
+     763,
+     834
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "20.120.6",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "quod difficillimum est in bello innocentem, & qui aliquid esse crederet",
+   "source": "quod difficillimum est, in bello innocentem, qui aliquod esse crederet",
+   "reason": "9 words shared in a run (coverage 0.90).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:20.120.6/"
+    ]
+   ]
+  },
+  {
+   "id": 7008,
+   "unit": "I.1.3",
+   "at": [
+    [
+     "t",
+     655,
+     856
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 42",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.86,
+   "status": "match",
+   "step": "S",
+   "passage": "ut omnia inter se membra consentiunt, quia singula servari totius interest; ita homines singulis parcent, quia ad cœtum geniti sumus. * Salva enim esse societas nisi amore & custodia partium non potest",
+   "source": "Vt omnia inter se membra consentiunt quia singula seruari totius interest, ita homines singulis parcent quia ad coetum geniti sunt, salua autem esse societas nisi custodia et amore partium non potest",
+   "reason": "25 words shared in a run (coverage 0.83).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7009,
+   "unit": "I.1.3",
+   "at": [
+    [
+     "n0",
+     97,
+     222
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "5.48.3",
+   "page": "",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.79,
+   "status": "match",
+   "step": "S",
+   "passage": "Hæc societas diligenter & sancte colenda est, quæ nos omnes omnibus miscet, & judicat aliquod esse commune jus generis humani",
+   "source": "Haec societas diligenter et sancte observata, quae nos homines hominibus miscet et iudicat aliquod esse commune ius generis humani",
+   "reason": "12 words shared in a run (coverage 0.67).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:5.48.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7010,
+   "unit": "I.1.7",
+   "at": [
+    [
+     "n0",
+     701,
+     745
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.11.5",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Quærimus dignissimos, quibus nostra tradamus",
+   "source": "quaerimus dignissimos, quibus nostra tradamus",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.11.5/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Grotius cites Seneca De beneficiis 4 and quotes the phrase.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7011,
+   "unit": "I.1.11",
+   "at": [
+    [
+     "n4",
+     134,
+     215
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "1 § 12",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Muta animalia, ait, humanis affectibus carent: habent autem similes illis quosdam",
+   "source": "Muta animalia humanis adfectibus carent, habent autem similes illis quosdam",
+   "reason": "8 words shared in a run (coverage 0.73).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Seneca De ira is named and the sentence is nearly verbatim.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7012,
+   "unit": "I.1.12",
+   "at": [
+    [
+     "t",
+     1176,
+     1202
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "19.117.6",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "est aliquid omnibus videri",
+   "source": "est aliquid omnibus videri",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:19.117.6/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca is named and the sentence is Ep. 117.6.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7013,
+   "unit": "I.1.12",
+   "at": [
+    [
+     "n0",
+     266,
+     364
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "10.81.31",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.88,
+   "status": "match",
+   "step": "S",
+   "passage": "In tanta judiciorum diversitate referendam bene merentibus gratiam omnes uno tibi, quod ajunt, ore",
+   "source": "In tanta iudiciorum diversitate referendam bene merentibus gratiam omnes tibi uno, quod aiunt, ore",
+   "reason": "12 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:10.81.31/"
+    ]
+   ]
+  },
+  {
+   "id": 7014,
+   "unit": "I.2.1",
+   "at": [
+    [
+     "n0",
+     93,
+     230
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "20.124.11",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.89,
+   "status": "match",
+   "step": "S",
+   "passage": "quemadmodum omnis natura bonum suum nisi consummata non profert, ita hominis bonum non est in homine, nisi tum in illo ratio perfecta est",
+   "source": "Quemadmodum omnis natura bonum suum nisi consummata non profert, ita hominis bonum non est in homine, nisi cum illi ratio perfecta est",
+   "reason": "20 words shared in a run (coverage 0.87).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:20.124.11/"
+    ]
+   ]
+  },
+  {
+   "id": 7015,
+   "unit": "I.2.1",
+   "at": [
+    [
+     "n1",
+     114,
+     165
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "9.76.8",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Id in quoque optimum est cui nascitur, quo censetur",
+   "source": "Id in quoque optimum esse debet, cui nascitur, quo censetur",
+   "reason": "8 words shared in a run (coverage 0.89).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:9.76.8/"
+    ]
+   ]
+  },
+  {
+   "id": 7016,
+   "unit": "I.2.1",
+   "at": [
+    [
+     "n1",
+     167,
+     201
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "9.76.9",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "in homine optimum quid est ? Ratio",
+   "source": "In homine optimum quid est? Ratio",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:9.76.9/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca Ep. 76 is named and the sentence matches.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7017,
+   "unit": "I.2.3",
+   "at": [
+    [
+     "n0",
+     56,
+     102
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "20.121.18",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "Tutela certissima ex proximo est, sibi quisque",
+   "source": "tutela certissima ex proximo est, sibi quisque",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:20.121.18/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.92,
+    "reason": "Seneca is named and Ep. 121.18 is quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7018,
+   "unit": "I.2.3",
+   "at": [
+    [
+     "n1",
+     85,
+     202
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "1.2.5",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Adeo etiam quæ extra intellectum atque æstimationem beneficii sunt posita, assiduitas tamen meriti pertinacis evincit",
+   "source": "adeo etiam, quae extra intellectum atque aestimationem beneficii posita sunt, adsiduitas tamen meriti pertinacis evincit",
+   "reason": "12 words shared in a run (coverage 0.80).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:1.2.5/"
+    ]
+   ]
+  },
+  {
+   "id": 7019,
+   "unit": "I.2.7",
+   "at": [
+    [
+     "n0",
+     201,
+     318
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "8.73.1",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "nulli adversus illos gratiores sunt : nec immerito. nullis enim plus præstant, quam quibus frui tranquillo otio licet",
+   "source": "nulli adversus illos gratiores sunt; nec inmerito. Nullis enim plus praestant quam quibus frui tranquillo otio licet",
+   "reason": "16 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:8.73.1/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Seneca Ep. 73 is named and quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7020,
+   "unit": "I.2.7",
+   "at": [
+    [
+     "n0",
+     364,
+     454
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "8.73.5",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Hujus pacis beneficium, ad omnes pertinentis, altius ad eos pervenit qui illa bene utuntur",
+   "source": "huius pacis beneficium ad omnes pertinentis altius ad eos pervenit, qui illa bene utuntur",
+   "reason": "14 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:8.73.5/"
+    ]
+   ]
+  },
+  {
+   "id": 7021,
+   "unit": "I.2.8",
+   "at": [
+    [
+     "t",
+     6518,
+     6797
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De constantia sapientis",
+   "locus": "§ 6",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "injuriam à contumelia dividit : Prior illa, inquit, natura gravior est : hæc levior & tantum delicatis gravis, quæ non læduntur, sed offenduntur. Tanta est animorum dissolutio & vanitas, ut quidam nihil acerbius putent. Sic invenias servum, qui flagellis quam colaphis cædi malit",
+   "source": "iniuriam a contumelia. Prior illa natura grauior est, haec leuior et tantum delicatis grauis, qua non laeduntur homines sed offenduntur. Tanta est tamen animorum dissolutio et uanitas ut quidam nihil acerbius putent; sic inuenies seruum qui flagellis quam colaphis caedi malit",
+   "reason": "35 words shared in a run (coverage 0.90).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.constantia.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Seneca De constantia sapientis is named and quoted at length.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7022,
+   "unit": "I.2.8",
+   "at": [
+    [
+     "t",
+     6827,
+     6936
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De constantia sapientis",
+   "locus": "§ 11",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "est minor injuria, quam queri magis quam exsequi possumus, quam leges quoque nulla dignam vindicta putaverunt",
+   "source": "Est minor iniuria, quam queri magis quam exequi possumus, quam leges quoque nulla dignam uindicta putauerunt",
+   "reason": "15 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.constantia.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7023,
+   "unit": "I.2.8",
+   "at": [
+    [
+     "t",
+     9732,
+     9779
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.2.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "Tam omnibus ignoscere crudelitas est quam nulli",
+   "source": "tam omnibus ignoscere crudelitas quam nulli",
+   "reason": "6 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.2.2/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Grotius gives it as an old saying without a name; it is Seneca De clementia 1.2.2 word for word.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7024,
+   "unit": "I.2.8",
+   "at": [
+    [
+     "n13",
+     0,
+     47
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.2.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "Tam omnibus ignoscere crudelitas est quam nulli",
+   "source": "tam omnibus ignoscere crudelitas quam nulli",
+   "reason": "6 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.2.2/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Grotius names Seneca De clementia 1.2.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7025,
+   "unit": "I.2.8",
+   "at": [
+    [
+     "n6",
+     71,
+     105
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "2.15.1",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Dabo egenti, sed ut ipse non egeam",
+   "source": "Dabo egenti, sed ut ipse non egeam",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:2.15.1/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De beneficiis 2 is named and the sentence is exact.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7026,
+   "unit": "I.3.8",
+   "at": [
+    [
+     "t",
+     5563,
+     5778
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "2.14.7",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.87,
+   "status": "match",
+   "step": "S",
+   "passage": "Interdum populus est quem timere debeamus ; interdum, si ea civitatis discipl na est, ut plarima per senatum transigantur, gratiosi in ea timentur viri : interdum singuli quibus potestas populi & in populum data est",
+   "source": "Interdum populus est, quem timere debeamus; interdum si ea civitatis disciplina est, ut plurima per senatum transigantur, gratiosi in eo viri; interdum singuli, quibus potestas populi et in populum data est",
+   "reason": "27 words shared in a run (coverage 0.84).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:2.14.7/"
+    ]
+   ]
+  },
+  {
+   "id": 7027,
+   "unit": "I.3.8",
+   "at": [
+    [
+     "n5",
+     112,
+     619
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "2.20.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "cum vir magnus fuerit in aliis, in hac re videtur vehementer errasse, nec ex institutione Stoica se gessisse : qui aut regis nomen extimuit, cum optimus civitatis status sub rege justo sit, aut ibi speravit libertatem futuram, ubi tam magnum præmium erat & imperandi & serviendi : aut existimavit civitatem in priorem formam posse revocari, amissis pristinis moribus : futuramque sibi æqualitatem civilis juris, & staturas suo loco leges, ubi viderat tot millia hominum pugnantia, non an servirent, sed utri",
+   "source": "cum vir magnus in aliis fuerit, in hac re videtur vehementer errasse nec ex institutione Stoica se egisse. Qui aut regis nomen extimuit, cum optimus civitatis status sub rege iusto sit, aut ibi speravit libertatem futuram, ubi tam magnum praemium erat et imperandi et serviendi, aut existimavit civitatem in priorem formam posse revocari amissis pristinis moribus futuramque ibi aequalitatem civilis iuris et staturas suo loco leges, ubi viderat tot milia hominum pugnantia, non an servirent, sed utri",
+   "reason": "69 words shared in a run (coverage 0.93).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:2.20.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7028,
+   "unit": "I.3.12",
+   "at": [
+    [
+     "t",
+     1369,
+     1473
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Naturales quaestiones",
+   "locus": "2 § 142",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "tangitur vel comitium, vel principalia urbis libera loca : * quorum significatio regnum civitati minatur",
+   "source": "tangitur uel comitium uel principalia urbis liberae loca, quorum significatio regnum ciuitati minatur",
+   "reason": "12 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.qn2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7029,
+   "unit": "I.3.12",
+   "at": [
+    [
+     "n1",
+     0,
+     43
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Naturales quaestiones",
+   "locus": "2 § 142",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Quorum significatio regnum civitati minatur",
+   "source": "quorum significatio regnum ciuitati minatur",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.qn2.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "The lemma matches Seneca NQ 2 on royal lightning exactly.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7030,
+   "unit": "I.4.2",
+   "at": [
+    [
+     "t",
+     1548,
+     1588
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Medea",
+   "locus": "190-198",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Æquum atque iniquum regis imperium feras",
+   "source": "Aequum atque iniquum regis imperium feras",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi004.perseus-lat2:190/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca is named and the line is Medea 191.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7031,
+   "unit": "I.4.4",
+   "at": [
+    [
+     "t",
+     2899,
+     2974
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.16.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "erat à paucis etiam justam excusationem non accipi, quam ab omnibus aliquam",
+   "source": "erat a paucis etiam iustam excusationem non accipi quam ab omnibus aliquam",
+   "reason": "12 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.16.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7032,
+   "unit": "I.4.6",
+   "at": [
+    [
+     "t",
+     1236,
+     1270
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Thyestes",
+   "locus": "610-619",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Omne sub regno graviore regnum est",
+   "source": "omne sub regno graviore regnum est",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi008.perseus-lat2:610/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The line is Seneca Thyestes 612, quoted as a well-known saying.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7033,
+   "unit": "I.4.7",
+   "at": [
+    [
+     "n7",
+     225,
+     342
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.3.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "Somnum ejus nocturnis excubiis muniunt : latera objecti circumsusique defendunt : incurrentibus periculis se opponunt",
+   "source": "somnum eius nocturnis excubiis muniunt, latera obiecti circumfusique defendunt, incurrentibus periculis se opponunt",
+   "reason": "12 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.3.3/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Seneca De clementia 1.3 is named and quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7034,
+   "unit": "I.4.7",
+   "at": [
+    [
+     "n7",
+     356,
+     613
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.3.4",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "sine ratione populis urbibusque consensus sic protegendi amandique reges & se suaque jactandi, quocunque desideraverit imperantis salus. Nec hac vilitas sui est aut dementia, pro uno capite tot millia excipere ferrum, ac multis mortibus unam animam redimere",
+   "source": "sine ratione populis urbibusque consensus sic protegendi amandique reges et se suaque iactandi, quocumque desideravit imperantis salus ; nec haec vilitas sui est aut dementia pro uno capite tot milia excipere ferrum ac multis mortibus unam animam redimere",
+   "reason": "32 words shared in a run (coverage 0.89).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.3.4/"
+    ]
+   ]
+  },
+  {
+   "id": 7035,
+   "unit": "I.4.7",
+   "at": [
+    [
+     "n7",
+     644,
+     683
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.3.5",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "Quemadmodum totum corpus animo deservit",
+   "source": "Quemadmodum totum corpus animo deservit",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.3.5/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Seneca De clementia 1.3.5 is quoted in the same note.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7036,
+   "unit": "I.4.7",
+   "at": [
+    [
+     "n7",
+     719,
+     883
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.3.5",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "sic hæc immensa multitudo unius animæ circumdata, illius spiritu regitur, illius ratione flectitur, pressura se ac fractura viribus suis, nisi consilio sustineretur",
+   "source": "sic haec immensa multitudo unius animae circumdata illius spiritu regitur, illius ratione flectitur pressura se ac fractura viribus suis, nisi consilio sustineretur",
+   "reason": "22 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.3.5/"
+    ]
+   ]
+  },
+  {
+   "id": 7037,
+   "unit": "I.4.7",
+   "at": [
+    [
+     "n7",
+     885,
+     916
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.4.1",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Suam itaque incolumitatem amant",
+   "source": "Suam itaque incolumitatem amant",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.4.1/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De clementia 1.4.1 is quoted in the same note.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7038,
+   "unit": "II.1.1",
+   "at": [
+    [
+     "t",
+     2056,
+     2187
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "15.95.30",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Homicidia compescimus & singulas cædes ? quid bella & occisarum gentium gloriosum scelus ? Non avaritia, non crudelitas modum novit",
+   "source": "Homicidia compescimus et singulas caedes; quid bella et occisarum gentium gloriosum scelus? Non avaritia, non crudelitas modum novit",
+   "reason": "16 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:15.95.30/"
+    ]
+   ]
+  },
+  {
+   "id": 7039,
+   "unit": "II.1.1",
+   "at": [
+    [
+     "t",
+     2209,
+     2263
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "15.95.30",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "plebisque scitis sæva exercentur, & * publice jubentur",
+   "source": "plebisque scitis saeva exercentur et publice iubentur",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:15.95.30/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca is named and Ep. 95.30 is quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7040,
+   "unit": "II.1.1",
+   "at": [
+    [
+     "n5",
+     69,
+     130
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 13",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Pro gloria habita, quæ, quamdiu opprimi possunt, scelera sunt",
+   "source": "pro gloria habita quae, quam diu opprimi possunt, scelera sunt",
+   "reason": "8 words shared in a run (coverage 0.89).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De ira 2 is named and quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7041,
+   "unit": "II.1.2",
+   "at": [
+    [
+     "t",
+     1225,
+     1289
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.14.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Æquissima vox est & jus gentium præ se ferens : Redde quod debes",
+   "source": "Aequissima vox est et ius gentium prae se ferens : \" Redde, quod debes",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.14.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7042,
+   "unit": "II.1.7",
+   "at": [
+    [
+     "n0",
+     72,
+     151
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "1.11.4",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Proxima ab his sunt, sine quibus possumus quidem vivere, sed ut mors potior sit",
+   "source": "Proxima ab his sunt, sine quibus possumus quidem vivere, sed ut mors potior sit",
+   "reason": "14 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:1.11.4/"
+    ]
+   ]
+  },
+  {
+   "id": 7043,
+   "unit": "II.1.9",
+   "at": [
+    [
+     "t",
+     1808,
+     2035
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.4.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.94,
+   "status": "match",
+   "step": "S",
+   "passage": "Principes regesque, & quicumque alio nomine sunt tutores status publici, non est mirum amari ultra privatas etiam necessitudines. Nam si sanis hominibus publica privatis potiora sunt, sequitur ut is quoque carior sit in quem se",
+   "source": "principes regesque et quocumque alio nomine sunt tutores status publici non est mirum amari ultra privatas etiam necessitudines ; nam si sanis hominibus publica privatis potiora sunt, sequitur, ut is quoque carior sit, in quem se",
+   "reason": "33 words shared in a run (coverage 0.97).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.4.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7044,
+   "unit": "II.1.9",
+   "at": [
+    [
+     "t",
+     2224,
+     2332
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.37.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.86,
+   "status": "match",
+   "step": "S",
+   "passage": "reddi sibi penates suos noluerunt clade communi: quia satius erat duos unico malo affisi, quam omnes publico",
+   "source": "reddi sibi penates suos noluerunt clade communi, quia satius erat duos iniquo malo adfici quam omnes publico",
+   "reason": "14 words shared in a run (coverage 0.82).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.37.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7045,
+   "unit": "II.2.2",
+   "at": [
+    [
+     "t",
+     3524,
+     3576
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "14.90.37",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Ne signare quidem aut partiri limite campum Fas erat",
+   "source": "Ne signare quidem aut partiri limite campum Fas erat",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:14.90.37/"
+    ]
+   ]
+  },
+  {
+   "id": 7046,
+   "unit": "II.2.2",
+   "at": [
+    [
+     "n1",
+     61,
+     154
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.12.3",
+   "page": "",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "Equestria omnium equitum Romanorum sunt. in illis tamen locus meus sit proprius quem occupavi",
+   "source": "Equestria omnium equitum Romanorum sunt ; in illis tamen meus fit proprius locus, quem occupavi",
+   "reason": "10 words shared in a run (coverage 0.71).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.12.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7047,
+   "unit": "II.2.2",
+   "at": [
+    [
+     "n11",
+     66,
+     117
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Naturales quaestiones",
+   "locus": "3 § 154",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "pariter feris in quarum homines ingenia transierant",
+   "source": "pariter feris, in quarum homines ingenia transierant",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.qn3.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca Naturales quaestiones 3 is named and quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7048,
+   "unit": "II.2.2",
+   "at": [
+    [
+     "n12",
+     98,
+     153
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Naturales quaestiones",
+   "locus": "3 § 155",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "illis quoque innocentia non durabit, nisi dum novi sunt",
+   "source": "illis quoque innocentia non durabit, nisi dum noui sunt",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.qn3.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7049,
+   "unit": "II.2.2",
+   "at": [
+    [
+     "n5",
+     58,
+     91
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "14.90.46",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ignorantia rerum innocentes erant",
+   "source": "Ignorantia rerum innocentes erant",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:14.90.46/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca Ep. 90 is named and quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7050,
+   "unit": "II.2.2",
+   "at": [
+    [
+     "n5",
+     166,
+     223
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "14.90.46",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Omnibus his virtutibus habebat similia quadam, rudis vita",
+   "source": "Omnibus his virtutibus habebat similia quaedam rudis vita",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:14.90.46/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca Ep. 90 is quoted in the same note.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7051,
+   "unit": "II.2.13",
+   "at": [
+    [
+     "n10",
+     351,
+     379
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.28.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "erat patêre commercium maris",
+   "source": "erat patere commercium maris",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.28.3/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "The phrase matches Seneca De beneficiis 4.28.3, though the note does not name him.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7052,
+   "unit": "II.2.18",
+   "at": [
+    [
+     "n0",
+     355,
+     403
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "11_13.87.20",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Et quid quæque ferat regio & quid quæque recuset",
+   "source": "Et quid quaeque ferat regio et quid quaeque recuset",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:11_13.87.20/"
+    ]
+   ]
+  },
+  {
+   "id": 7053,
+   "unit": "II.2.18",
+   "at": [
+    [
+     "n0",
+     405,
+     518
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "11_13.87.21",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "Ista in regiones descripta sunt, ut necessarium mortalibus esset inter ipsos commercium, si invicem alius ab alio",
+   "source": "Ista in regiones discripta sunt, ut necessarium mortalibus esset inter ipsos commercium, si invicem alius aliquid ab alio",
+   "reason": "16 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:11_13.87.21/"
+    ]
+   ]
+  },
+  {
+   "id": 7054,
+   "unit": "II.2.18",
+   "at": [
+    [
+     "n0",
+     561,
+     649
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Naturales quaestiones",
+   "locus": "5 § 64",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quid quod omnibus inter se populis commercium dedit, & gentes, dissipatas locis, miscuit",
+   "source": "Quid, quod omnibus inter se populis commercium dedit et gentes dissipatas locis miscuit",
+   "reason": "12 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.qn5.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7055,
+   "unit": "II.3.4",
+   "at": [
+    [
+     "t",
+     275,
+     312
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.4.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "potestas omnium pertinet, ad singulos",
+   "source": "potestas omnium pertinet, ad singulos",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.4.2/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Grotius gives it as Seneca's wording of the same sentence.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7056,
+   "unit": "II.3.4",
+   "at": [
+    [
+     "n0",
+     9,
+     46
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.4.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "potestas omnium pertinet, ad singulos",
+   "source": "potestas omnium pertinet, ad singulos",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.4.2/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De beneficiis 7 is named and quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7057,
+   "unit": "II.3.4",
+   "at": [
+    [
+     "n0",
+     116,
+     159
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.5.1",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Omnia rex imperio possidet, singuli dominio",
+   "source": "omnia rex imperio possidet, singuli dominio",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.5.1/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De beneficiis 7.5 is quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7058,
+   "unit": "II.3.4",
+   "at": [
+    [
+     "n0",
+     171,
+     224
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.6.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Cæsar omnia habet : fiscus ejus privata tantum ac sua",
+   "source": "Caesar omnia habet, fiscus eius privata tantum ac sua",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.6.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7059,
+   "unit": "II.3.19",
+   "at": [
+    [
+     "t",
+     875,
+     1056
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.12.6",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.89,
+   "status": "match",
+   "step": "S",
+   "passage": "Non est argumentum, ideo aliquid tuum non esse quia vendere non potes, quia consumere, quia mutare in deterius aut melius non potes. Tuum enim est etiam quod sub certa lege tuum est",
+   "source": "Non est argumentum ideo aliquid tuum non esse, quia vendere non potes, quia consumere, quia mutare in deterius aut melius ; tuum enim est etiam, quod sub lege certa tuum est",
+   "reason": "28 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.12.6/"
+    ]
+   ]
+  },
+  {
+   "id": 7060,
+   "unit": "II.3.19",
+   "at": [
+    [
+     "n0",
+     98,
+     124
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.12.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "quædam quorundam sub certa",
+   "source": "Quaedam quorundam sub certa",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.12.3/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Seneca De beneficiis 7.12 is cited and the sentence is exact.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7061,
+   "unit": "II.4.12",
+   "at": [
+    [
+     "n1",
+     101,
+     258
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "11_13.85.35",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "Duas personas habet gubernator : alteram communem cum omnibus qui eandem conscenderunt navem, qua ipse quoque vector est, alteram propriam qua gubernator est",
+   "source": "Duas personas habet gubernator: alteram communem cum omnibus, qui eandem conscenderunt navem: ipse quoque vector est; alteram propriam: gubernator est",
+   "reason": "20 words shared in a run (coverage 0.91).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:11_13.85.35/"
+    ]
+   ]
+  },
+  {
+   "id": 7062,
+   "unit": "II.5.7",
+   "at": [
+    [
+     "n0",
+     81,
+     156
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.11.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quia utile est juventuti regi, imposuimus illi quasi domesticos magistratus",
+   "source": "quia utile est iuventuti regi, imposuimus illi quasi domesticos magistratus",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.11.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7063,
+   "unit": "II.5.12",
+   "at": [
+    [
+     "t",
+     4102,
+     4162
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Phaedra",
+   "locus": "907-916",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Veneris evitant nesas, Generisque leges inscius servat pudor",
+   "source": "Veneris evitant nefas, generisque leges inscius servat pudor",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi005.perseus-lat2:907/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca Phaedra verse quoted, named as Hippolytus.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7064,
+   "unit": "II.5.19",
+   "at": [
+    [
+     "n0",
+     568,
+     722
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "2.21.9",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Quod fieri in senatu solet, faciendum ego in philosophia quoque existimo. cum censuit aliquis, quod ex parte mihi placeat, jubeo illum dividere sententiam",
+   "source": "Quod fieri in senatu solet, faciendum ego in philosophia quoque existimo: cum censuit aliquis, quod ex parte mihi placeat, iubeo illum dividere sententiam",
+   "reason": "23 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:2.21.9/"
+    ]
+   ]
+  },
+  {
+   "id": 7065,
+   "unit": "II.5.19",
+   "at": [
+    [
+     "n0",
+     765,
+     841
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De vita beata",
+   "locus": "§ 6",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "mihi censendi jus, itaque aliquem sequar, aliquem jubebo sententiam dividere",
+   "source": "mihi censendi ius. Itaque aliquem sequar, aliquem iubebo sententiam diuidere",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.vita.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7066,
+   "unit": "II.5.28",
+   "at": [
+    [
+     "t",
+     367,
+     570
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.18.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.89,
+   "status": "match",
+   "step": "S",
+   "passage": "Si servo quominus in nomen meriti perveniat, necessitas obest & patiendi ultima timor, idem istud obstabit, & ei qui regem habet, & ei qui ducem, quoniam quanquam sub dispari titulo paria in illos licent",
+   "source": "si servo, quominus in nomen meriti perveniat, necessitas obstat et patiendi ultima timor, idem istuc obstabit et ei, qui regem habet, et ei, qui ducem, quoniam sub dispari titulo paria in illos licent",
+   "reason": "27 words shared in a run (coverage 0.87).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.18.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7067,
+   "unit": "II.5.29",
+   "at": [
+    [
+     "n1",
+     79,
+     122
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.12.1",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quomodo patri matrique communes liberi sunt",
+   "source": "quomodo patri matrique communes liberi sunt",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.12.1/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "De beneficiis 7.12 cited and quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7068,
+   "unit": "II.7.9",
+   "at": [
+    [
+     "n2",
+     124,
+     358
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.11.4",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "ipso vitæ in fine constituimus, cùm testamentum ordinamus, non beneficia nobis nihil profutura dividimus ? quantum temporis consumitur, quamdiu secreto agitur, quantum & quibus demus ? quid enim interest quibus demus à nullo recepturi",
+   "source": "ipso vitae fine constitimus, cum testamentum ordinamus, non beneficia nihil nobis profutura dividimus ? Quantum temporis consumitur, quam diu secreto agitur, quantum et quibus demus ! Quid enim interest, quibus demus a nullo recepturi",
+   "reason": "25 words shared in a run (coverage 0.81).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.11.4/"
+    ]
+   ]
+  },
+  {
+   "id": 7069,
+   "unit": "II.7.9",
+   "at": [
+    [
+     "n2",
+     375,
+     498
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.11.5",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "diligentius damus, nunquam magis judicia nostra torquemus, quam ubi remotis utilitatibus, solum ante oculos honestum stetit",
+   "source": "diligentius damus, numquam magis iudicia nostra torquemus, quam ubi remotis utilitatibus solum ante oculos honestum stetit",
+   "reason": "15 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.11.5/"
+    ]
+   ]
+  },
+  {
+   "id": 7070,
+   "unit": "II.8.9",
+   "at": [
+    [
+     "t",
+     176,
+     273
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.4.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Atheniensium aut Campanorum vocamus, quos deinde inter se vicini privata terminatione distinguunt",
+   "source": "Atheniensium aut Campanorum vocamus, quos deinde inter se vicini privata terminatione distinguunt",
+   "reason": "12 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.4.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7071,
+   "unit": "II.9.3",
+   "at": [
+    [
+     "t",
+     968,
+     986
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "6.58.23",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "in idem flumen bis",
+   "source": "In idem flumen bis",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:6.58.23/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Heraclitus saying as in Seneca Ep. 58.23, Seneca named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7072,
+   "unit": "II.9.3",
+   "at": [
+    [
+     "t",
+     1047,
+     1087
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "6.58.23",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "idem fluminis nomen, aqua transmissa est",
+   "source": "idem fluminis nomen, aqua transmissa est",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:6.58.23/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca Ep. 58.23 quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7073,
+   "unit": "II.9.3",
+   "at": [
+    [
+     "n0",
+     38,
+     274
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "17_18.102.6",
+   "page": "",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.84,
+   "status": "match",
+   "step": "S",
+   "passage": "quædam continua esse corpora,ut hominem : quædam composita, ut navem, domum, omnia denique quorum partes diversæ junctura in unum sunt coactæ : quædam ex distantibus, quorum adhuc membra separata sunt tanquam exercitus, populus, senatus",
+   "source": "Quaedam continua corpora esse, ut hominem; quaedam esse composita, ut navem, domum, omnia denique, quorum diversae partes iunctura in unum coactae sunt; quaedam ex distantibus, quorum adhuc membra separata sunt, tamquam exercitus, populus, senatus",
+   "reason": "26 words shared in a run (coverage 0.79).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:17_18.102.6/"
+    ]
+   ]
+  },
+  {
+   "id": 7074,
+   "unit": "II.11.4",
+   "at": [
+    [
+     "t",
+     1644,
+     1691
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "5.21.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "lex ad id præstandum nos quod alicui promisimus",
+   "source": "lex ad id praestandum nos, quod alicui promisimus",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:5.21.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7075,
+   "unit": "II.11.6",
+   "at": [
+    [
+     "n1",
+     114,
+     149
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.36.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Demens est qui fidem præstat errori",
+   "source": "demens est, qui fidem praestat errori",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.36.3/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "De beneficiis 4.36 quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7076,
+   "unit": "II.12.14",
+   "at": [
+    [
+     "t",
+     624,
+     710
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.15.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "pro tempore est. cum bene ista laudaveris, tanti sunt quanto pluris venire non possunt",
+   "source": "pro tempore est ; eum bene ista laudaveris, tanti sunt, quanto pluris venire non possunt",
+   "reason": "13 words shared in a run (coverage 0.93).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.15.4/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "De beneficiis 6.15 quoted, Seneca named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7077,
+   "unit": "II.12.15",
+   "at": [
+    [
+     "t",
+     156,
+     222
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "5.10.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "F",
+   "passage": "venditio alienatio est, & rei suæ jurisque sui in alium translatio",
+   "source": "venditio alienatio est et rei suae iurisque in ea sui ad alium translatio",
+   "reason": "Near the mention \"Senecæ venditio alienatio est, & rei suæ jurisque s\": 8 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:5.10.1/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De beneficiis 5.10 definition of venditio quoted with small change.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7078,
+   "unit": "II.12.26",
+   "at": [
+    [
+     "t",
+     2795,
+     2849
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.15.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Quid interest quanti sint, cum de pretio inter ementem",
+   "source": "quid interest, quanti sint, cum de pretio inter ementem",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.15.4/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "De beneficiis 6.15 quoted, Seneca named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7079,
+   "unit": "II.12.26",
+   "at": [
+    [
+     "t",
+     2875,
+     2910
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.15.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Nihil venditori debet qui bene emit",
+   "source": "nihil venditori debet, qui bene emit",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.15.4/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "De beneficiis 6.15 quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7080,
+   "unit": "II.13.6",
+   "at": [
+    [
+     "t",
+     1465,
+     1549
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Hercules Oetaeus",
+   "locus": "476-485",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Præstare fateor posse me tacitam fidem, Si scelere careat : interim scelus est fides",
+   "source": "Praestare fateor posse me tacitam fidem, si scelere careat: interim scelus est fides",
+   "reason": "13 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi009.perseus-lat2:476/"
+    ]
+   ]
+  },
+  {
+   "id": 7081,
+   "unit": "II.13.20",
+   "at": [
+    [
+     "t",
+     991,
+     1072
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.35.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Si lex lata erit, ne id quisquam faciat quod ego me amico meo facturum promiseram",
+   "source": "Si lex lata erit, ne id quisquam faciat, quod ego me amico meo facturum promiseram",
+   "reason": "15 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.35.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7082,
+   "unit": "II.16.27",
+   "at": [
+    [
+     "t",
+     1623,
+     2075
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.35.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.87,
+   "status": "match",
+   "step": "S",
+   "passage": "Tunc fidem fallam, tunc inconstantiæ crimen audiam, si cum omnia eadem sint, quæ erant promittente me, non præstitero promissum. alioqui quicquid mutatur, libertatem facit de integro consulendi, & meam fidem liberat. Promisi advocationem: postea apparuit per illam causam præjudicium in patrem meum queri. promisi me peregre una iturum : sed iter infestari latrociniis nuntiatur. In rem præsentem venturus fui : sed ager filius, sed puerpera uxor tenet",
+   "source": "Tunc fidem fallam, tunc inconstantiae crimen audiam, si, cum eadem omnia sint, quae erant promittente me, non praestitero promissum ; alioquin, quidquid mutatur, libertatem facit de integro consulendi et me fide liberat. Promisi advocationem : postea apparuit per illam causam praeiudicium in patrem meum quaeri; promisi me peregre exiturum : sed iter infestari latrociniis nuntiatur ; in rem praesentem venturus fui : sed aeger filius, sed puerpera uxor tenet",
+   "reason": "54 words shared in a run (coverage 0.84).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.35.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7083,
+   "unit": "II.16.27",
+   "at": [
+    [
+     "t",
+     2077,
+     2158
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.35.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.86,
+   "status": "match",
+   "step": "S",
+   "passage": "Omnia esse debent eadem quæ fuerint cum promitterem, ut promittentis fidem teneas",
+   "source": "Omnia esse debent eadem, quae fuerunt, eum promitterem, ut promittentis fidem teneas",
+   "reason": "10 words shared in a run (coverage 0.83).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.35.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7084,
+   "unit": "II.16.27",
+   "at": [
+    [
+     "n2",
+     130,
+     379
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.39.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Surgam ad sponsalia, quia promisi, quamvis non concoxerim, sed non si febricitavero. sponsum descendam, quia promisi : sed non si spondere in incertum jubebis, si fisco obligabis. Subest inquam tacita exceptio, si potero, si debebo, si hæc ita erunt",
+   "source": "Surgam ad sponsalia, quia promisi, quamvis non concoxerim ; sed non, si febricitavero. Sponsum descendam, quia promisi; sed non, si spondere me in incertum iubebis, si fisco obligabis. Subest, inquam, tacita exceptio : \"Si potero, si debebo, si haec ita erunt",
+   "reason": "38 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.39.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7085,
+   "unit": "II.16.27",
+   "at": [
+    [
+     "n2",
+     388,
+     714
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.39.4",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "ut idem status sit cum exigitur, qui fuit, cum promitterem. destituere levitas non erit, si aliquid intervenit novi. quid miraris, cum conditio promittentis mutata sit, mutatum esse consilium ? eadem mihi omnia præsta & idem sum. Vadimonium promittimus : tamen deseritur. Non in omnes datur actio, deserentem vis major excusat",
+   "source": "ut idem status sit, cum exigis, qui fuit, cum promitterem ; destituere levitas erit. Si aliquid intervenit novi, quid miraris, cum condicio promittentis mutata sit, mutatum esse consilium ? Eadem mihi omnia praesta, et idem sum. Vadimonium promittimus, tamen deserti non in omnes datur actio : deserentem vis maior excusat",
+   "reason": "43 words shared in a run (coverage 0.91).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.39.4/"
+    ]
+   ]
+  },
+  {
+   "id": 7086,
+   "unit": "II.18.6",
+   "at": [
+    [
+     "t",
+     583,
+     608
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "3 § 3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "F",
+   "passage": "Violavit legationes rupto",
+   "source": "uiolatae legationes rupto",
+   "reason": "Near the mention \"Seneca de ira : Violavit legationes rupto gentium j\": 3 words shared.",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira3.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Seneca De ira 3.2.5 violatae legationes rupto iure gentium.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7087,
+   "unit": "II.18.10",
+   "at": [
+    [
+     "t",
+     473,
+     696
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.15.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "Vtinam quidem persuadere possemus, ut pecunias creditas tantum à volentibus acciperent : utinam nulla stipulatio emtorem venditori obligaret : nec pacta conventaque impressis signis custodirentur. Fides potius illa servaret",
+   "source": "Utinam quidem persuadere possemus, ut pecunias creditas tantum a volentibus acciperent ! Utinam nulla stipulatio emptorem venditori obligaret nec pacta commentaque impressis signis custodirentur, fides potius illa servaret",
+   "reason": "25 words shared in a run (coverage 0.93).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.15.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7088,
+   "unit": "II.19.5",
+   "at": [
+    [
+     "n2",
+     75,
+     241
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "8.70.14",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "Invenies etiam professos sapientiam, qui vim afferendam vitæ suæ negent, & nefas judicent ipsum interemptorem sui fieri. Expectandum esse exitum, quem natura decrevit",
+   "source": "Invenies etiam professos sapientiam, qui vim adferendam vitae suae negent et nefas iudicent ipsum interemptorem sui fieri; expectandum esse exitum, quem natura decrevit",
+   "reason": "21 words shared in a run (coverage 0.95).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:8.70.14/"
+    ]
+   ]
+  },
+  {
+   "id": 7089,
+   "unit": "II.20.2",
+   "at": [
+    [
+     "n0",
+     53,
+     88
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 8",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Iniquus erit si æqualiter irascetur",
+   "source": "iniquus erit, si aequaliter irascetur",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "De ira 2.8 quoted, named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7090,
+   "unit": "II.20.3",
+   "at": [
+    [
+     "t",
+     1451,
+     1554
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 38",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "faciet nos moderatiores respectus nostri, si consuluerimus nos : numquid & ipsi aliquid tale commisimus",
+   "source": "Faciet nos moderatiores respectus nostri, si consuluerimus nos: 'numquid et ipsi aliquid tale commisimus",
+   "reason": "13 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7091,
+   "unit": "II.20.4",
+   "at": [
+    [
+     "t",
+     503,
+     615
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "1 § 34",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Nemo prudens punit, quia peccatum est, sed ne peccetur. Revocari enim præterita non possunt : futura prohibentur",
+   "source": "nemo prudens punit quia peccatum est, sed ne peccetur; reuocari enim praeterita non possunt, futura prohibentur",
+   "reason": "16 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira1.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7092,
+   "unit": "II.20.4",
+   "at": [
+    [
+     "t",
+     630,
+     774
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 42",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "Ne homini quidem nocebimus quia peccavit, sed ne peccet, nec unquam ad præteritum, sed ad futurum pœna referetur : non enim irascitur, sed cavet",
+   "source": "ne homini quidem nocebimus quia peccauit, sed ne peccet, nec umquam ad praeteritum sed ad futurum poena referetur; non enim irascitur sed cauet",
+   "reason": "22 words shared in a run (coverage 0.96).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7093,
+   "unit": "II.20.4",
+   "at": [
+    [
+     "t",
+     2697,
+     2743
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 44",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "non quasi dulce sit vindicare, sed quasi utile",
+   "source": "non quasi dulce sit uindicari, sed quasi utile",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De ira 2.44 quoted with small change.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7094,
+   "unit": "II.20.4",
+   "at": [
+    [
+     "n1",
+     71,
+     99
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "1 § 23",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quia oportet, non quia dolet",
+   "source": "quia oportet, non quia dolet",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "De ira quoted, Seneca named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7095,
+   "unit": "II.20.5",
+   "at": [
+    [
+     "t",
+     1206,
+     1346
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 43",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Inhumanum verbum est & quidem pro justo receptum ultio, & à contumelia non differt nisi ordine. Qui dolorem regeris tantum excusatius peccat",
+   "source": "Inhumanum uerbum est et quidem pro iusto receptum ultio [et talio]. Non multum differt nisi ordine qui dolorem regerit: tantum excusatius peccat",
+   "reason": "16 words shared in a run (coverage 0.80).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7096,
+   "unit": "II.20.5",
+   "at": [
+    [
+     "n2",
+     54,
+     127
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 36",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "His irasci quam stultum est, quæ iram nostram nec meruerunt, nec sentiunt",
+   "source": "his irasci quam stultum est, quae iram nostram nec meruerunt nec sentiunt",
+   "reason": "12 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7097,
+   "unit": "II.20.5",
+   "at": [
+    [
+     "n5",
+     41,
+     129
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "1 § 26",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Atqui iracundissimi infantes senesque & ægri sunt, & invalidum omne, natura querulum est",
+   "source": "Atqui iracundissimi infantes senesque et aegri sunt, et inualidum omne natura querulum est",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira1.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7098,
+   "unit": "II.20.6",
+   "at": [
+    [
+     "n1",
+     67,
+     237
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "1 § 16",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "hastilia detorta, ut corrigamus, adurimus, & adactis cuneis, non ut frangamus, sed ut explicemus, elidimus, sic ingentia vitia prava, dolore corporis, animique corrigimus",
+   "source": "hastilia detorta ut corrigamus adurimus et adactis cuneis, non ut frangamus sed ut explicemus, elidimus, sic ingenia uitio praua dolore corporis animique corrigimus",
+   "reason": "20 words shared in a run (coverage 0.91).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira1.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7099,
+   "unit": "II.20.6",
+   "at": [
+    [
+     "n1",
+     267,
+     414
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 37",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "erunt boni magistratus, parentesque & judices, quorum castigatio sic accipienda est, quomodo scalpellum & abstinentia & alia quæ profutura torquent",
+   "source": "erunt boni magistratus parentesque et praeceptores et iudices, quorum castigatio sic accipienda est quomodo scalpellum et abstinentia et alia quae profutura torquent",
+   "reason": "16 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7100,
+   "unit": "II.20.9",
+   "at": [
+    [
+     "t",
+     2352,
+     2418
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "1 § 29",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "eo vultu animoque ero * quo serpentes & animalia venenata percutio",
+   "source": "eo uultu animoque ero quo serpentes et animalia uenenata percutio",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira1.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7101,
+   "unit": "II.20.9",
+   "at": [
+    [
+     "t",
+     2430,
+     2649
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 42",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.86,
+   "status": "match",
+   "step": "S",
+   "passage": "ne viperas quidem & natrices, & si qua morsu aut ictu nocent affligeremus, si ut reliqua mansuefacere possemus, aut efficere ne nobis aliisque periculo essent. Ergo ne homini quidem nocebimus quia peccavit sed ne peccet",
+   "source": "Ne uiperas quidem et natrices et si qua morsu aut ictu nocent effligeremus, si in reliquum mansuefacere possemus aut efficere ne nobis aliisue periculo essent; ergo ne homini quidem nocebimus quia peccauit, sed ne peccet",
+   "reason": "27 words shared in a run (coverage 0.82).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7102,
+   "unit": "II.20.12",
+   "at": [
+    [
+     "t",
+     631,
+     670
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "1 § 28",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "quo uno modo possunt desinant mali esse",
+   "source": "quo uno modo possunt desinant mali esse",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De ira 1.28 quoted, Seneca named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7103,
+   "unit": "II.20.12",
+   "at": [
+    [
+     "n1",
+     54,
+     152
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.20.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.89,
+   "status": "match",
+   "step": "S",
+   "passage": "Ingeniis talibus vitæ exitus remedium est, optimumque est abire ei qui ad se nunquam rediturus est",
+   "source": "ingeniis talibus exitus remedium est optimumque est abire ei, qui ad se numquam rediturus est",
+   "reason": "14 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.20.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7104,
+   "unit": "II.20.13",
+   "at": [
+    [
+     "t",
+     850,
+     1016
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.22.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.88,
+   "status": "match",
+   "step": "S",
+   "passage": "hæc tria lex sequuta est quæ princeps quoque sequi debet : * ut aut eum quem punit emendet, aut ut pœna ejus cæteros meliores reddat, aut ut sublatis malis securiores",
+   "source": "haec tria lex secuta est, quae princeps quoque sequi debet : aut ut eum, quem punit, emendet, aut ut poena eius ceteros meliores reddat, aut ut sublatis malis securiores",
+   "reason": "24 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.22.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7105,
+   "unit": "II.20.13",
+   "at": [
+    [
+     "t",
+     1332,
+     1436
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "1 § 34",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Hoc semper in omni animadversione servabit ut sciat alteram adhiberi ut emendet malos, alteram ut tollat",
+   "source": "Hoc semper in omni animaduersione seruabit, ut sciat alteram adhiberi ut emendet malos, alteram ut tollat",
+   "reason": "16 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira1.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7106,
+   "unit": "II.20.13",
+   "at": [
+    [
+     "n0",
+     7,
+     71
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.22.1",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "eum quem punit emendet, aut ut pœna ejus cæteros meliores reddat",
+   "source": "eum, quem punit, emendet, aut ut poena eius ceteros meliores reddat",
+   "reason": "10 words shared in a run (coverage 0.91).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.22.1/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De clementia 1.22 threefold aim quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7107,
+   "unit": "II.20.19",
+   "at": [
+    [
+     "t",
+     389,
+     487
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 42",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.88,
+   "status": "match",
+   "step": "S",
+   "passage": "Si puniendus est, inquit Seneca, cuicumque pravum maleficumque ingenium est, pœna neminem excipiet",
+   "source": "si puniendus est cuicumque prauum maleficumque ingenium est, poena neminem excipiet",
+   "reason": "11 words shared in a run (coverage 0.85).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7108,
+   "unit": "II.20.19",
+   "at": [
+    [
+     "n1",
+     119,
+     215
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 14",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "mortalitatis incommoda & hæc est caligo mentium, nec tantum necessitas errandi, sed errorum amor",
+   "source": "mortalitatis incommoda et hoc est, caligo mentium nec tantum necessitas errandi sed errorum amor",
+   "reason": "12 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7109,
+   "unit": "II.20.19",
+   "at": [
+    [
+     "n1",
+     248,
+     292
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 38",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "qui se profitetur omnibus legibus innocentem",
+   "source": "qui se profitetur omnibus legibus innocentem",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "De ira 2.38 quoted, Seneca named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7110,
+   "unit": "II.20.19",
+   "at": [
+    [
+     "n1",
+     354,
+     610
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.6.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.88,
+   "status": "match",
+   "step": "S",
+   "passage": "Peccavimus omnes :, alii gravia, alii leviora, alii ex destinato, alii forte impulsi, aut aliena nequitia ablati : alii in bonis consiliis parum fortiter stetimus, & innocentiam inviti ac renitentes perdidimus. Non delinquimus tantum, sed usque ad extremum",
+   "source": "Peccavimus omnes, alii gravia, alii leviora, alii ex destinata, alii forte impulsi aut aliena nequitia ablati ; alii in bonis consiliis parum fortiter stetimus et innocentiam inviti ac retinentes perdidimus ; nec deliquimus tantum, sed usque ad extremum",
+   "reason": "30 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.6.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7111,
+   "unit": "II.20.19",
+   "at": [
+    [
+     "n1",
+     628,
+     755
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.6.4",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Etiam si quis tam bene purgavit animum ut nihil obturbare eum amplius possit ac fallere, ad innocentiam tamen peccando pervenit",
+   "source": "Etiam si quis tam bene iam purgavit animum, ut nihil obturbare eum amplius possit ac fallere, ad innocentiam tamen peccando pervenit",
+   "reason": "20 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.6.4/"
+    ]
+   ]
+  },
+  {
+   "id": 7112,
+   "unit": "II.20.19",
+   "at": [
+    [
+     "n3",
+     82,
+     216
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 29",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.86,
+   "status": "match",
+   "step": "S",
+   "passage": "morum varietates, mixtura elementorum facit, & proinde in aliquos magis incumbunt ingenia, prout alicujus elementi major vis abundavit",
+   "source": "morum uarietates mixtura elementorum facit, et proinde aliquo magis incumbunt ingenia prout alicuius elementi maior uis abundauit",
+   "reason": "14 words shared in a run (coverage 0.82).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7113,
+   "unit": "II.20.20",
+   "at": [
+    [
+     "t",
+     831,
+     911
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.7.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.86,
+   "status": "match",
+   "step": "S",
+   "passage": "Cum res honestissima sit referre gratiam, desinit honesta esse si necessaria est",
+   "source": "cum res honestissima sit referre gratiam, desinit esse honesta, si necessaria est",
+   "reason": "10 words shared in a run (coverage 0.83).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.7.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7114,
+   "unit": "II.20.20",
+   "at": [
+    [
+     "t",
+     1000,
+     1088
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.7.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "laudabit quisquam gratum hominem quam eum qui depositum reddidit, aut quod debebat citra",
+   "source": "laudabit quisquam gratum hominem, quam eum, qui depositum reddidit aut, quod debebat, citra",
+   "reason": "13 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.7.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7115,
+   "unit": "II.20.20",
+   "at": [
+    [
+     "t",
+     1112,
+     1178
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.7.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "non est gloriosa res gratum esse, * nisi tutum est ingratum fuisse",
+   "source": "Non est gloriosa res gratum esse, nisi tutum est ingratum fuisse",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.7.3/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "De beneficiis 3.7 quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7116,
+   "unit": "II.20.20",
+   "at": [
+    [
+     "n0",
+     0,
+     23
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.7.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Nisi tutum est ingratum",
+   "source": "nisi tutum est ingratum",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.7.3/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "De beneficiis 3.7 quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7117,
+   "unit": "II.20.20",
+   "at": [
+    [
+     "n0",
+     82,
+     134
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "1.1.10",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "turpe est non reddere ( beneficia nempe ) si & licet",
+   "source": "turpe est non reddere, si licet",
+   "reason": "6 words shared in a run (coverage 0.75).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:1.1.10/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De beneficiis 1.1 quoted, Seneca named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7118,
+   "unit": "II.20.21",
+   "at": [
+    [
+     "t",
+     266,
+     290
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "2.7.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "F",
+   "passage": "debita pœna remissio est",
+   "source": "debitae poenae remissio est",
+   "reason": "Near the mention \"Senecæ de Clementia, sed levi argumento. Venia, aju\": 4 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:2.7.3/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De clementia 2.7 venia definition, Seneca's De clementia named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7119,
+   "unit": "II.20.22",
+   "at": [
+    [
+     "t",
+     905,
+     958
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.6.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "F",
+   "passage": "beneficium superveniens injuriam apparere non patitur",
+   "source": "beneficium superveniens iniuria apparere non patitur",
+   "reason": "Near the mention \"Seneca, beneficium superveniens injuriam apparere n\": 6 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.6.3/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De beneficiis 6.6 quoted, Seneca named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7120,
+   "unit": "II.20.24",
+   "at": [
+    [
+     "t",
+     1004,
+     1062
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.5.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Occidere contra legem nemo potest : servare nemo præter me",
+   "source": "Occidere contra legem nemo non potest, servare nemo praeter me",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.5.4/"
+    ]
+   ]
+  },
+  {
+   "id": 7121,
+   "unit": "II.20.29",
+   "at": [
+    [
+     "n4",
+     59,
+     145
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "2.16.9",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Naturalia desideria finita sunt. ex falsa opinione nascentia, ubi desinant, non habent",
+   "source": "Naturalia desideria finita sunt; ex falsa opinione nascentia ubi desinant, non habent",
+   "reason": "12 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:2.16.9/"
+    ]
+   ]
+  },
+  {
+   "id": 7122,
+   "unit": "II.20.32",
+   "at": [
+    [
+     "t",
+     1004,
+     1032
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Hercules furens",
+   "locus": "746-754",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "scelera taxantur modo Majore",
+   "source": "scelera taxantur modo maiore",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi001.perseus-lat2:746/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Grotius names Seneca; Hercules furens line quoted with nostra for vestra.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7123,
+   "unit": "II.20.36",
+   "at": [
+    [
+     "t",
+     195,
+     307
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.2.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.89,
+   "status": "match",
+   "step": "S",
+   "passage": "Quia difficile est temperamentum, inquit Seneca, quidquid æquo plus futurum est in partem humaniorem præponderet",
+   "source": "quia difficile est temperamentum, quidquid aequo plus futurum est, in partem humaniorem praeponderet",
+   "reason": "13 words shared in a run (coverage 0.87).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.2.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7124,
+   "unit": "II.20.36",
+   "at": [
+    [
+     "t",
+     317,
+     364
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.20.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Pœnam si tuto poterit donet, sin minus temperet",
+   "source": "poenam, si tuto poterit, donet, si minus, temperet",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.20.2/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De clementia 1.20.2 quoted exactly and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7125,
+   "unit": "II.20.39",
+   "at": [
+    [
+     "t",
+     554,
+     589
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "1 § 9",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Injuriam qui facturus est jam facit",
+   "source": "iniuriam qui facturus est iam facit",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De ira 'iniuriam qui facturus est iam facit' cited as alter Seneca.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7126,
+   "unit": "II.20.39",
+   "at": [
+    [
+     "n2",
+     52,
+     178
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "5.14.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Latro est etiam antequam manus inquinet : quia ad occidendum jam armatus est, & habet spoliandi atque interficiendi voluntatem",
+   "source": "latro est etiam antequam manus inquinet, quia ad occidendum iam armatus est et habet spoliandi atque interficiendi voluntatem",
+   "reason": "17 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:5.14.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7127,
+   "unit": "II.20.40",
+   "at": [
+    [
+     "t",
+     2189,
+     2325
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.19.9",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.88,
+   "status": "match",
+   "step": "S",
+   "passage": "Si non patriam meam impugnat, sed sua gravis est, & sepositus à mea gente suam exagitat, abscidit nihilominus illum tanta pravitas animi",
+   "source": "Si non patriam meam impugnat, sed suae gravis est et sepositus a mea gente suam exagitat, abscindit, nihilo minus illum tanta pravitas animi",
+   "reason": "18 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.19.9/"
+    ]
+   ]
+  },
+  {
+   "id": 7128,
+   "unit": "II.20.44",
+   "at": [
+    [
+     "n4",
+     74,
+     187
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "16.97.15",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Illic dissentiamus cum Epicuro, ubi dicit nihil justum esse natura, & crimina vitanda esse, quia vitari metus non",
+   "source": "Illic dissentiamus cum Epicuro, ubi dicit nihil iustum esse natura et crimina vitanda esse, quia vitari metus non",
+   "reason": "17 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:16.97.15/"
+    ]
+   ]
+  },
+  {
+   "id": 7129,
+   "unit": "II.20.45",
+   "at": [
+    [
+     "n0",
+     122,
+     254
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Naturales quaestiones",
+   "locus": "7 § 110",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.88,
+   "status": "match",
+   "step": "S",
+   "passage": "ipse qui ea tractat, qui condidit, qui totum hoc fundavit, deditque circa se, majorque est pars operis sui ac melior, effugit oculos",
+   "source": "Ipse, qui ista tractat, qui condidit, qui totum hoc fundauit deditque circa se, maiorque est pars sui operis ac melior, effugit oculos",
+   "reason": "19 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.qn7.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7130,
+   "unit": "II.20.46",
+   "at": [
+    [
+     "n0",
+     59,
+     185
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "15.95.50",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Primus est deorum cultus, deos credere : deinde, reddere illis majestatem suam, reddere bonitatem, sine qua nulla majestas est",
+   "source": "Primus est deorum cultus deos credere; deinde reddere illis maiestatem suam, reddere bonitatem, sine qua nulla maiestas est",
+   "reason": "18 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:15.95.50/"
+    ]
+   ]
+  },
+  {
+   "id": 7131,
+   "unit": "II.20.46",
+   "at": [
+    [
+     "n1",
+     69,
+     235
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "19.117.6",
+   "page": "",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.84,
+   "status": "match",
+   "step": "S",
+   "passage": "Deos esse inter alia sic colligimus, quod omnibus de Diis opinio insita est : nec ulla gens usquam est adeo contra leges moresque projecta, ut non aliquos deos credat",
+   "source": "deos esse inter alia hoc colligimus, quod omnibus insita de dis opinio est nec ulla gens usquam est adeo extra leges moresque proiecta, ut non aliquos deos credat",
+   "reason": "22 words shared in a run (coverage 0.79).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:19.117.6/"
+    ]
+   ]
+  },
+  {
+   "id": 7132,
+   "unit": "II.20.46",
+   "at": [
+    [
+     "n1",
+     264,
+     355
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.4.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "Nec in hunc furorem omnes mortales consensissent alloquendi surda numina & inefficaces Deos",
+   "source": "nec in hunc furorem omnes profecto mortales consensissent adloquendi surda numina et inefficaces deos",
+   "reason": "11 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.4.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7133,
+   "unit": "II.20.50",
+   "at": [
+    [
+     "n8",
+     151,
+     170
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "1 § 27",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ipse sibi odio erit",
+   "source": "ipse sibi odio erit",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De ira 1.27 cited with book number.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7134,
+   "unit": "II.20.51",
+   "at": [
+    [
+     "t",
+     967,
+     1045
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.6.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Violatarum religionum aliubi atque aliubi diversa pœna est : sed ubique aliqua",
+   "source": "violatarum religionum aliubi atque aliubi diversa poena est, sed ubique aliqua",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.6.2/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De beneficiis 3.6.2 quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7135,
+   "unit": "II.21.13",
+   "at": [
+    [
+     "t",
+     1489,
+     1547
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 45",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Nihil est iniquius quam aliquem hæredem paterni odii fieri",
+   "source": "nihil est iniquius quam aliquem heredem paterni odii fieri",
+   "reason": "8 words shared in a run (coverage 0.89).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7136,
+   "unit": "II.22.2",
+   "at": [
+    [
+     "t",
+     199,
+     377
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "2.4.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "dicere non esse hanc crudelitatem, * sed feritatem, cui voluptati sævitia est : possumus insaniam vocare : nam varia sunt genera ejus, & nullum certius quam quod in cædes hominum",
+   "source": "dicere non esse hanc crudelitatem, sed feritatem, cui voluptati saevitia est; possumus insaniam vocare : nam varia sunt genera eius et nullum certius, quam quod in caedes hominum",
+   "reason": "26 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:2.4.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7137,
+   "unit": "II.22.2",
+   "at": [
+    [
+     "t",
+     921,
+     985
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "2.14.9",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Nemo ad humanum sanguinem propter ipsum venit, aut admodum pauci",
+   "source": "Nemo ad humanum sanguinem propter ipsum venit, aut admodum pauci",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:2.14.9/"
+    ]
+   ]
+  },
+  {
+   "id": 7138,
+   "unit": "II.22.3",
+   "at": [
+    [
+     "t",
+     669,
+     701
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Hercules furens",
+   "locus": "404-413",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Quæritur belli exitus, Non causa",
+   "source": "quaeritur belli exitus, non causa",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi001.perseus-lat2:404/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Seneca Hercules furens line quoted as the slogan of war-makers.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7139,
+   "unit": "II.22.17",
+   "at": [
+    [
+     "t",
+     807,
+     853
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Phaedra",
+   "locus": "537-546",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Rupere fœdus impius lucri furor Et ira præceps",
+   "source": "rupere foedus impius lucri furor et ira praeceps",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi005.perseus-lat2:537/"
+    ]
+   ]
+  },
+  {
+   "id": 7140,
+   "unit": "II.23.10",
+   "at": [
+    [
+     "n0",
+     108,
+     151
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Phoenissae",
+   "locus": "557-566",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "rex sit è vobis uter, Manente regno quærite",
+   "source": "rex sit ex vobis uter, manente regno quaerite",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi003.perseus-lat2:557/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Seneca Phoenissae line cited as tragedy of Thebais.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7141,
+   "unit": "II.24.2",
+   "at": [
+    [
+     "t",
+     240,
+     309
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.14.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "nisi plus est quod timet quam quod damnat, non accedet ad decretorium",
+   "source": "nisi plus est, quod timet, quam quod damnat, non accedit ad decretorium",
+   "reason": "11 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.14.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7142,
+   "unit": "II.24.2",
+   "at": [
+    [
+     "n0",
+     122,
+     160
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.15.6",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "dixit : relegandum quo patri videretur",
+   "source": "dixit relegandum, quo patri videretur",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.15.6/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De clementia 1.15.6 quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7143,
+   "unit": "II.24.2",
+   "at": [
+    [
+     "n0",
+     162,
+     325
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.15.7",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Non culleum, non serpentes, non carcerem decrevit : memor non de quo censeret, sed cui in consilio esset, mollissimo genere pœnæ contentum esse debere patrem dixit",
+   "source": "Non culleum, non serpentes, non carcerem decrevit memor, non de quo censeret, sed cui in consilio esset; mollissimo genere poenae contentum esse debere patrem dixit",
+   "reason": "25 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.15.7/"
+    ]
+   ]
+  },
+  {
+   "id": 7144,
+   "unit": "II.24.2",
+   "at": [
+    [
+     "n1",
+     90,
+     171
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "11_13.88.30",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "alieno sanguini tanquam suo parcit, & scit homini non esse homine prodigè utendum",
+   "source": "alieno sanguini tamquam suo parcit et scit homini non esse homine prodige utendum",
+   "reason": "11 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:11_13.88.30/"
+    ]
+   ]
+  },
+  {
+   "id": 7145,
+   "unit": "II.24.3",
+   "at": [
+    [
+     "t",
+     495,
+     830
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.20.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "Nam quemadmodum non est magni animi qui de alieno liberalis est, sed ille qui quod alteri donat sibi detrahit : ita clementem vocabò, non in alieno dolore facilem, sed eum qui cum suis stimulis agitatur, non prosilit : qui intelligit magni animi esse injurias in summa potentia pati, * nec quicquam esse gloriosius Principe impune læso",
+   "source": "Nam quemadmodum non est magni animi, qui de alieno liberalis est, sed ille, qui, quod alteri donat, sibi detrahit, ita clementem vocabo non in aheno dolore facilem, sed eum, qui, cum suis stimulis exagitetur, non prosilit, qui intellegit magni animi esse iniurias in summa potentia pati nec quicquam esse gloriosius principe impune laeso",
+   "reason": "50 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.20.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7146,
+   "unit": "II.24.3",
+   "at": [
+    [
+     "t",
+     2450,
+     2516
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "2.7.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "multa remittet ; multos parum sani, sed sanabilis ingenii servabit",
+   "source": "multa remittet, multos parum sani, sed sanabilis ingenii servabit",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:2.7.4/"
+    ]
+   ]
+  },
+  {
+   "id": 7147,
+   "unit": "II.24.3",
+   "at": [
+    [
+     "n2",
+     0,
+     44
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.20.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Nec quicquam gloriosius Principe impune læso",
+   "source": "nec quicquam esse gloriosius principe impune laeso",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.20.3/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Lemma quotes Seneca De clementia 1.20.3.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7148,
+   "unit": "II.24.8",
+   "at": [
+    [
+     "t",
+     170,
+     200
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.12.5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ubi quiescenti paria metuuntur",
+   "source": "ubi quiescenti paria metuuntur",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.12.5/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De clementia 1.12.5 quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7149,
+   "unit": "II.24.10",
+   "at": [
+    [
+     "t",
+     1441,
+     1479
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "11_13.88.30",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "F",
+   "passage": "non esse homini homine prodige utendum",
+   "source": "non esse homine prodige utendum",
+   "reason": "Near the mention \"Senecæ illud addendum, non esse homini homine prodi\": 5 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:11_13.88.30/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Seneca Ep. 88.30 quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7150,
+   "unit": "II.25.6",
+   "at": [
+    [
+     "t",
+     149,
+     174
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "1 § 15",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Homo in adjutorium mutuum",
+   "source": "Homo in adiutorium mutuum",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De ira 1.15 quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7151,
+   "unit": "II.25.7",
+   "at": [
+    [
+     "t",
+     972,
+     1026
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "2.15.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "nisi si futurus ero magni hominis aut magnæ rei merces",
+   "source": "nisi si futurus ero magni hominis aut magnae rei merces",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:2.15.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7152,
+   "unit": "II.25.7",
+   "at": [
+    [
+     "n1",
+     102,
+     277
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "1.10.5",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Dignum etiam impendio sanguinis mei tuebor, & in partem discriminis veniam : indignum si eripere latronibus potero clamore sublato, salutarem vocem homini non pigebit emittere",
+   "source": "Dignum etiam impendio sanguinis mei tuebor et in partem discriminis veniam ; indignum si eripere latronibus potero clamore sublato, salutarem vocem homini non pigebit emittere",
+   "reason": "23 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:1.10.5/"
+    ]
+   ]
+  },
+  {
+   "id": 7153,
+   "unit": "II.25.8",
+   "at": [
+    [
+     "t",
+     2691,
+     2727
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.19.9",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "F",
+   "passage": "à mea gente sepositus, suam exagitat",
+   "source": "a mea gente suam exagitat",
+   "reason": "Near the mention \"Seneca existimat bello à me peti posse, qui à mea g\": 5 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.19.9/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Seneca De beneficiis 7.19.9 quoted, named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7154,
+   "unit": "II.25.9",
+   "at": [
+    [
+     "n2",
+     80,
+     259
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Naturales quaestiones",
+   "locus": "5 § 69",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "Hoc vero quid aliud quis dixerit, quam insaniam ? circumferre pericula, & ruere in ignotos, iratum sine injuria, occurrentia devastantem, ac ferarum more occidere, quem non oderis",
+   "source": "Hoc uero quid aliud quis dixerit quam insaniam, circumferre pericula et ruere in ignotos, iratum sine iniuria occurrentia deuastantem ac ferarum more occidere quem non oderis",
+   "reason": "25 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.qn5.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Seneca NQ 5.18 quoted at length.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7155,
+   "unit": "II.26.3",
+   "at": [
+    [
+     "t",
+     2433,
+     2573
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.20.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.88,
+   "status": "match",
+   "step": "S",
+   "passage": "aut nos omnia jubere possumus, aut in omnia servi parére cogantur. Contra rempublicam imperata non facient : nulli sceleri manus commodabunt",
+   "source": "aut nos omnia iubere possumus aut in omnia servi parere coguntur ; contra rem publicam imperata non facient, nulli sceleri manus commodabunt",
+   "reason": "17 words shared in a run (coverage 0.85).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.20.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7156,
+   "unit": "III.1.5",
+   "at": [
+    [
+     "t",
+     722,
+     833
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.20.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.89,
+   "status": "match",
+   "step": "S",
+   "passage": "si beneficium illi neque vires majores daturum est ad exitium commune, neque confirmaturum quas habet, id autem",
+   "source": "si beneficium illi meum neque vires maiores daturum est in exitium commune nec confirmaturum, quas habet, id autem",
+   "reason": "15 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.20.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7157,
+   "unit": "III.1.5",
+   "at": [
+    [
+     "t",
+     920,
+     1082
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.20.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "satellitem stipendio teneat, non subministrabo ; si marmora & vestes desiderabit, nihil oberit cuiquam id quo luxuria ejus instruitur: militem & arma non suggeram",
+   "source": "satellitem stipendio teneat, non subministrabo. Si marmora et vestes desideraverit, nihil oberit cuiquam id, quo luxuria eius instruitur ; militem et arma non suggeram",
+   "reason": "19 words shared in a run (coverage 0.90).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.20.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7158,
+   "unit": "III.1.5",
+   "at": [
+    [
+     "t",
+     1084,
+     1119
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.20.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Si pro magno petet munere artifices",
+   "source": "Si pro magno petet munere artifices",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.20.3/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De beneficiis 7.20.3 quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7159,
+   "unit": "III.1.5",
+   "at": [
+    [
+     "t",
+     1132,
+     1288
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.20.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "feritatem ejus emolliant, libens offeram. Cũ triremes & aratas non mitterem, lusorias, & cubiculatas, & alia ludibria regum in mari lascivientium mittam. Et",
+   "source": "feritatem eius emolliant, libens offeram. Cui triremes et aeratas non mitterem, lusorias et cubiculatas et alia ludibria regum in mari lascivientium mittam. Et",
+   "reason": "16 words shared in a run (coverage 0.80).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.20.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7160,
+   "unit": "III.1.5",
+   "at": [
+    [
+     "n1",
+     0,
+     70
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.20.1",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "Si beneficium illi, neque vires majores daturum est ad exitium commune",
+   "source": "si beneficium illi meum neque vires maiores daturum est in exitium commune",
+   "reason": "10 words shared in a run (coverage 0.91).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.20.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7161,
+   "unit": "III.1.17",
+   "at": [
+    [
+     "n3",
+     143,
+     230
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "2.34.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "rerum sine nomine, quas non propriis appellationibus notamus, sed alienis commodatisque",
+   "source": "rerum sine nomine, quas non propriis appellationibus notamus, sed alienis commodatisque",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:2.34.2/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Seneca De beneficiis 2.34 quoted and cited.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7162,
+   "unit": "III.2.1",
+   "at": [
+    [
+     "t",
+     714,
+     854
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.19.5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.88,
+   "status": "match",
+   "step": "S",
+   "passage": "Si quis patria mea pecuniam credat, non dicam me illius debitorem, nec hoc as alienum profitebor : * ad exsolvendum tamen hoc portionem meam",
+   "source": "Si quis patriae meae pecuniam credat, non dicam me illius debitorem nec hoc aes alienum profitebor aut candidatus aut reus ; ad exsolvendum tamen hoc dabo portionem meam",
+   "reason": "19 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.19.5/"
+    ]
+   ]
+  },
+  {
+   "id": 7163,
+   "unit": "III.2.1",
+   "at": [
+    [
+     "t",
+     883,
+     948
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.19.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.86,
+   "status": "match",
+   "step": "S",
+   "passage": "populo non tanquam pro me solvam, sed tanqnam pro patria conferam",
+   "source": "populo non tamquam pro me solvam, sed tamquam pro patria conferam",
+   "reason": "9 words shared in a run (coverage 0.82).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.19.4/"
+    ]
+   ]
+  },
+  {
+   "id": 7164,
+   "unit": "III.2.1",
+   "at": [
+    [
+     "n1",
+     0,
+     39
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.19.5",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Ad exsolvendum tamen hoc portionem meam",
+   "source": "ad exsolvendum tamen hoc dabo portionem meam",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.19.5/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Seneca De beneficiis 6.19.5 quoted with word order changed.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7165,
+   "unit": "III.4.5",
+   "at": [
+    [
+     "t",
+     1901,
+     1929
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Troades",
+   "locus": "331-339b",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "libuit facere, victori licet",
+   "source": "libuit facere victori licet",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi002.perseus-lat2:331/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca Troades quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7166,
+   "unit": "III.4.5",
+   "at": [
+    [
+     "t",
+     1955,
+     1996
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "15.95.31",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "commissa capite luerent tum quia paludati",
+   "source": "commissa capite luerent, tum quia paludati",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:15.95.31/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca Ep. 95.31 quoted as in epistolis.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7167,
+   "unit": "III.4.5",
+   "at": [
+    [
+     "n2",
+     4,
+     46
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "15.95.31",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "commissa capite luerent, tum quia paludati",
+   "source": "commissa capite luerent, tum quia paludati",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:15.95.31/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Seneca Ep. 95.31 quoted in lemma.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7168,
+   "unit": "III.4.10",
+   "at": [
+    [
+     "t",
+     91,
+     131
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Troades",
+   "locus": "331-339b",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Lex nulla capto parcit aut pœnam impedit",
+   "source": "Lex nulla capto parcit aut poenam impedit",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi002.perseus-lat2:331/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca Troades quoted, Pyrrhus named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7169,
+   "unit": "III.4.18",
+   "at": [
+    [
+     "t",
+     4214,
+     4242
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Oedipus",
+   "locus": "237-246",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "F",
+   "passage": "Regi tuenda est maxime regum",
+   "source": "regi tuenda maxime regum",
+   "reason": "Near the mention \"Senecam in ejusdem argumenti tragœdia : Regi tuenda\": 4 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi006.perseus-lat2:237/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Seneca Oedipus line quoted with word order changed.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7170,
+   "unit": "III.6.1",
+   "at": [
+    [
+     "t",
+     2268,
+     2300
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.33.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "F",
+   "passage": "militaribus viris speciosissimum",
+   "source": "militaribus viris speciosissimum",
+   "reason": "Near the mention \"Seneca dixit, militaribus viris speciosissimum est\": 3 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.33.2/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Seneca De beneficiis 3.33.2 quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7171,
+   "unit": "III.6.23",
+   "at": [
+    [
+     "t",
+     444,
+     499
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.15.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quod deserviunt, quod à rebus suis avocati nobis vacant",
+   "source": "quod deserviunt, quod a rebus suis avocati nobis vacant",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.15.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7172,
+   "unit": "III.7.3",
+   "at": [
+    [
+     "t",
+     422,
+     446
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.23.3",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "F",
+   "passage": "vitæ necisque potestatem",
+   "source": "vitae necisque potestatem",
+   "reason": "Near the mention \"Seneca. Nulla perpessio est quæ non impune illis im\": 3 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.23.3/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Phrase vitae necisque potestas shared with Seneca but Grotius attributes it to Gaius.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7173,
+   "unit": "III.10.1",
+   "at": [
+    [
+     "t",
+     544,
+     647
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Troades",
+   "locus": "331-339b",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.89,
+   "status": "match",
+   "step": "S",
+   "passage": "Lex nulla capto parcit, aut pœnam impedit, Regerit Agamemnon, Quod non vetat lex, hoc vetat fieri pudor",
+   "source": "Lex nulla capto parcit aut poenam impedit. Quod non vetat lex, hoc vetat fieri pudor",
+   "reason": "15 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi002.perseus-lat2:331/"
+    ]
+   ]
+  },
+  {
+   "id": 7174,
+   "unit": "III.10.1",
+   "at": [
+    [
+     "t",
+     2485,
+     2692
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 38",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "Quam angusta innocentia est ad legem bonum esse ? Quanto latius officiorum patet quam juris regula ? quam multa pietas, humanitas, liberalitas, justitia, fides exigunt ? quæ omnia extra publicas tabulas sunt",
+   "source": "quam angusta innocentia est ad legem bonum esse! Quanto latius officiorum patet quam iuris regula! Quam multa pietas humanitas liberalitas iustitia fides exigunt, quae omnia extra publicas tabulas sunt",
+   "reason": "29 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Seneca De ira 2.28 quoted at length.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7175,
+   "unit": "III.10.1",
+   "at": [
+    [
+     "t",
+     2846,
+     3009
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.18.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.89,
+   "status": "match",
+   "step": "S",
+   "passage": "In mancipio cogitandum est, non quantum illud impune pati possit, sed quantum tibi permittat aqui bonique natura, quæ parcere etiam captivis & pretio paratis jubet",
+   "source": "in mancipio cogitandum est, non quantum illud impune possit pati, sed quantum tibi permittat aequi bonique natura, quae parcere etiam captivis et pretio paratis iubet",
+   "reason": "21 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.18.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7176,
+   "unit": "III.10.1",
+   "at": [
+    [
+     "t",
+     3020,
+     3112
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.18.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Cum in servum omnia liceant, est aliquid quod in hominem licere commune jus animantium vetet",
+   "source": "cum in servum omnia liceant, est aliquid, quod in hominem licere commune ius animantium vetet",
+   "reason": "15 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.18.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7177,
+   "unit": "III.10.1",
+   "at": [
+    [
+     "n0",
+     0,
+     47
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 38",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "QVam angusta innocentia est ad legem bonum esse",
+   "source": "quam angusta innocentia est ad legem bonum esse",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Seneca De ira 2.28 quoted and cited.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7178,
+   "unit": "III.10.1",
+   "at": [
+    [
+     "n0",
+     82,
+     180
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "5.21.1",
+   "page": "",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.82,
+   "status": "match",
+   "step": "S",
+   "passage": "Multa legem non habent, nec actionem, ad quæ consuetudo vita humana lege omni valentior dat aditum",
+   "source": "Multa legem non habent nec actionem, ad quae consuetudo vitae humanae omni lege valentior dat aditum",
+   "reason": "12 words shared in a run (coverage 0.75).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:5.21.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7179,
+   "unit": "III.10.2",
+   "at": [
+    [
+     "n0",
+     51,
+     95
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Ad Helviam matrem de consolatione",
+   "locus": "§ 11",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Alii armis sibi jus in aliena terra fecerunt",
+   "source": "alii armis sibi ius in aliena terra fecerunt",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.consolatione3.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca Ad Helviam quoted and cited.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7180,
+   "unit": "III.11.1",
+   "at": [
+    [
+     "t",
+     326,
+     370
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "2.4.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "qui puniendi causam habent, modum non habent",
+   "source": "qui puniendi causam habent, modum non habent",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:2.4.3/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De clementia 2.4.3 quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7181,
+   "unit": "III.11.4",
+   "at": [
+    [
+     "n1",
+     160,
+     227
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "1 § 34",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "non ex alto venire nequitiam, sed summo, quod ajunt, animo inhærere",
+   "source": "non ex alto uenire nequitiam sed summo, quod aiunt, animo inhaerere",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Grotius names Seneca De ira I and quotes the sentence.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7182,
+   "unit": "III.11.4",
+   "at": [
+    [
+     "n1",
+     249,
+     503
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "1 § 34",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "magna scelera levius quam minora compescit, si illa lapsu non crudelitate commissa sunt: his inest latens & aperta & inveterata calliditas. idem: delictum in duobus non eodem modo afficiet, si alter per negligentiam admisit, alter curavit ut nocens esset",
+   "source": "magna scelera leuius quam minora compescet, si illa lapsu, non crudelitate commissa sunt, his inest latens et operta et inueterata calliditas; idem delictum in duobus non eodem malo adficiet, si alter per neglegentiam admisit, alter curauit ut nocens esset",
+   "reason": "32 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Continuation of the same Seneca quotation, with small spelling changes.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7183,
+   "unit": "III.11.4",
+   "at": [
+    [
+     "n6",
+     97,
+     236
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Naturales quaestiones",
+   "locus": "2 § 134",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Voluerunt admonere eos, quibus adversus peccata hominum fulminandum est,non eodem modo omnia esse percutienda: quædam frangi debere, quædam",
+   "source": "uoluerunt admonere eos quibus aduersus peccata hominum fulminandum est non eodem modo omnia esse percutienda ; quaedam. frangi debere, quaedam",
+   "reason": "19 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.qn2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7184,
+   "unit": "III.11.6",
+   "at": [
+    [
+     "t",
+     322,
+     436
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "2.7.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "hostes dimittet salvos, aliquando etiam laudatos, si honestis causis pro fide, pro federe, pro libertate in bellum",
+   "source": "hostes dimittet salvos, aliquando etiam laudatos, si honestis causis pro fide, pro foedere, pro libertate in bellum",
+   "reason": "16 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:2.7.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7185,
+   "unit": "III.11.7",
+   "at": [
+    [
+     "t",
+     351,
+     385
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.5.5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "leonesque transeunt quæ impulerunt",
+   "source": "leonesque transeunt, quae impulerunt",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.5.5/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De clementia quoted by name.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7186,
+   "unit": "III.11.9",
+   "at": [
+    [
+     "t",
+     83,
+     117
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "3 § 28",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Puerum ætas excuset, feminam sexus",
+   "source": "Puerum aetas excuset, feminam sexus",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira3.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Attributed to Seneca, De ira.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7187,
+   "unit": "III.11.9",
+   "at": [
+    [
+     "t",
+     729,
+     788
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 14",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "irascitur pueris, quorum ætas nondum novit rerum discrimina",
+   "source": "irascitur pueris, quorum aetas nondum nouit rerum discrimina",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7188,
+   "unit": "III.11.9",
+   "at": [
+    [
+     "t",
+     2094,
+     2116
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Octavia",
+   "locus": "-870",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Femina hoc nomen capit",
+   "source": "Femina hoc nomen capit",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi010.perseus-lat2:/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Octavia line given as the praefectus's answer to Nero.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7189,
+   "unit": "III.11.9",
+   "at": [
+    [
+     "n0",
+     0,
+     34
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "3 § 28",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Puerum ætas excuset, feminam sexus",
+   "source": "Puerum aetas excuset, feminam sexus",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira3.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Same Seneca sentence as in the text, De ira III.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7190,
+   "unit": "III.11.9",
+   "at": [
+    [
+     "n1",
+     0,
+     22
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Octavia",
+   "locus": "-870",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Femina hoc nomen capit",
+   "source": "Femina hoc nomen capit",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi010.perseus-lat2:/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quotes Octavia line, announced in the text as the praefectus's reply.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7191,
+   "unit": "III.11.17",
+   "at": [
+    [
+     "t",
+     351,
+     491
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 14",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "In singulos severitas imperatoris destringitur : at necessaria est venia, ubi totus deseruit exercitus. Quid tollit iram sapientis ? * Turba",
+   "source": "In singulos seueritas imperatoris destringitur, at necessaria uenia est ubi totus deseruit exercitus. Quid tollit iram sapientis? turba",
+   "reason": "16 words shared in a run (coverage 0.89).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7192,
+   "unit": "III.12.2",
+   "at": [
+    [
+     "t",
+     2408,
+     2520
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Troades",
+   "locus": "273-282",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "Equidem fatebor (pace dixisse hoc tua Argiva tellus liceat) affligi Phrygas, Vincique volui; ruere & æquari solo",
+   "source": "equidem fatebor (pace dixisse hoc tua, Argiva tellus, liceat) affligi Phrygas vinci que volui: ruere et aequari solo",
+   "reason": "15 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi002.perseus-lat2:273/"
+    ]
+   ]
+  },
+  {
+   "id": 7193,
+   "unit": "III.12.3",
+   "at": [
+    [
+     "t",
+     744,
+     995
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Phoenissae",
+   "locus": "557-566",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.94,
+   "status": "match",
+   "step": "S",
+   "passage": "Petendo patriam perdis: ut fiat tua Vis esse nullam. quin tuæ causæ nocet Ipsum hoc, quod armis vertis infestis solum, Segetesque adultas sternis & totos fugam Edis per agros. Nemo sic vastat sua. Quæ corripi igne, quæ meti gladio jubes, Aliena credis",
+   "source": "petendo patriam perdis? ut fiat tua,. vis esse nullam? quin tuae causae nocet ipsum hoc quod armis uris infestis solum segetesque adultas sternis et totos fugam edis per agros: nemo sic vastat sua; quae corripi igne. quae meti gladio iubes aliena credis",
+   "reason": "40 words shared in a run (coverage 0.98).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi003.perseus-lat2:557/"
+    ]
+   ]
+  },
+  {
+   "id": 7194,
+   "unit": "III.14.2",
+   "at": [
+    [
+     "t",
+     1158,
+     1249
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.18.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Cum in servum omnia liceant est aliquid quod in hominem licere commune jus animantium vetet",
+   "source": "cum in servum omnia liceant, est aliquid, quod in hominem licere commune ius animantium vetet",
+   "reason": "15 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.18.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7195,
+   "unit": "III.14.2",
+   "at": [
+    [
+     "t",
+     1468,
+     1568
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "5.47.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Servi sunt, imo homines : servi sunt, imo contubernales : servi sunt, imo humiles amici : servi sunt",
+   "source": "Servi sunt. Immo homines. Servi sunt. Immo contubernales. Servi sunt. Immo humiles amici. Servi sunt",
+   "reason": "12 words shared in a run (coverage 0.80).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:5.47.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7196,
+   "unit": "III.14.3",
+   "at": [
+    [
+     "t",
+     194,
+     351
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.18.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "in mancipio cogitandum non quantum illud impune pati possit, sed quantum tibi permittat æqui bonique natura quæ parcere etiam captivis & pretio paratis jubet",
+   "source": "in mancipio cogitandum est, non quantum illud impune possit pati, sed quantum tibi permittat aequi bonique natura, quae parcere etiam captivis et pretio paratis iubet",
+   "reason": "21 words shared in a run (coverage 0.91).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.18.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7197,
+   "unit": "III.14.3",
+   "at": [
+    [
+     "t",
+     387,
+     431
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.18.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quali quis teneatur imperio si summo tenetur",
+   "source": "quali quis teneatur imperio, si summo tenetur",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.18.3/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De beneficiis III quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7198,
+   "unit": "III.14.3",
+   "at": [
+    [
+     "t",
+     473,
+     503
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.18.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "dispari titulo, paria in illos",
+   "source": "dispari titulo paria in illos",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.18.3/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.93,
+    "reason": "Same Seneca passage.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7199,
+   "unit": "III.14.4",
+   "at": [
+    [
+     "t",
+     1123,
+     1328
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.16.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "æquum est, ait Seneca, gravius homini & durius imperari quam imperatur animalibus mutis ? atqui equum non crebris verberibus exterret dominandi peritus magister ; fiet enim formidolosus & contumax nisi eum",
+   "source": "aequum est gravius homini et durius imperari, quam imperatur animalibus mutis ? Atqui equum non crebris verberibus exterret domandi peritus magister; fiet enim formidolosus et contumax, nisi eum",
+   "reason": "24 words shared in a run (coverage 0.89).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.16.4/"
+    ]
+   ]
+  },
+  {
+   "id": 7200,
+   "unit": "III.14.4",
+   "at": [
+    [
+     "t",
+     1373,
+     1479
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.17.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.88,
+   "status": "match",
+   "step": "S",
+   "passage": "stultius quam in jumentis quidem & canibus erubescere iram exercere, pessima autem conditione hominem esse",
+   "source": "stultius quam in iumentis quidem et canibus erubescere iras exercere, pessima autem condicione sub homine hominem esse",
+   "reason": "12 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.17.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7201,
+   "unit": "III.14.5",
+   "at": [
+    [
+     "t",
+     506,
+     656
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "5.47.14",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "Ne illud quidem videtis quam omnem invidiam majores nostri dominis, omnem contumeliam servis detraxerint ? dominum patremfamiliæ appellaverunt, servos",
+   "source": "Ne illud quidem videtis, quam omnem invidiam maiores nostri dominis, omnem contumeliam servis detraxerint? Dominum patrem familiae appellaverunt, servos",
+   "reason": "17 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:5.47.14/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Seneca Ep. 47 quoted at length.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7202,
+   "unit": "III.14.6",
+   "at": [
+    [
+     "t",
+     310,
+     356
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.21.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quod dominus præstare servo debeat: ut cibaria",
+   "source": "quod dominus praestare servo debeat, ut cibaria",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.21.2/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De beneficiis III quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7203,
+   "unit": "III.14.6",
+   "at": [
+    [
+     "t",
+     762,
+     835
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.21.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.86,
+   "status": "match",
+   "step": "S",
+   "passage": "quod servilis officii modum excedat, quod non ex imperio sed ex voluntate",
+   "source": "quod servilis officii formulam excedit, quod non ex imperio, sed ex voluntate",
+   "reason": "10 words shared in a run (coverage 0.83).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.21.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7204,
+   "unit": "III.14.6",
+   "at": [
+    [
+     "t",
+     1591,
+     1670
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.4.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ideo nihil habet servus quia non est habiturus si dominus illum habere noluerit",
+   "source": "ideo nihil habet servus, quia non est habiturus, si dominus illum habere noluerit",
+   "reason": "13 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.4.4/"
+    ]
+   ]
+  },
+  {
+   "id": 7205,
+   "unit": "III.14.6",
+   "at": [
+    [
+     "n5",
+     30,
+     103
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.4.4",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Numquid dubium est, quin servus cum peculio domini sit ? Dat tamen domino",
+   "source": "Numquid dubium est, quin servus cum peculio domini sit ? Dat tamen domino",
+   "reason": "12 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.4.4/"
+    ]
+   ]
+  },
+  {
+   "id": 7206,
+   "unit": "III.15.3",
+   "at": [
+    [
+     "t",
+     98,
+     189
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 45",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.86,
+   "status": "match",
+   "step": "S",
+   "passage": "hodie esset imperium, ait Seneca: nisi salubris providentia victos permiscuisset victoribus",
+   "source": "hodie esset imperium, nisi salubris prouidentia uictos permiscuisset uictoribus",
+   "reason": "9 words shared in a run (coverage 0.82).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7207,
+   "unit": "III.15.4",
+   "at": [
+    [
+     "t",
+     130,
+     219
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Troades",
+   "locus": "718-727",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Hostis parvi victus lachrymis, Suscipe dixit, rector habenas, Patrioque sede celsus solio",
+   "source": "hostis parvi victus lacrimis: 'suscipe' dixit 'rector habenas patrioque sede celsus solio",
+   "reason": "11 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi002.perseus-lat2:718/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Verse from Seneca Troades, with word order slightly changed.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7208,
+   "unit": "III.15.4",
+   "at": [
+    [
+     "t",
+     222,
+     251
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Troades",
+   "locus": "728-737",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Sed sceptra fide meliore tene",
+   "source": "sed sceptra fide meliore tene",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi002.perseus-lat2:728/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Continuation of the Troades lines.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7209,
+   "unit": "III.15.4",
+   "at": [
+    [
+     "n1",
+     64,
+     173
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.21.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.89,
+   "status": "match",
+   "step": "S",
+   "passage": "Hoc est etiam ex victoria sua triumphare, testarique se nihil quod dignum esset victore apud victos invenisse",
+   "source": "Hoc est etiam ex victoria sua triumphare testarique nihil se, quod dignum esset victore, apud victos invenisse",
+   "reason": "15 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:1.21.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7210,
+   "unit": "III.16.1",
+   "at": [
+    [
+     "t",
+     415,
+     446
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "5.12.7",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "nemo potest quod non habet dare",
+   "source": "nemo potest, quod non habet, dare",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:5.12.7/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca named; maxim quoted from De beneficiis.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7211,
+   "unit": "III.19.2",
+   "at": [
+    [
+     "t",
+     270,
+     334
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.19.8",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "erat quo mihi cohæreret intercisa juris humani societas abscidit",
+   "source": "erat, quo mihi cohaereret, intercisa iuris humani societas abscidit",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.19.8/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca named; De beneficiis VII.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7212,
+   "unit": "III.19.6",
+   "at": [
+    [
+     "n0",
+     30,
+     60
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.37.1",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Iuravit tribunus, nec fefellit",
+   "source": "Iuravit tribunus nec fefellit",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.37.1/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cites Seneca De beneficiis III.37.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7213,
+   "unit": "III.19.6",
+   "at": [
+    [
+     "n0",
+     101,
+     164
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.37.1",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "reddidit. Nulli alii licuit impune tribunum in ordinem redigere",
+   "source": "reddidit. Nulli alii licuit impune tribunum in ordinem redigere",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.37.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7214,
+   "unit": "III.19.15",
+   "at": [
+    [
+     "t",
+     483,
+     563
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.4.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Sic debitori suo creditor sæpe damnatur ubi plus ex alia causa abstulit, quam ex",
+   "source": "Sic debitori suo creditor saepe damnatur, ubi plus ex alia causa abstulit, quam ex",
+   "reason": "14 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.4.4/"
+    ]
+   ]
+  },
+  {
+   "id": 7215,
+   "unit": "III.19.15",
+   "at": [
+    [
+     "t",
+     583,
+     672
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.4.5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "tantum inter creditorem & debitorem judex sedet, qui dicas pecuniam credidisti. Quid ergo",
+   "source": "tantum inter creditorem et debitorem iudex sedet, qui dicat: \" Pecuniam credidisti. Quid ergo",
+   "reason": "11 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.4.5/"
+    ]
+   ]
+  },
+  {
+   "id": 7216,
+   "unit": "III.19.15",
+   "at": [
+    [
+     "t",
+     689,
+     766
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.4.5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "non emeras, possides: æstimatione facta debitor discede, qui creditor veneras",
+   "source": "non emeras, possides ; aestimatione facta debitor discede, qui creditor veneras",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.4.5/"
+    ]
+   ]
+  },
+  {
+   "id": 7217,
+   "unit": "III.19.16",
+   "at": [
+    [
+     "t",
+     253,
+     327
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.6.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "certis legibus continentur, quas necesse est sequi : lex legi non miscetur",
+   "source": "certis legibus continentur, quas necesse est sequi. Lex legi non miscetur",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.6.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7218,
+   "unit": "III.19.17",
+   "at": [
+    [
+     "t",
+     104,
+     251
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.4.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "Colonum suum non tenet quamvis tabellis manentibus qui segetem ejus proculcavit, qui succidit arbusta, non quia recepit quod pepigerat, sed quia ne",
+   "source": "Colonum suum non tenet quamvis tabellis manentibus, qui segetem eius proculcavit, qui succidit arbusta, non quia recepit, quod pepigerat, sed quia, ne",
+   "reason": "22 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.4.4/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Seneca De beneficiis VI quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7219,
+   "unit": "III.19.17",
+   "at": [
+    [
+     "t",
+     297,
+     334
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.4.5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Pecus abegisti, servum ejus occidisti",
+   "source": "Pecus abegisti, servum eius occidisti",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.4.5/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De beneficiis VI.4.5 quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7220,
+   "unit": "III.19.17",
+   "at": [
+    [
+     "t",
+     366,
+     484
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.6.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "inter se, quantum profuerit mihi quisque, aut quantum nocuerit ; & tum pronunciare utrum plus debeatur mihi, an debeam",
+   "source": "inter se comparare, quantum profuerit mihi quisque aut quantum nocuerit, tum pronuntiare, utrum plus debeatur mihi an debeam",
+   "reason": "16 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.6.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7221,
+   "unit": "III.19.18",
+   "at": [
+    [
+     "t",
+     113,
+     225
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.5.1",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.84,
+   "status": "match",
+   "step": "S",
+   "passage": "Et beneficio gratia debetur, & injuria ultio ; nec ego gratiam illi debeo, nec ille mihi pœnam : alter ab altero",
+   "source": "et beneficio gratia debebatur et iniuriae ultio ; nec ego illi gratiam debeo nec ille mihi poenam : alter ab altero",
+   "reason": "14 words shared in a run (coverage 0.78).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.5.1/"
+    ]
+   ]
+  },
+  {
+   "id": 7222,
+   "unit": "III.19.18",
+   "at": [
+    [
+     "t",
+     246,
+     316
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "6.6.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "comparatione facta inter se beneficii & injuria, videbo an etiam ultro",
+   "source": "comparatione facta inter se beneficii et iniuriae videbo, an mihi etiam ultro",
+   "reason": "9 words shared in a run (coverage 0.90).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:6.6.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7223,
+   "unit": "III.19.19",
+   "at": [
+    [
+     "t",
+     514,
+     688
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.16.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "Nullam excusationem receperunt ( majores ) ut homines scirent fidem utique præstandam. Satius enim erat à paucis etiam justam excusationem non accipi, quam ab omnibus aliquam",
+   "source": "Nullam excusationem receperunt, ut homines scirent fidem utique praestandam ; satius enim erat a paucis etiam iustam excusationem non accipi quam ab omnibus aliquam",
+   "reason": "23 words shared in a run (coverage 0.96).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.16.3/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Seneca De beneficiis VII quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 7224,
+   "unit": "III.20.47",
+   "at": [
+    [
+     "t",
+     155,
+     497
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.7.5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "melior videtur conditio causæ bonæ si ad judicem quam si ad arbitrum mittitur : quia illum formula includit, & certos quos non excedat terminos ponit. Hujus libera & nullis adstricta vinculis religio & detrahere aliquid potest, & adjicere, & sententiam suam non prout lex aut justitia suadet, sed prout humanitas & misericordia impulit regere",
+   "source": "melior videtur condicio causae bonae, si ad iudicem quam si ad arbitrum mittitur, quia illum formula includit et certos, quos non excedat, terminos ponit, huius libera et nullis adstricta vinculis religio et detrahere aliquid potest et adicere et sententiam suam, non prout lex aut iustitia suadet, sed prout humanitas aut misericordia impulit, regere",
+   "reason": "45 words shared in a run (coverage 0.96).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:3.7.5/"
+    ]
+   ]
+  },
+  {
+   "id": 7225,
+   "unit": "III.20.50",
+   "at": [
+    [
+     "t",
+     3531,
+     3661
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "2.7.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Clementia liberum arbitrium habet: non sub formula, sed ex æquo & bono judicat, & absolvere illi licet, & quanti vult taxare litem",
+   "source": "Clementia liberum arbitrium habet ; non sub formula, sed ex aequo et bono iudicat ; et absolvere illi licet et, quanti vult, taxare litem",
+   "reason": "19 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi014.perseus-lat2:2.7.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7226,
+   "unit": "III.21.1",
+   "at": [
+    [
+     "n0",
+     170,
+     237
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.21.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Artifex est etiam cui ad exercendam artem instrumenta non suppetunt",
+   "source": "Artifex est etiam, cui ad exercendam artem instrumenta non suppetunt",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.21.3/"
+    ]
+   ]
+  },
+  {
+   "id": 7227,
+   "unit": "III.25.1",
+   "at": [
+    [
+     "t",
+     887,
+     908
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "11_13.88.29",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "F",
+   "passage": "humani pectoris bonum",
+   "source": "humani pectoris bonum",
+   "reason": "Near the mention \"Seneca loquitur, humani pectoris bonum: quam tanto\": 3 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:11_13.88.29/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.92,
+    "reason": "Seneca named; Ep. 88 'Fides sanctissimum humani pectoris bonum'.",
+    "date": "2026-12-08"
+   }
+  }
+ ]
+}

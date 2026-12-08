@@ -9,7 +9,12 @@ DATA = sys.argv[1]
 ED = 'grotius-de-jure-belli-1646'
 MAN = load(os.path.join(ROOT, 'editions', ED, 'edition.json'))
 D = load(DATA)
-TEXTS = []   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse passes
+TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse passes
+    ('CIC', 'cicero-latin', 'Marcus Tullius Cicero', 'Speeches, rhetorical and philosophical works, letters', 'Perseus Digital Library; The Latin Library', '1st c. BC', 'la',
+     'Perseus Digital Library (TEI, CC BY-SA 4.0); De legibus from The Latin Library (tools/transcription/latin_sources.py).'),
+    ('SEN', 'seneca-latin', 'Lucius Annaeus Seneca', 'Tragedies, dialogues, De beneficiis, De clementia, Epistulae, Naturales quaestiones', 'Perseus Digital Library; The Latin Library', '1st c. AD', 'la',
+     'Perseus Digital Library (TEI, CC BY-SA 4.0); the Dialogi and Naturales quaestiones from The Latin Library (tools/transcription/latin_sources.py).'),
+]
 EXTRA = {}
 
 titles = {k: html.unescape(re.sub(r'<[^>]+>', '', v)) for k, v in D['titles'].items()}

@@ -1,0 +1,6228 @@
+{
+ "format": "nle-pass/1",
+ "edition": "grotius-de-jure-belli-1646",
+ "text": "cicero-latin",
+ "date": "2026-12-08",
+ "textLayer": "Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0); De legibus from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/grotius-de-jure-belli-1646/passes/cicero-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/jbp_shared.py)",
+   "F": "Near each mention of Cicero that no S row covers, word stems against the named work (tools/transcription/jbp_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet (every F row, every S row of fewer than eight matched words, a sample of the others): keep, weak (possible) or drop"
+  },
+  "description": "Grotius's quotations and paraphrases of Cicero in De iure belli ac pacis (1646): the text, the annotations (notes *) and the marginal citations (notes marg.). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Cicero)"
+ },
+ "rows": [
+  {
+   "id": 5000,
+   "unit": "Prol.2",
+   "at": [
+    [
+     "t",
+     40,
+     158
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Balbo",
+   "locus": "15",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "F",
+   "passage": "scientiam, in federibus, pactionibus, conditionibus populorum, regum exterarumque nationum, in omni denique belli jure",
+   "source": "scientiam in foederibus, pactionibus, condicionibus populorum, regum, exterarum nationum, in universo denique belli iure",
+   "reason": "Near the mention \"Cicero præstabilem hanc dixit scientiam, in federib\": 12 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi026.perseus-lat2:15/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Grotius names Cicero and quotes Pro Balbo 15 almost word for word.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5001,
+   "unit": "Prol.3",
+   "at": [
+    [
+     "t",
+     740,
+     795
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Murena",
+   "locus": "30",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Non ex jure manu consertum, sed mage ferro Rem repetunt",
+   "source": "non ex iure manum consertum, sed mage ferro inquit rem repetunt",
+   "reason": "9 words shared in a run (coverage 0.90).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi014.perseus-lat2:30/"
+    ]
+   ]
+  },
+  {
+   "id": 5002,
+   "unit": "Prol.4",
+   "at": [
+    [
+     "t",
+     236,
+     346
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Tusculanae disputationes",
+   "locus": "4.76",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Incerta hæc si tu postules Ratione certa facere, nihilo plus agas, Quàm si des operam, ut cum ratione insanias",
+   "source": "incérta haec si tu póstules Ratióne certa fácere, nihilo plús agas, Quam sí des operam, ut cúm ratione insánias",
+   "reason": "19 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi049.perseus-lat2:4.76/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Grotius says it is from a comedy (Terence, Eunuchus); Cicero quotes the same lines, so the link to Cicero is uncertain.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5003,
+   "unit": "Prol.24",
+   "at": [
+    [
+     "n0",
+     1042,
+     1085
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad familiares",
+   "locus": "9.16.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "omnia sunt incerta cùm à jure discessum est",
+   "source": "omnia sunt incerta, cum a iure discessum est",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi056.perseus-lat2:9.16.3/"
+    ]
+   ]
+  },
+  {
+   "id": 5004,
+   "unit": "I.1.3",
+   "at": [
+    [
+     "t",
+     382,
+     410
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.28",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "detrahere, sui commodi causa",
+   "source": "detrahere sui commodi causa",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.28/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Grotius cites Cicero for this phrase from De officiis 3.28.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5005,
+   "unit": "I.1.7",
+   "at": [
+    [
+     "n0",
+     30,
+     332
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.58",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "Sed si contentio quædam & comparatio fiat, quibus plurimum tribuendum officii, principes sunt patria & parentes, quorum beneficiis maxime obligati sumus ; proximi liberi, totaque domus, quæ spectat in nos solos, neque aliud ullum potest habere perfugium. Deinceps bene convenientes propinqui, quibuscum",
+   "source": "Sed si contentio quaedam et comparatio fiat, quibus plurimum tribuendum sit officii, principes sint patria et parentes, quorum beneficiis maximis obligati sumus,proximi liberi totaque domus, quae spectat in nos solos neque aliud ullum potest habere perfugium, deinceps bene convenientes propinqui, quibuscum",
+   "reason": "36 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.58/"
+    ]
+   ]
+  },
+  {
+   "id": 5006,
+   "unit": "I.1.7",
+   "at": [
+    [
+     "n0",
+     381,
+     579
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.58",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "necessaria præsidia vitæ debentur iis maxime, quos ante dixi. vita autem victusque communis, consilia, sermones, cohortationes, consolationes, interdum etiam objurgationes in amicitiis vigent maxime",
+   "source": "necessaria praesidia vitae debentur iis maxime, quos ante dixi, vita autem victusque communis, consilia, sermones, cohortationes, consolationes, interdum etiam obiurgationes in amicitiis vigent maxime",
+   "reason": "24 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.58/"
+    ]
+   ]
+  },
+  {
+   "id": 5007,
+   "unit": "I.1.10",
+   "at": [
+    [
+     "n1",
+     512,
+     610
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.42",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.89,
+   "status": "match",
+   "step": "S",
+   "passage": "In vita sibi quemque petere quod pertineat ad usum, non iniquum est: alteri surripere, vis non est",
+   "source": "in vita sibi quemque petere, quod pertineat ad usum, non iniquum est, alteri deripere ius non est",
+   "reason": "15 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.42/"
+    ]
+   ]
+  },
+  {
+   "id": 5008,
+   "unit": "I.1.11",
+   "at": [
+    [
+     "t",
+     709,
+     752
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.50",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "In equis, in leonibus justitiam non dicimus",
+   "source": "in equis, in leonibus, iustitiam, aequitatem, bonitatem non dicimus",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.50/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Grotius cites Cicero De officiis 1 for the phrase about horses and lions and justice.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5009,
+   "unit": "I.1.12",
+   "at": [
+    [
+     "t",
+     1090,
+     1144
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Tusculanae disputationes",
+   "locus": "1.30",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "In re. consensio omnium gentium jus naturæ putanda est",
+   "source": "in re consensio omnium gentium lex naturae putanda est",
+   "reason": "8 words shared in a run (coverage 0.89).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi049.perseus-lat2:1.30/"
+    ]
+   ]
+  },
+  {
+   "id": 5010,
+   "unit": "I.2.1",
+   "at": [
+    [
+     "t",
+     503,
+     699
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "3.16",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "ipsum sibi conciliatur & commendatur ad se conservandum, atque ad suum statum & ad ea quæ conservantia sunt ejus status diligenda : alienatur autem ab interitu iisque rebus quæ interitum videantur",
+   "source": "ipsum sibi conciliari et commendari ad se conservandum et ad suum statum eaque, quae conservantia sint eius status, diligenda, alienari autem ab interitu iisque rebus, quae interitum videantur",
+   "reason": "21 words shared in a run (coverage 0.75).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:3.16/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.92,
+    "reason": "Cicero De finibus 3 is named and Grotius follows the Latin of 3.16 closely.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5011,
+   "unit": "I.2.1",
+   "at": [
+    [
+     "t",
+     743,
+     860
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "3.17",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.78,
+   "status": "match",
+   "step": "S",
+   "passage": "quin cum utrumvis liceat, aptas malit & integras omnes partes corporis, quam easdem usu imminutas aut detortas habere",
+   "source": "quin, cum utrumvis liceat, aptas malit et integras omnis partis corporis quam, eodem usu, inminutas aut detortas habere",
+   "reason": "11 words shared in a run (coverage 0.65).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:3.17/"
+    ]
+   ]
+  },
+  {
+   "id": 5012,
+   "unit": "I.2.1",
+   "at": [
+    [
+     "t",
+     886,
+     992
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "3.20",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "ut se quis conservet in naturæ statu, deinceps ut ea teneat quæ secundum naturam sint, pellatque contraria",
+   "source": "ut se conservet in naturae statu, deinceps ut ea teneat, quae secundum naturam sint, pellatque contraria",
+   "reason": "16 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:3.20/"
+    ]
+   ]
+  },
+  {
+   "id": 5013,
+   "unit": "I.2.1",
+   "at": [
+    [
+     "t",
+     1321,
+     1362
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "3.23",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "quam illa sint à quibus ad hanc venerimus",
+   "source": "quam illa sint, a quibus ad hanc venerimus",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:3.23/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.92,
+    "reason": "Part of the same De finibus 3 account, taken from 3.23.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5014,
+   "unit": "I.2.1",
+   "at": [
+    [
+     "t",
+     5125,
+     5645
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.22",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "membrum sensum suum haberet, ut posse putaret se valere si proximi membri valetudinem ad se transduxisset, debilitari & interire totum corpus necesse est: sic si unusquisque nostrum rapiat ad se commoda aliorum, detrahatque, quod cuique possit ; emolumenti sui gratia, societas hominum & communitas evertatur necesse est: nam sibi ut quisque malit quod ad usum vitæ pertineat quam alteri acquiri, concessum est non repugnante natura: illud natura non patitur, ut aliorum spoliis nostras facultates, copias, opes augeamus",
+   "source": "membrum sensum hunc haberet, ut posse putaret se valere, si proximi membri valetudinem ad se traduxisset, debilitari et interire totum corpus necesse esset, sic, si unus quisque nostrum ad se rapiat commoda aliorum detrahatque, quod cuique possit, emolumenti sui gratia, societas hominum et communitas evertatur necesse est. Nam sibi ut quisque malit, quod ad usum vitae pertineat, quam alteri acquirere, concessum est non repugnante natura, illud natura non patitur, ut aliorum spoliis nostras facultates, copias, opes augeamus",
+   "reason": "66 words shared in a run (coverage 0.89).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.22/"
+    ]
+   ]
+  },
+  {
+   "id": 5015,
+   "unit": "I.2.1",
+   "at": [
+    [
+     "t",
+     5843,
+     6023
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.34",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "Cum sint duo genera decertandi, unum per disceptationem; alterum per vim; cumque illud proprium sit hominis, hoc belluarum, confugiendum est ad posterius si uti non licet superiore",
+   "source": "cum sint duo genera decertandi, unum per disceptationem, alterum per vim, cumque illud proprium sit hominis, hoc beluarum, confugiendum est ad posterius, si uti non licet superiore",
+   "reason": "26 words shared in a run (coverage 0.96).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.34/"
+    ]
+   ]
+  },
+  {
+   "id": 5016,
+   "unit": "I.2.1",
+   "at": [
+    [
+     "t",
+     6043,
+     6076
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad familiares",
+   "locus": "12.3.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "est quod contra vim fieri sine vi",
+   "source": "est quod contra vim sine vi",
+   "reason": "6 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi056.perseus-lat2:12.3.1/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Grotius gives it as Cicero 'alibi' and it matches Fam. 12.3.1.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5017,
+   "unit": "I.2.1",
+   "at": [
+    [
+     "n1",
+     46,
+     87
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "3.23",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quam illa sint à quibus ad hanc venerimus",
+   "source": "quam illa sint, a quibus ad hanc venerimus",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:3.23/"
+    ]
+   ]
+  },
+  {
+   "id": 5018,
+   "unit": "I.2.3",
+   "at": [
+    [
+     "t",
+     174,
+     502
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Milone",
+   "locus": "10",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.94,
+   "status": "match",
+   "step": "S",
+   "passage": "non scripta, sed nata lex,quam non didicimus, accepimus, legimus,verum ex natura ipsa arripuimus, hausimus, expressimus, ad quam non docti, sed facti, non instituti, sed imbuti sumus: ut si vita nostra in aliquas insidias, si in vim, in tela aut latronum aut inimicorum incidisset, * omnis honesta ratio esset expediendæ salutis",
+   "source": "non scripta, sed nata lex, quam non didicimus, accepimus, legimus, verum ex natura ipsa adripuimus, hausimus, expressimus, ad quam non docti sed facti, non instituti sed imbuti sumus, ut, si vita nostra in aliquas insidias, si in vim et in tela aut latronum aut inimicorum incidisset, omnis honesta ratio esset expediendae salutis",
+   "reason": "50 words shared in a run (coverage 0.98).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi031.perseus-lat2:10/"
+    ]
+   ]
+  },
+  {
+   "id": 5019,
+   "unit": "I.2.3",
+   "at": [
+    [
+     "t",
+     516,
+     689
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Milone",
+   "locus": "30",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ratio doctis, & necessitas barbaris, & mos gentibus, & feris natura ipsa præscripsit, ut omnem semper vim, quacumque ope possent à corpore, à capite, à vita sua propulsarent",
+   "source": "ratio doctis et necessitas barbaris et mos gentibus et feris natura ipsa praescripsit ut omnem semper vim quacumque ope possent a corpore, a capite, a vita sua propulsarent",
+   "reason": "25 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi031.perseus-lat2:30/"
+    ]
+   ]
+  },
+  {
+   "id": 5020,
+   "unit": "I.2.3",
+   "at": [
+    [
+     "n0",
+     0,
+     44
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Milone",
+   "locus": "10",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Omnis honesta ratio esset expediendæ salutis",
+   "source": "omnis honesta ratio esset expediendae salutis",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi031.perseus-lat2:10/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The lemma is the Pro Milone 10 phrase, quoted exactly.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5021,
+   "unit": "I.2.8",
+   "at": [
+    [
+     "t",
+     16096,
+     16167
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "1.44",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "F",
+   "passage": "Ex cupiditatibus odia, dissidia, discordia, seditiones, bella nascuntur",
+   "source": "ex cupiditatibus odia, discidia, discordiae, seditiones, bella nascuntur",
+   "reason": "Near the mention \"Ciceronem est de Finibus primo : Ex cupiditatibus odia\": 7 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:1.44/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero De finibus 1 is named and 1.44 is quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5022,
+   "unit": "I.3.3",
+   "at": [
+    [
+     "t",
+     3760,
+     3818
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Milone",
+   "locus": "10",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "habere certe non liceret, si uti illis nullo pacto liceret",
+   "source": "habere certe non liceret, si uti illis nullo pacto liceret",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi031.perseus-lat2:10/"
+    ]
+   ]
+  },
+  {
+   "id": 5023,
+   "unit": "I.3.8",
+   "at": [
+    [
+     "n1",
+     61,
+     153
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De legibus",
+   "locus": "3 § 61",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Est iniqua in omni re accusanda, prætermissis bonis malorum enumeratio, vitiorumque selectio",
+   "source": "est iniqua in omni re accusanda praetermissis bonis malorum enumeratio vitiorumque selectio",
+   "reason": "12 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/cicero/leg3.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 5024,
+   "unit": "I.3.8",
+   "at": [
+    [
+     "n1",
+     164,
+     223
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De legibus",
+   "locus": "3 § 61",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "bonum quod est quæsitum in ea, sine isto malo non haberemus",
+   "source": "bonum, quod est quaesitum in ea, sine isto malo non haberemus",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/cicero/leg3.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 5025,
+   "unit": "I.3.12",
+   "at": [
+    [
+     "t",
+     997,
+     1068
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De legibus",
+   "locus": "3 § 63",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.86,
+   "status": "match",
+   "step": "S",
+   "passage": "Aut exigendi reges non fuerant, aut plebi re, non verbis danda libertas",
+   "source": "aut exigendi reges non fuerunt, aut plebi re, non verbo, danda libertas",
+   "reason": "10 words shared in a run (coverage 0.83).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/cicero/leg3.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 5026,
+   "unit": "I.3.12",
+   "at": [
+    [
+     "t",
+     5164,
+     5219
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De lege agraria",
+   "locus": "2.41",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "testamento regis Alexandrini, populi Romani esse factum",
+   "source": "testamento regis Alexae populi Romani esse factum",
+   "reason": "6 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi011.perseus-lat2:2.41/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Cicero De lege agraria is named and the phrase matches, with Alexa changed to Alexandrini.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5027,
+   "unit": "I.3.12",
+   "at": [
+    [
+     "n0",
+     599,
+     645
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad familiares",
+   "locus": "15.4.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Populorum liberorum, regumque sociorum auxilia",
+   "source": "populorum liberorum regumque sociorum auxilia",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi056.perseus-lat2:15.4.3/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero Ep. 15.4 is named and quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5028,
+   "unit": "I.3.20",
+   "at": [
+    [
+     "n3",
+     94,
+     126
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De provinciis consularibus",
+   "locus": "10",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Syris nationibus natis servituti",
+   "source": "Syris, nationibus natis servituti",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi025.perseus-lat2:10/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero De provinciis consularibus is named and quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5029,
+   "unit": "I.3.21",
+   "at": [
+    [
+     "t",
+     3088,
+     3113
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "2.26",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "F",
+   "passage": "Populum Romanum beneficio",
+   "source": "populi Romani beneficiis",
+   "reason": "Near the mention \"Cicero Officiorum secundo sanctiora illa Romanorum\": 3 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:2.26/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.55,
+    "reason": "Grotius names Cicero Off. 2 on Roman rule held by benefits and patronage, and the matched section says the same.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5030,
+   "unit": "I.4.4",
+   "at": [
+    [
+     "n5",
+     138,
+     192
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Cluentio",
+   "locus": "17",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "Non modo reticere homines parentum injurias, sed etiam",
+   "source": "non modo reticere homines parentum iniurias sed etiam",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi010.perseus-lat2:17/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.92,
+    "reason": "Cicero Pro Cluentio is named and the phrase is nearly exact.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5031,
+   "unit": "I.4.19",
+   "at": [
+    [
+     "t",
+     641,
+     673
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Philippicae",
+   "locus": "2.37",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "cum civibus bello civili utilior",
+   "source": "cum civibus bello civili utilior",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi035.perseus-lat2:2.37/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Grotius names Cicero and quotes Phil. 2.37.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5032,
+   "unit": "I.4.19",
+   "at": [
+    [
+     "t",
+     1727,
+     1807
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad familiares",
+   "locus": "1.9.18",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "contendere in republica, quantum probare suis civibus possis : vim neque parenti",
+   "source": "contendere in re publica, quantum probare tuis civibus possis; vim neque parenti",
+   "reason": "9 words shared in a run (coverage 0.82).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi056.perseus-lat2:1.9.18/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero's translation of Plato is named and quoted from Fam. 1.9.18.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5033,
+   "unit": "II.1.1",
+   "at": [
+    [
+     "t",
+     1951,
+     1968
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "3.75",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "F",
+   "passage": "nulla belli causa",
+   "source": "nulla belli causa",
+   "reason": "Near the mention \"Ciceronis : illa bella injusta sunt, quæ sunt sine cau\": 3 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:3.75/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Grotius cites Cicero on Crassus and the Euphrates, and the phrase is De finibus 3.75.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5034,
+   "unit": "II.1.5",
+   "at": [
+    [
+     "t",
+     433,
+     544
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.24",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "à metu proficisci, cum is qui nocere alteri cogitat timet, ne nisi id fecerit, ipse aliquo afficiatur incommodo",
+   "source": "a metu proficiscuntur, cum is, qui nocere alteri cogitat, timet ne, nisi id fecerit, ipse aliquo afficiatur incommodo",
+   "reason": "17 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.24/"
+    ]
+   ]
+  },
+  {
+   "id": 5035,
+   "unit": "II.1.5",
+   "at": [
+    [
+     "t",
+     1456,
+     1617
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Tullio",
+   "locus": "56",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "Quis hoc statuit unquam, aut cui concedi sine summo omnium periculo potest, ut eum jure potuerit occidere, à quo metuisse se dicat, ne ipse posterius occideretur",
+   "source": "quis hoc statuit umquam, aut cui concedi sine summo omnium periculo potest, ut eum iure potuerit occidere a quo metuisse se dicat ne ipse posterius occideretur",
+   "reason": "25 words shared in a run (coverage 0.96).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi006.perseus-lat2:56/"
+    ]
+   ]
+  },
+  {
+   "id": 5036,
+   "unit": "II.2.2",
+   "at": [
+    [
+     "t",
+     587,
+     680
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "3.67",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Theatrum cum commune sit, recte tamen dici potest, ejus esse eum locum quem quisque occuparit",
+   "source": "theatrum cum commune sit, recte tamen dici potest eius esse eum locum, quem quisque occuparit",
+   "reason": "15 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:3.67/"
+    ]
+   ]
+  },
+  {
+   "id": 5037,
+   "unit": "II.2.2",
+   "at": [
+    [
+     "t",
+     5086,
+     5176
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.22",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.81,
+   "status": "match",
+   "step": "S",
+   "passage": "sibi ut quisque malit quod ad vitæ usum pertinet quam alteri acquiri non repugnante natura",
+   "source": "sibi ut quisque malit, quod ad usum vitae pertineat, quam alteri acquirere, concessum est non repugnante natura",
+   "reason": "11 words shared in a run (coverage 0.73).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.22/"
+    ]
+   ]
+  },
+  {
+   "id": 5038,
+   "unit": "II.2.2",
+   "at": [
+    [
+     "n17",
+     96,
+     180
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.21",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ex quo quia suum cujusque fit eorum quæ natura fuerant communia, quod cuique obtigit",
+   "source": "Ex quo, quia suum cuiusque fit eorum, quae natura fuerant communia, quod cuique obtigit",
+   "reason": "14 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.21/"
+    ]
+   ]
+  },
+  {
+   "id": 5039,
+   "unit": "II.2.2",
+   "at": [
+    [
+     "n18",
+     10,
+     102
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.22",
+   "page": "",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.81,
+   "status": "match",
+   "step": "S",
+   "passage": "sibi ut quisque malit quod ad vitæ usum pertinet, quam alteri acquiri, non repugnante natura",
+   "source": "sibi ut quisque malit, quod ad usum vitae pertineat, quam alteri acquirere, concessum est non repugnante natura",
+   "reason": "11 words shared in a run (coverage 0.73).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.22/"
+    ]
+   ]
+  },
+  {
+   "id": 5040,
+   "unit": "II.2.2",
+   "at": [
+    [
+     "n18",
+     251,
+     335
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.25",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.86,
+   "status": "match",
+   "step": "S",
+   "passage": "Nec vero rei amplificatio nomini nocens vituperanda est, sed fugienda semper injuria",
+   "source": "Nec vero rei familiaris amplificatio nemini nocens vituperanda est, sed fugienda semper iniuria",
+   "reason": "10 words shared in a run (coverage 0.83).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.25/"
+    ]
+   ]
+  },
+  {
+   "id": 5041,
+   "unit": "II.2.6",
+   "at": [
+    [
+     "t",
+     1761,
+     1881
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Philippicae",
+   "locus": "11.28",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.89,
+   "status": "match",
+   "step": "S",
+   "passage": "in Syriam profectus est, alienam provinciam si homines legibus scriptis uterentur : his vero oppressis, suam lege naturæ",
+   "source": "in Syriam profectus, alienam provinciam, si homines legibus scriptis uterentur, eis vero oppressis suam lege naturae",
+   "reason": "15 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi035.perseus-lat2:11.28/"
+    ]
+   ]
+  },
+  {
+   "id": 5042,
+   "unit": "II.2.8",
+   "at": [
+    [
+     "t",
+     365,
+     464
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.29",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Nonne igitur sapiens, si fame ipse conficiatur, abstulerit cibum alteri, homini ad nullam rem utili",
+   "source": "Nonne igitur sapiens, si fame ipse conficiatur, abstulerit cibum alteri homini ad nullam rem utili",
+   "reason": "15 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.29/"
+    ]
+   ]
+  },
+  {
+   "id": 5043,
+   "unit": "II.4.2",
+   "at": [
+    [
+     "t",
+     1264,
+     1351
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "2.79",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Quam autem habet æquitatem, ut agrum multis annis aut etiam sæculis ante possessum, qui",
+   "source": "Quam autem habet aequitatem, ut agrum multis annis aut etiam saeculis ante possessum, qui",
+   "reason": "14 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:2.79/"
+    ]
+   ]
+  },
+  {
+   "id": 5044,
+   "unit": "II.4.2",
+   "at": [
+    [
+     "n2",
+     0,
+     85
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "2.79",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Quam autem habet æquitatem ut agrum multis annis aut etiam sæculis ante possessum qui",
+   "source": "Quam autem habet aequitatem, ut agrum multis annis aut etiam saeculis ante possessum, qui",
+   "reason": "14 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:2.79/"
+    ]
+   ]
+  },
+  {
+   "id": 5045,
+   "unit": "II.4.8",
+   "at": [
+    [
+     "t",
+     758,
+     790
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.87",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "quis eorum potissimum gubernaret",
+   "source": "quis eorum potissimum gubernaret",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.87/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Grotius cites Plato's ship simile as Cicero gives it in De officiis 1.87.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5046,
+   "unit": "II.4.8",
+   "at": [
+    [
+     "t",
+     975,
+     1070
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro rege Deiotaro",
+   "locus": "36",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "populo Romano gratias egit, quod * nimis magna procuratione liberatus modicis terminis uteretur",
+   "source": "populo Romano esse factum, quod nimis magna procuratione liberatus modicis regni terminis uteretur",
+   "reason": "10 words shared in a run (coverage 0.83).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi034.perseus-lat2:36/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Antiochus saying quoted from Pro rege Deiotaro 36.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5047,
+   "unit": "II.4.8",
+   "at": [
+    [
+     "n0",
+     0,
+     34
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro rege Deiotaro",
+   "locus": "36",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "Nimis magna procuratione liberatus",
+   "source": "nimis magna procuratione liberatus",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi034.perseus-lat2:36/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "The phrase is Cicero Pro rege Deiotaro 36 word for word, though not named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5048,
+   "unit": "II.5.13",
+   "at": [
+    [
+     "t",
+     1785,
+     1857
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Cluentio",
+   "locus": "15",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "O mulieris scelus incredibile, & præter hanc unam in omni vita inauditum",
+   "source": "O mulieris scelus incredibile et praeter hanc unam in omni vita inauditum",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi010.perseus-lat2:15/"
+    ]
+   ]
+  },
+  {
+   "id": 5049,
+   "unit": "II.5.19",
+   "at": [
+    [
+     "n0",
+     183,
+     544
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad familiares",
+   "locus": "1.2.1",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "Itaque cum sententia prima Bibuli pronuntiata esset ut tres legati regem reducerent, secunda Hortensii, ut tu sine exercitu reduceres . tertia Volcatii ut Pompejus reduceret, postulatum est ut Bibuli sententia divideretur. quatenus de religione dicebat, cuique rei jam obsisti non poterat, Bibulo assensum est : de tribus legatis frequentes ierunt in alia omnia",
+   "source": "itaque, cum sententia prima Bibuli pronuntiata esset, ut tres legati regem reducerent, secunda Hortensi, ut tu sine exercitu reduceres, tertia Volcaci, ut Pompeius reduceret, postulatum est, ut Bibuli sententia divideretur. quatenus de religione dicebat, cui quidem rei iam obsisti non poterat, Bibulo adsensum est; de tribus legatis frequentes ierunt in alia omnia",
+   "reason": "47 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi056.perseus-lat2:1.2.1/"
+    ]
+   ]
+  },
+  {
+   "id": 5050,
+   "unit": "II.5.24",
+   "at": [
+    [
+     "t",
+     1089,
+     1115
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Balbo",
+   "locus": "31",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "in civitate maneat invitus",
+   "source": "in civitate maneat invitus",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi026.perseus-lat2:31/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Pro Balbo 31 cited by name.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5051,
+   "unit": "II.5.24",
+   "at": [
+    [
+     "t",
+     1137,
+     1204
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Balbo",
+   "locus": "31",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "libertatis, sui quemque juris & retinendi & dimittendi esse dominum",
+   "source": "libertatis, sui quemque iuris et retinendi et dimittendi esse dominum",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi026.perseus-lat2:31/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Pro Balbo 31 fundamentum libertatis quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5052,
+   "unit": "II.7.9",
+   "at": [
+    [
+     "t",
+     1571,
+     1618
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.47",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "officium referenda gratia magis necessarium est",
+   "source": "officium referenda gratia magis necessarium est",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.47/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "De officiis 1.47 quoted, Cicero named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5053,
+   "unit": "II.7.9",
+   "at": [
+    [
+     "t",
+     1627,
+     1809
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.48",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Cum duo genera liberalitatis sint, unum dandi beneficii, alterum reddendi, demus necne, in nostra potestate est ; non reddere bono viro non licet : modo id facere possit sine injuria",
+   "source": "cum duo genera liberalitatis sint, unum dandi beneficii, alterum reddendi, demus necne, in nostra potestate est, non reddere viro bono non licet, modo id facere possit sine iniuria",
+   "reason": "26 words shared in a run (coverage 0.93).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.48/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "De officiis 1.48 quoted at length.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5054,
+   "unit": "II.7.10",
+   "at": [
+    [
+     "t",
+     596,
+     707
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.50",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "societas hominum conjunctioque servabitur, si ut quisque erit conjunctissimus, ita in eum benignitatis plurimum",
+   "source": "societas hominum coniunctioque servabitur, si, ut quisque erit coniunctissimus, ita in eum benignitatis plurimum",
+   "reason": "14 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.50/"
+    ]
+   ]
+  },
+  {
+   "id": 5055,
+   "unit": "II.7.10",
+   "at": [
+    [
+     "t",
+     901,
+     934
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.58",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Necessaria præsidia vitæ debentur",
+   "source": "necessaria praesidia vitae debentur",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.58/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De officiis 1.58 quoted, Cicero named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5056,
+   "unit": "II.7.10",
+   "at": [
+    [
+     "t",
+     1058,
+     1133
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "3.65",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Ex hac animorum affectione, subdit, testamenta commendationesque morientium",
+   "source": "ex hac animorum affectione testamenta commendationesque morientium",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:3.65/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De finibus 3.65 quoted, Cicero named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5057,
+   "unit": "II.8.9",
+   "at": [
+    [
+     "t",
+     292,
+     580
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.21",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "Sunt autem privata nulla natura : sed aut veteri occupatione, ut qui quondam in vacua venerunt; aut victoria, ut qui bello potiti sunt ; aut lege, pactione, conditione, sorte : ex quo fit, ut ager Arpinas Arpinatum dicatur, Tusculanus Tusculanorum : similisque est privatarum possessionum",
+   "source": "Sunt autem privata nulla natura, sed aut vetere occupatione, ut qui quondam in vacua venerunt, aut victoria, ut qui bello potiti sunt, aut lege, pactione, condicione, sorte; ex quo fit, ut ager Arpinas Arpinatium dicatur, Tusculanus Tusculanorum; similisque est privatarum possessionum",
+   "reason": "38 words shared in a run (coverage 0.93).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.21/"
+    ]
+   ]
+  },
+  {
+   "id": 5058,
+   "unit": "II.10.2",
+   "at": [
+    [
+     "t",
+     423,
+     509
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.22",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Illud natura non patitur, ut aliorum spoliis nostras facultates, copias, opes augeamus",
+   "source": "illud natura non patitur, ut aliorum spoliis nostras facultates, copias, opes augeamus",
+   "reason": "12 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.22/"
+    ]
+   ]
+  },
+  {
+   "id": 5059,
+   "unit": "II.11.1",
+   "at": [
+    [
+     "t",
+     1064,
+     1186
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.32",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "nec promissa servanda, quæ sint iis quibus promiseris inutilia, nec si plus tibi noceant, quam illi prosint cui promiseris",
+   "source": "Nec promissa igitur servanda sunt ea, quae sint iis, quibus promiseris, inutilia, nec, si plus tibi ea noceant quam illi prosint, cui promiseris",
+   "reason": "18 words shared in a run (coverage 0.95).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.32/"
+    ]
+   ]
+  },
+  {
+   "id": 5060,
+   "unit": "II.12.9",
+   "at": [
+    [
+     "t",
+     409,
+     464
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.52",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quicquid tibi audire utile est idem mihi dicere necesse",
+   "source": "quicquid tibi audire utile est, idem mihi dicere necesse",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.52/"
+    ]
+   ]
+  },
+  {
+   "id": 5061,
+   "unit": "II.12.9",
+   "at": [
+    [
+     "t",
+     1430,
+     1532
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.51",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.89,
+   "status": "match",
+   "step": "S",
+   "passage": "Advexi, exposui : vendo meum, non pluris quam cæteri : fortasse etiam minoris cum major est copia, cui",
+   "source": "Advexi, exposui, vendo meum non pluris quain ceteri, fortasse etiam minoris, cum maior est copia. Cui",
+   "reason": "14 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.51/"
+    ]
+   ]
+  },
+  {
+   "id": 5062,
+   "unit": "II.12.9",
+   "at": [
+    [
+     "t",
+     1629,
+     1696
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.57",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "scias, id ignorare, emolumenti tui causa, velis eos quorum intersit",
+   "source": "scias, id ignorare emolumenti tui causa velis eos, quorum intersit",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.57/"
+    ]
+   ]
+  },
+  {
+   "id": 5063,
+   "unit": "II.12.12",
+   "at": [
+    [
+     "t",
+     713,
+     749
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.68",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "possunt, philosophi quatenus ratione",
+   "source": "possunt, philosophi, quatenus ratione",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.68/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De officiis 3.68 quoted, Cicero named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5064,
+   "unit": "II.12.14",
+   "at": [
+    [
+     "t",
+     382,
+     443
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, In Verrem",
+   "locus": "2.4.14",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Qui modus est in his rebus cupiditatis, idem est æstimationis",
+   "source": "qui modus est in his rebus cupiditatis, idem est aestimationis",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi005.perseus-lat2:2.4.14/"
+    ]
+   ]
+  },
+  {
+   "id": 5065,
+   "unit": "II.12.23",
+   "at": [
+    [
+     "n0",
+     78,
+     154
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad familiares",
+   "locus": "2.17.4",
+   "page": "",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "F",
+   "passage": "pecuniæ publicæ prædes accepit, ut populo cautum esset sine vecturæ periculo",
+   "source": "pecuniae publicae, ut et mihi et populo cautum sit sine vecturae periculo",
+   "reason": "Near the mention \"Cicero pecuniæ publicæ prædes accepit, ut populo ca\": 7 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi056.perseus-lat2:2.17.4/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Ad fam. 2.17 praedes accepturum, cautum sit sine vecturae periculo.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5066,
+   "unit": "II.13.1",
+   "at": [
+    [
+     "t",
+     1116,
+     1300
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.104",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.88,
+   "status": "match",
+   "step": "S",
+   "passage": "affirmatio religiosa : quod autem affirmatę quasi Deo teste promiseris, id tenendum est. Quod autem addit : Iam enim non ad iram Deorum quæ nulla est, sed ad justitiam & fidem pertinet",
+   "source": "affirmatio religiosa; quod autem affirmate quasi deo teste promiseris, id tenendum est. Iam enim non ad iram deorum, quae nulla est, sed ad iustitiam et ad fidem pertinet",
+   "reason": "25 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.104/"
+    ]
+   ]
+  },
+  {
+   "id": 5067,
+   "unit": "II.13.3",
+   "at": [
+    [
+     "t",
+     358,
+     385
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.108",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Quod ex animi tui sententia",
+   "source": "quod ex animi tui sententia",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.108/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De officiis 3.108 quoted, Tullius named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5068,
+   "unit": "II.13.3",
+   "at": [
+    [
+     "t",
+     830,
+     909
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.107",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ita juratum est, ut mens deferentis conciperet fieri oportere, id servandum est",
+   "source": "ita iuratum est, ut mens conciperet fieri oportere, id servandum est",
+   "reason": "11 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.107/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "De officiis 3.107 quoted, Cicero named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5069,
+   "unit": "II.13.15",
+   "at": [
+    [
+     "t",
+     245,
+     305
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.107",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "si prædonibus pactum pro capite pretium non adferatur, ne si",
+   "source": "si praedonibus pactum pro capite pretium non attuleris, nulla fraus sit, ne si",
+   "reason": "9 words shared in a run (coverage 0.90).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.107/"
+    ]
+   ]
+  },
+  {
+   "id": 5070,
+   "unit": "II.13.15",
+   "at": [
+    [
+     "t",
+     332,
+     425
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.107",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "pirata non sit ex perduellium numero definitus, sed communis hostis omnium, cum quo nec fides",
+   "source": "pirata non est ex perduellium nurnero definitus, sed communis hostis omnium; cum hoc nec fides",
+   "reason": "12 words shared in a run (coverage 0.80).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.107/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "De officiis 3.107 pirate passage quoted, Cicero named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5071,
+   "unit": "II.13.16",
+   "at": [
+    [
+     "t",
+     54,
+     91
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.102",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "S",
+   "passage": "neque dedi, neque do infideli cuiquam",
+   "source": "Néque dedi neque do ínfideli cuíquam",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.102/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.45,
+    "reason": "Accius line quoted by Cicero De off. 3.102 but Grotius names Accius; link via Cicero likely but uncertain.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5072,
+   "unit": "II.13.21",
+   "at": [
+    [
+     "t",
+     3022,
+     3253
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Roscio comoedo",
+   "locus": "46",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.84,
+   "status": "match",
+   "step": "S",
+   "passage": "Quæ pœna à Diis immortalibus perjuro, hac eadem mendaci constituta est. Non enim ex pactione verborum, quibus jusjurandum comprehenditur, sed ex persidia & malitia, per quam insidia tenduntur alicui, Dii immortales hominibus irasci",
+   "source": "quae poena ab dis immortalibus periuro, haec eadem mendaci constituta est; non enim ex pactione verborum quibus ius iurandum comprehenditur, sed ex perfidia et malitia per quam insidiae tenduntur alicui, di immortales hominibus irasci",
+   "reason": "25 words shared in a run (coverage 0.78).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi003.perseus-lat2:46/"
+    ]
+   ]
+  },
+  {
+   "id": 5073,
+   "unit": "II.13.21",
+   "at": [
+    [
+     "t",
+     3734,
+     3817
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Balbo",
+   "locus": "12",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "cum quidam apud eos qui sancte graviterque vixisset, & testimonium publice dixisset",
+   "source": "cum quidam apud eos qui sancte graviterque vixisset testimonium publice dixisset",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi026.perseus-lat2:12/"
+    ]
+   ]
+  },
+  {
+   "id": 5074,
+   "unit": "II.13.21",
+   "at": [
+    [
+     "t",
+     3821,
+     3901
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Balbo",
+   "locus": "12",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "jurandi causa ad aras accederet, una voce omnes judices ne is juraret reclamasse",
+   "source": "iurandi causa ad aras accederet, una voce omnis iudices ne is iuraret reclamasse",
+   "reason": "12 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi026.perseus-lat2:12/"
+    ]
+   ]
+  },
+  {
+   "id": 5075,
+   "unit": "II.13.21",
+   "at": [
+    [
+     "t",
+     3919,
+     3979
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Balbo",
+   "locus": "12",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "religione videri potius quam veritate fidem esse constrictam",
+   "source": "religione videri potius quam veritate fidem esse constrictam",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi026.perseus-lat2:12/"
+    ]
+   ]
+  },
+  {
+   "id": 5076,
+   "unit": "II.13.22",
+   "at": [
+    [
+     "n1",
+     393,
+     597
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Balbo",
+   "locus": "12",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Athenis ajunt cum quidam apud eos, qui sancte graviterque jurasset, & testimonium publice dixisset, (ut mos Gracorum est) jurandi causa ad aras accederet, una voce omnes judices, ne is juraret, reclamasse",
+   "source": "Athenis aiunt, cum quidam apud eos qui sancte graviterque vixisset testimonium publice dixisset et, ut mos Graecorum est, iurandi causa ad aras accederet, una voce omnis iudices ne is iuraret reclamasse",
+   "reason": "27 words shared in a run (coverage 0.90).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi026.perseus-lat2:12/"
+    ]
+   ]
+  },
+  {
+   "id": 5077,
+   "unit": "II.16.3",
+   "at": [
+    [
+     "t",
+     268,
+     352
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Academica",
+   "locus": "1.25",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "verba nulla sunt publica : suis utuntur : & id quidem commune omnium fere est artium",
+   "source": "verba nulla sunt publica, suis utuntur. et id quidem commune omnium fere est artium",
+   "reason": "13 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi045.perseus-lat2:1.25/"
+    ]
+   ]
+  },
+  {
+   "id": 5078,
+   "unit": "II.16.8",
+   "at": [
+    [
+     "n0",
+     37,
+     414
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Caecina",
+   "locus": "57",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "non alia est ratio juris in hoc genere duntaxat, utrum me tuus procurator dejecerit, is qui legitime procurator dicitur omnium rerum ejus qui in Italia non sit, absitve reipublicæ causa, quasi quidem pœne dominus, hoc est alieni juris vicarius : an tuus colonus, aut vicinus, aut cliens, aut libertus, aut quivis, qui illam vim, dejectionemve tuo rogatu, aut tuo nomine fecerit",
+   "source": "non alia ratio iuris in hoc genere dumtaxat, utrum me tuus procurator deiecerit, is qui legitime procurator dicitur, omnium rerum eius qui in Italia non sit absitve rei publicae causa quasi quidam paene dominus, hoc est alieni iuris vicarius, an tuus colonus aut vicinus aut cliens aut libertus aut quivis qui illam vim deiectionemque tuo rogatu aut tuo nomine fecerit",
+   "reason": "54 words shared in a run (coverage 0.90).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi008.perseus-lat2:57/"
+    ]
+   ]
+  },
+  {
+   "id": 5079,
+   "unit": "II.16.20",
+   "at": [
+    [
+     "t",
+     2294,
+     2478
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Caecina",
+   "locus": "53",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "res igitur valuit ? voluntas : qua si tacitis nobis intelligi posset, verbis omnino non uteremur : quia non potest, verba reperta sunt non quæ impedirent, sed quæ indicarent voluntatem",
+   "source": "res igitur valuit? voluntas, quae si tacitis nobis intellegi posset, verbis omnino non uteremur; quia non potest, verba reperta sunt, non quae impedirent sed quae indicarent voluntatem",
+   "reason": "25 words shared in a run (coverage 0.93).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi008.perseus-lat2:53/"
+    ]
+   ]
+  },
+  {
+   "id": 5080,
+   "unit": "II.16.20",
+   "at": [
+    [
+     "t",
+     2526,
+     2571
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Caecina",
+   "locus": "59",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "perspicitur * una atque eadem causa æquitatis",
+   "source": "perspicitur una atque eadem causa aequitatis",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi008.perseus-lat2:59/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Pro Caecina 59 quoted, Cicero named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5081,
+   "unit": "II.16.20",
+   "at": [
+    [
+     "t",
+     2771,
+     2877
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Caecina",
+   "locus": "63",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "per homines coactos armatosque : quæ si alio consilio, eodem periculo facta sit, eodem jure esse voluerunt",
+   "source": "per homines coactos armatosque; si alio consilio, eodem periculo facta sit, eodem iure esse voluerunt",
+   "reason": "15 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi008.perseus-lat2:63/"
+    ]
+   ]
+  },
+  {
+   "id": 5082,
+   "unit": "II.16.20",
+   "at": [
+    [
+     "n3",
+     0,
+     31
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Caecina",
+   "locus": "59",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Vna atque eadem causa æquitatis",
+   "source": "una atque eadem causa aequitatis",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi008.perseus-lat2:59/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Pro Caecina 59 phrase, cited in the neighbouring text.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5083,
+   "unit": "II.16.27",
+   "at": [
+    [
+     "t",
+     831,
+     929
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.32",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quæ sint iis quibus promiseris inutilia, nec si plus tibi noceant quam illi prosint cui promiseris",
+   "source": "quae sint iis, quibus promiseris, inutilia, nec, si plus tibi ea noceant quam illi prosint, cui promiseris",
+   "reason": "16 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.32/"
+    ]
+   ]
+  },
+  {
+   "id": 5084,
+   "unit": "II.16.27",
+   "at": [
+    [
+     "t",
+     1373,
+     1537
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.32",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "Si constitueris te cuipiam advocatum in rem præsentem esse venturum, atque interim graviter ægrotare filius cœperit, non sit contra officium non facere quod dixeris",
+   "source": "si constitueris cuipiam te advocatum in rem praesentem esse venturum atque interim graviter aegrotare filius coeperit, non sit contra officium non facere, quod dixeris",
+   "reason": "22 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.32/"
+    ]
+   ]
+  },
+  {
+   "id": 5085,
+   "unit": "II.17.2",
+   "at": [
+    [
+     "t",
+     1193,
+     1250
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Plancio",
+   "locus": "11",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "posse suffragiis vel dare vel detrahere quod velit cuique",
+   "source": "posse suffragiis vel dare vel detrahere quod velit cuique",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi028.perseus-lat2:11/"
+    ]
+   ]
+  },
+  {
+   "id": 5086,
+   "unit": "II.17.7",
+   "at": [
+    [
+     "t",
+     58,
+     99
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Philippicae",
+   "locus": "2.29",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Quid enim interest * inter suasorem facti",
+   "source": "quid enim interest inter suasorem facti",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi035.perseus-lat2:2.29/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Philippica 2.29 quoted, named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5087,
+   "unit": "II.18.1",
+   "at": [
+    [
+     "t",
+     616,
+     711
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De haruspicum responso",
+   "locus": "34",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Sic enim sentio jus legatorum cum hominum præsidio munitum, tum etiam divino jure esse vallatum",
+   "source": "sic enim sentio, ius legatorum, cum hominum praesidio munitum sit, tum etiam divino iure esse vallatum",
+   "reason": "15 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi021.perseus-lat2:34/"
+    ]
+   ]
+  },
+  {
+   "id": 5088,
+   "unit": "II.18.1",
+   "at": [
+    [
+     "n0",
+     942,
+     1023
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, In Verrem",
+   "locus": "2.1.85",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "esse debet, ut non modo inter sociorum jura, sed & hostium tela incolume versetur",
+   "source": "esse debet quod non modo inter sociorum iura, sed etiam inter hostium tela incolume versetur",
+   "reason": "12 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi005.perseus-lat2:2.1.85/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Verr. 2.1.85 quoted, Cicero named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5089,
+   "unit": "II.18.2",
+   "at": [
+    [
+     "t",
+     485,
+     514
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Philippicae",
+   "locus": "7.14",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "F",
+   "passage": "legatos mittendos ad Antonium",
+   "source": "legatos mittere, senatum ad Antonium",
+   "reason": "Near the mention \"Cicero ut ostendat non esse legatos mittendos ad An\": 4 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi035.perseus-lat2:7.14/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.5,
+    "reason": "Cicero's Philippics argue against sending legates to Antonius; the Hannibal remark is nearby.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5090,
+   "unit": "II.19.2",
+   "at": [
+    [
+     "t",
+     1400,
+     1455
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De legibus",
+   "locus": "2 § 102",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ita locatum ac situm, quasi operimento matris obducitur",
+   "source": "ita locatum ac situm quasi operimento matris obducitur",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/cicero/leg2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 5091,
+   "unit": "II.19.2",
+   "at": [
+    [
+     "t",
+     2385,
+     2432
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De inventione",
+   "locus": "1.108",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "à feris vexatus, communi honore in morte caruit",
+   "source": "a feris diu vexatus, communi quoque honore in morte caruit",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi036.perseus-lat2:1.108/"
+    ]
+   ]
+  },
+  {
+   "id": 5092,
+   "unit": "II.19.5",
+   "at": [
+    [
+     "t",
+     1098,
+     1166
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De re publica",
+   "locus": "6.15",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "in custodia corporis, nec injussu ejus à quo ille nobis est datus,ex",
+   "source": "in custodia corporis nec iniussu eius, a quo ille est vobis datus, ex",
+   "reason": "11 words shared in a run (coverage 0.85).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi043.perseus-lat2:6.15/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De re publica 6.15 closely followed, Scipio's Dream mentioned.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5093,
+   "unit": "II.19.5",
+   "at": [
+    [
+     "n6",
+     41,
+     137
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De provinciis consularibus",
+   "locus": "6",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "nobilissimas virgines se in puteos abjecisse, & morte voluntaria nefariam turpitudinem depulisse",
+   "source": "nobilissimas virgines se in puteos abiecisse et morte voluntaria necessariam turpitudinem depulisse",
+   "reason": "10 words shared in a run (coverage 0.91).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi025.perseus-lat2:6/"
+    ]
+   ]
+  },
+  {
+   "id": 5094,
+   "unit": "II.20.7",
+   "at": [
+    [
+     "t",
+     180,
+     256
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De inventione",
+   "locus": "1.95",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Amicum castigare ob meritam noxiam, Immune est facinus, verum in ætate utile",
+   "source": "Amicum castigare ob meritam noxiam, Immune est facinus; verum in aetate utile",
+   "reason": "12 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi036.perseus-lat2:1.95/"
+    ]
+   ]
+  },
+  {
+   "id": 5095,
+   "unit": "II.20.8",
+   "at": [
+    [
+     "t",
+     1226,
+     1262
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De inventione",
+   "locus": "2.65",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "quod nobis non opinio sed innata vis",
+   "source": "quod nobis non opinio, sed quaedam innata vis",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi036.perseus-lat2:2.65/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De inventione 2.65 natural law definition.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5096,
+   "unit": "II.20.8",
+   "at": [
+    [
+     "t",
+     1415,
+     1546
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De inventione",
+   "locus": "2.66",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "per quam vim ac contumeliam defendendo aut ulciscendo propulsamus à nobis ac nostris qui nobis cari esse debent, & per quam peccata",
+   "source": "per quam vim et contumeliam defendendo aut ulciscendo propulsamus a nobis et nostris, qui nobis cari esse debent, et per quam peccata",
+   "reason": "19 words shared in a run (coverage 0.90).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi036.perseus-lat2:2.66/"
+    ]
+   ]
+  },
+  {
+   "id": 5097,
+   "unit": "II.20.10",
+   "at": [
+    [
+     "t",
+     5881,
+     5944
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.20",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "justitiæ primum munus est ne cui noceat nisi lacessitus injuria",
+   "source": "iustitiae primum munus est, ut ne cui quis noceat nisi lacessitus iniuria",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.20/"
+    ]
+   ]
+  },
+  {
+   "id": 5098,
+   "unit": "II.20.22",
+   "at": [
+    [
+     "t",
+     703,
+     771
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad Quintum fratrem",
+   "locus": "1.2.5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Adductum in judicium fortasse dimitti non oportuerit : conquiri vero",
+   "source": "adductum in iudicium fortasse dimitti non oportuerat, conquiri vero",
+   "reason": "8 words shared in a run (coverage 0.89).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi058.perseus-lat2:1.2.5/"
+    ]
+   ]
+  },
+  {
+   "id": 5099,
+   "unit": "II.20.22",
+   "at": [
+    [
+     "t",
+     1885,
+     1951
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad Quintum fratrem",
+   "locus": "1.2.10",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "Via juris ejusmodi est quibusdam in rebus ut nihil sit loci gratiæ",
+   "source": "via iuris eius modi est quibusdam in rebus ut nihil sit loci gratiae",
+   "reason": "11 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi058.perseus-lat2:1.2.10/"
+    ]
+   ]
+  },
+  {
+   "id": 5100,
+   "unit": "II.20.30",
+   "at": [
+    [
+     "n2",
+     165,
+     329
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Sulla",
+   "locus": "69",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "Omnibus in rebus, Iudices, quæ graviores majoresque sunt, quid quis voluerit, cogitarit, admiserit, non ex crimine, sed ex moribus ejus qui arguitur est ponderandum",
+   "source": "omnibus in rebus, iudices, quae graviores maioresque sunt, quid quisque voluerit, cogitarit, admiserit, non ex crimine, sed ex moribus eius qui arguitur est ponderandum",
+   "reason": "23 words shared in a run (coverage 0.96).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi015.perseus-lat2:69/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Pro Sulla 69 quoted, named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5101,
+   "unit": "II.20.35",
+   "at": [
+    [
+     "n0",
+     93,
+     166
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Roscio Amerino",
+   "locus": "116",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Atque ea sunt animadvertenda peccata maxime, quæ difficillime præcaventur",
+   "source": "atque ea sunt animadvertenda peccata maxime quae difficillime praecaventur",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi002.perseus-lat2:116/"
+    ]
+   ]
+  },
+  {
+   "id": 5102,
+   "unit": "II.20.39",
+   "at": [
+    [
+     "t",
+     1375,
+     1405
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.33",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "haud scio an satis sit eum qui",
+   "source": "haud scio an satis sit eum, qui",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.33/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero De officiis 1.33 quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5103,
+   "unit": "II.20.44",
+   "at": [
+    [
+     "t",
+     2805,
+     2880
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "4.11",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "cum cognitum habeas, quod sit summi rectoris & domini numen, quod consilium",
+   "source": "cum cognitum habeas quod sit summi rectoris ac domini numen, quod consilium",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:4.11/"
+    ]
+   ]
+  },
+  {
+   "id": 5104,
+   "unit": "II.20.46",
+   "at": [
+    [
+     "t",
+     830,
+     1134
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "1.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "fuerunt, qui nullam habere censerent humanarum rerum procurationem Deos, quorum si vera sententia est, quæ potest esse pietas, quæ sanctitas, quæ religio ? Hæc enim omnia pure ac caste tribuenda Deorum ita numini sunt, si animadvertuntur ab his & si est aliquid à Diis immortalibus humano generi tributum",
+   "source": "fuerunt qui omnino nullam habere censerent rerum humanarum procurationem deos. quorum si vera sententia est, quae potest esse pietas quae sanctitas quae religio? haec enim omnia pure atque caste tribuenda deorum numini ita sunt, si animadvertuntur ab is et si est aliquid a deis inmortalibus hominum generi tributum",
+   "reason": "37 words shared in a run (coverage 0.80).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:1.3/"
+    ]
+   ]
+  },
+  {
+   "id": 5105,
+   "unit": "II.20.47",
+   "at": [
+    [
+     "t",
+     1777,
+     1836
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Lucullus",
+   "locus": "7",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "ullam disciplinam philosophiæ probari, præter eam quam ipse",
+   "source": "ullam disciplinam philosophiae probaret praeter eam quam ipse",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi046.perseus-lat2:7/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Cicero Lucullus 7 quoted in dictum Ciceronis.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5106,
+   "unit": "II.21.2",
+   "at": [
+    [
+     "t",
+     1247,
+     1393
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, In Pisonem",
+   "locus": "10",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.87,
+   "status": "match",
+   "step": "S",
+   "passage": "Neque vero multum interest, præsertim in Consule, utrum ipse pernitiosis legibus, improbis concionibus rempublicam vexet, an alios vexare patiatur",
+   "source": "neque vero multum interest, praesertim in consule, utrum ipse perniciosis legibus, improbis contionibus rem publicam vexet, an alios vexare patiatur",
+   "reason": "16 words shared in a run (coverage 0.84).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi027.perseus-lat2:10/"
+    ]
+   ]
+  },
+  {
+   "id": 5107,
+   "unit": "II.21.2",
+   "at": [
+    [
+     "t",
+     1424,
+     1503
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad Brutum",
+   "locus": "1.4a.3",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.82,
+   "status": "match",
+   "step": "S",
+   "passage": "igitur, inquies, culpæ me reum facies ? Prorsus aliena, si provideri potuit, ne",
+   "source": "igitur inquies culpae me reum subicies? prorsus alienae, si provideri potuit ne",
+   "reason": "9 words shared in a run (coverage 0.75).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi059.perseus-lat2:1.4a.3/"
+    ]
+   ]
+  },
+  {
+   "id": 5108,
+   "unit": "II.21.5",
+   "at": [
+    [
+     "t",
+     1148,
+     1202
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De inventione",
+   "locus": "2.109",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "qui propter fortunam, non propter malitiam in miseriis",
+   "source": "qui propter fortunam, non propter malitiam in miseriis",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi036.perseus-lat2:2.109/"
+    ]
+   ]
+  },
+  {
+   "id": 5109,
+   "unit": "II.21.14",
+   "at": [
+    [
+     "t",
+     3229,
+     3286
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "3.90",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "legis, ut condemnetur filius aut nepos, si pater aut avus",
+   "source": "legis, ut condemnaretur filius aut nepos, si pater aut avus",
+   "reason": "9 words shared in a run (coverage 0.90).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:3.90/"
+    ]
+   ]
+  },
+  {
+   "id": 5110,
+   "unit": "II.21.19",
+   "at": [
+    [
+     "n1",
+     107,
+     181
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De legibus",
+   "locus": "2 § 94",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "Nulla est persona quæ ad vicem ejus qui è vita emigraverit propius accedat",
+   "source": "nulla est enim persona quae ad vicem eius qui e vita emigrarit propius accedat",
+   "reason": "12 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/cicero/leg2.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 5111,
+   "unit": "II.22.3",
+   "at": [
+    [
+     "t",
+     1123,
+     1196
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.62",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Ea animi elatio, quæ cernitur in periculis & laboribus, si justitia vacat",
+   "source": "ea animi elatio, quae cernitur in periculis et laboribus, si iustitia vacat",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.62/"
+    ]
+   ]
+  },
+  {
+   "id": 5112,
+   "unit": "II.22.3",
+   "at": [
+    [
+     "t",
+     1198,
+     1279
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.62",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "non modo virtutis non est, sed potius * immanitatis omnem humanitatem repellentis",
+   "source": "non modo enim id virtutis non est, sed est potius immanitatis omnem humanitatem repellentis",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.62/"
+    ]
+   ]
+  },
+  {
+   "id": 5113,
+   "unit": "II.22.3",
+   "at": [
+    [
+     "n1",
+     0,
+     41
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.62",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Immanitatis omnem humanitatem repellentis",
+   "source": "immanitatis omnem humanitatem repellentis",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.62/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Lemma phrase taken from Cicero De officiis 1.62.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5114,
+   "unit": "II.23.2",
+   "at": [
+    [
+     "t",
+     536,
+     613
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.30",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Benè præcipiunt * qui vetant quicquam agere quod dubites æquum sit an iniquum",
+   "source": "bene praecipiunt, qui vetant quicquam agere, quod dubites aequum sit an iniquum",
+   "reason": "12 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.30/"
+    ]
+   ]
+  },
+  {
+   "id": 5115,
+   "unit": "II.23.2",
+   "at": [
+    [
+     "n1",
+     0,
+     38
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.30",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Qui vetant quicquam agere quod dubites",
+   "source": "qui vetant quicquam agere, quod dubites",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.30/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Lemma quotes Cicero De officiis 1.30.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5116,
+   "unit": "II.23.3",
+   "at": [
+    [
+     "n1",
+     267,
+     403
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Cluentio",
+   "locus": "84",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Sapientissimum esse dicunt eum, cui quod opus sit, ipsi veniat in mentem : proxime accedere illum, qui alterius bene inventis obtemperet",
+   "source": "sapientissimum esse dicunt eum cui quod opus sit ipsi veniat in mentem; proxime accedere illum qui alterius bene inventis obtemperet",
+   "reason": "20 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi010.perseus-lat2:84/"
+    ]
+   ]
+  },
+  {
+   "id": 5117,
+   "unit": "II.23.5",
+   "at": [
+    [
+     "n0",
+     64,
+     205
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad Quintum fratrem",
+   "locus": "1.1.39",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "Si implacabiles iracundiæ sunt, summa est acerbitas. sin autem exorabiles, summa lenitas : quæ tamen, ut in malis, acerbitati anteponenda est",
+   "source": "si implacabiles iracundiae sunt, summa est acerbitas, sin autem exorabiles, summa levitas, quae tamen ut in malis acerbitati anteponenda est",
+   "reason": "19 words shared in a run (coverage 0.95).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi058.perseus-lat2:1.1.39/"
+    ]
+   ]
+  },
+  {
+   "id": 5118,
+   "unit": "II.23.7",
+   "at": [
+    [
+     "t",
+     74,
+     212
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.34",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "unum per disceptationem, alterum per vim, cumque illud proprium sit hominis, hoc belluarum, confugiendum est ad posterius si uti non licet",
+   "source": "unum per disceptationem, alterum per vim, cumque illud proprium sit hominis, hoc beluarum, confugiendum est ad posterius, si uti non licet",
+   "reason": "20 words shared in a run (coverage 0.95).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.34/"
+    ]
+   ]
+  },
+  {
+   "id": 5119,
+   "unit": "II.24.2",
+   "at": [
+    [
+     "n0",
+     879,
+     980
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Ligario",
+   "locus": "30",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.89,
+   "status": "match",
+   "step": "S",
+   "passage": "Ignoscite, Iudices, erravit : lapsus est : non putavit : si unquam posthac. ad parentem sit agi solet",
+   "source": "ignoscite, iudices; erravit, lapsus est, non putavit; si umquam posthac. ad parentem sic agi solet",
+   "reason": "13 words shared in a run (coverage 0.87).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi033.perseus-lat2:30/"
+    ]
+   ]
+  },
+  {
+   "id": 5120,
+   "unit": "II.24.3",
+   "at": [
+    [
+     "t",
+     1911,
+     1976
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.88",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "nihil magno & præclaro viro dignius placabilitate atque clementia",
+   "source": "nihil magno et praeclaro viro dignius placabilitate atque clementia",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.88/"
+    ]
+   ]
+  },
+  {
+   "id": 5121,
+   "unit": "II.24.3",
+   "at": [
+    [
+     "t",
+     2326,
+     2403
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.33",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.86,
+   "status": "match",
+   "step": "S",
+   "passage": "puniendi modus, inquit Cicero, & haud scio an satis sit * eum qui lacessierit",
+   "source": "puniendi modus; atque haud scio an satis sit eum, qui lacessierit",
+   "reason": "10 words shared in a run (coverage 0.83).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.33/"
+    ]
+   ]
+  },
+  {
+   "id": 5122,
+   "unit": "II.24.5",
+   "at": [
+    [
+     "t",
+     1648,
+     1742
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.83",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "ne offeramus nos periculis sine causa, quo nihil potest esse stultius : quapropter in adeundis",
+   "source": "ne offeramus nos periculis sine causa, quo esse nihil potest stultius. Quapropter in adeundis",
+   "reason": "13 words shared in a run (coverage 0.93).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.83/"
+    ]
+   ]
+  },
+  {
+   "id": 5123,
+   "unit": "II.24.5",
+   "at": [
+    [
+     "t",
+     1787,
+     1910
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.83",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "qui leviter ægrotantes leviter curant; gravioribus autem morbis periculosas curationes & ancipites adhibere coguntur, quare",
+   "source": "qui leviter aegrotantes leniter curant, gravioribus autem morbis periculosas curationes et ancipites adhibere coguntur. Quare",
+   "reason": "13 words shared in a run (coverage 0.93).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.83/"
+    ]
+   ]
+  },
+  {
+   "id": 5124,
+   "unit": "II.24.5",
+   "at": [
+    [
+     "t",
+     1954,
+     2023
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.83",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "eoque magis si plus adipiscare re explicata boni quam addubitata mali",
+   "source": "eoque magis, si plus adipiscare re explicata boni quam addubitata mali",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.83/"
+    ]
+   ]
+  },
+  {
+   "id": 5125,
+   "unit": "II.24.5",
+   "at": [
+    [
+     "t",
+     2049,
+     2129
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad Atticum",
+   "locus": "13.27.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "magnum nullum fieri possit, ἀπότευγμα vel non magnum nociturum sit,quid opus est",
+   "source": "magnum nullum fieri possit, ἀπότευγμα vel non magnum molestum futurum sit, quid opus est",
+   "reason": "11 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi057.perseus-lat2:13.27.1/"
+    ]
+   ]
+  },
+  {
+   "id": 5126,
+   "unit": "II.24.8",
+   "at": [
+    [
+     "t",
+     605,
+     661
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad Atticum",
+   "locus": "7.7.7",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "si victus eris, proscribaris ; si viceris, tamen servias",
+   "source": "si victus eris, proscribare, si viceris, tamen servias",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi057.perseus-lat2:7.7.7/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Cicero Ad Atticum 7.7.7 quoted, with mood changed, as apud Ciceronem.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5127,
+   "unit": "II.25.1",
+   "at": [
+    [
+     "t",
+     568,
+     605
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De imperio Cn. Pompei",
+   "locus": "11",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "injuriosius tractatis bella gesserunt",
+   "source": "iniuriosius tractatis bella gesserunt",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi009.perseus-lat2:11/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Cicero De imperio Cn. Pompei 11 quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5128,
+   "unit": "II.25.1",
+   "at": [
+    [
+     "t",
+     652,
+     727
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, In Verrem",
+   "locus": "2.5.149",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "quod cives Romani injuria affecti, navicularii retenti, mercatores spoliati",
+   "source": "quod cives Romani iniuria adfecti, quod navicularii retenti, quod mercatores spoliati",
+   "reason": "8 words shared in a run (coverage 0.89).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi005.perseus-lat2:2.5.149/"
+    ]
+   ]
+  },
+  {
+   "id": 5129,
+   "unit": "II.25.3",
+   "at": [
+    [
+     "t",
+     1947,
+     2122
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Sestio",
+   "locus": "45",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "Si mihi in aliqua nave cum meis amicis naviganti hoc accidisset, ut multi ex multis locis prædones classibus eam navem se oppressuros minarentur, nisi me unum sibi dedidissent",
+   "source": "si mihi in aliqua nave cum meis amicis naviganti hoc, iudices, accidisset, ut multi ex multis locis praedones classibus eam navem se oppressuros minitarentur nisi me unum sibi dedidissent",
+   "reason": "27 words shared in a run (coverage 0.96).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi022.perseus-lat2:45/"
+    ]
+   ]
+  },
+  {
+   "id": 5130,
+   "unit": "II.25.3",
+   "at": [
+    [
+     "t",
+     2133,
+     2278
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Sestio",
+   "locus": "45",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "me potius ipse in profundum, ut cæteros conservarem, quam illos mei tam cupidos non modo ad certam mortem, sed in magnum vitæ discrimen adducerem",
+   "source": "me potius in profundum, ut ceteros conservarem, quam illos mei tam cupidos non modo ad certam mortem, sed in magnum vitae discrimen adducerem",
+   "reason": "22 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi022.perseus-lat2:45/"
+    ]
+   ]
+  },
+  {
+   "id": 5131,
+   "unit": "II.25.3",
+   "at": [
+    [
+     "t",
+     2302,
+     2428
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "3.64",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "Vir bonus & sapiens & legibus parens & civilis officii non ignarus, utilitati omnium plus quam unius alicujus aut suæ consulit",
+   "source": "vir bonus et sapiens et legibus parens et civilis officii non ignarus utilitati omnium plus quam unius alicuius aut suae consulit",
+   "reason": "17 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:3.64/"
+    ]
+   ]
+  },
+  {
+   "id": 5132,
+   "unit": "II.25.7",
+   "at": [
+    [
+     "t",
+     440,
+     524
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.23",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "non defendit, nec obsistit si potest injuria, tam est in vitio quam si parentes, aut",
+   "source": "non defendit nec obsistit, si potest, iniuriae, tam est in vitio, quam si parentes aut",
+   "reason": "14 words shared in a run (coverage 0.93).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.23/"
+    ]
+   ]
+  },
+  {
+   "id": 5133,
+   "unit": "III.1.7",
+   "at": [
+    [
+     "t",
+     298,
+     358
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.61",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "F",
+   "passage": "est : ex omni vita simulationem dissimulationemque tollendam",
+   "source": "est, ex omni vita simulatio dissimulatioque tollenda",
+   "reason": "Near the mention \"Cicerone dictum est : ex omni vita simulationem dis\": 7 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.61/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero De officiis 3.61 quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5134,
+   "unit": "III.1.10",
+   "at": [
+    [
+     "t",
+     2755,
+     2791
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.61",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ex rebus contrahendis omne mendacium",
+   "source": "ex rebus contrahendis omne mendacium",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.61/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero De officiis 3.61 quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5135,
+   "unit": "III.3.1",
+   "at": [
+    [
+     "t",
+     1389,
+     1458
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Philippicae",
+   "locus": "4.14",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "curiam, ærarium, consensum & concordiam civium, & rationem aliquam si",
+   "source": "curiam, aerarium, consensum et concordiam civium, rationem aliquam, si",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi035.perseus-lat2:4.14/"
+    ]
+   ]
+  },
+  {
+   "id": 5136,
+   "unit": "III.3.2",
+   "at": [
+    [
+     "t",
+     1401,
+     1479
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "5.92",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ex eo quod maximas partes continet, latissimeque funditur, tota res appellatur",
+   "source": "ex eo, quod maximas partes continet latissimeque funditur, tota res appellatur",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:5.92/"
+    ]
+   ]
+  },
+  {
+   "id": 5137,
+   "unit": "III.3.2",
+   "at": [
+    [
+     "n2",
+     70,
+     150
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad familiares",
+   "locus": "10.1.1",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "Nec leges sunt nec judicia, nec omnino simulacrum aliquod ad vestigium civitatis",
+   "source": "nec leges ullae sunt nec iudicia nec omnino simulacrum aliquod ac vestigium civitatis",
+   "reason": "11 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi056.perseus-lat2:10.1.1/"
+    ]
+   ]
+  },
+  {
+   "id": 5138,
+   "unit": "III.3.5",
+   "at": [
+    [
+     "t",
+     310,
+     501
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.36",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "belli quidem æquitas sanctissime fetiali populi Romani jure præscripta est : ex quo intelligi datur, nullum bellum esse justum, nisi quod aut rebus repetitis geratur, aut denuntiatum ante sit",
+   "source": "belli quidem aequitas sanctissime fetiali populi Romani iure perscripta est. Ex quo intellegi potest nullum bellum esse iustum, nisi quod aut rebus repetitis geratur aut denuntiatum ante sit",
+   "reason": "25 words shared in a run (coverage 0.89).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.36/"
+    ]
+   ]
+  },
+  {
+   "id": 5139,
+   "unit": "III.4.2",
+   "at": [
+    [
+     "t",
+     1633,
+     1824
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Tusculanae disputationes",
+   "locus": "5.55",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "Mihi contra non solum eo videtur miser, quod ea fecit, sed etiam quod ita se gessit ut ea facere ei l[?]ceret : etsi peccare nemini licet, sed sermonis errore labimur : id enim licere dicimus",
+   "source": "mihi contra non solum eo videtur miser, quod ea fecit, sed etiam quod ita se gessit, ut ea facere ei liceret (etsi peccare nemini licet; sed sermonis errore labimur; id enim licere dicimus",
+   "reason": "32 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi049.perseus-lat2:5.55/"
+    ]
+   ]
+  },
+  {
+   "id": 5140,
+   "unit": "III.4.2",
+   "at": [
+    [
+     "t",
+     1931,
+     2054
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Rabirio Postumo",
+   "locus": "11",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "Quid deceat vos, non quantum liceat vobis, spectare debetis: si enim quod liceat quæritis, potestis tollere è civitate quem",
+   "source": "quid deceat vos, non quantum liceat vobis, spectare debetis. si enim quid liceat quaeritis, potestis tollere e civitate quem",
+   "reason": "18 words shared in a run (coverage 0.95).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi030.perseus-lat2:11/"
+    ]
+   ]
+  },
+  {
+   "id": 5141,
+   "unit": "III.4.5",
+   "at": [
+    [
+     "t",
+     826,
+     896
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro rege Deiotaro",
+   "locus": "25",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "inimicus cur esset à quo cum vel interfici belli lege potuisset, regem",
+   "source": "inimicus cur esset a quo, cum vel interfici belli lege potuisset, regem",
+   "reason": "12 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi034.perseus-lat2:25/"
+    ]
+   ]
+  },
+  {
+   "id": 5142,
+   "unit": "III.4.5",
+   "at": [
+    [
+     "t",
+     965,
+     1063
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Marcello",
+   "locus": "12",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.79,
+   "status": "match",
+   "step": "S",
+   "passage": "Nam cum ipsius victoriæ conditione jure omnes occidissemus, clementia tua judicio conservati sumus",
+   "source": "nam cum ipsius victoriae iure omnes victi occidissemus, clementiae tuae iudicio conservati sumus",
+   "reason": "9 words shared in a run (coverage 0.69).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi032.perseus-lat2:12/"
+    ]
+   ]
+  },
+  {
+   "id": 5143,
+   "unit": "III.5.1",
+   "at": [
+    [
+     "t",
+     10,
+     37
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.32",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "contra naturam spoliare eum",
+   "source": "contra naturam spoliare eum",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.32/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero De officiis 3.32 quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5144,
+   "unit": "III.5.1",
+   "at": [
+    [
+     "n0",
+     9,
+     36
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.32",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "contra naturam spoliare eum",
+   "source": "contra naturam spoliare eum",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.32/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero De officiis 3.32 quoted in lemma.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5145,
+   "unit": "III.5.2",
+   "at": [
+    [
+     "t",
+     2798,
+     2885
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, In Verrem",
+   "locus": "2.1.57",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ornamenta ex urbe hostium vi & virtute capta belli lege atque imperatorio jure sustulit",
+   "source": "ornamenta ex urbe hostium vi et virtute capta belli lege atque imperatorio iure sustulit",
+   "reason": "13 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi005.perseus-lat2:2.1.57/"
+    ]
+   ]
+  },
+  {
+   "id": 5146,
+   "unit": "III.6.11",
+   "at": [
+    [
+     "t",
+     1396,
+     1420
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De domo sua",
+   "locus": "128",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "agros de hostibus captos",
+   "source": "agros de hostibus captos",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi020.perseus-lat2:128/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Cicero De domo sua 128 quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5147,
+   "unit": "III.6.16",
+   "at": [
+    [
+     "t",
+     820,
+     931
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad familiares",
+   "locus": "2.17.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "De præda mea præter quæstores urbanos, id est populum Romanum, teruntium nec attigit: nec tacturus est quisquam",
+   "source": "de praeda mea praeter quaestores urbanos, id est populum Romanum, terruncium nec attigit nec tacturus est quisquam",
+   "reason": "16 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi056.perseus-lat2:2.17.4/"
+    ]
+   ]
+  },
+  {
+   "id": 5148,
+   "unit": "III.6.18",
+   "at": [
+    [
+     "t",
+     815,
+     872
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De inventione",
+   "locus": "1.85",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "ex hostibus captum sit, * cujus prædæ sectio non venierit",
+   "source": "ex hostibus equus esse captus, cuius praedae sectio non venierit",
+   "reason": "7 words shared in a run (coverage 0.78).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi036.perseus-lat2:1.85/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Cicero De inventione 1.85 quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5149,
+   "unit": "III.9.10",
+   "at": [
+    [
+     "t",
+     749,
+     800
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "1.23",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "F",
+   "passage": "naturæ & patrio amori prælatum ab eo jus majestatis",
+   "source": "naturae patrioque amori praetulerit ius maiestatis",
+   "reason": "Near the mention \"Cicero suo dolore sancivisse eum militaris imperii\": 5 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:1.23/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero De finibus 1.23 on Manlius quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5150,
+   "unit": "III.9.13",
+   "at": [
+    [
+     "t",
+     893,
+     950
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, In Verrem",
+   "locus": "2.4.78",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "P. Africani virtute religionem simul cum loco recuperavit",
+   "source": "P. Africani virtute religionem simul cum loco recuperavit",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi005.perseus-lat2:2.4.78/"
+    ]
+   ]
+  },
+  {
+   "id": 5151,
+   "unit": "III.10.1",
+   "at": [
+    [
+     "t",
+     2318,
+     2387
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.99",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "justitiæ partes statuat non violare homines, verecundiæ non offendere",
+   "source": "Iustitiae partes sunt non violare homines, verecundiae non offendere",
+   "reason": "8 words shared in a run (coverage 0.89).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.99/"
+    ]
+   ]
+  },
+  {
+   "id": 5152,
+   "unit": "III.10.1",
+   "at": [
+    [
+     "n0",
+     431,
+     552
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.68",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Aliter leges, aliter Philosophi tollunt astutias. Leges, quatenus manus tenere res possunt : philosophi, quatenus ratione",
+   "source": "aliter leges, aliter philosophi tollunt astutias, leges, quatenus manu tenere possunt, philosophi, quatenus ratione",
+   "reason": "12 words shared in a run (coverage 0.80).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.68/"
+    ]
+   ]
+  },
+  {
+   "id": 5153,
+   "unit": "III.11.1",
+   "at": [
+    [
+     "t",
+     100,
+     210
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.33",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quædam officia etiam adversus eos servanda à quibus injuriam acceperis. * Est enim ulciscendi & puniendi modus",
+   "source": "quaedam officia etiam adversus eos servanda, a quibus iniuriam acceperis. Est enim ulciscendi et puniendi modus",
+   "reason": "15 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.33/"
+    ]
+   ]
+  },
+  {
+   "id": 5154,
+   "unit": "III.11.3",
+   "at": [
+    [
+     "t",
+     1270,
+     1407
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Quinctio",
+   "locus": "6",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "omnes quorum in alterius manu vita posita est, sæpius cogitant quid possit is, cujus in ditione ac potestate sunt,quam quid debeat facere",
+   "source": "omnes quorum in alterius manu vita posita est saepius illud cogitant, quid possit is cuius in dicione ac potestate sunt, quam quid debeat facere",
+   "reason": "22 words shared in a run (coverage 0.96).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi001.perseus-lat2:6/"
+    ]
+   ]
+  },
+  {
+   "id": 5155,
+   "unit": "III.11.3",
+   "at": [
+    [
+     "t",
+     1452,
+     1554
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Ligario",
+   "locus": "5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "post adventum Vari in Africa restitit. quod si est criminosum, necessitatis crimen est, non voluntatis",
+   "source": "post adventum Vari in Africa restitit, si est criminosum, necessitatis crimen est, non voluntatis",
+   "reason": "14 words shared in a run (coverage 0.93).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi033.perseus-lat2:5/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero Pro Ligario quoted and named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5156,
+   "unit": "III.11.4",
+   "at": [
+    [
+     "t",
+     4462,
+     4690
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.27",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.94,
+   "status": "match",
+   "step": "S",
+   "passage": "Sed in omni injustitia permultum interest, * utrum perturbatione aliqua animi, quæ plerumque brevis est & ad tempus, an consulto & cogitato fiat injuria. Leviora enim sunt quæ repentino aliquo motu accidunt, quam ea quæ meditata",
+   "source": "Sed in omni iniustitia permultum interest, utrum perturbatione aliqua animi, quae plerumque brevis est et ad tempus, an consulto et cogitata fiat iniuria. Leviora enim sunt ea, quae repentino aliquo motu accidunt, quam ea, quae meditata",
+   "reason": "32 words shared in a run (coverage 0.97).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.27/"
+    ]
+   ]
+  },
+  {
+   "id": 5157,
+   "unit": "III.11.4",
+   "at": [
+    [
+     "n1",
+     0,
+     107
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.27",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.89,
+   "status": "match",
+   "step": "S",
+   "passage": "Vtrum perturbatione aliqua animi, quæ plerunque brevis est & ad tempus, an consulto & cogitato fiat injuria",
+   "source": "utrum perturbatione aliqua animi, quae plerumque brevis est et ad tempus, an consulto et cogitata fiat iniuria",
+   "reason": "13 words shared in a run (coverage 0.87).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.27/"
+    ]
+   ]
+  },
+  {
+   "id": 5158,
+   "unit": "III.11.6",
+   "at": [
+    [
+     "t",
+     1039,
+     1102
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.38",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "bella quibus imperii gloria proposita est, minus acerbe gerenda",
+   "source": "bella, quibus imperii proposita gloria est, minus acerbe gerenda",
+   "reason": "7 words shared in a run (coverage 0.78).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.38/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.92,
+    "reason": "Cites Cicero De officiis I and gives the sentence about wars for empire.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5159,
+   "unit": "III.11.6",
+   "at": [
+    [
+     "t",
+     1617,
+     1692
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Marcello",
+   "locus": "30",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "erat certamen inter clarissimos duces : multi dubitabant quid optimum esset",
+   "source": "erat certamen inter clarissimos duces; multi dubitabant quid optimum esset",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi032.perseus-lat2:30/"
+    ]
+   ]
+  },
+  {
+   "id": 5160,
+   "unit": "III.11.6",
+   "at": [
+    [
+     "t",
+     1715,
+     1787
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Marcello",
+   "locus": "13",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "etsi aliqua culpa tenemur erroris humani, à scelere certe liberati sumus",
+   "source": "etsi aliqua culpa tenemur erroris humani, ab scelere certe liberati sumus",
+   "reason": "10 words shared in a run (coverage 0.91).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi032.perseus-lat2:13/"
+    ]
+   ]
+  },
+  {
+   "id": 5161,
+   "unit": "III.11.6",
+   "at": [
+    [
+     "t",
+     1921,
+     1976
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro rege Deiotaro",
+   "locus": "10",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ille odio tui progressus, sed errore communi lapsus est",
+   "source": "ille odio tui progressus, sed errore communi lapsus est",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi034.perseus-lat2:10/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Cicero on Deiotarus (Pro rege Deiotaro).",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5162,
+   "unit": "III.11.6",
+   "at": [
+    [
+     "t",
+     2219,
+     2258
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad Brutum",
+   "locus": "1.2a.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "quam in superatos iracundiam exercendam",
+   "source": "quam in superatos iracundiam exercendam",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi059.perseus-lat2:1.2a.2/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Brutus's phrase as quoted by Cicero, Ad Brutum.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5163,
+   "unit": "III.11.6",
+   "at": [
+    [
+     "n2",
+     24,
+     63
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad Brutum",
+   "locus": "1.2a.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "quam in superatos iracundiam exercendam",
+   "source": "quam in superatos iracundiam exercendam",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi059.perseus-lat2:1.2a.2/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Quotes Brutus's position as reported in Cicero, Ad Brutum.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5164,
+   "unit": "III.11.14",
+   "at": [
+    [
+     "t",
+     1086,
+     1233
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.35",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "Et cum iis quos vi deviceris consulendum est, tum ii qui armis positis ad imperatorum fidem confugiunt, quamvis murum aries percusserit, recipiendi",
+   "source": "Et cum iis, quos vi deviceris, consulendum est, tum ii, qui armis positis ad imperatorum fidem confugient, quamvis murum aries percusserit, recipiendi",
+   "reason": "21 words shared in a run (coverage 0.95).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.35/"
+    ]
+   ]
+  },
+  {
+   "id": 5165,
+   "unit": "III.12.2",
+   "at": [
+    [
+     "t",
+     2175,
+     2202
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De domo sua",
+   "locus": "60",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.88,
+   "status": "match",
+   "step": "S",
+   "passage": "nefarium, omni imbutum odio",
+   "source": "nefarium omni imbutum odio",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi020.perseus-lat2:60/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.88,
+    "reason": "Cicero De domo sua phrase on a nefarious war against buildings.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5166,
+   "unit": "III.12.5",
+   "at": [
+    [
+     "t",
+     816,
+     937
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, In Verrem",
+   "locus": "2.4.120",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "ædificiis omnibus Syracusarum publicis & privatis, sacris & profanis sic pepercit quasi ad ea defendenda cum exercitu non",
+   "source": "aedificiis omnibus, publicis privatis, sacris profanis, sic pepercit quasi ad ea defendenda cum exercitu, non",
+   "reason": "15 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi005.perseus-lat2:2.4.120/"
+    ]
+   ]
+  },
+  {
+   "id": 5167,
+   "unit": "III.12.7",
+   "at": [
+    [
+     "t",
+     1199,
+     1230
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, In Verrem",
+   "locus": "2.4.122",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "religione impeditus non attigit",
+   "source": "religione impeditus non attigit",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi005.perseus-lat2:2.4.122/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero Verr. IV on Marcellus, named.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5168,
+   "unit": "III.13.4",
+   "at": [
+    [
+     "n0",
+     194,
+     236
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad Atticum",
+   "locus": "16.15.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "sponsores appellare videtur habere quandam",
+   "source": "sponsores appellare videtur habere quandam",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi057.perseus-lat2:16.15.2/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero Ad Att. XVI.15 cited by name.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5169,
+   "unit": "III.14.6",
+   "at": [
+    [
+     "t",
+     71,
+     158
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.41",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "non male præcipiunt qui ita jubent uti ut mercenariis: operam exigendam, justa præbenda",
+   "source": "non male praecipiunt qui ita iubent uti, ut mercennariis: operam exigendam, iusta praebenda",
+   "reason": "12 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.41/"
+    ]
+   ]
+  },
+  {
+   "id": 5170,
+   "unit": "III.14.9",
+   "at": [
+    [
+     "t",
+     791,
+     834
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.38",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Nec mi aurum posco nec mi pretium dederitis",
+   "source": "Nec mi aurum posco nec mi pretium dederitis",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.38/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Pyrrhus verses praised by Cicero.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5171,
+   "unit": "III.14.9",
+   "at": [
+    [
+     "t",
+     836,
+     873
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.38",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Ferro non auro vitam cernamus utrique",
+   "source": "Ferro, non auro vitam cernamus utrique",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.38/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Same Pyrrhus verses in Cicero.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5172,
+   "unit": "III.14.9",
+   "at": [
+    [
+     "t",
+     876,
+     954
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.38",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Quorum virtuti belli fortuna pepercit Eorundem libertati me parcere certum est",
+   "source": "Quorum virtuti belli fortuna pepercit, Eorundem libertati me parcere certum est",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.38/"
+    ]
+   ]
+  },
+  {
+   "id": 5173,
+   "unit": "III.14.9",
+   "at": [
+    [
+     "n1",
+     0,
+     18
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.38",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Nec mi aurum posco",
+   "source": "Nec mi aurum posco",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.38/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Lemma is the Pyrrhus verse quoted by Cicero De officiis.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5174,
+   "unit": "III.15.2",
+   "at": [
+    [
+     "t",
+     469,
+     525
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.80",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ita suscipiatur ut nihil aliud nisi pax quæsita videatur",
+   "source": "ita suscipiatur, ut nihil aliud nisi pax quaesita videatur",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.80/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero De officiis I.80 quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5175,
+   "unit": "III.15.2",
+   "at": [
+    [
+     "t",
+     566,
+     623
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.35",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "bella sunt ob eam causam, ut sine injuria in pace vivatur",
+   "source": "bella sunt ob eam causam, ut sine iniuria in pace vivatur",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.35/"
+    ]
+   ]
+  },
+  {
+   "id": 5176,
+   "unit": "III.15.6",
+   "at": [
+    [
+     "t",
+     165,
+     458
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad Quintum fratrem",
+   "locus": "1.1.34",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.88,
+   "status": "match",
+   "step": "S",
+   "passage": "illud Asia cogitet nullam à se neque belli externi neque discordiarum domesticarum calamitatem abfuturam fuisse, si hoc imperio non teneatur : id autem imperium cum retineri sine vectigalibus nullo modo possit, æquo animo parte aliqua suorum fructuum pacem sibi sempiternam redimat atque otium",
+   "source": "illud Asia cogitet, nullam ab se neque belli externi neque domesticarum discordiarum calamitatem afuturam fuisse, si hoc imperio non teneretur. id autem imperium cum retineri sine vectigalibus nullo modo possit, aequo animo parte aliqua suorum fructuum pacem sibi sempiternam redimat atque otium",
+   "reason": "36 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi058.perseus-lat2:1.1.34/"
+    ]
+   ]
+  },
+  {
+   "id": 5177,
+   "unit": "III.15.12",
+   "at": [
+    [
+     "t",
+     1484,
+     1556
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad Atticum",
+   "locus": "9.7C.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Hæc nova sit ratio vincendi, ut misericordia & liberalitate nos muniamus",
+   "source": "haec nova sit ratio vincendi ut misericordia et liberalitate nos muniamus",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi057.perseus-lat2:9.7C.1/"
+    ]
+   ]
+  },
+  {
+   "id": 5178,
+   "unit": "III.16.2",
+   "at": [
+    [
+     "t",
+     1947,
+     2220
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, In Verrem",
+   "locus": "2.2.86",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "oppidum Himeram Carthaginienses quondam ceperant, quod fuerat imprimis Siciliæ clarum & ornatum. Scipio qui hæc dignum populo Romano arbitraretur, bello confecto sociis sua per nostram victoriam recuperare, Siculis omnibus, Carthagine capta, quæ potuit, restituenda curavit",
+   "source": "oppidum Himeram Carthaginienses quondam ceperant, quod fuerat in primis Siciliae clarum et ornatum. Scipio, qui hoc dignum populo Romano arbitraretur, bello confecto socios sua per nostram victoriam recuperare, Siculis omnibus Carthagine capta quae potuit restituenda curavit",
+   "reason": "31 words shared in a run (coverage 0.91).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi005.perseus-lat2:2.2.86/"
+    ]
+   ]
+  },
+  {
+   "id": 5179,
+   "unit": "III.16.6",
+   "at": [
+    [
+     "t",
+     130,
+     281
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "2.82",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "ut pecuniam accipere mallent,possessionibus cederent;partim veteribus dominis ut commodius putarent numerari sibi quod tanti esset quam suum recuperare",
+   "source": "ut pecuniam accipere mallent, possessionibus cederent, aliis, ut commodius putarent numerari sibi, quod tanti esset, quam suum recuperare",
+   "reason": "17 words shared in a run (coverage 0.85).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:2.82/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.93,
+    "reason": "Aratus of Sicyon story, wording from Cicero De officiis II.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5180,
+   "unit": "III.17.2",
+   "at": [
+    [
+     "t",
+     1258,
+     1390
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De imperio Cn. Pompei",
+   "locus": "39",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Cujus legiones sic in Asiam pervenerunt, ut non modo manus tanti exercitus, sed nec vestigium quidem cuiquam pacato nocuisse dicatur",
+   "source": "cuius legiones sic in Asiam pervenerint ut non modo manus tanti exercitus sed ne vestigium quidem cuiquam pacato nocuisse dicatur",
+   "reason": "18 words shared in a run (coverage 0.90).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi009.perseus-lat2:39/"
+    ]
+   ]
+  },
+  {
+   "id": 5181,
+   "unit": "III.17.2",
+   "at": [
+    [
+     "t",
+     4709,
+     4778
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, In Verrem",
+   "locus": "2.1.56",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "oppida pacata sociorum, atque amicorum, diripienda ac vexanda curasti",
+   "source": "oppida pacata sociorum atque amicorum diripienda ac vexanda curasti",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi005.perseus-lat2:2.1.56/"
+    ]
+   ]
+  },
+  {
+   "id": 5182,
+   "unit": "III.18.1",
+   "at": [
+    [
+     "t",
+     677,
+     761
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.37",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.82,
+   "status": "match",
+   "step": "S",
+   "passage": "ut caveat ne prælium ineat : neque enim jus esse qui miles non sit pugnare cum hoste",
+   "source": "ut caveat, ne proelium ineat; negat enim ius esse, qui miles non sit, cum hoste",
+   "reason": "12 words shared in a run (coverage 0.75).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.37/"
+    ]
+   ]
+  },
+  {
+   "id": 5183,
+   "unit": "III.19.1",
+   "at": [
+    [
+     "t",
+     805,
+     949
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "5.63",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "nemo est qui non hanc affectionem animi probet atque laudet, qua non modo utilitas nulla quæritur, sed contra utilitatem etiam conservatur fides",
+   "source": "nemo est igitur, quin hanc affectionem animi probet atque laudet, qua non modo utilitas nulla quaeritur, sed contra utilitatem etiam conservatur fides",
+   "reason": "20 words shared in a run (coverage 0.91).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:5.63/"
+    ]
+   ]
+  },
+  {
+   "id": 5184,
+   "unit": "III.19.2",
+   "at": [
+    [
+     "t",
+     78,
+     123
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.32",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "cum tyrannis, sed potius summa distractio est",
+   "source": "cum tyrannis, et potius summa distractio est",
+   "reason": "6 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.32/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero named; De officiis III.32.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5185,
+   "unit": "III.19.3",
+   "at": [
+    [
+     "t",
+     376,
+     424
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.32",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "est contra naturam spoliare eum, si possis, quem",
+   "source": "est contra naturam spoliare eum, si possis, quem",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.32/"
+    ]
+   ]
+  },
+  {
+   "id": 5186,
+   "unit": "III.19.11",
+   "at": [
+    [
+     "t",
+     687,
+     709
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, In Verrem",
+   "locus": "2.4.122",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "F",
+   "passage": "in bello jura retinere",
+   "source": "in bello religionem et consuetudinis iura retineret",
+   "reason": "Near the mention \"Cicero, cui & alibi dictum, hostem in bello jura re\": 4 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi005.perseus-lat2:2.4.122/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Grotius cites Cicero's remark that an enemy keeps the laws of war; matches the Verrine phrase.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5187,
+   "unit": "III.19.13",
+   "at": [
+    [
+     "t",
+     1001,
+     1046
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De oratore",
+   "locus": "1.228",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "nisi pueris & lachrymis usus esset, pœnas eum",
+   "source": "nisi pueris et lacrimis usus esset, poenas eum",
+   "reason": "6 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi037.perseus-lat2:1.228/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Cato's remark on Galba, known from Cicero De oratore.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5188,
+   "unit": "III.20.3",
+   "at": [
+    [
+     "t",
+     889,
+     928
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.100",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "hostium teneretur non esse se Senatorem",
+   "source": "hostium teneretur, non esse se senatorem",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.100/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Regulus's words as in Cicero De officiis III.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5189,
+   "unit": "III.20.16",
+   "at": [
+    [
+     "t",
+     280,
+     365
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "2.73",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "hanc enim ob causam maxime ut sua tenerentur res publicæ civitatesque constitutæ sunt",
+   "source": "Hanc enim ob causam maxime, ut sua tenerentur, res publicae civitatesque constitutae sunt",
+   "reason": "13 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:2.73/"
+    ]
+   ]
+  },
+  {
+   "id": 5190,
+   "unit": "III.20.26",
+   "at": [
+    [
+     "t",
+     525,
+     554
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "2.84",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "utilitatis causa amicitia est",
+   "source": "Utilitatis causa amicitia est",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:2.84/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Grotius gives Aristotle; the phrase is shared with Cicero De finibus only by words.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5191,
+   "unit": "III.22.9",
+   "at": [
+    [
+     "t",
+     1748,
+     1799
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Rabirio perduellionis reo",
+   "locus": "20",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ut imperium populi Romani majestasque conservaretur",
+   "source": "ut imperium populi Romani maiestasque conservaretur",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi012.perseus-lat2:20/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero Pro Rabirio named; senatus consultum formula quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5192,
+   "unit": "III.23.1",
+   "at": [
+    [
+     "t",
+     35,
+     127
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.39",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "Etiam si quid singuli temporibus adducti hosti promiserint, est in eo ipso fides conservanda",
+   "source": "etiam si quid singuli temporibus adducti hosti promiserunt, est in eo ipso fides conservanda",
+   "reason": "13 words shared in a run (coverage 0.93).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.39/"
+    ]
+   ]
+  },
+  {
+   "id": 5193,
+   "unit": "III.23.6",
+   "at": [
+    [
+     "t",
+     234,
+     309
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.108",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "F",
+   "passage": "non debuit conditiones pactionesque bellicas & hostiles perturbare perjurio",
+   "source": "non debuit condiciones pactionesque bellicas et hostiles perturbare periurio",
+   "reason": "Near the mention \"Cicero, non debuit conditiones pactionesque bellica\": 8 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.108/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero named; De officiis III.108 quoted.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5194,
+   "unit": "III.23.13",
+   "at": [
+    [
+     "t",
+     282,
+     309
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.115",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "F",
+   "passage": "à Censore ignominiis notata",
+   "source": "a censoribus omnibus ignominiis notatos",
+   "reason": "Near the mention \"Ciceroni, stulte callida, quæ fraudem in se & perjuri\": 4 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.115/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Cicero De officiis III.115 on censors branding the deceivers.",
+    "date": "2026-12-08"
+   }
+  },
+  {
+   "id": 5195,
+   "unit": "III.25.1",
+   "at": [
+    [
+     "t",
+     818,
+     851
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Roscio comoedo",
+   "locus": "16",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "fidem frangere quæ continet vitam",
+   "source": "fidem frangere quae continet vitam",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi003.perseus-lat2:16/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.92,
+    "reason": "Cicero named; Pro Roscio comoedo phrase.",
+    "date": "2026-12-08"
+   }
+  }
+ ]
+}
