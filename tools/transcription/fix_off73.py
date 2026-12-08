@@ -15,6 +15,26 @@ FIXES = [
     (82, 'body', 'ſubſtravimus', 'ſubſtravimꝰ', 'the -us sign kept as printed, as on scans 172 and 271'),
     (174, 'body', 'extrinſecus rebus', 'extrinſecꝰ rebus', 'the -us sign kept as printed, as on scans 172 and 271'),
     (175, 'body', 'adhiberi rebus', 'adhiberi rebꝰ', 'the -us sign kept as printed, as on scans 172 and 271'),
+    # the marks of doubt left in the text, read again in the image (2026-12-08)
+    (32, 'body', 'ἀμύη[τος?]', 'ἀμύητος', 'the print has the τ and ος ligatures: ἀμύητος'),
+    (88, 'body', 'fore[?]', 'fores', 'the print has "fores", a misprint for "fore"'),
+    (105, 'body', 'non [co?]nceditur', 'non conceditur', '"co" is not inked'),
+    (105, 'body', 'erep[?]um', 'ereptum', 'one letter faint'),
+    (134, 'body', 'præl[?]ationem', 'prælationem', 'clear in the image'),
+    (136, 'body', 'i[?]ſis', 'iſtis', 'under an ink blot; the letters read "iſtis"'),
+    (166, 'body', '[proſim?]', 'proſim', 'clear in the image'),
+    (222, 'body', 'lati[?], odioſa ſtricti[?]', 'latiꝰ, odioſa ſtrictiꝰ', 'the -us sign'),
+    (251, 'body', 'politicum</i>[?]<i>i. e.', 'politicum</i>, <i>i. e.', 'a comma under an ink blot'),
+    (258, 'body', 'ſingul[?]', 'ſinguli', 'the scan cuts the line end; "ſinguli cum ſingulis"'),
+    (262, 'body', 'quid [pro?] illicito', 'quid pro illicito', 'a pen stroke crosses "pro"'),
+    (264, 'body', 're[?]civitatis', 're civitatis', 'a stray mark between the words'),
+    (276, 'body', 'ad[?]incommoda', 'ad incommoda', 'a pen stroke crosses "ad in"'),
+    # the -us sign as the rules write it (the readers wrote a superscript 9)
+    (61, 'body', 'actionib⁹', 'actionibꝰ', 'the -us sign'), (75, 'body', 'hominib⁹', 'hominibꝰ', 'the -us sign'),
+    (187, 'body', 'neceſſitatib⁹', 'neceſſitatibꝰ', 'the -us sign'), (188, 'body', 'vent⁹', 'ventꝰ', 'the -us sign'),
+    (195, 'body', 'læſionib⁹', 'læſionibꝰ', 'the -us sign'), (228, 'body', 'quib⁹', 'quibꝰ', 'the -us sign'),
+    (260, 'body', 'diſſentientib⁹', 'diſſentientibꝰ', 'the -us sign'), (304, 'body', 'fructib⁹', 'fructibꝰ', 'the -us sign'),
+    (304, 'body', 'provenientib⁹', 'provenientibꝰ', 'the -us sign'),
 ]
 write = '--write' in sys.argv; n = 0
 for scan, field, old, new, why in FIXES:
