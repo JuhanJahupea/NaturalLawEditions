@@ -200,7 +200,8 @@ for scan, field, old, new, why in FIXES:
         hit[0]['line'], hit[0]['text'] = new
     else:
         v = p.get(field, '')
-        if old not in v or (field != 'body' and v != old): log.append((scan, 'skip', repr(old)[:40])); continue
+        if old not in v or (field != 'body' and v != old) or (old in new and new in v):
+            log.append((scan, 'skip', repr(old)[:40])); continue
         p[field] = v.replace(old, new, 1)
     counts['single'] += 1; log.append((scan, why, repr(old)[:30] + ' -> ' + repr(new)[:30]))
 changed = [s for s, p in P.items() if json.dumps(p, ensure_ascii=False, sort_keys=True) != orig[s]]
