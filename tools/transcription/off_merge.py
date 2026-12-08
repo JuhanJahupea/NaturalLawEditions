@@ -119,7 +119,7 @@ if '--write' in sys.argv:
                                       'the Latin passage is the sentences aligned with the shared French (tools/transcription/off_shared.py)',
                                  'J': 'The units whose reference in the 1716 margins no shared wording covers, and the units with no shared wording, read by Claude Sonnet '
                                       'with candidate sections (the cited chapter, the nearest sections by vocabulary)',
-                                 'K': 'Every row read again by Claude Sonnet (the J rows and a sample of 100 S rows first; 11 of the 100 S rows dropped, so then all S rows): keep, weak (possible) or drop'},
+                                 'K': 'Every row read again by Claude Sonnet: keep, weak (possible) or drop. It dropped 59 of 615 S rows (a Latin passage off by a sentence, a stock phrase, or Latin I.13 §§ 4-10, which Barbeyrac folds into one §) and no J row'},
                        'description': "Reuse of the source in Pufendorf's De officio (1673), judged across the languages: the Latin against Barbeyrac's French. "
                                       'The collection holds the De jure naturae et gentium and Grotius only in Barbeyrac\'s French; his notes are left out. '
                                       'status match: confidence >= 0.5; possible: 0.3-0.5.',
