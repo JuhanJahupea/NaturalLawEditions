@@ -79,6 +79,19 @@
       "lang": "la",
       "status": "working edition",
       "menu": "Pufendorf, De officio 1673"
+    },
+    {
+      "id": "grotius-de-jure-belli-1646",
+      "path": "editions/grotius-de-jure-belli-1646/",
+      "author": "Hugo Grotius",
+      "authorShort": "Grotius",
+      "title": "De iure belli ac pacis libri tres",
+      "short": "De iure belli ac pacis · 1646",
+      "imprint": "Amstelaedami [Amsterdam]: Ioannes Blaeu, 1646",
+      "date": "1646",
+      "lang": "la",
+      "status": "working edition",
+      "menu": "Grotius, De iure belli ac pacis 1646"
     }
   ],
   "texts": [
@@ -531,6 +544,30 @@
       "date": "1740",
       "lang": "la",
       "layer": "Vision transcription of the MDZ scans (bsb10008633), §§ 1-171 (texts/wolff-discursus-praeliminaris-1740/)."
+    },
+    {
+      "id": "cicero-latin",
+      "sigla": [
+        "CIC"
+      ],
+      "author": "Marcus Tullius Cicero",
+      "title": "Speeches, rhetorical and philosophical works, letters",
+      "imprint": "Perseus Digital Library; The Latin Library",
+      "date": "1st c. BC",
+      "lang": "la",
+      "layer": "Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0); De legibus from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository."
+    },
+    {
+      "id": "seneca-latin",
+      "sigla": [
+        "SEN"
+      ],
+      "author": "Lucius Annaeus Seneca",
+      "title": "Tragedies, dialogues, De beneficiis, De clementia, Epistulae, Naturales quaestiones",
+      "imprint": "Perseus Digital Library; The Latin Library",
+      "date": "1st c. AD",
+      "lang": "la",
+      "layer": "Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0): tragedies, De beneficiis, De clementia, Epistulae; the Dialogi and Naturales quaestiones from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository."
     }
   ],
   "reuse": [
@@ -571,7 +608,8 @@
       "path": "reuse/vattel-1773__grotius-barbeyrac-1724.json",
       "from": "vattel-1773",
       "to": "grotius-barbeyrac-1724",
-      "rows": 1252
+      "rows": 1252,
+      "repeats": "grotius-de-jure-belli-1646"
     },
     {
       "path": "reuse/vattel-1773__pufendorf-barbeyrac-1734.json",
@@ -650,7 +688,8 @@
       "path": "reuse/burlamaqui-1747__grotius-barbeyrac-1724.json",
       "from": "burlamaqui-1747",
       "to": "grotius-barbeyrac-1724",
-      "rows": 142
+      "rows": 142,
+      "repeats": "grotius-de-jure-belli-1646"
     },
     {
       "path": "reuse/burlamaqui-1747__locke-coste-1729.json",
@@ -777,7 +816,8 @@
       "path": "reuse/vattel-essai-1747__grotius-barbeyrac-1724.json",
       "from": "vattel-essai-1747",
       "to": "grotius-barbeyrac-1724",
-      "rows": 49
+      "rows": 49,
+      "repeats": "grotius-de-jure-belli-1646"
     },
     {
       "path": "reuse/vattel-essai-1747__burlamaqui-1747.json",
@@ -809,7 +849,8 @@
       "path": "reuse/wolff-jus-gentium-1749__grotius-barbeyrac-1724.json",
       "from": "wolff-jus-gentium-1749",
       "to": "grotius-barbeyrac-1724",
-      "rows": 508
+      "rows": 508,
+      "repeats": "grotius-de-jure-belli-1646"
     },
     {
       "path": "reuse/wolff-jus-gentium-1749__wolff-institutiones-1750.json",
@@ -834,7 +875,8 @@
       "path": "reuse/burlamaqui-droit-politique-1751__grotius-barbeyrac-1724.json",
       "from": "burlamaqui-droit-politique-1751",
       "to": "grotius-barbeyrac-1724",
-      "rows": 567
+      "rows": 567,
+      "repeats": "grotius-de-jure-belli-1646"
     },
     {
       "path": "reuse/pufendorf-de-officio-1673__pufendorf-barbeyrac-1734.json",
@@ -846,7 +888,20 @@
       "path": "reuse/pufendorf-de-officio-1673__grotius-barbeyrac-1724.json",
       "from": "pufendorf-de-officio-1673",
       "to": "grotius-barbeyrac-1724",
-      "rows": 67
+      "rows": 67,
+      "repeats": "grotius-de-jure-belli-1646"
+    },
+    {
+      "path": "reuse/grotius-de-jure-belli-1646__cicero-latin.json",
+      "from": "grotius-de-jure-belli-1646",
+      "to": "cicero-latin",
+      "rows": 196
+    },
+    {
+      "path": "reuse/grotius-de-jure-belli-1646__seneca-latin.json",
+      "from": "grotius-de-jure-belli-1646",
+      "to": "seneca-latin",
+      "rows": 228
     }
   ],
   "skeletons": [

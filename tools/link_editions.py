@@ -108,10 +108,13 @@ for entry in cat['reuse']:
 # that edition too: a row whose source passage is the translated author's text gets `repeats` with route "translation" and the
 # unit of the edition its locus translates (tools/transcription/off_map.py). Rows on Barbeyrac's notes, prefaces and discourses,
 # and on the §§ his French adds (I.5 §§ 3-9), get none. DEV56 marks only §§ 1-5 of I.13: its § 5 goes to I.13.5.
+# Barbeyrac's Grotius (GRO24) translates Grotius's De iure belli ac pacis (1646) the same way (tools/transcription/jbp_map.py);
+# rows on Barbeyrac's notes (a locus with "n.") and on his preface get none.
 import sys
 sys.path.insert(0, os.path.join(ROOT, 'tools', 'transcription'))
-import off_map
-TRANSLATED = {'pufendorf-devoirs-barbeyrac-1756': ('pufendorf-de-officio-1673', off_map.dev56, ('text', 'pufendorf_text', 'pufendorf_preface'))}
+import off_map, jbp_map
+TRANSLATED = {'pufendorf-devoirs-barbeyrac-1756': ('pufendorf-de-officio-1673', off_map.dev56, ('text', 'pufendorf_text', 'pufendorf_preface')),
+              'grotius-barbeyrac-1724': ('grotius-de-jure-belli-1646', jbp_map.gro24, ('text', None))}
 for tid, (ed, tomap, parts) in TRANSLATED.items():
     if ed not in editions: continue
     T = load(os.path.join(ROOT, editions[ed]['path'], 'text.json')); inv = {}
@@ -126,7 +129,7 @@ for tid, (ed, tomap, parts) in TRANSLATED.items():
             if uid and r.get('sourcePart', 'text') in parts:
                 r['repeats'] = {'edition': ed, 'unit': uid, 'route': 'translation', 'score': 1.0}; n += 1
         tb['repeatsNote'] = ('repeats: the unit of %s that the source passage translates (route "translation": the locus of the '
-                             "translation's §, tools/transcription/off_map.py). Rows on the translator's notes, prefaces and additions have none.") % ed
+                             "translation's §, tools/transcription/%s). Rows on the translator's notes, prefaces and additions have none.") % (ed, tomap.__module__ + '.py')
         tb = {k: v for k, v in tb.items() if k != 'rows'} | {'rows': tb['rows']}
         with open(path, 'w', encoding='utf-8') as f:
             json.dump(tb, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
