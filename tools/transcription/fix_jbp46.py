@@ -20,6 +20,12 @@ write = '--write' in sys.argv
 G = 'Ͱ-Ͽἀ-῿'
 FIXES = [
     # (scan, field, old, new, reason)
+    (676, 'body', '<<§ 7>>\nVII.', '<<§ 6>>\nVII.', 'III.23: the text numbers § VI as "VII." (the summary has VI)'),
+    (676, 'body', '<<§ 8>>\nVIII.', '<<§ 7>>\nVIII.', 'III.23: the text numbers § VII as "VIII." (the summary has VII)'),
+    (676, 'body', '<<§ 9>>\nIX.', '<<§ 8>>\nIX.', 'III.23: the text numbers § VIII as "IX." (the summary has VIII)'),
+    (676, 'body', '<<§ 10>>\nX.', '<<§ 9>>\nX.', 'III.23: the text numbers § IX as "X." (the summary has IX)'),
+    (676, 'body', '<<§ 11>>\nXI.', '<<§ 10>>\nXI.', 'III.23: the text numbers § X as "XI." (the summary has X)'),
+    (676, 'body', '<<§ 12>>\nXII.', '<<§ 11>>\nXII.', 'III.23: the text numbers § XI as "XII." (the summary has XI)'),
 ]
 def toroman(n):
     out = ''
