@@ -4,6 +4,7 @@
 # (judges, LEAN_JUDGE_PROMPT_OFF.md: <dir>/out/j*.json).
 #  - check: every J row, placed, and a random sample of S rows (default 100) go to a second reader (Claude Sonnet,
 #    LEAN_CHECK_PROMPT_OFF.md): <check dir>/kNNN.txt, one plain-text file per 25 items, and kNNN.json (the keys).
+#    check <check dir> --rest: the S rows with no verdict yet, in batches numbered after the last.
 #  - write: the second reader's verdicts decide the J rows (keep: match, or possible below 0.5; weak: possible, 0.3-0.45;
 #    drop: left out) and the S rows it read (the same); S rows it did not read keep the machine's label and confidence.
 #    A J row that repeats an S row of the same unit and segment with an overlapping passage is left out. Rows go to
@@ -62,12 +63,16 @@ n0 = len(rows); rows = [r for r in rows if r['step'] == 'S' or not repeats(r)]; 
 print(len(rows), 'rows', dict(collections.Counter(r['step'] for r in rows)), 'failed', dict(fails))
 
 if MODE == 'check':
-    CD = sys.argv[3]; NS = int(sys.argv[4]) if len(sys.argv) > 4 else 100; os.makedirs(os.path.join(CD, 'out'), exist_ok=True)
-    random.seed(11); S = [r for r in rows if r['step'] == 'S']; pick = random.sample(S, min(NS, len(S)))
-    todo = sorted([r for r in rows if r['step'] == 'J'] + pick, key=lambda r: (r['unit'], r['seg']))
+    CD = sys.argv[3]; NS = int(sys.argv[4]) if len(sys.argv) > 4 and sys.argv[4].isdigit() else 100; os.makedirs(os.path.join(CD, 'out'), exist_ok=True)
+    random.seed(11); S = [r for r in rows if r['step'] == 'S']; START = 0
+    if '--rest' in sys.argv:
+        done = {k for f in glob.glob(os.path.join(CD, 'k*.json')) for k in json.load(open(f))}; START = len(glob.glob(os.path.join(CD, 'k*.json')))
+        pick = [r for r in S if r['key'] not in done]; todo = sorted(pick, key=lambda r: (r['unit'], r['seg']))
+    else:
+        pick = random.sample(S, min(NS, len(S))); todo = sorted([r for r in rows if r['step'] == 'J'] + pick, key=lambda r: (r['unit'], r['seg']))
     cap = lambda t, n: t if len(t) <= n else t[:n] + ' [... cut]'
     for k in range(0, len(todo), 25):
-        part = todo[k:k + 25]; name = 'k%03d' % (k // 25); out = ['=============== PUFENDORF, DE OFFICIO (Latin, 1673) ===============\n']
+        part = todo[k:k + 25]; name = 'k%03d' % (k // 25 + START); out = ['=============== PUFENDORF, DE OFFICIO (Latin, 1673) ===============\n']
         for uid in dict.fromkeys(r['unit'] for r in part):
             out.append('--- %s ---\n%s\nBARBEYRAC\'S FRENCH OF IT (Devoirs, 1756; for orientation):\n%s\n' % (uid, U[uid]['text'], cap(FA.get(uid, {}).get('fr', ''), 4000)))
         out.append('=============== SOURCE SEGMENTS ===============\n')
@@ -81,7 +86,7 @@ if MODE == 'check':
         text = '\n'.join('\n'.join(textwrap.wrap(l, 400, break_long_words=False, break_on_hyphens=False)) if len(l) > 400 else l for l in '\n'.join(out).split('\n'))
         open(os.path.join(CD, name + '.txt'), 'w').write(text)
         json.dump([r['key'] for r in part], open(os.path.join(CD, name + '.json'), 'w'))
-    print(len(todo), 'items to check (J %d, S sample %d);' % (len(todo) - len(pick), len(pick)), (len(todo) + 24) // 25, 'batches')
+    print(len(todo), 'items to check (J %d, S %d);' % (len(todo) - len(pick), len(pick)), (len(todo) + 24) // 25, 'batches from k%03d' % START)
     sys.exit()
 
 CD, DATE = sys.argv[3], sys.argv[4]
@@ -114,7 +119,7 @@ if '--write' in sys.argv:
                                       'the Latin passage is the sentences aligned with the shared French (tools/transcription/off_shared.py)',
                                  'J': 'The units whose reference in the 1716 margins no shared wording covers, and the units with no shared wording, read by Claude Sonnet '
                                       'with candidate sections (the cited chapter, the nearest sections by vocabulary)',
-                                 'K': 'Every J row and a sample of S rows read again by Claude Sonnet: keep, weak (possible) or drop'},
+                                 'K': 'Every row read again by Claude Sonnet (the J rows and a sample of 100 S rows first; 11 of the 100 S rows dropped, so then all S rows): keep, weak (possible) or drop'},
                        'description': "Reuse of the source in Pufendorf's De officio (1673), judged across the languages: the Latin against Barbeyrac's French. "
                                       'The collection holds the De jure naturae et gentium and Grotius only in Barbeyrac\'s French; his notes are left out. '
                                       'status match: confidence >= 0.5; possible: 0.3-0.5.',
