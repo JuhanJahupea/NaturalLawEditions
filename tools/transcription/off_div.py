@@ -3,8 +3,10 @@
 #   off_div.py screen <out dir> [units per batch]: screen batches (LEAN_DIV_SCREEN_PROMPT_OFF.md). Items: the units with a reuse
 #     row (match or possible) in the pass files. Candidates: the source segments of the unit's own rows, at most 4 (most rows
 #     first), each cut at 3000 characters. Writes <out>/in/dNNN.txt (the reader's input) and dNNN.json (the items).
-#   off_div.py verify <screen dir> <out dir>: the flagged pairs (same question, diverges or partly, confidence >= 0.5) in batches of
-#     8 for LEAN_DIV_VERIFY_PROMPT_OFF.md, each with the whole segment (cut at 15000 characters): <out>/in/vNNN.txt and .json.
+#   off_div.py verify <screen dir> <out dir> [min confidence, default 0.5]: the flagged pairs (same question, diverges or partly,
+#     confidence >= min) in batches of 8 for LEAN_DIV_VERIFY_PROMPT_OFF.md, each with the whole segment (cut at 15000 characters):
+#     <out>/in/vNNN.txt and .json. De officio 1673 used 0.3: the screen cuts segments at 3000 characters, and its readers lowered
+#     their confidence where the cut hid the rest of the source.
 #   off_div.py write <verify dir> <date> [--write]: the kept verdicts (confidence >= 0.5) ->
 #     editions/pufendorf-de-officio-1673/passes/divergences-<text id>.json (nle-pass/1, items of the comments layer).
 import sys, os, re, json, glob, collections, textwrap
@@ -46,7 +48,7 @@ if MODE == 'screen':
     sys.exit()
 
 if MODE == 'verify':
-    sd, out = sys.argv[2:4]; os.makedirs(out + '/in', exist_ok=True); os.makedirs(out + '/out', exist_ok=True)
+    sd, out = sys.argv[2:4]; MINC = float(sys.argv[4]) if len(sys.argv) > 4 else 0.5; os.makedirs(out + '/in', exist_ok=True); os.makedirs(out + '/out', exist_ok=True)
     items, seen, st = [], set(), collections.Counter()
     for f in sorted(glob.glob(sd + '/out/d*.json')):
         for it in json.load(open(f))['items']:
@@ -54,7 +56,7 @@ if MODE == 'verify':
             for pr in it.get('pairs', []):
                 st[pr.get('relation') if pr.get('same_question') else 'other'] += 1
                 if not pr.get('same_question') or pr.get('relation') not in ('diverges', 'partly'): continue
-                if float(pr.get('confidence', 0)) < 0.5 or pr.get('key') not in SEG or uid not in U or (uid, pr['key']) in seen: continue
+                if float(pr.get('confidence', 0)) < MINC or pr.get('key') not in SEG or uid not in U or (uid, pr['key']) in seen: continue
                 seen.add((uid, pr['key']))
                 items.append({'unit': uid, 'source_ref': pr['key'], 'screen': {x: pr.get(x, '') for x in ('relation', 'source_answer', 'pufendorf_answer')} | {'question': it.get('question', '')}})
     for b in range(0, len(items), 8):
