@@ -66,7 +66,7 @@ def close_notes():
     notes_of = []
 VOL = 'JBP46'
 for p in pages():
-    if p.get('kind') in ('blank', 'title', 'other') and not re.search(r'<<\w', p.get('body', '')): continue
+    if p.get('repeat_of') or p.get('kind') in ('blank', 'title', 'other') and not re.search(r'<<\w', p.get('body', '')): continue
     s = int(p['scan']); printed = (p.get('page') or '').strip(); body = p.get('body', '')
     lines = body.rstrip().split('\n'); norm = lambda x: re.sub(r'<[^>]+>|\s', '', x).replace('ſ', 's')
     if len(lines) > 1 and p.get('catch') and norm(lines[-1]) == norm(p['catch']): lines = lines[:-1]

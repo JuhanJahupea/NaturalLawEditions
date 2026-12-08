@@ -8,7 +8,7 @@ from paths import WORK
 FIRST, LAST, PAGES = 9, 681, 610
 ROM = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100}
 def rom(s): return sum(ROM[c] * (-1 if i + 1 < len(s) and ROM[s[i + 1]] > ROM[c] else 1) for i, c in enumerate(s))
-def pages(): return [json.load(open(f)) for f in sorted(glob.glob(WORK + '/tr/JBP46/s*.json'))]
+def pages(): return [d for d in (json.load(open(f)) for f in sorted(glob.glob(WORK + '/tr/JBP46/s*.json'))) if not d.get('repeat_of')]
 if __name__ == '__main__':
     P = pages(); print(len(P), 'page files;', dict(collections.Counter(p['kind'] for p in P)))
     print('missing scans', [s for s in range(FIRST, LAST + 1) if not os.path.exists(WORK + '/tr/JBP46/s%04d.json' % s)])
