@@ -4,7 +4,7 @@
 #  - The English §§ pair with the Latin §§ of the same number, except where the 1716 text departs from the 1673 order (MAP below):
 #    in I.5 the 1716 text inserts §§ II (from "The Care of the Soul") to IX, taken from De jure naturae et gentium II.iv through
 #    Barbeyrac's French of 1707, and moves Latin § 10 to its § XIX; in I.15 the Latin §§ 15-16 are one English §; in II.3 the Latin
-#    § 10 is the second half of English § VII and English §§ IX-X are Latin §§ 8-9.
+#    § 10 is the second half of English § VII. It moves §§ in I.12, I.15, I.16, II.1 and II.3 (off_map.EN).
 #  - English text with no Latin (the I.5 insertion) stands in the unit it follows as English-only groups.
 #  - notes: the 1716 notes, as "<mark> <text>". The bracketed comment that Hunter and Saunders add to some of them is left out, as are
 #    their own notes and introduction.
@@ -51,8 +51,9 @@ for l, e in [(3, 10), (4, 11), (5, 12), (6, 13), (7, 14), (8, 15), (9, 16), (10,
     put('I.5.%d' % l, 'I.5.%d' % e)
 a, b = cut('I.15.15', 'And thus what the Duties'); put('I.15.15', 'I.15.15', a); put('I.15.16', 'I.15.15', b); NOTES['I.15.16'].remove('I.15.15')
 a, b = cut('II.3.7', 'And as the Father ought not'); put('II.3.7', 'II.3.7', a); put('II.3.10', 'II.3.7', b); NOTES['II.3.10'].remove('II.3.7')
-put('II.3.8', 'II.3.9'); put('II.3.9', 'II.3.10')
-DONE = {'I.5.%d' % e for e in range(1, 32)} | {'I.15.15', 'II.3.7', 'II.3.9', 'II.3.10'}
+from off_map import EN as REORDER   # §§ the 1716 text moves (the order of Barbeyrac's French of 1707)
+for l, e in REORDER.items(): put(l, e)
+DONE = {'I.5.%d' % e for e in range(1, 32)} | {'I.15.15', 'II.3.7'} | set(REORDER.values())
 for k in EN:
     if k not in DONE: assert k not in SRC, k; put(k, k)
 def note_text(x):
@@ -108,7 +109,8 @@ L = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'english', 'kind': 'transl
                "Fund, 2003). The 1716 editors revised Tooke from Barbeyrac's French of 1707. In I.5 they insert §§ II (from \"The Care of the "
                "Soul\") to IX, from De jure naturae et gentium II.iv; these stand as English with no Latin after Latin § 2, and Latin § 10 is "
                "their § XIX. Latin I.15 §§ 15-16 are one English §, and Latin II.3 § 10 is the second half of English § VII: each is split at "
-               "the Latin break. notes: the 1716 notes. Hunter and Saunders's introduction, notes and bracketed comments are left out.",
+               "the Latin break. The 1716 text also moves §§ in I.12 (§ 15 first), I.15 (§§ 3-4 after 5-7), I.16 (§§ 8-9), II.1 (§§ 10-11) and "
+               "II.3 (§§ 8-10): each English § stands with the Latin § it translates. notes: the 1716 notes. Hunter and Saunders's introduction, notes and bracketed comments are left out.",
      'description': 'page: Liberty Fund page. sents: English sentences. fr: spans of the Latin sentences in the unit text. align: groups '
                     '[[Latin sentence indices], [English sentence indices]], by sentence length within each §; a group with no Latin is English '
                     'the 1716 text adds. notes: the 1716 notes. flags: translation problems.',

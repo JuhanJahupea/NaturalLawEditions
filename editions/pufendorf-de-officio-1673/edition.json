@@ -1,7 +1,7 @@
 {
  "format": "nle-edition/1",
  "id": "pufendorf-de-officio-1673",
- "version": "1.0",
+ "version": "1.1",
  "changed": "2026-12-08",
  "author": "Samuel Pufendorf",
  "title": "De officio hominis et civis juxta legem naturalem libri duo",
@@ -12,7 +12,7 @@
  "witness": {
   "copy": "Biblioteca Nazionale Centrale di Roma (Google scan, archive.org bub_gb_ogpvvNQzwfwC); p. 160, which that scan lacks, from the Bamberg copy (Staatsbibliothek Bamberg, MDZ bsb11706778, canvas 192, which that copy numbers 162)",
   "contents": "Dedication to Gustav Otto Stenbock (scans 7–13), preface \"Lectori benevolo salutem\" (14–33), Liber I and Liber II (pp. 1–240). The title page and the table of chapters (scans 34–36) are left out of the text. Google scanned four runs of leaves twice (scans 42–51, 122–133, 140–148, 201–210): those scans are not read.",
-  "note": "The base is the first edition (Lund 1673), the text Hartung's critical edition (Gesammelte Werke 2, 1997) gives and the Liberty Fund editors point to for the original form of the work. Later printings, the 1716 English and Barbeyrac's French add seven §§ to I.5 from the De jure naturae et gentium; they are not in this text. The print misnumbers nine §§: the units count the §§ in order and the printed number stays in the text."
+  "note": "The base is the first edition (Lund 1673), the text Hartung's critical edition (Gesammelte Werke 2, 1997) gives and the Liberty Fund editors point to for the original form of the work. Later printings, the 1716 English and Barbeyrac's French add seven §§ to I.5 from the De jure naturae et gentium; they are not in this text. The print misnumbers eight §§: the units count the §§ in order and the printed number stays in the text."
  },
  "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/pufendorf-de-officio-1673/OFF73.json, OFF73B.json); reading text with long s resolved and line-end hyphens joined; \"q;\", the tildes for m and n and the sign ꝰ for -us as printed. Catchwords, signatures and running heads are left out.",
  "text": "text.json",
@@ -59,6 +59,27 @@
    "label": "English",
    "panelNote": "Andrew Tooke's translation (1691), in its fifth edition (London 1735, the text of the fourth, 1716), edited by Ian Hunter and David Saunders (Liberty Fund, 2003), p. {page}. The 1716 editors revised Tooke from Barbeyrac's French of 1707 and took notes from it. Sentence alignment by machine.",
    "toggle": false
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek words in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Pufendorf's De jure naturae et gentium (in Barbeyrac's French of the 1688 text) or Grotius answers the question of the section and the De officio of 1673 answers it differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "A source answers this question differently",
+   "sourceTag": "Source",
+   "baseTag": "De officio",
+   "family": "P"
   }
  ],
  "reuse": {

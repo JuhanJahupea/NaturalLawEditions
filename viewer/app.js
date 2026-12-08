@@ -110,7 +110,8 @@ const lbl=id=>unitLabel(M,id);
 // the surname of a source text's author, from the catalogue
 const textShort=id=>{const t=(CAT.texts||[]).find(x=>x.id===id)||edEntry(id)||{};return t.authorShort||String(t.author||id).split(' ').pop()};
 // a source text that repeats a unit of an edition: link to that unit
-const repLink=r=>r.rep&&MAN[r.rep.edition]?` <span class="via" title="${esc(textShort(r.to))}'s passage repeats this unit (${r.rep.route}, ${r.rep.score})">repeats</span> ${xref(r.rep.edition,r.rep.unit)}`:'';
+const repLink=r=>{if(!r.rep||!MAN[r.rep.edition])return '';const tr=r.rep.route==='translation',w=tr?'translates':'repeats';
+  return ` <span class="via" title="${esc(textShort(r.to))}'s passage ${w} this unit${tr?'':` (${r.rep.route}, ${r.rep.score})`}">${w}</span> ${xref(r.rep.edition,r.rep.unit)}`};
 const edShort=id=>{const e=edEntry(id)||{};return e.authorShort||e.short||id};
 const xref=(ed,u)=>`<a class="xed" href="?ed=${encodeURIComponent(ed)}#${u}" title="Open in the ${esc((edEntry(ed)||{}).short||ed)} edition">${esc(edShort(ed))} ${esc(unitLabel(MAN[ed],u))}</a>`;
 // sort key from a unit id: division order, then its numbers

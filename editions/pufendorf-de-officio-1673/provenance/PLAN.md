@@ -28,6 +28,18 @@ DEV56 stays the working French: Barbeyrac translates § by §, and it bridges to
 - The 1716 editors revised Tooke from Barbeyrac's French of 1707 and added notes from it. Their notes (asterisks, daggers) are period text. Hunter and Saunders's notes (numbered) and their bracketed comments inside the 1716 notes stay out of the layer.
 - The 1716 margins add references to the *De jure naturae et gentium* ("L. N. N. l. 1. c. 3. §5."): a gold set for the reuse of PUF34.
 
+## Order of the later text
+
+DEV56 and the English of 1716 follow Barbeyrac's French of 1707, from a later Latin text. Its § order differs from 1673 in seven chapters. Claude Sonnet read the openings of every § (`work/off_map`); the map is `tools/transcription/off_map.py`.
+
+- I.5: DEV56 and the English insert §§ 3–9 from the *De jure naturae et gentium*; Latin §§ 3–9 are their §§ 10–16, Latin § 10 their § 19, §§ 11–12 their §§ 17–18, §§ 13–24 their §§ 20–31.
+- I.12: Latin § 15 (usucapio) is their § 12; Latin §§ 12–14 are their §§ 13–15.
+- I.13: DEV56 marks only §§ 1–5: its § 4 holds Latin §§ 4–10, its § 5 Latin § 11. The English keeps the Latin §§.
+- I.15: Latin §§ 5–7 are their §§ 3–5, Latin §§ 3–4 their §§ 6–7. The English joins Latin §§ 15–16.
+- I.16: Latin §§ 8 and 9 change places.
+- II.1: Latin §§ 10 and 11 change places.
+- II.3: Latin §§ 8–9 are their §§ 9–10; Latin § 10 is DEV56 § 8 and the second half of English § 7.
+
 ## Structure (from DEV56)
 
 Liber I: 17 chapters; Liber II: 18 chapters. DEV56 has 440 §§ in the text (Liv. I ch. II § 6 falls on two pages its scan lacks). The 1673 count is to be checked against it.
@@ -36,13 +48,13 @@ Liber I: 17 chapters; Liber II: 18 chapters. DEV56 has 440 §§ in the text (Liv
 
 - [x] 0. Witness: Lund 1673, Rome copy; repeats mapped; English PDF found.
 - [x] 1. Transcription (Claude Sonnet, `lean-reader`), QC against the OCR (`qc_shingle.py`), second reading of sample and worst pages (Claude Opus). Done 2026-12-08: `texts/pufendorf-de-officio-1673/README.md`.
-- [ ] 2. Units by Liber, Caput, § (I.1.1); preface and dedication; gold set: the 1716 margin references and Hunter and Saunders's notes. Units done 2026-12-08 (479: Ded, Praef, 2 book and 35 chapter headings, 440 §§); gold set to do.
-- [ ] 3. Sources: PUF34 (the abridged work), GRO24, DEV56 as working French. Hobbes's *De cive* is not held.
-- [ ] 4. Reuse: through DEV56 against PUF34 and GRO24 (shared wording, then lean judges and a Sonnet check).
-- [ ] 5. Divergences from the *De jure naturae et gentium*: lean screen (Sonnet), verify (Opus).
-- [ ] 6. Incoming links: the tables that point to DEV56 (Burlamaqui 1747, Vattel's *Essai*, Burlamaqui 1751).
-- [ ] 7. Build; English layer and flags; glosses; catalogue; checks; changelog. Version 1.0 built 2026-12-08 with the English layer (`tools/transcription/en_align_off.py`), catalogue entry, `check_edition.js` OK, changelog. Flags and glosses to do.
-- [ ] Cost: agent calls and tokens per step.
+- [x] 2. Units by Liber, Caput, § (I.1.1); preface and dedication; gold set. Done 2026-12-08: 479 units (Ded, Praef, 2 book and 35 chapter headings, 440 §§). Gold set: the 328 references to the *De jure naturae et gentium* in the 1716 margins (`work/off_reuse/gold.json`). Hunter and Saunders's notes were not used.
+- [x] 3. Sources: PUF34 (the abridged work), GRO24, DEV56 as working French. Hobbes's *De cive* is not held.
+- [x] 4. Reuse: through DEV56 against PUF34 and GRO24 (shared wording, then lean judges and a Sonnet check). Done 2026-12-08: 842 rows (775 PUF34, 67 GRO24; 792 match, 50 possible). Step S 615 rows, judges 286 rows; the check read every row and dropped 59 S rows. Kept rows cover 256 of the 328 gold references (±3 §§: the margins number the §§ of 1672).
+- [x] 5. Divergences from the *De jure naturae et gentium*: lean screen (Sonnet), verify (Opus). Done 2026-12-08: 589 pairs screened; 25 flagged at confidence 0.3 or more (the screen cuts each source at 3,000 characters, and its readers lowered their confidence where the cut hid the rest); 13 kept (7 PUF34, 6 GRO24). Five of the 13 had screen confidence below 0.5.
+- [x] 6. Incoming links: the tables that point to DEV56 (Burlamaqui 1747, Vattel's *Essai*, Burlamaqui 1751). Done 2026-12-08: `link_editions.py` links 386 of their rows to the Latin § that DEV56 translates (`tools/transcription/off_map.py`).
+- [x] 7. Build; English layer and flags; glosses; catalogue; checks; changelog. Version 1.0 built 2026-12-08 with the English layer (`tools/transcription/en_align_off.py`). Version 1.1 the same day: the English in the order of the Latin, 127 translation flags, 13 Greek glosses, reuse tables, divergences, the marks of doubt settled; `check_edition.js` OK; `check_links.js` reports only the duplicate row ids of the two Wolff tables, which predate this edition.
+- [x] Cost: agent calls and tokens per step (below).
 
 ## Cost (estimate)
 
@@ -56,4 +68,11 @@ About 270 pages to transcribe (about 1.8M tokens). Total for the book about 10M 
 |---|---|---|---|
 | 1. Transcription (Claude Sonnet, `lean-reader`, about 20 pages each) | 14 | 5.47M | $7.56 |
 | 1. Second reading, 55 pages (Claude Opus, `lean-reader`) | 5 | 2.39M | $4.93 |
-| 2, 7. Units, English layer, build | main loop | — | — |
+| 2. Section order of the later text (Claude Sonnet) | 2 | 0.42M | $0.58 |
+| 4. Judges (Claude Sonnet) | 10 | 4.84M | $7.35 |
+| 4. Check of every row (Claude Sonnet) | 9 | 10.17M | $6.81 |
+| 5. Divergence screen (Claude Sonnet) | 7 | 3.14M | $4.22 |
+| 5. Divergence verify (Claude Opus) | 2 | 0.32M | $1.58 |
+| 7. Translation flags (Claude Sonnet) | 4 | 1.06M | $1.89 |
+| 2, 7. Units, English layer, glosses, marks of doubt, build | main loop | — | — |
+| Total (agents) | 53 | 27.8M | $34.92 |
