@@ -1,0 +1,125 @@
+{
+ "format": "nle-edition/1",
+ "id": "grotius-de-jure-belli-1646",
+ "version": "1.0",
+ "changed": "2026-12-08",
+ "author": "Hugo Grotius",
+ "title": "De iure belli ac pacis libri tres",
+ "short": "De iure belli ac pacis · 1646",
+ "imprint": "Amstelaedami [Amsterdam]: Ioannes Blaeu, 1646",
+ "date": "1646",
+ "lang": "la",
+ "witness": {
+  "copy": "Biblioteca Nazionale di Napoli (Google scan, archive.org bub_gb_9GTcjhD3wRgC)",
+  "contents": "Dedication to Louis XIII (scans 11–14), Prolegomena with their annotations (15–32), Libri I–III with the annotations after each chapter (pp. 1–610, scans 33–681). The title page, the printer's note, Grotius's annotations on the Epistle to Philemon and the indexes are left out. Google scanned some leaves twice (39 scans): those scans are not read. It put pp. 465–481 out of order: the units follow the printed pages.",
+  "note": "The base is the last edition Grotius revised, with his annotations: \"Editio nova cum Annotatis Auctoris, ex postrema ejus ante obitum cura multo nunc auctior\" (Amsterdam: Blaeu 1646). Barbeyrac's French of 1724 (in the collection) and the English of 1738 translate this text with the annotations. The print numbers no § of the Prolegomena: the units follow the 62 §§ of the English of 1738. It prints no numeral for II.13 § IV, and numbers III.23 §§ VI–XI as VII–XII: the units follow the chapter summaries, and the printed numerals stay in the text."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/grotius-de-jure-belli-1646/JBP46.json); reading text with long s resolved and line-end hyphens joined; spelling, accents and the abbreviations as printed. Catchwords, signatures and running heads are left out. Each chapter summary item stands as the margin of its §. Notes of a unit: Grotius's annotations (*), each on the § it names, then the marginal citations (marg.).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Ded",
+   "label": "Dedicatio",
+   "chapterTitle": "Dedicatio",
+   "unitLabel": "Dedicatio",
+   "unitMark": "",
+   "cite": "{prefix}, dedication{page}."
+  },
+  {
+   "key": "Prol",
+   "label": "Prolegomena",
+   "chapterTitle": "Prolegomena",
+   "unitLabel": "Prol. {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, Prolegomena, § {n}{unnum}{page}."
+  },
+  {
+   "key": "I",
+   "label": "Liber I",
+   "chapters": true,
+   "unitLabel": "I.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. I, cap. {chap}, § {n}{page}."
+  },
+  {
+   "key": "II",
+   "label": "Liber II",
+   "chapters": true,
+   "unitLabel": "II.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. II, cap. {chap}, § {n}{page}."
+  },
+  {
+   "key": "III",
+   "label": "Liber III",
+   "chapters": true,
+   "unitLabel": "III.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. III, cap. {chap}, § {n}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "The Rights of War and Peace (London 1738), translated from Barbeyrac's French of 1724, edited by Richard Tuck (Liberty Fund, 2005), p. {page}. Sentence alignment by machine.",
+   "toggle": false
+  }
+ ],
+ "reuse": {
+  "baseTag": "Grotius",
+  "sourceLabel": "source (transcription)",
+  "families": [
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Grotius, De iure belli ac pacis · 1646",
+  "start": "I.1.1",
+  "searchPlaceholder": "Search, or go to II.20 § 6, Prol 11",
+  "unitsWord": "§§",
+  "chapterWord": "Caput",
+  "unnumberedLabel": "no number in 1646 print",
+  "unnumberedTitle": "The 1646 print numbers no § of the Prolegomena; the number is that of the English of 1738.",
+  "citeUnnumbered": " (unnumbered in 1646)",
+  "citePrefix": "Grotius, De iure belli ac pacis (Amsterdam 1646)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bub_gb_9GTcjhD3wRgC/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "JBP46": {
+    "label": "Naples copy",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^prol(?:egomena)?\\.?\\s*§?\\s*(\\d+)$",
+    "id": "Prol.{1}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "I.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "II.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "III.{1}.{2}"
+   }
+  ]
+ }
+}

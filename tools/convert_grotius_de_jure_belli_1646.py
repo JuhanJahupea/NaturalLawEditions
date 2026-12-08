@@ -1,0 +1,46 @@
+# Convert Grotius's De iure belli ac pacis (Amsterdam: Blaeu 1646) into the collection format (docs/FORMAT.md).
+# Usage: python tools/convert_grotius_de_jure_belli_1646.py <data.json>
+# data.json is built from the page transcription by tools/transcription/jbp46_data.py (texts/grotius-de-jure-belli-1646/).
+# Every reuse table comes from a pass (editions/grotius-de-jure-belli-1646/passes/).
+import collections, html, os, re, sys
+from nle import ROOT, Split, dump, load, load_pass, provenance, update_catalogue, write_tables, write_text
+
+DATA = sys.argv[1]
+ED = 'grotius-de-jure-belli-1646'
+MAN = load(os.path.join(ROOT, 'editions', ED, 'edition.json'))
+D = load(DATA)
+TEXTS = []   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse passes
+EXTRA = {}
+
+titles = {k: html.unescape(re.sub(r'<[^>]+>', '', v)) for k, v in D['titles'].items()}
+
+def unit_head(s):
+    rec = {'id': s['id'], 'div': s['book'], 'chap': s['chap'], 'n': s['para'], 'kind': s['kind']}
+    if s.get('unnumbered'): rec['unnumbered'] = True
+    if s.get('margin'): rec['margin'] = s['margin']
+    rec['pages'] = [{k: p[k] for k in ('vol', 'scan', 'printed', 'leaf') if k in p} for p in s['pages']]
+    return rec
+
+X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'])
+write_text(ED, titles, X.units)
+div, div_sources = [], []
+for t in TEXTS:
+    P = load_pass(ED, 'divergences-' + t[1])
+    if P: div += P['items']; div_sources.append(P['source'])
+if div:
+    order = {u['id']: i for i, u in enumerate(X.units)}
+    div.sort(key=lambda d: (order[d['unit']], -d['severity']))
+    dump({'format': 'nle-layer/1', 'edition': ED, 'layer': 'divergences', 'kind': 'comments',
+          'description': "Places where a source answers the question of a section and Grotius answers it differently. Sources: %s. "
+                         "relation: diverges or partly. severity: 3 incompatible answers, 2 different ground or a condition that changes cases, 1 a qualification. "
+                         "Machine judgements, not checked by hand." % '; '.join(div_sources),
+          'items': div}, os.path.join(ROOT, 'editions', ED, 'layers', 'divergences.json'))
+TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
+cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
+provenance(ED, 'texts/grotius-de-jure-belli-1646/JBP46.json via tools/transcription/jbp46_data.py', [('data.json', DATA)])
+entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'authorShort': 'Grotius', 'title': MAN['title'], 'short': MAN['short'],
+         'imprint': MAN['imprint'], 'date': MAN['date'], 'lang': MAN['lang'], 'status': 'working edition', 'menu': 'Grotius, De iure belli ac pacis 1646'}
+used = {c['to'] for c in cat_reuse}
+update_catalogue(entry, [t for t in TX if t['id'] in used], cat_reuse)
+print('units', len(X.units), dict(collections.Counter(u['kind'] for u in X.units)), 'pb', sum(len(u.get('pb', [])) for u in X.units),
+      'notes', sum(len(u.get('notes', [])) for u in X.units), 'tables', [(c['to'], c['rows']) for c in cat_reuse])

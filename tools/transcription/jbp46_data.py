@@ -10,7 +10,7 @@
 #  - Notes of a unit: Grotius's annotations (mark "*"), each on the § its marginal reference ("§. XVI") names; an annotation without
 #    one goes to the § that holds its lemma (from the § of the annotation before it on), else with the annotation before it; the
 #    Prolegomena's annotations go to the § that holds their lemma. Then the
-#    marginal citations of the text (mark "m"), in order.
+#    marginal citations of the text (mark "marg."), in order.
 #  - Reading text: as tools/transcription/off73_data.py (long s as s, hyphens joined, italics kept, catchwords dropped).
 import sys, os, re, json, glob, collections, unicodedata, difflib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -221,7 +221,7 @@ for x in secs:
     out = re.sub(r'\s+', ' ', out).strip()
     x['html'] = re.sub(r'<i></i>', '', re.sub(r'\s*\x00(\d+)\x00\s*', lambda m: ' ' + pbs[int(m.group(1))], out))
     x['notes'] = [{'mark': '*', 'html': balance(esc(reading(n['text']))).strip()} for n in x.pop('anns')]
-    x['notes'] += [{'mark': 'm', 'html': esc(reading(t)).strip()} for t in x.pop('margins')]
+    x['notes'] += [{'mark': 'marg.', 'html': esc(reading(t)).strip()} for t in x.pop('margins')]
     if x['kind'] == 'heading':
         plain = re.sub(r'<[^>]+>', '', re.sub(r'<span class="pb"[^>]*>.*?</span>', '', x['html'])).strip()
         titles[x['div'] if not x['chap'] else '%s.%d' % (x['div'], x['chap'])] = plain
@@ -231,7 +231,7 @@ for x in secs:
     for p in x['pages']: p['leaf'] = p['scan'] - 1; p['z'] = LINK.format(leaf=p['leaf'])
 json.dump({'sections': secs, 'rows': [], 'titles': titles, 'misprints': misprint, 'problems': problems}, open(OUT, 'w'), ensure_ascii=False, indent=1)
 print(len(secs), 'units', dict(collections.Counter(x['kind'] for x in secs)), 'chapters', len([x for x in secs if x['kind'] == 'heading' and x['chap'] != '0']),
-      'annotations', sum(1 for x in secs for n in x['notes'] if n['mark'] == '*'), 'margins', sum(1 for x in secs for n in x['notes'] if n['mark'] == 'm'),
+      'annotations', sum(1 for x in secs for n in x['notes'] if n['mark'] == '*'), 'margins', sum(1 for x in secs for n in x['notes'] if n['mark'] == 'marg.'),
       'duplicates', dup[:10])
 print('misprinted § numbers:', len(misprint)); [print(' ', m) for m in misprint]
 print('problems:', len(problems)); [print(' ', m) for m in problems[:60]]

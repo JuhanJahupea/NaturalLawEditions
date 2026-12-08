@@ -3,7 +3,7 @@
 # Discourse), B.C.S (book, chapter, §). Left out by type size: Barbeyrac's notes (9.5 pt), the marginal summaries (7.8 pt),
 # the note calls (6.4 pt), running heads, chapter titles. Left out by place: Tuck's introduction and apparatus, the translator's
 # Life of Grotius, the contents, the indexes and Tuck's appendix. The 1738 page numbers the edition prints ("<xiv>") are dropped.
-# Writes work/en/jbp/units.json: {unit: text}.
+# Writes work/en/jbp/units.json: {unit: {page, text}}, page = the Liberty Fund page (the PDF's page label) where the unit begins.
 import os, re, sys, json, collections
 import pymupdf
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -37,7 +37,7 @@ def clean(lines):
     t = re.sub(r'-\s*<\s*[0-9ivxlc]+\s*>\s*', '', t); t = re.sub(r'\s*<\s*[0-9ivxlc]+\s*>\s*', ' ', t)
     return re.sub(r'\s+', ' ', t).strip()
 def units():
-    U = collections.OrderedDict(); cur = None; nxt = None; book = chap = 0
+    U = collections.OrderedDict(); PG = {}; cur = None; nxt = None; book = chap = 0
     for v in (1, 2, 3):
         d = pymupdf.open(WORK + '/en/jbp/1032-0%d_LFeBk.pdf' % v)
         for pn in range(len(d)):
@@ -54,14 +54,14 @@ def units():
                     t = text_of(l)
                     if v == 1 and 112 <= pn < 116:
                         if pn == 112 and l['bbox'][1] < 230: continue
-                        U.setdefault('Ded', []).append(t); continue
+                        U.setdefault('Ded', []).append(t); PG.setdefault('Ded', d[pn].get_label()); continue
                     m = re.match(r'([IVXLC]+)\.\s', t)
                     if m and nxt and rom(m.group(1)) == nxt and m.group(1) == toroman(nxt):
-                        cur = 'Prol.%d' % nxt if not chap else '%d.%d.%d' % (book, chap, nxt); nxt += 1; U[cur] = []
+                        cur = 'Prol.%d' % nxt if not chap else '%d.%d.%d' % (book, chap, nxt); nxt += 1; U[cur] = []; PG[cur] = d[pn].get_label()
                     if cur and cur != 'Prol': U[cur].append(t)
-    return collections.OrderedDict((k, clean(v)) for k, v in U.items())
+    return collections.OrderedDict((k, {'page': PG[k], 'text': clean(v)}) for k, v in U.items())
 if __name__ == '__main__':
     U = units(); json.dump(U, open(WORK + '/en/jbp/units.json', 'w'), ensure_ascii=False, indent=0)
     ch = collections.Counter(re.sub(r'\.\d+$', '', k) for k in U)
-    print(len(U), 'units;', sum(len(v.split()) for v in U.values()), 'words;', 'Prol', ch['Prol'], '; chapters', len([c for c in ch if c[0].isdigit()]))
+    print(len(U), 'units;', sum(len(v['text'].split()) for v in U.values()), 'words;', 'Prol', ch['Prol'], '; chapters', len([c for c in ch if c[0].isdigit()]))
     print(' '.join('%s:%d' % (c, n) for c, n in ch.items()))
