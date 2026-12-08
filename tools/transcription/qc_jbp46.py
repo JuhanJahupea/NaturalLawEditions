@@ -9,7 +9,7 @@ FIRST, LAST, PAGES = 9, 681, 610
 ROM = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100}
 def rom(s): return sum(ROM[c] * (-1 if i + 1 < len(s) and ROM[s[i + 1]] > ROM[c] else 1) for i, c in enumerate(s))
 def pages(): return [d for d in (json.load(open(f)) for f in sorted(glob.glob(WORK + '/tr/JBP46/s*.json'))) if not d.get('repeat_of')]
-PAGEFIX = {401: 367}   # p. 367 prints "467"
+PAGEFIX = {320: 286, 401: 367, 465: 422}   # pp. 286, 367, 422 print "236", "467", "412"
 def in_order(P):
     """The pages in the order of the print: front matter by scan, then the text by printed page number (scans 509-552 are bound
     out of order)."""
@@ -22,7 +22,7 @@ def in_order(P):
 if __name__ == '__main__':
     P = pages(); print(len(P), 'page files;', dict(collections.Counter(p['kind'] for p in P)))
     print('missing scans', [s for s in range(FIRST, LAST + 1) if not os.path.exists(WORK + '/tr/JBP46/s%04d.json' % s)])
-    nums = [int(p['page']) for p in P if re.fullmatch(r'\d+', p.get('page', '')) and p['scan'] >= 33]
+    nums = [PAGEFIX.get(p['scan']) or int(p['page']) for p in P if re.fullmatch(r'\d+', p.get('page', '')) and p['scan'] >= 33]
     exp = range(1, PAGES + 1)
     print('printed pages: %d; repeated or out of range:' % len(nums), [n for n, c in collections.Counter(nums).items() if c > 1 or n not in exp],
           'absent:', [n for n in exp if n not in nums])

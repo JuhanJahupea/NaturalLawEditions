@@ -2,8 +2,10 @@
 # page files of Grotius, De iure belli ac pacis (Amsterdam 1646; work/tr/JBP46), as apply_check_off73.py does for De officio: a body
 # line is replaced only where it still reads as the reader's "old" (at its line, or once elsewhere on the page); an empty "new"
 # deletes the line; an empty "old" inserts a line after the given one. Margin notes: replaced where the text is the reader's "old";
-# an empty "old" adds a note. Prints the counts the README reports.
-import os, json, glob, sys, collections
+# an empty "old" adds a note. Margin changes go first, in the file's numbering; then the body changes, from the foot up, moving the
+# margin notes below a line inserted or taken out. Prints the counts the README reports.
+import os, json, glob, sys, collections, unicodedata
+nfc = lambda x: unicodedata.normalize('NFC', x)
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import WORK
 write = '--write' in sys.argv
@@ -16,27 +18,27 @@ changed = 0
 for scan, ch in sorted(byscan.items()):
     fn = '%s/tr/JBP46/s%04d.json' % (WORK, scan); p = json.load(open(fn)); L = p['body'].split('\n')
     if p.get('checked'): continue   # applied before
-    for c in sorted([c for c in ch if c.get('zone') == 'body'], key=lambda c: -int(c.get('line') or 0)):
-        i = int(c.get('line') or 0) - 1; old, new = c.get('old', ''), c.get('new', '')
-        if old == '': L.insert(i + 1, new)
-        elif 0 <= i < len(L) and L[i] == old:
-            if new == '': del L[i]
-            else: L[i] = new
-        elif L.count(old) == 1:
-            j = L.index(old)
-            if new == '': del L[j]
-            else: L[j] = new
-        else: miss.append((scan, c.get('line'), old[:40])); continue
-        kinds[c.get('kind', 'other')] += 1; changed += 1
     M = p.get('margin', [])
     for c in [c for c in ch if c.get('zone') == 'margin']:
         old, new = c.get('old', ''), c.get('new', '')
-        hit = [m for m in M if m.get('text') == old] if old else []
+        hit = [m for m in M if nfc(m.get('text', '')) == nfc(old)] if old else []
         if old == '': M.append({'line': int(c.get('line') or 1), 'text': new})
         elif hit:
             if new == '': M.remove(hit[0])
             else: hit[0]['text'] = new
         else: miss.append((scan, 'margin', old[:40])); continue
+        kinds[c.get('kind', 'other')] += 1; changed += 1
+    def shift(after, d):   # body lines inserted (d > 0) or taken out (d < 0) after line `after`: the margin notes below move
+        for m in M:
+            if (m.get('line') or 0) > after: m['line'] = max(after, m['line'] + d) if d < 0 else m['line'] + d
+    for c in sorted([c for c in ch if c.get('zone') == 'body'], key=lambda c: -int(c.get('line') or 0)):
+        i = int(c.get('line') or 0) - 1; old, new = c.get('old', ''), c.get('new', '')
+        if old == '': L.insert(i + 1, new); shift(i + 1, 1 + new.count('\n'))
+        elif 0 <= i < len(L) and nfc(L[i]) == nfc(old) or [nfc(x) for x in L].count(nfc(old)) == 1:
+            j = i if 0 <= i < len(L) and nfc(L[i]) == nfc(old) else [nfc(x) for x in L].index(nfc(old))
+            if new == '': del L[j]; shift(j + 1, -1)
+            else: L[j] = new; shift(j + 1, new.count('\n') - old.count('\n')) if new.count('\n') != old.count('\n') else None
+        else: miss.append((scan, c.get('line'), old[:40])); continue
         kinds[c.get('kind', 'other')] += 1; changed += 1
     p['margin'] = sorted(M, key=lambda m: m.get('line') or 0)
     for c in ch:

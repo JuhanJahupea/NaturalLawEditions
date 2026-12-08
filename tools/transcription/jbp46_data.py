@@ -34,7 +34,7 @@ def fold(s):
     s = re.sub(r'<[^>]+>|\[[^\]]*\]', ' ', s.replace('ſ', 's')).lower()
     s = ''.join(unicodedata.normalize('NFD', c)[0] for c in s)
     return re.sub(r'[^a-zα-ω]+', ' ', s.replace('æ', 'ae').replace('œ', 'oe')).strip()
-PAGEFIX = {401: 367}   # misprinted page numbers: p. 367 prints "467"
+PAGEFIX = {320: 286, 401: 367, 465: 422}   # misprinted page numbers: pp. 286, 367, 422 print "236", "467", "412"
 def pages():
     """The pages in the order of the book. The Naples scan holds some leaves twice (repeat_of: left out) and puts pp. 465-481
     out of order (scans 517-546); from scan 33 (p. 1) the pages are taken in the order of their printed numbers."""
