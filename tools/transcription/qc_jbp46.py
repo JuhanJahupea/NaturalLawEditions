@@ -9,6 +9,16 @@ FIRST, LAST, PAGES = 9, 681, 610
 ROM = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100}
 def rom(s): return sum(ROM[c] * (-1 if i + 1 < len(s) and ROM[s[i + 1]] > ROM[c] else 1) for i, c in enumerate(s))
 def pages(): return [d for d in (json.load(open(f)) for f in sorted(glob.glob(WORK + '/tr/JBP46/s*.json'))) if not d.get('repeat_of')]
+PAGEFIX = {401: 367}   # p. 367 prints "467"
+def in_order(P):
+    """The pages in the order of the print: front matter by scan, then the text by printed page number (scans 509-552 are bound
+    out of order)."""
+    keys, last = [], 0
+    for p in P:
+        s = int(p['scan']); pg = (p.get('page') or '').strip()
+        if s < 33: keys.append((0, s, 0)); continue
+        n = PAGEFIX.get(s) or (int(pg) if pg.isdigit() else last + 0.5); last = n; keys.append((1, n, s))
+    return [p for k, p in sorted(zip(keys, P), key=lambda x: x[0])]
 if __name__ == '__main__':
     P = pages(); print(len(P), 'page files;', dict(collections.Counter(p['kind'] for p in P)))
     print('missing scans', [s for s in range(FIRST, LAST + 1) if not os.path.exists(WORK + '/tr/JBP46/s%04d.json' % s)])
@@ -18,7 +28,7 @@ if __name__ == '__main__':
           'absent:', [n for n in exp if n not in nums])
     seq = [(p['scan'], p['page']) for p in P if p['scan'] >= 33]
     print('page steps other than +1:', [(a, b) for a, b in zip(seq, seq[1:]) if a[1].isdigit() and b[1].isdigit() and int(b[1]) != int(a[1]) + 1])
-    book = chap = 0; secs = collections.OrderedDict(); marks = collections.Counter()
+    book = chap = 0; secs = collections.OrderedDict(); marks = collections.Counter(); P = in_order(P)
     for p in P:
         for m in re.finditer(r'<<([A-Z§]+)(?: (\d+))?>>', p.get('body', '')):
             k, n = m.group(1), int(m.group(2) or 0); marks[k] += 1
