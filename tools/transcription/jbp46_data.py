@@ -1,9 +1,10 @@
 # jbp46_data.py <out data.json>: Grotius, De iure belli ac pacis (Amsterdam: Blaeu 1646), from the page transcription
 # (texts/grotius-de-jure-belli-1646/JBP46.json, the Naples copy, archive.org bub_gb_9GTcjhD3wRgC; work/tr/JBP46 before export)
 # to a working-edition data.json for tools/convert_grotius_de_jure_belli_1646.py.
-#  - Units: Ded (the dedication); Prol.0 (the heading) and Prol.<n> (the paragraphs of the Prolegomena, numbered here in order;
-#    the print numbers none); I.0.0 (a book's heading); I.<c>.0 (a chapter's heading and title); I.<c>.<n> (§ n of the chapter).
-#    n counts the §§ of the chapter in order; the printed number stays in the text.
+#  - Units: Ded (the dedication); Prol.0 (the heading) and Prol.<n> (§ n of the Prolegomena: the print numbers none; the 62 §§
+#    of the English of 1738 are placed in the Latin by PROL, the words each § begins with); I.0.0 (a book's heading); I.<c>.0 (a
+#    chapter's heading and title); I.<c>.<n> (§ n of the chapter, n as the print numbers it: II.13 has no § IV and III.23 no
+#    § VI, where the print gives no number; misprinted numerals, as "VIII." for XVII on p. 54, are read as the § they stand for).
 #  - The chapter's summary (<<SUMMARIUM>>): item n becomes the margin of § n.
 #  - Notes of a unit: Grotius's annotations (mark "*"), each on the § its marginal reference ("§. XVI") names; an annotation without
 #    one goes with the annotation before it; the Prolegomena's annotations go to the paragraph that holds their lemma. Then the
@@ -104,8 +105,8 @@ for p in pages():
                 if cur and cur['kind'] == 'section' and cur['book'] == book and cur['chap'] == chap and n == cur['printed'] and not any(l.strip() for l in lines[:i - 1]):
                     pass   # the § repeated at the top of a page
                 else:
-                    if n != cnt: misprint.append('%s.%d: § %d marked %d (scan %d, p. %s)' % (ROMB[book], chap, cnt, n, s, printed))
-                    cur = new('%s.%d.%d' % (ROMB[book], chap, cnt), 'section', cnt, printed=n)
+                    if n != cnt: misprint.append('%s.%d: § %d follows %d §§ (scan %d, p. %s)' % (ROMB[book], chap, n, cnt - 1, s, printed))
+                    cur = new('%s.%d.%d' % (ROMB[book], chap, n), 'section', n, printed=n)
             elif kind == 'ANNOTATA':
                 if notes_of: close_notes()
                 mode = 'ANN'; notes_of = [(book, chap)]; note = None
