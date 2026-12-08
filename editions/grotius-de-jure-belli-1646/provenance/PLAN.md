@@ -37,6 +37,6 @@ Options:
 - [ ] 3. Sources: GRO24, Cicero, Seneca, Digest I.
 - [ ] 4. Reuse: Cicero and Seneca (Latin against Latin).
 - [ ] 5. Divergences: to decide after step 4.
-- [ ] 6. Incoming links: the tables that point to GRO24.
+- [x] 6. Incoming links: the tables that point to GRO24. Done 2026-12-08: `link_editions.py` links 1,941 of their 2,585 rows to the Latin § that GRO24 translates (`tools/transcription/jbp_map.py`). Rows on Barbeyrac's notes and preface get none.
 - [ ] 7. Build; English layer and flags; glosses (Greek); catalogue; checks; changelog.
 - [ ] Cost: agent calls and tokens per step.
