@@ -31,10 +31,19 @@ def fold(s):
     s = re.sub(r'<[^>]+>|\[[^\]]*\]', ' ', s.replace('ſ', 's')).lower()
     s = ''.join(unicodedata.normalize('NFD', c)[0] for c in s)
     return re.sub(r'[^a-zα-ω]+', ' ', s.replace('æ', 'ae').replace('œ', 'oe')).strip()
+PAGEFIX = {401: 367}   # misprinted page numbers: p. 367 prints "467"
 def pages():
+    """The pages in the order of the book. The Naples scan holds some leaves twice (repeat_of: left out) and puts pp. 465-481
+    out of order (scans 517-546); from scan 33 (p. 1) the pages are taken in the order of their printed numbers."""
     f = os.path.join(ROOT, 'texts', TID, 'JBP46.json')
-    if os.path.exists(f): return json.load(open(f))['pages']
-    return [json.load(open(x)) for x in sorted(glob.glob(WORK + '/tr/JBP46/s*.json'))]
+    P = json.load(open(f))['pages'] if os.path.exists(f) else [json.load(open(x)) for x in sorted(glob.glob(WORK + '/tr/JBP46/s*.json'))]
+    P = [p for p in sorted(P, key=lambda p: int(p['scan'])) if not p.get('repeat_of')]
+    keys, last = [], 0
+    for p in P:
+        s = int(p['scan']); pg = (p.get('page') or '').strip()
+        if s < 33: keys.append((0, s, 0)); continue
+        n = PAGEFIX.get(s) or (int(pg) if pg.isdigit() else last + 0.5); last = n; keys.append((1, n, s))
+    return [p for k, p in sorted(zip(keys, P), key=lambda x: x[0])]
 MARK = re.compile(r'<<(DEDICATIO|PROLEGOMENA|P|LIBER|CAPUT|SUMMARIUM|§|ANNOTATA|NOTA)(?: (\d+))?>>$')
 secs, titles, summ, misprint, problems = [], {}, {}, [], []
 cur = None; mode = None; book = chap = 0; prol = 0; note = None; notes_of = []   # notes_of: the annotations of the chapter being read
@@ -53,12 +62,16 @@ def close_notes():
     units = [x for x in secs if x['kind'] == 'section' and x['book'] == notes_of[0][0] and x['chap'] == notes_of[0][1]] if notes_of else []
     last = None
     for (b, c), n in notes_of[1:] if notes_of else []:
-        lemma = fold(n['text'].split(']')[0]).split()[:4]; lem = ' '.join(lemma)
+        lemma = fold(reading(n['text'].split(']')[0])).split()[:4]; lem = ' '.join(lemma)
         if n.get('ref'):
             k = rom(n['ref']); t = [x for x in units if x['para'] == k]
             if not t: problems.append('%s.%d: annotation names § %d, which is not there: %s' % (ROMB.get(b, 'Prol'), c, k, lem)); t = [last] if last else []
         elif b == 0:
-            t = [x for x in units if lem and lem in fold(' '.join(r[1] for r in x['raw'] if r[0] == 't')) and (last is None or x['para'] >= last['para'])]
+            t = []
+            for w in (4, 3, 2):   # the lemma's first words, fewer where the reading differs
+                l2 = ' '.join(lemma[:w])
+                t = [x for x in units if l2 and l2 in fold(reading('\n'.join(r[1] for r in x['raw'] if r[0] == 't'))) and (last is None or x['para'] >= last['para'])]
+                if t: break
             if not t: problems.append('Prolegomena: lemma not found: %s' % lem); t = [last] if last else []
         else: t = [last] if last else []
         if not t: problems.append('%s.%d: annotation with no §: %s' % (ROMB.get(b, 'Prol'), c, lem)); continue
@@ -66,7 +79,7 @@ def close_notes():
     notes_of = []
 VOL = 'JBP46'
 for p in pages():
-    if p.get('repeat_of') or p.get('kind') in ('blank', 'title', 'other') and not re.search(r'<<\w', p.get('body', '')): continue
+    if p.get('kind') in ('blank', 'title', 'other') and not re.search(r'<<\w', p.get('body', '')): continue
     s = int(p['scan']); printed = (p.get('page') or '').strip(); body = p.get('body', '')
     lines = body.rstrip().split('\n'); norm = lambda x: re.sub(r'<[^>]+>|\s', '', x).replace('ſ', 's')
     if len(lines) > 1 and p.get('catch') and norm(lines[-1]) == norm(p['catch']): lines = lines[:-1]

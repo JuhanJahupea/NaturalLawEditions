@@ -48,3 +48,18 @@ if __name__ == '__main__':
     doubt = [(p['scan'], len(re.findall(r'\[[^\]\n]{0,40}\]', p.get('body', '') + ' '.join(m['text'] for m in p.get('margin', []))))) for p in P]
     doubt = sorted([d for d in doubt if d[1]], key=lambda d: -d[1])
     print('marks of doubt:', sum(d[1] for d in doubt), 'on', len(doubt), 'pages; most', doubt[:20])
+    # annotations whose <<NOTA>> marker is missing: in the annotations, a line that opens with a lemma closed by "]"
+    mode = None; miss = []; closed = True
+    for p in P:
+        L = p.get('body', '').split('\n')
+        for i, ln in enumerate(L):
+            m = re.match(r'<<(\w+|§)', ln)
+            if m:
+                k = m.group(1); mode = 'ANN' if k in ('ANNOTATA', 'NOTA') else (mode if k in ('P',) else 'TEXT')
+                if k == 'NOTA': closed = False
+                continue
+            t = re.sub(r'\[[^\]\n]{0,40}\]', '', ln)
+            if mode == 'ANN' and re.match(r'(<i>)?[^\]<>]{2,90}(</i>)?\s*\]', t):
+                if closed: miss.append((p['scan'], i + 1, ln[:40]))
+                closed = True
+    print('lemmas without <<NOTA>>:', len(miss), miss[:40])
