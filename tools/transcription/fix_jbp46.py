@@ -4,6 +4,8 @@
 #     - Greek is set upright: the readers' <i> around Greek words is taken off (an italic span that holds Greek and Latin keeps
 #       its Latin in italics).
 #     - A space before a comma is taken out (the rules: "Do not keep an irregular space before a comma").
+#     - On pages without a second reading, an italic word with ſ whose form with f is the book's usual form ("ſidei" for
+#       "fidei"): the italic f and ſ look alike in the reduced images.
 #     - A Cyrillic letter typed for its Latin look-alike (с, і) is set as the Latin letter.
 #     - A numeral in small capitals read in mixed case ("vII", "xxIII"), or in lower case after lib., libro, c., cap., l., tit.
 #       ("libro xxi"), is set in capitals, as the rules ask (the second readers found these numerals in small capitals).
@@ -89,6 +91,28 @@ for s, p in P.items():
         if w != m['text']: counts['numeral case'] += 1; m['text'] = w
     v = p['body']; w = re.sub(r'(?<=[pP]o)sſ|(?<=[eiæ])sſ(?=[eiu])', 'ſſ', v)
     if w != v: counts['sſ'] += len(re.findall('sſ', v)) - len(re.findall('sſ', w)); log.append((s, 'sſ', re.findall(r'\w*sſ\w*', v))); p['body'] = w
+# --- italic f read as long s: on pages without a second reading, an italic word with ſ whose form with f is the book's usual
+#     form (3 times or more, 3 times as often) and which never stands in roman type; line-end fragments left alone
+words = collections.Counter(); roman = collections.Counter()
+for p in P.values():
+    b = re.sub(r'-\n\S+', ' ', p['body']); b = re.sub(r'\S+-\n', ' ', b)
+    for w in re.findall(r'[A-Za-zſæœ]+', b): words[w] += 1
+    for w in re.findall(r'[A-Za-zſæœ]+', re.sub(r'<i>.*?</i>', ' ', b, flags=re.S)): roman[w] += 1
+KEEP = {'Hieroſolymis', 'ſata', 'ſeris', 'ſere'}
+def f_for_s(m):
+    w = m.group(0)
+    if w in KEEP or roman[w]: return w
+    for i, ch in enumerate(w):
+        v = w[:i] + 'f' + w[i + 1:]
+        if ch == 'ſ' and words[v] >= 3 and words[v] >= 3 * words[w]: return v
+    return w
+for s, p in P.items():
+    if p.get('checked'): continue
+    def ital(m): return re.sub(r'(?<![\w-])[A-Za-zſæœ]*ſ[A-Za-zſæœ]*(?![\w-])', f_for_s, m.group(0))
+    w = re.sub(r'<i>.*?</i>', ital, p['body'], flags=re.S)
+    if w != p['body']:
+        d = [(a, b) for a, b in zip(re.findall(r'\S+', p['body']), re.findall(r'\S+', w)) if a != b]
+        counts['italic f'] += len(d); log.append((s, 'f', d)); p['body'] = w
 # --- <<NOTA>> before lemmas without one
 mode = 'TEXT'
 for s in order:
