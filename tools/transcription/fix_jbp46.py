@@ -78,7 +78,7 @@ for s, p in P.items():
     w = p['body'].translate(CYR)
     if w != p['body']: counts['Cyrillic letter'] += sum(a != b for a, b in zip(p['body'], w)); p['body'] = w
     MIX = r'\b[ivxlc]+[IVXLC]+\b'   # a numeral in small capitals, its first letters read as lower case ("vII", "xxIII")
-    CTX = r'(\b(?:[Ll]ib|[Ll]ibro|[Cc]ap|[Cc]|[Ll]|[Tt]it)\.?\s+)([ivxl]{1,7})(?=[\s.,;:]|$)'   # "lib. xxi", "c. iv": small capitals too
+    CTX = r'(\b(?:[Ll]ib|[Cc]ap|[Cc]|[Ll]|[Tt]it)\.\s*|\b(?:[Ll]ibro|[Ll]ib|[Cc]ap)\s+)([ivxl]{1,7})(?=[\s.,;:]|$)'   # "lib. xxi", "c. iv": small capitals too
     v = p['body']; w = re.sub(CTX, lambda m: m.group(1) + m.group(2).upper(), v)
     if w != v: counts['numeral case'] += len(re.findall(CTX, v)); p['body'] = w
     for m in p.get('margin', []): m['text'] = re.sub(CTX, lambda x: x.group(1) + x.group(2).upper(), m['text'])
