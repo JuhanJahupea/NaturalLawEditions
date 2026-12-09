@@ -7,13 +7,17 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import WORK
 FIRST, LAST = 5, 612
 EN = {1: 417, 2: 231}
-def pages(): return [json.load(open(f)) for f in sorted(glob.glob(WORK + '/tr/HEI38/s*.json'))]
+def pages():
+    # the Getty pages, with the Naples copy's pp. 190-191 (HEI38N, scans 224-225) after Getty scan 225 (p. 189)
+    G = [dict(json.load(open(f)), vol='HEI38') for f in sorted(glob.glob(WORK + '/tr/HEI38/s*.json'))]
+    N = [dict(json.load(open(f)), vol='HEI38N') for f in sorted(glob.glob(WORK + '/tr/HEI38N/s*.json'))]
+    i = next((k + 1 for k, p in enumerate(G) if p['scan'] == 225), len(G)); return G[:i] + N + G[i:]
 if __name__ == '__main__':
-    P = pages(); print(len(P), 'page files;', dict(collections.Counter(p['kind'] for p in P)))
+    P = pages(); print(len(P), 'page files (HEI38N %d);' % sum(p['vol'] == 'HEI38N' for p in P), dict(collections.Counter(p['kind'] for p in P)))
     print('missing scans', [s for s in range(FIRST, LAST + 1) if not os.path.exists(WORK + '/tr/HEI38/s%04d.json' % s)])
-    seq = [(p['scan'], p['page']) for p in P if p['scan'] >= 37 and p['page'].isdigit()]
+    seq = [(p['scan'], p['page']) for p in P if p['scan'] >= 37 and p['page'].isdigit() and not p.get('repeat_of')]
     print('printed pages %d (%s-%s); steps other than +1:' % (len(seq), seq[0][1] if seq else '', seq[-1][1] if seq else ''),
-          [(a, b) for a, b in zip(seq, seq[1:]) if int(b[1]) != int(a[1]) + (b[0] - a[0])])
+          [(a, b) for a, b in zip(seq, seq[1:]) if int(b[1]) != int(a[1]) + 1])
     print('pages without a number from scan 38:', [p['scan'] for p in P if p['scan'] >= 38 and not p['page'].strip() and p['kind'] == 'text'])
     book = 0; secs = collections.defaultdict(list); marks = collections.Counter(); chaps = collections.defaultdict(list)
     for p in P:

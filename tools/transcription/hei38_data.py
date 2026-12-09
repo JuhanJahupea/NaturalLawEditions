@@ -1,8 +1,11 @@
 # hei38_data.py <out data.json>: Heineccius, Elementa iuris naturae et gentium (Halle 1738), from the page transcription
-# (texts/heineccius-elementa-1738/HEI38.json, the Getty copy, archive.org gottlheineccii00hein; work/tr/HEI38 before export)
+# (texts/heineccius-elementa-1738/HEI38.json, the Getty copy, archive.org gottlheineccii00hein; HEI38N.json, pp. 190-191 from the Naples copy,
+# archive.org bub_gb_QeiUgZDCT_4C, which the Getty copy lacks; work/tr/HEI38 and HEI38N before export)
 # to a working-edition data.json for tools/convert_heineccius_elementa_1738.py.
 #  - Units: Ded (the dedication); Praef.<n> (paragraph n of the preface); I.<n> and II.<n> (§ n of the book: the §§ run
-#    through each book; chap = the chapter, in Roman numerals). The table of chapters is left out.
+#    through each book; chap = the chapter, in Roman numerals). A § is numbered by its place in the book, as in the English of
+#    1741: the print skips some numbers and repeats or misprints others; the printed numeral stays in the text, and the
+#    misprints are listed. The table of chapters is left out.
 #  - Titles: the book's heading (I, II) and each chapter's (I.II = Liber I, caput II).
 #  - The marginal summaries of a § are its margin. Notes of a §: Heineccius's notes (mark "*"), in order; a note continued
 #    on the next page is joined to it.
@@ -15,6 +18,7 @@ TID = 'heineccius-elementa-1738'
 VOL = 'HEI38'
 PB = '<span class="pb" data-pg="%s:%d"> p. %s </span>'
 ROMB = {1: 'I', 2: 'II'}
+def fromroman(t): return sum({'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100, 'D': 500}[c] * (-1 if j + 1 < len(t) and 'IVXLCD'.index(t[j + 1]) > 'IVXLCD'.index(c) else 1) for j, c in enumerate(t))
 def toroman(n):
     out = ''
     for v, r in ((100, 'C'), (90, 'XC'), (50, 'L'), (40, 'XL'), (10, 'X'), (9, 'IX'), (5, 'V'), (4, 'IV'), (1, 'I')):
@@ -30,9 +34,12 @@ def _helpers():
     return ns['esc'], ns['reading'], ns['balance']
 esc, reading, balance = _helpers()
 def pages():
-    f = os.path.join(ROOT, 'texts', TID, 'HEI38.json')
-    P = json.load(open(f))['pages'] if os.path.exists(f) else [json.load(open(x)) for x in sorted(glob.glob(WORK + '/tr/HEI38/s*.json'))]
-    P = [dict(p) for p in sorted(P, key=lambda p: int(p['scan'])) if not p.get('repeat_of')]
+    def load(v):
+        f = os.path.join(ROOT, 'texts', TID, v + '.json')
+        P = json.load(open(f))['pages'] if os.path.exists(f) else [json.load(open(x)) for x in sorted(glob.glob(WORK + '/tr/%s/s*.json' % v))]
+        return [dict(p, vol=v) for p in sorted(P, key=lambda p: int(p['scan'])) if not p.get('repeat_of')]
+    G, N = load('HEI38'), load('HEI38N')   # the Getty copy lacks pp. 190-191: the Naples copy's, after Getty scan 225 (p. 189)
+    i = next((k + 1 for k, p in enumerate(G) if p['scan'] == 225), len(G)); P = G[:i] + N + G[i:]
     # a § heading printed as the catchword at the foot of a page and again at the top of the next: the foot copy is dropped
     for a, b in zip(P, P[1:]):
         L = a.get('body', '').rstrip().split('\n'); m = re.match(r'<<§ (\d+)>>$', L[-2].strip()) if len(L) > 1 else None
@@ -53,7 +60,7 @@ def put(x, text, s, printed):
     if x['raw'] and x['raw'][-1][0] == 't' and x['raw'][-1][3] == s: x['raw'][-1] = ('t', x['raw'][-1][1] + '\n' + text, VOL, s)
     else: x['raw'].append(('t', text, VOL, s))
 for p in pages():
-    body = p.get('body', '')
+    VOL = p['vol']; body = p.get('body', '')
     if p.get('kind') in ('blank', 'title', 'other') and not re.search(r'<<\w', body): continue
     s = int(p['scan']); printed = (p.get('page') or '').strip()
     lines = body.rstrip().split('\n'); norm = lambda x: re.sub(r'<[^>]+>|\s', '', x).replace('ſ', 's')
@@ -72,12 +79,14 @@ for p in pages():
             elif kind == 'CAPUT': mode = 'HEAD'; chap = n; cur = None; head = '%s.%s' % (ROMB[book], toroman(chap)); titles[head] = ''
             elif kind == '§':
                 mode = 'TEXT'; note = None
-                prev = [x['para'] for x in secs if x['kind'] == 'section' and x['div'] == ROMB[book]]
-                if cur and cur['kind'] == 'section' and cur['div'] == ROMB[book] and n == cur['para'] and not any(l.strip() for l in lines[:i - 1]):
+                if cur and cur['kind'] == 'section' and cur['div'] == ROMB[book] and n == cur['mark'] and not any(l.strip() for l in lines[:i - 1]):
                     pass   # the § repeated at the top of a page
                 else:
-                    if n != (prev[-1] if prev else 0) + 1: misprint.append('%s: § %d follows § %d (scan %d, p. %s)' % (ROMB[book], n, prev[-1] if prev else 0, s, printed))
-                    cur = new('%s.%d' % (ROMB[book], n), 'section', ROMB[book], n)
+                    k = sum(1 for x in secs if x['kind'] == 'section' and x['div'] == ROMB[book]) + 1   # the § is numbered by its place
+                    r = re.match(r'(?:§\.?)?\s*([IVXLCDG]+)\s*[.,]', lines[i].strip().replace(' ', '')) if i < len(lines) else None
+                    v = fromroman(r.group(1).replace('G', 'C')) if r else None
+                    if v != k: misprint.append('%s.%d printed %s (%s scan %d, p. %s)' % (ROMB[book], k, lines[i].strip() if i < len(lines) else '?', VOL, s, printed))
+                    cur = new('%s.%d' % (ROMB[book], k), 'section', ROMB[book], k, mark=n)
             elif kind == 'NOTA':
                 if cur is None or cur['kind'] != 'section' or cur['div'] not in ('I', 'II'): problems.append('scan %d: note outside a §' % s); continue
                 t = '\n'.join(lines[i:i + 1])
@@ -121,10 +130,10 @@ for x in secs:
     x['notes'] = [{'mark': '*', 'html': balance(esc(reading(n['text']))).strip()} for n in x.pop('anns')]
     x['margin'] = ' '.join(re.sub(r'<[^>]+>', '', reading(t)).strip() for t in x.pop('margins'))
 titles = {k: re.sub(r'<[^>]+>', '', reading(v)).strip() for k, v in titles.items()}
-LINK = 'https://archive.org/details/gottlheineccii00hein/page/n{leaf}/mode/1up'
+LINK = {'HEI38': 'https://archive.org/details/gottlheineccii00hein/page/n{leaf}/mode/1up', 'HEI38N': 'https://archive.org/details/bub_gb_QeiUgZDCT_4C/page/n{leaf}/mode/1up'}
 for x in secs:
-    x['book'] = x.pop('div'); x['chap'] = str(x['chap']); x['para'] = str(x['para']); x['citedBy'] = []
-    for p in x['pages']: p['leaf'] = p['scan'] - 1; p['z'] = LINK.format(leaf=p['leaf'])
+    x.pop('mark', None); x['book'] = x.pop('div'); x['chap'] = str(x['chap']); x['para'] = str(x['para']); x['citedBy'] = []
+    for p in x['pages']: p['leaf'] = p['scan'] - 1; p['z'] = LINK[p['vol']].format(leaf=p['leaf'])
 json.dump({'sections': secs, 'rows': [], 'titles': titles, 'misprints': misprint, 'problems': problems}, open(OUT, 'w'), ensure_ascii=False, indent=1)
 print(len(secs), 'units', dict(collections.Counter(x['book'] for x in secs)), 'chapters', len([k for k in titles if k.count('.') == 1 and k != 'Praef']),
       'notes', sum(len(x['notes']) for x in secs), 'margins', sum(1 for x in secs if x['margin']), 'duplicates', dup[:10])
