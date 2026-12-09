@@ -1,0 +1,106 @@
+{
+ "format": "nle-edition/1",
+ "id": "heineccius-elementa-1738",
+ "version": "1.0",
+ "changed": "2026-12-09",
+ "author": "Johann Gottlieb Heineccius",
+ "title": "Elementa iuris naturae et gentium, commoda auditoribus methodo adornata",
+ "short": "Elementa iuris naturae et gentium · 1738",
+ "imprint": "Halae [Halle]: Impensis Orphanotrophei, 1738",
+ "date": "1738",
+ "lang": "la",
+ "witness": {
+  "copy": "Getty Research Institute (Internet Archive scan, archive.org gottlheineccii00hein)",
+  "contents": "Dedication to Prince Frederick of Denmark (scans 7–16), preface (17–32), Libri I–II (pp. 1–576, scans 37–612). The title page, the table of chapters and the index are left out.",
+  "note": "The base is the first edition, Halle 1738, the text George Turnbull translated (London 1741). The §§ are numbered through each book; the units follow the printed numbers."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/heineccius-elementa-1738/HEI38.json); reading text with long s resolved and line-end hyphens joined; spelling, accents and the abbreviations as printed. Catchwords, signatures and running heads are left out. The marginal summaries of a § stand as its margin. Notes of a §: Heineccius's notes (*), in order.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Ded",
+   "label": "Dedicatio",
+   "chapterTitle": "Dedicatio",
+   "unitLabel": "Dedicatio",
+   "unitMark": "",
+   "cite": "{prefix}, dedication{page}."
+  },
+  {
+   "key": "Praef",
+   "label": "Praefatio",
+   "chapterTitle": "Praefatio",
+   "unitLabel": "Praef. {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface, paragraph {n}{unnum}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I",
+   "label": "Liber I",
+   "chapters": true,
+   "unitLabel": "I § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. I, cap. {chap}, § {n}{page}."
+  },
+  {
+   "key": "II",
+   "label": "Liber II",
+   "chapters": true,
+   "unitLabel": "II § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. II, cap. {chap}, § {n}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "A Methodical System of Universal Law (London 1741), George Turnbull's translation of the Latin of 1738, edited by Thomas Ahnert and Peter Schröder (Liberty Fund, 2008), p. {page}. Sentence alignment by machine.",
+   "toggle": false
+  }
+ ],
+ "viewer": {
+  "brand": "Heineccius, Elementa iuris naturae et gentium · 1738",
+  "start": "I.1",
+  "searchPlaceholder": "Search, or go to I 31, II 120",
+  "unitsWord": "§§",
+  "chapterWord": "Caput",
+  "unnumberedLabel": "no number in 1738 print",
+  "unnumberedTitle": "The preface's paragraphs carry no numbers; the number counts them.",
+  "citeUnnumbered": " (unnumbered in 1738)",
+  "citePrefix": "Heineccius, Elementa iuris naturae et gentium (Halle 1738)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/gottlheineccii00hein/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "HEI38": {
+    "label": "Getty copy",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^praef(?:atio)?\\.?\\s*(\\d+)$",
+    "id": "Praef.{1}"
+   },
+   {
+    "re": "^ded",
+    "id": "Ded"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:1|I)[\\s.,§]+(\\d+)$",
+    "id": "I.{1}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:2|II)[\\s.,§]+(\\d+)$",
+    "id": "II.{1}"
+   }
+  ]
+ }
+}
