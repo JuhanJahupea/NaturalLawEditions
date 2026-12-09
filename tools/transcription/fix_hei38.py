@@ -18,6 +18,8 @@ REPEAT = {234: 232, 235: 233}   # pp. 198-199 scanned twice
 FIXES = [   # (scan, field, old, new, why)
     (9, 'body', '<<DEDICATIO>>\n<i>SERENISSIME', '<i>SERENISSIME', 'the dedication opens on scan 7 (the address); the letter continues it'),
     (335, 'body', '<<§ 364>>\n§. CCCLXIIII.', '<<§ 363>>\n§. CCCLXIIII.', 'the next § (scan 336) is CCCLXIIII; this is 363 (English section ccclxiii)'),
+    (('HEI38N', 224), 'body', 'δ[?][?], εὐσεβεστάτης,', 'δρα, εὐσεβεστάτους,', 'image read (Scymnus: σφόδρα εὐσεβεστάτους)'),
+    (('HEI38N', 224), 'body', 'tradit lam-', 'tradit Iam-', 'image read (Iamblich.)'),
     (308, 'body', '<<§ 333>>\n§. CCCXXXIII.', '<<§ 334>>\n§. CCCXXXIII.', 'print repeats CCCXXXIII; the § is 334 (English section cccxxxiv)'),
 ]
 # keys (vol, scan); the Naples pp. 190-191 (HEI38N 224-225) stand after Getty scan 225 in the order of the § sequence
