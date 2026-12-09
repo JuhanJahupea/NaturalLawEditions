@@ -60,8 +60,59 @@
    "label": "English",
    "panelNote": "A Methodical System of Universal Law (London 1741), George Turnbull's translation of the Latin of 1738, edited by Thomas Ahnert and Peter Schröder (Liberty Fund, 2008), p. {page}. Sentence alignment by machine.",
    "toggle": false
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek in the Latin, in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Grotius or Pufendorf (De officio, or De jure naturae et gentium in Barbeyrac's French of the 1688 text) answers the question of the section and Heineccius answers it differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "A source answers this question differently",
+   "sourceTag": "Source",
+   "baseTag": "Heineccius",
+   "family": "G"
   }
  ],
+ "reuse": {
+  "baseTag": "Heineccius",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   },
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "S",
+    "label": "Seneca",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea"
+   }
+  ]
+ },
  "viewer": {
   "brand": "Heineccius, Elementa iuris naturae et gentium · 1738",
   "start": "I.1",
