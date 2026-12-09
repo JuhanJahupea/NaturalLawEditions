@@ -43,8 +43,7 @@ Options:
 
 ## Open
 
-- 149 glosses say the Greek is corrupt or cut off (their `note`). Some are misprints of 1646; others may be readings of the transcription. They are not read again.
-- Two flags mark a negative the English lacks: Prol.42 ("it may be lawful to resist it" for "ne vi resistere liceat") and II.20.20 ("why it ought" for "cur non debeat"). The Liberty Fund print (vol. 1, p. 113; vol. 2, p. 995) reads so; the print of 1738 is not checked.
+Archived 2026-12-09 in `docs/OPEN_PROBLEMS.md`; lists in `open.json`.
 
 ## Costs (measured)
 

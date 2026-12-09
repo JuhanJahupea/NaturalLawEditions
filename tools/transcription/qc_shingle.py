@@ -16,10 +16,13 @@ def fold(s):
 res = []
 for vol in sys.argv[1:]:
     pages, off = load(vol)
+    mp = '%s/scans/ocr/%s_map.json' % (B, vol)   # a scan-to-OCR-page map, where the OCR's extra leaves make the offset vary
+    MAP = {int(k): v for k, v in json.load(open(mp)).items()} if os.path.exists(mp) else None
     for f in sorted(glob.glob('%s/tr/%s/s*.json' % (B, vol))):
         d = json.load(open(f)); s = d['scan']; mine = fold(d.get('body', ''))
-        if len(mine) < 300 or not 0 <= s - 1 + off < len(pages): continue
-        o = fold(pages[s - 1 + off]); O = {o[i:i + 8] for i in range(len(o) - 7)}
+        i = MAP.get(s) if MAP is not None else s - 1 + off
+        if len(mine) < 300 or i is None or not 0 <= i < len(pages): continue
+        o = fold(pages[i]); O = {o[i:i + 8] for i in range(len(o) - 7)}
         M = [mine[i:i + 8] for i in range(0, len(mine) - 7, 4)]
         res.append((round(sum(m in O for m in M) / len(M), 2), vol, s))
     print(vol, 'offset', off)

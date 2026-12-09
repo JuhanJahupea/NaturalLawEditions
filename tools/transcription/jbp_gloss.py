@@ -1,4 +1,5 @@
-# jbp_gloss.py batches <dir> | merge <dir> <date>: English glosses of the Greek in Grotius, De iure belli ac pacis (1646).
+# jbp_gloss.py batches <dir> | merge <dir> <date> [--ed <edition id>]: English glosses of the Greek in Grotius, De iure belli ac pacis (1646),
+#  or in another Latin edition of the collection (--ed heineccius-elementa-1738, prompt GLOSS_PROMPT_HEI.md).
 #  - batches: every run of Greek (three Greek letters or more; spaces, accents and punctuation inside) in the text and the notes of
 #    each unit, with the 300 characters after it (where Grotius usually gives his own Latin version), in batches of about 100 runs:
 #    <dir>/in/gNNN.txt and <dir>/in/gNNN.json (the runs). Prompt: GLOSS_PROMPT_JBP.md.
@@ -7,7 +8,10 @@
 import sys, os, re, json, glob, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT
-ED = 'grotius-de-jure-belli-1646'
+ED = sys.argv[sys.argv.index('--ed') + 1] if '--ed' in sys.argv else 'grotius-de-jure-belli-1646'
+LEAD = {'grotius-de-jure-belli-1646': 'Grotius gives his own Latin version after most Greek passages. ',
+        'heineccius-elementa-1738': 'Heineccius often gives a Latin version after the Greek. '}
+SRC = {'grotius-de-jure-belli-1646': 'Grotius', 'heineccius-elementa-1738': 'Heineccius'}
 T = json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))
 G = r'[Ͱ-Ͽἀ-῿]'
 RUN = re.compile(r'(?:' + G + r'[Ͱ-Ͽἀ-῿̀-ͯ’᾽\'·;:,.\s]*)+')
@@ -49,8 +53,8 @@ else:
     for i, g in enumerate(items): g['id'] = 'g%d' % (i + 1)
     items = [dict({'id': g.pop('id')}, **g) for g in items]
     L = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'glosses', 'kind': 'glosses', 'date': DATE,
-         'description': "English translations of the Greek in the Latin, in the text and the notes. Grotius gives his own Latin version after most Greek passages. "
+         'description': "English translations of the Greek in the Latin, in the text and the notes. " + LEAD[ED] +
                         'at: the passage in the unit (part, start, end); lang: ISO 639 code; text: the passage; translation: English; source: the author and work, '
-                        'where Grotius names them; note: a doubtful reading. Found by script; translated by Claude Sonnet; not checked by hand.', 'items': items}
+                        'where %s names them; note: a doubtful reading. Found by script; translated by Claude Sonnet; not checked by hand.' % SRC[ED], 'items': items}
     json.dump(L, open(os.path.join(ROOT, 'editions', ED, 'layers', 'glosses.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
     print(dict(st), 'missing', len(set(R) - {x.get('id') for f in glob.glob(D + '/out/g*.json') for x in json.load(open(f)).get('glosses', [])}))

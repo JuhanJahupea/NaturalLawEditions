@@ -7,9 +7,12 @@ B = WORK
 R = ROOT
 IA = {'GRO24T1': 'le-droit-de-la-guerre-t-1-grotius', 'GRO24T2': 'le-droit-de-la-guerre-t-2',
       'PUF34T1': 'ledroitdelanatur01pufe', 'PUF34T2': 'ledroitdelanatur02pufe',
-      'DEV56T1': 'bub_gb_dDKCHraV9BoC', 'DEV56T2': 'bub_gb_unXpgRJJud0C', 'OFF73': 'bub_gb_ogpvvNQzwfwC', 'JBP46': 'bub_gb_9GTcjhD3wRgC'}
+      'DEV56T1': 'bub_gb_dDKCHraV9BoC', 'DEV56T2': 'bub_gb_unXpgRJJud0C', 'OFF73': 'bub_gb_ogpvvNQzwfwC', 'JBP46': 'bub_gb_9GTcjhD3wRgC',
+      'HEI38': 'gottlheineccii00hein', 'HEI38N': 'bub_gb_QeiUgZDCT_4C'}
 # volumes transcribed from a first scan other than 1 (the leaves before it are the binding and blank leaves)
-FIRST = {'JBP46': 9}
+FIRST = {'JBP46': 9, 'HEI38': 5}
+# archive.org volumes of which only some scans are transcribed (pages missing from the base copy)
+PART = {'HEI38N'}
 # volumes from MDZ, of which only some canvases are transcribed (scan = MDZ canvas)
 MDZ = {'OFF73B': 'bsb11706778'}
 KEYS = ['scan', 'kind', 'page', 'head', 'margin', 'body', 'notes', 'catch', 'catch_notes', 'sig', 'notes_scan']
@@ -28,6 +31,8 @@ for vol in vols:
     scans = [p['scan'] for p in pages]
     if vol in MDZ:
         src = {'source': 'MDZ', 'item': MDZ[vol], 'url': 'https://www.digitale-sammlungen.de/view/' + MDZ[vol], 'pages': len(pages)}
+    elif vol in PART:
+        src = {'source': 'archive.org', 'item': IA[vol], 'url': 'https://archive.org/details/' + IA[vol], 'pages': len(pages), 'scans': scans}
     else:
         f0 = FIRST.get(vol, 1)
         assert scans == list(range(f0, f0 + len(scans))), (vol, 'gap')
