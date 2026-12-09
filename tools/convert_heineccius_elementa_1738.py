@@ -9,9 +9,19 @@ DATA = sys.argv[1]
 ED = 'heineccius-elementa-1738'
 MAN = load(os.path.join(ROOT, 'editions', ED, 'edition.json'))
 D = load(DATA)
-TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse passes
+TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse and divergence passes
+    ('JBP46', 'grotius-de-jure-belli-1646', 'Hugo Grotius', 'De iure belli ac pacis libri tres', 'Amstelaedami [Amsterdam]: Ioannes Blaeu, 1646', '1646', 'la',
+     'The grotius-de-jure-belli-1646 edition of this collection.'),
+    ('OFF73', 'pufendorf-de-officio-1673', 'Samuel Pufendorf', 'De officio hominis et civis juxta legem naturalem libri duo', 'Londini Scanorum [Lund]: Adam Junghans, 1673', '1673', 'la',
+     'The pufendorf-de-officio-1673 edition of this collection.'),
+    ('CIC', 'cicero-latin', 'Marcus Tullius Cicero', 'Speeches, rhetorical and philosophical works, letters', 'Perseus Digital Library; The Latin Library', '1st c. BC', 'la',
+     'Perseus Digital Library (TEI, CC BY-SA 4.0); De legibus from The Latin Library (tools/transcription/latin_sources.py).'),
+    ('SEN', 'seneca-latin', 'Lucius Annaeus Seneca', 'Tragedies, dialogues, De beneficiis, De clementia, Epistulae, Naturales quaestiones', 'Perseus Digital Library; The Latin Library', '1st c. AD', 'la',
+     'Perseus Digital Library (TEI, CC BY-SA 4.0); the Dialogi and Naturales quaestiones from The Latin Library (tools/transcription/latin_sources.py).'),
+    ('PUF34', 'pufendorf-barbeyrac-1734', 'Samuel Pufendorf', 'Le droit de la nature et des gens, trad. Jean Barbeyrac', 'Amsterdam, 1734. 2 vols', '1734', 'fr',
+     "Vision transcription (texts/pufendorf-barbeyrac-1734/). Barbeyrac's notes are credited to Barbeyrac (family Bb)."),
 ]
-EXTRA = {}
+EXTRA = {t: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t, t)} for t in ('grotius-de-jure-belli-1646', 'pufendorf-de-officio-1673')}
 
 titles = {k: html.unescape(re.sub(r'<[^>]+>', '', v)) for k, v in D['titles'].items()}
 
@@ -38,7 +48,7 @@ if div:
           'items': div}, os.path.join(ROOT, 'editions', ED, 'layers', 'divergences.json'))
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
 cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
-provenance(ED, 'texts/heineccius-elementa-1738/HEI38.json via tools/transcription/hei38_data.py', [('data.json', DATA)])
+provenance(ED, 'texts/heineccius-elementa-1738/HEI38.json and HEI38N.json via tools/transcription/hei38_data.py', [('data.json', DATA)])
 entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'authorShort': 'Heineccius', 'title': MAN['title'], 'short': MAN['short'],
          'imprint': MAN['imprint'], 'date': MAN['date'], 'lang': MAN['lang'], 'status': 'working edition', 'menu': 'Heineccius, Elementa iuris naturae et gentium 1738'}
 used = {c['to'] for c in cat_reuse}

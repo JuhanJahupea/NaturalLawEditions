@@ -33,6 +33,17 @@ def _helpers():
         m = re.search(r'^def %s\(.*?(?=^\S)' % name, src, re.S | re.M); exec(m.group(0), ns)
     return ns['esc'], ns['reading'], ns['balance']
 esc, reading, balance = _helpers()
+_reading = reading
+def reading(t):   # an italic that opens or closes at a line-end hyphen is moved to the edge of the word
+    t = re.sub(r'(\w+)-\n<i>', r'<i>\1-\n', t); t = re.sub(r'-</i>\n(\w+)', r'-\n\1</i>', t)
+    return flat_i(_reading(t))
+def flat_i(t):   # an italic opened while one is open (a reader who left it open at a page end) is the same italic; a stray close is dropped
+    out, d, k = [], 0, 0
+    for m in re.finditer(r'</?i>', t):
+        out.append(t[k:m.start()]); k = m.end()
+        if m.group() == '<i>' and d == 0: out.append('<i>'); d = 1
+        elif m.group() == '</i>' and d == 1: out.append('</i>'); d = 0
+    return ''.join(out) + t[k:] + ('</i>' if d else '')
 def pages():
     def load(v):
         f = os.path.join(ROOT, 'texts', TID, v + '.json')
@@ -100,6 +111,7 @@ for p in pages():
         if mode == 'PRAEF' and cur is None:
             titles['Praef'] = (titles['Praef'] + ' ' + ln.strip()).strip(); continue
         if mode == 'NOTE':
+            if cur['pages'][-1]['scan'] != s: cur['pages'].append({'vol': VOL, 'scan': s, 'printed': printed})   # a note runs onto this page
             note['text'] += ('\n' if note['text'] else '') + ln; at_line[i] = cur; continue
         if cur is None: continue
         put(cur, ln, s, printed); at_line[i] = cur
