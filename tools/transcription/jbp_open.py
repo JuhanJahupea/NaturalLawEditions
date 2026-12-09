@@ -1,9 +1,13 @@
-# jbp_open.py: writes editions/grotius-de-jure-belli-1646/provenance/open.json, the cases left open in version 1.1:
-# the glosses whose note doubts the Greek, and the marks of doubt left in the transcription. Lists only; nothing is changed.
-import json, re
-ED = 'editions/grotius-de-jure-belli-1646/'
+# jbp_open.py [heineccius-elementa-1738]: writes editions/<edition>/provenance/open.json, the cases left open: the glosses whose
+# note doubts the Greek, and the marks of doubt left in the transcription. Lists only; nothing is changed. Default: Grotius 1646.
+import json, re, sys
+EID = sys.argv[1] if len(sys.argv) > 1 else 'grotius-de-jure-belli-1646'
+C = {'grotius-de-jure-belli-1646': ('1.1', ['JBP46'], "Grotius's", '1646', 'bub_gb_9GTcjhD3wRgC'),
+     'heineccius-elementa-1738': ('1.1', ['HEI38', 'HEI38N'], "Heineccius's", '1738', 'gottlheineccii00hein (HEI38) or bub_gb_QeiUgZDCT_4C (HEI38N)')}[EID]
+ED = 'editions/%s/' % EID
 G = json.load(open(ED + 'layers/glosses.json'))['items']
-T = json.load(open('texts/grotius-de-jure-belli-1646/JBP46.json'))['pages']
+# repeated scans count for Grotius, as in version 1.1 of its list; the volume is named where there are two
+T = [dict(p, vol=v) for v in C[1] for p in json.load(open('texts/%s/%s.json' % (EID, v)))['pages'] if EID == 'grotius-de-jure-belli-1646' or not p.get('repeat_of')]
 BAD = re.compile(r'transcri|corrupt|garbled|damaged|faulty|cut off|truncat|misprint|error', re.I)
 greek = [{'gloss': g['id'], 'unit': g['unit'], 'part': g['at'][0][0], 'text': g['text'], 'note': g['note']}
          for g in G if BAD.search(g.get('note', ''))]
@@ -17,12 +21,12 @@ for p in T:
             v = '\n'.join(x['text'] if isinstance(x, dict) else str(x) for x in v) if isinstance(v, list) else v
         for m in MARK.finditer(v):
             a, b = max(0, m.start() - 40), m.end() + 40
-            doubt.append({'scan': p['scan'], 'page': p.get('page', ''), 'field': field, 'mark': m.group(),
+            doubt.append(({'vol': p['vol']} if len(C[1]) > 1 else {}) | {'scan': p['scan'], 'page': p.get('page', ''), 'field': field, 'mark': m.group(),
                           'context': v[a:b].replace('\n', ' ')})
-out = {'edition': 'grotius-de-jure-belli-1646', 'version': '1.1', 'date': '2026-12-09',
-       'description': 'Cases left open. greek: glosses whose note says the Greek is corrupt or cut off, in the 1646 print or in the transcription; '
-                      'the sense was taken from Grotius\'s Latin. doubt: marks of doubt the readers left in the transcription ("[?]", "[...]", "[word?]", "[Hebrew]", "[Greek]"); '
-                      'scan: the page of the archive.org PDF bub_gb_9GTcjhD3wRgC. Neither list has been read again against the images.',
+out = {'edition': EID, 'version': C[0], 'date': '2026-12-09',
+       'description': 'Cases left open. greek: glosses whose note says the Greek is corrupt or cut off, in the %s print or in the transcription; '
+                      'the sense was taken from %s Latin. doubt: marks of doubt the readers left in the transcription ("[?]", "[...]", "[word?]", "[Hebrew]", "[Greek]"); '
+                      'scan: the page of the archive.org PDF %s. Neither list has been read again against the images.' % (C[3], C[2], C[4]),
        'greek': greek, 'doubt': doubt}
 json.dump(out, open(ED + 'provenance/open.json', 'w'), indent=1, ensure_ascii=False); open(ED + 'provenance/open.json', 'a').write('\n')
 print('greek', len(greek), 'doubt', len(doubt), 'pages', len({d['scan'] for d in doubt}))

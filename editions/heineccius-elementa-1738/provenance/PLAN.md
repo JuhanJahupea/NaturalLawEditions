@@ -33,11 +33,33 @@ Options:
 ## Checklist
 
 - [x] 0. Witness: Halle 1738, Getty copy; second copies; English PDF found.
-- [ ] 1. Transcription (Claude Sonnet, `lean-reader`), QC against the OCR, second reading of a sample, the worst pages and the Greek (Claude Opus).
-- [ ] 2. Units: dedication, preface, Liber, Caput, § (I.1 = Liber I, § 1; §§ run through each book); notes; English layer; gold set: Heineccius's citations of Grotius, Pufendorf, Cicero and Seneca.
-- [ ] 3. Sources: JBP46, OFF73, Cicero, Seneca.
-- [ ] 4. Reuse: Latin against Latin.
-- [ ] 5. Divergences: where Heineccius answers a question of Grotius or Pufendorf differently (he rejects Pufendorf's sociality as the principle of natural law).
-- [ ] 6. Incoming links: none expected; no table points to a Heineccius text.
-- [ ] 7. Build; English layer and flags; glosses (Greek); catalogue; checks; changelog.
-- [ ] Cost: agent calls and tokens per step.
+- [x] 1. Transcription (Claude Sonnet, `lean-reader`), QC against the OCR, second reading of a sample, the worst pages and the Greek (Claude Opus). Done 2026-12-09: `texts/heineccius-elementa-1738/`, 608 Getty scans and 2 Naples scans (pp. 190–191, missing from the Getty copy), 338 pages read twice, 1,044 corrections; see its README.
+- [x] 2. Units: dedication, preface, Liber, Caput, § (I.1 = Liber I, § 1; §§ run through each book); notes; English layer; gold set. Done 2026-12-09. Units: 650 (Ded, Praef.1, I.1–417, II.1–231), numbered by place; 241 §§ print another numeral (listed in the README). Version 1.0 built with the English layer (`tools/transcription/en_align_hei.py`). Gold set by script (`tools/transcription/hei_shared.py`, `work/hei_reuse/gold.json`): 231 mentions of Grotius (87), Pufendorf (54), Cicero (52) and Seneca (38).
+- [x] 3. Sources: JBP46, OFF73, Cicero, Seneca; PUF34 for divergences. Done 2026-12-09: all in the collection. Pufendorf's *De iure naturae et gentium* exists only in Barbeyrac's French (PUF34): it serves the divergences, not the Latin reuse pass.
+- [x] 4. Reuse: Latin against Latin. Done 2026-12-09: 132 rows (Grotius 47, *De officio* 15, Cicero 41, Seneca 29; 106 match, 26 possible). Step S: shared word runs, 166 candidates; step F: stems near the mentions no S row covers, 10 candidates. Claude Sonnet read 148 and dropped 44. 92 of the 231 mentions have a row in the same §.
+- [x] 5. Divergences: Grotius and Pufendorf. Done 2026-12-09: 47 in 41 §§ (Grotius 26, PUF34 13, OFF73 8; diverges 29, partly 18). Claude Sonnet screened 158 pairs from citations and reuse rows; Claude Opus read 55 and rejected 8. Among them: I.14 (natural law without God, against Grotius Prol. 11), I.22 (no voluntary law of nations, against Grotius II.8.1), I.75 (sociality not the principle, against Pufendorf II.3.15).
+- [x] 6. Incoming links: none. No table points to a Heineccius text.
+- [x] 7. Build; English layer and flags; glosses (Greek); catalogue; checks; changelog. Done 2026-12-09: version 1.1. Translation flags: 115 in 107 units, Claude Sonnet (`tools/transcription/en_flags.py --chars 70000`). Glosses: 376 Greek passages, Claude Sonnet. The catalogue lists the edition and its four reuse tables. `check_edition.js` OK for this edition, Grotius 1646 and *De officio* 1673; `check_links.js` reports only the 40 duplicate Wolff row ids it reported before.
+- [x] Cost: agent calls and tokens per step (below).
+
+## Open
+
+In `docs/OPEN_PROBLEMS.md`; lists in `open.json`.
+
+## Costs (measured)
+
+`python3 tools/agent_cost.py '<regex>' --since 2026-12-08`, API-equivalent prices. Tokens include cache reads. The three Opus verify agents stopped at the usage limit after writing their files; their last turns may be missing from the count.
+
+| Step | Agents | Tokens | Cost |
+|---|---|---|---|
+| 1. Transcription pilot (Claude Sonnet) | 1 | 0.09M | $0.24 |
+| 1. Transcription, 608 Getty scans (Claude Sonnet, `lean-reader`) | 38 | 13.36M | $26.36 |
+| 1. Transcription, 2 Naples scans (Claude Sonnet) | 1 | 0.05M | $0.09 |
+| 1. Second reading, 338 pages (Claude Opus, `lean-reader`) | 57 | 23.65M | $51.70 |
+| 4. Reuse check (Claude Sonnet) | 2 | 0.53M | $0.64 |
+| 5. Divergence screen (Claude Sonnet) | 5 | 0.74M | $1.26 |
+| 5. Divergence verify (Claude Opus) | 4 | 0.34M | $3.10 |
+| 7. Translation flags (Claude Sonnet) | 6 | 1.13M | $2.06 |
+| 7. Glosses (Claude Sonnet) | 2 | 0.36M | $0.64 |
+| 2–7. Units, English layer, reuse by script, build | main loop | — | — |
+| Total | 116 | 40.25M | $86.09 |

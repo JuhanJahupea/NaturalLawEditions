@@ -66,7 +66,7 @@ No. is the number in `docs/nlec-titles.json`.
 | 3 | 28 | Vattel, the early pieces Liberty Fund prints with *The Law of Nations* | 1747; 1765 (= 1760) | Done 2026-12-02: the *Dissertation* and the *Dialogue* joined the *Essai* edition (version 1.3). |
 | 4 | 8 | Pufendorf, *De officio hominis et civis* (1673) | Lund 1673 | Done: edition `pufendorf-de-officio-1673` (version 1.1, 2026-12-08), Latin transcribed (270 pages, Rome copy; p. 160 from Bamberg), with the 1716 English and its flags, reuse tables (842 rows), 13 divergences and Greek glosses. Barbeyrac's French transcribed (958 scans). |
 | 5 | 14 | Grotius, *De jure belli ac pacis* (1625) | Amsterdam 1646 | Done: edition `grotius-de-jure-belli-1646` (version 1.1, 2026-12-08), Latin transcribed (673 scans, Naples copy; 385 pages read twice), with Grotius's annotations and marginal citations, the 1738 English and its flags, reuse tables against Cicero and Seneca (424 rows), Greek glosses, links from the tables that cite Barbeyrac's French. No divergences. Barbeyrac's French transcribed (1,099 scans). |
-| 6 | 29 | Heineccius, *Elementa juris naturae et gentium* (1738) | Halle 1738 | Nothing. |
+| 6 | 29 | Heineccius, *Elementa juris naturae et gentium* (1738) | Halle 1738 | Done: edition `heineccius-elementa-1738` (version 1.1, 2026-12-09), Latin transcribed (608 scans, Getty copy; pp. 190–191 from the Naples copy; 338 pages read twice), with Heineccius's notes, the 1741 English and its flags, reuse tables against Grotius 1646, *De officio*, Cicero and Seneca (132 rows), divergences from Grotius and Pufendorf (47), Greek glosses. |
 | 7 | 16 | Cumberland, *De legibus naturae* (1672) | London 1672 | Barbeyrac's French of 1744 as archive.org text. |
 | 8 | 3 | Carmichael, *Supplementa et observationes* on Pufendorf (1724) | Edinburgh 1724 | Nothing. |
 | 9 | 24 | Hutcheson, *Philosophiae moralis institutio compendiaria* (1742) | Glasgow 1745 | Nothing. Liberty Fund prints the Latin; OLL holds it. |
@@ -156,7 +156,7 @@ Pilot of 2026-12-07 (`tools/transcription/pilot_score.py`, inputs in `work/pilot
 | 3 | Vattel, early pieces | 53 pages, 49 units (measured) | done 2026-12-02: 4.9M |
 | 4 | Pufendorf, *De officio* | 270 pages, 440 §§ in 35 chapters (measured) | ~10M; handoff: `docs/HANDOFF_RANK4.md`; measured 27.8M agent tokens with cache reads, $34.92 (transcription 5.5M, second reading 2.4M, reuse 15.4M, divergences 3.5M, flags 1.1M) |
 | 5 | Grotius, *De jure belli ac pacis* | 673 pages, 1,058 units (measured) | ~20M; measured 88.3M agent tokens with cache reads, $215.92 (transcription 35.1M, second reading 44.3M, units 0.4M, reuse check 0.5M, flags 4.9M, glosses 3.2M) |
-| 6 | Heineccius, *Elementa* | ~450 pages, ~700 §§ | ~13M |
+| 6 | Heineccius, *Elementa* | 610 pages, 650 units (measured) | ~13M; measured 40.3M agent tokens with cache reads, $86.09 (transcription 13.5M, second reading 23.7M, reuse check 0.5M, divergences 1.1M, flags 1.1M, glosses 0.4M) |
 | 7 | Cumberland, *De legibus naturae* | ~420 pages, ~400 units | ~9M |
 | 8 | Carmichael | ~500 pages, ~400 units | ~11M |
 | 9 | Hutcheson, *Institutio* (Latin from OLL) | ~350 pages, ~300 units | ~6M |

@@ -2,6 +2,13 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-09)
+
+- Reuse tables, Latin against Latin: 132 rows (106 match, 26 possible). Grotius, *De iure belli ac pacis* 1646: 47 rows (28 match; 19 possible, where both quote the same third author). Pufendorf, *De officio* 1673: 15 rows. Cicero: 41. Seneca: 29. The Grotius and Pufendorf rows name the unit of that edition. Shared word runs gave 166 candidates; stems near the citations no run covers gave 10 more (`tools/transcription/hei_shared.py`). Claude Sonnet read 148 of them (every short row, every Grotius or Pufendorf row under twelve matched words, 40 others) and dropped 44: stock phrases, bare legal citations, titles (`tools/transcription/hei_merge.py`). 92 of Heineccius's 231 mentions of Grotius, Pufendorf, Cicero or Seneca have a row in the same §. 54 mention Pufendorf; 31 of these cite *De iure naturae et gentium*, which the collection holds only in Barbeyrac's French.
+- Divergences: 47 in 41 §§ (diverges 29, partly 18; severity 3: 17, 2: 25, 1: 5). Grotius 26, Pufendorf's *De iure naturae et gentium* (Barbeyrac's French) 13, *De officio* 8. The pairs: the §§ that cite a section of these works or reuse it. Claude Sonnet screened 158 pairs; Claude Opus read the 55 it flagged and rejected 8 (`tools/transcription/hei_div.py`).
+- Translation flags: 115 in 107 units (shift 32, terminology 30, mistranslation 26, addition 11, omission 10, false friend 6), read by Claude Sonnet (`tools/transcription/TRANSLATE_CHECK_PROMPT_HEI.md`).
+- Glosses: English for 376 Greek passages in the text and the notes (`tools/transcription/jbp_gloss.py --ed heineccius-elementa-1738`), Claude Sonnet. 172 name their source where Heineccius names it. 84 carry a note; 16 of these say the Greek is corrupt, in the print or in the transcription (`provenance/open.json`).
+
 ## 1.0 (2026-12-09)
 
 First version. Built by `tools/transcription/hei38_data.py` and `tools/convert_heineccius_elementa_1738.py`.
