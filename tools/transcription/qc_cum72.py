@@ -10,7 +10,7 @@ SCANS = {'CUM72': [8, 9] + list(range(11, 18)) + list(range(19, 24)) + list(rang
 def load(vol): return [json.load(open(f)) for f in sorted(glob.glob(WORK + '/tr/%s/s*.json' % vol))]
 def latin():
     """The Latin pages in reading order: Berkeley front matter and Contenta, the Michigan Prolegomena, Berkeley from Caput I."""
-    B = load('CUM72'); M = load('CUM72M')
+    B = load('CUM72'); M = [p for p in load('CUM72M') if 'repeat_of' not in p]
     return [p for p in B if p['scan'] < 37] + M + [p for p in B if p['scan'] >= 37]
 def secs(P, open_re, close=None):
     """{chapter: [(§ n, scan)]}; chapter 0 = the Prolegomena or the Introduction."""
