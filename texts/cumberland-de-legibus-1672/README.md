@@ -1,0 +1,29 @@
+# Cumberland, *De legibus naturae disquisitio philosophica* (London: E. Flesher for N. Hooke, 1672), and Maxwell's English (London 1727)
+
+Page transcription of the first edition and of John Maxwell's English, made for the edition `cumberland-de-legibus-1672`.
+
+| File | Scans | Copy | Contents |
+|---|---|---|---|
+| `CUM72.json` | 448 (8–9, 11–17, 19–23, 25–458) | University of California, Berkeley (Robbins Collection), Internet Archive scan, archive.org delegibusnaturae00cumb | imprimatur, title, dedication to Sir Orlando Bridgeman (R. C.), Alloquium ad Lectorem (H. B.), Contenta, Capita I–IX (pp. 1–421), errata |
+| `CUM72M.json` | 37 (35–71) | University of Michigan, Google scan, archive.org delegibusnatura00cumbgoog | the Prolegomena, which the Berkeley copy lacks |
+| `MAX27.json` | 381 (205–585) | York University Libraries, Internet Archive scan, archive.org treatiseoflawsof00cumbuoft | Maxwell, *A Treatise of the Laws of Nature* (London 1727): the Contents, the Introduction (the Prolegomena), Chapters I–IX |
+
+Scan numbers are the pages of the archive.org PDF. Berkeley scans: 8 imprimatur (Samuel Parker, 25 July 1671); 9 title; 11–17 dedication; 19–23 Alloquium; 25–36 Contenta (transcribed, not in the edition); 37–457 the text, pp. 1–421; 458 errata (transcribed, not in the edition). Chapters begin at scans 37 (I), 106 (II), 197 (III), 208 (IV), 221 (V), 361 (VI), 372 (VII), 392 (VIII), 416 (IX). Michigan scans 58–59 repeat 56–57: they have `repeat_of` and are not used. Maxwell's own front matter (scans 9–204), his appendices (587–) and his index are not transcribed.
+
+## Method
+
+- Claude Sonnet subagents read each page image: the Latin by `tools/transcription/TRANSCRIBE_PROMPT_CUM72.md` (28 batches) and `TRANSCRIBE_PROMPT_CUM72M.md` (3 batches), the English by `TRANSCRIBE_PROMPT_MAX27.md` (24 batches, then 8 for the pages a usage limit left undone). The Latin is diplomatic: long s as ſ, line breaks and line-end hyphens kept, italics marked, Greek in its script, markers `<<DEDICATIO>>`, `<<ALLOQUIUM>>`, `<<CONTENTA>>`, `<<CONT n>>`, `<<PROLEGOMENA>>`, `<<CAPUT n>>`, `<<§ n>>`, `<<P>>`, `<<ERRATA>>`. The English is a reading text: one paragraph per line, long s as s, hyphens joined; Maxwell's footnotes and marginal summaries left out.
+- Two English pages, scans 331–332 (pp. 127–128, Harvey's case of a man who died of suppressed rage; the propagation of the species), stopped the Sonnet readers twice with a content filter. They were built from the PDF text layer, corrected word by word against the page image, with italics from the image (`notes_scan` says so).
+- `tools/transcription/fix_cum72.py`, run once after the first readers: a last body line that repeats the catchword (157 pages), Cyrillic look-alike letters, soft hyphens, combining strokes, "sſ" for "ſſ", ς inside a Greek word for στ, double spaces; 16 single corrections from the readers' reports. 172 pages changed.
+- `tools/transcription/fix_max27.py`, run once: 43 words broken at the foot of a page joined on the page where they begin; 354 opening quotation marks the 1727 printer repeats at the start of each line of a quotation (the readers of scans 560–575 kept them all); italics left open at a page foot closed there and reopened on the next page (14); a missing § marker (scan 429) and one misreading. 109 pages changed.
+- Second reading of the Latin (`tools/transcription/CHECK_PROMPT_CUM72.md`): Claude Opus read 153 pages (about 46,800 words) again, against full-resolution upper and lower halves of each page (`tools/transcription/halves.py`), in 20 batches. The pages: every Prolegomena page (the Michigan scan is dark and the type is italic); the front matter and the Contenta; the errata; every page with 8 Greek letters or more; every page with a mark of doubt; the pages whose catchword did not match the next page; the pages where a first reader reported a slip; the pages with the lowest agreement with the OCR. 393 corrections: words 101, accents 96, italics 56, long s 38, punctuation 35, Greek 27, markers 7, line-end hyphens 5, other 28. Applied by `tools/transcription/apply_check_cum72.py`; two by hand where an earlier correction had changed the line. The Prolegomena § on scan 60, which the first reader read as "XXIIII", prints "XXIII".
+- Marks of doubt left: Latin 5 on 5 pages (scan 200 "u[?]"; 322 "ac[?][?]mò", under a blot; 428 "Ci[v?]."; 458 the errata "a[?]."; Michigan 52 "[certum?]", "centum" or "certum" under heavy ink). English 35 on 21 pages, the worst on faint scans 363–364 and 383 ("[...]").
+- Checks (`tools/transcription/qc_cum72.py`): every scan has a file; printed pages 1–421; each Caput once; the §§ of each chapter in order, the Latin against the English; catchwords against the next page's first word. Agreement with the scan's OCR (`tools/transcription/qc_shingle.py`): Berkeley median 0.77, the lowest the errata (0.19), the Contenta and pages of Greek; Maxwell median 0.76. The Michigan scan has no text layer by page: against Google's OCR of the whole book its pages agree at a median of 0.61.
+
+## The print
+
+- Pagination misprints, confirmed on the images: scans 166–172 print 130, 133, 132, 133, 136, 137, 136 (for 130–136); scans 445–452 print 409, 409, 410, 412, 413, 411, 414, 416 (for 409–416). The transcription keeps the printed numbers.
+- Caput IX prints no § IX: § VIII (scan 424) is followed by § X (scan 427).
+- The first § of Capita I–V and VIII has no number; the text before § II is § 1.
+- Two states of the last Contenta page: the Berkeley copy (scan 36) has the catchword "CAPUT" and no Prolegomena; the Michigan copy has "PROLEG." and the Prolegomena.
+- Maxwell's §§ follow the Latin except in three places: he splits Latin II § 28 into his §§ 28–29 (so his §§ 30–31 are the Latin §§ 29–30); he joins Latin VIII §§ 12–17 into his §§ 12–13; he numbers Latin IX §§ 10–23 as §§ 9–14 (9 = 10–11, 10 = 12–13, 11 = 14–16, 12 = 17, 13 = 18–22, 14 = 23).
