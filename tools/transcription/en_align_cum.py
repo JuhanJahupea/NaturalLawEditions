@@ -7,7 +7,8 @@
 #  - Maxwell numbers most §§ as the Latin. Where he does not, a block of Latin §§ is aligned with a block of his (BLOCKS): he splits
 #    Latin II § 28 into his §§ 28-29, joins Latin VIII §§ 12-17 into his §§ 12-13, and Latin IX §§ 10-23 into his §§ 9-14
 #    (the 1672 print has no IX § 9). The English sentences of a block go to the Latin § of the sentences they align with.
-#  - The dedication and the Alloquium have no English: Maxwell did not translate them.
+#  - The dedication and the Alloquium have no English: Maxwell did not translate them. Maxwell's remarks after Chapters I-V and the
+#    half-title before Chapter I are left out.
 import sys, os, re, json, math, glob, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT, WORK
@@ -18,10 +19,18 @@ def mpages():
     f = os.path.join(ROOT, 'texts', ED, 'MAX27.json')
     P = json.load(open(f))['pages'] if os.path.exists(f) else [json.load(open(x)) for x in sorted(glob.glob(WORK + '/tr/MAX27/s*.json'))]
     return sorted(P, key=lambda p: int(p['scan']))
-EN = {}; cur = None; skip = 0; div = None
+# Maxwell's own remarks after Chapters I-V ("REMARK on Chap. I.", "General Remarks on Chap. II.", with an extract of Wollaston
+# after Chapter III) run to the next chapter: they are left out, § markers inside them too.
+EN = {}; cur = None; skip = 0; div = None; remark = False
 for p in mpages():
+    head = int(p['scan']) == 243
     for ln in p.get('body', '').split('\n'):
         st = ln.strip(); m = re.match(r'<<(CONTENTS|CONT|INTRODUCTION|CHAP|§)(?: (\d+))?>>$', st)
+        if re.match(r'(?i)(general\s+)?remarks?\s+on\s+chap', re.sub(r'<[^>]+>', '', st)): remark = True; continue
+        if remark and not (m and m.group(1) in ('CHAP', 'CONTENTS', 'CONT', 'INTRODUCTION')): continue
+        if m: head = False
+        if head: continue   # scan 243: the half-title before Chap. I
+        remark = False
         if m:
             k, n = m.group(1), int(m.group(2)) if m.group(2) else None
             if k in ('CONTENTS', 'CONT'): div = None; cur = None
@@ -138,7 +147,7 @@ for k, u in layer.items():
 L = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'english', 'kind': 'translation',
      'source': "Richard Cumberland, A Treatise of the Laws of Nature, made English from the Latin by John Maxwell (London: R. Phillips, 1727), "
                "the Introduction and Chapters I-IX, transcribed from the York University copy (archive.org treatiseoflawsof00cumbuoft). "
-               "Maxwell's dedication, preface, introductory essays, footnotes, marginal summaries, appendices and index are left out.",
+               "Maxwell's dedication, preface, introductory essays, remarks after Chapters I-V, footnotes, marginal summaries, appendices and index are left out.",
      'description': 'page: page of the 1727 print where the English § begins. sents: English sentences. fr: spans of the Latin sentences in the unit text. '
                     'align: groups [[Latin sentence indices], [English sentence indices]], by sentence length within each §, or within a block of §§ '
                     'where Maxwell numbers them otherwise (Latin II §§ 28-30, VIII §§ 12-17, IX §§ 10-23). flags: translation problems.',

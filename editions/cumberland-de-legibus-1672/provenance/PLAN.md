@@ -38,15 +38,35 @@ Options:
 ## Checklist
 
 - [x] 0. Witness: London 1672, Berkeley copy; Prolegomena from the Michigan copy; English from Maxwell 1727 (York copy).
-- [ ] 1. Transcription (Claude Sonnet, `lean-reader`): CUM72 (Berkeley scans 8–458), CUM72M (Michigan scans 35–71), MAX27 (York scans 205–585, text only). QC against the OCR; second reading (Claude Opus) of the worst Latin pages only.
-- [ ] 2. Units: dedication, Alloquium, Contenta, Prolegomena §§, Caput, § (I.1 = Caput I, § 1); English layer from MAX27; gold set of citations.
-- [ ] 3. Sources: JBP46, Cicero, Seneca.
-- [ ] 4. Reuse: Latin against Latin (Grotius, Cicero, Seneca).
-- [ ] 5. Divergences: Grotius.
-- [ ] 6. Incoming links: the Burlamaqui 1747 rows that cite CUM44 pages, if the CUM44 chunks can be placed in Cumberland's chapters and §§.
-- [ ] 7. Build; English flags; glosses (Greek); catalogue; checks; changelog.
-- [ ] Cost: agent calls and tokens per step.
+- [x] 1. Transcription (Claude Sonnet, `lean-reader`): CUM72 (Berkeley scans 8–458), CUM72M (Michigan scans 35–71), MAX27 (York scans 205–585, text only). QC against the OCR; second reading (Claude Opus) of the worst Latin pages only. Done 2026-12-10: `texts/cumberland-de-legibus-1672/`, 448 Berkeley scans, 37 Michigan scans, 381 Maxwell scans; 153 Latin pages read twice, 393 corrections; see its README. Two states of the last Contenta page: Berkeley has the catchword "CAPUT" and no Prolegomena, Michigan "PROLEG." and the Prolegomena. Michigan scans 58–59 repeat 56–57.
+- [x] 2. Units: dedication, Alloquium, Contenta, Prolegomena §§, Caput, § (I.1 = Caput I, § 1); English layer from MAX27; gold set of citations. Done 2026-12-10. Units: 229 (Ded, Allo.1–5, Prol.1–30, I–IX by printed §); the Contenta are not units. Version 1.0 built with the English layer (`tools/transcription/en_align_cum.py`; Maxwell's renumbered §§ aligned as blocks). Gold set by script (`tools/transcription/cum_shared.py`, `work/cum_reuse/gold.json`): 20 mentions of Cicero (12), Grotius (7) and Seneca (1).
+- [x] 3. Sources: JBP46, Cicero, Seneca. Done 2026-12-10: all in the collection.
+- [x] 4. Reuse: Latin against Latin (Grotius, Cicero, Seneca). Done 2026-12-10: 8 rows (Grotius 2, Cicero 3, Seneca 3; 6 match, 2 possible). Step S: 24 candidates; step F: 3. Claude Sonnet read all 27 and dropped 19. 6 of the 20 mentions have a row in the same §.
+- [x] 5. Divergences: Grotius. Done 2026-12-10: 2, both partly (Prol.1 against Prol. 41, the method of proof; VII.5 against II.2.2, the ground of property). Claude Sonnet screened 71 pairs (citations, reuse rows, Prol.1 by hand, 60 by vocabulary); Claude Opus read 5 and kept 2.
+- [x] 6. Incoming links: the Burlamaqui 1747 rows that cite CUM44 pages, if the CUM44 chunks can be placed in Cumberland's chapters and §§. Done 2026-12-10: the table has 19 rows; 11 placed by hand on Latin §§ (`tools/transcription/cum44_map.py`, read by `tools/link_editions.py`). 4 stand on Barbeyrac's preliminary discourse, 1 on his note; 3 quote phrases too short to place.
+- [x] 7. Build; English flags; glosses (Greek); catalogue; checks; changelog. Done 2026-12-10: version 1.1. Translation flags: 109 in 83 units, Claude Sonnet (`tools/transcription/en_flags.py --chars 70000`). Maxwell's remarks after Chapters I–V, which the first English layer carried at the end of I.35, II.30, III.4, IV.4 and V.58, are cut; those §§ were checked again. Glosses: 80 Greek passages, Claude Sonnet. The catalogue lists the edition and its three reuse tables. `check_edition.js` OK; `check_links.js` reports only the 40 duplicate Wolff row ids it reported before.
+- [x] Cost: agent calls and tokens per step (below).
 
 ## Open
 
-In `docs/OPEN_PROBLEMS.md`.
+In `docs/OPEN_PROBLEMS.md`; lists in `open.json`.
+
+## Costs (measured)
+
+`python3 tools/agent_cost.py '<regex>' --since 2026-12-09`, API-equivalent prices. Tokens include cache reads.
+
+| Step | Agents | Tokens | Cost |
+|---|---|---|---|
+| 0. Search for the OLL files (Claude Haiku) | 1 | 0.01M | $0.00 |
+| 1. Transcription pilot (Claude Sonnet) | 1 | 0.10M | $0.35 |
+| 1. Transcription, 448 Berkeley scans (Claude Sonnet, `lean-reader`) | 28 | 10.60M | $16.68 |
+| 1. Transcription, 37 Michigan scans (Claude Sonnet) | 3 | 1.09M | $1.80 |
+| 1. Transcription, 381 Maxwell scans (Claude Sonnet; batches 50–53 stopped at a content filter or the usage limit and were read again) | 33 | 6.48M | $14.21 |
+| 1. Second reading, 153 Latin pages (Claude Opus, `lean-reader`) | 20 | 10.74M | $20.39 |
+| 4. Reuse check (Claude Sonnet) | 1 | 0.12M | $0.14 |
+| 5. Divergence screen (Claude Sonnet) | 3 | 1.28M | $1.21 |
+| 5. Divergence verify (Claude Opus) | 1 | 0.09M | $0.47 |
+| 7. Translation flags (Claude Sonnet) | 9 | 3.23M | $3.84 |
+| 7. Glosses (Claude Sonnet) | 1 | 0.07M | $0.11 |
+| 1–7. Units, English layer, reuse by script, scans 331–332, incoming links, build | main loop | — | — |
+| Total | 101 | 33.81M | $59.19 |
