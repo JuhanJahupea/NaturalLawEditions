@@ -135,5 +135,21 @@ for tid, (ed, tomap, parts) in TRANSLATED.items():
             json.dump(tb, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
         if n: entry['repeats'] = ed
         print(entry['path'], 'rows', len(tb['rows']), 'translate', ed, n)
+# Barbeyrac's Cumberland (CUM44, 1744) has no § marks in its text layer: its rows are placed by hand (tools/transcription/cum44_map.py).
+import cum44_map
+for path_rel, rows in cum44_map.ROWS.items():
+    ed = 'cumberland-de-legibus-1672'
+    if ed not in editions: continue
+    entry = next(e for e in cat['reuse'] if e['path'] == path_rel); path = os.path.join(ROOT, path_rel); tb = load(path); n = 0
+    for r in tb['rows']:
+        r.pop('repeats', None); uid = rows.get(str(r['id']))
+        if uid: r['repeats'] = {'edition': ed, 'unit': uid, 'route': 'translation', 'score': 1.0}; n += 1
+    tb['repeatsNote'] = ('repeats: the unit of %s that the source passage translates (route "translation": placed by hand, '
+                         "tools/transcription/cum44_map.py). Rows on the translator's preliminary discourse and notes have none.") % ed
+    tb = {k: v for k, v in tb.items() if k != 'rows'} | {'rows': tb['rows']}
+    with open(path, 'w', encoding='utf-8') as f:
+        json.dump(tb, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
+    if n: entry['repeats'] = ed
+    print(path_rel, 'rows', len(tb['rows']), 'translate', ed, n)
 with open(os.path.join(ROOT, 'catalogue.json'), 'w', encoding='utf-8') as f:
     json.dump(cat, f, ensure_ascii=False, indent=2); f.write('\n')

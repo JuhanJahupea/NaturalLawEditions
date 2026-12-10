@@ -1,0 +1,252 @@
+{
+ "format": "nle-edition/1",
+ "id": "cumberland-de-legibus-1672",
+ "version": "1.1",
+ "changed": "2026-12-10",
+ "author": "Richard Cumberland",
+ "title": "De legibus naturae disquisitio philosophica, in qua earum forma, summa capita, ordo, promulgatio, & obligatio è rerum natura investigantur; quinetiam elementa philosophiae Hobbianae, cùm moralis tum civilis, considerantur & refutantur",
+ "short": "De legibus naturae · 1672",
+ "imprint": "Londini [London]: Typis E. Flesher, prostat verò apud Nathanaelem Hooke, 1672",
+ "date": "1672",
+ "lang": "la",
+ "witness": {
+  "copy": "University of California, Berkeley (Robbins Collection; Internet Archive scan, archive.org delegibusnaturae00cumb)",
+  "contents": "Dedication to Sir Orlando Bridgeman, signed R. C. (scans 11–17); Alloquium ad Lectorem, signed H. B. (19–23); Capita I–IX (pp. 1–421, scans 37–457). The Berkeley copy lacks the Prolegomena: they come from the University of Michigan copy (Google scan, archive.org delegibusnatura00cumbgoog, scans 35–71). The imprimatur, the title page, the Contenta (scans 25–36) and the errata (458) are left out of the units; they stay in the transcription.",
+  "note": "The base is the first edition, London 1672, the only edition printed in Cumberland's lifetime. Lübeck 1683 and Dublin 1720 reprint it; Maxwell translated it (London 1727) and Barbeyrac translated it into French (Amsterdam 1744). The units follow the printed § numbers: Caput IX prints no § IX."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/cumberland-de-legibus-1672/CUM72.json and CUM72M.json); reading text with long s resolved and line-end hyphens joined; spelling, accents and the abbreviations as printed. Catchwords, signatures and running heads are left out. The margin references of the dedication stand as its margin. The first § of most chapters has no number in the print; the text before a chapter's first numbered § is its § 1.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Ded",
+   "label": "Dedicatio",
+   "chapterTitle": "Dedicatio",
+   "unitLabel": "Dedicatio",
+   "unitMark": "",
+   "cite": "{prefix}, dedication{page}."
+  },
+  {
+   "key": "Allo",
+   "label": "Alloquium ad Lectorem",
+   "chapterTitle": "Alloquium ad Lectorem",
+   "unitLabel": "Allo. {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Alloquium ad Lectorem, paragraph {n}{unnum}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Prol",
+   "label": "Prolegomena",
+   "chapterTitle": "Prolegomena",
+   "unitLabel": "Prol. {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, Prolegomena, § {n}{page}."
+  },
+  {
+   "key": "I",
+   "label": "Caput I",
+   "chapterTitle": "Caput I. De Natura Rerum.",
+   "unitLabel": "I § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, cap. I, § {n}{unnum}{page}."
+  },
+  {
+   "key": "II",
+   "label": "Caput II",
+   "chapterTitle": "Caput II. De Naturâ humanâ, & rectâ Ratione.",
+   "unitLabel": "II § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, cap. II, § {n}{unnum}{page}."
+  },
+  {
+   "key": "III",
+   "label": "Caput III",
+   "chapterTitle": "Caput III. De Bono Naturali.",
+   "unitLabel": "III § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, cap. III, § {n}{unnum}{page}."
+  },
+  {
+   "key": "IV",
+   "label": "Caput IV",
+   "chapterTitle": "Caput IV. De Dictaminibus practicis.",
+   "unitLabel": "IV § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, cap. IV, § {n}{unnum}{page}."
+  },
+  {
+   "key": "V",
+   "label": "Caput V",
+   "chapterTitle": "Caput V. De Lege Naturæ ejúsque obligatione.",
+   "unitLabel": "V § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, cap. V, § {n}{unnum}{page}."
+  },
+  {
+   "key": "VI",
+   "label": "Caput VI",
+   "chapterTitle": "Caput VI. De iis quæ in Lege Naturæ generali continentur.",
+   "unitLabel": "VI § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, cap. VI, § {n}{unnum}{page}."
+  },
+  {
+   "key": "VII",
+   "label": "Caput VII",
+   "chapterTitle": "Caput VII. De origine Dominii & Virtutum Moralium.",
+   "unitLabel": "VII § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, cap. VII, § {n}{unnum}{page}."
+  },
+  {
+   "key": "VIII",
+   "label": "Caput VIII",
+   "chapterTitle": "Caput VIII. De virtutibus Moralibus sigillatim.",
+   "unitLabel": "VIII § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, cap. VIII, § {n}{unnum}{page}."
+  },
+  {
+   "key": "IX",
+   "label": "Caput IX",
+   "chapterTitle": "Caput IX. Consectaria.",
+   "unitLabel": "IX § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, cap. IX, § {n}{unnum}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "A Treatise of the Laws of Nature (London 1727), John Maxwell's translation of the Latin of 1672, p. {page}. Sentence alignment by machine; Maxwell numbers some §§ differently (Latin II §§ 28-30, VIII §§ 12-17, IX §§ 10-23).",
+   "toggle": false
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Grotius (De iure belli ac pacis, 1646) answers the question of the section and Cumberland answers it differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Grotius answers this question differently",
+   "sourceTag": "Grotius",
+   "baseTag": "Cumberland",
+   "family": "G"
+  }
+ ],
+ "reuse": {
+  "baseTag": "Cumberland",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "S",
+    "label": "Seneca",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Cumberland, De legibus naturae · 1672",
+  "start": "I.1",
+  "searchPlaceholder": "Search, or go to V 23, Prol 14",
+  "unitsWord": "§§",
+  "chapterWord": "Caput",
+  "unnumberedLabel": "no number in 1672 print",
+  "unnumberedTitle": "The print numbers neither the first § of most chapters nor the paragraphs of the Alloquium; the number counts them.",
+  "citeUnnumbered": " (unnumbered in 1672)",
+  "citePrefix": "Cumberland, De legibus naturae (London 1672)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/delegibusnaturae00cumb/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "CUM72": {
+    "label": "Berkeley copy",
+    "pageMark": ""
+   },
+   "CUM72M": {
+    "label": "Michigan copy",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/delegibusnatura00cumbgoog/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^prol(?:egomena)?\\.?\\s*§?\\s*(\\d+)$",
+    "id": "Prol.{1}"
+   },
+   {
+    "re": "^allo(?:quium)?\\.?\\s*(\\d+)$",
+    "id": "Allo.{1}"
+   },
+   {
+    "re": "^ded",
+    "id": "Ded"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:1|I)[\\s.,§]+(\\d+)$",
+    "id": "I.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:2|II)[\\s.,§]+(\\d+)$",
+    "id": "II.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:3|III)[\\s.,§]+(\\d+)$",
+    "id": "III.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:4|IV)[\\s.,§]+(\\d+)$",
+    "id": "IV.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:5|V)[\\s.,§]+(\\d+)$",
+    "id": "V.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:6|VI)[\\s.,§]+(\\d+)$",
+    "id": "VI.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:7|VII)[\\s.,§]+(\\d+)$",
+    "id": "VII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:8|VIII)[\\s.,§]+(\\d+)$",
+    "id": "VIII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:9|IX)[\\s.,§]+(\\d+)$",
+    "id": "IX.{1}"
+   }
+  ]
+ }
+}

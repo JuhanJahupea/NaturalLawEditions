@@ -1,9 +1,12 @@
-# jbp_open.py [heineccius-elementa-1738]: writes editions/<edition>/provenance/open.json, the cases left open: the glosses whose
+# jbp_open.py [heineccius-elementa-1738 | cumberland-de-legibus-1672]: writes editions/<edition>/provenance/open.json, the cases left open: the glosses whose
 # note doubts the Greek, and the marks of doubt left in the transcription. Lists only; nothing is changed. Default: Grotius 1646.
 import json, re, sys
 EID = sys.argv[1] if len(sys.argv) > 1 else 'grotius-de-jure-belli-1646'
 C = {'grotius-de-jure-belli-1646': ('1.1', ['JBP46'], "Grotius's", '1646', 'bub_gb_9GTcjhD3wRgC'),
-     'heineccius-elementa-1738': ('1.1', ['HEI38', 'HEI38N'], "Heineccius's", '1738', 'gottlheineccii00hein (HEI38) or bub_gb_QeiUgZDCT_4C (HEI38N)')}[EID]
+     'heineccius-elementa-1738': ('1.1', ['HEI38', 'HEI38N'], "Heineccius's", '1738', 'gottlheineccii00hein (HEI38) or bub_gb_QeiUgZDCT_4C (HEI38N)'),
+     'cumberland-de-legibus-1672': ('1.1', ['CUM72', 'CUM72M', 'MAX27'], "Cumberland's", '1672',
+                                    'delegibusnaturae00cumb (CUM72), delegibusnatura00cumbgoog (CUM72M) or treatiseoflawsof00cumbuoft (MAX27, Maxwell 1727)')}[EID]
+DATE = {'cumberland-de-legibus-1672': '2026-12-10'}.get(EID, '2026-12-09')
 ED = 'editions/%s/' % EID
 G = json.load(open(ED + 'layers/glosses.json'))['items']
 # repeated scans count for Grotius, as in version 1.1 of its list; the volume is named where there are two
@@ -12,6 +15,7 @@ BAD = re.compile(r'transcri|corrupt|garbled|damaged|faulty|cut off|truncat|mispr
 greek = [{'gloss': g['id'], 'unit': g['unit'], 'part': g['at'][0][0], 'text': g['text'], 'note': g['note']}
          for g in G if BAD.search(g.get('note', ''))]
 MARK = re.compile(r'\[[^\]\n]{0,40}\]')
+if EID == 'cumberland-de-legibus-1672': MARK = re.compile(r'\[(?:[^\]\n]{0,40}\?|\.\.\.|Hebrew|Greek)\]')   # the 1672 print has square brackets of its own
 doubt = []
 for p in T:
     for field in ('body', 'notes', 'margin'):
@@ -23,7 +27,7 @@ for p in T:
             a, b = max(0, m.start() - 40), m.end() + 40
             doubt.append(({'vol': p['vol']} if len(C[1]) > 1 else {}) | {'scan': p['scan'], 'page': p.get('page', ''), 'field': field, 'mark': m.group(),
                           'context': v[a:b].replace('\n', ' ')})
-out = {'edition': EID, 'version': C[0], 'date': '2026-12-09',
+out = {'edition': EID, 'version': C[0], 'date': DATE,
        'description': 'Cases left open. greek: glosses whose note says the Greek is corrupt or cut off, in the %s print or in the transcription; '
                       'the sense was taken from %s Latin. doubt: marks of doubt the readers left in the transcription ("[?]", "[...]", "[word?]", "[Hebrew]", "[Greek]"); '
                       'scan: the page of the archive.org PDF %s. Neither list has been read again against the images.' % (C[3], C[2], C[4]),
