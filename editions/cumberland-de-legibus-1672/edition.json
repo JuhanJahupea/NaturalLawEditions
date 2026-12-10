@@ -124,6 +124,19 @@
    "label": "English",
    "panelNote": "A Treatise of the Laws of Nature (London 1727), John Maxwell's translation of the Latin of 1672, p. {page}. Sentence alignment by machine; Maxwell numbers some §§ differently (Latin II §§ 28-30, VIII §§ 12-17, IX §§ 10-23).",
    "toggle": false
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Grotius (De iure belli ac pacis, 1646) answers the question of the section and Cumberland answers it differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Grotius answers this question differently",
+   "sourceTag": "Grotius",
+   "baseTag": "Cumberland",
+   "family": "G"
   }
  ],
  "reuse": {

@@ -87,7 +87,7 @@ def label(c): return 'verbatim' if c >= 0.8 else 'close paraphrase' if c >= 0.6 
 for r in keep: r['label'] = label(r['cov']); r['confidence'] = round(min(0.95, 0.45 + r['cov'] / 2), 2)
 json.dump(keep, open(os.path.join(OUT, 'rows_S.json'), 'w'), ensure_ascii=False, indent=0)
 # gold set
-WORKS = [('JBP', r'iur(?:e|\.)\s*bel|I\.\s*B\.|belli\s+ac\s+pac|prolegom', 'De iure belli ac pacis'), ('JBP', r'mare\s+lib', 'Mare liberum'),
+WORKS = [('JBP', r'[ij]ur(?:e|\.)\s*bel|I\.\s*B\.|belli\s+ac\s+pac|prolegom', 'De iure belli ac pacis'), ('JBP', r'mare\s+lib', 'Mare liberum'),
          ('PUF', r'offic', 'De officio hominis et civis'), ('PUF', r'iur(?:e|\.)\s*nat|I\.\s*N\.|nat\.\s*et\s*gent', 'De iure naturae et gentium'),
          ('PUF', r'elem', 'Elementa iurisprudentiae universalis'),
          ('CIC', r'off(?:ic|\.)', 'De officiis'), ('CIC', r'legib|de leg\.?\b', 'De legibus'), ('CIC', r'rep(?:ub|\.)', 'De re publica'),
