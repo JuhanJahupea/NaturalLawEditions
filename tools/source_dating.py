@@ -1,0 +1,59 @@
+# source_dating.py: the `dating` header of the reuse tables whose source text is dated after the edition (docs/FORMAT.md).
+# A table names its source by the text the collection holds. Where that text is a later printing, a later translation or a
+# later work, the row labels ("Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)") read as if a later book were the
+# source of an earlier one. The header gives the label the viewer shows instead (`work`), what the dates are and what the rows
+# show (`note`), and, where the edition can only have drawn on the original, `via: "original"`: the heritage graph then draws
+# the rows from the original (catalogue `original`), not from the translation. The rows themselves are left as they are.
+# Applied by tools/link_editions.py, which runs after every converter.
+DATING = {
+    ('pufendorf-de-officio-1673', 'pufendorf-barbeyrac-1734'): {
+        'work': "Pufendorf, De iure naturae et gentium (Lund 1672), in Barbeyrac's French",
+        'note': "The source is Pufendorf's De iure naturae et gentium (Lund 1672), which De officio (1673) abridges. The collection holds it "
+                "only in Barbeyrac's French (1706; the printing of 1734), which translates the revised Latin of 1688. Passages added in "
+                "1688 are later than De officio; the rows do not tell them apart. The wording was matched between Barbeyrac's two "
+                "translations, so the source passages are Barbeyrac's French: the rows mark where the two works run parallel, not "
+                "Pufendorf's Latin wording.",
+        'via': 'original'},
+    ('pufendorf-de-officio-1673', 'grotius-barbeyrac-1724'): {
+        'work': "Grotius, De iure belli ac pacis (Paris 1625), in Barbeyrac's French",
+        'note': "The source is Grotius's De iure belli ac pacis (1625). The collection's text of it here is Barbeyrac's French of 1724, "
+                "later than De officio, so the source passages are Barbeyrac's French. Each row also names the section of the Latin "
+                "of 1646 that the passage translates.",
+        'via': 'original'},
+    ('burlamaqui-1747', 'pufendorf-devoirs-barbeyrac-1756'): {
+        'work': "Pufendorf, Les devoirs de l'homme et du citoyen, trad. Barbeyrac (1707; the printing of 1756)",
+        'note': "Barbeyrac's French of De officio (1673) first appeared in 1707; he revised it until his death in 1744. The collection "
+                "holds the printing of 1756, later than the edition."},
+    ('vattel-essai-1747', 'pufendorf-devoirs-barbeyrac-1756'): {
+        'work': "Pufendorf, Les devoirs de l'homme et du citoyen, trad. Barbeyrac (1707; the printing of 1756)",
+        'note': "Barbeyrac's French of De officio (1673) first appeared in 1707; he revised it until his death in 1744. The collection "
+                "holds the printing of 1756, later than the edition."},
+    ('burlamaqui-droit-politique-1751', 'pufendorf-devoirs-barbeyrac-1756'): {
+        'work': "Pufendorf, Les devoirs de l'homme et du citoyen, trad. Barbeyrac (1707; the printing of 1756)",
+        'note': "Barbeyrac's French of De officio (1673) first appeared in 1707; he revised it until his death in 1744. The collection "
+                "holds the printing of 1756, later than the edition."},
+    ('burlamaqui-1747', 'pouilly-theorie-1749'): {
+        'work': "Lévesque de Pouilly, Théorie des sentimens agréables (Geneva 1747; the Dublin printing of 1749)",
+        'note': "Burlamaqui cites the Geneva edition of 1747. The collection holds the Dublin printing of 1749, the only text layer found."},
+    ('burlamaqui-1747', 'burlamaqui-elemens-1783'): {
+        'work': "Burlamaqui, Élémens du droit naturel (the lecture course; printed 1783)",
+        'note': "Burlamaqui's lecture course, printed at Lausanne in 1783 from students' copies, after his death in 1748. The rows show "
+                "the text the two share; relation says whether the 1747 text expands, abridges or changes the lecture text."},
+    ('burlamaqui-1747', 'burlamaqui-droit-politique-1751'): {
+        'work': "Burlamaqui, Principes du droit politique (1751), a later text",
+        'note': "A later text, printed in 1751 after Burlamaqui's death in 1748. The rows show where it repeats the edition; it is not a "
+                "source of the edition."},
+    ('wolff-jus-gentium-1749', 'wolff-institutiones-1750'): {
+        'work': "Wolff, Institutiones (1750), a later text",
+        'note': "A later text: Pars IV of the Institutiones (1750) condenses the Jus gentium (1749). The rows show where it repeats the "
+                "edition; it is not a source of the edition."},
+}
+
+
+def apply(table):
+    """Set or clear the table header's `dating`; True if the header changed."""
+    d = DATING.get((table.get('from'), table.get('to')))
+    if table.get('dating') == d: return False
+    if d is None: table.pop('dating', None)
+    else: table['dating'] = d
+    return True

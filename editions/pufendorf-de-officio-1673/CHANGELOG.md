@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-11)
+
+- The tables against Barbeyrac's Pufendorf (1734) and Grotius (1724) carry a `dating` header (`tools/source_dating.py`). The viewer names their sources "Pufendorf, De iure naturae et gentium (Lund 1672), in Barbeyrac's French" and "Grotius, De iure belli ac pacis (Paris 1625), in Barbeyrac's French". Each row card says that both translations are later than *De officio*, that the French of Pufendorf translates the revised Latin of 1688, and that the wording was matched between Barbeyrac's two translations: the rows mark where *De officio* runs parallel to the earlier works, not Pufendorf's Latin wording. The heritage graph draws these rows from the originals of 1672 and 1625, not from the translations. The table descriptions say the same (`tools/transcription/off_merge.py`). The rows are unchanged.
+
 ## 1.1 (2026-12-08)
 
 - Text: thirteen marks of doubt the readers left ("[?]") read again in the page images and settled; ten -us signs written ꝰ, as the rules require (`texts/pufendorf-de-officio-1673/README.md`). p. 42 prints "fores" for "fore" (I.4.5).

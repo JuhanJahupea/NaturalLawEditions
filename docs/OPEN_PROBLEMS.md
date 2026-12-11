@@ -38,6 +38,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 ## Pufendorf, *De officio* 1673 (version 1.1, 2026-12-08)
 
 - The Elenchus keeps three marks of doubt. It is not in the edition.
+- (2026-12-11, version 1.2) The 775 rows against *De iure naturae et gentium* rest on Barbeyrac's French of the revised Latin of 1688. Passages Pufendorf added in 1688 are later than *De officio*; the rows do not tell them apart. Only the Latin of 1672 would settle it, and the collection does not hold it. The source passages are Barbeyrac's wording, not Pufendorf's.
 
 ## Collection
 
