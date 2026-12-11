@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.3 (2026-12-11)
+
+- The table against the *Institutiones* (1750) carries a `dating` header (`tools/source_dating.py`). The viewer names the source "Wolff, Institutiones (1750), a later text" and says in each row card that Pars IV of the *Institutiones* condenses the *Jus gentium*: the rows show where it repeats the edition, not a source of it. The rows are unchanged.
+
 ## 1.2 (2026-12-03)
 
 New layers. No unit id changes.

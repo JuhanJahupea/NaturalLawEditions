@@ -151,5 +151,14 @@ for path_rel, rows in cum44_map.ROWS.items():
         json.dump(tb, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
     if n: entry['repeats'] = ed
     print(path_rel, 'rows', len(tb['rows']), 'translate', ed, n)
+# Tables whose source text is dated after the edition: the `dating` header (tools/source_dating.py).
+import source_dating
+for entry in cat['reuse']:
+    path = os.path.join(ROOT, entry['path']); tb = load(path)
+    if not source_dating.apply(tb): continue
+    tb = {k: v for k, v in tb.items() if k != 'rows'} | {'rows': tb['rows']}
+    with open(path, 'w', encoding='utf-8') as f:
+        json.dump(tb, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
+    print(entry['path'], 'dating', 'set' if 'dating' in tb else 'removed')
 with open(os.path.join(ROOT, 'catalogue.json'), 'w', encoding='utf-8') as f:
     json.dump(cat, f, ensure_ascii=False, indent=2); f.write('\n')
