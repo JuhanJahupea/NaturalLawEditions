@@ -1,4 +1,5 @@
-# apply_check_car24.py [--write]: the second reader's corrections (work/tr/CAR24_check/*.json, CHECK_PROMPT_CAR24.md) applied to the
+# apply_check_car24.py [--write] [--dir CAR24_supply]: the second reader's corrections (work/tr/CAR24_check/*.json, CHECK_PROMPT_CAR24.md;
+# with --dir, the logs of another pass, such as the Basel supply pass of SUPPLY_PROMPT_CAR24.md) applied to the
 # page files of Carmichael's Pufendorf (Edinburgh 1724; work/tr/CAR24), as apply_check_cum72.py does for Cumberland: a body line
 # or a line of an observation is replaced only where it still reads as the reader's "old" (at its line, also with accents aside,
 # or once elsewhere in the same text); an empty "new" deletes the line; an empty "old" inserts a line after the given one; a
@@ -10,7 +11,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import WORK
 write = '--write' in sys.argv
 kinds = collections.Counter(); words = 0; pages = 0; miss = []; byscan = collections.defaultdict(list)
-for f in sorted(glob.glob(WORK + '/tr/CAR24_check/*.json')):
+LOGDIR = sys.argv[sys.argv.index('--dir') + 1] if '--dir' in sys.argv else 'CAR24_check'
+for f in sorted(glob.glob(WORK + '/tr/%s/*.json' % LOGDIR)):
     for pg in json.load(open(f))['pages']:
         pages += 1; words += int(pg.get('words') or 0)
         byscan[int(pg['scan'])] += pg['changes']
