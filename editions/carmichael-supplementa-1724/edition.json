@@ -1,0 +1,200 @@
+{
+ "format": "nle-edition/1",
+ "id": "carmichael-supplementa-1724",
+ "version": "1.0",
+ "changed": "2026-12-13",
+ "author": "Gershom Carmichael",
+ "title": "S. Puffendorfii De officio hominis et civis, juxta legem naturalem, libri duo. Supplementis et observationibus in academicae juventutis usum auxit et illustravit Gerschomus Carmichael. Editio secunda",
+ "short": "Pufendorf, De officio, with Supplementa and Observationes · 1724",
+ "imprint": "Edinburgi [Edinburgh]: Typis Joannis Mosman & Sociorum, impensis Joannis Patonis, 1724",
+ "date": "1724",
+ "lang": "la",
+ "witness": {
+  "copy": "British Museum, Eighteenth Century Collections microfilm (Internet Archive scan, archive.org bim_eighteenth-century_s-puffendorfii-de-offic_pufendorf-samuel-freih_1724)",
+  "contents": "Dedication to James, Earl of Hyndford (scan 3), Carmichael's preface (pp. v–xxii, scans 5–22), Pufendorf's preface with Carmichael's observations (scans 25–42), Supplementum I (pp. i–xi, scans 43–53), Libri I–II with Supplementa II–IV and the observations (pp. 1–510, scans 55–564), the Appendix of ethical theses (pp. 511–520, scans 565–574). The title page, the Elenchus capitum, the index and the errata are left out.",
+  "note": "The base is the second edition, Edinburgh 1724, revised by Carmichael; the first (Glasgow 1718) has no scan. Letters lost on the microfilm are supplied in braces from the Basel reprint of 1739 (Marroquín copy, archive.org deofficiohominis00carguat)."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/carmichael-supplementa-1724/CAR24.json); reading text with long s resolved and line-end hyphens joined; spelling, accents and abbreviations as printed. Catchwords, signatures and running heads are left out. Notes of a unit: Carmichael's observations on it, numbered as printed. {Braces}: letters lost on the film, supplied from the Basel reprint of 1739.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Ded",
+   "label": "Dedicatio",
+   "chapterTitle": "Dedicatio",
+   "unitLabel": "Dedicatio",
+   "unitMark": "",
+   "cite": "{prefix}, dedication{page}."
+  },
+  {
+   "key": "Praef",
+   "label": "Praefatio (Carmichael)",
+   "chapterTitle": "Lectori benevolo S. P. D. Gerschomus Carmichael",
+   "unitLabel": "Praef. {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Carmichael's preface, paragraph {n}{unnum}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "AP",
+   "label": "Auctoris praefatio",
+   "chapterTitle": "Auctoris praefatio",
+   "unitLabel": "Auct. praef. § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, Pufendorf's preface, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "S1",
+   "label": "Supplementum I",
+   "chapterTitle": "Supplementum I",
+   "unitLabel": "Suppl. I.{n}",
+   "unitMark": "§",
+   "cite": "{prefix}, Supplementum I, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I",
+   "label": "Liber I",
+   "chapters": true,
+   "unitLabel": "I.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. I, cap. {chap}, § {n}{page}."
+  },
+  {
+   "key": "S2",
+   "label": "Supplementum II",
+   "chapterTitle": "Supplementum II",
+   "unitLabel": "Suppl. II.{n}",
+   "unitMark": "§",
+   "cite": "{prefix}, Supplementum II, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "S3",
+   "label": "Supplementum III",
+   "chapterTitle": "Supplementum III",
+   "unitLabel": "Suppl. III.{n}",
+   "unitMark": "§",
+   "cite": "{prefix}, Supplementum III, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "S4",
+   "label": "Supplementum IV",
+   "chapterTitle": "Supplementum IV",
+   "unitLabel": "Suppl. IV.{n}",
+   "unitMark": "§",
+   "cite": "{prefix}, Supplementum IV, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II",
+   "label": "Liber II",
+   "chapters": true,
+   "unitLabel": "II.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. II, cap. {chap}, § {n}{page}."
+  },
+  {
+   "key": "App",
+   "label": "Appendix",
+   "chapterTitle": "Appendix: theses ethicae",
+   "unitLabel": "Thesis {n}",
+   "unitMark": "",
+   "cite": "{prefix}, Appendix, thesis {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [],
+ "reuse": {
+  "baseTag": "Carmichael",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea"
+   },
+   {
+    "key": "Bb",
+    "label": "Barbeyrac notes",
+    "chip": "Barbeyrac",
+    "color": "#8a5a00",
+    "dark": "#e3b65a"
+   },
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Carmichael's Pufendorf, De officio · 1724",
+  "start": "I.1.1",
+  "searchPlaceholder": "Search, or go to II.3 § 4, Suppl. II 5",
+  "unitsWord": "§§",
+  "chapterWord": "Caput",
+  "unnumberedLabel": "no number in 1724 print",
+  "unnumberedTitle": "The print numbers neither the paragraphs of Carmichael's preface nor the openings of Pufendorf's preface, of the Supplements and of the Appendix; the number counts them.",
+  "citeUnnumbered": " (unnumbered in 1724)",
+  "citePrefix": "Pufendorf, De officio hominis et civis, ed. Carmichael (Edinburgh 1724)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_s-puffendorfii-de-offic_pufendorf-samuel-freih_1724/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "CAR24": {
+    "label": "British Museum copy",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^praef(?:atio)?\\.?\\s*(\\d+)$",
+    "id": "Praef.{1}"
+   },
+   {
+    "re": "^ded",
+    "id": "Ded"
+   },
+   {
+    "re": "^(?:auct\\.?\\s*)?praef\\.?\\s*auct\\.?\\s*§?\\s*(\\d+)$",
+    "id": "AP.{1}"
+   },
+   {
+    "re": "^suppl?\\.?\\s*(?:1|I)[\\s.,§]+(\\d+)$",
+    "id": "S1.{1}"
+   },
+   {
+    "re": "^suppl?\\.?\\s*(?:2|II)[\\s.,§]+(\\d+)$",
+    "id": "S2.{1}"
+   },
+   {
+    "re": "^suppl?\\.?\\s*(?:3|III)[\\s.,§]+(\\d+)$",
+    "id": "S3.{1}"
+   },
+   {
+    "re": "^suppl?\\.?\\s*(?:4|IV)[\\s.,§]+(\\d+)$",
+    "id": "S4.{1}"
+   },
+   {
+    "re": "^(?:thes(?:is)?|app)\\.?\\s*(\\d+)$",
+    "id": "App.{1}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "I.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "II.{1}.{2}"
+   }
+  ]
+ }
+}
