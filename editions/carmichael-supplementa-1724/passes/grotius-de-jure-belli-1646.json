@@ -1,0 +1,691 @@
+{
+ "format": "nle-pass/1",
+ "edition": "carmichael-supplementa-1724",
+ "text": "grotius-de-jure-belli-1646",
+ "date": "2026-12-13",
+ "textLayer": "The collection's edition grotius-de-jure-belli-1646: vision transcription of the Naples copy of Amsterdam 1646 (texts/grotius-de-jure-belli-1646/).",
+ "table": {
+  "pass": "editions/carmichael-supplementa-1724/passes/grotius-de-jure-belli-1646.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin, in Carmichael's own text and observations: rare word 4-grams, then word alignment; a run of four matched words or more; a Pufendorf, Grotius or Cumberland row gives way to a Cicero or Seneca row on the same words; a De officio row on the section the observation comments on (its lemma) is left out (tools/transcription/car_shared.py)",
+   "F": "Near each mention of Grotius that no S row covers, word stems against the named work (tools/transcription/car_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet (every F row, every S row of fewer than eight matched words, every Pufendorf, Grotius or Cumberland row of fewer than twelve, a sample of the others): keep, weak (possible) or drop"
+  },
+  "description": "Carmichael's quotations and paraphrases of Grotius in his preface, Supplementa, observations and Appendix (1724). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Grotius)"
+ },
+ "rows": [
+  {
+   "id": 1000,
+   "unit": "Praef.7",
+   "at": [
+    [
+     "t",
+     1950,
+     1980
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "eorum quos nulla Juris Civilis",
+   "source": "eorum quos nulla juris civilis",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.1.1",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Adapts the opening words of Grotius I.1.1 (controversiae eorum quos nulla juris civilis tenet communio).",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1001,
+   "unit": "I.9.6",
+   "at": [
+    [
+     "n0",
+     6,
+     29
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.11.1",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "S",
+   "passage": "Tres gradus loquendi de",
+   "source": "tres gradus loquendi de",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.11.1",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.65,
+    "reason": "Phrase belongs to Grotius II.11 on the three degrees of speaking about future acts, which Carmichael cites.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1002,
+   "unit": "I.11.5",
+   "at": [
+    [
+     "n0",
+     100,
+     135
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.13.2 note",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Non ego juravi, legi jurantia verba",
+   "source": "Non ego juravi : legi jurantia verba",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.13.2",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Ovid line quoted by Carmichael and also by Grotius, so either could be the source.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1003,
+   "unit": "I.12.14",
+   "at": [
+    [
+     "n0",
+     969,
+     1001
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.6.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Dominium quoad effectus externos",
+   "source": "dominium quoad effectus externos",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "III.6.2",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Takes Grotius III.6.2 term and cites it as Lib. III. Cap. VI. § 2.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1004,
+   "unit": "I.15.8",
+   "at": [
+    [
+     "n0",
+     165,
+     205
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.12.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Do ut Des, Facio ut Facias, Facio ut Des",
+   "source": "Do ut des, facio ut facias, facio ut des",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.12.3",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Roman jurists' four types of innominate contract, as set out in Grotius II.12.3.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1005,
+   "unit": "I.17.13",
+   "at": [
+    [
+     "n2",
+     633,
+     695
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.16.29",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "ita permittere, nisi aliud quid obstet, quàm de quo ibi agitur",
+   "source": "ita permittere videtur, nisi aliud quid obstet, quam de quo ibi agitur",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.16.29",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Quotes Grotius II.16.29 and cites it.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1006,
+   "unit": "II.2.8",
+   "at": [
+    [
+     "n1",
+     1681,
+     1824
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.5.13",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ortus Auctores cum sua sobole, aut in seipsis, aut etiam per personas, sanguine aut nuptiali sanguinis commixtione, proximè cohærentes, misceri",
+   "source": "ortus auctores cum sua sobole,aut in seipsis,* aut etiam per personas sanguine, aut nuptiali sanguinis commixtione proxime cohærentes misceri",
+   "reason": "20 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.5.13",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Grotius II.5.13 (Maimonides) almost word for word.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1007,
+   "unit": "II.3.5",
+   "at": [
+    [
+     "n0",
+     150,
+     235
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.5.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "sed dum Filius pars manet familiæ Parentum ; tertium, postquàm ex ea familia excessit",
+   "source": "sed dum filius pars manet familiæ parentum, ἕως ἂν μὴ χωρισθῇ, ut loquitur idem Aristoteles : tertium postquam ex ea familia excessit",
+   "reason": "13 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.5.2",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Grotius II.5.2 on the three times in children.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1008,
+   "unit": "II.4.1",
+   "at": [
+    [
+     "n2",
+     52,
+     204
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.7.9",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "Christianis in universum placuit, bello inter ipsos orto, captos servos non fieri, ita ut vendi possent, ad operas urgeri, & alia pati quæ servorum sunt",
+   "source": "Christianis in universum placuit bello inter ipsos orto captos servos non fieri, ita ut vendi possint,ad operas urgeri,& alia pati quæ servorum sunt",
+   "reason": "23 words shared in a run (coverage 0.96).",
+   "links": [],
+   "toUnit": "III.7.9",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Quotes Grotius III.7.9 and names it.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1009,
+   "unit": "II.6.12",
+   "at": [
+    [
+     "n1",
+     127,
+     205
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.5.19",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quarum altera partem alterius continet, conjungendas esse in eo quo conveniunt",
+   "source": "quarum altera partem alterius continet, ut hæ * conjungendæ sint in eo quo conveniunt",
+   "reason": "9 words shared in a run (coverage 0.82).",
+   "links": [],
+   "toUnit": "II.5.19",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Grotius II.5.19 on joining opinions.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1010,
+   "unit": "II.9.3",
+   "at": [
+    [
+     "n0",
+     116,
+     157
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.4.12",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "modum Legis, id est, per modum Superioris",
+   "source": "modum legis, id est per modum superioris",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.4.12",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Takes 'per modum legis, id est per modum superioris' from Grotius II.4.12.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1011,
+   "unit": "II.9.3",
+   "at": [
+    [
+     "n0",
+     2043,
+     2131
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.14.5",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "circumstantiæ ostendant, Imperanti placuisse, suum actum ab illis Legibus immunem facere",
+   "source": "circumstantiæ ostendant placuisse regi suum actum ab illis legibus immunem facere",
+   "reason": "9 words shared in a run (coverage 0.82).",
+   "links": [],
+   "toUnit": "II.14.5",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Grotius II.14.5 and names the chapter.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1012,
+   "unit": "II.13.15",
+   "at": [
+    [
+     "n0",
+     286,
+     316
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.20.25",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "liberandi aliquem a pœna legis",
+   "source": "liberandi aliquem à pœna legis",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.20.25",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quotes Grotius II.20.25 on grounds for freeing from the penalty.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1013,
+   "unit": "II.13.19",
+   "at": [
+    [
+     "n0",
+     681,
+     728
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.21.8",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "dicimus universitatem, quæ plurimos habet tales",
+   "source": "dicimus universitatem & fortem, quæ plurimos habet tales",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.21.8",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quotes Grotius II.21.8 on a corporation being called learned or brave.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1014,
+   "unit": "II.16.1",
+   "at": [
+    [
+     "n0",
+     723,
+     764
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Status per vim certantium, quà tales sunt",
+   "source": "status per vim certantium qua tales sunt",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.1.2",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Grotius I.1.2 definition of war.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1015,
+   "unit": "II.16.7",
+   "at": [
+    [
+     "n0",
+     93,
+     126
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.3.7",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "cum rerum repetitione conjungitur",
+   "source": "cum rerum repetitione conjungitur",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "III.3.7",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Grotius III.3.7 on conditional declaration.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1016,
+   "unit": "II.16.7",
+   "at": [
+    [
+     "n0",
+     4139,
+     4176
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.8.1",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "ad mutuam Gentium inter se Societatem",
+   "source": "ad mutuam gentium inter se societatem",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.8.1",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quotes Grotius II.8.1 and names it.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1017,
+   "unit": "II.16.7",
+   "at": [
+    [
+     "n0",
+     4960,
+     4998
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.2.2",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "usu exigente, & humanis necessitatibus",
+   "source": "usu exigente, & humanis necessitatibus",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "III.2.2",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Justinian's phrase, quoted by Grotius III.2.2, but Carmichael cites the Institutes directly.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1018,
+   "unit": "II.16.7",
+   "at": [
+    [
+     "n0",
+     6085,
+     6218
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.10",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "de iis tantùm agit Naturale Jus, quæ citra voluntatem humanam existunt ; sed de multis etiam quæ voluntatis humanæ actum consequuntur",
+   "source": "de iis tantum agere quæ citra voluntatem humanam existunt, sed de multis etiam quæ voluntatis humanæ actum consequuntur",
+   "reason": "17 words shared in a run (coverage 0.85).",
+   "links": [],
+   "toUnit": "I.1.10",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Quotes Grotius I.1.10 and names it.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1019,
+   "unit": "II.16.7",
+   "at": [
+    [
+     "n0",
+     6493,
+     6547
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.14",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Gentium omnium, aut multarum, voluntate, vim obligandi",
+   "source": "Gentium omnium * aut multarum volnntate vim obligandi",
+   "reason": "6 words shared in a run (coverage 0.86).",
+   "links": [],
+   "toUnit": "I.1.14",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quotes Grotius I.1.14 definition of the ius gentium.",
+    "date": "2026-12-13"
+   }
+  },
+  {
+   "id": 1020,
+   "unit": "II.16.7",
+   "at": [
+    [
+     "n0",
+     8196,
+     8277
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.3.11",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "non privato ausu, sed voluntate utriusque Populi, aut Populi Capitum, geri Bellum",
+   "source": "non privato ausu sed voluntate utriusque populi, aut populi capitum geri bellum",
+   "reason": "12 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "III.3.11",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Grotius III.3.11 and names it.",
+    "date": "2026-12-13"
+   }
+  }
+ ]
+}

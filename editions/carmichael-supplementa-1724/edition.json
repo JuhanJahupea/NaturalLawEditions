@@ -1,7 +1,7 @@
 {
  "format": "nle-edition/1",
  "id": "carmichael-supplementa-1724",
- "version": "1.0",
+ "version": "1.1",
  "changed": "2026-12-13",
  "author": "Gershom Carmichael",
  "title": "S. Puffendorfii De officio hominis et civis, juxta legem naturalem, libri duo. Supplementis et observationibus in academicae juventutis usum auxit et illustravit Gerschomus Carmichael. Editio secunda",
@@ -106,7 +106,29 @@
    "railUnits": true
   }
  ],
- "layers": [],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek in the Latin, in the text and the observations. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Carmichael's observation rejects, corrects or qualifies what Pufendorf holds in the section. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Carmichael answers this differently from Pufendorf",
+   "sourceTag": "Pufendorf",
+   "baseTag": "Carmichael",
+   "family": "P"
+  }
+ ],
  "reuse": {
   "baseTag": "Carmichael",
   "sourceLabel": "source",
@@ -114,21 +136,32 @@
    {
     "key": "P",
     "label": "Pufendorf",
-    "color": "#2c4f86",
-    "dark": "#8fb0ea"
-   },
-   {
-    "key": "Bb",
-    "label": "Barbeyrac notes",
-    "chip": "Barbeyrac",
-    "color": "#8a5a00",
-    "dark": "#e3b65a"
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
    },
    {
     "key": "G",
     "label": "Grotius",
     "color": "#2f6b4f",
     "dark": "#7cc4a0"
+   },
+   {
+    "key": "Cu",
+    "label": "Cumberland",
+    "color": "#5a6b12",
+    "dark": "#bccf5f"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "S",
+    "label": "Seneca",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea"
    }
   ]
  },

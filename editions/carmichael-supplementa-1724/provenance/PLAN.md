@@ -37,8 +37,8 @@ Options:
 - [x] 0. Witness: Edinburgh 1724, British Museum copy (microfilm); check copy Basel 1739.
 - [x] 1. Transcription (Claude Sonnet, `lean-reader`): CAR24 scans 1–574 and 590. QC against the OCR and the Basel reprint; second reading (Claude Opus) of the worst pages. Done 2026-12-13: `texts/carmichael-supplementa-1724/`, 572 scans; 161 pages read twice, 425 corrections; supply pass from the Basel pages, 49 pages, 385 corrections.
 - [x] 2. Units: dedication, preface, Supplementa I–IV by article, observations by Pufendorf's §, appendix by thesis. Done 2026-12-13: 603 units, 514 observations (`tools/transcription/car24_data.py`). No gold set of citations yet.
-- [ ] 3. Sources: from Carmichael's citations.
-- [ ] 4. Reuse: Pufendorf's text against OFF73; observations against PUF34, DEV56, JBP46, CUM72.
+- [x] 3. Sources: from Carmichael's citations. Done 2026-12-13: the mentions of Grotius (120), Pufendorf (30), Cicero (8) and Cumberland (1) in his own text and observations (`tools/transcription/car_shared.py`, gold set). Most of his references to Pufendorf name "Auctor" and are not counted.
+- [x] 4. Reuse: Pufendorf's text against OFF73; observations against PUF34, DEV56, JBP46, CUM72. Done 2026-12-13: Carmichael's own text and observations against OFF73, JBP46, CUM72, Cicero and Seneca, Latin against Latin (52 rows); Pufendorf's text collated against OFF73 (`tools/transcription/car_collate.py`, 97.5% of words the same). PUF34 and DEV56 are French: not compared.
 - [ ] 5. Divergences: Pufendorf (OFF73) and Barbeyrac's notes.
 - [ ] 6. Incoming links.
 - [ ] 7. Build; glosses; catalogue; checks; changelog.

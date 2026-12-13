@@ -11,6 +11,8 @@
 #  - Italics: a closing tag with no opening tag in the first line of a field (a span carried over from the previous page) gets
 #    an opening tag at the start; elsewhere it goes. An opening tag left open at the end of a field is closed.
 #  - FIXES: single corrections, each with its reason.
+#  - MOVES: small type (observations) that a reader set in the body; found by the collation against 1673
+#    (tools/transcription/car_collate.py). The lines from the given words on become an observation.
 import os, re, sys, json, glob, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import WORK
@@ -114,6 +116,24 @@ for s, field, old, new, why in FIXES:
         if old not in p.get(field, '') or (old in new and new in p[field]): log.append((s, 'skip', repr(old)[:40])); continue
         p[field] = p[field].replace(old, new, 1)
     changed.add(s); counts['single'] += 1; log.append((s, why, repr(old)[:40], '->', repr(new)[:40]))
+MOVES = [   # (scan, first words of the small type, mark, words that open a second observation or None, why)
+    (228, 'impletum deprehenſus', '+', None, 'the end of observation (5) on § 12; "mittendum" before it is the catchword'),
+    (331, 'Notandum porrò, in', '', None, 'an observation without a number after § 16'),
+    (557, 'Ad hunc locum Auctoris', '', 'Quia hìc ſubjungit', 'two observations without a number at the end of Caput XVII'),
+]
+for s, start, mark, second, why in MOVES:
+    p = P.get(s)
+    if not p: continue
+    L = p['body'].split('\n'); i = next((k for k, ln in enumerate(L) if ln.startswith(start)), None)
+    if i is None: log.append((s, 'skip move', start)); continue
+    block, L = L[i:], L[:i]
+    if L and len(L[-1].split()) == 1 and not p.get('catch') and P.get(s + 1, {}).get('body', '').startswith(L[-1].strip()):
+        p['catch'] = L.pop().strip()
+    j = next((k for k, ln in enumerate(block) if second and ln.startswith(second)), None)
+    new = [block] if j is None else [block[:j], block[j:]]
+    new = [{'mark': mark, 'text': '\n'.join(b).strip()} for b in new]
+    p['body'] = '\n'.join(L); p['notes'] = new + p['notes'] if mark == '+' else p['notes'] + new
+    changed.add(s); counts['moved to the observations'] += 1; log.append((s, why))
 # scan 147: the catchword "DUS (1)." set as the last line, the catch left empty
 p = P.get(147)
 if p and not p.get('catch') and p['body'].rstrip().endswith('\nDUS (1).'):

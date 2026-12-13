@@ -11,6 +11,16 @@ ED = 'carmichael-supplementa-1724'
 MAN = load(os.path.join(ROOT, 'editions', ED, 'edition.json'))
 D = load(DATA)
 TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse and divergence passes
+    ('OFF73', 'pufendorf-de-officio-1673', 'Samuel Pufendorf', 'De officio hominis et civis juxta legem naturalem libri duo', 'Londini Scanorum [Lund]: Adam Junghans, 1673', '1673', 'la',
+     'The pufendorf-de-officio-1673 edition of this collection.'),
+    ('JBP46', 'grotius-de-jure-belli-1646', 'Hugo Grotius', 'De iure belli ac pacis libri tres', 'Amstelaedami [Amsterdam]: Ioannes Blaeu, 1646', '1646', 'la',
+     'The grotius-de-jure-belli-1646 edition of this collection.'),
+    ('CUM72', 'cumberland-de-legibus-1672', 'Richard Cumberland', 'De legibus naturae disquisitio philosophica', 'Londini [London]: Typis E. Flesher, prostat verò apud Nathanaelem Hooke, 1672', '1672', 'la',
+     'The cumberland-de-legibus-1672 edition of this collection.'),
+    ('CIC', 'cicero-latin', 'Marcus Tullius Cicero', 'Speeches, rhetorical and philosophical works, letters', 'Perseus Digital Library; The Latin Library', '1st c. BC', 'la',
+     'Perseus Digital Library (TEI, CC BY-SA 4.0); De legibus from The Latin Library (tools/transcription/latin_sources.py).'),
+    ('SEN', 'seneca-latin', 'Lucius Annaeus Seneca', 'Tragedies, dialogues, De beneficiis, De clementia, Epistulae, Naturales quaestiones', 'Perseus Digital Library; The Latin Library', '1st c. AD', 'la',
+     'Perseus Digital Library (TEI, CC BY-SA 4.0); the Dialogi and Naturales quaestiones from The Latin Library (tools/transcription/latin_sources.py).'),
 ]
 EXTRA = {t: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t, t)} for t in ('grotius-de-jure-belli-1646', 'pufendorf-de-officio-1673', 'cumberland-de-legibus-1672')}
 
@@ -33,7 +43,7 @@ if div:
     order = {u['id']: i for i, u in enumerate(X.units)}
     div.sort(key=lambda d: (order[d['unit']], -d['severity']))
     dump({'format': 'nle-layer/1', 'edition': ED, 'layer': 'divergences', 'kind': 'comments',
-          'description': "Places where a source answers the question of a section and Carmichael answers it differently. Sources: %s. "
+          'description': "Places where Pufendorf, in the section, answers a question and an observation of Carmichael answers it differently. Sources: %s. "
                          "relation: diverges or partly. severity: 3 incompatible answers, 2 different ground or a condition that changes cases, 1 a qualification. "
                          "Machine judgements, not checked by hand." % '; '.join(div_sources),
           'items': div}, os.path.join(ROOT, 'editions', ED, 'layers', 'divergences.json'))

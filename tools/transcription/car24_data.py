@@ -139,7 +139,8 @@ for p in pages():
             if note_unit['pages'][-1]['scan'] != s: note_unit['pages'].append({'vol': VOL, 'scan': s, 'printed': printed})
             continue
         if mk == '+': problems.append('scan %d: a continued observation with none open' % s)
-        u = target(t, s) or (note_unit if note_unit is not None and not re.match(r'\s*\(1\)', t) else None) or cur
+        # an observation with no number and no § heading belongs to the § printed above it
+        u = target(t, s) or (cur if mk == '' else None) or (note_unit if note_unit is not None and not re.match(r'\s*\(1\)', t) else None) or cur
         if u is None: problems.append('scan %d: observation outside a unit' % s); continue
         if mk.isdigit(): t = re.sub(r'^(\s*(?:§+\.?\s*(?:(?:[IVXLC]+|Ult)\.?\s*)+)?)\(%s\)\s*' % mk, r'\1', t, count=1)   # the number is the mark
         note = {'mark': '(%s)' % mk if mk.isdigit() else mk, 'text': t}; u['anns'].append(note); note_unit = u
