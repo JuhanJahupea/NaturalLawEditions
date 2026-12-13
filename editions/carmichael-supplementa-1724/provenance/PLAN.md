@@ -35,11 +35,25 @@ Options:
 ## Checklist
 
 - [x] 0. Witness: Edinburgh 1724, British Museum copy (microfilm); check copy Basel 1739.
-- [ ] 1. Transcription (Claude Sonnet, `lean-reader`): CAR24 scans 1–574 and 590. QC against the OCR and the Basel reprint; second reading (Claude Opus) of the worst pages.
-- [ ] 2. Units: dedication, preface, Supplementa I–IV by article, observations by Pufendorf's §, appendix by thesis; gold set of citations.
+- [x] 1. Transcription (Claude Sonnet, `lean-reader`): CAR24 scans 1–574 and 590. QC against the OCR and the Basel reprint; second reading (Claude Opus) of the worst pages. Done 2026-12-13: `texts/carmichael-supplementa-1724/`, 572 scans; 161 pages read twice, 425 corrections; supply pass from the Basel pages, 49 pages, 385 corrections.
+- [x] 2. Units: dedication, preface, Supplementa I–IV by article, observations by Pufendorf's §, appendix by thesis. Done 2026-12-13: 603 units, 514 observations (`tools/transcription/car24_data.py`). No gold set of citations yet.
 - [ ] 3. Sources: from Carmichael's citations.
 - [ ] 4. Reuse: Pufendorf's text against OFF73; observations against PUF34, DEV56, JBP46, CUM72.
 - [ ] 5. Divergences: Pufendorf (OFF73) and Barbeyrac's notes.
 - [ ] 6. Incoming links.
 - [ ] 7. Build; glosses; catalogue; checks; changelog.
 - [ ] Cost: agent calls and tokens per step.
+
+## Costs (measured)
+
+`python3 tools/agent_cost.py 'CAR24' --since 2026-12-13`, API-equivalent prices. Tokens include cache reads.
+
+| Step | Agents | Tokens | Cost |
+|---|---|---|---|
+| 1. Transcription pilot (Claude Sonnet) | 1 | 0.09M | $0.21 |
+| 1. First transcription from badly cropped images, discarded (Claude Sonnet) | 8 | 2.73M | $4.55 |
+| 1. Transcription, 572 scans (Claude Sonnet, `lean-reader`) | 36 | 10.33M | $20.96 |
+| 1. Second reading, 161 pages (Claude Opus, `lean-reader`) | 20 | 15.51M | $23.44 |
+| 1. Supply pass from the Basel pages, 49 pages (Claude Opus, `lean-reader`) | 6 | 6.23M | $9.73 |
+| 1–2. Fixes, units, build | main loop | — | — |
+| Total | 71 | 34.89M | $58.90 |

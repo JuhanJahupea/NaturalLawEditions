@@ -12,6 +12,7 @@ from paths import WORK
 write = '--write' in sys.argv
 kinds = collections.Counter(); words = 0; pages = 0; miss = []; byscan = collections.defaultdict(list)
 LOGDIR = sys.argv[sys.argv.index('--dir') + 1] if '--dir' in sys.argv else 'CAR24_check'
+FLAG = 'checked' if LOGDIR == 'CAR24_check' else 'checked_' + LOGDIR.split('_')[-1]   # a page is marked once per pass
 for f in sorted(glob.glob(WORK + '/tr/%s/*.json' % LOGDIR)):
     for pg in json.load(open(f))['pages']:
         pages += 1; words += int(pg.get('words') or 0)
@@ -36,7 +37,7 @@ def apply_lines(L, ch, scan, where):
 changed = 0
 for scan, ch in sorted(byscan.items()):
     fn = '%s/tr/CAR24/s%04d.json' % (WORK, scan); p = json.load(open(fn))
-    if p.get('checked'): continue   # applied before
+    if p.get(FLAG): continue   # applied before
     N = p.get('notes', [])
     # whole observations left out, then marks, then lines of observations
     for c in sorted([c for c in ch if c.get('zone') == 'notes' and not int(c.get('line') or 0) and c.get('field') != 'mark' and not c.get('old')],
@@ -59,6 +60,6 @@ for scan, ch in sorted(byscan.items()):
             if (p.get(c['zone']) or '') == c.get('old', '') or c['zone'] == 'catch':
                 p[c['zone']] = c.get('new', ''); kinds[c.get('kind', 'other')] += 1; changed += 1
             else: miss.append((scan, c['zone'], c.get('old', '')[:40]))
-    p['checked'] = True
+    p[FLAG] = True
     if write: json.dump(p, open(fn, 'w', encoding='utf-8'), ensure_ascii=False)
 print('second reading: %d pages, about %d words, %d changes %s; not applied %d %s' % (pages, words, changed, dict(kinds), len(miss), miss[:10]))
