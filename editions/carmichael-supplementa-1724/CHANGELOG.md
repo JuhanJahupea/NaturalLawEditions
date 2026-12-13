@@ -2,6 +2,14 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-13)
+
+- Text: small type that the first readers set in the body, found by the collation against 1673, moved to the observations: the end of observation (5) on I.9.12 (scan 228), an observation without a number after I.15.16 (scan 331), two at the end of II.17 (scan 557). An observation with no number and no § heading now stands under the § printed above it: the observation marked * on Carmichael's bracketed addition after II.18.10 moves there from II.18.1. Observations: 517.
+- Reuse tables, Latin against Latin, of Carmichael's own words (his preface, the Supplementa, the observations, the Appendix): 52 rows (43 match, 9 possible). Pufendorf, *De officio* 1673: 19 rows, on sections other than the one an observation comments on (32 rows on that section, the observation's lemma, left out). Grotius 1646: 21. Cumberland 1672: 6 (5 possible). Cicero: 4. Seneca: 2. Shared word runs gave 83 candidates; stems near Carmichael's 161 mentions of these authors gave 52 more (`tools/transcription/car_shared.py`). Claude Sonnet read 133 and dropped 81: stock phrases, cross-references, bare citations (`tools/transcription/car_merge.py`).
+- Divergences: 69 in 55 units (diverges 38, partly 31; severity 3: 23, 2: 32, 1: 14), where an observation rejects, corrects or qualifies what Pufendorf holds in the section. Claude Sonnet screened all 515 observations on Pufendorf's text; Claude Opus read the 72 it flagged at confidence 0.6 or more and rejected 3 (`tools/transcription/car_div.py`). Each links to the same section of the first edition.
+- Collation of Pufendorf's text with the first edition (Lund 1673): 97.5% of the words the same; 406 differences of spelling or abbreviation, 408 other readings (`provenance/collation-1673.json`, `tools/transcription/car_collate.py`).
+- Glosses: English for 22 Greek passages (`tools/transcription/jbp_gloss.py --ed carmichael-supplementa-1724`), Claude Sonnet.
+
 ## 1.0 (2026-12-13)
 
 First version. Built by `tools/transcription/car24_data.py` and `tools/convert_carmichael_supplementa_1724.py`.
