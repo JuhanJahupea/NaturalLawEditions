@@ -25,6 +25,7 @@ FIXES = [
     (111, 'j[?]m transfertur', 'j{a}m transfertur'), (112, 'di[?]ionalis', 'di{t}ionalis'), (112, 'n[?]s aliquid', 'n{o}s aliquid'),
     (163, 'exem[?]li', 'exem{p}li'), (182, 'ca[?]u debuerit', 'ca{ſ}u debuerit'), (222, 'in[?]uirere', 'in{q}uirere'),
     (189, '[κοινὰς συνθήκας?]', 'κοινὰς συνθή{κας}'),   # printed "κοινὰ: συνθή" and a broken sort
+    (249, 'παρ: ργῳ', 'παρ{έ}ργῳ'),   # a broken sort in place of the epsilon
 ]
 
 n = {'foot': 0, 'comma': 0, 'fix': 0}

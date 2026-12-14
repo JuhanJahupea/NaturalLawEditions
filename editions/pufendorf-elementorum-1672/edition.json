@@ -71,7 +71,16 @@
    "cite": "{prefix}, lib. II, obs. {chap}, § {n}{page}."
   }
  ],
- "layers": [],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
  "reuse": {
   "baseTag": "Pufendorf",
   "sourceLabel": "source",
@@ -81,12 +90,6 @@
     "label": "Grotius",
     "color": "#2f6b4f",
     "dark": "#7cc4a0"
-   },
-   {
-    "key": "C",
-    "label": "Cicero",
-    "color": "#8a3b2e",
-    "dark": "#e39a8c"
    },
    {
     "key": "S",

@@ -43,6 +43,10 @@ DATING = {
         'work': "Burlamaqui, Principes du droit politique (1751), a later text",
         'note': "A later text, printed in 1751 after Burlamaqui's death in 1748. The rows show where it repeats the edition; it is not a "
                 "source of the edition."},
+    ('pufendorf-elementorum-1672', 'pufendorf-de-officio-1673'): {
+        'work': "Pufendorf, De officio hominis et civis (1673), a later text",
+        'note': "A later text by the same author: the Elementorum first appeared in 1660, De officio in 1673. The rows show where "
+                "De officio repeats the Elementorum; it is not a source of the edition."},
     ('wolff-jus-gentium-1749', 'wolff-institutiones-1750'): {
         'work': "Wolff, Institutiones (1750), a later text",
         'note': "A later text: Pars IV of the Institutiones (1750) condenses the Jus gentium (1749). The rows show where it repeats the "
