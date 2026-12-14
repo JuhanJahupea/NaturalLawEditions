@@ -1,4 +1,4 @@
-# apply_check_car24.py [--write] [--dir CAR24_supply]: the second reader's corrections (work/tr/CAR24_check/*.json, CHECK_PROMPT_CAR24.md;
+# apply_check_car24.py [--write] [--vol CAR24|ELE72] [--dir CAR24_supply]: the second reader's corrections (work/tr/CAR24_check/*.json, CHECK_PROMPT_CAR24.md;
 # with --dir, the logs of another pass, such as the Basel supply pass of SUPPLY_PROMPT_CAR24.md) applied to the
 # page files of Carmichael's Pufendorf (Edinburgh 1724; work/tr/CAR24), as apply_check_cum72.py does for Cumberland: a body line
 # or a line of an observation is replaced only where it still reads as the reader's "old" (at its line, also with accents aside,
@@ -11,8 +11,9 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import WORK
 write = '--write' in sys.argv
 kinds = collections.Counter(); words = 0; pages = 0; miss = []; byscan = collections.defaultdict(list)
-LOGDIR = sys.argv[sys.argv.index('--dir') + 1] if '--dir' in sys.argv else 'CAR24_check'
-FLAG = 'checked' if LOGDIR == 'CAR24_check' else 'checked_' + LOGDIR.split('_')[-1]   # a page is marked once per pass
+VOL = sys.argv[sys.argv.index('--vol') + 1] if '--vol' in sys.argv else 'CAR24'   # also ELE72 (CHECK_PROMPT_ELE72.md)
+LOGDIR = sys.argv[sys.argv.index('--dir') + 1] if '--dir' in sys.argv else VOL + '_check'
+FLAG = 'checked' if LOGDIR == VOL + '_check' else 'checked_' + LOGDIR.split('_')[-1]   # a page is marked once per pass
 for f in sorted(glob.glob(WORK + '/tr/%s/*.json' % LOGDIR)):
     for pg in json.load(open(f))['pages']:
         pages += 1; words += int(pg.get('words') or 0)
@@ -36,7 +37,7 @@ def apply_lines(L, ch, scan, where):
 
 changed = 0
 for scan, ch in sorted(byscan.items()):
-    fn = '%s/tr/CAR24/s%04d.json' % (WORK, scan); p = json.load(open(fn))
+    fn = '%s/tr/%s/s%04d.json' % (WORK, VOL, scan); p = json.load(open(fn))
     if p.get(FLAG): continue   # applied before
     N = p.get('notes', [])
     # whole observations left out, then marks, then lines of observations
