@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.20 (2026-12-14)
+
+- 3 rows of step F removed (`passes/additions.json`): 8884 and 8886 (*Jus gentium* §§ 155, 164) and 8885 (Pufendorf III.3). They stood on the heading of Book II (unit II.0), which the viewer does not show, and matched only the title of chapter II.1. All three had status possible. The *Jus gentium* table holds 3,151 rows, the Pufendorf table 2,124. The edition holds 8,056 reuse rows.
+
 ## 1.19 (2026-11-21)
 
 - A full pass with Wolff's *Jus gentium* and Barbeyrac's Pufendorf (step F in `passes/additions.json`, `audit/README.md`). Claude Opus read every section, each beside the §§ of the *Jus gentium* it follows and pages of Pufendorf with Barbeyrac's notes, and listed the reuse no row covered. 3,260 rows on 978 of 1,124 sections: *Jus gentium* 1,773 (1,119 match), Pufendorf 1,485 (482 match; 420 of them in Barbeyrac's notes). The *Jus gentium* table holds 3,153 rows (was 1,370), the Pufendorf table 2,125 (was 626).
