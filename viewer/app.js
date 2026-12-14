@@ -229,7 +229,7 @@ function show(chKey,target,keep){const c=CH.find(x=>x.key===chKey)||CH[0];st.cha
  const d=DIVS[c.book]||{};const t=d.pageTitle||ctitle(c);
  const nr=c.secs.reduce((a,s)=>a+(rowsBySec[s.id]||[]).filter(visRow).length,0);
  const enNote=FOC()==='en'?`<p class="lsub ennote">${esc(enLabel())}: ${esc(String(LAY.translation.panelNote||'').replace(/,?\s*p\.\s*\{page\}/,''))} The marks of the original are carried over by that alignment and placed in proportion inside each aligned group of sentences: their ends are approximate.</p>`:'';
- const h=`<div class="chead">${esc(d.label)}${d.chapters?' · '+esc(V.chapterWord)+' '+c.chap:''}</div><h1 class="ctitle">${esc(t)}</h1>${enNote}${nr?`<p class="lsub"><a href="?ed=${encodeURIComponent(ED)}&view=list&ch=${encodeURIComponent(c.key)}" data-chlist="${esc(c.key)}">${nr} reuse rows in this chapter, as a list</a></p>`:''}`+c.secs.map((s,i)=>{const tp=i?tpBefore(s.id):null;return (tp?tpHTML(tp):'')+secHTML(s)}).join('');
+ const h=`<div class="chead">${esc(d.label)}${d.chapters?' · '+esc(d.chapterWord||V.chapterWord)+' '+c.chap:''}</div><h1 class="ctitle">${esc(t)}</h1>${enNote}${nr?`<p class="lsub"><a href="?ed=${encodeURIComponent(ED)}&view=list&ch=${encodeURIComponent(c.key)}" data-chlist="${esc(c.key)}">${nr} reuse rows in this chapter, as a list</a></p>`:''}`+c.secs.map((s,i)=>{const tp=i?tpBefore(s.id):null;return (tp?tpHTML(tp):'')+secHTML(s)}).join('');
  const tp0=tpBefore(c.secs[0].id);
  $('page').innerHTML=(tp0?tpHTML(tp0):'')+h;layerClasses();applyFilters();
  if(target){const el=$(target);if(el){el.scrollIntoView({block:'start'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1300);if(!keep)select(target)}}else $('read').scrollTop=0;

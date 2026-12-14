@@ -84,8 +84,9 @@ for p in pages():
                 praef += 1; cur = new('Praef.%d' % praef, 'page', 'Praef', 0, praef)
         if mode == 'HEADB':   # a book's heading lines: the heading unit and the title
             titles[head] = (titles[head] + '\n' + ln.strip()).strip(); put(cur, ln, s, printed); continue
-        if mode == 'DEF':     # "DEFINITIO I." and its statement, to the summary: the title of the definition, and the text of unit .0
-            titles[head] = (titles[head] + '\n' + ln.strip()).strip(); put(cur, ln, s, printed); continue
+        if mode == 'DEF':     # "DEFINITIO I." and its statement, to the summary: the text of unit .0; the statement is the title
+            if not re.match(r'(DEFINITIO|AXIOMA|OBSERVATIO)\s+[IVXL]+\s*\.?$', ln.strip()): titles[head] = (titles[head] + '\n' + ln.strip()).strip()
+            put(cur, ln, s, printed); continue
         if mode == 'HEADS':   # the appendix's title, to its first full stop after "APPENDIX"; then its text
             if head_open:
                 titles[head] = (titles[head] + '\n' + ln.strip()).strip()

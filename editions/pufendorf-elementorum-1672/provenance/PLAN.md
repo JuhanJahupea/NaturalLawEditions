@@ -41,7 +41,7 @@ Who wrote the appendix on the moral sphere is not settled here. The preface name
 
 - [x] 0. Witness: Cambridge 1672, Berkeley copy; check copy the EEBO microfilm of Cambridge 1672.
 - [x] 1. Transcription (Claude Sonnet, `lean-reader`): ELE72 scans 5, 7–370. QC against the OCR of both copies; second reading (Claude Opus) of every page. `texts/pufendorf-elementorum-1672/` (README there).
-- [ ] 2. Units: dedication, preface by paragraph, the index of definitions, Definitions I–XXI by §, the appendix, Axioms I–II and Observations I–V by §.
+- [x] 2. Units: dedication, preface by page (the readers marked no paragraphs), Definitions I–XXI by §, the appendix, Axioms I–II and Observations I–V by §; the index of definitions left out (it repeats the statements). Edition 1.0, 353 units.
 - [ ] 3. Sources: from Pufendorf's citations (Grotius, Hobbes, Roman law, classical authors).
 - [ ] 4. Reuse: against JBP46, Cicero, Seneca, the Digest; OFF73 as a later text.
 - [ ] 5. Divergences: Grotius.
