@@ -44,10 +44,10 @@ Who wrote the appendix on the moral sphere is not settled here. The preface name
 - [x] 2. Units: dedication, preface by page (the readers marked no paragraphs), Definitions I–XXI by §, the appendix, Axioms I–II and Observations I–V by §; the index of definitions left out (it repeats the statements). Edition 1.0, 353 units.
 - [x] 3. Sources. Pufendorf names few: Grotius once, in the preface (Praef.5: much of the book is taken "ex mirando illo opere de Jure belli & pacis Viri Incomparabilis Hugonis Grotii"); Hobbes's *De cive* in the same place; Aristotle twice (Praef.2); Seneca once (Def.13.18); Weigel's disputation *De duratione* (Leipzig 1652) in the appendix. Gold set: 2 mentions of texts the collection holds (Grotius, Seneca); the Seneca line is found, the Grotius mention names the whole work.
 - [x] 4. Reuse: against JBP46, Cicero, Seneca; OFF73 as a later text (`tools/transcription/ele_shared.py`, `ele_merge.py`). The collection holds no Digest. 233 candidates of shared wording; Claude Sonnet read 213 again (`LEAN_CHECK_PROMPT_ELE.md`) and dropped 39. Grotius 98 rows (95 match, 3 possible) in 36 units; *De officio* 95 (dated a later text in `tools/source_dating.py`); Seneca 1; the 6 Cicero candidates were stock phrases.
-- [ ] 5. Divergences: Grotius.
+- [x] 5. Divergences: Grotius. 74 pairs on 53 §§ screened by Claude Sonnet; 20 flagged; Claude Opus kept 15 (`tools/transcription/ele_div.py`).
 - [x] 6. Incoming links. None: no table of the collection has the *Elementorum* as its source.
-- [ ] 7. Build; English layer and flags; glosses; catalogue; checks; changelog.
-- [ ] Cost: agent calls and tokens per step. Budget about $50.
+- [x] 7. Build 1.1; glosses (11); catalogue; checks (`node tools/check_links.js`); changelog. The English layer waits for Liberty Fund's PDF of Behme's edition (OLL refuses automated requests).
+- [x] Cost: agent calls and tokens per step (below). Budget about $50; spent $43.06.
 
 ## Step 1: the transcription
 
@@ -63,5 +63,9 @@ Who wrote the appendix on the moral sphere is not settled here. The preface name
 |---|---|---|---|
 | 1. Transcription (pilot and 30 batches) | 31 | Sonnet | $11.09 |
 | 1. Second reading (pilot and 30 batches) | 31 | Opus | $28.52 |
-| Total so far | 62 | | $39.61 |
+| 4. Reuse check (9 batches) | 3 | Sonnet | $1.03 |
+| 5. Divergence screen (6 batches) | 2 | Sonnet | $0.60 |
+| 5. Divergence verify (3 batches) | 1 | Opus | $1.78 |
+| 7. Glosses | 1 | Sonnet | $0.04 |
+| Total | 69 | | $43.06 |
 
