@@ -40,7 +40,7 @@ Who wrote the appendix on the moral sphere is not settled here. The preface name
 ## Checklist
 
 - [x] 0. Witness: Cambridge 1672, Berkeley copy; check copy the EEBO microfilm of Cambridge 1672.
-- [ ] 1. Transcription (Claude Sonnet, `lean-reader`): ELE72 scans 5, 7–370. QC against the OCR of both copies; second reading (Claude Opus) of the worst pages.
+- [x] 1. Transcription (Claude Sonnet, `lean-reader`): ELE72 scans 5, 7–370. QC against the OCR of both copies; second reading (Claude Opus) of every page. `texts/pufendorf-elementorum-1672/` (README there).
 - [ ] 2. Units: dedication, preface by paragraph, the index of definitions, Definitions I–XXI by §, the appendix, Axioms I–II and Observations I–V by §.
 - [ ] 3. Sources: from Pufendorf's citations (Grotius, Hobbes, Roman law, classical authors).
 - [ ] 4. Reuse: against JBP46, Cicero, Seneca, the Digest; OFF73 as a later text.
@@ -48,3 +48,20 @@ Who wrote the appendix on the moral sphere is not settled here. The preface name
 - [ ] 6. Incoming links.
 - [ ] 7. Build; English layer and flags; glosses; catalogue; checks; changelog.
 - [ ] Cost: agent calls and tokens per step. Budget about $50.
+
+## Step 1: the transcription
+
+- 365 pages, about 105,000 words. A Sonnet pilot (scans 21–32) and 30 batches of about 12 scans.
+- The first readers' slips: the catchword copied into the body (255 pages), a space before a comma (363), modern spelling, round s for long s, stray markers. `tools/transcription/fix_ele72.py` deletes the first two; the second reading caught the rest.
+- Second reading of every page by Claude Opus (`CHECK_PROMPT_ELE72.md`): 575 corrections. The OCR check alone was not enough: the OCR of both copies is poor (3.7% of words in neither), so it could not single out the worst pages.
+- 13 marks of doubt, all type that did not ink: supplied from the sense in braces, read on the image; the British Library copy has the same gaps.
+- Two misprinted § numbers in Observation IV (§ 14 as "4", § 35 as "39"); the markers follow the sequence.
+
+## Costs
+
+| Step | Agents | Model | Cost |
+|---|---|---|---|
+| 1. Transcription (pilot and 30 batches) | 31 | Sonnet | $11.09 |
+| 1. Second reading (pilot and 30 batches) | 31 | Opus | $28.52 |
+| Total so far | 62 | | $39.61 |
+

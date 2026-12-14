@@ -12,6 +12,19 @@ write = '--write' in sys.argv
 # scan, old, new: the print, read on the image
 FIXES = [
     (212, '<<§ 16>>\n§. 16. Quod vero Legatos', '<<§ 26>>\n§. 26. Quod vero Legatos'),   # printed "§. 26."
+    # misprinted § numbers: the marker takes the number of the sequence, the text keeps the print
+    (317, '<<§ 4>>\n§. 4. Ulterius', '<<§ 14>>\n§. 4. Ulterius'),          # Obs. IV, § 14 printed "§. 4."
+    (338, '<<§ 39>>\n§. 39. Ex quibus', '<<§ 35>>\n§. 39. Ex quibus'),     # Obs. IV, § 35 printed "§. 39."
+    # second-reading changes whose line an earlier change had already altered
+    (23, 'ámque nihil aliud eſſe, quàm agens', 'ámque nihil aliud eſſe, quam agens'),
+    (199, '\ncceretur, inter eruditos', '\nceretur, inter eruditos'),
+    # marks of doubt: type that did not print, in this copy and in the British Library copy (ELE72E OCR: "dit o", "in uirere");
+    # the letters supplied from the sense, in braces
+    (111, 'tradi[?]io', 'tradi{t}io'), (111, 'h[?]c hæres', 'h{i}c hæres'), (111, 'n[?]tantibus', 'n{o}tantibus'),
+    (111, 'pleru[?]q;', 'pleru{n}q;'), (111, 'declara[?]ur', 'declara{t}ur'), (111, 'di[?]o tempore', 'di{ct}o tempore'),
+    (111, 'j[?]m transfertur', 'j{a}m transfertur'), (112, 'di[?]ionalis', 'di{t}ionalis'), (112, 'n[?]s aliquid', 'n{o}s aliquid'),
+    (163, 'exem[?]li', 'exem{p}li'), (182, 'ca[?]u debuerit', 'ca{ſ}u debuerit'), (222, 'in[?]uirere', 'in{q}uirere'),
+    (189, '[κοινὰς συνθήκας?]', 'κοινὰς συνθή{κας}'),   # printed "κοινὰ: συνθή" and a broken sort
 ]
 
 n = {'foot': 0, 'comma': 0, 'fix': 0}
