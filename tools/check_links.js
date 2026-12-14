@@ -115,6 +115,9 @@ for (const [id, s] of Object.entries(fams)) for (const f of s)
   errors.forEach(e => note('page error', e));
   const n = Object.values(rowIds).length;
   console.log(bad.length ? 'PROBLEMS' : 'OK', `${cat.reuse.length} tables, ${n} rows, ${opened} link targets opened in the viewer`);
+  // a count per kind, then the first 40 problems: one kind with many problems must not hide the others
+  const kinds = {}; bad.forEach(b => { const k = b.slice(0, b.indexOf(':')); kinds[k] = (kinds[k] || 0) + 1; });
+  Object.entries(kinds).forEach(([k, c]) => console.log(`  ${c} × ${k}`));
   bad.slice(0, 40).forEach(b => console.log('  ' + b));
   process.exit(bad.length ? 1 : 0);
 })();

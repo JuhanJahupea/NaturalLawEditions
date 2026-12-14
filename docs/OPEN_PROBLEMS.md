@@ -42,4 +42,4 @@ Cases left open when an edition was finished. None has been worked on since. New
 
 ## Collection
 
-- `node tools/check_links.js` reports 40 duplicate row ids for `wolff-jus-gentium-1749`. Its two tables, against Grotius (GRO24) and the *Institutiones*, both number rows from 0. Renumbering one table changes row ids that links may cite.
+- (Closed 2026-12-14, `wolff-jus-gentium-1749` 1.4.) The two Wolff tables both numbered rows from 0: 344 duplicate ids. The *Institutiones* rows now have ids 2000–2343. A link that cited one of the old ids 0–343 for an *Institutiones* row now opens the Grotius row. The check had printed only its first 40 problems, all duplicates; it now counts each kind first. Behind the duplicates it found 807 viewer errors (fixed in `go()`) and 3 Vattel rows on a heading unit (removed, `vattel-1773` 1.20).
