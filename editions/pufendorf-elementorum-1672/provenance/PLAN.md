@@ -42,10 +42,10 @@ Who wrote the appendix on the moral sphere is not settled here. The preface name
 - [x] 0. Witness: Cambridge 1672, Berkeley copy; check copy the EEBO microfilm of Cambridge 1672.
 - [x] 1. Transcription (Claude Sonnet, `lean-reader`): ELE72 scans 5, 7–370. QC against the OCR of both copies; second reading (Claude Opus) of every page. `texts/pufendorf-elementorum-1672/` (README there).
 - [x] 2. Units: dedication, preface by page (the readers marked no paragraphs), Definitions I–XXI by §, the appendix, Axioms I–II and Observations I–V by §; the index of definitions left out (it repeats the statements). Edition 1.0, 353 units.
-- [ ] 3. Sources: from Pufendorf's citations (Grotius, Hobbes, Roman law, classical authors).
-- [ ] 4. Reuse: against JBP46, Cicero, Seneca, the Digest; OFF73 as a later text.
+- [x] 3. Sources. Pufendorf names few: Grotius once, in the preface (Praef.5: much of the book is taken "ex mirando illo opere de Jure belli & pacis Viri Incomparabilis Hugonis Grotii"); Hobbes's *De cive* in the same place; Aristotle twice (Praef.2); Seneca once (Def.13.18); Weigel's disputation *De duratione* (Leipzig 1652) in the appendix. Gold set: 2 mentions of texts the collection holds (Grotius, Seneca); the Seneca line is found, the Grotius mention names the whole work.
+- [x] 4. Reuse: against JBP46, Cicero, Seneca; OFF73 as a later text (`tools/transcription/ele_shared.py`, `ele_merge.py`). The collection holds no Digest. 233 candidates of shared wording; Claude Sonnet read 213 again (`LEAN_CHECK_PROMPT_ELE.md`) and dropped 39. Grotius 98 rows (95 match, 3 possible) in 36 units; *De officio* 95 (dated a later text in `tools/source_dating.py`); Seneca 1; the 6 Cicero candidates were stock phrases.
 - [ ] 5. Divergences: Grotius.
-- [ ] 6. Incoming links.
+- [x] 6. Incoming links. None: no table of the collection has the *Elementorum* as its source.
 - [ ] 7. Build; English layer and flags; glosses; catalogue; checks; changelog.
 - [ ] Cost: agent calls and tokens per step. Budget about $50.
 
