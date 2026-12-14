@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-14)
+
+- Reuse tables against Grotius 1646, Cumberland 1672 and *De officio* 1673: `tools/link_editions.py` had not run on them. Each row now carries `toScore` (1.0 for all 46 rows) beside its `toUnit`; the units are unchanged.
+
 ## 1.1 (2026-12-13)
 
 - Text: small type that the first readers set in the body, found by the collation against 1673, moved to the observations: the end of observation (5) on I.9.12 (scan 228), an observation without a number after I.15.16 (scan 331), two at the end of II.17 (scan 557). An observation with no number and no § heading now stands under the § printed above it: the observation marked * on Carmichael's bracketed addition after II.18.10 moves there from II.18.1. Observations: 517.

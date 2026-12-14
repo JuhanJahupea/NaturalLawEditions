@@ -1,0 +1,48 @@
+{
+ "format": "nle-pass/1",
+ "edition": "pufendorf-elementorum-1672",
+ "text": "seneca-latin",
+ "date": "2026-12-14",
+ "textLayer": "Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0): tragedies, De beneficiis, De clementia, Epistulae; the Dialogi and Naturales quaestiones from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/pufendorf-elementorum-1672/passes/seneca-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more; a Grotius or De officio row gives way to a Cicero or Seneca row on the same words (tools/transcription/ele_shared.py)",
+   "F": "Near each mention of Seneca that no S row covers, word stems against the named work (tools/transcription/ele_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet (every F row, every S row of fewer than eight matched words, every Grotius or De officio row of fewer than twelve, a sample of the others): keep, weak (possible) or drop"
+  },
+  "description": "Pufendorf's quotations and paraphrases of Seneca in the Elementorum (1672). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Seneca)"
+ },
+ "rows": [
+  {
+   "id": 7000,
+   "unit": "Def.13.18",
+   "at": [
+    [
+     "t",
+     1174,
+     1362
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 38",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Quam angusta res est ad legem bonum esse ? Quanto laxius officiorum patet, quam juris regula ? Quam multa pietas, humanitas, justitia, fides exigunt ? quæ omnia sunt extra publicas tabulas",
+   "source": "quam angusta innocentia est ad legem bonum esse! Quanto latius officiorum patet quam iuris regula! Quam multa pietas humanitas liberalitas iustitia fides exigunt, quae omnia extra publicas tabulas",
+   "reason": "25 words shared in a run (coverage 0.89).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira2.shtml"
+    ]
+   ]
+  }
+ ]
+}

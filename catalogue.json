@@ -131,6 +131,19 @@
       "lang": "la",
       "status": "working edition",
       "menu": "Carmichael, Pufendorf's De officio with Supplementa 1724"
+    },
+    {
+      "id": "pufendorf-elementorum-1672",
+      "path": "editions/pufendorf-elementorum-1672/",
+      "author": "Samuel Pufendorf",
+      "authorShort": "Pufendorf",
+      "title": "Samuelis Pufendorf Elementorum jurisprudentiae universalis libri II. Una cum appendice De sphaera morali, & indicibus. Editio novissima & emendatissima",
+      "short": "Elementorum jurisprudentiae universalis · 1672",
+      "imprint": "Cantabrigiae [Cambridge]: ex officina Joann. Hayes, Celeberrimae Academiae Typographi, impensis Joann. Creed, Bibliopolae Cantab., 1672",
+      "date": "1672",
+      "lang": "la",
+      "status": "working edition",
+      "menu": "Pufendorf, Elementorum 1672"
     }
   ],
   "texts": [
@@ -1021,6 +1034,26 @@
       "from": "carmichael-supplementa-1724",
       "to": "seneca-latin",
       "rows": 2
+    },
+    {
+      "path": "reuse/pufendorf-elementorum-1672__grotius-de-jure-belli-1646.json",
+      "from": "pufendorf-elementorum-1672",
+      "to": "grotius-de-jure-belli-1646",
+      "rows": 98,
+      "toLayer": "The grotius-de-jure-belli-1646 edition's transcription (editions/grotius-de-jure-belli-1646/text.json)."
+    },
+    {
+      "path": "reuse/pufendorf-elementorum-1672__seneca-latin.json",
+      "from": "pufendorf-elementorum-1672",
+      "to": "seneca-latin",
+      "rows": 1
+    },
+    {
+      "path": "reuse/pufendorf-elementorum-1672__pufendorf-de-officio-1673.json",
+      "from": "pufendorf-elementorum-1672",
+      "to": "pufendorf-de-officio-1673",
+      "rows": 95,
+      "toLayer": "The pufendorf-de-officio-1673 edition's transcription (editions/pufendorf-de-officio-1673/text.json)."
     }
   ],
   "skeletons": [

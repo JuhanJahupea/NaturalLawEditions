@@ -1,0 +1,182 @@
+{
+ "format": "nle-edition/1",
+ "id": "pufendorf-elementorum-1672",
+ "version": "1.1",
+ "changed": "2026-12-14",
+ "author": "Samuel Pufendorf",
+ "title": "Samuelis Pufendorf Elementorum jurisprudentiae universalis libri II. Una cum appendice De sphaera morali, & indicibus. Editio novissima & emendatissima",
+ "short": "Elementorum jurisprudentiae universalis · 1672",
+ "imprint": "Cantabrigiae [Cambridge]: ex officina Joann. Hayes, Celeberrimae Academiae Typographi, impensis Joann. Creed, Bibliopolae Cantab., 1672",
+ "date": "1672",
+ "lang": "la",
+ "witness": {
+  "copy": "University of California, Berkeley, Robbins Collection (Internet Archive scan, archive.org samuelispufendor00pufe)",
+  "contents": "Dedication to Karl Ludwig, Elector Palatine (scans 7–10), preface (scans 11–16), Liber I: Definitions I–XXI with the appendix on the moral sphere after Definition XVIII (pp. 1–242, scans 21–262), Liber II: Axioms I–II and Observations I–V (pp. 243–350, scans 263–370). The title page, the index of definitions, axioms and observations and the index of things are left out.",
+  "note": "The base is Cambridge 1672, which reprints Jena 1669 with the appendix and the indexes; the first edition (The Hague 1660) lacks both. The Carnegie facsimile (1931) reproduces Cambridge 1672, and Oldfather's English translates it (provenance/PLAN.md). The check copy is the British Library copy of Cambridge 1672 on microfilm (Early English Books, archive.org bim_early-english-books-1641-1700_elementorum-jurisprudent_pufendorf-samuel_1672)."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/pufendorf-elementorum-1672/ELE72.json); reading text with long s resolved and line-end hyphens joined; spelling, accents, abbreviations (\"usq;\") and the space before \";\" and \":\" as printed. Catchwords, signatures and running heads are left out. {Braces}: letters the print does not show (type that did not ink), supplied from the sense.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Ded",
+   "label": "Dedicatio",
+   "chapterTitle": "Dedicatio",
+   "unitLabel": "Dedicatio",
+   "unitMark": "",
+   "cite": "{prefix}, dedication{page}."
+  },
+  {
+   "key": "Praef",
+   "label": "Praefatio",
+   "chapterTitle": "Praefatio",
+   "unitLabel": "Praef. p. {n}",
+   "unitMark": "p.",
+   "cite": "{prefix}, preface, page {n}{unnum}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Def",
+   "label": "Liber I: Definitiones",
+   "chapters": true,
+   "chapterWord": "Definitio",
+   "unitLabel": "Def. {chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. I, def. {chap}, § {n}{page}."
+  },
+  {
+   "key": "App",
+   "label": "Appendix de sphaera morali",
+   "chapterTitle": "Appendix ad Def. XVIII, in qua explicatur sphaera moralis",
+   "unitLabel": "Appendix",
+   "unitMark": "",
+   "cite": "{prefix}, appendix on the moral sphere{page}."
+  },
+  {
+   "key": "Ax",
+   "label": "Liber II: Axiomata",
+   "chapters": true,
+   "chapterWord": "Axioma",
+   "unitLabel": "Ax. {chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. II, ax. {chap}, § {n}{page}."
+  },
+  {
+   "key": "Obs",
+   "label": "Liber II: Observationes",
+   "chapters": true,
+   "chapterWord": "Observatio",
+   "unitLabel": "Obs. {chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. II, obs. {chap}, § {n}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Pufendorf answers a question of Grotius's De iure belli ac pacis differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Pufendorf answers this differently from Grotius",
+   "sourceTag": "Grotius",
+   "baseTag": "Pufendorf",
+   "family": "G"
+  }
+ ],
+ "reuse": {
+  "baseTag": "Pufendorf",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   },
+   {
+    "key": "S",
+    "label": "Seneca",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea"
+   },
+   {
+    "key": "P",
+    "label": "Pufendorf (later)",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Pufendorf, Elementorum jurisprudentiae universalis · 1672",
+  "start": "Def.1.1",
+  "searchPlaceholder": "Search, or go to def 12 § 5, obs 4 § 14",
+  "unitsWord": "§§",
+  "chapterWord": "Caput",
+  "unnumberedLabel": "no number in 1672 print",
+  "unnumberedTitle": "The print numbers neither the pages of the preface nor the statement and summary that open each definition, axiom and observation; the number counts them (0 for the opening).",
+  "citeUnnumbered": " (unnumbered in 1672)",
+  "citePrefix": "Pufendorf, Elementorum jurisprudentiae universalis (Cambridge 1672)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/samuelispufendor00pufe/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "ELE72": {
+    "label": "Berkeley copy",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^ded",
+    "id": "Ded"
+   },
+   {
+    "re": "^praef(?:atio)?\\.?\\s*(?:p\\.?\\s*)?(\\d+)$",
+    "id": "Praef.{1}"
+   },
+   {
+    "re": "^app",
+    "id": "App.0"
+   },
+   {
+    "re": "^def(?:initio)?\\.?\\s*(\\d+)$",
+    "id": "Def.{1}.0"
+   },
+   {
+    "re": "^def(?:initio)?\\.?\\s*(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "Def.{1}.{2}"
+   },
+   {
+    "re": "^ax(?:ioma)?\\.?\\s*(\\d+)$",
+    "id": "Ax.{1}.0"
+   },
+   {
+    "re": "^ax(?:ioma)?\\.?\\s*(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "Ax.{1}.{2}"
+   },
+   {
+    "re": "^obs(?:ervatio)?\\.?\\s*(\\d+)$",
+    "id": "Obs.{1}.0"
+   },
+   {
+    "re": "^obs(?:ervatio)?\\.?\\s*(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "Obs.{1}.{2}"
+   }
+  ]
+ }
+}

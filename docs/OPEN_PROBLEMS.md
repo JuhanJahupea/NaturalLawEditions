@@ -2,6 +2,16 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Pufendorf, *Elementorum jurisprudentiae universalis* 1672 (version 1.1, 2026-12-14)
+
+- No English layer. Liberty Fund's edition (Behme 2009, Oldfather's English of 1931) is to be supplied as the OLL PDF; OLL refuses automated requests.
+- Who wrote the appendix on the moral sphere (App.0) is not settled. The appendix cites "Erhardi Weigelii disput. de Duratione" (Leipzig 1652) by name.
+- The preface is cut by page (Praef.1–6): the first readers marked no paragraphs.
+- Hobbes is not in the collection. Pufendorf names *De cive* in the preface (Praef.5) as a debt; no row can point to it.
+- The first edition (The Hague 1660, MDZ bsb10565726) is not collated.
+- 2 glosses doubt the Greek: "Δ. Τ. Θ" at the end of the book (Obs.5.23, scan 370), read as a doxology; "παρ{έ}ργῳ" in the appendix (scan 249), a broken sort.
+- Divergences: the screen paired 40 §§ with Grotius by vocabulary and the §§ with Grotius reuse rows. Differences in §§ that share no wording with Grotius may be missing.
+
 ## Cumberland, *De legibus naturae* 1672 (version 1.1, 2026-12-10)
 
 - Hobbes is not in the collection. Cumberland argues against him in nearly every chapter; no reuse row and no divergence can point to *De cive* or *Leviathan*.
