@@ -18,7 +18,7 @@ PART = {'HEI38N', 'CUM72', 'CUM72M', 'CAR24', 'ELE72'}
 # volumes whose scan numbers are not the item's images
 SCANNOTE = {'ELE72': 'scan = page of the item\'s PDF; image n (0-based) is scan n up to 245 and scan n - 2 after it (images 246-247 repeat scans 244-245)'}
 # volumes from MDZ, of which only some canvases are transcribed (scan = MDZ canvas)
-MDZ = {'OFF73B': 'bsb11706778'}
+MDZ = {'OFF73B': 'bsb11706778', 'THO88': 'bsb10047156'}
 KEYS = ['scan', 'kind', 'page', 'head', 'margin', 'body', 'notes', 'catch', 'catch_notes', 'sig', 'notes_scan']
 tid, vols = sys.argv[1], sys.argv[2:]
 os.makedirs('%s/texts/%s' % (R, tid), exist_ok=True)
