@@ -1,0 +1,45 @@
+# Plan: Thomasius, *Institutiones jurisprudentiae divinae* (Frankfurt and Leipzig 1688)
+
+Rank 11 of `docs/NLEC_PLAN.md`, series no. 32. Edition id `thomasius-institutiones-1688`. Siglum of the transcription: THO88.
+
+## Step 0: the base
+
+Choice: the first edition, *Christiani Thomasii Institutiones jurisprudentiae divinae, in positiones succinctè contractae, in quibus hypotheses illustris Pufendorffii circa doctrinam juris naturalis apodicticè demonstrantur & corroborantur, praecepta vero juris divini positivi universalis primùm à jure naturali distinctè secernuntur, & perspicuè explicantur. His praemissa est Dissertatio prooemialis & magnam partem apologetica* (Frankfurt and Leipzig: Moritz Georg Weidmann, 1688), octavo. The plan's "Leipzig 1688" is corrected: the imprint reads "Francofurti & Lipsiae".
+
+Editions in Thomasius's lifetime: 1688 (the first; Liber I appeared first, Libri II and III followed, each with its own title page and dedication), Halle 1694, 1702, 1710, 1717, 1720, 1730 (the seventh, "Institutionum jurisprudentiae divinae libri tres", reprinted by Scientia, Aalen, 1963 and 1994). From 1694 the text carries Thomasius's revisions (Ahnert's notes name some: I.1.3–5 and 11–20 expanded, I.2.127–130 removed, the end of I.3.53 changed, II.1.165–173 removed).
+
+Options:
+
+1. 1688. Chosen. It is the text of the controversy with Alberti that the dissertation answers, and the text Ahnert translates (Liberty Fund 2011: "The translation of the Institutes is based on the 1688 Leipzig Latin edition", checked against 1730 and the German of 1709). The English then aligns with the Latin.
+2. 1730, the seventh edition, the last in Thomasius's lifetime. Not chosen as base: the English follows 1688, and the later changes are few and named in Ahnert's notes. Scans for a later collation: MDZ `bsb10008031` (1730), `bsb11068047` (1694), `bsb10008030` (1702).
+
+## Witness
+
+- Base copy: Bayerische Staatsbibliothek, Ph.u. 503#Beibd.2, MDZ [bsb10047156](https://www.digitale-sammlungen.de/en/view/bsb10047156?page=1), 982 scans, colour; complete and in order. Scans: 1 title; 3–4 dedication to Johann Friedrich von Rhez; 5–98 "Dissertatio prooemialis ad auditores" (pp. 1–94; the last § lists misprints); 99–248 Liber I (pp. 3–152); 249 title of Liber II (motto: Lactantius); 251–252 dedication of Liber II to Johann Friedrich Bachoff von Echt; 253–596 Liber II (pp. 1–344); 597 title of Liber III (motto: Lactantius, *De origine erroris* c. 5); 599–600 dedication to August Heiland; 601–980 Liber III (380 pages, printed 1–378: two numbers repeat). Left out: blank versos (2, 250, 598), scans 981–982.
+- Check copy: Bayerische Staatsbibliothek, 999/Jur.202(1/3), three volumes, MDZ `bsb11100262` (246 scans: dedication, Dissertatio, Liber I), `bsb11100263` (350: dedication, Liber II), `bsb11100264` (418: title, dedication, Liber III). Cleaner paper, but the first volume lacks the general title and Dissertatio pp. 90–91, Liber I p. 151 is a folded scan, the second volume lacks the title of Liber II, and the third repeats runs of scans (canvases 184–199, 372–375, 388–393 and others). Used for its OCR (MDZ) in the QC. Siglum THO88J.
+- MDZ OCR of both copies: `tools/transcription/mdz_ocr.py`; images: `tools/transcription/mdz_img.py` (width 1300).
+
+## English
+
+- Liberty Fund 2011: *Institutes of Divine Jurisprudence, with Selections from Foundations of the Law of Nature and Nations*, edited and translated by Thomas Ahnert. The text of the print PDF (`Thomasius_1590_LFeBk.pdf`) was supplied in chat on 2026-12-15 and saved as `work/en_tho/oll_paste.txt`; OLL refuses automated requests.
+- `tools/transcription/en_extract_tho.py`: 2,918 units (Dissertatio 54 §§; Liber I 536, II 1,184, III 1,142; the mottoes of Books II and III, with the dedication to Heiland). Ahnert's 447 notes (numbered per book) are separated out; they and his introduction, note on the text and acknowledgments stay out of the layers. The selections from the *Fundamenta* (1705) are a different work and are left out.
+- Ahnert leaves out the misprint list (Dissertatio § 55) and the dedications to von Rhez and Bachoff; he prints the Heiland dedication. He follows later editions at I.1.75 (his note 10).
+
+## Sources the collection holds
+
+- Pufendorf: *Elementorum* 1672 (ELE72), *De officio* 1673 (OFF73), *De jure naturae et gentium* in Barbeyrac's French (PUF34). Thomasius defends Pufendorf's hypotheses and follows *De officio*'s order in Books II–III (Dissertatio § 24); he says whole points are taken from Pufendorf "without a word changed" (§ 25).
+- Grotius, *De jure belli ac pacis* 1646 (JBP46), with Barbeyrac's French (GRO24).
+- Cicero, Seneca (the Latin Library texts).
+- Not in the collection: Alberti, Osiander, Uffelmann, Velthuysen, Seckendorff, Jacob Thomasius, the Digest.
+
+## Checklist
+
+- [x] 0. Witness: 1688, BSB Ph.u. 503 copy; check copy BSB 999/Jur.202 (three volumes).
+- [ ] 1. Transcription (Claude Sonnet, `lean-reader`, `TRANSCRIBE_PROMPT_THO88.md`): 977 scans. QC against the OCR of both copies; second reading (Claude Opus).
+- [ ] 2. Units: title, dedications, Dissertatio by §, Libri I–III by chapter and §, the mottoes.
+- [ ] 3. Sources: Thomasius's citations; gold set.
+- [ ] 4. Reuse: against OFF73, ELE72, JBP46, Cicero, Seneca.
+- [ ] 5. Divergences: Pufendorf (OFF73), Grotius.
+- [ ] 6. Incoming links.
+- [ ] 7. Build; English layer and flags; glosses; catalogue; checks; changelog.
+- [ ] Cost: agent calls and tokens per step.
