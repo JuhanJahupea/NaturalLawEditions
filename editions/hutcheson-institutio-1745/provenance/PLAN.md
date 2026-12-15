@@ -60,16 +60,22 @@ No transcription. `tools/transcription/hut_pdf.py` reads the PDF blocks; `tools/
 
 - [x] 0. Witness: Turco's 1745 text in the OLL PDF; check copy Dublin 1787.
 - [x] 1. Text from the PDF; Greek restored from 1787; QC against the 1787 OCR.
-- [x] 2. Units, the 1742 layer, the English layer, build 1.0.
-- [ ] 3. Sources named by Hutcheson.
-- [ ] 4. Reuse.
-- [ ] 5. Divergences.
-- [ ] 6. Incoming links.
-- [ ] 7. Glosses, translation flags, catalogue, checks, changelog.
-- [ ] Cost.
+- [x] 2. Units, the 1742 layer, the English layer.
+- [x] 3. Sources. Hutcheson names Cicero (8 mentions), Grotius (7), Pufendorf (8), Carmichael (4), Cumberland (3); Aristotle, Plato, Harrington, Hobbes, Shaftesbury, Barbeyrac are not in the collection.
+- [x] 4. Reuse, Latin against Latin (`tools/transcription/hut_shared.py`, `hut_merge.py`, `hut_segments.py`): Carmichael's own words, *De officio* 1673, Grotius 1646, Cumberland 1672, Cicero, Seneca. 92 candidates; Claude Sonnet read all of them (`LEAN_CHECK_PROMPT_HUT.md`) and dropped 24. Cicero 47 rows (44 match, 3 possible); Carmichael 17 (13, 4); *De officio* 4. Grotius, Cumberland and Seneca: none kept.
+- [x] 5. Divergences from *De officio* and Carmichael (`tools/transcription/hut_div.py`): 220 pairs on 80 sections screened by Claude Sonnet (the 70 sections nearest *De officio* by vocabulary and the sections with reuse rows); 39 flagged; Claude Opus kept 32 (*De officio* 25, Carmichael 7).
+- [x] 6. Incoming links. None: no table of the collection has the *Institutio* as its source.
+- [x] 7. Glosses (50 Greek passages); translation flags (114 in 82 units); catalogue; checks (`node tools/check_edition.js`, `node tools/check_links.js`); changelog.
+- [x] Cost: agent calls and tokens per step (below). 3.3M agent tokens with cache reads, $8.09.
 
 ## Costs
 
 | Step | Agents | Model | Cost |
 |---|---|---|---|
-| 1. Greek check on the 1787 scans | 2 | Opus | |
+| 1. Greek check on the 1787 scans | 2 | Opus | $1.68 |
+| 4. Reuse check (4 batches) | 2 | Sonnet | $0.42 |
+| 5. Divergence screen (10 batches) | 5 | Sonnet | $1.09 |
+| 5. Divergence verify (5 batches) | 3 | Opus | $2.75 |
+| 7. Glosses | 1 | Sonnet | $0.08 |
+| 7. Translation flags (24 batches) | 8 | Sonnet | $2.07 |
+| Total | 21 | | $8.09 |
