@@ -88,8 +88,53 @@
    "label": "English",
    "panelNote": "A Short Introduction to Moral Philosophy (Glasgow 1747), in Turco's edition (Liberty Fund, 2007), OLL PDF p. {page}. The 1747 English translates the 1745 Latin. Sentence alignment by machine.",
    "toggle": false
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek in the Latin, in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Hutcheson answers a question of Pufendorf's De officio, or of Carmichael's observations on it, differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Hutcheson answers this differently from Pufendorf or Carmichael",
+   "sourceTag": "source",
+   "baseTag": "Hutcheson",
+   "family": "P"
   }
  ],
+ "reuse": {
+  "baseTag": "Hutcheson",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "Cm",
+    "label": "Carmichael",
+    "color": "#1f6f6a",
+    "dark": "#7fd0c8"
+   },
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   }
+  ]
+ },
  "viewer": {
   "brand": "Hutcheson, Philosophiae moralis institutio · 1745",
   "start": "I.1.1",

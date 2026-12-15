@@ -1,0 +1,1711 @@
+{
+ "format": "nle-pass/1",
+ "edition": "hutcheson-institutio-1745",
+ "text": "cicero-latin",
+ "date": "2026-12-15",
+ "textLayer": "Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0); De legibus from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/hutcheson-institutio-1745/passes/cicero-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more; a row on a later author gives way to a Cicero or Seneca row on the same words (tools/transcription/hut_shared.py)",
+   "F": "Near each mention of Cicero that no S row covers, word stems against the named work (tools/transcription/hut_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop"
+  },
+  "description": "Hutcheson's quotations and paraphrases of Cicero in the Institutio (1745). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Cicero)"
+ },
+ "rows": [
+  {
+   "id": 5000,
+   "unit": "Praef.5",
+   "at": [
+    [
+     "t",
+     632,
+     744
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Tusculanae disputationes",
+   "locus": "2.11",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ita animo et vita constituti, ut ratio postulat: neque hanc disciplinam ostentationem scientiae, sed legem vitae",
+   "source": "ita animo ac vita constitutus, ut ratio postulat? qui disciplinam suam non ostentationem scientiae, sed legem vitae",
+   "reason": "10 words shared in a run (coverage 0.62).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi049.perseus-lat2:2.11/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Direct borrowing of Cicero Tusc. 2.11 clause with adapted syntax.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5001,
+   "unit": "I.1.1",
+   "at": [
+    [
+     "t",
+     316,
+     352
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.21",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "eam quae maximè est secundum naturam",
+   "source": "eam quae maxime est secundum naturam",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.21/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Short Ciceronian phrase; plausible echo of Off. 3.21 but brief.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5002,
+   "unit": "I.1.4",
+   "at": [
+    [
+     "t",
+     729,
+     913
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.11",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "antecessiones non ignorat, similitudines comparat, et rebus praesentibus adjungit et annectit futuras, et facile totius vitae cursum videt, ad eamque degendam praeparat res necessarias",
+   "source": "antecessiones non ignorat, similitudines comparat rebusque praesentibus adiungit atque annectit futuras, facile totius vitae cursum videt ad eamque degendam praeparat res necessarias",
+   "reason": "20 words shared in a run (coverage 0.83).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.11/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Quoted in marks from Cicero Off. 1.11.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5003,
+   "unit": "I.1.10",
+   "at": [
+    [
+     "t",
+     162,
+     232
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "5.55",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "animus aliquid agere semper, neque ulla conditione quietem sempiternam",
+   "source": "animus aliquid agere semper neque ulla condicione quietem sempiternam",
+   "reason": "8 words shared in a run (coverage 0.89).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:5.55/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Quoted Cicero Fin. 5.55.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5004,
+   "unit": "I.1.10",
+   "at": [
+    [
+     "t",
+     254,
+     392
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "5.55",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "si jucundissimis nos somniis usuros putemus, Endymionis somnum nobis velimus dari; idque si nobis nostrisve accidat, mortis instar putemus",
+   "source": "si iucundissimis quidem nos somniis usuros putemus, Endymionis somnum nobis velimus dari, idque si accidat, mortis instar putemus",
+   "reason": "17 words shared in a run (coverage 0.89).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:5.55/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Quoted Cicero Fin. 5.55 Endymion passage.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5005,
+   "unit": "I.1.10",
+   "at": [
+    [
+     "t",
+     2163,
+     2329
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.18",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "Omnes enim trahimur et ducimur ad cognitionis et scientiae cupiditatem, in qua excellere pulchrum putamus: labi autem, errare, nescire, decipi, malum et turpe ducimus",
+   "source": "Omnes enim trahimur et ducimur ad cognitionis et scientiae cupiditatem, in qua excellere pulchrum putamus, labi autem, errare, nescire, decipi et malum et turpe ducimus",
+   "reason": "24 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.18/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Quoted Cicero Off. 1.18.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5006,
+   "unit": "I.1.10",
+   "at": [
+    [
+     "t",
+     7271,
+     7353
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "2.40",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "ut ad cursum equum, ad arandum bovem, ad indagandum canem, sic hominem ad duas res",
+   "source": "ut ad cursum equum, ad arandum bovem, ad indagandum canem, sic hominem ad duas res",
+   "reason": "15 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:2.40/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Quoted Cicero Fin. 2.40 with Aristotle named.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5007,
+   "unit": "I.1.10",
+   "at": [
+    [
+     "t",
+     7372,
+     7414
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "2.40",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "et agendum esse natum, quasi mortalem Deum",
+   "source": "et agendum, esse natum quasi mortalem deum",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:2.40/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Continuation of the same Fin. 2.40 quotation.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5008,
+   "unit": "I.1.15",
+   "at": [
+    [
+     "t",
+     2748,
+     2777
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Tusculanae disputationes",
+   "locus": "4.21",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "qui videatur laesisse injuriâ",
+   "source": "qui videatur laesisse iniuria",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi049.perseus-lat2:4.21/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quoted definition of ira from Tusc. 4.21.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5009,
+   "unit": "I.1.17",
+   "at": [
+    [
+     "t",
+     2356,
+     2704
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "2.148",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.98,
+   "status": "match",
+   "step": "S",
+   "passage": "quae primum efficit ut ea quae ignoramus, discere, et ea quae scimus, docere possimus. Deinde hac cohortamur, hac persuademus, hac consolamur afflictos, hac deducimus perterritos a timore, hac gestientes comprimimus, hac cupiditates iracundiasque restinguimus: haec nos juris, legum, urbium societate devinxit: haec a vita immani et fera segregavit",
+   "source": "quae primum efficit ut et ea quae ignoramus discere et ea quae scimus alios docere possimus; deinde hac cohortamur hac persuademus, hac consolamur afflictos hac deducimus perterritos a timore, hac gestientes conprimimus hac cupiditates iracundiasque restinguimus, haec nos iuris legum urbium societate devinxit, haec a vita inmani et fera segregavit",
+   "reason": "46 words shared in a run (coverage 0.96).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:2.148/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.98,
+    "reason": "Long quotation of Cicero ND 2.148.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5010,
+   "unit": "I.2.4",
+   "at": [
+    [
+     "t",
+     529,
+     555
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "2.41",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "S",
+   "passage": "satis est ad bene vivendum",
+   "source": "satis est ad bene vivendum",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:2.41/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "Same Hieronymus no-pain argument with phrase from Fin. 2.41.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5011,
+   "unit": "I.2.4",
+   "at": [
+    [
+     "t",
+     621,
+     644
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "2.32",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.88,
+   "status": "match",
+   "step": "S",
+   "passage": "ictum quo pellat animum",
+   "source": "ictum, quo pellat animum",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:2.32/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.88,
+    "reason": "Same Hieronymus context; phrase from Fin. 2.32.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5012,
+   "unit": "I.2.4",
+   "at": [
+    [
+     "t",
+     2723,
+     2820
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "2.65",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "joco comite levitatis, sed saepe etiam tristes, sua bonitate, firmitate, et constantia sunt beati",
+   "source": "ioco, comite levitatis, saepe etiam tristes firmitate et constantia sunt beati",
+   "reason": "11 words shared in a run (coverage 0.79).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:2.65/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Fin. 2.65 clause on the sad but happy, lightly altered.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5013,
+   "unit": "I.2.10",
+   "at": [
+    [
+     "t",
+     1530,
+     1558
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De senectute",
+   "locus": "74",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "quî poterit animo consistere",
+   "source": "qui poterit animo consistere",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi051.perseus-lat2:74/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Same fear-of-death argument as Sen. 74, in question form.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5014,
+   "unit": "I.2.11",
+   "at": [
+    [
+     "t",
+     4445,
+     4477
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.21",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "quae maxime est secundum naturam",
+   "source": "quae maxime est secundum naturam",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.21/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Phrase from Off. 3.21 but used in a different sense.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5015,
+   "unit": "I.3.2",
+   "at": [
+    [
+     "t",
+     1395,
+     1477
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.18",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "duo vitia” esse fugienda, “unum, ne incognita pro cognitis habeamus, iisque temere",
+   "source": "duo vitia vitanda sunt, unum, ne incognitapro cognitis habeamus iisque temere",
+   "reason": "8 words shared in a run (coverage 0.67).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.18/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.92,
+    "reason": "Quoted Off. 1.18 duo vitia, marked by quotation marks.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5016,
+   "unit": "I.3.3",
+   "at": [
+    [
+     "t",
+     3197,
+     3278
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De inventione",
+   "locus": "2.160",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "est “habitus animi, communi utilitate conservatâ, suam cuique tribuens dignitatem",
+   "source": "est habitus animi communi utilitate conservata suam cuique tribuens dignitatem",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi036.perseus-lat2:2.160/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quoted Cicero Inv. 2.160 definition of iustitia.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5017,
+   "unit": "I.5.4",
+   "at": [
+    [
+     "t",
+     159,
+     221
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De amicitia",
+   "locus": "26",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "quod quisque minus per se consequi possit, id accipiat ab alio",
+   "source": "quod quisque minus per se ipse posset, id acciperet ab alio",
+   "reason": "7 words shared in a run (coverage 0.64).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi052.perseus-lat2:26/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Cicero Amic. 26 view that friendship arises from need.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5018,
+   "unit": "I.5.4",
+   "at": [
+    [
+     "t",
+     657,
+     727
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De amicitia",
+   "locus": "50",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "bonos boni diligunt adsciscuntque sibi, quasi propinquitate conjunctos",
+   "source": "bonos boni diligant asciscantque sibi quasi propinquitate coniunctos",
+   "reason": "6 words shared in a run (coverage 0.75).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi052.perseus-lat2:50/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quoted Cicero Amic. 50.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5019,
+   "unit": "I.5.4",
+   "at": [
+    [
+     "t",
+     1495,
+     1761
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De amicitia",
+   "locus": "22",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "quam habere” virum probum et prudentem, “quicum omnia audeas sic loqui ut tecum?” Quis “esset tantus fructus in prosperis rebus, nisi” habeas “qui illis, aeque ac tu ipse, gauderet? Adversas vero ferre difficile esset, sine eo, qui illas gravius etiam quam tu ferret",
+   "source": "quam habere quicum omnia audeas sic loqui ut tecum? qui esset tantus fructus in prosperis rebus, nisi haberes qui illis aeque ac tu ipse gauderet? Adversas vero ferre difficile esset sine eo, qui illas gravius etiam quam tu ferret",
+   "reason": "37 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi052.perseus-lat2:22/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Quoted Cicero Amic. 22.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5020,
+   "unit": "I.5.4",
+   "at": [
+    [
+     "t",
+     1833,
+     1886
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De amicitia",
+   "locus": "22",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "quoquo te verteris praesto est: nullo loco excluditur",
+   "source": "quoquo te verteris praesto est, nullo loco excluditur",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi052.perseus-lat2:22/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Quoted Cicero Amic. 22.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5021,
+   "unit": "I.5.4",
+   "at": [
+    [
+     "t",
+     1928,
+     2015
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De amicitia",
+   "locus": "22",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "nam et secundas res facit splendidiores; et adversas, partiens communicansque, leviores",
+   "source": "nam et secundas res splendidiores facit amicitia, et adversas, partiens communicansque, leviores",
+   "reason": "9 words shared in a run (coverage 0.82).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi052.perseus-lat2:22/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Quoted Cicero Amic. 22.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5022,
+   "unit": "I.6.2",
+   "at": [
+    [
+     "t",
+     1853,
+     1892
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De senectute",
+   "locus": "74",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "est; et illud incertum, an hoc ipso die",
+   "source": "est, et incertum an hoc ipso die",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi051.perseus-lat2:74/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.92,
+    "reason": "Quoted Cicero Sen. 74.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5023,
+   "unit": "I.6.2",
+   "at": [
+    [
+     "t",
+     1935,
+     2019
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De senectute",
+   "locus": "69",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quod praeteriit effluxit: tantum remanet quod virtute et recte factis consecutus sis",
+   "source": "quod praeteriit, effluxit; tantum remanet, quod virtute et recte factis consecutus sis",
+   "reason": "12 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi051.perseus-lat2:69/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Cicero Sen. 69 reused.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5024,
+   "unit": "I.6.2",
+   "at": [
+    [
+     "t",
+     2248,
+     2312
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.60",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "quicquam magna laude dignum, sine usu et exercitatione, consequi",
+   "source": "quicquam magna laude dignum sine usu et exercitatione consequi",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.60/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.92,
+    "reason": "Cicero Off. 1.60 reused.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5025,
+   "unit": "I.6.2",
+   "at": [
+    [
+     "t",
+     2381,
+     2420
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.60",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "usum quoque exercitationemque desiderat",
+   "source": "usum quoque exercitationemque desiderat",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.60/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Same Off. 1.60 sentence.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5026,
+   "unit": "I.6.3",
+   "at": [
+    [
+     "t",
+     1513,
+     1540
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.102",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "sive cupiendo sive fugiendo",
+   "source": "sive cupiendo sive fugiendo",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.102/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quoted Off. 1.102.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5027,
+   "unit": "I.6.3",
+   "at": [
+    [
+     "t",
+     1544,
+     1568
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.102",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "finem et modum transeunt",
+   "source": "finem et modum transeunt",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.102/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quoted Off. 1.102.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5028,
+   "unit": "I.6.3",
+   "at": [
+    [
+     "t",
+     2296,
+     2337
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De senectute",
+   "locus": "41",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "nihil ratione, nihil cogitatione consequi",
+   "source": "nihil ratione, nihil cogitatione consequi",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi051.perseus-lat2:41/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Tracks Sen. 41 and the Off. 1.102 quotation follows.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5029,
+   "unit": "I.6.3",
+   "at": [
+    [
+     "t",
+     2436,
+     2566
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.102",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "Licet ora ipsa cernere iratorum, aut eorum qui libidine aliqua, aut metu commoti sunt, aut voluptate nimia gestiunt: quorum omnium",
+   "source": "Licet ora ipsa cernere iratorum aut eorum, qui aut libidine aliqua aut metu commoti sunt aut voluptate nimia gestiunt; quorum omnium",
+   "reason": "20 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.102/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Quoted Off. 1.102.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5030,
+   "unit": "I.6.3",
+   "at": [
+    [
+     "t",
+     8108,
+     8160
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.136",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "eos quibuscum vivimus et vereri et diligere videamur",
+   "source": "eos, quibuscum sermonem conferemus, et vereri et diligere videamur",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.136/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Off. 1.136 clause adapted.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5031,
+   "unit": "I.6.4",
+   "at": [
+    [
+     "t",
+     1358,
+     1427
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.119",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ad suam cujusque naturam” et ingenium, “consilium est omne revocandum",
+   "source": "ad suam cuiusque naturam consilium est omne revocandum",
+   "reason": "8 words shared in a run (coverage 0.80).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.119/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quoted Off. 1.119.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5032,
+   "unit": "I.6.4",
+   "at": [
+    [
+     "t",
+     1431,
+     1626
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.120",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "Ad hanc autem rationem, quoniam maximam vim natura habet, fortuna proximam, utriusque omnino ratio est habenda, in deligendo genere vitae, sed naturae magis; multo enim est firmior et constantior",
+   "source": "Ad hanc autem rationem quoniam maximam vim natura habet, fortuna proximam, utriusque omnino habenda ratio est in deligendo genere vitae, sed naturae magis; multo enim et firmior est et constantior",
+   "reason": "26 words shared in a run (coverage 0.90).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.120/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Quoted Off. 1.120.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5033,
+   "unit": "I.7.1",
+   "at": [
+    [
+     "t",
+     792,
+     851
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "2.113",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "conjectura consequentium non multum a divinatione differens",
+   "source": "coniectura consequentium non multum a divinatione differens",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:2.113/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quoted Fin. 2.113.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5034,
+   "unit": "I.7.1",
+   "at": [
+    [
+     "t",
+     1280,
+     1322
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "1.43",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "Quae est enim gens, aut quod genus hominum",
+   "source": "quae est enim gens aut quod genus hominum",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:1.43/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Cicero ND 1.43 clause on universal belief in gods.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5035,
+   "unit": "I.7.1",
+   "at": [
+    [
+     "t",
+     2428,
+     2601
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De senectute",
+   "locus": "78",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "tanta memoria praeteritorum, futurorumque prudentia, tot virtutes, tot artes, tot scientiae, tot inventa,” vetant “eam naturam, quae res eas continet,” putare “esse mortalem",
+   "source": "tanta memoria praeteritorum futurorumque prudentia, tot artes, tantae scientiae, tot inventa, non posse eam naturam, quae res eas contineat, esse mortalem",
+   "reason": "16 words shared in a run (coverage 0.70).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi051.perseus-lat2:78/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quoted Sen. 78 with minor omissions.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5036,
+   "unit": "I.7.2",
+   "at": [
+    [
+     "t",
+     1642,
+     1680
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "1.35",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "et caritatem, vitae sine metu degendae",
+   "source": "et caritatem, quae sunt vitae sine metu degendae",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:1.35/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quoted Fin. 1.35, relative clause changed.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5037,
+   "unit": "I.7.2",
+   "at": [
+    [
+     "t",
+     1751,
+     1858
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "1.50",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "vi sua” et “natura, quod tranquillet animos; tum spe, nihil earum rerum defuturum quas natura non depravata",
+   "source": "vi sua atque natura, quod tranquillat animos, tum spe nihil earum rerum defuturum, quas natura non depravata",
+   "reason": "15 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:1.50/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quoted Fin. 1.50.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5038,
+   "unit": "I.7.2",
+   "at": [
+    [
+     "t",
+     3367,
+     3433
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "4.31",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "et difficile certamen” inituro, et “cum capitali adversario dolore",
+   "source": "et difficile certamen iniens, cum sibi cum capitali adversario, dolore",
+   "reason": "7 words shared in a run (coverage 0.78).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:4.31/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.93,
+    "reason": "Quoted Fin. 4.31, adapted syntax.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5039,
+   "unit": "I.7.2",
+   "at": [
+    [
+     "t",
+     3569,
+     3606
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "2.95",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "debilitari, dolore frangi, succumbere",
+   "source": "debilitari dolore, frangi, succumbere",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:2.95/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quoted Fin. 2.95.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5040,
+   "unit": "I.7.3",
+   "at": [
+    [
+     "t",
+     1482,
+     1811
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Tusculanae disputationes",
+   "locus": "4.37",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.98,
+   "status": "match",
+   "step": "S",
+   "passage": "est,” “sibique ipse placatus, ut nec tabescat molestiis, nec frangatur timore, nec sitienter quid expetens ardeat desiderio, nec alacritate futili gestiens deliquescat, is sit sapiens quem quaerimus, is sit beatus: cui nihil humanum aut externum intolerabile ad dimittendum animum, aut nimis laetabile ad efferendum videri potest",
+   "source": "est sibique ipse placatus, ut nec tabescat molestiis nec frangatur timore nec sitienter quid expetens ardeat desiderio nec alacritate futtili gestiens deliquescat, is est sapiens quem quaerimus, is est beatus, cui nihil humanarum rerum aut intolerabile ad demittendum animum aut nimis laetabile ad ecferendum videri potest",
+   "reason": "38 words shared in a run (coverage 0.83).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi049.perseus-lat2:4.37/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.98,
+    "reason": "Quoted Tusc. 4.37.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5041,
+   "unit": "I.7.3",
+   "at": [
+    [
+     "t",
+     1815,
+     2007
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Tusculanae disputationes",
+   "locus": "4.37",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "S",
+   "passage": "Nam quid aut in studiis humanis, aut in tam exigua brevitate vitae, magnum sapienti videri potest, qui semper animo sic excubat, ut ei nihil improvisum accidere possit, nihil inopinatum, nihil",
+   "source": "nam quid aut in studiis humanis aut in tam exigua brevitate vitae magnum sapienti videri potest, qui semper animo sic excubat, ut ei nihil inprovisum accidere possit, nihil inopinatum, nihil",
+   "reason": "29 words shared in a run (coverage 0.97).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi049.perseus-lat2:4.37/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 1.0,
+    "reason": "Exact quotation of Cicero Tusc. 4.37 with the surrounding sentence also quoted.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5042,
+   "unit": "II.3.5",
+   "at": [
+    [
+     "t",
+     2774,
+     2803
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.56",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "S",
+   "passage": "quam morum similitudo bonorum",
+   "source": "quam morum similitudo bonorum",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.56/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "Echoes Cicero Off. 1.56 on benevolence drawn by morum similitudo bonorum.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5043,
+   "unit": "II.4.6",
+   "at": [
+    [
+     "t",
+     455,
+     638
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.42",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ne obsit benignitas et iis ipsis, quibus benigne videtur fieri, et caeteris.” (2.) Deinde “ne major” “sit quam facultates,” suumque fontem exhauriat. (3.) “Tum ut cuique pro dignitate",
+   "source": "ne obsit benignitas et iis ipsis, quibus benigne videbitur fieri et ceteris, deinde ne maior benignitas sit quam facultates, tum ut pro dignitate",
+   "reason": "20 words shared in a run (coverage 0.77).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.42/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Cicero Off. 1.42 on the cautions of beneficence.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5044,
+   "unit": "II.9.1",
+   "at": [
+    [
+     "t",
+     2049,
+     2073
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.21",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "magis est contra naturam",
+   "source": "magis est contra naturam",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.21/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Cicero's magis est contra naturam is a common phrase; Hutcheson's use is a different point.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5045,
+   "unit": "II.16.2",
+   "at": [
+    [
+     "t",
+     1832,
+     1871
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "3.39",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quidam minime mali, sed non satis acuti",
+   "source": "quidam, minime mali illi quidem, sed non satis acuti",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:3.39/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Cicero Off. 3.39 on philosophers minime mali sed non satis acuti.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 5046,
+   "unit": "III.10.5",
+   "at": [
+    [
+     "t",
+     1514,
+     1625
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.57",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "omnium caritates patria una complexa est: pro qua vir bonus non dubitabit mortem oppetere, si ei sit profuturus",
+   "source": "omnium caritates patria una complexa est, pro qua quis bonus dubitet mortem oppetere, si ei sit profuturus",
+   "reason": "14 words shared in a run (coverage 0.78).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.57/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Cicero Off. 1.57 on patria complexa omnium caritates.",
+    "date": "2026-12-15"
+   }
+  }
+ ]
+}

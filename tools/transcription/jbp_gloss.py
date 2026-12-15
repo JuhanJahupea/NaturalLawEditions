@@ -1,6 +1,7 @@
 # jbp_gloss.py batches <dir> | merge <dir> <date> [--ed <edition id>]: English glosses of the Greek in Grotius, De iure belli ac pacis (1646),
 #  or in another Latin edition of the collection (--ed heineccius-elementa-1738, prompt GLOSS_PROMPT_HEI.md; --ed cumberland-de-legibus-1672,
-#  GLOSS_PROMPT_CUM.md; --ed carmichael-supplementa-1724, GLOSS_PROMPT_CAR.md; --ed pufendorf-elementorum-1672, GLOSS_PROMPT_ELE.md).
+#  GLOSS_PROMPT_CUM.md; --ed carmichael-supplementa-1724, GLOSS_PROMPT_CAR.md; --ed pufendorf-elementorum-1672, GLOSS_PROMPT_ELE.md;
+#  --ed hutcheson-institutio-1745, GLOSS_PROMPT_HUT.md).
 #  - batches: every run of Greek (three Greek letters or more; spaces, accents and punctuation inside) in the text and the notes of
 #    each unit, with the 300 characters after it (where Grotius usually gives his own Latin version), in batches of about 100 runs:
 #    <dir>/in/gNNN.txt and <dir>/in/gNNN.json (the runs). Prompt: GLOSS_PROMPT_JBP.md.
@@ -14,8 +15,9 @@ LEAD = {'grotius-de-jure-belli-1646': 'Grotius gives his own Latin version after
         'heineccius-elementa-1738': 'Heineccius often gives a Latin version after the Greek. ',
         'cumberland-de-legibus-1672': 'Cumberland sometimes gives a Latin version after the Greek. ',
         'carmichael-supplementa-1724': 'Pufendorf and Carmichael sometimes give a Latin version after the Greek. ',
-        'pufendorf-elementorum-1672': 'Pufendorf sometimes gives a Latin version after the Greek. '}
-SRC = {'grotius-de-jure-belli-1646': 'Grotius', 'heineccius-elementa-1738': 'Heineccius', 'cumberland-de-legibus-1672': 'Cumberland', 'carmichael-supplementa-1724': 'Carmichael', 'pufendorf-elementorum-1672': 'Pufendorf'}
+        'pufendorf-elementorum-1672': 'Pufendorf sometimes gives a Latin version after the Greek. ',
+        'hutcheson-institutio-1745': 'Hutcheson sometimes gives a Latin version after the Greek. '}
+SRC = {'grotius-de-jure-belli-1646': 'Grotius', 'heineccius-elementa-1738': 'Heineccius', 'cumberland-de-legibus-1672': 'Cumberland', 'carmichael-supplementa-1724': 'Carmichael', 'pufendorf-elementorum-1672': 'Pufendorf', 'hutcheson-institutio-1745': 'Hutcheson'}
 T = json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))
 G = r'[Ͱ-Ͽἀ-῿]'
 RUN = re.compile(r'(?:' + G + r'[Ͱ-Ͽἀ-῿̀-ͯ’᾽\'·;:,.\s{}]*)+')   # braces: supplied letters inside a word

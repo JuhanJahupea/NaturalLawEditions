@@ -2,6 +2,17 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Hutcheson, *Philosophiae moralis institutio compendiaria* 1745 (version 1.0, 2026-12-15)
+
+- The base is Turco's text from the OLL PDF, not a print. No scan of 1745 was found. The text was checked against the Dublin reprint of 1787 by OCR collation, not read word by word.
+- The 1742 readings are Turco's. They were not checked against a 1742 copy (Boston copy, archive.org philosophiaemora00hutc). Turco leaves most changes of style unmarked.
+- Six readings inside Turco's 1742 text look like misprints and were corrected without a scan (sempre, servavetur, praeferibere, debunt, defunti, numera). Others were left: craebriora, ereditate, corpisve, provisiores.
+- Greek: g31 "ὑψικάρδιον" has an uncertain first letter. Four strings were restored without a scan (g47 on 1787 scan 244 not read; g50, g52, g54 in the English notes).
+- The English notes may keep short comments of Turco's in brackets under 60 characters; the longer ones (52) were removed.
+- Hutcheson's English works in the collection (*Inquiry* 1726, *Passions* 1730) were not compared: English against Latin.
+- Reuse finds shared wording only. Hutcheson paraphrases Carmichael and Pufendorf more than he copies them; most of that debt is not in the tables.
+- Translation flags may mark places where the 1747 translator follows the 1742 Latin.
+
 ## Carmichael, *Supplementa et observationes* 1724 (version 1.3, 2026-12-15)
 
 - The 1724 print heads the observation on I.7 § 3 (the golden rule) "§ II.", so the edition keeps it under § 2 as its second observation. Silverthorne numbers it I.7.3.i. Moving it would change a note index that other layers may cite.
