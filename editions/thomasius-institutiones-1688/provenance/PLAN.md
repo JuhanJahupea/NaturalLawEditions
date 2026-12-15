@@ -35,8 +35,8 @@ Options:
 ## Checklist
 
 - [x] 0. Witness: 1688, BSB Ph.u. 503 copy; check copy BSB 999/Jur.202 (three volumes).
-- [ ] 1. Transcription (Claude Sonnet, `lean-reader`, `TRANSCRIBE_PROMPT_THO88.md`): 977 scans. QC against the OCR of both copies; second reading (Claude Opus).
-- [ ] 2. Units: title, dedications, Dissertatio by §, Libri I–III by chapter and §, the mottoes.
+- [x] 1. Transcription (Claude Sonnet, `lean-reader`, `TRANSCRIBE_PROMPT_THO88.md`): 977 scans in 81 batches. QC against the OCR of both copies; second reading of every page (Claude Opus, `CHECK_PROMPT_THO88.md`, 82 batches, 2,500 corrections). `texts/thomasius-institutiones-1688/`.
+- [x] 2. Units: title, dedications, Dissertatio by §, Libri I–III by chapter and §, the mottoes: 2,923 units. English layer aligned (2,919 units).
 - [ ] 3. Sources: Thomasius's citations; gold set.
 - [ ] 4. Reuse: against OFF73, ELE72, JBP46, Cicero, Seneca.
 - [ ] 5. Divergences: Pufendorf (OFF73), Grotius.
