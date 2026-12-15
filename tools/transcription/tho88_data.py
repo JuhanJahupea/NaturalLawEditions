@@ -2,8 +2,8 @@
 # transcription (texts/thomasius-institutiones-1688/THO88.json, the BSB copy Ph.u. 503; work/tr/THO88 before export) to a
 # working-edition data.json for tools/convert_thomasius_institutiones_1688.py.
 #  - Units: Tit (the general title page); Ded (the dedication to Johann Friedrich von Rhez); Diss.<n> (§ n of the Dissertatio
-#    prooemialis); <book>.<c>.<n> (§ n of chapter c of Liber I, II or III: I.1.1); II.0 and III.0 (the title pages of Libri II and
-#    III, with their mottoes); II.Ded and III.Ded (the dedications to Bachoff von Echt and to Heiland). The heading lines of a book
+#    prooemialis); <book>.<c>.<n> (§ n of chapter c of Liber I, II or III: I.1.1); Tit2 and Tit3 (the title pages of Libri II and
+#    III, with their mottoes); Ded2 and Ded3 (the dedications to Bachoff von Echt and to Heiland), each its own division. The heading lines of a book
 #    and of a chapter are titles, not text; "FINIS LIBRI ..." closes the last § of its book.
 #  - A § marker carries the number the sequence requires; a § printed with another number is listed as a misprint.
 #  - Reading text: as tools/transcription/ele72_data.py (long s as s, line-end hyphens joined, italics kept, catchwords dropped;
@@ -54,11 +54,11 @@ for p in pages():
             kind, n = m.group(1), int(m.group(2)) if m.group(2) else None
             if kind == 'TITULUS':
                 ntit += 1; mode = 'TEXT'
-                uid, bk = {1: ('Tit', 'Tit'), 2: ('II.0', 'II'), 3: ('III.0', 'III')}.get(ntit, ('Tit%d' % ntit, 'Tit'))
-                cur = new(uid, 'front', bk, 0, 0, unnumbered=True)
+                uid = 'Tit' if ntit == 1 else 'Tit%d' % ntit
+                cur = new(uid, 'front', uid, 0, 0, unnumbered=True)
             elif kind == 'DEDICATIO':
-                mode = 'TEXT'; uid = {1: 'Ded', 2: 'II.Ded', 3: 'III.Ded'}.get(ntit, 'Ded%d' % ntit)
-                cur = new(uid, 'front', 'Ded' if ntit == 1 else ROMB.get(ntit, 'Ded'), 0, 0, unnumbered=True)
+                mode = 'TEXT'; uid = 'Ded' if ntit == 1 else 'Ded%d' % ntit
+                cur = new(uid, 'front', uid, 0, 0, unnumbered=True)
             elif kind == 'DISSERTATIO': book = 'Diss'; chap = 0; mode = 'HEAD'; head = 'Diss'; titles[head] = ''; cur = None
             elif kind == 'LIBER': book = ROMB[n]; chap = 0; mode = 'HEAD'; head = book; titles[head] = ''; cur = None
             elif kind == 'CAP': chap = n; mode = 'HEAD'; head = '%s.%d' % (book, n); titles[head] = ''; cur = None
@@ -110,8 +110,9 @@ for x in secs:
         out += t if out.endswith(' ') or not out else ' ' + t
     out = flat_i(re.sub(r'[ \t\n]+', ' ', out).strip())
     out = re.sub(r'<i></i>', '', re.sub(r'\s*\x00(\d+)\x00\s*', lambda m: ' ' + pbs[int(m.group(1))], out))
-    x['html'] = re.sub(r'\s*\x01\s*', '<br>', out).strip()
-    x['html'] = re.sub(r'^(<br>)+|(<br>)+$', '', x['html'])
+    out = re.sub(r'^[\s\x01]+|[\s\x01]+$', '', re.sub(r'\s*\x01\s*', '\x01', out))
+    out = re.sub(r'(<span class="pb"[^>]*>[^<]*</span>)\s*\x01', '\x01' + r'\1', out)   # a paragraph mark goes before a page break at the same place
+    x['html'] = re.sub(r'\x01+', '<span class="para"></span>', out)
     x['notes'] = []; x['margin'] = ''
 titles = {k: re.sub(r'<[^>]+>', '', reading(v)).strip() for k, v in titles.items()}
 LINK = 'https://www.digitale-sammlungen.de/en/view/bsb10047156?page={scan}'
