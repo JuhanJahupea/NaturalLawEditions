@@ -22,8 +22,8 @@ Options:
 
 ## English
 
-- Liberty Fund 2002: *Natural Rights on the Threshold of the Scottish Enlightenment: The Writings of Gershom Carmichael*, ed. James Moore and Michael Silverthorne, Silverthorne's English of the 1724 text. OLL refused the request on 2026-12-13 (HTTP 403).
-- No eighteenth-century English exists. The edition has no English layer until the OLL text is supplied.
+- Liberty Fund 2002: *Natural Rights on the Threshold of the Scottish Enlightenment: The Writings of Gershom Carmichael*, ed. James Moore and Michael Silverthorne, Silverthorne's English of the 1724 text. OLL refused the request on 2026-12-13 (HTTP 403). The user supplied the text of the OLL PDF (title 1707) on 2026-12-15: version 1.3 has it as the English of Carmichael's text and of 200 observations.
+- No eighteenth-century English of Carmichael exists. Pufendorf's text has the English of 1716 (*The Whole Duty of Man*), from the layer of *De officio* 1673.
 
 ## Sources the collection holds
 
@@ -42,6 +42,7 @@ Options:
 - [x] 5. Divergences: Pufendorf (OFF73) and Barbeyrac's notes. Done 2026-12-13: each observation against the section of Pufendorf it comments on (`tools/transcription/car_div.py`): Claude Sonnet screened 515, Claude Opus read the 72 flagged at confidence 0.6 or more and kept 69. Barbeyrac's notes are French: not compared.
 - [x] 6. Incoming links. None: no table of the collection has Carmichael as its source. Vattel's table against Barbeyrac's Grotius names Carmichael's view as Barbeyrac reports it, with no passage of this text.
 - [x] 7. Build; glosses; catalogue; checks; changelog. Done 2026-12-13: version 1.1; glosses of 22 Greek passages.
+- [x] 8. English layer. Done 2026-12-15: version 1.3 (`tools/transcription/en_extract_car.py`, `tools/transcription/en_align_car.py`); 42 translation flags on Silverthorne's text (Claude Sonnet, 4 agents, $0.53).
 - [x] Cost: agent calls and tokens per step (below).
 
 ## Costs (measured)
