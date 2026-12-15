@@ -1,0 +1,187 @@
+{
+ "format": "nle-edition/1",
+ "id": "hutcheson-institutio-1745",
+ "version": "1.0",
+ "changed": "2026-12-15",
+ "author": "Francis Hutcheson",
+ "title": "Philosophiae moralis institutio compendiaria, libris III. Ethices et jurisprudentiae naturalis elementa continens. Auctore Francisco Hutcheson in Academia Glasguensi P.P. Editio altera auctior et emendatior",
+ "short": "Philosophiae moralis institutio compendiaria · 1745",
+ "imprint": "Glasguae [Glasgow]: Typis Roberti Foulis, Academiae Typographi, 1745",
+ "date": "1745",
+ "lang": "la",
+ "witness": {
+  "copy": "Luigi Turco's text of the second edition (Glasgow 1745), in Philosophiae Moralis Institutio Compendiaria with A Short Introduction to Moral Philosophy (Indianapolis: Liberty Fund, 2007), from the PDF of the Online Library of Liberty (title 2059, Hutcheson_1417_EBk_v6.0.pdf)",
+  "contents": "The 1745 title page, the preface \"Juventuti academicae salutem\" (5 paragraphs), the mottos, Libri I–III (216 units in all). Turco's introduction, note on the text, endnotes and index are left out. The 1747 English goes to the English layer.",
+  "note": "Turco prints the 1745 text and marks the readings of the first edition (Glasgow 1742) in braces and brackets; they make the 1742 layer. No scan of 1745 was found; the Dublin reprint of 1787 (\"editio altera\", archive.org bim_eighteenth-century_philosophiae-moralis-ins_hutcheson-francis_1787) served to restore the Greek and to correct the PDF text (provenance/PLAN.md)."
+ },
+ "transcription": "The text of the OLL PDF; italics as printed there. Turco's note numbers are removed; Hutcheson's notes keep their marks. Greek the PDF text lost (letters with breathings and accents) is restored from the Dublin 1787 reprint (provenance/greek.json). Words run together or misread in the PDF text are corrected against the 1787 reprint (tools/transcription/hut_data.py). Pages are pages of the OLL PDF.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Titulus",
+   "chapterTitle": "Titulus (1745)",
+   "unitLabel": "Titulus",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Praef",
+   "label": "Praefatio",
+   "chapterTitle": "Juventuti academicae salutem",
+   "unitLabel": "Praef. {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface, paragraph {n}{unnum}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Mot",
+   "label": "Mottos",
+   "chapterTitle": "Mottos",
+   "unitLabel": "Mottos",
+   "unitMark": "",
+   "cite": "{prefix}, mottos{page}."
+  },
+  {
+   "key": "I",
+   "label": "Liber I",
+   "chapters": true,
+   "unitLabel": "I.{chap}.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, lib. I, cap. {chap}, sect. {n}{unnum}{page}."
+  },
+  {
+   "key": "II",
+   "label": "Liber II",
+   "chapters": true,
+   "unitLabel": "II.{chap}.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, lib. II, cap. {chap}, sect. {n}{unnum}{page}."
+  },
+  {
+   "key": "III",
+   "label": "Liber III",
+   "chapters": true,
+   "unitLabel": "III.{chap}.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, lib. III, cap. {chap}, sect. {n}{unnum}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "changes-1745",
+   "file": "layers/changes-1745.json",
+   "kind": "variants",
+   "label": "1742 readings",
+   "default": false,
+   "tooltip": "Green: added in 1745. Struck through: 1742 reading dropped in 1745. From Turco's marks; he leaves many stylistic changes unmarked.",
+   "tag": "1745",
+   "otherTag": "1742",
+   "otherLinkLabel": "1742 copy",
+   "otherTitle": "1742 reading, dropped in 1745"
+  },
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "A Short Introduction to Moral Philosophy (Glasgow 1747), in Turco's edition (Liberty Fund, 2007), OLL PDF p. {page}. The 1747 English translates the 1745 Latin. Sentence alignment by machine.",
+   "toggle": false
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek in the Latin, in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Hutcheson answers a question of Pufendorf's De officio, or of Carmichael's observations on it, differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Hutcheson answers this differently from Pufendorf or Carmichael",
+   "sourceTag": "source",
+   "baseTag": "Hutcheson",
+   "family": "P"
+  }
+ ],
+ "reuse": {
+  "baseTag": "Hutcheson",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "Cm",
+    "label": "Carmichael",
+    "color": "#1f6f6a",
+    "dark": "#7fd0c8"
+   },
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Hutcheson, Philosophiae moralis institutio · 1745",
+  "start": "I.1.1",
+  "searchPlaceholder": "Search, or go to II.4.3, praef 2",
+  "unitsWord": "sections",
+  "chapterWord": "Caput",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The print numbers neither the paragraphs of the preface nor a few sections (III.1.3); the number counts them.",
+  "citeUnnumbered": " (unnumbered)",
+  "citePrefix": "Hutcheson, Philosophiae moralis institutio compendiaria (Glasgow 1745), ed. Turco (Liberty Fund 2007)",
+  "citePage": ", OLL PDF p. {printed}",
+  "pageLink": {
+   "url": "https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2059/Hutcheson_1417_EBk_v6.0.pdf#page={scan}",
+   "title": "Open the OLL PDF at the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "OLL": {
+    "label": "OLL PDF",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^tit",
+    "id": "Tit"
+   },
+   {
+    "re": "^mot",
+    "id": "Mot"
+   },
+   {
+    "re": "^praef(?:atio)?\\.?\\s*(\\d+)$",
+    "id": "Praef.{1}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "I.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "II.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "III.{1}.{2}"
+   }
+  ]
+ }
+}
