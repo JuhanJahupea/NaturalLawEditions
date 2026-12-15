@@ -2,6 +2,14 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Carmichael, *Supplementa et observationes* 1724 (version 1.3, 2026-12-15)
+
+- The 1724 print heads the observation on I.7 § 3 (the golden rule) "§ II.", so the edition keeps it under § 2 as its second observation. Silverthorne numbers it I.7.3.i. Moving it would change a note index that other layers may cite.
+- Silverthorne's numbers that do not match the Latin, read as: "[I.3.5.i]" in the chapter on parents and children = II.3.5 (1); the second "[II.2.4.i]" = II.2.4 (2); "[I.9.6.i and ii]" = one English text for I.9.6 (1) and (2). Thesis "XXXXVIII." of the OLL text is corrected to XXXVIII.
+- The observation on advocates and physicians (II.18.10, mark *) has no number in the 2002 edition; it ends the editors' chapter 21.
+- The editors give Carmichael's cross-references as their own pages and chapters ("chapter 18" for "Cap. XI."). The layer keeps them as printed.
+- 317 of the 517 observations have no English: the 2002 edition leaves them out.
+
 ## Pufendorf, *Elementorum jurisprudentiae universalis* 1672 (version 1.2, 2026-12-15)
 
 - Who wrote the appendix on the moral sphere (App.0) is not settled. The appendix cites "Erhardi Weigelii disput. de Duratione" (Leipzig 1652) by name.

@@ -4,4 +4,4 @@ Converted by `tools/convert_carmichael_supplementa_1724.py` from `texts/carmicha
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 1244099 | `15939d42097be06fde7612b8a7dd796b36d23014a5513f6687fc6b2a8765745b` |
+| `data.json` | 1243701 | `38e8e4e12803ee4e197d397e72aab2c4af5862f31740abbbfab71227b7a14ce7` |

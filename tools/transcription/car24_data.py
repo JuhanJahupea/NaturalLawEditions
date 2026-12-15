@@ -78,6 +78,7 @@ def heading_line(ln):   # the title of a Supplement or the Appendix ends with th
 for p in pages():
     body = p.get('body', ''); s = int(p['scan']); printed = (p.get('page') or '').strip()
     if p.get('kind') in ('blank', 'title') and not re.search(r'<<\w', body): continue
+    if p.get('kind') == 'index': mode = 'SKIP'; cur = None   # scan 590: the end of the index, before the errata (its mark is on scan 575, not transcribed)
     lines = body.rstrip().split('\n'); nrm = lambda x: re.sub(r'<[^>]+>|\s', '', x).replace('ſ', 's')
     if len(lines) > 1 and p.get('catch') and nrm(lines[-1]) == nrm(p['catch']): lines = lines[:-1]
     for i, ln in enumerate(lines, 1):

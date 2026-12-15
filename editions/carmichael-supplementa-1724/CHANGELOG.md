@@ -2,6 +2,14 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.3 (2026-12-15)
+
+- English layer (`layers/english.json`, `tools/transcription/en_extract_car.py`, `tools/transcription/en_align_car.py`). Carmichael's text and observations: Michael Silverthorne's translation (Moore and Silverthorne, *Natural Rights on the Threshold of the Scottish Enlightenment*, Liberty Fund 2002), from the OLL text (title 1707). Pufendorf's text: the English of 1716 (*The Whole Duty of Man*, Liberty Fund 2003), as in the layer of *De officio* 1673, with its alignment and 127 flags; the 1673 sentence spans are carried to Carmichael's text by a character alignment of the two Latin texts. 565 units (all but Praef.16); 1,748 aligned groups.
+- Silverthorne's preface, Supplements I–IV, appendix and dedication are aligned with the Latin by sentence length within each unit; the preface by paragraph. The 2002 edition leaves out the end of the preface (the end of Praef.15, Praef.16, the "Vale" of Praef.17).
+- Observations: 200 of the 517 in Silverthorne's English, each under its § with Carmichael's mark; four given in part ("…"). The 2002 editors leave out the shorter ones. They arrange the observations by subject and number each (II.4.5.i); the layer places them by that number. Three come from the editors' note 4 to their chapter 20 (I.6.11 (2), I.6.12 (1) and (2)). Carmichael's bracketed paragraphs on advocates and physicians in II.18.10, which the editors print with the observation, stand in the text.
+- Translation flags on Silverthorne's text: 42 in 32 units (mistranslation 18, shift 11, addition 5, terminology 3, false friend 3, omission 2; severity 2: 16), Claude Sonnet (`tools/transcription/TRANSLATE_CHECK_PROMPT_CAR.md`). With the 127 of the 1716 text: 169.
+- Text: the end of the index on scan 590 ("Urbanitas … Usuræ, i, 15, 11. FINIS.") had run into App.38; `tools/transcription/car24_data.py` now skips it.
+
 ## 1.2 (2026-12-14)
 
 - Reuse tables against Grotius 1646, Cumberland 1672 and *De officio* 1673: `tools/link_editions.py` had not run on them. Each row now carries `toScore` (1.0 for all 46 rows) beside its `toUnit`; the units are unchanged.
