@@ -116,8 +116,51 @@
    "label": "Translations",
    "default": true,
    "tooltip": "English translations of the Greek in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Thomasius answers a question of Pufendorf's De officio or of Grotius's De iure belli ac pacis differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Thomasius answers this differently from Pufendorf or Grotius",
+   "sourceTag": "source",
+   "baseTag": "Thomasius",
+   "family": "P"
   }
  ],
+ "reuse": {
+  "baseTag": "Thomasius",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "S",
+    "label": "Seneca",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea"
+   }
+  ]
+ },
  "viewer": {
   "brand": "Thomasius, Institutiones jurisprudentiae divinae · 1688",
   "start": "Diss.1",
