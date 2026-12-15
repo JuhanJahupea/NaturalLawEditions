@@ -30,16 +30,30 @@ Options:
 - Pufendorf: *Elementorum* 1672 (ELE72), *De officio* 1673 (OFF73), *De jure naturae et gentium* in Barbeyrac's French (PUF34). Thomasius defends Pufendorf's hypotheses and follows *De officio*'s order in Books II–III (Dissertatio § 24); he says whole points are taken from Pufendorf "without a word changed" (§ 25).
 - Grotius, *De jure belli ac pacis* 1646 (JBP46), with Barbeyrac's French (GRO24).
 - Cicero, Seneca (the Latin Library texts).
-- Not in the collection: Alberti, Osiander, Uffelmann, Velthuysen, Seckendorff, Jacob Thomasius, the Digest.
+- Not in the collection: Alberti, Osiander, Uffelmann, Velthuysen, Seckendorff, Jacob Thomasius. The Digest: Book I only.
 
 ## Checklist
 
 - [x] 0. Witness: 1688, BSB Ph.u. 503 copy; check copy BSB 999/Jur.202 (three volumes).
 - [x] 1. Transcription (Claude Sonnet, `lean-reader`, `TRANSCRIBE_PROMPT_THO88.md`): 977 scans in 81 batches. QC against the OCR of both copies; second reading of every page (Claude Opus, `CHECK_PROMPT_THO88.md`, 82 batches, 2,500 corrections). `texts/thomasius-institutiones-1688/`.
 - [x] 2. Units: title, dedications, Dissertatio by §, Libri I–III by chapter and §, the mottoes: 2,923 units. English layer aligned (2,919 units).
-- [ ] 3. Sources: Thomasius's citations; gold set.
-- [ ] 4. Reuse: against OFF73, ELE72, JBP46, Cicero, Seneca.
-- [ ] 5. Divergences: Pufendorf (OFF73), Grotius.
-- [ ] 6. Incoming links.
-- [ ] 7. Build; English layer and flags; glosses; catalogue; checks; changelog.
-- [ ] Cost: agent calls and tokens per step.
+- [x] 3. Sources. Thomasius names Grotius (59 mentions), Pufendorf (28) and Cicero (7) (`work/tho/reuse/gold.json`). Alberti, Osiander, Velthuysen and Hobbes are not in the collection. Of the Digest the collection holds Book I only (`digest-latin-library`); it was not compared.
+- [x] 4. Reuse, Latin against Latin (`tools/transcription/tho_shared.py`, `tho_merge.py`, `tho_segments.py`): *De officio* 1673, *Elementorum* 1672, Grotius 1646, Cicero, Seneca. 443 candidates; Claude Sonnet read all of them (`LEAN_CHECK_PROMPT_THO.md`) and dropped 50. *De officio* 265 rows (261 match, 4 possible); Grotius 77 (69, 8); *Elementorum* 40 (30, 10); Cicero 9 (8, 1); Seneca 2 (1, 1). The tables cover 7 of the 59 Grotius mentions and 1 of the 28 Pufendorf mentions.
+- [x] 5. Divergences from *De officio* and Grotius (`tools/transcription/tho_div.py`): 552 pairs on 305 sections screened by Claude Sonnet (the 120 sections nearest *De officio* and Grotius by vocabulary and the sections with reuse rows); 55 flagged; Claude Opus kept 47 (Grotius 27, *De officio* 20).
+- [x] 6. Incoming links. None: no table of the collection has the *Institutiones* as its source.
+- [x] 7. Glosses (60 Greek passages); translation flags (281 in 266 units); catalogue; checks (`node tools/check_edition.js`, `node tools/check_links.js`); changelog.
+- [x] Cost: agent calls and tokens per step (below). 113.4M agent tokens with cache reads, $160.35.
+
+## Costs
+
+| Step | Agents | Model | Cost |
+|---|---|---|---|
+| 1. Transcription pilot | 1 | Sonnet | $0.33 |
+| 1. Transcription (81 batches) | 81 | Sonnet | $30.54 |
+| 1. Second reading (82 batches) | 82 | Opus | $117.72 |
+| 4. Reuse check (18 batches) | 9 | Sonnet | $1.75 |
+| 5. Divergence screen (39 batches) | 10 | Sonnet | $2.01 |
+| 5. Divergence verify (7 batches) | 3 | Opus | $3.07 |
+| 7. Glosses | 1 | Sonnet | $0.08 |
+| 7. Translation flags (79 batches) | 16 | Sonnet | $4.84 |
+| Total | 203 | | $160.35 |

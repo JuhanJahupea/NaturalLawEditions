@@ -2,6 +2,17 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Thomasius, *Institutiones jurisprudentiae divinae* 1688 (version 1.0, 2026-12-15)
+
+- "Deus" set in small capitals inside italic passages (scan 852 "DEUM") is transcribed both as "DEUM" and as "Deum", in or out of the italics. Not made uniform.
+- Four marks of doubt are left in the transcription, on scans 49, 348, 542 and 789.
+- The German pages of the Dissertatio (scans 77–94) are in Fraktur. The MDZ OCR fails there, so the QC against the OCR does not check them; the second reading is their only check.
+- Two § numbers are misprinted and kept as printed: II.1.151 ("§. 51."), III.2.230 ("§. 203."). The unit ids follow the sequence.
+- The later editions (Halle 1694 to 1730) were not collated. Ahnert's notes name some of the changes; scans are listed in `provenance/PLAN.md`.
+- Ahnert follows a later edition at I.1.75 (his note 10). Other places where he does so may stand among the translation flags.
+- The reuse tables cover 7 of Thomasius's 59 mentions of Grotius and 1 of his 28 mentions of Pufendorf.
+- The Digest, which Thomasius cites, was not compared. The collection holds Book I only.
+
 ## Hutcheson, *Philosophiae moralis institutio compendiaria* 1745 (version 1.0, 2026-12-15)
 
 - The base is Turco's text from the OLL PDF, not a print. No scan of 1745 was found. The text was checked against the Dublin reprint of 1787 by OCR collation, not read word by word.
