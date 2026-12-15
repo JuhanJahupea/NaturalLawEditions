@@ -1,0 +1,91 @@
+{
+ "format": "nle-pass/1",
+ "edition": "thomasius-institutiones-1688",
+ "text": "seneca-latin",
+ "date": "2026-12-15",
+ "textLayer": "Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0): tragedies, De beneficiis, De clementia, Epistulae; the Dialogi and Naturales quaestiones from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/thomasius-institutiones-1688/passes/seneca-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more; a row on a later author gives way to a Cicero or Seneca row on the same words (tools/transcription/tho_shared.py)",
+   "F": "Near each mention of Seneca that no S row covers, word stems against the named work (tools/transcription/tho_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop"
+  },
+  "description": "Thomasius's quotations and paraphrases of Seneca in the Institutiones jurisprudentiae divinae (1688). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Seneca)"
+ },
+ "rows": [
+  {
+   "id": 7000,
+   "unit": "I.4.10",
+   "at": [
+    [
+     "t",
+     153,
+     194
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De otio",
+   "locus": "§ 8",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "summum bonum esse secundum naturam vivere",
+   "source": "summum bonum esse secundum naturam uiuere",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.otio.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Stoic formula 'summum bonum esse secundum naturam vivere'; Thomasius attributes it to Polemo and the Stoics, so Seneca is not a clear source.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 7001,
+   "unit": "II.11.34",
+   "at": [
+    [
+     "t",
+     413,
+     533
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "2.34.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "res qvàm vocabula & ingens copia rerum sine nomine, qvas non propriis appellationibus notamus, sed alienis commodatisqve",
+   "source": "res quam verba. Ingens copia est rerum sine nomine, quas non propriis appellationibus notamus, sed alienis commodatisque",
+   "reason": "15 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:2.34.2/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Seneca De ben. 2.34.2 quoted almost word for word on things without names.",
+    "date": "2026-12-15"
+   }
+  }
+ ]
+}

@@ -157,6 +157,19 @@
       "lang": "la",
       "status": "working edition",
       "menu": "Hutcheson, Philosophiae moralis institutio 1745"
+    },
+    {
+      "id": "thomasius-institutiones-1688",
+      "path": "editions/thomasius-institutiones-1688/",
+      "author": "Christian Thomasius",
+      "authorShort": "Thomasius",
+      "title": "Christiani Thomasii Institutiones jurisprudentiae divinae, in positiones succinctè contractae, in quibus hypotheses illustris Pufendorffii circa doctrinam juris naturalis apodicticè demonstrantur & corroborantur, praecepta verò juris divini positivi universalis primùm à jure naturali distinctè secernuntur, & perspicuè explicantur. His praemissa est Dissertatio prooemialis & magnam partem apologetica",
+      "short": "Institutiones jurisprudentiae divinae · 1688",
+      "imprint": "Francofurti & Lipsiae [Frankfurt and Leipzig]: sumptib. Mauritii Georgii Weidmanni, 1688",
+      "date": "1688",
+      "lang": "la",
+      "status": "working edition",
+      "menu": "Thomasius, Institutiones jurisprudentiae divinae 1688"
     }
   ],
   "texts": [
@@ -1087,6 +1100,39 @@
       "from": "hutcheson-institutio-1745",
       "to": "cicero-latin",
       "rows": 47
+    },
+    {
+      "path": "reuse/thomasius-institutiones-1688__pufendorf-de-officio-1673.json",
+      "from": "thomasius-institutiones-1688",
+      "to": "pufendorf-de-officio-1673",
+      "rows": 265,
+      "toLayer": "The pufendorf-de-officio-1673 edition's transcription (editions/pufendorf-de-officio-1673/text.json)."
+    },
+    {
+      "path": "reuse/thomasius-institutiones-1688__pufendorf-elementorum-1672.json",
+      "from": "thomasius-institutiones-1688",
+      "to": "pufendorf-elementorum-1672",
+      "rows": 40,
+      "toLayer": "The pufendorf-elementorum-1672 edition's transcription (editions/pufendorf-elementorum-1672/text.json)."
+    },
+    {
+      "path": "reuse/thomasius-institutiones-1688__grotius-de-jure-belli-1646.json",
+      "from": "thomasius-institutiones-1688",
+      "to": "grotius-de-jure-belli-1646",
+      "rows": 77,
+      "toLayer": "The grotius-de-jure-belli-1646 edition's transcription (editions/grotius-de-jure-belli-1646/text.json)."
+    },
+    {
+      "path": "reuse/thomasius-institutiones-1688__cicero-latin.json",
+      "from": "thomasius-institutiones-1688",
+      "to": "cicero-latin",
+      "rows": 9
+    },
+    {
+      "path": "reuse/thomasius-institutiones-1688__seneca-latin.json",
+      "from": "thomasius-institutiones-1688",
+      "to": "seneca-latin",
+      "rows": 2
     }
   ],
   "skeletons": [

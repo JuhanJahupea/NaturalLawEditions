@@ -1,0 +1,213 @@
+{
+ "format": "nle-edition/1",
+ "id": "thomasius-institutiones-1688",
+ "version": "1.0",
+ "changed": "2026-12-15",
+ "author": "Christian Thomasius",
+ "title": "Christiani Thomasii Institutiones jurisprudentiae divinae, in positiones succinctè contractae, in quibus hypotheses illustris Pufendorffii circa doctrinam juris naturalis apodicticè demonstrantur & corroborantur, praecepta verò juris divini positivi universalis primùm à jure naturali distinctè secernuntur, & perspicuè explicantur. His praemissa est Dissertatio prooemialis & magnam partem apologetica",
+ "short": "Institutiones jurisprudentiae divinae · 1688",
+ "imprint": "Francofurti & Lipsiae [Frankfurt and Leipzig]: sumptib. Mauritii Georgii Weidmanni, 1688",
+ "date": "1688",
+ "lang": "la",
+ "witness": {
+  "copy": "Bayerische Staatsbibliothek, Munich, Ph.u. 503#Beibd.2 (MDZ bsb10047156)",
+  "contents": "Title page (scan 1); dedication to Johann Friedrich von Rhez (scans 3–4); Dissertatio prooemialis (pp. 1–94, scans 5–98); Liber I (pp. 3–152, scans 99–248); title of Liber II (scan 249) and dedication to Johann Friedrich Bachoff von Echt (scans 251–252); Liber II (pp. 1–344, scans 253–596); title of Liber III (scan 597) and dedication to August Heiland (scans 599–600); Liber III (pp. 1–378, scans 601–980).",
+  "note": "The base is the first edition, the text Thomas Ahnert translates (Liberty Fund 2011). The check copy is the Munich copy 999/Jur.202 in three volumes (MDZ bsb11100262–bsb11100264, siglum THO88J): letters hidden in the base copy by the gutter or by stains were read from it."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/thomasius-institutiones-1688/THO88.json), read twice; reading text with long s resolved and line-end hyphens joined; spelling (\"qv\" and \"qu\"), accents, abbreviations (\"neq;\") and the space before \";\" and \":\" as printed. Catchwords, signatures and running heads are left out. The German quotations set in Fraktur in the Dissertatio are written in roman letters.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Titulus",
+   "chapterTitle": "Titulus",
+   "unitLabel": "Titulus",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Ded",
+   "label": "Dedicatio",
+   "chapterTitle": "Dedicatio ad J. F. de Rhez",
+   "unitLabel": "Dedicatio",
+   "unitMark": "",
+   "cite": "{prefix}, dedication{page}."
+  },
+  {
+   "key": "Diss",
+   "label": "Dissertatio prooemialis",
+   "chapterTitle": "Dissertatio prooemialis ad auditores",
+   "unitLabel": "Diss. § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, Dissertatio prooemialis, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I",
+   "label": "Liber I",
+   "chapters": true,
+   "unitLabel": "I.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. I, cap. {chap}, § {n}{page}."
+  },
+  {
+   "key": "Tit2",
+   "label": "Liber II: titulus",
+   "chapterTitle": "Titulus libri secundi",
+   "unitLabel": "Titulus libri II",
+   "unitMark": "",
+   "cite": "{prefix}, title page of book II{page}."
+  },
+  {
+   "key": "Ded2",
+   "label": "Liber II: dedicatio",
+   "chapterTitle": "Dedicatio ad J. F. Bachovium ab Echt",
+   "unitLabel": "Dedicatio libri II",
+   "unitMark": "",
+   "cite": "{prefix}, dedication of book II{page}."
+  },
+  {
+   "key": "II",
+   "label": "Liber II",
+   "chapters": true,
+   "unitLabel": "II.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. II, cap. {chap}, § {n}{page}."
+  },
+  {
+   "key": "Tit3",
+   "label": "Liber III: titulus",
+   "chapterTitle": "Titulus libri tertii",
+   "unitLabel": "Titulus libri III",
+   "unitMark": "",
+   "cite": "{prefix}, title page of book III{page}."
+  },
+  {
+   "key": "Ded3",
+   "label": "Liber III: dedicatio",
+   "chapterTitle": "Dedicatio ad Augustum Heiland",
+   "unitLabel": "Dedicatio libri III",
+   "unitMark": "",
+   "cite": "{prefix}, dedication of book III{page}."
+  },
+  {
+   "key": "III",
+   "label": "Liber III",
+   "chapters": true,
+   "unitLabel": "III.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. III, cap. {chap}, § {n}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "Institutes of Divine Jurisprudence, Thomas Ahnert's translation of this 1688 text (Liberty Fund, 2011), p. {page}. His introduction and notes are left out. Sentence alignment by machine.",
+   "toggle": false
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Thomasius answers a question of Pufendorf's De officio or of Grotius's De iure belli ac pacis differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Thomasius answers this differently from Pufendorf or Grotius",
+   "sourceTag": "source",
+   "baseTag": "Thomasius",
+   "family": "P"
+  }
+ ],
+ "reuse": {
+  "baseTag": "Thomasius",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "S",
+    "label": "Seneca",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Thomasius, Institutiones jurisprudentiae divinae · 1688",
+  "start": "Diss.1",
+  "searchPlaceholder": "Search, or go to diss 25, I 1 § 5, III 2 § 100",
+  "unitsWord": "§§",
+  "chapterWord": "Caput",
+  "unnumberedLabel": "no number in 1688 print",
+  "unnumberedTitle": "Title pages and dedications carry no number.",
+  "citeUnnumbered": "",
+  "citePrefix": "Thomasius, Institutiones jurisprudentiae divinae (Frankfurt and Leipzig 1688)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://www.digitale-sammlungen.de/en/view/bsb10047156?page={scan}",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "THO88": {
+    "label": "Munich copy Ph.u. 503",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^tit(?:ulus)?$",
+    "id": "Tit"
+   },
+   {
+    "re": "^ded(?:icatio)?$",
+    "id": "Ded"
+   },
+   {
+    "re": "^diss(?:ertatio)?\\.?\\s*(?:§\\s*)?(\\d+)$",
+    "id": "Diss.{1}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "I.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "II.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "III.{1}.{2}"
+   }
+  ]
+ }
+}
