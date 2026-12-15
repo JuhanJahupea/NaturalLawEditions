@@ -66,9 +66,11 @@ for p in pages():
                 if cur is not None: put(cur, '\x01', s, printed)   # a paragraph break inside a unit
             elif kind == 'FINIS': mode = 'FINIS'
             elif kind == '§':
-                mode = 'TEXT'; uid = 'Diss.%d' % n if book == 'Diss' else '%s.%d.%d' % (book, chap, n)
-                r = re.match(r'§\s*[.,]?\s*(\d(?: ?\d)*)\s*[.,]?', lines[i].strip()) if i < len(lines) else None
-                v = int(r.group(1).replace(' ', '')) if r else None
+                mode = 'TEXT'; last = max([int(x['para']) for x in secs if x['kind'] == 'section' and x['div'] == book and x['chap'] == str(chap)] or [0])
+                if n != last + 1: n = last + 1   # the marker has the printed number; the unit takes the number of the sequence
+                uid = 'Diss.%d' % n if book == 'Diss' else '%s.%d.%d' % (book, chap, n)
+                r = re.match(r'§\s*[.,:]?\s*(\d(?: ?\d)*|[Il][Il1]?(?=[.,\s]))|(\d(?: ?\d)*)\s*[.,]', lines[i].strip()) if i < len(lines) else None
+                v = int(re.sub('[Il]', '1', (r.group(1) or r.group(2)).replace(' ', ''))) if r else None
                 if v is None: problems.append('scan %d: %s opens without its number: %s' % (s, uid, lines[i][:30] if i < len(lines) else ''))
                 elif v != n: misprint.append('%s printed "%s" (scan %d, p. %s)' % (uid, r.group(0), s, printed))
                 cur = new(uid, 'section', book, chap, n)
