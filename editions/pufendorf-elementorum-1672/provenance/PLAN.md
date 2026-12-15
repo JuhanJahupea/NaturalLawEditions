@@ -27,8 +27,9 @@ Who wrote the appendix on the moral sphere is not settled here. The preface name
 
 ## English
 
-- Liberty Fund 2009: *Two Books of the Elements of Universal Jurisprudence*, Oldfather's English (1931), edited by Thomas Behme. It translates the 1672 text. The OLL text is to be supplied; OLL refuses automated requests (HTTP 403).
-- The editor's introduction and notes stay out of the layers.
+- Liberty Fund 2009: *Two Books of the Elements of Universal Jurisprudence*, Oldfather's English (1931), edited by Thomas Behme. It translates the 1672 text. Behme checked it against the Latin of 1672 and made the terms consistent (potestas "authority", imperium "sovereignty"), with the Latin in brackets where he departs from them. The text of the OLL PDF (title 2220, `Pufendorf_1495_EBk_v6.0.pdf`, generated September 2011) was supplied in chat on 2026-12-15 and saved as `work/en_ele/oll_paste.txt`; OLL refuses automated requests (HTTP 403).
+- The editor's introduction, note on the text and notes stay out of the layers, as do the few notes of Oldfather's that Behme keeps.
+- The English §§ agree with the Latin §§ in number throughout (338 §§, 28 statements and summaries, the dedication, the preface and the appendix).
 
 ## Sources the collection holds
 
@@ -46,8 +47,8 @@ Who wrote the appendix on the moral sphere is not settled here. The preface name
 - [x] 4. Reuse: against JBP46, Cicero, Seneca; OFF73 as a later text (`tools/transcription/ele_shared.py`, `ele_merge.py`). The collection holds no Digest. 233 candidates of shared wording; Claude Sonnet read 213 again (`LEAN_CHECK_PROMPT_ELE.md`) and dropped 39. Grotius 98 rows (95 match, 3 possible) in 36 units; *De officio* 95 (dated a later text in `tools/source_dating.py`); Seneca 1; the 6 Cicero candidates were stock phrases.
 - [x] 5. Divergences: Grotius. 74 pairs on 53 §§ screened by Claude Sonnet; 20 flagged; Claude Opus kept 15 (`tools/transcription/ele_div.py`).
 - [x] 6. Incoming links. None: no table of the collection has the *Elementorum* as its source.
-- [x] 7. Build 1.1; glosses (11); catalogue; checks (`node tools/check_links.js`); changelog. The English layer waits for Liberty Fund's PDF of Behme's edition (OLL refuses automated requests).
-- [x] Cost: agent calls and tokens per step (below). Budget about $50; spent $43.06.
+- [x] 7. Build 1.1; glosses (11); catalogue; checks (`node tools/check_links.js`); changelog. English layer and translation flags in 1.2 (2026-12-15): `tools/transcription/en_extract_ele.py`, `en_align_ele.py`, `en_flags.py` with `TRANSLATE_CHECK_PROMPT_ELE.md`.
+- [x] Cost: agent calls and tokens per step (below). Budget about $50; spent $45.93.
 
 ## Step 1: the transcription
 
@@ -67,5 +68,6 @@ Who wrote the appendix on the moral sphere is not settled here. The preface name
 | 5. Divergence screen (6 batches) | 2 | Sonnet | $0.60 |
 | 5. Divergence verify (3 batches) | 1 | Opus | $1.78 |
 | 7. Glosses | 1 | Sonnet | $0.04 |
-| Total | 69 | | $43.06 |
+| 7. Translation flags (24 batches) | 8 | Sonnet | $2.87 |
+| Total | 77 | | $45.93 |
 

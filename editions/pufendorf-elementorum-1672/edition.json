@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "pufendorf-elementorum-1672",
- "version": "1.1",
- "changed": "2026-12-14",
+ "version": "1.2",
+ "changed": "2026-12-15",
  "author": "Samuel Pufendorf",
  "title": "Samuelis Pufendorf Elementorum jurisprudentiae universalis libri II. Una cum appendice De sphaera morali, & indicibus. Editio novissima & emendatissima",
  "short": "Elementorum jurisprudentiae universalis · 1672",
@@ -72,6 +72,14 @@
   }
  ],
  "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "William Abbott Oldfather's translation (1931) of this Cambridge text, revised by Thomas Behme (Liberty Fund, 2009), PDF p. {page}. Behme's bracketed Latin words stand in the text; his introduction and notes are left out. Sentence alignment by machine.",
+   "toggle": false
+  },
   {
    "id": "glosses",
    "file": "layers/glosses.json",
