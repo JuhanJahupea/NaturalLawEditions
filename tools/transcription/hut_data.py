@@ -1,7 +1,7 @@
 # Hutcheson, Philosophiae moralis institutio compendiaria (Glasgow 1745), from Turco's edition (Liberty Fund 2007) as the OLL PDF serves it
 # (title 2059, PDF v6.0): the working-edition data for tools/convert_hutcheson_institutio_1745.py, and the 1747 English per unit.
 # Usage: python tools/transcription/hut_data.py work/hut/pdf/Hutcheson_1417_EBk_v6.0.pdf work/hut
-# Writes <out>/data.json (sections, titles, vars), <out>/en_units.json, <out>/report.json.
+# Writes <out>/data.json (sections, titles, vars, rows: none), <out>/en_units.json, <out>/report.json.
 #
 # Turco's marks in the Latin (Editorial Principles): {added in 1745}; <1742 text dropped in 1745>; [1745 text] [1742 text];
 # a single [1742 text] after a 1745 passage of as many words. The 1745 reading keeps the braced text and the first of two brackets.
@@ -28,6 +28,9 @@ FIX = [
     (22, 'in nostra methodo sitquod', 'in nostra methodo sit] quod'),
     (78, 'I. Quum communi omnium saluti', 'I. [Quum communi omnium saluti'),
     (73, 'laetabi[bhle', 'laetabile'),
+    # small capitals of the title page, lower case in the PDF text
+    (19, 'glasguae,', 'Glasguae,'),
+    (19, 'm dcc xlv.', 'M DCC XLV.'),
     # Turco's comments inside Hutcheson's notes
     (357, ' [2.148.5–11]', ''),
     (360, ' [This reference is wrong]', ''),
@@ -78,6 +81,7 @@ def splice(ch, i, j, new):
     ch[i:j] = [[c, a[1], a[2]] for c in new]
 
 
+PDF_URL = 'https://oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2059/Hutcheson_1417_EBk_v6.0.pdf'
 report = collections.defaultdict(list)
 P = paragraphs(PDF)
 for p in P:
@@ -173,7 +177,7 @@ units = []   # {'id', 'div', 'chap', 'n', 'kind', 'paras': [pi], 'unnum'}
 titles = {}
 # title page of 1745
 gen = chunks[GEN]; k0 = next(i for i, pi in enumerate(gen) if pl(P[pi]) == 'PHILOSOPHIAE')
-k1 = next(i for i, pi in enumerate(gen) if pl(P[pi]).startswith('m dcc xlv'))
+k1 = next(i for i, pi in enumerate(gen) if pl(P[pi]).startswith('M DCC XLV'))
 units.append({'id': 'Tit', 'div': 'Tit', 'chap': '0', 'n': '0', 'kind': 'front', 'paras': gen[k0:k1 + 1]})
 lat = chunks[LAT0][1:]
 mot = next(i for i, pi in enumerate(lat) if re.search('[Ͱ-Ͽἀ-῿]', pl(P[pi])))
@@ -303,7 +307,7 @@ def parse(S, A, unit_of):
             nw = len(older.split()); e = len(out); b = e; w = 0
             while b > 0 and w < nw:
                 while b > 0 and S[out[b - 1][0]] == ' ': b -= 1
-                while b > 0 and S[out[b - 1][0]] not in (' ', PARA): b -= 1
+                while b > 0 and S[out[b - 1][0]] not in (' ', PARA) and unit_of(out[b - 1][0]) == unit_of(i): b -= 1  # a unit's start is a word start
                 w += 1
             assert w == nw and b < e, (S[max(0, i - 60):j + 1])
             for x in range(b, e): out[x] = (out[x][0], v)
@@ -443,7 +447,7 @@ for k, u in enumerate(units):
     for c in chars:
         if c[0] != PARA and c[2] not in pages: pages.append(c[2])
     sec = {'id': u['id'], 'book': u['div'], 'chap': u['chap'], 'para': u['n'], 'kind': u['kind'], 'html': h, 'notes': notes,
-           'pages': [{'vol': 'OLL', 'scan': pg, 'printed': str(pg)} for pg in pages]}
+           'pages': [{'vol': 'OLL', 'scan': pg, 'printed': str(pg), 'z': PDF_URL + '#page=%d' % pg} for pg in pages], 'margin': '', 'citedBy': []}
     if u.get('unnum'): sec['unnumbered'] = True
     sections.append(sec)
     for v in order:
@@ -455,25 +459,46 @@ for k, u in enumerate(units):
 print('units', len(sections), 'vars', collections.Counter(i['type'] for i in var_items), 'notes', sum(len(s['notes']) for s in sections),
       'added notes', sum(1 for s in sections for n in s['notes'] if n.get('added')))
 os.makedirs(OUT, exist_ok=True)
-json.dump({'sections': sections, 'titles': titles, 'vars': var_items}, open(os.path.join(OUT, 'data.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+json.dump({'sections': sections, 'titles': titles, 'vars': var_items, 'rows': []}, open(os.path.join(OUT, 'data.json'), 'w', encoding='utf-8'), ensure_ascii=False)
 print(dict(report))
 
 
 # ---------- the 1747 English ----------
+EN_GLUE = {'reasonsof': 'reasons of', 'thecorresponding': 'the corresponding', 'notto': 'not to', 'practicaljudgments': 'practical judgments',
+           'necessityof': 'necessity of', 'publickwars': 'publick wars', 'transferredat': 'transferred at', 'crownlands': 'crown lands'}
+EN_FIX = [(' This added note is suggested by System 3.5.3, point 2, vol. II, pp. 229.', ''),  # Turco's comment, not bracketed
+          ('any of athem', 'any of them')]
 def en_reading(t):
     """The 1747 text: Turco's <additions> and [renderings] out, the translator's {additions} kept."""
     t = re.sub(r'<[^<>]*>', '', t)
     t = re.sub(r'\[([^\[\]]*)\]\s*\[[^\[\]]*\]', r'\1', t)
     t = re.sub(r'\s*\[[^\[\]]*\]', '', t)
     t = t.replace('{', '').replace('}', '')
+    for a, b in EN_FIX: t = t.replace(a, b)
+    t = re.sub(r'\b(%s)\b' % '|'.join(EN_GLUE), lambda m: EN_GLUE[m.group(1)], t)  # words run together in the PDF text
     t = re.sub(r'\s+([.,;:])', r'\1', t)
     return re.sub(r'\s+', ' ', t).strip()
 
 def en_para(pi):
     t = plain(P[pi]['ch']); marks = [ents[j]['lab'] for j in P[pi].get('notes', [])]
     it = iter(marks); t = re.sub(NOTE, lambda m: next(it), t)
-    notes = [en_reading(plain(ents[j]['ch']).replace(PARA, ' ')) for j in P[pi].get('notes', [])]
-    return en_reading(t), [(mk, n) for mk, n in zip(marks, notes)]
+    notes = [en_reading(turco_out(plain(ents[j]['ch']).replace(PARA, ' '))) for j in P[pi].get('notes', [])]
+    return en_reading(t), [(mk, n) for mk, n in zip(marks, notes) if n]
+
+def turco_out(t):
+    """Turco's comments in the English notes: a bracket of more than 60 characters, closed or running to the end of the note."""
+    out, i = [], 0
+    while i < len(t):
+        if t[i] == '[':
+            depth, j = 0, i
+            while j < len(t):
+                depth += {'[': 1, ']': -1}.get(t[j], 0)
+                if depth == 0: break
+                j += 1
+            if j - i > 60:
+                report['Turco comment in an English note'].append(t[i + 1:i + 50]); i = j + 1; continue
+        out.append(t[i]); i += 1
+    return ''.join(out)
 
 EN = collections.OrderedDict()
 def en_add(uid, pi):
