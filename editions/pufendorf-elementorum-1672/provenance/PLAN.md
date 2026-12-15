@@ -48,7 +48,7 @@ Who wrote the appendix on the moral sphere is not settled here. The preface name
 - [x] 5. Divergences: Grotius. 74 pairs on 53 §§ screened by Claude Sonnet; 20 flagged; Claude Opus kept 15 (`tools/transcription/ele_div.py`).
 - [x] 6. Incoming links. None: no table of the collection has the *Elementorum* as its source.
 - [x] 7. Build 1.1; glosses (11); catalogue; checks (`node tools/check_links.js`); changelog. English layer and translation flags in 1.2 (2026-12-15): `tools/transcription/en_extract_ele.py`, `en_align_ele.py`, `en_flags.py` with `TRANSLATE_CHECK_PROMPT_ELE.md`.
-- [x] Cost: agent calls and tokens per step (below). Budget about $50; spent $43.06.
+- [x] Cost: agent calls and tokens per step (below). Budget about $50; spent $45.93.
 
 ## Step 1: the transcription
 
@@ -68,5 +68,6 @@ Who wrote the appendix on the moral sphere is not settled here. The preface name
 | 5. Divergence screen (6 batches) | 2 | Sonnet | $0.60 |
 | 5. Divergence verify (3 batches) | 1 | Opus | $1.78 |
 | 7. Glosses | 1 | Sonnet | $0.04 |
-| Total | 69 | | $43.06 |
+| 7. Translation flags (24 batches) | 8 | Sonnet | $2.87 |
+| Total | 77 | | $45.93 |
 

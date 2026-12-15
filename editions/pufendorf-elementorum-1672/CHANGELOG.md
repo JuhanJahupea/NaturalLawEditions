@@ -2,6 +2,12 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-15)
+
+- English layer: William Abbott Oldfather's translation (1931) of the Cambridge text of 1672, as revised by Thomas Behme (Liberty Fund, 2009), from the text of Liberty Fund's PDF (OLL title 2220). Units by `tools/transcription/en_extract_ele.py`, aligned with the Latin by sentence length (`en_align_ele.py`): 351 units, 3,320 groups, 3,017 of them one sentence to one. The English §§ agree with the Latin in number throughout. The summary items of each statement pair one to one. The English preface is cut at the six Latin page breaks. Left out: Behme's introduction, note on the text and notes, and the few notes of Oldfather's that he keeps.
+- Translation flags: 110 in 84 units (terminology 53, mistranslation 31, shift 10, false friend 7, addition 6, omission 3; severity 2: 34, 1: 76), Claude Sonnet (`tools/transcription/en_flags.py`, `TRANSLATE_CHECK_PROMPT_ELE.md`). Example: Def.12.41, where the English reads *ignominiam* as "ignorance".
+- Glosses: the two doubtful Greek readings are settled by the English. Obs.5.23 "Δ. Τ. Θ" is Δόξα τῷ Θεῷ, "Glory to God"; App.0 "παρ{έ}ργῳ" is παρέργῳ.
+
 ## 1.1 (2026-12-14)
 
 - Reuse tables, Latin against Latin (`tools/transcription/ele_shared.py`, `ele_merge.py`): Grotius, *De iure belli ac pacis* 1646: 98 rows in 36 units (95 match, 3 possible; verbatim 62, close paraphrase 33). Pufendorf, *De officio* 1673: 95 rows, a later text: they show where *De officio* repeats the *Elementorum*. Seneca: 1. Shared word runs gave 233 candidates; Claude Sonnet read 213 and dropped 39 (the 6 Cicero candidates among them: stock phrases).
