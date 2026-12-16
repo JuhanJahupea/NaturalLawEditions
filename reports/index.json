@@ -202,6 +202,20 @@
    "versions": {
     "vattel-1773": "1.24"
    }
+  },
+  {
+   "id": "latin-confidence",
+   "kind": "report",
+   "title": "Confidence and overlap on the Latin rows: Vattel and Wolff",
+   "summary": "806 Vattel–Wolff rows, 506 of them audited, measured three ways: a blind machine French of Wolff against Vattel, the row's own French and Luzac's 1772 Institutions, and a blind machine Latin of Vattel against Wolff. Confidence tracks overlap only through the label. It predicts the audit verdict at AUC 0.89; overlap at 0.58–0.60, and overlap adds nothing to confidence. Rows at confidence 0.55 or more are 96–99% right. High-confidence, low-overlap rows are Wolff's rule restated in Vattel's syntax.",
+   "date": "2026-12-16",
+   "file": "latin-confidence.md",
+   "editions": [
+    "vattel-1773"
+   ],
+   "versions": {
+    "vattel-1773": "1.24"
+   }
   }
  ]
 }
