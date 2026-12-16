@@ -8,7 +8,8 @@
   "C": "Recall check: reuse a reader found in a random sample of sections that no row covered (audit/README.md)",
   "F": "Full pass: Claude Opus read every section with the §§ of the Jus gentium it follows and pages of Barbeyrac's Pufendorf, and wrote the reuse no row covered (audit/README.md)",
   "V": "Reading of the passages added in 1773: Claude Opus read each addition (layer changes-1773) with Wolff, Grotius, Pufendorf and Burlamaqui (audit/README.md)",
-  "B": "Burlamaqui as intermediary: Claude Opus read Droit des gens II.12-17 against the chapters of Burlamaqui's Droit politique on the same matter (IV.9, IV.12-14, IV.2 §§ XXXVIII-XLVI, III.4 § VII), with the Grotius and Pufendorf they copy and Vattel's rows in every table (tools/reuse_methods/pdp_chain.py)"
+  "B": "Burlamaqui as intermediary: Claude Opus read Droit des gens II.12-17 against the chapters of Burlamaqui's Droit politique on the same matter (IV.9, IV.12-14, IV.2 §§ XXXVIII-XLVI, III.4 § VII), with the Grotius and Pufendorf they copy and Vattel's rows in every table (tools/reuse_methods/pdp_chain.py)",
+  "D": "Detector screen: pairs that two or more of six detectors (shared rare word runs, TF-IDF, BLAST, passim twice, LaBSE) found and no table named, read by Claude Opus with every link of the chain (tools/reuse_methods/screen.py, reports/reuse-methods-vattel.md)"
  },
  "rows": [
   {
@@ -121488,6 +121489,332 @@
    "toUnit": "P4.9.16",
    "toScore": 1.0,
    "reason": "Vattel's 'à perpétuité, pour un certain nombre d'années' is Burlamaqui's own 'à perpétuité , ou pour un certain nombre d'années', where Grotius and Pufendorf say 'pour (pendant) un certain tems limité' and put it last, apart from perpetuity; no Wolff row covers it, though the phrase is common treaty language.",
+   "links": []
+  },
+  {
+   "id": 12923,
+   "table": "grotius-barbeyrac-1724",
+   "unit": "II.140",
+   "at": [
+    [
+     "t",
+     52,
+     243
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius-Barbeyrac, Le droit de la guerre et de la paix (1724)",
+   "locus": "Liv. II ch. IV",
+   "page": "GRO24T1.p316",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "D",
+   "passage": "par l'examen d'une question célebre, sur laquelle les savans se sont fort partagés. On demande si l'usucapion & la prescription peuvent avoir lieu entre les peuples ou les états indépendans ?",
+   "source": "L'USUCAPION ou la PRESCRIPTION, proprement ainsi nommée, n'a pas lieu entre les différens Peuples, ou leurs Conducteurs ; & pourquoi cela.",
+   "reason": "Vattel's \"question célebre\" is the thesis heading Grotius's chapter, in its words (\"l'usucapion\", \"la prescription\", \"lieu entre les ... peuples ou\"), and he cites \"GROTIUS ... Lib. II. cap. IV.\" in the next section; the summary is nearer in wording than §1 (row 4222) or Wolff's Latin (row 9453).",
+   "links": [
+    [
+     "Zotero p. 316",
+     "zotero://open-pdf/library/items/S9FQXVJC?page=316"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n315/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 12924,
+   "table": "pufendorf-barbeyrac-1734",
+   "unit": "II.141",
+   "at": [
+    [
+     "t",
+     372,
+     547
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf-Barbeyrac, Le droit de la nature et des gens (1734)",
+   "locus": "Liv. II ch. III § 22",
+   "page": "PUF34T1.p396",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "D",
+   "passage": "La nature n'a point elle - même établi la propriété des biens & en particulier celle des terres ; elle approuve seulement cette introduction , pour l'avantage du genre-humain.",
+   "source": "Ainsi la Propriété des biens ne vient point immédiatement de la Nature; on ne sauroit s'imaginer aucune Loi Naturelle, claire & expresse, qui en aît prescrit l'introduction",
+   "reason": "Same question (whether prescription is of natural law) and same argument: property is not set up by nature itself (\"Propriété des biens\", \"introduction\"), and prescription follows from it for the peace of mankind; nearer than the commonplace row 6174.",
+   "links": [
+    [
+     "Zotero p. 396",
+     "zotero://open-pdf/library/items/L42CQ82S?page=396"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/ledroitdelanatur01pufe/page/n395/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 12925,
+   "table": "grotius-barbeyrac-1724",
+   "unit": "II.234",
+   "at": [
+    [
+     "t",
+     1465,
+     1567
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius-Barbeyrac, Le droit de la guerre et de la paix (1724)",
+   "locus": "Liv. III ch. XXIV",
+   "page": "GRO24T2.p480",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "D",
+   "passage": "GROTIUS , en traitant des conventions tacites , parle de celles où l'on s'engage par des signes muets.",
+   "source": "Des CONVENTIONS TACITES. I. Comment on s'ENGAGE TACITEMENT. II. Exemple de ceux qui se mettent sous la protection d'un Peuple, ou d'un Roi. III. De ceux qui demandent ou qui accordent une entrevuë. IV. Que, pendant cette entrevuë, on peut néanmoins prendre des mesures & avancer ses affaires, pourvû qu'on ne fasse aucun mal à celui avec qui l'on s'abouche. V. Des signes muets,",
+   "reason": "Vattel names Grotius 'en traitant des conventions tacites' on 'signes muets'; the chapter's title and summary give both phrases together, which brings it nearer to this sentence than § 5 alone (row 4370).",
+   "links": [
+    [
+     "Zotero p. 480",
+     "zotero://open-pdf/library/items/LL8RR8X3?page=480"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n479/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 12926,
+   "table": "grotius-barbeyrac-1724",
+   "unit": "III.102",
+   "at": [
+    [
+     "t",
+     1295,
+     1431
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius-Barbeyrac, Le droit de la guerre et de la paix (1724)",
+   "locus": "Liv. I ch. III § 5",
+   "page": "GRO24T1.p171",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "D",
+   "passage": "Il est vrai que la paix étant faite avec Antiochus, il semble que Manlius devoit attendre les ordres de Rome, pour attaquer les Galates.",
+   "source": "Car, quoi que les Galates eussent fourni quelques Troupes à Antiochus; cependant, la paix aiant été faite avec ce Prince, ce n'étoit pas à Manlius, mais au Peuple Romain, à voir s'il falloit se venger après cela des Galates.",
+   "reason": "Grotius I.3.5 gives exactly Vattel's concession, peace made with Antiochus so Manlius should have left the Galatians to Rome's order ('la paix aiant été faite' ~ 'la paix étant faite', 'Peuple Romain' ~ 'ordres de Rome', troops supplied to Antiochus), closer than III.3.10 (new order of the people) or Pufendorf (peace already made) alone.",
+   "links": [
+    [
+     "Zotero p. 171",
+     "zotero://open-pdf/library/items/S9FQXVJC?page=171"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n170/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 12927,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "III.104",
+   "at": [
+    [
+     "t",
+     334,
+     513
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "Part. IV ch. II § XXII",
+   "page": "BUR51T2.s26",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "D",
+   "passage": "entre ceux qui se font la guerre. Car s'il favorise l'un, au préjudice de l'autre, il ne pourra pas se plaindre, quand celui-ci le traitera comme adhérent & associé de son ennemi.",
+   "source": "Comme l'on suppose ici que l'on vit sur le pied d'ami avec l'un & l'autre des Princes qui se font la guerre , on ne sçauroit favoriser l'un au préjudice de l'autre , sans donner sujet au dernier de nous regarder comme ses ennemis",
+   "toUnit": "P4.2.22",
+   "toScore": 1.0,
+   "reason": "Same three-step sentence in the same order: 'qui se font la guerre', 'favoriser l'un au préjudice de l'autre', the other party then treating the favourer as enemy; Wolff's JG.684 (row 7243) makes the point but not in this wording.",
+   "links": []
+  },
+  {
+   "id": 12928,
+   "table": "grotius-barbeyrac-1724",
+   "unit": "III.193",
+   "at": [
+    [
+     "t",
+     516,
+     742
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius-Barbeyrac, Le droit de la guerre et de la paix (1724)",
+   "locus": "Liv. II ch. VII § 2",
+   "page": "GRO24T1.p377",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "D",
+   "passage": "Car lorsque je ne puis me procurer la chose même qui m'appartient, ou qui m'est due, j'ai droit à un équivalent, lequel, dans les regles de la justice explétrice, & suivant l'estimation morale, est regardé comme la chose même.",
+   "source": "Car la Justice Expletrice, ou Rigoureuse, toutes les fois qu'elle ne peut obtenir précisément ce qu'on a droit d'exiger , cherche l'équivalent, qui, selon l'estimation morale, est regardé comme la chose même.",
+   "reason": "Grotius's own sentence is reproduced ('l'estimation morale, est regardé comme la chose même', 'Justice Expletrice', 'équivalent', 'qui nous appartient, ou qui nous est duë'); Pufendorf V.13.10 (row 12363) only quotes this Grotius passage.",
+   "links": [
+    [
+     "Zotero p. 377",
+     "zotero://open-pdf/library/items/S9FQXVJC?page=377"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n376/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 12929,
+   "table": "grotius-barbeyrac-1724",
+   "unit": "III.212",
+   "at": [
+    [
+     "t",
+     321,
+     456
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius-Barbeyrac, Le droit de la guerre et de la paix (1724)",
+   "locus": "Liv. III ch. IX § 15",
+   "page": "GRO24T2.p334",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "D",
+   "passage": "Il faut d'abord distinguer entre les biens mobiliaires, qui ne se recouvrent point par droit de postliminie (§. 209) , & les immeubles.",
+   "source": "posent par tout pour régle générale, que les Choses Mobiliaires ne se recouvrent point par droit de Postliminie.",
+   "reason": "Grotius III.9.15's rule is in the same words ('Mobiliaires ne se recouvrent point par droit de Postliminie'), which are nearer than III.9.6's general distinction (row 4873); Vattel restates it from his own § 209.",
+   "links": [
+    [
+     "Zotero p. 334",
+     "zotero://open-pdf/library/items/LL8RR8X3?page=334"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n333/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 12930,
+   "table": "grotius-barbeyrac-1724",
+   "unit": "III.232",
+   "at": [
+    [
+     "t",
+     2336,
+     2399
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius-Barbeyrac, Le droit de la guerre et de la paix (1724)",
+   "locus": "Liv. III ch. XXI",
+   "page": "GRO24T2.p455",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "D",
+   "passage": "De diverses conventions qui se font dans le cours de la guerre.",
+   "source": "Des Conventions qui se font entre Ennemis pendant le cours de la Guerre",
+   "reason": "Vattel's title for Chapter XVI copies Grotius's chapter title ('conventions qui se font ... le cours de la guerre'), and both chapters cover truces, passports and ransom.",
+   "links": [
+    [
+     "Zotero p. 455",
+     "zotero://open-pdf/library/items/LL8RR8X3?page=455"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n454/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 12931,
+   "table": "grotius-barbeyrac-1724",
+   "unit": "IV.11",
+   "at": [
+    [
+     "t",
+     1477,
+     1610
+    ]
+   ],
+   "family": "Bb",
+   "work": "Grotius-Barbeyrac, Le droit de la guerre et de la paix (1724)",
+   "locus": "Liv. III ch. XX § 44, n. 1",
+   "page": "GRO24T2.p447",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "D",
+   "passage": "Les loix fondamentales peuvent bien refuser au roi le pouvoir d'aliéner ce qui appartient à l'état, sans le consentement de la nation",
+   "source": "par cela même que les Loix Fondamentales, ou plûtôt la nature d'un Roiaume non-Patrimonial ôtent au Roi le pouvoir d'aliener validement la Couronne par son consentement seul",
+   "reason": "Vattel's concession repeats Barbeyrac's wording 'Loix Fondamentales ... au Roi le pouvoir d'aliener', in the same question of whether the power to make peace covers alienation, and it is closer than Grotius's text in row 5015.",
+   "links": [
+    [
+     "Zotero p. 447",
+     "zotero://open-pdf/library/items/LL8RR8X3?page=447"
+    ],
+    [
+     "archive.org",
+     "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n446/mode/1up"
+    ]
+   ]
+  },
+  {
+   "id": 12932,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "IV.92",
+   "at": [
+    [
+     "t",
+     3196,
+     3583
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "Part. IV ch. XV § XI",
+   "page": "BUR51T2.s214",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "D",
+   "passage": "Enfin si l'ambassadeur peut être accusé pour délits communs, poursuivi criminellement , arrêté , puni s'il peut être cité en justice pour affaires civiles, il arrivera souvent qu'il ne lui restera ni le pouvoir ni le loisir, ni la liberté d'esprit que demandent les affaires de son maître. Et la dignité de la représentation , comment se maintiendra - t - elle dans cet assujétissement ?",
+   "source": "car il est incontestable que si l'Ambassadeur peut traiter avec le Prince à qui il est envoyé , avec une pleine indépendance , il se trouvéra bien plus en état de s'acquitter de ses fonctions & de servir son Maître utilement , que s'il étoit assujetti à la Jurisdiction du Prince avec qui il a à négocier , qu'il pût être assigné en Justice lui ou ses gens",
+   "toUnit": "P4.15.11",
+   "toScore": 1.0,
+   "reason": "Both run the same sequence: the end of embassies makes privileges necessary, independence of civil and criminal jurisdiction is one of them, an ambassador who is \"assujetti\" and can be \"assigné/cité en justice\" cannot serve his master, the representative character is at stake, and the receiving prince takes him \"sur ce pied\"; for this stretch it is nearer than the Pufendorf and Wolff rows (12857, 12858).",
    "links": []
   }
  ]

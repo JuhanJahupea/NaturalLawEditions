@@ -2,6 +2,13 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.23 (2026-12-16)
+
+- Book II, ch. 13–17 read against the chapters of Burlamaqui, *Principes du droit politique* (1751), on the same matter (IV.9, IV.12–14, IV.2 §§ XXXVIII–XLVI, III.4 § VII), with the Grotius and Pufendorf that Burlamaqui copies and Vattel's rows in every table (Claude Opus, `tools/reuse_methods/pdp_chain.py II.13-17`; `audit/burlamaqui-intermediary-II13-17-2026-12-16.json`). 82 passages Vattel shares with Burlamaqui in 47 of 125 sections: Vattel's wording is nearest Burlamaqui's in 1 (II.222, "ennemi du genre-humain"), nearest Grotius's or Pufendorf's in 20, could come from either in 10, and reaches him through Wolff in 51.
+- The 31 Burlamaqui rows these passages cover carry the reading in `audit`: 1 right (1957, II.222, stays match), 30 weak. Six match rows become possible (1945, 1971, 1973, 1974, 1994, 2054).
+- Detector screen of the whole book (`tools/reuse_methods/screen.py`; `audit/detector-screen-2026-12-16.json`): six detectors (shared rare word runs, TF-IDF, BLAST, passim twice, LaBSE) against Barbeyrac's Pufendorf and Grotius, Burlamaqui 1747 and 1751, and the *Jus gentium*. Of 284 pairs that two or more detectors found, 191 were in a table. Claude Opus read the 87 others with every link of the chain: 21 right, 34 weak, 32 wrong. In 11 of the 21 another row or locus is the nearer link. The other 10 are new rows (step D, `passes/additions.json`): Grotius 7, Pufendorf 1, *Droit politique* 2.
+- The edition holds 8,068 rows. Match rows: 4,283. Possible: 3,738. Rejected: 47.
+
 ## 1.22 (2026-12-16)
 
 - Book II, ch. 12 read against Burlamaqui, *Principes du droit politique* (1751) IV.9, with the Grotius and Pufendorf that Burlamaqui copies and Vattel's Wolff rows (Claude Opus, `tools/reuse_methods/pdp_chain.py`, `PDP_CHAIN_PROMPT.md`; `audit/burlamaqui-intermediary-2026-12-16.json`). 72 passages Vattel shares with Burlamaqui: Vattel's wording is nearest Burlamaqui's in 5 (2 specific), nearest Grotius's or Pufendorf's in 25, could come from either in 15, and reaches him through Wolff in 27.

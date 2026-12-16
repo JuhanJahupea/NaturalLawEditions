@@ -280,3 +280,32 @@ The wrong rows pair passages that do not match: a source section that mentions t
 Where Burlamaqui changes his source, Vattel keeps the source: Grotius's "déjà tenu par le droit naturel" for Burlamaqui's "déja obligé" (II.169); Grotius's "chacun des alliés fournira ... cavalerie & d'infanterie" for Burlamaqui's Pufendorf (II.172); Grotius's account of the Carthaginian treaty without Pufendorf's and Burlamaqui's "ni au dedans ni au dehors de l'Afrique" (II.175); Pufendorf's third rule with "est tenu" and the reason "qui a payé ce qu'il ne devoit pas", which Burlamaqui drops (II.193, where Vattel names Pufendorf). Two passages follow Burlamaqui: the chapter's opening, "LA matière des traités" with a claim of the subject's importance (II.152, § I), and "à perpétuité, pour un certain nombre d'années" (II.190, § XVI, règle 1), where Grotius and Pufendorf say "pour un certain tems limité".
 
 The detectors' Burlamaqui finds in II.12 are not Burlamaqui's: in II.154 Vattel follows Wolff; in II.169, II.172, II.175 and II.193 he keeps Grotius's or Pufendorf's wording, which Burlamaqui also copies. Applied (Vattel 1.22): the 16 Burlamaqui rows the finds cover carry the reading in `audit` (weak; two match rows, 1891 and 1893, become possible). The two passages that follow Burlamaqui are new rows (step B, match). The reader also noted that the Burlamaqui edition's row P4.9.3 ← Pufendorf VIII.3.15 is a chance phrase match; § III condenses Pufendorf III.4.2.
+
+## Vattel 1773: Burlamaqui's *Droit politique* as intermediary, II.13–17 (2026-12-16)
+
+`burlamaqui-intermediary-II13-17-2026-12-16.json` holds every find. The reading of II.12 (above) was extended to the other 125 sections of II.13–17. Claude Opus read them in 14 batches (`pdp_chain.py II.13-17`, `PDP_CHAIN_PROMPT.md`). Each batch had the Burlamaqui units on the same matter: IV.9 (public treaties) for ch. 13–15 and 17; IV.12–13 (conventions of generals and of private persons in war) for ch. 14; IV.14 (conventions that end a war: faith, interpretation, hostages, pledges) for ch. 15–17; IV.2 §§ XXXVIII–XLVI (allies) for ch. 17; III.4 § VII for ch. 15. The Grotius and Pufendorf given were those the linked Burlamaqui units copy, and those Vattel's rows name in chapters Burlamaqui also uses.
+
+| Nearest | Finds | Specific (right) | Sections |
+|---|---|---|---|
+| Burlamaqui | 1 | 1 | 1 |
+| Grotius or Pufendorf (Barbeyrac's French) | 20 | 16 | 11 |
+| Either: Burlamaqui copies his source word for word | 10 | 4 | 9 |
+| Wolff | 51 | 8 | 40 |
+
+47 of the 125 sections share something with Burlamaqui. In 40 of them the shared point reaches Vattel through Wolff. Where Vattel names an author, it is Grotius, Pufendorf or Wolff (II.202, II.210, II.211, II.249). Where Burlamaqui changes his source, Vattel keeps the source: Grotius's "tous les articles du traité" and "ne le rompra point", where Burlamaqui has "pour l'ordinaire" and Pufendorf's "ne le rompra pas entièrement" (II.202); the Caudine Forks with the details of Grotius II.15.16 and Barbeyrac's note, which Burlamaqui only names (II.209, II.212); the Livy footnote of Grotius III.20.54 (II.254). One passage follows Burlamaqui: II.222 calls the prince who breaks treaties "un ennemi public" and "l'ennemi du genre-humain". Burlamaqui III.4 § VII has "un ennemi dangereux du genre humain"; his source, Barbeyrac's note to Pufendorf VIII.3.4 (n. 3, after Locke), has "dangereux au Genre Humain". The reader judged this "both" without the note; the note was checked after the reading.
+
+Applied (Vattel 1.23): the 31 Burlamaqui rows the finds cover carry the reading in `audit`. Row 1957 (II.222) is right and stays match. 30 are weak; six match rows among them become possible (1945, 1971, 1973, 1974, 1994, 2054). No row is added.
+
+## Vattel 1773: detector screen of the whole book (2026-12-16)
+
+`detector-screen-2026-12-16.json` holds every item. The detector experiment (`reports/reuse-methods-vattel.md`) proposed the detectors as a screen before the reading (changes 1–3). The six detectors were run on all 1,100 sections against Barbeyrac's Pufendorf and Grotius with his notes, Burlamaqui 1747 and 1751, and the *Jus gentium*: II.12–17 in the experiment, the other 929 sections now (5 minutes; LaBSE's source vectors were reused). 284 pairs (section, source locus) were found by two or more detectors. The tables held 191: 61% of the pairs found by two detectors, 72% of those found by three, 94% of those found by four or more. Six more had been read as Burlamaqui pairs (above). Claude Opus read the other 87 in 7 batches (`screen.py`, `SCREEN_PROMPT.md`). Each pair came with Vattel's rows for the section in every table and their source passages, the other loci the detectors found on the same stretch, and what a Burlamaqui unit takes from Grotius and Pufendorf.
+
+| Verdict | Pairs | Nearest link: this locus | Nearest link: another row or locus |
+|---|---|---|---|
+| Right | 21 | 10 | 11 |
+| Weak | 34 | 6 | 28 |
+| Wrong | 32 | | |
+
+Wrong pairs are chance alignments and stock formulas. The 11 right pairs with a nearer link are links of chains the tables already record: a chapter summary of Grotius that repeats a § Vattel copies (II.169, IV.102), Burlamaqui copying Grotius (I.5, III.239, III.243, IV.44) or Barbeyrac's note (Prelim.26), Pufendorf's next § or his note (II.175, III.281), another § of Grotius (II.307), Wolff (II.185). One verdict was changed after the reading: for Prelim.26 × Burlamaqui I.1 § XII the reader had only Burlamaqui's passage; Barbeyrac's note 2 to Pufendorf II.3.23, which Burlamaqui copies, has "suivi la Coûtume", and Vattel has "ne vouloir plus la suivre". Row 6026 already ties Vattel to that note.
+
+Applied (Vattel 1.23): the 10 right pairs whose locus is the nearest link are new rows (step D, match, confidence 0.55). Grotius: II.4, title and summary (II.140); I.3.5 (III.102); II.7.2 (III.193); III.9.15 (III.212); III.20.44, Barbeyrac's n. 1 (IV.11); III.21, title (III.232); III.24, title and summary, where Vattel names Grotius on tacit conventions (II.234). Pufendorf: II.3.22 (II.141). Burlamaqui, *Droit politique*: IV.2 § XXII (III.104); IV.15 § XI (IV.92). Weak and wrong pairs add nothing.

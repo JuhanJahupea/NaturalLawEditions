@@ -1,0 +1,1332 @@
+{
+ "format": "nle-audit/1",
+ "date": "2026-12-16",
+ "kind": "detector-screen",
+ "edition": "vattel-1773",
+ "description": "Pairs (section of the Droit des gens, source locus) that two or more of six detectors found (shared rare word runs, TF-IDF, BLAST, passim default and sensitive, LaBSE) and that no row of the tables for Barbeyrac's Pufendorf and Grotius, Burlamaqui 1747 and 1751, or the Jus gentium named. Claude Opus read each with every link: Vattel's rows in every table with their source passages, the other loci the detectors found on the same stretch, and what a Burlamaqui unit takes from Grotius and Pufendorf (tools/reuse_methods/screen.py, SCREEN_PROMPT.md). Each item: verdict (right, weak, wrong), nearest ('this', or the nearer row or locus), label, the shared passages, reason.",
+ "items": [
+  {
+   "key": "Prelim.4|PDP51:P4.1.3",
+   "verdict": "weak",
+   "nearest": "2678",
+   "label": "shared argument",
+   "vattel_passage": "les nations , ou les états souverains , doivent être considérés comme autant de personnes libres , qui vivent entr'elles dans l'état de nature",
+   "source_passage": "appliquée non aux particuliers qui composent la Société , mais aux hommes considérés comme formant entr'eux différens corps que l'on appelle Etats ou Nations",
+   "reason": "Both treat nations as bodies under natural law, a doctrine every writer states; only 'considérés' and 'entr'eux/entr'elles' are shared, while row 2678 (FOR58) gives 'comme autant de personnes libres, qui vivent dans l'état de nature' almost word for word.",
+   "unit": "Prelim.4",
+   "locus": "PDP51:P4.1.3",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "Prelim.4|PUF34:Liv. VII ch. II § 8, n. 6",
+   "verdict": "weak",
+   "nearest": "this",
+   "label": "loose paraphrase",
+   "vattel_passage": "hommes naturellement libres & indépendans , & qui avant l'établissement des sociétés civiles, vivoient ensemble dans l'état de nature",
+   "source_passage": "qu'il a été un tems que les Hommes vivoient ensemble dans l'état de Nature & l'on ne seroit pas mieux fondé à révoquer en doute le commencement des Sociétez Civiles",
+   "reason": "The shared 'vivoient ensemble dans l'état de Nature' before civil societies is a stock premise, and Barbeyrac's note argues something else (the historical reality of the state of nature against objectors).",
+   "unit": "Prelim.4",
+   "locus": "PUF34:Liv. VII ch. II § 8, n. 6",
+   "detectors": [
+    "B",
+    "T"
+   ]
+  },
+  {
+   "key": "Prelim.11|PDP51:P1.1.5",
+   "verdict": "weak",
+   "nearest": "30",
+   "label": "shared argument",
+   "vattel_passage": "Cette société, considérée comme une personne morale , puisqu'elle a un entendement , une volonté & une force qui lui sont propres , est donc obligée de vivre avec les autres sociétés , ou états , comme un homme étoit obligé avant ces établissemens , de vivre avec les autres hommes",
+   "source_passage": "du moment que les Etats sont formés , ils acquièrent en quelque manière des propriétés personnelles , & on peut en conséquence leur attribuer les mêmes droits & les mêmes obligations que l'on attribue aux particuliers , considérés comme membres de la Société humaine",
+   "reason": "That states, as persons, carry the same obligations as individuals is common doctrine, and Vattel's specific understanding, will and force of the moral person follow Wolff's 'unus intellectus, una voluntas' (row 30), not Burlamaqui's 'propriétés personnelles'.",
+   "unit": "Prelim.11",
+   "locus": "PDP51:P1.1.5",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "Prelim.11|PDP51:P4.1.2",
+   "verdict": "weak",
+   "nearest": "30",
+   "label": "shared argument",
+   "vattel_passage": "est donc obligée de vivre avec les autres sociétés , ou états , comme un homme étoit obligé avant ces établissemens , de vivre avec les autres hommes , c'est - à - dire suivant les loix de la société naturelle établie dans le genre - humain",
+   "source_passage": "le genre humain s'étant partagé en diverses Sociétés particulières , que l'on apppelle Etats ou Nations , & ces différens corps politiques formant entr'eux une espéce de Société , ils se trouvent aussi soumis à ces loix primitives & générales , que Dieu lui-même a données à tous les hommes",
+   "reason": "Only the commonplace that states forming a society stay bound by natural law is shared; Vattel's 'société naturelle établie dans le genre-humain' is closer to Wolff's 'societatis illius, quam natura inter homines constituit' (row 30).",
+   "unit": "Prelim.11",
+   "locus": "PDP51:P4.1.2",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "Prelim.26|PDP51:P1.1.12",
+   "verdict": "right",
+   "nearest": "6026",
+   "label": "close paraphrase",
+   "vattel_passage": "qui sont censées y avoir donné leur consentement , & elles sont tenues à l'observer les unes envers les autres , tant qu'elles n'ont pas déclaré expressément ne vouloir plus la suivre",
+   "source_passage": "dès qu'un certain usage ou une coutume s'est introduite entre des Nations qui ont souvent des affaires les unes avec les autres , chacune d'elles est & peut être raisonnablement censée se soumettre à cet usage , si elle n'a pas expressément déclaré qu'elle ne vouloit pas s'y conformer dans l'affaire dont il s'agit",
+   "reason": "Burlamaqui copies Barbeyrac's note 2 to Pufendorf II.3.23 ('chacun d'entr'elles est & peut être raisonnablement censé avoir suivi la Coûtume, s'il n'a pas expressément déclaré qu'il ne vouloit pas s'y conformer'), which row 6026 already ties to this passage; Vattel's 'ne vouloir plus la suivre' is nearer the note's 'suivi la Coûtume' than Burlamaqui's 'se soumettre à cet usage' (the reader said 'this' without the note's text; set after checking it).",
+   "unit": "Prelim.26",
+   "locus": "PDP51:P1.1.12",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "I.1|PDP51:P1.4.15",
+   "verdict": "weak",
+   "nearest": "8145",
+   "label": "shared argument",
+   "vattel_passage": "Par cela même que cette multitude forme une société , qui a ses intérêts communs & qui doit agir de concert , il est nécessaire qu'elle établisse une autorité publique",
+   "source_passage": "si l’on suppose qu’une multitude de gens jusques-là indépendans les uns des autres , veuillent établir une Société civile , il faut nécessairement qu’il intervienne entr’eux des conventions & une ordonnance générale",
+   "reason": "Only the common point that a multitude forming a society must establish government is shared; Vattel does not take up Burlamaqui's three conventions, and row 8145 (Pufendorf, 'il faut établir un Pouvoir Supérieur') is nearer.",
+   "unit": "I.1",
+   "locus": "PDP51:P1.4.15",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "I.5|PDP51:P4.9.13",
+   "verdict": "right",
+   "nearest": "4028",
+   "label": "loose paraphrase",
+   "vattel_passage": "Les conditions de ces alliances inégales peuvent varier à l'infini. Mais quelles qu'elles soient , pourvû que l'allié inférieur se réserve la souveraineté",
+   "source_passage": "Toutes les conditions des alliances inégales ne sont pas de même nature ; les unes sont telles , que quoiqu'onéreuses à l'allié inférieur , elles laissent pourtant la Souveraineté dans son entier",
+   "reason": "The specific point that unequal-alliance conditions vary and can leave the inferior ally sovereign is shared, but this is the Grotius-Pufendorf chain; Vattel quotes Grotius I.3.21 verbatim in the same paragraph, and Grotius's 'les conditions d'une Alliance Inégale n'empêchent point que l'Allié Inférieur ne soit Souverain' (row 4028) matches his 'quelles qu'elles soient' better.",
+   "unit": "I.5",
+   "locus": "PDP51:P4.9.13",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "I.29|PUF34:Liv. III ch. IV § 1",
+   "verdict": "weak",
+   "nearest": "this",
+   "label": "verbatim",
+   "vattel_passage": "la conduite qu'elle doit tenir dans cette grande société que la nature a établie entre tous les peuples",
+   "source_passage": "ce que l'on se doit réciproquement en vertu de la simple liaison que la Nature a établie entre tous les Hommes",
+   "reason": "The two share only the stock phrase 'que la nature a établie entre tous les'; Pufendorf goes on to contracts, Vattel to a nation's duties to itself and to others (Wolff, row 8200).",
+   "unit": "I.29",
+   "locus": "PUF34:Liv. III ch. IV § 1",
+   "detectors": [
+    "Ps",
+    "S"
+   ]
+  },
+  {
+   "key": "I.38|BUR47:P2.6.1",
+   "verdict": "weak",
+   "nearest": "117",
+   "label": "shared argument",
+   "vattel_passage": "Cette autorité appartient originairement & essentiellement au corps même de la société , auquel chaque membre s'est soumis & a cédé les droits qu'il tenoit de la nature",
+   "source_passage": "Le Souverain devenant comme le dépositaire de la volonté & des forces de chaque particulier réünies en sa personne, tous les autres Membres de la Société deviennent Sujets",
+   "reason": "Only the commonplace that individuals give up natural independence when they enter civil society is shared; Vattel's claim that authority belongs originally to the body of society is Wolff's 'originarie pertinet ad Gentem universam' (row 117).",
+   "unit": "I.38",
+   "locus": "BUR47:P2.6.1",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "I.46|PDP51:P1.7.35",
+   "verdict": "weak",
+   "nearest": "1582",
+   "label": "loose paraphrase",
+   "vattel_passage": "Mais lorsque la puissance souveraine est limitée & réglée par les loix fondamentales de l'état , ces loix marquent au prince l'étendue & les bornes de son pouvoir",
+   "source_passage": "une autorité ou absolue ou limitée par certaines loix , pouvu que ces loix ne renferment rien d'opposé à la justice , ni de contraire au but même du Gouvernement : ces réglemens , qui restreignent l'autorité souveraine , qui lui donnent des bornes",
+   "reason": "Both give the standard notion that fundamental laws set bounds to a limited sovereign; Burlamaqui's P2.1.27 (row 1582: 'limitée par des loix fondamentales, qui mettent des bornes ... la manière dont il doit gouverner') is nearer.",
+   "unit": "I.46",
+   "locus": "PDP51:P1.7.35",
+   "detectors": [
+    "B",
+    "T"
+   ]
+  },
+  {
+   "key": "I.47|GRO24:Liv. III ch. V § 4, n. 1",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "The match is a chance alignment of a stock cross-reference formula ('Voyez ce que nous avons dit ... au chapitre précédent' / 'Voiez ce que l'on a dit sur le Chapitre précedent') with no shared matter.",
+   "unit": "I.47",
+   "locus": "GRO24:Liv. III ch. V § 4, n. 1",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "I.51|PUF34:Liv. VII ch. VI § 10",
+   "verdict": "weak",
+   "nearest": "8266",
+   "label": "loose paraphrase",
+   "vattel_passage": "Si l'autorité du prince est limitée & réglée par les loix fondamentales , le prince , en sortant des bornes qui lui sont prescrites , commande sans aucun droit",
+   "source_passage": "En effet, quoi que le Pouvoir du Roi soit limité par une telle Promesse, & que, s'il passe sans nécessité les bornes qu'on lui a prescrites, il viole certainement sa parole Roiale; les Sujets ne sont pas pour cela seul en droit de lui refuser leur obéïssance",
+   "reason": "The shared 'limité ... les bornes qu'on lui a prescrites' belongs here to a promise that binds only the king's conscience, and Pufendorf concludes the opposite (subjects must still obey); Vattel's rule that a prince who breaks fundamental laws is not to be obeyed is already tied to Pufendorf VII.8.8 (row 8266).",
+   "unit": "I.51",
+   "locus": "PUF34:Liv. VII ch. VI § 10",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "I.69|PUF34:Liv. VII ch. VI § 6",
+   "verdict": "weak",
+   "nearest": "7024",
+   "label": "shared argument",
+   "vattel_passage": "la conquête, par exemple. Nous avons déjà fait voir ( §. 60. ) que ces différentes sources reviennent enfin aux vrais principes de tout juste gouvernement",
+   "source_passage": "comme ce consentement se donne en diverses maniéres, l'usage ordinaire ne permet pas de dire, qu'un Roi soit établi par le Peuple, à moins que le Peuple ne l'ait élû de son pur mouvement & avec une entiére liberté. Pour ceux que le malheur de la Guerre, ou quelque autre raison pressante, réduit à la nécessité de se soûmettre aux Loix d'un Prince",
+   "reason": "Only the commonplace that authority rests on consent given in various ways, conquest included, is shared (the E alignment on alienation is chance); Pufendorf's question (whether the people is above the king) differs, and Barbeyrac's note that conquest needs the consent of the vanquished (row 7024) is nearer.",
+   "unit": "I.69",
+   "locus": "PUF34:Liv. VII ch. VI § 6",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "I.92|PUF34:Liv. V ch. V § 7",
+   "verdict": "weak",
+   "nearest": "174",
+   "label": "shared argument",
+   "vattel_passage": "il dépend de la volonté de chaque nation d'exercer le commerce avec une autre , ou de ne pas l'exercer",
+   "source_passage": "En effet, il est libre à chacun de se défaire de son bien quand & en faveur de qui bon lui semble",
+   "reason": "This locus is about monopolies and exclusive-sale treaties and shares only the commonplace that an owner may sell to whom he pleases; Vattel's sentence translates Wolff's 'A voluntate Gentis cujuslibet dependet, utrum cum Gente alia commercia exercere velit' (row 174).",
+   "unit": "I.92",
+   "locus": "PUF34:Liv. V ch. V § 7",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "I.117|PUF34:Liv. VIII ch. III § 7",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Only the designation \"ceux qui sont revêtus de l'Autorité Publique\" is shared; Pufendorf discusses whether a magistrate as guilty as the offender may punish, Vattel where the moral person of the nation resides.",
+   "unit": "I.117",
+   "locus": "PUF34:Liv. VIII ch. III § 7",
+   "detectors": [
+    "B",
+    "Ps",
+    "S"
+   ]
+  },
+  {
+   "key": "I.223|PDP51:P2.5.14",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Burlamaqui gives duties restraining departure (permission of the sovereign, not leaving at an untimely moment), Vattel the cases in which a citizen has an absolute right to leave; only \"abandonner sa patrie\" is common.",
+   "unit": "I.223",
+   "locus": "PDP51:P2.5.14",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "I.223|PUF34:Liv. III ch. VI § 9",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Pufendorf reports Hobbes on distrust making the first performer unreasonable, Vattel says breach by one party of the social contract releases the other; similar words (\"l'un des Contractans\") on different matter.",
+   "unit": "I.223",
+   "locus": "PUF34:Liv. III ch. VI § 9",
+   "detectors": [
+    "E",
+    "Ps"
+   ]
+  },
+  {
+   "key": "I.247|GRO24:Liv. III ch. XX § 5",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Grotius treats a king's power to alienate the crown domain, Vattel a community's power to alienate its goods without the sovereign's consent; no shared wording or point.",
+   "unit": "I.247",
+   "locus": "GRO24:Liv. III ch. XX § 5",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "II.1|PUF34:Liv. II ch. III § 15",
+   "verdict": "weak",
+   "nearest": "6128",
+   "label": "loose paraphrase",
+   "vattel_passage": "Rien, dit - il, n'est si conforme à la nature, si capable de \" donner une vraie satisfaction, que d'entreprendre, à l'exem- \" ple d'Hercule, les travaux même les plus pénibles, pour \" la conservation & l'avantage de toutes les nations",
+   "source_passage": "ne seroit-il pas plus conforme à la Nature d'entreprendre pour cet effet les choses les plus pénibles, & de s'exposer aux accidens les plus fâcheux, à l'exemple d'Hercule",
+   "reason": "Both render Cicero's Hercules passage (De off. III) independently (\"conforme à la nature\", \"entreprendre\", \"à l'exemple d'Hercule\" translate the Latin), a stock quotation whose Latin Vattel gives verbatim as in note 7, already recorded as row 6128.",
+   "unit": "II.1",
+   "locus": "PUF34:Liv. II ch. III § 15",
+   "detectors": [
+    "E",
+    "Ps"
+   ]
+  },
+  {
+   "key": "II.18|BUR47:P2.4.22",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Only \"ce que nous nous devons à nous-mêmes\" is shared; Burlamaqui ranks conflicting duties, Vattel says acting on our duty is no lesion.",
+   "unit": "II.18",
+   "locus": "BUR47:P2.4.22",
+   "detectors": [
+    "B",
+    "Ps",
+    "S"
+   ]
+  },
+  {
+   "key": "II.65|PUF34:Liv. IV ch. XI § 3",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "\"Obligation indispensable que la Nature impose aux\" is chance wording: Pufendorf speaks of parents' duty grounding children's succession, Vattel of a state's right not to be deprived of its rights.",
+   "unit": "II.65",
+   "locus": "PUF34:Liv. IV ch. XI § 3",
+   "detectors": [
+    "B",
+    "Ps"
+   ]
+  },
+  {
+   "key": "II.89|GRO24:Liv. III ch. XX § 42, n. 1",
+   "verdict": "weak",
+   "nearest": "2849",
+   "label": "verbatim",
+   "vattel_passage": "chacun pouvant disposer de son bien comme il le juge à propos.",
+   "source_passage": "parce que chacun peut disposer de son bien comme il le juge à propos.",
+   "reason": "The shared maxim is a stock idiom which Barbeyrac applies to ending a war by lot; Vattel's use of it to justify granting rights in one's territory is matched in construction and matter by Formey's \"Chacun pouvant disposer de ce qui lui appartient ... une nation peut accorder un droit quelconque sur son territoire\" (row 2849, from Wolff JG.320).",
+   "unit": "II.89",
+   "locus": "GRO24:Liv. III ch. XX § 42, n. 1",
+   "detectors": [
+    "E",
+    "Ps",
+    "S"
+   ]
+  },
+  {
+   "key": "II.89|PUF34:Liv. VI ch. II § 3",
+   "verdict": "weak",
+   "nearest": "2849",
+   "label": "close paraphrase",
+   "vattel_passage": "chacun pouvant disposer de son bien comme il le juge à propos. C'est ainsi que",
+   "source_passage": "car elle peut disposer de son droit, comme elle le juge à propos. C'est ainsi que",
+   "reason": "Same stock maxim and transition, but Pufendorf applies it to a mother's right over her children; Vattel's clause on granting rights in a territory is explained by Formey's \"Chacun pouvant disposer de ce qui lui appartient\" (row 2849).",
+   "unit": "II.89",
+   "locus": "PUF34:Liv. VI ch. II § 3",
+   "detectors": [
+    "E",
+    "S"
+   ]
+  },
+  {
+   "key": "II.116|PUF34:Liv. III ch. IV § 8",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Pufendorf divides obligations into reciprocal and non-reciprocal, Vattel says an obligation gives a right to the means of fulfilling it; the alignment rests only on \"Obligation\".",
+   "unit": "II.116",
+   "locus": "PUF34:Liv. III ch. IV § 8",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "II.119|PUF34:Liv. IV ch. VI § 12",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "\"si l'une ou l'autre de ces conditions manque\" is a stock formula; Pufendorf's conditions concern abandonment of property, Vattel's the right of necessity.",
+   "unit": "II.119",
+   "locus": "PUF34:Liv. IV ch. VI § 12",
+   "detectors": [
+    "E",
+    "Ps"
+   ]
+  },
+  {
+   "key": "II.140|GRO24:Liv. II ch. IV",
+   "verdict": "right",
+   "nearest": "this",
+   "label": "loose paraphrase",
+   "vattel_passage": "par l'examen d'une question célebre, sur laquelle les savans se sont fort partagés. On demande si l'usucapion & la prescription peuvent avoir lieu entre les peuples ou les états indépendans ?",
+   "source_passage": "L'USUCAPION ou la PRESCRIPTION, proprement ainsi nommée, n'a pas lieu entre les différens Peuples, ou leurs Conducteurs ; & pourquoi cela.",
+   "reason": "Vattel's \"question célebre\" is the thesis heading Grotius's chapter, in its words (\"l'usucapion\", \"la prescription\", \"lieu entre les ... peuples ou\"), and he cites \"GROTIUS ... Lib. II. cap. IV.\" in the next section; the summary is nearer in wording than §1 (row 4222) or Wolff's Latin (row 9453).",
+   "unit": "II.140",
+   "locus": "GRO24:Liv. II ch. IV",
+   "detectors": [
+    "Ps",
+    "T"
+   ]
+  },
+  {
+   "key": "II.141|PUF34:Liv. II ch. III § 22",
+   "verdict": "right",
+   "nearest": "this",
+   "label": "close paraphrase",
+   "vattel_passage": "La nature n'a point elle - même établi la propriété des biens & en particulier celle des terres ; elle approuve seulement cette introduction , pour l'avantage du genre-humain.",
+   "source_passage": "Ainsi la Propriété des biens ne vient point immédiatement de la Nature; on ne sauroit s'imaginer aucune Loi Naturelle, claire & expresse, qui en aît prescrit l'introduction",
+   "reason": "Same question (whether prescription is of natural law) and same argument: property is not set up by nature itself (\"Propriété des biens\", \"introduction\"), and prescription follows from it for the peace of mankind; nearer than the commonplace row 6174.",
+   "unit": "II.141",
+   "locus": "PUF34:Liv. II ch. III § 22",
+   "detectors": [
+    "E",
+    "Ps"
+   ]
+  },
+  {
+   "key": "II.150|PUF34:Liv. IV ch. XII § 1",
+   "verdict": "weak",
+   "nearest": "11089",
+   "label": "loose paraphrase",
+   "vattel_passage": "la prescription doit avoir son effet entre nations , dès qu'elle est fondée sur une longue possession non - contestée, sans qu'il soit permis , à moins d'une évidence palpable , d'opposer que la possession est de mauvaise - foi.",
+   "source_passage": "pour avoir jouï long-tems sans opposition d'une chose appartenante à autrui, mais que l'on posséde de bonne foi & à juste titre, on en aquiert la pleine Propriété",
+   "reason": "They share only the standard elements of prescription (long, uncontested possession, good faith); Vattel's point that bad faith may not be pleaded externally matches note 5 on § 3 (row 11089), where human laws may set aside the good-faith condition.",
+   "unit": "II.150",
+   "locus": "PUF34:Liv. IV ch. XII § 1",
+   "detectors": [
+    "Ps",
+    "T"
+   ]
+  },
+  {
+   "key": "II.169|GRO24:Liv. II ch. XV",
+   "verdict": "right",
+   "nearest": "4253",
+   "label": "close paraphrase",
+   "vattel_passage": "de ceux qui roulent simplement sur des choses auxquelles on étoit déjà tenu par le droit naturel , & la seconde , de ceux par lesquels on s'engage à quelque chose de plus",
+   "source_passage": "Division plus exacte, en ceux qui regardent des choses auxquelles on étoit déja tenu par le Droit de Na- ture: VI. Et ceux par lesquels on s'engage à quelque chose de plus.",
+   "reason": "The chapter summary repeats the division of § 5 that Vattel copies, but row 4253's text of § 5 itself ('roulent simplement', 'Droit Naturel') is the nearer wording.",
+   "unit": "II.169",
+   "locus": "GRO24:Liv. II ch. XV",
+   "detectors": [
+    "P",
+    "Ps",
+    "S"
+   ]
+  },
+  {
+   "key": "II.175|PUF34:Liv. VIII ch. IX § 3",
+   "verdict": "right",
+   "nearest": "6202",
+   "label": "loose paraphrase",
+   "vattel_passage": "Les traités inégaux sont ceux dans lesquels les alliés ne se promettent par les mêmes choses , ou l'équivalent ; & l'alliance est inégale , entant qu'elle met de la différence dans la dignité des parties contractantes.",
+   "source_passage": "des choses égales ou purement & simplement, ou à proportion des forces de chaque Allié, mais encore on s'y engage sur le même pié , en sorte qu'aucune des Parties ne se reconnoit inférieure à l'autre en quoi que ce soit.",
+   "reason": "Pufendorf's two tests for an equal alliance (equal things promised, and no party inferior) are the converse of Vattel's unequal treaty and unequal alliance, but the next paragraph, § 4 (row 6202), states the unequal case directly.",
+   "unit": "II.175",
+   "locus": "PUF34:Liv. VIII ch. IX § 3",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "II.182|PDP51:P3.1.3",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Only the author's formula 'nous ne répéterons point ici ce que nous' is shared; Vattel's matter is treaties of protection, Burlamaqui's is legislative power.",
+   "unit": "II.182",
+   "locus": "PDP51:P3.1.3",
+   "detectors": [
+    "S",
+    "T"
+   ]
+  },
+  {
+   "key": "II.185|GRO24:Liv. II ch. IX § 8",
+   "verdict": "right",
+   "nearest": "710",
+   "label": "shared argument",
+   "vattel_passage": "il subsiste , quoique la forme de la républi-que vienne à changer , quand même elle se transformeroit en monarchie. Car l'état & la nation sont toujours les mêmes, quelque changement qui se fasse dans la forme du gouvernement",
+   "source_passage": "Le Peuple Romain est toûjours le même, & sous les Rois, & sous les Consuls, & sous les Empereurs. La Roiauté même la plus absoluë n'empêche pas que le Peuple, qui y a été soûmis, ne soit le même, que quand il étoit libre",
+   "reason": "Grotius's rule that a people stays the same even when it passes under a king is the ground of the treaty rule; Wolff's 'Manet vero populus idem, etiam mutata Reip. forma' (row 710) is the nearer wording.",
+   "unit": "II.185",
+   "locus": "GRO24:Liv. II ch. IX § 8",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "II.193|PUF34:Liv. III ch. VI § 4, n. 5",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "'obligé à le tenir ... n'y est pas' and 'une autre question' are chance matches; the note is La Placette on contracts made by minors, not on personal alliances that end at a king's death.",
+   "unit": "II.193",
+   "locus": "PUF34:Liv. III ch. VI § 4, n. 5",
+   "detectors": [
+    "E",
+    "Ps",
+    "S"
+   ]
+  },
+  {
+   "key": "II.203|PDP51:P3.5.42",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Only 'une de ses villes ou de ses provinces' is shared; Vattel speaks of debts secured on provinces that survive conquest, Burlamaqui of a province abandoned to the enemy.",
+   "unit": "II.203",
+   "locus": "PDP51:P3.5.42",
+   "detectors": [
+    "E",
+    "S"
+   ]
+  },
+  {
+   "key": "II.211|PUF34:Liv. III ch. V § 4",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "The semantic match pairs a disavowed sponsor's duty to seek ratification with promises void for lack of civil formalities; these are different matter in similar words.",
+   "unit": "II.211",
+   "locus": "PUF34:Liv. III ch. V § 4",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "II.216|PUF34:Liv. VII ch. VIII § 6",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Only the stock phrase 'l'administration des affaires publiques' is shared; Vattel treats public debts, Pufendorf whether a prince counts as a tyrant.",
+   "unit": "II.216",
+   "locus": "PUF34:Liv. VII ch. VIII § 6",
+   "detectors": [
+    "B",
+    "Ps"
+   ]
+  },
+  {
+   "key": "II.234|GRO24:Liv. III ch. XXIV",
+   "verdict": "right",
+   "nearest": "this",
+   "label": "citation",
+   "vattel_passage": "GROTIUS , en traitant des conventions tacites , parle de celles où l'on s'engage par des signes muets.",
+   "source_passage": "Des CONVENTIONS TACITES. I. Comment on s'ENGAGE TACITEMENT. II. Exemple de ceux qui se mettent sous la protection d'un Peuple, ou d'un Roi. III. De ceux qui demandent ou qui accordent une entrevuë. IV. Que, pendant cette entrevuë, on peut néanmoins prendre des mesures & avancer ses affaires, pourvû qu'on ne fasse aucun mal à celui avec qui l'on s'abouche. V. Des signes muets,",
+   "reason": "Vattel names Grotius 'en traitant des conventions tacites' on 'signes muets'; the chapter's title and summary give both phrases together, which brings it nearer to this sentence than § 5 alone (row 4370).",
+   "unit": "II.234",
+   "locus": "GRO24:Liv. III ch. XXIV",
+   "detectors": [
+    "Ps",
+    "T"
+   ]
+  },
+  {
+   "key": "II.286|PUF34:Liv. V ch. V § 6, n. 1",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Only the stock clause 'à moins qu'il ne paroisse manifestement' is shared; Barbeyrac's note treats money as quantity in Roman law, not later clauses that change earlier ones.",
+   "unit": "II.286",
+   "locus": "PUF34:Liv. V ch. V § 6, n. 1",
+   "detectors": [
+    "B",
+    "Ps"
+   ]
+  },
+  {
+   "key": "II.287|BUR47:P2.3.10",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Only the stock phrase 'd'en faire l'application à un cas' is shared; Burlamaqui contrasts reason with instinct, while Vattel interprets an act by its reason.",
+   "unit": "II.287",
+   "locus": "BUR47:P2.3.10",
+   "detectors": [
+    "B",
+    "S"
+   ]
+  },
+  {
+   "key": "II.288|PUF34:Liv. V ch. XII § 19",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Pufendorf's § 19 restricts a law when its sole reason fails in a case, while Vattel's § 288 deals with several motives taken jointly or separately; beyond the topical pairing 'législateur ou contractans' the E alignment shares nothing, and the Ps alignment (Lactance's dream) is chance.",
+   "unit": "II.288",
+   "locus": "PUF34:Liv. V ch. XII § 19",
+   "detectors": [
+    "E",
+    "Ps"
+   ]
+  },
+  {
+   "key": "II.296|GRO24:Liv. III ch. XX § 11",
+   "verdict": "weak",
+   "nearest": "4456",
+   "label": "verbatim",
+   "vattel_passage": "que les choses demeurent dans l'état où elles sont",
+   "source_passage": "que les choses (2) demeurent dans l'état où elles sont",
+   "reason": "The set phrase is used here for the status quo in peace treaties, not for the tacit condition of promises; Vattel has it with 'cette condition tacite' verbatim from Grotius II.16.25 (row 4456).",
+   "unit": "II.296",
+   "locus": "GRO24:Liv. III ch. XX § 11",
+   "detectors": [
+    "Ps",
+    "S"
+   ]
+  },
+  {
+   "key": "II.307|GRO24:Liv. II ch. XVI § 20",
+   "verdict": "right",
+   "nearest": "4486",
+   "label": "loose paraphrase",
+   "vattel_passage": "CICERON , plaidant pour CECINA , soutient avec raison , que l'arrêt interlocutoire qui ordonne de remetere en possession celui qui a été chassé de son héritage , doit s'entendre aussi de celui que l'on a empêché par force d'y entrer",
+   "source_passage": "il conclut, que l'Arrêt interlocutoire où il étoit parlé de celui qui avoit chassé quelcun d'un Héritage, en appostant des gens armez, ramassez pour cet effet; qu'un tel Arrêt, dis-je, devoit s'entendre aussi de tout attentat contre la vie & la personne de quelcun",
+   "reason": "Vattel's sentence frame 'l'arrêt interlocutoire ... chassé ... héritage ... doit s'entendre aussi de' echoes this report of Cicero's pro Caecina argument, but the extension he gives (to one kept from entering) is the example of Grotius II.16.12 (row 4486).",
+   "unit": "II.307",
+   "locus": "GRO24:Liv. II ch. XVI § 20",
+   "detectors": [
+    "Ps",
+    "T"
+   ]
+  },
+  {
+   "key": "II.307|PUF34:Liv. V ch. XII § 13, n. 3",
+   "verdict": "weak",
+   "nearest": "4485",
+   "label": "close paraphrase",
+   "vattel_passage": "Quand il s'agit de choses favorables , on doit donner aux termes toute l'étendue dont ils sont susceptibles",
+   "source_passage": "il s'agit d'une chose favorable, & qu'ainsi il faut donner aux termes toute l'étenduë dont ils sont susceptibles",
+   "reason": "Barbeyrac's note on exchanging prisoners only restates the standard rule for favourable things, which Vattel copies in fuller form ('selon l'usage commun', 'plusieurs significations') from Grotius II.16.12 (row 4485).",
+   "unit": "II.307",
+   "locus": "PUF34:Liv. V ch. XII § 13, n. 3",
+   "detectors": [
+    "B",
+    "P",
+    "Ps",
+    "S"
+   ]
+  },
+  {
+   "key": "II.309|GRO24:Liv. II ch. XVI § 14",
+   "verdict": "weak",
+   "nearest": "4496",
+   "label": "verbatim",
+   "vattel_passage": "cet article du traité conclu entre les Romains & les Carthaginois , après la guerre de Sicile",
+   "source_passage": "Cette clause fut insérée dans le Traité conclu entre les Romains & les Carthaginois, après la Seconde Guerre Punique",
+   "reason": "Only the descriptive formula 'traité conclu entre les Romains & les Carthaginois, après la' is shared: § 14 concerns a different treaty (after the Second Punic War) and a different clause, while Vattel's treaty after the war of Sicily and its clause on allies come from § 13 (row 4496).",
+   "unit": "II.309",
+   "locus": "GRO24:Liv. II ch. XVI § 14",
+   "detectors": [
+    "B",
+    "E",
+    "Ps",
+    "S"
+   ]
+  },
+  {
+   "key": "II.314|PUF34:Liv. II ch. III § 19, n. 2",
+   "verdict": "weak",
+   "nearest": "this",
+   "label": "verbatim",
+   "vattel_passage": "Je dis , toutes choses d'ailleurs égales ; car il peut se trouver bien d'autres raisons",
+   "source_passage": "Je dis, toutes choses d'ailleurs égales : car il seroit ridicule de comparer ici",
+   "reason": "The only thing shared is the stock qualifying formula 'Je dis, toutes choses d'ailleurs égales: car il', and Barbeyrac's note (Bayle on a society of atheists) has nothing to do with conflicts between laws or treaties.",
+   "unit": "II.314",
+   "locus": "PUF34:Liv. II ch. III § 19, n. 2",
+   "detectors": [
+    "E",
+    "S"
+   ]
+  },
+  {
+   "key": "II.342|GRO24:Liv. III ch. XIX § 15",
+   "verdict": "weak",
+   "nearest": "2939",
+   "label": "shared argument",
+   "vattel_passage": "Si une nation s'est emparée de ce qui appartient à une autre, si elle refuse de payer une dette, de réparer une injure, ou d'en donner une juste satisfaction, celle-ci peut se saisir de quelque chose appartenante à la premiere",
+   "source_passage": "quand il n'y a pas moien d'obtenir autrement ce qui nous appartient ou qui nous est dû, on peut, pour se dédommager, en prendre l'équivalent sur toute chose appartenante à celui qui a nôtre bien, ou qui refuse de s'aquiter de ce qu'il nous doit",
+   "reason": "Grotius states the general right of compensation (taking an equivalent from someone who holds our goods or will not pay) in the context of keeping faith with enemies; this is the common expletio juris doctrine, which Vattel's reprisal clause follows in the 'Si l'une d'elles ... celle-ci' form of row 2939 and Wolff's JG.586.",
+   "unit": "II.342",
+   "locus": "GRO24:Liv. III ch. XIX § 15",
+   "detectors": [
+    "E",
+    "Ps"
+   ]
+  },
+  {
+   "key": "II.343|PUF34:Liv. VIII ch. VIII § 1",
+   "verdict": "weak",
+   "nearest": "7183",
+   "label": "shared argument",
+   "vattel_passage": "si dans une affaire litigieuse, notre adversaire se refuse aux moyens de mettre le droit en évidence, ou les élude artificieusement, s'il ne se prête pas de bonne-foi aux moyens pacifiques de terminer le différent",
+   "source_passage": "lors que, dans une affaire litigieuse, on en vient d'abord à la Guerre, sans vouloir de part ni d'autre tenter aucune voie de terminer le différent",
+   "reason": "Only the stock phrases 'dans une affaire litigieuse' and 'terminer le différent' are shared: Pufendorf treats war as a tacit wager when both sides refuse settlement, while Vattel's point (the adversary's refusal makes our cause just) is Wolff's JG.572 (row 7183); the Ps alignment is chance.",
+   "unit": "II.343",
+   "locus": "PUF34:Liv. VIII ch. VIII § 1",
+   "detectors": [
+    "E",
+    "Ps"
+   ]
+  },
+  {
+   "key": "II.354|PDP51:P3.2.6",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Burlamaqui warns sovereigns against abusing censorship of opinions, while Vattel speaks of reprisals as the milder means; the only shared words are 'les Souverains doivent' and '... dont nous parlons'.",
+   "unit": "II.354",
+   "locus": "PDP51:P3.2.6",
+   "detectors": [
+    "E",
+    "Ps"
+   ]
+  },
+  {
+   "key": "III.2|PDP51:P4.7.28",
+   "verdict": "weak",
+   "nearest": "4564",
+   "label": "loose paraphrase",
+   "vattel_passage": "La guerre publique est celle qui a lieu entre les nations ou les souverains , qui se fait au nom de la puissance publique , & par son ordre.",
+   "source_passage": "toute guerre publique se faisant par autorité du peuple ou du chef du peuple",
+   "reason": "Burlamaqui invokes the common definition of public war only in passing, in a discussion of booty; Vattel's definition is closer to Grotius I.3.1 (row 4564) and Wolff JG.607.",
+   "unit": "III.2",
+   "locus": "PDP51:P4.7.28",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "III.5|PDP51:P4.3.4",
+   "verdict": "weak",
+   "nearest": "965",
+   "label": "shared argument",
+   "vattel_passage": "Celui qui prend les armes le premier & attaque une nation qui vivoit en paix avec lui , fait une guerre offensive.",
+   "source_passage": "Si donc on prend les armes pour venger une telle injustice , on commence une guerre offensive , mais une guerre juste",
+   "reason": "Only the common offensive/defensive distinction is shared; Burlamaqui's point here (the first wrongdoer is not thereby the offensive party, and avenging a wrong is offensive yet just) is not in Vattel's definitions, which follow Wolff JG.615 (row 965).",
+   "unit": "III.5",
+   "locus": "PDP51:P4.3.4",
+   "detectors": [
+    "Ps",
+    "T"
+   ]
+  },
+  {
+   "key": "III.5|PDP51:P4.3.5",
+   "verdict": "weak",
+   "nearest": "965",
+   "label": "loose paraphrase",
+   "vattel_passage": "Celui qui prend les armes pour repousser un ennemi qui l'attaque , fait une guerre défensive. Celui qui prend les armes le premier & attaque une nation qui vivoit en paix avec lui , fait une guerre offensive.",
+   "source_passage": "le premier qui prend les armes , soit qu'il le fasse justement ou injustement , commence une guerre offensive ; & que celui qui s'oppose au premier , soit qu'il ait ou qu'il n'ait pas raison de le faire , commence une guerre défensive.",
+   "reason": "The 'first to take up arms' definition, which Burlamaqui takes from Barbeyrac's note to Pufendorf VIII.6.3, is common to everyone; Vattel's order (defensive first) and his 'qui vivoit en paix avec lui' follow Wolff JG.615 (row 965).",
+   "unit": "III.5",
+   "locus": "PDP51:P4.3.5",
+   "detectors": [
+    "Ps",
+    "T"
+   ]
+  },
+  {
+   "key": "III.35|PDP51:P4.3.4",
+   "verdict": "weak",
+   "nearest": "1018",
+   "label": "shared argument",
+   "vattel_passage": "Car cet ennemi ne fait qu'user de son droit : il a pris les armes, pour se procurer une justice qu'on lui refusoit, & c'est une injustice que de résister à celui qui use de son droit.",
+   "source_passage": "le Prince qui a fait tort & qui ne veut pas le réparer , fait une guerre défensive , mais injuste",
+   "reason": "The rule that defence against a just offensive war is unjust is stated by every writer, and Burlamaqui's wording here is Barbeyrac's note already recorded in row 12215; Vattel's 'ne fait qu'user de son droit' is nearer Wolff JG.629's 'jure suo utitur' (row 1018).",
+   "unit": "III.35",
+   "locus": "PDP51:P4.3.4",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "III.41|PDP51:P3.1.3",
+   "verdict": "weak",
+   "nearest": "this",
+   "label": "verbatim",
+   "vattel_passage": "Nous ne répéterons point ici ce que nous avons dit ailleurs",
+   "source_passage": "Nous ne répéterons point ici ce que nous avons dit ailleurs de la nature des loix en général",
+   "reason": "The two share only an identical stock cross-reference formula, attached to unrelated matter (punitive war versus the nature of laws in general).",
+   "unit": "III.41",
+   "locus": "PDP51:P3.1.3",
+   "detectors": [
+    "B",
+    "E",
+    "P",
+    "Ps",
+    "S"
+   ]
+  },
+  {
+   "key": "III.102|GRO24:Liv. I ch. III § 5",
+   "verdict": "right",
+   "nearest": "this",
+   "label": "loose paraphrase",
+   "vattel_passage": "Il est vrai que la paix étant faite avec Antiochus, il semble que Manlius devoit attendre les ordres de Rome, pour attaquer les Galates.",
+   "source_passage": "Car, quoi que les Galates eussent fourni quelques Troupes à Antiochus; cependant, la paix aiant été faite avec ce Prince, ce n'étoit pas à Manlius, mais au Peuple Romain, à voir s'il falloit se venger après cela des Galates.",
+   "reason": "Grotius I.3.5 gives exactly Vattel's concession, peace made with Antiochus so Manlius should have left the Galatians to Rome's order ('la paix aiant été faite' ~ 'la paix étant faite', 'Peuple Romain' ~ 'ordres de Rome', troops supplied to Antiochus), closer than III.3.10 (new order of the people) or Pufendorf (peace already made) alone.",
+   "unit": "III.102",
+   "locus": "GRO24:Liv. I ch. III § 5",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "III.104|PDP51:P4.2.22",
+   "verdict": "right",
+   "nearest": "this",
+   "label": "loose paraphrase",
+   "vattel_passage": "entre ceux qui se font la guerre. Car s'il favorise l'un, au préjudice de l'autre, il ne pourra pas se plaindre, quand celui-ci le traitera comme adhérent & associé de son ennemi.",
+   "source_passage": "Comme l'on suppose ici que l'on vit sur le pied d'ami avec l'un & l'autre des Princes qui se font la guerre , on ne sçauroit favoriser l'un au préjudice de l'autre , sans donner sujet au dernier de nous regarder comme ses ennemis",
+   "reason": "Same three-step sentence in the same order: 'qui se font la guerre', 'favoriser l'un au préjudice de l'autre', the other party then treating the favourer as enemy; Wolff's JG.684 (row 7243) makes the point but not in this wording.",
+   "unit": "III.104",
+   "locus": "PDP51:P4.2.22",
+   "detectors": [
+    "Ps",
+    "S"
+   ]
+  },
+  {
+   "key": "III.136|PDP51:P4.1.12",
+   "verdict": "weak",
+   "nearest": "1161",
+   "label": "shared argument",
+   "vattel_passage": "Car dès qu'une fin est légitime, celui qui a droit de tendre à cette fin, est en droit par cela même d'employer tous les moyens qui sont nécessaires pour y arriver.",
+   "source_passage": "a le droit de faire la guerre : mais si cela est ainsi , il faut par une conséquence nécessaire , lui donner en même temps le droit d'employer tous les moyens nécessaires pour cela.",
+   "reason": "Only the maxim that a right to an end gives 'le droit d'employer tous les moyens nécessaires' is shared, and Burlamaqui applies it to levying troops; Vattel's end-and-means rule for conduct in war follows Wolff JG.781 (row 1161).",
+   "unit": "III.136",
+   "locus": "PDP51:P4.1.12",
+   "detectors": [
+    "E",
+    "Ps"
+   ]
+  },
+  {
+   "key": "III.179|PUF34:Liv. II ch. IV § 5, n. 1",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Only the stock phrase 's'exposer à périr par la main d'un bourreau' is shared; Barbeyrac's note is on self-defence against one's prince, Vattel's passage on why honourable men refuse to spy.",
+   "unit": "III.179",
+   "locus": "PUF34:Liv. II ch. IV § 5, n. 1",
+   "detectors": [
+    "Ps",
+    "S"
+   ]
+  },
+  {
+   "key": "III.189|PDP51:P4.10.3",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Only 'il faut nécessairement' and general vocabulary of nations are shared; Burlamaqui's section is on keeping faith with enemies, Vattel's on the voluntary law of nations versus the necessary law.",
+   "unit": "III.189",
+   "locus": "PDP51:P4.10.3",
+   "detectors": [
+    "Ps",
+    "T"
+   ]
+  },
+  {
+   "key": "III.193|GRO24:Liv. II ch. VII § 2",
+   "verdict": "right",
+   "nearest": "this",
+   "label": "close paraphrase",
+   "vattel_passage": "Car lorsque je ne puis me procurer la chose même qui m'appartient, ou qui m'est due, j'ai droit à un équivalent, lequel, dans les regles de la justice explétrice, & suivant l'estimation morale, est regardé comme la chose même.",
+   "source_passage": "Car la Justice Expletrice, ou Rigoureuse, toutes les fois qu'elle ne peut obtenir précisément ce qu'on a droit d'exiger , cherche l'équivalent, qui, selon l'estimation morale, est regardé comme la chose même.",
+   "reason": "Grotius's own sentence is reproduced ('l'estimation morale, est regardé comme la chose même', 'Justice Expletrice', 'équivalent', 'qui nous appartient, ou qui nous est duë'); Pufendorf V.13.10 (row 12363) only quotes this Grotius passage.",
+   "unit": "III.193",
+   "locus": "GRO24:Liv. II ch. VII § 2",
+   "detectors": [
+    "E",
+    "Ps",
+    "S",
+    "T"
+   ]
+  },
+  {
+   "key": "III.200|PDP51:P3.5.1",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Shared words 'biens des particuliers'/'biens publics' only; Burlamaqui divides the sovereign's rights over property within his state, Vattel says a conqueror takes public property and leaves private property alone.",
+   "unit": "III.200",
+   "locus": "PDP51:P3.5.1",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "III.212|GRO24:Liv. III ch. IX § 15",
+   "verdict": "right",
+   "nearest": "this",
+   "label": "close paraphrase",
+   "vattel_passage": "Il faut d'abord distinguer entre les biens mobiliaires, qui ne se recouvrent point par droit de postliminie (§. 209) , & les immeubles.",
+   "source_passage": "posent par tout pour régle générale, que les Choses Mobiliaires ne se recouvrent point par droit de Postliminie.",
+   "reason": "Grotius III.9.15's rule is in the same words ('Mobiliaires ne se recouvrent point par droit de Postliminie'), which are nearer than III.9.6's general distinction (row 4873); Vattel restates it from his own § 209.",
+   "unit": "III.212",
+   "locus": "GRO24:Liv. III ch. IX § 15",
+   "detectors": [
+    "Ps",
+    "S"
+   ]
+  },
+  {
+   "key": "III.232|GRO24:Liv. III ch. XXI",
+   "verdict": "right",
+   "nearest": "this",
+   "label": "close paraphrase",
+   "vattel_passage": "De diverses conventions qui se font dans le cours de la guerre.",
+   "source_passage": "Des Conventions qui se font entre Ennemis pendant le cours de la Guerre",
+   "reason": "Vattel's title for Chapter XVI copies Grotius's chapter title ('conventions qui se font ... le cours de la guerre'), and both chapters cover truces, passports and ransom.",
+   "unit": "III.232",
+   "locus": "GRO24:Liv. III ch. XXI",
+   "detectors": [
+    "E",
+    "Ps"
+   ]
+  },
+  {
+   "key": "III.239|PDP51:P4.11.10",
+   "verdict": "right",
+   "nearest": "4923",
+   "label": "close paraphrase",
+   "vattel_passage": "La treve oblige les parties contractantes, dès le moment qu'elle est conclue. Mais elle ne peut avoir force de loi, à l'égard des sujets de part & d'autre, que quand elle a été solemnellement publiée",
+   "source_passage": "Toute tréve oblige les parties contractantes , du moment que l'accord est fait & conclu ; mais à l'égard des Sujets de part & d'autre, ils ne sont dans quelque obligation à cet égard que quand la tréve leur a été solemnellement notifiée.",
+   "reason": "Burlamaqui copies Grotius III.21.5 here, and Vattel's rows 4923-4926 already tie the passage to Grotius; Vattel's 'De sorte que, si avant' and 'connoissance' follow Grotius, not Burlamaqui's 'Il suit de là'. Only 'à l'égard des sujets' is closer to Burlamaqui.",
+   "unit": "III.239",
+   "locus": "PDP51:P4.11.10",
+   "detectors": [
+    "E",
+    "Ps",
+    "S",
+    "T"
+   ]
+  },
+  {
+   "key": "III.243|PDP51:P4.11.11",
+   "verdict": "right",
+   "nearest": "4933",
+   "label": "loose paraphrase",
+   "vattel_passage": "Si la partie cou-pable se soumet à la peine & répare le dommage, la treve subsiste : l'offensé n'a rien à prétendre de plus.",
+   "source_passage": "que si l'on est convenu d'une peine payable par celui qui violeroit la tréve , si celui-ci offre la peine, ou s'il l'avoit subie , l'autre n'est point en droit de recommencer les actes d'hostilité",
+   "reason": "Both state the rule that once the agreed penalty is paid the truce stands. Burlamaqui's wording ('si l'on est convenu d'une peine', 'subie', 'n'est point en droit') is Grotius III.21.12, already row 4933. Vattel's alternative clause comes from Wolff JG.936.",
+   "unit": "III.243",
+   "locus": "PDP51:P4.11.11",
+   "detectors": [
+    "E",
+    "Ps",
+    "T"
+   ]
+  },
+  {
+   "key": "III.281|GRO24:Liv. II ch. XII § 15, n. 5",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Only the vocabulary of sale is shared (acheteur, prix, chose venduë): Barbeyrac's note asks when ownership passes and whether the seller may withhold delivery, not who bears the loss of the thing, which Vattel takes from Pufendorf V.5.3 n. 2 (row 12587).",
+   "unit": "III.281",
+   "locus": "GRO24:Liv. II ch. XII § 15, n. 5",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "III.281|PUF34:Liv. V ch. V § 3",
+   "verdict": "right",
+   "nearest": "12587",
+   "label": "shared argument",
+   "vattel_passage": "Une promesse de vendre & d'acheter n'oblige point le prétendu acheteur à payer le prix de la chose , si elle vient à périr avant que la vente soit consommée. Mais si le contrat de vente est parfait, l'acheteur paiera le prix de la chose vendue",
+   "source_passage": "on demande, si la perte ou le profit de la chose vendue, qui arrivent pendant cet intervalle, regardent l'Acheteur, ou le Vendeur? Et on entend parler ici des pertes qui arrivent par un cas fortuit, c'est-à-dire, lors que la chose vendue vient à périr ou en tout, ou en partie",
+   "reason": "Pufendorf V.5.3 sets the same question: who bears the loss when a thing sold perishes between contract and delivery. Its note 2 (row 12587), 'emptoris damnum est ... sine dolo & culpâ venditoris', states Vattel's rule and his proviso about the seller's fault more nearly.",
+   "unit": "III.281",
+   "locus": "PUF34:Liv. V ch. V § 3",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "III.286|PDP51:P4.11.19",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Different case. Burlamaqui (from Grotius III.21.30) asks about a prisoner released to obtain another prisoner's release, who owes that prisoner's value; Vattel's hostage for a prisoner, freed when the prisoner dies, is Grotius III.20.56 (rows 5002-5003).",
+   "unit": "III.286",
+   "locus": "PDP51:P4.11.19",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "III.294|GRO24:Liv. I ch. IV § 7, n. 8",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Only the stock phrase 'doivent être observées de part & d'autre' is shared: Vattel means the laws of war in civil wars, the note means the mutual conditions of command and obedience in David's case.",
+   "unit": "III.294",
+   "locus": "GRO24:Liv. I ch. IV § 7, n. 8",
+   "detectors": [
+    "B",
+    "S"
+   ]
+  },
+  {
+   "key": "IV.6|PDP51:P4.8.3",
+   "verdict": "weak",
+   "nearest": "12656",
+   "label": "shared argument",
+   "vattel_passage": "si l'ennemi s'opiniâtre à rejetter des conditions équitables , il nous contraint lui - même à pousser nos progrès jusqu'à la victoire entiere & définitive , qui le réduit & le soumet.",
+   "source_passage": "la résistance d'un ennemi vaincu autorise à pousser les actes d'hostilité contre lui , jusqu'à ce qu'il soit entièrement réduit sous notre puissance",
+   "reason": "Both say an enemy's resistance lets you push hostilities until he is wholly reduced, but Burlamaqui is discussing conquest of sovereignty; Vattel's condition (refusing equitable terms) and his 'victoire entiere' come from Wolff JG.972 (row 12656).",
+   "unit": "IV.6",
+   "locus": "PDP51:P4.8.3",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "IV.10|GRO24:Liv. II ch. VI § 11, n. 3",
+   "verdict": "weak",
+   "nearest": "this",
+   "label": "shared argument",
+   "vattel_passage": "mais ils ne peuvent aliéner , par ces traités , aucune des possessions de la couronne , sans le consentement du parlement.",
+   "source_passage": "Ainsi ils ne peuvent pas les aliéner, sans le consentement des Etats du Roiaume.",
+   "reason": "Both state the common rule that kings cannot alienate crown property without the estates' consent, but Vattel applies it to the English parliament from current practice and takes nothing specific from Grotius's note on France.",
+   "unit": "IV.10",
+   "locus": "GRO24:Liv. II ch. VI § 11, n. 3",
+   "detectors": [
+    "B",
+    "E"
+   ]
+  },
+  {
+   "key": "IV.11|GRO24:Liv. III ch. XX § 44, n. 1",
+   "verdict": "right",
+   "nearest": "this",
+   "label": "loose paraphrase",
+   "vattel_passage": "Les loix fondamentales peuvent bien refuser au roi le pouvoir d'aliéner ce qui appartient à l'état, sans le consentement de la nation",
+   "source_passage": "par cela même que les Loix Fondamentales, ou plûtôt la nature d'un Roiaume non-Patrimonial ôtent au Roi le pouvoir d'aliener validement la Couronne par son consentement seul",
+   "reason": "Vattel's concession repeats Barbeyrac's wording 'Loix Fondamentales ... au Roi le pouvoir d'aliener', in the same question of whether the power to make peace covers alienation, and it is closer than Grotius's text in row 5015.",
+   "unit": "IV.11",
+   "locus": "GRO24:Liv. III ch. XX § 44, n. 1",
+   "detectors": [
+    "E",
+    "Ps"
+   ]
+  },
+  {
+   "key": "IV.11|PDP51:P3.1.3",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "The shared words 'Nous ne répéterons point ici ce que nous avons dit' are an author's stock cross-reference that introduces different matter (alienation of the state versus the nature of laws).",
+   "unit": "IV.11",
+   "locus": "PDP51:P3.1.3",
+   "detectors": [
+    "E",
+    "S"
+   ]
+  },
+  {
+   "key": "IV.28|PUF34:Liv. III ch. VI § 16",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "This is a chance alignment on 'à moins qu'il ne fasse voir par de bonnes': Vattel is on delaying a promised performance, Pufendorf on proving that written deeds were lost.",
+   "unit": "IV.28",
+   "locus": "PUF34:Liv. III ch. VI § 16",
+   "detectors": [
+    "B",
+    "S"
+   ]
+  },
+  {
+   "key": "IV.32|GRO24:Liv. II ch. XVI § 20",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "The only common ground is the vocabulary of extending or restricting 'la signification des termes': Grotius treats extension by conjecture from the promiser's reason, Vattel the rule that a treaty is read against whoever dictated it.",
+   "unit": "IV.32",
+   "locus": "GRO24:Liv. II ch. XVI § 20",
+   "detectors": [
+    "B",
+    "Ps"
+   ]
+  },
+  {
+   "key": "IV.40|GRO24:Liv. II ch. XXV § 4",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Only the stock transition 'Mais il faut se souvenir ici de ce que nous avons' is shared; Grotius is on not helping allies in an unjust war, Vattel on nations having no common judge.",
+   "unit": "IV.40",
+   "locus": "GRO24:Liv. II ch. XXV § 4",
+   "detectors": [
+    "Ps",
+    "S"
+   ]
+  },
+  {
+   "key": "IV.40|GRO24:Liv. III ch. I § 4",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Only the stock transition 'Mais il faut se souvenir ici de ce que nous avons' is shared; Grotius is on indirect harm and charity, a matter unrelated to Vattel's renewed war.",
+   "unit": "IV.40",
+   "locus": "GRO24:Liv. III ch. I § 4",
+   "detectors": [
+    "Ps",
+    "S"
+   ]
+  },
+  {
+   "key": "IV.41|GRO24:Liv. III ch. VII § 6, n. 9",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "The similar words 'en faisant la paix, on renonçoit par cela même au droit de' describe different matter: Barbeyrac is on giving up the right to receive back prisoners, Vattel on keeping the right to make alliances.",
+   "unit": "IV.41",
+   "locus": "GRO24:Liv. III ch. VII § 6, n. 9",
+   "detectors": [
+    "Ps",
+    "S"
+   ]
+  },
+  {
+   "key": "IV.41|PDP51:P4.14.8",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Burlamaqui's 4° covers one of several allies, all included in the peace, taking up arms again; Vattel covers joining a third party's later war, and his exception clause comes from Wolff JG.1026 (row 12731), not from this text.",
+   "unit": "IV.41",
+   "locus": "PDP51:P4.14.8",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "IV.44|PDP51:P4.14.8",
+   "verdict": "right",
+   "nearest": "5073",
+   "label": "loose paraphrase",
+   "vattel_passage": "elle peut bien fournir un nouveau sujet de guerre, mais elle ne donne pas atteinte au traité de paix",
+   "source_passage": "Quelques personnes distinguent ici entre rompre la Paix , & fournir un nouveau sujet de Guerre.",
+   "reason": "Both use the distinction between breaking the peace and 'fournir un nouveau sujet de guerre', but Burlamaqui takes it from Grotius III.20 § 27, which row 5073 already ties to this sentence; the application to allies not included in the treaty is in Grotius § 33 (row 5072).",
+   "unit": "IV.44",
+   "locus": "PDP51:P4.14.8",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "IV.47|PDP51:P4.14.8",
+   "verdict": "weak",
+   "nearest": "1433",
+   "label": "shared argument",
+   "vattel_passage": "Quelques - uns ( a ) distinguent ici entre les articles qui sont liés ensemble (connexi), & les articles divers (diversi)",
+   "source_passage": "quelques Docteurs néanmoins distinguent ici entre les articles du traité qui sont de grande importance , & ceux qui sont de peu d'importance ; mais cette distinction est peu sûre en elle-même",
+   "reason": "Both frame and reject a distinction among a treaty's articles, but the distinctions differ (important/unimportant in Burlamaqui, connexi/diversi in Vattel) and Vattel's comes from Wolff JG.1023 (row 1433).",
+   "unit": "IV.47",
+   "locus": "PDP51:P4.14.8",
+   "detectors": [
+    "Ps",
+    "T"
+   ]
+  },
+  {
+   "key": "IV.72|PUF34:Liv. I ch. I § 12, n. 5",
+   "verdict": "weak",
+   "nearest": "6598",
+   "label": "shared argument",
+   "vattel_passage": "Les envoyés ne sont point revêtus du caractere représentatif proprement dit, ou au premier degré.",
+   "source_passage": "les Ambassadeurs , proprement ainsi nommez, sont , par ce caractere représentatif de leur Maître, comme un autre lui-même",
+   "reason": "They share only the commonplace that ambassadors 'proprement' have the 'caractere représentatif'; the note is about sovereign honours, and Pufendorf's text (row 6598), which sets ambassadors against ministers of lower rank, is nearer.",
+   "unit": "IV.72",
+   "locus": "PUF34:Liv. I ch. I § 12, n. 5",
+   "detectors": [
+    "B",
+    "E",
+    "Ps"
+   ]
+  },
+  {
+   "key": "IV.78|PDP51:P4.15.3",
+   "verdict": "weak",
+   "nearest": "1471",
+   "label": "shared argument",
+   "vattel_passage": "Il est donc évident que tout prince, tout état véritablement souverain a le droit d'envoyer des ambassadeurs",
+   "source_passage": "Rien n'empêche donc qu'un allié inférieur n'ait droit d'envoyer des Ambassadeurs à l'allié supérieur ; car dans une alliance inégale , l'allié inférieur ne cesse pas pour cela d'être indépendant.",
+   "reason": "Both share only the stock phrase \"droit d'envoyer des ambassadeurs\" and the common doctrine that a weaker but independent power keeps the right of legation; Burlamaqui's case (the unequal ally, from Grotius) is not Vattel's (small states refused ambassadors of the first rank), and row 1471 already ties the sentence to Wolff's general statement of the right.",
+   "unit": "IV.78",
+   "locus": "PDP51:P4.15.3",
+   "detectors": [
+    "B",
+    "Ps"
+   ]
+  },
+  {
+   "key": "IV.81|PDP51:P4.15.12",
+   "verdict": "wrong",
+   "nearest": "",
+   "label": "",
+   "vattel_passage": "",
+   "source_passage": "",
+   "reason": "Vattel's sentence is about violence done to an ambassador, and the aligned Burlamaqui sentence is about a crime an ambassador commits against a private person; they have only \"crime atroce\" and the vocabulary of embassies in common.",
+   "unit": "IV.81",
+   "locus": "PDP51:P4.15.12",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "IV.92|PDP51:P4.15.11",
+   "verdict": "right",
+   "nearest": "this",
+   "label": "shared argument",
+   "vattel_passage": "Enfin si l'ambassadeur peut être accusé pour délits communs, poursuivi criminellement , arrêté , puni s'il peut être cité en justice pour affaires civiles, il arrivera souvent qu'il ne lui restera ni le pouvoir ni le loisir, ni la liberté d'esprit que demandent les affaires de son maître. Et la dignité de la représentation , comment se maintiendra - t - elle dans cet assujétissement ?",
+   "source_passage": "car il est incontestable que si l'Ambassadeur peut traiter avec le Prince à qui il est envoyé , avec une pleine indépendance , il se trouvéra bien plus en état de s'acquitter de ses fonctions & de servir son Maître utilement , que s'il étoit assujetti à la Jurisdiction du Prince avec qui il a à négocier , qu'il pût être assigné en Justice lui ou ses gens",
+   "reason": "Both run the same sequence: the end of embassies makes privileges necessary, independence of civil and criminal jurisdiction is one of them, an ambassador who is \"assujetti\" and can be \"assigné/cité en justice\" cannot serve his master, the representative character is at stake, and the receiving prince takes him \"sur ce pied\"; for this stretch it is nearer than the Pufendorf and Wolff rows (12857, 12858).",
+   "unit": "IV.92",
+   "locus": "PDP51:P4.15.11",
+   "detectors": [
+    "Ps",
+    "T"
+   ]
+  },
+  {
+   "key": "IV.102|GRO24:Liv. II ch. XVIII",
+   "verdict": "right",
+   "nearest": "5124",
+   "label": "close paraphrase",
+   "vattel_passage": "Il n'est pas permis de maltraiter un ambassadeur par représailles.",
+   "source_passage": "Que l'on ne peut pas maltraiter un Ambassadeur par droit de représailles.",
+   "reason": "The chapter's summary heading VII gives Vattel's rule almost word for word, but it only summarizes § 7, which row 5124 already records (\"s'il est permis de tuer ou de maltraiter un Ambassadeur par droit de représailles\") and which shares \"permis\" as well.",
+   "unit": "IV.102",
+   "locus": "GRO24:Liv. II ch. XVIII",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  },
+  {
+   "key": "IV.110|GRO24:Préface du traducteur § 2",
+   "verdict": "weak",
+   "nearest": "PDP51:P4.15.11",
+   "label": "verbatim",
+   "vattel_passage": "est aujourd'hui absolument indépendent de toute jurisdiction, dans l'état où il réside, tant pour le civil, que pour le criminel.",
+   "source_passage": "Du Juge compétent des Ambassadeurs, tant pour le Civil, que pour le Criminel",
+   "reason": "They share only the legal formula \"tant pour le civil, que pour le criminel\", which appears in the title of Bynkershoek's treatise as Barbeyrac's preface names it; Burlamaqui's \"indépendant de toute Jurisdiction civile ou criminelle\" is nearer to Vattel's sentence.",
+   "unit": "IV.110",
+   "locus": "GRO24:Préface du traducteur § 2",
+   "detectors": [
+    "B",
+    "S"
+   ]
+  },
+  {
+   "key": "IV.110|PDP51:P4.15.11",
+   "verdict": "weak",
+   "nearest": "this",
+   "label": "loose paraphrase",
+   "vattel_passage": "C'est donc très-convenablement aux devoirs des nations, & conformément aux grands principes du droit des gens, que, par l'usage & le consentement de tous les peuples, l'ambassadeur, ou ministre public, est aujourd'hui absolument indépendent de toute jurisdiction, dans l'état où il réside, tant pour le civil, que pour le criminel.",
+   "source_passage": "C'est donc avec raison que tous les peuples font en la personne des Ambassadeurs une exception à la coûtume reçue par-tout , de regarder comme soumis aux loix du pays , tous les étrangers qui se trouvent dans les terres de la dépendance de l'Etat.",
+   "reason": "Both close with the same frame (\"C'est donc ... tous les peuples\"), and Burlamaqui elsewhere has \"indépendant de toute Jurisdiction civile ou criminelle\", but the rule itself (that by the consent of nations ambassadors are exempt from local jurisdiction) is Grotius's commonplace; this locus is still nearer in wording than Wolff's opposing row 12893.",
+   "unit": "IV.110",
+   "locus": "PDP51:P4.15.11",
+   "detectors": [
+    "E",
+    "T"
+   ]
+  }
+ ]
+}
