@@ -94,7 +94,7 @@ for f in sorted(glob.glob(D + '/out/p*.json')):
                 rows.append({'unit': uid, 'at': [[part, a[0], a[1]]], 'family': 'H', 'work': 'Hutcheson, Institutio (1745)', 'locus': key, 'page': '',
                              'inNote': part != 't', 'label': lab, 'confidence': conf, 'status': 'match' if conf >= 0.5 else 'possible', 'step': 'P',
                              'passage': (U[uid]['text'] if part == 't' else U[uid]['notes'][int(part[1:])]['text'])[a[0]:a[1]],
-                             'source': src_full[b[0]:b[1]], 'toUnit': key})
+                             'source': src_full[b[0]:b[1]], 'links': [], 'toUnit': key})
             if pr.get('relation') in ('partly', 'diverges'):
                 flags.append({'unit': uid, 'source_ref': 'INST:' + key, 'screen': {x: pr.get(x, '') for x in ('relation', 'question', 'confidence')} |
                               {'source_answer': pr.get('institutio_answer', ''), 'system_answer': pr.get('system_answer', '')}})
@@ -115,7 +115,7 @@ if '--write' in sys.argv:
                    'steps': {'P': "Parallels, English against Latin: for each System section, the two Institutio sections nearest by vocabulary (against the 1747 English) and those the Liberty Fund editors name; read by Claude Sonnet, who quotes both passages (tools/transcription/sys_inst.py, LEAN_PARALLEL_PROMPT_SYS.md)"},
                    'description': "Passages of the System and the places of Hutcheson's Latin compend, the Institutio (1742; 1745), that treat the same matter. The System was written in the 1730s, before the compend, and printed in 1755: the rows mark parallels, not borrowing from the Institutio. status match: confidence >= 0.5; possible: 0.3-0.5.",
                    'sourceLabel': 'parallel (Institutio)'},
-         'rows': [dict({'id': 1000 + i}, **r) for i, r in enumerate(keep)]}
+         'rows': [dict({'id': 20000 + i}, **r) for i, r in enumerate(keep)]}
     os.makedirs(os.path.join(ROOT, 'editions', ED, 'passes'), exist_ok=True)
     json.dump(P, open(os.path.join(ROOT, 'editions', ED, 'passes', INST + '.json'), 'w'), ensure_ascii=False, indent=1)
     print('written')

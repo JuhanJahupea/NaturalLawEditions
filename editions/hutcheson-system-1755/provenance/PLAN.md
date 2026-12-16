@@ -60,13 +60,63 @@ Decided 2026-12-16 (user): the manuscript readings the editors report become a l
 
 The text is English. No translation layer.
 
+## Step 3: sources (2026-12-16)
+
+- Hutcheson's mentions of the sources the collection holds (`tools/transcription/sys_shared.py`, `work/sys/reuse/gold.json`): 42. Cicero 17, Grotius 10, Pufendorf 7, his own *Inquiry* 6, Cumberland 2.
+- Hutcheson's *Inquiry* (2nd ed., London 1726) and *Essay on the Passions* (2nd ed., London 1730): archive.org OCR (`inquiryintoorigi1726hutc`, `bim_eighteenth-century_an-essay-on-the-nature-a_hutcheson-francis_1730`), one segment a page (`tools/transcription/sys_sources.py`). The rows link to the archive.org page.
+- Hutcheson's *Institutio* (1745), with its 1747 English layer.
+- For his Latin quotations: Cicero, Seneca, Carmichael 1724, *De officio* 1673, Grotius 1646, Cumberland 1672 (`tools/transcription/hut_segments.py`).
+- The Liberty Fund editors name places of the *Short Introduction* in their notes: 147 pairs of a System section and an Institutio section (`work/sys/ednotes.json`). They check the parallel search. They are not in the edition.
+- Not in the collection: Aristotle, Shaftesbury, Butler, Locke, Pufendorf's *De iure naturae et gentium* in Latin.
+
+## Step 4: reuse (2026-12-16)
+
+- Shared wording (`tools/transcription/sys_shared.py`, `sys_merge.py`). English against English (*Inquiry*, *Essay*): rare word 4-grams found in at most three pages, then word alignment; a run of five matched words or more with three content words; s, long s and f as one letter. Latin against Latin in Hutcheson's Latin quotations: a run of four words or more. 106 candidates: *Inquiry* 40, *Essay* 59, Cicero 4, Carmichael 2, *De officio* 1. The F step found none.
+- Claude Sonnet read all 106 (`LEAN_CHECK_PROMPT_SYS.md`): keep 34, weak 14, drop 58. Written: *Inquiry* 16 (11 match, 5 possible), *Essay* 25 (19, 6), Cicero 4 (match), Carmichael 2 (possible), *De officio* 1 (possible). The rows cover 5 of the 42 mentions.
+- Parallels with the *Institutio* (`tools/transcription/sys_inst.py`, `LEAN_PARALLEL_PROMPT_SYS.md`). Candidates for each section: the two Institutio sections nearest by vocabulary (tf-idf of the System's English against the 1747 English) and the sections the editors name, at most four, given in Latin. The vocabulary search alone finds the editors' section first for 74 of 109 System sections, within two for 82, within five for 90. Claude Sonnet read all 350 sections in 35 batches and quoted both passages. Pairs: parallel 524, not parallel 219; of the parallel ones, the two agree in 482 and agree in part in 42.
+- Written: 1,123 rows on 334 sections, to 192 Institutio units. Close paraphrase 500, loose paraphrase 443, shared argument 180; match 1,061, possible 62. 43 overlapping rows dropped. 107 of the editors' 147 pairs have a row. Row ids from 20000.
+- The *System* is the earlier work: written in the 1730s, the *Institutio* (1742, 1745) is its compend. The rows mark parallels, not borrowing. The table says so.
+- Not run: English against Latin for Grotius, Pufendorf and Cumberland. Hutcheson paraphrases them in English; the Latin pass finds his Latin quotations only. Of his ten Grotius mentions only I.2.1 names a precise place.
+
+## Step 5: divergences (2026-12-16)
+
+- Screen (`tools/transcription/sys_div.py screen`, `LEAN_DIV_SCREEN_PROMPT_SYS.md`, Claude Sonnet, 19 batches): 146 sections, 359 pairs (*De officio* 254, Carmichael 105). 96 pairs come from the *Institutio*'s divergences on the parallel sections. The rest are the 100 sections nearest *De officio* and Carmichael by vocabulary (against Tooke's and Silverthorne's English): two *De officio* sections and one Carmichael segment each. Verdicts: not the same question 239, follows 73, partly 27, diverges 21.
+- Verify (`sys_div.py verify`, `LEAN_DIV_VERIFY_PROMPT_SYS.md`, Claude Opus, 11 batches): 87 pairs, the screen's partly and diverges pairs (*De officio* 30, Carmichael 16) and the parallel reader's "partly" pairs (*Institutio* 41). Kept 54, rejected 33.
+- Written (`sys_div.py write`, `layers/divergences.json`): *De officio* 27 (diverges 12, partly 15), Carmichael 8 (2, 6), *Institutio* 19 (partly 19). Severity 1: 17, 2: 29, 3: 8.
+
+## Step 6: glosses (2026-12-16)
+
+- `tools/transcription/sys_gloss.py`, `GLOSS_PROMPT_SYS.md`, Claude Sonnet: every Greek run, and every Latin run found by vocabulary (words of the collection's Latin texts that are not in its English layers). 97 runs; 96 glosses (Latin 85, Greek 11); one run is not Latin. `layers/glosses.json`.
+
+## Step 7: incoming links, checks (2026-12-16)
+
+- Incoming links: none. No table of the collection has the *System* as its source.
+- Translation flags: none. The text is English.
+- `node tools/check_edition.js hutcheson-system-1755 work/sys/data.json`: OK. `node tools/check_links.js`: OK, 82 tables.
+- `tools/link_editions.py` was not kept: it adds `toScore` to tables of other editions and moves three `toUnit`s of Thomasius's table against the *Elementorum*. The converter's `toUnit`s stand, as in the *Institutio* and Thomasius tables.
+
 ## Checklist
 
 - [x] Step 0: base, witnesses, source text
 - [x] Step 1: extraction script, running heads and editors' note calls removed, marginal titles separated, QC against the 1755 OCR
 - [x] Step 2: units, manuscript layer, converter, edition.json, catalogue
-- [ ] Step 3: sources the collection holds
-- [ ] Step 4: reuse
-- [ ] Step 5: divergences
-- [ ] Step 6: glosses (Latin and Greek quotations)
-- [ ] Step 7: changelog, open problems, costs, checks, PR
+- [x] Step 3: sources the collection holds; 42 mentions; the editors' 147 Institutio pairs as a check
+- [x] Step 4: reuse: *Inquiry* 16, *Essay* 25, Cicero 4, Carmichael 2, *De officio* 1; *Institutio* parallels 1,123
+- [x] Step 5: divergences: 54 (*De officio* 27, Carmichael 8, *Institutio* 19)
+- [x] Step 6: glosses: 96 (Latin 85, Greek 11)
+- [x] Step 7: incoming links (none), changelog 1.1, open problems, costs, checks, PR
+
+## Costs
+
+Measured with `python3 tools/agent_cost.py 'System|Parallels batches|Divergence (screen|verify) [dv]0' --since 2026-12-16`.
+
+| Step | Agents | Model | Tokens | Cost |
+|---|---|---|---|---|
+| 4. Reuse check (106 rows) | 1 | Sonnet | 0.23M | $0.39 |
+| 4. Institutio parallels (35 batches) | 12 | Sonnet | 7.30M | $16.83 |
+| 5. Divergence screen (19 batches) | 6 | Sonnet | 1.18M | $1.99 |
+| 5. Divergence verify (11 batches) | 5 | Opus | 1.03M | $5.19 |
+| 6. Glosses | 1 | Sonnet | 0.06M | $0.11 |
+| Total | 25 | | 9.80M | $24.51 |
+
+Steps 0–2 used no agents.

@@ -2,6 +2,16 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Hutcheson, *A System of Moral Philosophy* 1755 (version 1.1, 2026-12-16)
+
+- The base is the Liberty Fund text from its PDF, not a print. It was checked against the 1755 OCR (93.2% of the words match), not read word by word. The PDF text has no italics.
+- The manuscript readings are the editors'. They were not checked against Glasgow University Library MS Gen. 110.
+- The dedication stands on unnumbered pages. The viewer labels them by its fallback ("I p. s9").
+- The *Inquiry* and the *Essay* are read from archive.org OCR of their second editions (1726, 1730). The source passages are OCR text. The later editions (*Inquiry* 1729, 1738; *Essay* 1742) were not compared.
+- The parallels with the *Institutio* rest on one reading by Claude Sonnet. 40 of the 147 pairs the editors name have no row. The viewer lists the rows under the Institutio units as "reused in"; for this table they are parallels.
+- English against Latin was not run for Grotius, Pufendorf and Cumberland. The reuse rows cover 5 of Hutcheson's 42 mentions of the sources the collection holds.
+- The glosses were not checked by hand.
+
 ## Thomasius, *Institutiones jurisprudentiae divinae* 1688 (version 1.0, 2026-12-15)
 
 - "Deus" set in small capitals inside italic passages (scan 852 "DEUM") is transcribed both as "DEUM" and as "Deum", in or out of the italics. Not made uniform.
