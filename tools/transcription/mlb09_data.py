@@ -12,7 +12,7 @@
 #  - Side notes (Grotius's citations): all of a unit's, in order, as plain text joined by " | " (margin).
 #  - Reading text: long s as s, J before a consonant as I (a swash capital: "Jndos", "Jtaque"), line-end hyphens joined, a space
 #    after a comma, colon or semicolon and none before a colon, semicolon, question or exclamation mark; tildes, ligatures,
-#    e caudata, "q;" and italics as printed. Nine places where the compositor set two words without a space are spaced (SPACING),
+#    e caudata, "q;" and italics as printed. Ten places where the compositor set two words without a space are spaced (SPACING),
 #    and a full stop between a lower-case letter and a capital gets a space.
 #  - Page numbers as printed; the front matter has none (its scan in brackets); scan 89, printed "42", is p. 66.
 import sys, os, re, json, glob, collections, html
@@ -38,6 +38,7 @@ def ungreek_i(t):   # Greek is set in upright Greek type: no italics over it
 def reading(t):
     t = re.sub(r'(\w+)-\n<i>', r'<i>\1-\n', t); t = re.sub(r'-</i>\n(\w+)', r'-\n\1</i>', t)
     t = re.sub(r'\bJ(?=[bcdfghklmnpqrstvwxz])', 'I', t)
+    t = t.replace('ç', 'c')   # a c with a mark below it (a damaged sort), five times on the last line of a page
     t = ungreek_i(flat_i(_reading(t)))
     t = re.sub(r' +([:;?!])', r'\1', t)
     t = re.sub(r'([,;:])(?=(?:<i>)?[A-Za-zæœÆŒ])', r'\1 ', t)
@@ -51,7 +52,8 @@ ERRATA = [(23, 'ita nos aut', 'ita vos aut'), (26, 'probabiliores. Victoria', 'p
           (87, 'κὶ ἐκ', 'καὶ ἐκ'), (87, 'Centaurcia', 'Centaurica'), (89, 'eos multos', 'eos inultos')]
 SPACING = [(14, 'perſuadereco-', 'perſuadere co-'), (32, 'multaChriſtum', 'multa Chriſtum'), (34, 'iuspoſitivum', 'ius poſitivum'),
            (49, 'omniumcommunia', 'omnium communia'), (54, 'nobisGeometræ', 'nobis Geometræ'), (58, 'Venetisqui', 'Venetis qui'),
-           (67, 'natu-\nræcum', 'natu-\nræ cum'), (71, 'applicationemadmit-', 'applicationem admit-'), (90, 'ſedeoſdem', 'ſed eoſdem')]
+           (67, 'natu-\nræcum', 'natu-\nræ cum'), (71, 'applicationemadmit-', 'applicationem admit-'), (90, 'ſedeoſdem', 'ſed eoſdem'),
+           (19, 'Adutrumq;', 'Ad utrumq;')]
 # words the compositor set without a space between them (found by splitting words the collection's Latin lacks into two it has)
 # "In praefat. lin. antep. scribe vos": the dedication's "ita nos aut etiam magis" (Hakluyt: "so you will much more befriend us").
 def pages():

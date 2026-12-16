@@ -13,9 +13,10 @@ def plain(html):
     t = re.sub(r'<[^>]+>', '', t)
     import html as H
     return H.unescape(t)
-def align(F, E, C, band=None, hard=()):
+def align(F, E, C, band=None, hard=(), FA=None, EA=None, W=1.5):
     """Latin lengths F, English lengths E -> groups [[Latin indices], [English indices]], within a band of the diagonal.
-    hard: Latin indices that must begin a group (the first sentences of units)."""
+    hard: Latin indices that must begin a group (the first sentences of units). FA, EA: anchor sets of each Latin and English
+    sentence (names, numbers, Greek words); a group gains W for each anchor its two sides share."""
     n, m = len(F), len(E); INF = float('inf')
     if band is None: band = max(40, int(0.08 * max(n, m)))
     D = {(0, 0): 0.0}; B = {}
@@ -27,6 +28,7 @@ def align(F, E, C, band=None, hard=()):
             for (p, q), pr in PRIOR.items():
                 if i + p > n or j + q > m or (p > 1 and any(i < b < i + p for b in hard)): continue
                 c = d - math.log(pr) + cost(sum(F[i:i + p]), sum(E[j:j + q]), C)
+                if FA is not None and p and q: c -= W * len(set().union(*FA[i:i + p]) & set().union(*EA[j:j + q]))
                 k = (i + p, j + q)
                 if c < D.get(k, INF): D[k] = c; B[k] = (p, q)
     if (n, m) not in B and (n or m): return [[list(range(n)), list(range(m))]]

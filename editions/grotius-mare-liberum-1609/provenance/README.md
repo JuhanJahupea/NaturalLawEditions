@@ -4,4 +4,4 @@ Converted by `tools/convert_grotius_mare_liberum_1609.py` from `texts/grotius-ma
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 161955 | `f0cd0f2befc63bee2660eb1e9c890079953a6a6f8b15d4c66aecec13c3f659fe` |
+| `data.json` | 161950 | `90e32e73bdf2df53963a3293d98fd077c7ec7fe43ea6f113aa3300ffe6385809` |
