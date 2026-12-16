@@ -27,6 +27,10 @@ Options:
 - The print repeats or skips section numbers (I.7 has no VIII; I.9 has VI and XVI twice; III.5 V twice; III.7 IV twice; III.9 X twice; III.11 III twice). Ids follow the order; the printed numeral is kept as the label and flagged.
 - Hutcheson's marginal titles stand in the paste as separate lines between paragraphs. They become a field of the unit, not body text. Hutcheson's notes (*, †, ‡, §) stay as notes of the unit.
 
+## The manuscript layer
+
+Decided 2026-12-16 (user): the manuscript readings the editors report become a layer, `layers/manuscript.json`, kind variants, by the precedent of Turco's 1742 readings in the *Institutio*. Each item gives the 1755 words and the manuscript reading as the editors state them ("X replaces Y", "X is inserted", "X is crossed out"). Source: the 237 "GUL Ms." notes. The editors' other notes stay out. The readings are the editors'; they were not checked against the manuscript.
+
 ## English
 
 The text is English. No translation layer.
@@ -35,7 +39,7 @@ The text is English. No translation layer.
 
 - [x] Step 0: base, witnesses, source text
 - [ ] Step 1: extraction script, running heads and editors' note calls removed, marginal titles separated, QC against the 1755 OCR
-- [ ] Step 2: units, converter, edition.json, catalogue
+- [ ] Step 2: units, manuscript layer, converter, edition.json, catalogue
 - [ ] Step 3: sources the collection holds
 - [ ] Step 4: reuse
 - [ ] Step 5: divergences
