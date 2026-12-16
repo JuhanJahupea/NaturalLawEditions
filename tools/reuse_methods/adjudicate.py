@@ -38,8 +38,13 @@ if sys.argv[1] == 'prepare':
         elif set(ms) == {'Ps'}: groups['newPs'].append(p)
         elif set(ms) == {'T'}: groups['newT'].append(p)
         elif set(ms) == {'E'}: groups['newEl' if p[1].startswith('JG49') else 'newEf'].append(p)
+    done = set()
+    if TAG != 'a' and os.path.exists(os.path.join(A, 'items_a.json')):   # a later round skips pairs already judged
+        done = {(it['v'], loc(it['s'])) for it in load('adj/items_a.json')}
+        for g in groups: groups[g] = [p for p in groups[g] if p not in done]
     for p in RP:
         ms = best.get(p, {})
+        if p in done: continue
         if not ms: groups['R0'].append(p)
         elif p[1].startswith('JG49') and 'E' in ms: groups['RE'].append(p)
     random.seed(7)
