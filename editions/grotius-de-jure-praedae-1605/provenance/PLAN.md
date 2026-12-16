@@ -62,6 +62,7 @@ The edition is dated 1605 by the manuscript (Leiden: 1604–1605). The print is 
 - Divergences (`tools/transcription/praedae_div.py`): *Mare liberum* against this edition, none; *De iure belli ac pacis* against it, 37.
 - English realigned: verse lines joined; names, numbers and Greek words count in the alignment. Translation flags 77; glosses 256.
 - Checks: `check_edition.js` OK for the three editions; `check_links.js` OK.
+- Cost (both editions, steps 1–7; `tools/agent_cost.py`): 27.8M agent tokens with cache reads, $51.82. Transcription 9.8M ($17.34), second reading 10.1M ($19.55), reuse check 2.4M ($3.55), divergences 2.8M ($7.15), flags 2.4M ($3.60), glosses 0.3M ($0.63).
 
 ## Checklist
 
