@@ -22,14 +22,26 @@ Options:
 
 ## Units (planned)
 
-- Ded: the son's dedication to Edward Synge. Pref.1–n: Leechman's preface by paragraph. Subs: the list of subscribers, one unit.
-- Books I–III by chapter and section: Book I 11 chapters (Part II from chapter VI), Book II 18, Book III 11; 40 chapters, about 340 sections.
-- The print repeats or skips section numbers (I.7 has no VIII; I.9 has VI and XVI twice; III.5 V twice; III.7 IV twice; III.9 X twice; III.11 III twice). Ids follow the order; the printed numeral is kept as the label and flagged.
+- Ded: the son's dedication to Edward Synge. Pref.1–38: Leechman's preface by paragraph; the signature (name, place, date) goes with the last paragraph. Subs: the list of subscribers, one unit.
+- Books I–III by chapter and section: Book I 11 chapters (Part II from chapter VI), Book II 18, Book III 11; 40 chapters, 350 sections.
+- Ids are Book.Chapter.Section by the printed numeral. A repeated numeral takes the suffix `b` (I.6.1b, I.9.6b, I.9.16b, I.10.4b, II.10.4b, II.16.1b, III.5.5b, III.7.4b, III.9.10b, III.11.3b). A skipped numeral is left out (I.7.8, III.9.11). Text before section I is `.0` (II.1.0, II.4.0, II.11.0). A first section printed without a numeral is `.1` and marked unnumbered (I.7.1, I.8.1, I.9.1, I.11.1, II.2.1, II.9.1, II.10.1, II.13.1, II.18.1, III.2.1). The editors' corrected numerals in II.10 (`[V]`, `[VI]`) are dropped; the printed IV and V stand.
 - Hutcheson's marginal titles stand in the paste as separate lines between paragraphs. They become a field of the unit, not body text. Hutcheson's notes (*, †, ‡, §) stay as notes of the unit.
 
 ## The manuscript layer
 
 Decided 2026-12-16 (user): the manuscript readings the editors report become a layer, `layers/manuscript.json`, kind variants, by the precedent of Turco's 1742 readings in the *Institutio*. Each item gives the 1755 words and the manuscript reading as the editors state them ("X replaces Y", "X is inserted", "X is crossed out"). Source: the 237 "GUL Ms." notes. The editors' other notes stay out. The readings are the editors'; they were not checked against the manuscript.
+
+## Step 1: the extraction (2026-12-16)
+
+`tools/transcription/sys_data.py` reads the paste and writes `work/sys/pages.json`, `data.json` and `report.json`. `tools/transcription/sys_qc.py` checks the text against the 1755 OCR and writes `work/sys/qc.json`.
+
+- Pages: 613 pages of the paste, from the dedication to "THE END". A page is the running head, the text, the notes and the marginal titles. The parser tells notes from text by the note number or mark, its call in the text above, and line width (the notes are set smaller, about 80–88 characters to a line against 70–75).
+- A note continued from the page before stands at the end of the text lines. It is found by width and by the 1755 OCR: a line whose word triples are mostly not in the OCR is the editors'. One page (Liberty Fund p. 291) sets the notes before the text; the text after the notes is put back. One line is placed by hand (Liberty Fund p. 572, the end of a manuscript reading). 40 pages carry a continued note.
+- Corrections to the paste, each listed in the script: a stray figure after a call (2), a call set apart (2), a call inside a page mark, a note number without its full stop. A call of an editors' note is never matched inside a page mark `<n>`.
+- Notes: 721 of the editors', all with their calls found, numbered without gaps; 212 of Hutcheson's (and Leechman's), every mark matched to a call on its page. The editors' notes and their calls are removed. The editors' square-bracketed additions in Hutcheson's notes are removed. One 1755 page mark inside a note (p. xxxix) is dropped.
+- Marginal titles: 914, split at full stops and assigned to paragraphs; 345 of 350 sections have one.
+- Manuscript readings: 229 of the editors' notes report the manuscript. They give 235 items: 227 from notes on the text (174 placed by the quoted words, the rest on the word before the call), 2 from notes on marginal titles (II.16.6, III.6.4; shown under the unit), 6 from bracketed additions in Hutcheson's notes (only the sentences on the manuscript). Types by the editors' wording: added 121, replaced 74, deleted 20, other 20.
+- QC against the 1755 OCR (archive.org djvu text, long s read as f): 186,279 words in 40 chapters; 93.2% of the words matched; chapters 0.901–0.967; preface 0.964, subscribers 0.958, dedication 0.809 (short lines, small capitals). 27 runs of 8 or more words are not in the OCR; none has the editors' wording. They are pages the OCR reads badly (vol. I p. 124 has 1,346 characters of OCR against about 1,850).
 
 ## English
 
@@ -38,7 +50,7 @@ The text is English. No translation layer.
 ## Checklist
 
 - [x] Step 0: base, witnesses, source text
-- [ ] Step 1: extraction script, running heads and editors' note calls removed, marginal titles separated, QC against the 1755 OCR
+- [x] Step 1: extraction script, running heads and editors' note calls removed, marginal titles separated, QC against the 1755 OCR
 - [ ] Step 2: units, manuscript layer, converter, edition.json, catalogue
 - [ ] Step 3: sources the collection holds
 - [ ] Step 4: reuse
