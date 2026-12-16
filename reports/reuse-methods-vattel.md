@@ -1,0 +1,49 @@
+# Six instruments for text reuse: Vattel, *Droit des gens* II.12–17
+
+*Experiment report, 2026-12-16. Code in `tools/reuse_methods/`. Run data in `work/rm/`, not in the repository.*
+
+**Test bed.** 171 §§ of Vattel (1773 text, Book II, ch. 12–17, 223,000 characters) against five sources in full: Barbeyrac's Pufendorf (1734) and Grotius (1724) with notes, Burlamaqui's *Principes du droit politique* (1751) and *du droit naturel* (1747), Wolff's *Jus gentium* (1749, Latin). 13,584 source segments. The reference (R) is the project's 1,292 accepted reuse rows for these §§, read by LLM readers: 744 pairs of Vattel § and source locus.
+
+**Test.** Hasok Chang's test for an instrument with no standard above it: measure with instruments built on different principles and see where they agree. Where they disagree, a blind reader decided. The reader was a Sonnet agent that did not know which instrument found a pair, or whether R had it.
+
+| Instrument | Principle | Pairs | In R | R found, French / Latin | Time |
+|---|---|---|---|---|---|
+| S, project step S | rare shared 5-word runs, aligned | 66 | 41 | 8.5% / 0% | 10 s |
+| T, TF-IDF | weighted shared vocabulary | 270 | 100 | 20.6% / 0% | 6 s |
+| B, BLAST, ungapped | letters coded as protein, local alignment | 68 | 31 | 6.4% / 0% | 14 s |
+| P, passim, default | 25-character seeds, alignment | 28 | 25 | 5.2% / 0% | 33 s |
+| Ps, passim, sensitive | the same, looser | 173 | 61 | 12.6% / 0% | 42 s |
+| E, LaBSE, cosine ≥ 0.75 | multilingual sentence meaning | 96 | 40 | 8.0% / 0.4% | 38 min |
+
+All six together find 138 of R's 744 pairs (18.5%).
+
+## Results
+
+1. **The instruments agree only on verbatim reuse.** Of R's 26 verbatim pairs, each string instrument finds 13 to 17. The 6 that none finds at R's locus are four Latin quotations and a Digest reference in Barbeyrac's notes to Grotius, and a chapter title. Of R's 272 loose paraphrases, S, B and P find 0 or 1 and T finds 29. Of R's 26 translations, none finds any.
+
+2. **The more instruments find a pair, the likelier R has it.** R has 18% of the pairs found by one instrument (79 of 436), 64% of those found by two (23 of 36), 79% by three, 83% by four and all 15 found by five. Of the two pairs found by four instruments and absent from R, one is a new find (II.193, point 4). The other is a quotation that runs into the next § of Grotius.
+
+3. **One instrument alone is noise.** The blind reader judged 115 pairs found by one instrument and absent from R. 2 were reuse and 5 possible. The rest are stock phrases ("toutes choses d'ailleurs égales") and chance alignments. Of 23 pairs found by two or more instruments and absent from R, 6 were reuse and 4 possible. Here LaBSE counts from cosine 0.7.
+
+4. **The new finds point to Burlamaqui.** Eight confirmed pairs are absent from R. In two, Burlamaqui's *Principes du droit politique* is a source R lacks for that §. II.154 defines public treaties as PDP IV.9.1 does. II.193 cites Pufendorf in Burlamaqui's wording (PDP IV.9.16). In II.172 and II.175 the instruments find Burlamaqui's wording one § from R's row, which R holds only as "possible". The other four are Grotius chapter summaries (II.169, II.172, II.234) and a second Pufendorf § (II.287).
+
+5. **The instruments see whole chains. R records one link.** Burlamaqui copies Grotius. Barbeyrac's notes quote the text. A string instrument hits every link. Of 112 sensitive-passim pairs absent from R, 103 fall on a stretch of Vattel that R ties to another locus or another work.
+
+6. **LaBSE reads French paraphrase and little Latin.** At 0.75 it finds 25 of R's 264 close paraphrases and no loose ones. At 0.65 it finds 29% of R's French pairs, but only 8% of its hits are in R. On Wolff it is weak. At 0.7 it finds 5 of R's 259 Latin pairs. Of 11 Latin hits absent from R, none was reuse and 2 were possible. Of 5 Latin hits in R, the reader confirmed 3, and 1 more as possible.
+
+7. **R's weakest rows fail a blind reading.** 606 of R's 744 pairs have no instrument support. The reader judged 30 of them: 6 reuse, 15 possible, 9 not reuse. R's "possible" rows failed 7 times in 14. R's "match" rows failed 2 times in 16.
+
+8. **Cost.** The string instruments take seconds for the whole slice and use no LLM. LaBSE takes 38 minutes on CPU, once. R's reading costs about 9,000 LLM tokens per § and source. The blind reading of 173 pairs cost $1.19.
+
+9. **Tools.** Stock BLAST+ refuses the gap costs of the Turku text-reuse patch, whose host is down. Gapped BLAST then runs past the copied text, so ungapped BLAST was used. Passim's defaults are strict: 28 pairs, 25 of them in R.
+
+## Changes proposed to the method
+
+1. Run S, ungapped BLAST, passim and LaBSE before the LLM reading, as a screen. They take minutes.
+2. Send pairs found by two or more instruments and absent from R to a blind reader. Drop pairs found by one instrument.
+3. Where the instruments hit several links of a chain, let the reader pick the closest wording and record the other links as the chain.
+4. Re-read R's "possible" rows with no instrument support. This slice has 264. Half of a sample failed.
+5. Read Burlamaqui's *Principes du droit politique* IV.9 against *Droit des gens* II.12 as an intermediary for Grotius and Pufendorf.
+6. Keep the LLM reading for paraphrase, translation and short quotations. 606 of R's 744 pairs are beyond every instrument.
+
+By Chang's test R is a measurement for verbatim reuse, where instruments on other principles agree with it. For paraphrase and translation no second instrument agrees with it. There R rests on one kind of reader.

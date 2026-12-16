@@ -188,6 +188,20 @@
     "burlamaqui-1747": "1.14"
    },
    "generator": "tools/reports/skeleton_report.py"
+  },
+  {
+   "id": "reuse-methods-vattel",
+   "kind": "report",
+   "title": "Six instruments for text reuse: Vattel, Droit des gens II.12–17",
+   "summary": "Five automatic detectors and the project's LLM reading measured the same 171 sections against five sources. They agree only on verbatim reuse. Pairs found by two or more detectors gave eight new finds, two of them Burlamaqui as a source the edition lacked; pairs found by one detector were noise. Half of the edition's unsupported 'possible' rows failed a blind reading.",
+   "date": "2026-12-16",
+   "file": "reuse-methods-vattel.md",
+   "editions": [
+    "vattel-1773"
+   ],
+   "versions": {
+    "vattel-1773": "1.19"
+   }
   }
  ]
 }
