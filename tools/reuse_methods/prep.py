@@ -24,7 +24,7 @@ TAB = {'pufendorf-barbeyrac-1734': 'PUF34', 'grotius-barbeyrac-1724': 'GRO24', '
 gold, miss = [], 0
 for t, p in TAB.items():
     for r in json.load(open(os.path.join(ROOT, 'reuse', 'vattel-1773__%s.json' % t)))['rows']:
-        if r['unit'] not in Q: continue
+        if r['unit'] not in Q or r['status'] == 'rejected': continue
         key = '%s:%s%s' % (p, r['locus'], '|notes' if r.get('inNote') else '') if p in ('PUF34', 'GRO24') else '%s:%s' % (p, r.get('toUnit', ''))
         if key not in SRC: miss += 1; continue
         gold.append({'v': r['unit'], 's': key, 'src': p, 'at': [a[1:] for a in r['at'] if a[0] == 't'], 'label': r['label'],

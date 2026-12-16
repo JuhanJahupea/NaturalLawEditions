@@ -14,9 +14,12 @@ from merge_find import find
 A = os.path.join(D, 'adj'); os.makedirs(A, exist_ok=True)
 Q, SRC, R = load('query.json'), load('sources.json'), load('gold.json')
 def loc(s): return s.replace('|notes', '')
+TAG = os.environ.get('ADJ', 'a')
 if sys.argv[1] == 'prepare':
     ET = float(sys.argv[2]) if len(sys.argv) > 2 else 0.8
-    def get(name, keep=lambda h: True): return [h for h in json.load(open(os.path.join(D, name)))['hits'] if keep(h)]
+    def get(name, keep=lambda h: True):
+        f = os.path.join(D, name)
+        return [h for h in json.load(open(f))['hits'] if keep(h)] if os.path.exists(f) else []
     H = {'S': get('hits_S.json'), 'T': get('hits_T.json'), 'B': get('hits_B_ungapped.json', lambda h: h['score'] >= 0.6),
          'P': get('hits_P_default.json'), 'Ps': get('hits_P_sensitive.json'), 'E': get('hits_E.json', lambda h: h['score'] >= ET)}
     best = collections.defaultdict(dict)   # pair -> method -> hit with the highest score
@@ -58,30 +61,29 @@ if sys.argv[1] == 'prepare':
             items.append({'group': g, 'v': p[0], 's': s, 'va': va, 'sa': sa, 'methods': sorted(ms), 'inR': p in RP})
     print({g: (len(groups[g]), min(N[g], len(groups[g]))) for g in N})
     random.shuffle(items)
-    for i, it in enumerate(items): it['id'] = 'A%03d' % i
-    save('adj/items.json', items)
+    for i, it in enumerate(items): it['id'] = '%s%03d' % (TAG.upper(), i)
+    save('adj/items_%s.json' % TAG, items)
     def window(t, sp, w=1400):
         if len(t) <= 2 * w + 400 or not sp: return t[:2 * w + 400] + (' [...]' if len(t) > 2 * w + 400 else '')
         a, b = max(0, sp[0] - w), min(len(t), sp[1] + w)
         return ('[...] ' if a else '') + t[a:b] + (' [...]' if b < len(t) else '')
     NAME = {'PUF34': "Pufendorf, Droit de la nature et des gens (Barbeyrac 1734)", 'GRO24': 'Grotius, Droit de la guerre et de la paix (Barbeyrac 1724)',
             'PDP51': 'Burlamaqui, Principes du droit politique (1751)', 'BUR47': 'Burlamaqui, Principes du droit naturel (1747)', 'JG49': 'Wolff, Jus gentium (1749)'}
-    for b in range(3):
+    NB = 3 if len(items) > 40 else 1
+    for b in range(NB):
         out = []
-        for it in items[b::3]:
+        for it in items[b::NB]:
             src = it['s'].split(':')[0]
             out.append('=============== ITEM %s ===============\nVATTEL § %s:\n%s\n\nSOURCE: %s, %s%s:\n%s\n' % (
                 it['id'], it['v'], window(Q[it['v']], it['va']), NAME[src], it['s'].split(':', 1)[1].replace('|notes', ''),
                 " (Barbeyrac's notes)" if it['s'].endswith('|notes') else '', window(SRC[it['s']]['text'], it['sa'])))
-        open(os.path.join(A, 'in_%d.txt' % b), 'w').write('\n'.join(out))
-        print('batch', b, len(items[b::3]), 'items', sum(len(x) for x in out), 'chars')
+        open(os.path.join(A, 'in_%s%d.txt' % (TAG, b)), 'w').write('\n'.join(out))
+        print('batch', b, len(items[b::NB]), 'items', sum(len(x) for x in out), 'chars')
 else:
-    items = {it['id']: it for it in load('adj/items.json')}
+    items = {it['id']: it for t in ('a', 'e') if os.path.exists(os.path.join(A, 'items_%s.json' % t)) for it in load('adj/items_%s.json' % t)}
     v = {}
-    for b in range(3):
-        f = os.path.join(A, 'out_%d.json' % b)
-        if os.path.exists(f):
-            for x in json.load(open(f))['items']: v[x['id']] = x
+    for f in [os.path.join(A, x) for x in sorted(os.listdir(A)) if x.startswith('out_')]:
+        for x in json.load(open(f))['items']: v[x['id']] = x
     tab = collections.defaultdict(collections.Counter)
     for i, it in items.items():
         tab[it['group']][v.get(i, {}).get('verdict', 'missing')] += 1
