@@ -6435,8 +6435,13 @@
    ],
    "audit": {
     "verdict": "weak",
-    "reason": "The chapter title translates Wolff's JG ch. V title ('De modo componendi controversias Gentium'); the parallel with Pufendorf V.13 and its placement after interpretation is only generic.",
-    "date": "2026-11-21"
+    "reason": "The topic and placement after interpretation are shared, but Vattel's title renders Wolff's 'De modo componendi controversias gentium', and Wolff's order of treaties followed by disputes accounts for the placement.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "The chapter title translates Wolff's JG ch. V title ('De modo componendi controversias Gentium'); the parallel with Pufendorf V.13 and its placement after interpretation is only generic.",
+     "date": "2026-11-21"
+    }
    }
   },
   {
@@ -14353,7 +14358,7 @@
    "inNote": true,
    "label": "shared argument",
    "confidence": 0.5,
-   "status": "possible",
+   "status": "match",
    "step": "V",
    "passage": "En 1596. Philippe II. fit banqueroute à ses créanciers, sous prétexte de lézion. Ceux-ci se plaignirent hautement, disant qu'on ne pouvoit plus se fier à sa parole ni à ses traités, puisqu'il y mêloit l'autorité royale. Personne ne voulut plus lui avancer de l'argent, & ses affaires en souffrirent si fort qu'il fut obligé de rétablir les choses dans leur premier état",
    "source": "ce que fit Philippe II. Roi d'Espagne, qui, en M. D. XCVI. abolit toutes les Dettes que ses gens avoient contractées en son nom, & se saisit de toutes les assignations qu'on avoit données à ses Créanciers. Mais ce Prince révoqua lui-même, deux ans après, son Ordonnance, & rétablit ses Créanciers dans tout leur droit.",
@@ -14369,10 +14374,16 @@
     ]
    ],
    "audit": {
-    "verdict": "weak",
-    "reason": "Both use Philip II's 1596 debt repudiation and its reversal on royal or state debts, but Vattel tells it from Grotius's Annales, with details Barbeyrac lacks, so nothing shows he took it from the note.",
-    "date": "2026-11-21",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "Both apply the specific modern example of Philip II's 1596 cancellation of his debts, later revoked with the creditors restored, to a king's release from his own contracts on the ground of lesion, though Vattel adds details from another source.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Both use Philip II's 1596 debt repudiation and its reversal on royal or state debts, but Vattel tells it from Grotius's Annales, with details Barbeyrac lacks, so nothing shows he took it from the note.",
+     "date": "2026-11-21",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -44774,7 +44785,12 @@
      "PDF p. 375",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=375"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Wolff's point is the personal security of a sworn treaty lapsing with the king, Vattel's the prudence of renewal because express obligations weigh more; the analogy is plausible but not specific, and the renewal custom itself is in Pufendorf VIII.IX.8 and Burlamaqui.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 8912,
@@ -44839,7 +44855,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n143/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel's perform-or-indemnify alternative comes from Pufendorf's rule 3 in VIII.IX.8, which he is quoting, rather than from this general passage on dissolving reciprocal contracts.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 8914,
@@ -44907,7 +44928,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n143/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The buyer who paid without receiving the goods is an obvious legal example of a partly executed contract, and nothing in Vattel's wording ties his correction to this note.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 8916,
@@ -45006,7 +45032,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n601/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Pufendorf's 'défense de la personne même du Roi, ou de sa Famille' is the same example, but Wolff JG.422 matches Vattel's wording ('d'un roi & de sa famille') more closely.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 8919,
@@ -45204,7 +45235,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n600/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Pufendorf's exception (an alliance founded on the present form of government lapses when that form changes) is close to Vattel's reasoning, but Grotius II.xvi.16 has the same exception, and Vattel turns an automatic lapse into an optional renunciation on wider grounds.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 8925,
@@ -45464,8 +45500,13 @@
    ],
    "audit": {
     "verdict": "weak",
-    "reason": "Pufendorf states the general contract rule (released or may compel the defaulting party); Vattel's choice between arms and rupture follows Wolff JG §430, so nothing ties it to Pufendorf rather than the common doctrine.",
-    "date": "2026-11-21"
+    "reason": "Pufendorf does give both remedies (release from one's own promise, or compelling performance), but only in passing while distinguishing conditional promises from conventions, and the pair is standard contract doctrine rather than something specific enough to show Vattel used this passage.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Pufendorf states the general contract rule (released or may compel the defaulting party); Vattel's choice between arms and rupture follows Wolff JG §430, so nothing ties it to Pufendorf rather than the common doctrine.",
+     "date": "2026-11-21"
+    }
    }
   },
   {
@@ -60989,8 +61030,13 @@
    ],
    "audit": {
     "verdict": "weak",
-    "reason": "Wolff 978 requires express ratification of peace made under a general mandate because of the danger to the state; Vattel's remark on the modern practice of reserving ratification is a general point (closer to Wolff 469 or Grotius) with no specific tie.",
-    "date": "2026-11-21"
+    "reason": "Wolff gives danger to the state as the ground for express ratification of a peace made under a general mandate, a real parallel, but the section is about who may make peace, Wolff defers the matter to a later section, and reserving ratification was standard diplomatic doctrine.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Wolff 978 requires express ratification of peace made under a general mandate because of the danger to the state; Vattel's remark on the modern practice of reserving ratification is a general point (closer to Wolff 469 or Grotius) with no specific tie.",
+     "date": "2026-11-21"
+    }
    }
   },
   {
@@ -61151,7 +61197,12 @@
      "PDF p. 377",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=377"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Wolff's passing remark that treaties must concern licit matter is a commonplace, and Vattel's ground (lack of power) is not Wolff's; the same sentence's 'vitium... in modo' parallels Vattel section 157, and the rest of JG 429 is the matter of Vattel section 162.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9480,
@@ -61216,7 +61267,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n557/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Barbeyrac's note says faith must be kept whatever the other party's religion, a common point; Vattel's claim that religion is foreign to treaties is closer to Wolff JG 429 ('religio... cum pacto nihil commune habet').",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9482,
@@ -61312,7 +61368,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n415/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both condemn a religion that sets aside duties of natural law, but Pufendorf's list of pernicious opinions has nothing on treaties, and the thought was common in Protestant natural-law writing.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9485,
@@ -61377,7 +61438,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n415/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Condemning propagation of a faith by violence is a common Protestant theme; Vattel's point, that natural law forbids allying with such a religion and invites leagues against it, is not in Pufendorf's passage.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9487,
@@ -61476,8 +61542,13 @@
    ],
    "audit": {
     "verdict": "weak",
-    "reason": "Both argue that human order and safety depend on keeping faith, but this is the common Ciceronian commonplace; the wording and sequence do not tie Vattel to Pufendorf's §.",
-    "date": "2026-11-21"
+    "reason": "Only a loose rhetorical echo ('tout l'ordre, toute la beauté' against 'toute la tranquillité, le bonheur & la sûreté'), applied to justice rather than to keeping one's word; the argument from social utility is stock.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Both argue that human order and safety depend on keeping faith, but this is the common Ciceronian commonplace; the wording and sequence do not tie Vattel to Pufendorf's §.",
+     "date": "2026-11-21"
+    }
    }
   },
   {
@@ -61512,7 +61583,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n557/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That without an obligation to keep faith there is no reliance or commerce is the standard argument (Cicero, Grotius); Vattel's distinctive contrast between property securing present goods and promises securing future ones is not in Pufendorf.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9491,
@@ -61563,7 +61639,7 @@
    "inNote": false,
    "label": "shared argument",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "Le parlement d'Angleterre a plus d'une fois remercié le roi de sa fidélité & de son zele à secourir les alliés de la couronne. Cette grandeur d'ame nationale est la source d'une gloire immortelle",
    "source": "Fides laudem conciliat Gentibus earumque Rectoribus. Maxime autem elucet ex promptitudine praestandi ea, de quibus in foedere conventum.",
@@ -61574,7 +61650,13 @@
      "PDF p. 331",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=331"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff's claims that fidelity brings glory to nations and their rulers and shows chiefly in prompt performance for allies are rendered by Vattel's 'rien n'est si glorieux à un prince & à sa nation' and his example of zeal in helping allies, in Wolff's order.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9493,
@@ -61687,7 +61769,7 @@
    "inNote": false,
    "label": "shared argument",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "( Il s'agit ici de traités faits avec différentes puissances. )",
    "source": "Si diverso tempore foedera pangantur cum diversis Gentibus, quae prius ineuntur, dicuntur priora; quae post alia jam facta demum fiunt, posteriora.",
@@ -61698,7 +61780,13 @@
      "PDF p. 332",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=332"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's parenthesis gives the condition in Wolff's definition ('cum diversis Gentibus'), placed where it falls in Wolff's sequence, directly after his use of JG 381.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9497,
@@ -61952,7 +62040,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n622/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Stock maxim that no one can validly bind himself to something unlawful; the shared 'validement' is slight, and Vattel grounds it on his own §161.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9505,
@@ -62110,7 +62203,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n595/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Pufendorf puts determining the generality of natural duties in the second class of treaties; Wolff JG §391 makes Vattel's point for treaties on what is naturally owed.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9510,
@@ -62130,7 +62228,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "& aller ainsi au devant des difficultés , & des diverses interprétations de la loi naturelle.",
    "source": "Quoniam tamen determinatio ista difficilis, immo plerumque captum paciscentium transcendit",
@@ -62141,7 +62239,13 @@
      "PDF p. 341",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=341"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff §391 gives the same reasoning: treaties on what is naturally owed fix what natural law leaves undetermined in general, because that determination is difficult and each nation judges for itself, which Vattel renders as difficulties and diverse interpretations.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9511,
@@ -62367,7 +62471,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n574/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Same conclusion that a promise of help cannot prejudice one's own citizens, but Vattel argues from natural assistance being owed only within one's power (Wolff's frame), not from Pufendorf's ranking of subjects before allies.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9518,
@@ -62421,7 +62530,7 @@
    "inNote": true,
    "label": "shared argument",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "Ils ne sont pas inutiles avec des peuples moins féroces , qui, sans dépouiller à ce point l'humanité, sont cependant beaucoup moins touchés d'une obligation naturelle, que de celle qu'ils ont eux - mêmes contractée par des engagemens solemnels",
    "source": "Du reste, il ne condamne nullement ceux qui se croiant indispensablement obligez , sans aucun Traité, de ne faite aucun tort à personne, ne laissent pas de prendre leurs suretez contre les autres, dont ils se défient avec raison, en tâchant de prévenir leurs insultes par des Traitez qui les lient plus fortement.",
@@ -62435,7 +62544,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n596/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Barbeyrac's note makes the same specific point: treaties of non-harm remain useful with peoples one distrusts because a treaty binds them more strongly than natural obligation.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9520,
@@ -62912,7 +63027,7 @@
    "inNote": false,
    "label": "shared argument",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "rejected",
    "step": "F",
    "passage": "ou au moins n'admettant aucune supériorité trop marquée , mais seulement quelque prééminence d'honneur & de rang.",
    "source": "Je n'excepte pas la clause, par laquelle (1) l'un des Alliez (f) est tenu de reconnoitre la prééminence de l'autre, & de lui témoigner quelque déférence ou quelque respect dans toutes les occasions.",
@@ -62926,7 +63041,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n598/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "wrong",
+    "reason": "Pufendorf's clause of deference marks an unequal alliance, which Vattel matches in §175 ('il exige des respects de son allié'), not the customary precedence of rank he allows in equal alliances here.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9535,
@@ -62960,7 +63081,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n532/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Equality of true sovereigns whatever their power, and republics ceding precedence to kings, are shared doctrine; Pufendorf argues about the duty to yield precedence, while Vattel points to his own §37 for treating as equals.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9536,
@@ -63502,7 +63628,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n393/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Pufendorf gives it as admitted by all that a people in peril may submit to another; Vattel uses this commonplace as an a fortiori premise in a different question.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9553,
@@ -63585,7 +63716,7 @@
    "inNote": false,
    "label": "shared argument",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "Quoiqu'en dise une politique intéressée",
    "source": "Pseudopolitici sunt, qui ex aulis conscientiam proscribunt & in provincias ad privatos relegant, utilitatis studium ab aequitate sejunctum sub specioso prudentiae titulo in ejus locum substituentes",
@@ -63596,7 +63727,13 @@
      "PDF p. 363",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=363"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "In the same Wolff section that holds Vattel's dilemma, the attack on pseudo-politicians who put utility above equity in making treaties is what Vattel's 'politique intéressée' answers.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9556,
@@ -63616,7 +63753,7 @@
    "inNote": false,
    "label": "shared argument",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "il faut ou soustraire absolument les souverains à l'autorité de la loi naturelle, ou convenir qu'il ne leur est pas permis d'obliger, sans de justes raisons, les états plus foibles à compromettre leur dignité , moins encore leur liberté , dans une alliance inégale",
    "source": "Cum lex naturae non dicis gratia praescribat Gentibus officia, quae in superioribus a nobis demonstrata sunt; quin eadem etiam velit, ut cum sensu officii pangantur foedera, ecquis dubitet, nisi contradictorii ingenii homo?",
@@ -63627,7 +63764,13 @@
      "PDF p. 362",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=362"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff §409 argues that, unless natural law prescribes duties to nations for nothing, treaties must be made with a sense of duty; Vattel turns the same dilemma against imposing unequal alliances.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9557,
@@ -63658,7 +63801,12 @@
      "PDF p. 347",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=347"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Wolff grounds equality in treaties on nations sharing the natural law of individuals, a stock premise, for a different point than Vattel's case against forcing unequal alliances.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9558,
@@ -63689,7 +63837,12 @@
      "PDF p. 357",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=357"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That narrow self-interest defeats itself is a commonplace; Vattel's argument from the jealousy and united efforts of the weak is his own, though the context of unequal treaties is shared.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9559,
@@ -63782,7 +63935,12 @@
      "PDF p. 545",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=545"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Wolff's remark that Europeans constantly invoke the balance in matters of war aid and peace is close in thought, but it is a commonplace of the period and Vattel's aside sits in a different context (unequal alliances).",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9562,
@@ -64048,7 +64206,7 @@
    "locus": "Liv. VIII ch. IX § 4",
    "page": "PUF34T2.p598",
    "inNote": false,
-   "label": "shared argument",
+   "label": "commonplace",
    "confidence": 0.4,
    "status": "possible",
    "step": "F",
@@ -64064,7 +64222,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n597/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Pufendorf uses the Carthage treaty to show an unequal alliance impairing sovereignty, whereas Vattel uses it for an unequal treaty imposed as a penalty, so only the ancient example is shared.",
+    "date": "2026-12-16",
+    "labelWas": "shared argument"
+   }
   },
   {
    "id": 9571,
@@ -64126,7 +64290,12 @@
      "PDF p. 363",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=363"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Wolff makes tributary status arise from treaty but does not class tributary, protection or feudal treaties as unequal alliances, so only the sequence suggests a link.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9573,
@@ -64646,7 +64815,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n601/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Pufendorf gives the successor's different idea of state interests as the reason for the renewal custom, while Vattel uses varying princely systems to doubt that treaties bind successors; the idea is general and Burlamaqui rule 10 repeats it.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9589,
@@ -64728,7 +64902,7 @@
    "inNote": false,
    "label": "close paraphrase",
    "confidence": 0.5,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "Un pareil traité doit donc passer pour réel",
    "source": "Si le Roi avoit contracté entant que Chef de son Peuple, & en vûe du bien de l'Etat; (1) l'Alliance doit passer pour Réelle",
@@ -64744,10 +64918,16 @@
     ]
    ],
    "audit": {
-    "verdict": "weak",
-    "reason": "The rule that a treaty made for the good of the state is real comes from Grotius and is shared by Pufendorf and Wolff; Vattel's condition (a lasting advantage) is Wolff §419's, and 'doit passer pour réel' is an ordinary idiom.",
-    "date": "2026-11-21",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "Vattel's rule that a treaty made for the state's lasting advantage 'doit passer pour réel', with a personal exception, follows Pufendorf's fourth rule and its wording, which Burlamaqui lacks.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "The rule that a treaty made for the good of the state is real comes from Grotius and is shared by Pufendorf and Wolff; Vattel's condition (a lasting advantage) is Wolff §419's, and 'doit passer pour réel' is an ordinary idiom.",
+     "date": "2026-11-21",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -64818,7 +64998,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n601/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Pufendorf's case is a treaty aimed at the king's personal advantage, Vattel's an advantage granted as a personal favour that lapses when its reason ceases, so only the generic end-with-the-king point is shared.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9594,
@@ -64869,7 +65054,7 @@
    "inNote": false,
    "label": "citation",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "rejected",
    "step": "F",
    "passage": "Droit de la G. & de la P. Liv. II. Chap XVI. §. XVI.",
    "source": "Voiez Grotius, Liv. II. Chap. XVI, §. 16, 17, 18.",
@@ -64883,7 +65068,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n599/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "wrong",
+    "reason": "Vattel's note names Grotius II.XVI.16, not Pufendorf, so no citation of Pufendorf VIII.IX.6 holds; his wording on defensive and offensive alliances echoes Pufendorf VIII.IX.7 instead.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9596,
@@ -64917,7 +65108,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n600/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel defends the favourable/odious rule at length but never states or answers Barbeyrac's objection, so an implicit reply is plausible but not shown.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9597,
@@ -65238,7 +65434,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n364/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both say that when a state is subjugated and loses its standing as a distinct state its compacts end, but Pufendorf says this about members of a confederation, and the point follows too obviously to show that Vattel took it from him.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9607,
@@ -65427,7 +65628,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n643/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The specific argument (a promise made to one party for a third's benefit, not 'directement' to the third, can be released before the third accepts) does match, but Pufendorf is only reporting Grotius II.xi.18, so the link cannot be pinned to Pufendorf rather than Grotius.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9613,
@@ -65478,7 +65684,7 @@
    "inNote": false,
    "label": "close paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "On appelle puissances inférieures, ou subalternes, des personnes publiques, qui exercent quelque partie de l'empire, au nom & sous l'autorité du souverain",
    "source": "CEUX, à qui le Souvérain confie quelque partie du Gouvernement, qu'ils exercent en son nom & par son autorité",
@@ -65492,7 +65698,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n316/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's definition repeats Barbeyrac's wording ('quelque partie du Gouvernement, qu'ils exercent en son nom & par son autorité') in the same defining structure, and Pufendorf goes on to call such officials magistrates and ministers and to list commanders and heads of courts, as Vattel does.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9615,
@@ -65634,7 +65846,7 @@
    "locus": "Liv. VIII ch. IX § 12, n. 2",
    "page": "PUF34T2.p605",
    "inNote": true,
-   "label": "shared argument",
+   "label": "commonplace",
    "confidence": 0.45,
    "status": "possible",
    "step": "F",
@@ -65650,7 +65862,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n604/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel simply uses the Latin term, as all these authors do, and says nothing about French lacking a word for it, so there is no argument to share with Barbeyrac's note.",
+    "date": "2026-12-16",
+    "labelWas": "shared argument"
+   }
   },
   {
    "id": 9620,
@@ -65814,7 +66032,12 @@
      "PDF p. 409",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=409"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Wolff's phrasing of the restitution claim ('in eum statum... ante sponsionem') is close to Vattel's, but Wolff denies the claim while Vattel only reports it as held by 'quelques-uns' and by the Samnites, so all that is shared is the question, which goes back to the Caudine debate in the older authors.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9625,
@@ -66143,7 +66366,7 @@
    "inNote": false,
    "label": "open disagreement",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "Si l'événement trompe ses espérances, il ne peut s'en prendre qu'à sa propre imprudence.",
    "source": "Ipsi adeo imputandum, si crediderit plus in potestate sua esse, quam in ea revera erat, & alterum induxerit, ut secum pacisceretur.",
@@ -66154,7 +66377,13 @@
      "PDF p. 404",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=404"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel reverses Wolff's imputation: where Wolff blames the sponsor and says the acceptant trusts 'non temere', Vattel blames the acceptant's own imprudence when the sponsor warned in good faith, and punishes the sponsor only if he lied about his powers.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9636,
@@ -66380,7 +66609,12 @@
      "PDF p. 657",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=657"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That a commander's agreement within his powers binds his troops is common doctrine (Grotius III.xxii.8 has 'pour eux & pour leurs Troupes'), and Vattel justifies it by necessity, not by Wolff's reasoning that commanders act on authority delegated by the sovereign.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9643,
@@ -67388,7 +67622,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n608/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel's test is whether the creditor could reasonably presume he lent to the state, not Pufendorf's test of whether the king had apparent reasons; the real borrowing from this section is in Vattel II.216 ('le pouvoir d'obliger le corps de l'état par les dettes qu'il contracte', debts not turned to public profit).",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9674,
@@ -67536,7 +67775,7 @@
    "inNote": false,
    "label": "shared argument",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "comme intéressant, non seulement les parties contractantes , mais encore toutes les nations , la société universelle du genre - humain",
    "source": "consequenter salus publica & communis omnium Gentium salus requirat, ut exacte serventur, minime autem ullo modo violentur",
@@ -67547,7 +67786,13 @@
      "PDF p. 465",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=465"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel follows Wolff's argument that treaties are sacred because the common safety of all nations requires that they be kept, and also renders Wolff's definition 'sanctum est, quod ab omni violatione immune esse jubet ... communis Gentium salus' in his following sentences.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9679,
@@ -67666,7 +67911,12 @@
      "PDF p. 330",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=330"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "'Treaties are vain unless they are kept' is a commonplace, and Wolff grounds it in perfect obligation and the right to compel, while Vattel grounds it in sovereigns having no superior, so only the 'in cassum'/'vaines paroles' idea is shared.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9683,
@@ -67873,7 +68123,12 @@
      "PDF p. 554",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=554"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both give the nations a joint right against whoever disturbs their common security and call him an enemy of all nations, but Wolff's case is aggression by unjust arms, not contempt for treaty faith.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9690,
@@ -67910,8 +68165,13 @@
    ],
    "audit": {
     "verdict": "weak",
-    "reason": "Both reserve the status of common enemy for those who scorn all faith ('sans se mettre en peine'), but Pufendorf's limit (keeping faith with some) differs from Vattel's (plausible reasons or pretexts); a stock idea.",
-    "date": "2026-11-21"
+    "reason": "Both reserve the label of enemy of mankind for states that show contempt for every engagement, but Pufendorf's limit concerns states that keep faith with some, while Vattel's concerns breaches made for plausible reasons, and the shared 'se mettre en peine' is idiomatic.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Both reserve the status of common enemy for those who scorn all faith ('sans se mettre en peine'), but Pufendorf's limit (keeping faith with some) differs from Vattel's (plausible reasons or pretexts); a stock idea.",
+     "date": "2026-11-21"
+    }
    }
   },
   {
@@ -67946,7 +68206,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n716/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Pufendorf traces the bishops' power over oaths to an original grant by princes, while Vattel denounces princes who stipulated papal absolution in a treaty (1371); the two points are related but distinct.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9692,
@@ -67966,7 +68231,7 @@
    "inNote": true,
    "label": "shared argument",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "L'usage autrefois généralement reçu , de jurer l'observation des traités , avoit fourni aux papes le prétexte de s'attribuer le pouvoir de les rompre , en déliant les contractans de leurs sermens.",
    "source": "Comme les Ecclésiastiques s'emparérent adroitement du droit de juger de la validité des Sermens, ils attirérent à eux par ce moïen la connoissance de presque toutes les Causes Civiles. On sait aussi que le Pape s'est ingéré de casser les Traitez jurez le plus solenneliement",
@@ -67980,7 +68245,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n717/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Both make the same causal argument: the general practice of swearing oaths gave churchmen, and the pope, the handle by which they claimed power to judge oaths and to break sworn treaties.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9693,
@@ -68000,7 +68271,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "le serment ne constitue point l'obligation de garder une promesse ou un traité : il prête seulement une nouvelle force à cette obligation , en y faisant intervenir le nom de Dieu.",
    "source": "il est seulement ajoûté, comme un lien accessoire, pour rendre plus fort un Engagement déja valable par lui-même",
@@ -68014,7 +68285,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n689/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel restates Pufendorf's thesis with the same shape: the oath does not create the obligation and only adds force ('rendre plus fort'/'prête seulement une nouvelle force') to an engagement already binding.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9694,
@@ -68164,7 +68441,7 @@
    "inNote": false,
    "label": "shared argument",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "le serment ne justifiera point de pareils traités , & ne les fera point prévaloir sur ceux qui leur sont contraires",
    "source": "Un Serment postérieur n'annulle pas non plus un Engagement valide, & ne détruit point par conséquent le droit que la parole donnée avoit aquis à autrui.",
@@ -68178,7 +68455,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n690/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Pufendorf concludes from the oath's accessory nature that a later oath does not annul an earlier valid engagement or another's acquired right, which is the argument Vattel applies to conflicting treaties.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9699,
@@ -68450,7 +68733,7 @@
    "locus": "Préface du traducteur § 10",
    "page": "PUF34T1.p83",
    "inNote": false,
-   "label": "shared argument",
+   "label": "commonplace",
    "confidence": 0.35,
    "status": "possible",
    "step": "F",
@@ -68466,7 +68749,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n82/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Condemning the maxim against keeping faith with heretics was a standard Protestant charge, and Vattel gives no argument taken from Barbeyrac; the quoted sentence also falls outside the part of the preface supplied.",
+    "date": "2026-12-16",
+    "labelWas": "shared argument"
+   }
   },
   {
    "id": 9708,
@@ -68546,9 +68835,9 @@
    "locus": "Liv. V ch. XII § 7, n. 3",
    "page": "PUF34T2.p158",
    "inNote": true,
-   "label": "citation",
+   "label": "commonplace",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "rejected",
    "step": "F",
    "passage": "PERICLES avoit promis la vie à ceux des ennemis qui poseroient le fer ; il fit tuer ceux qui avoient des agraffes de fer à leurs manteaux.",
    "source": "Au reste, nôtre Auteur rapportoit encore ici une vaine chicane de Périclès, que l'on trouvera dans GROTIUS, §. 5. ubi supra",
@@ -68562,7 +68851,14 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n157/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "wrong",
+    "reason": "Vattel names Grotius (II.xvi.5) for the Pericles example and does not cite this Pufendorf note, which only refers the reader to Grotius without the details.",
+    "date": "2026-12-16",
+    "labelWas": "citation",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9711,
@@ -68695,7 +68991,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n648/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The split between natural signs and 'signes d'institution' that covers words and gestures is stock terminology (also in the Port-Royal Logic), and Pufendorf here says nothing about mute signs as express consent.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9715,
@@ -69039,7 +69340,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n126/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That a surety pays 'au défaut du' principal debtor is the standard legal definition, and Vattel's real point, the contrast between surety and guarantor, is not in this section.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9726,
@@ -69270,7 +69576,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n130/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Pufendorf gives the stock definition of a pledge held until the creditor is satisfied. Vattel's inference that the holder's right is limited to his security is not specific to this source.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9733,
@@ -69332,7 +69643,12 @@
      "PDF p. 417",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=417"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both reason from what suffices for the creditor's security, but Wolff concludes that the handover is for the revenues while Vattel concludes that sovereignty is not presumed to be pledged.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9735,
@@ -69397,7 +69713,12 @@
      "PDF p. 416",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=416"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Wolff mentions deterioration only as something pledge agreements provide for. The duty of care and the liability for loss by one's own fault are closer to Pufendorf V.x.14 ('vient à se gâter, ou à périr ... il en est responsable').",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9737,
@@ -69519,7 +69840,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n132/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Returning the pledge once the debt is paid and keeping it unharmed is standard pledge law, and Vattel's 'dans le même état' is not Pufendorf's wording.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9741,
@@ -69587,7 +69913,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n133/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Pufendorf uses the point that a hypothec must be enforced by force to argue that hypothecs are useless in the state of nature, which Vattel does not adopt. The right to seize a pledge on default is standard.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9743,
@@ -69819,7 +70150,7 @@
    "inNote": true,
    "label": "shared argument",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "ou que chaque homme étoit le maître de sa propre vie, & en droit de l'engager lorsqu'il donnoit un otage",
    "source": "Les Otages n'ont pû donner à l'Ennemi aucun pouvoir sur leur propre vie, dont ils ne sont pas les maitres.",
@@ -69833,7 +70164,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n459/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "The note rests the point on two grounds: the hostage is not master of his own life, and the state cannot stake its subjects' lives for its own breach of faith. These are the two errors Vattel names; Burlamaqui P4.14.12 copies the note.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9751,
@@ -70231,7 +70568,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "comme en toute autre occasion où il est commandé pour le service de la patrie",
    "source": "qua si utitur superior, eidem non minus parendum, quam si jure ordinario alia imperet",
@@ -70242,7 +70579,13 @@
      "PDF p. 441",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=441"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel makes Wolff's comparison, 'eidem non minus parendum, quam si jure ordinario alia imperet', though Wolff uses it to deny a right to flee rather than a right to refuse to go.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9765,
@@ -70545,7 +70888,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n132/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The parallel (a security lost without fault, with no duty to supply another unless agreed) is the civil-law rule on lost pledges that Barbeyrac takes from the Digest and Institutes, and nothing ties Vattel's rule on hostages to this note.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9775,
@@ -71084,7 +71432,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "Mais toute nation peut & doit déclarer qu'elle la regarde comme une barbarie injurieuse à la nature humaine.",
    "source": "Qui in obsides saeviunt, barbaros utique habent mores & in ipsos injurii sunt (§. 532.).",
@@ -71095,7 +71443,13 @@
      "PDF p. 459",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=459"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel renders Wolff's 'barbaros ... mores & ... injurii' as 'une barbarie injurieuse', from a section he follows closely in §260.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9793,
@@ -71129,7 +71483,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n147/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both start from the point that words can be read in more than one way, a stock opening for treatises on interpretation; Vattel's counterfactual about perfect language is not in Pufendorf.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9794,
@@ -71215,7 +71574,7 @@
    "locus": "§ 375",
    "page": "JG.pdf328",
    "inNote": false,
-   "label": "loose paraphrase",
+   "label": "shared argument",
    "confidence": 0.45,
    "status": "possible",
    "step": "F",
@@ -71228,7 +71587,13 @@
      "PDF p. 328",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=328"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Wolff speaks of each party reading the treaty to its own advantage after the fact, Vattel of deliberately drafting ambiguity as a pretext; related bad-faith motive, not the same content.",
+    "date": "2026-12-16",
+    "labelWas": "loose paraphrase"
+   }
   },
   {
    "id": 9797,
@@ -71248,7 +71613,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "Il est donc nécessaire d'établir des regles fondées sur la raison & autorisées par la loi naturelle",
    "source": "non aliter terminandae, nisi admissa interpretatione juxta regulas facta, quas utraque foederatorum pars tanquam veras admittere tenetur (§. 464. part. 6. Jur. nat.).",
@@ -71259,7 +71624,13 @@
      "PDF p. 328",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=328"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Like Wolff's step from self-serving readings to rules both parties are bound to admit as true, Vattel moves from fraud to rules grounded in reason and natural law; Vattel II.268 repeats the duty to admit them.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9798,
@@ -71310,7 +71681,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "rejected",
    "step": "F",
    "passage": "on n'a aucune raison de se refuser au sens que cet acte présente naturellement",
    "source": "a quo sine urgente ratione in interpretatione foederum non recedendum (§. 469. part. 6. Jur. nat.)",
@@ -71321,7 +71692,13 @@
      "PDF p. 463",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=463"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "wrong",
+    "reason": "JG 544 is about asseverations and only mentions the proper-sense rule in passing; it does not contain Vattel's maxim that what is clear must not be interpreted.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9800,
@@ -71339,7 +71716,7 @@
    "locus": "Liv. V ch. XII § 3",
    "page": "PUF34T2.p150",
    "inNote": false,
-   "label": "loose paraphrase",
+   "label": "shared argument",
    "confidence": 0.4,
    "status": "possible",
    "step": "F",
@@ -71355,7 +71732,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n149/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Pufendorf's 'point d'ailleurs de conjecture' is a slight echo, but he allows conjectures when they are sufficient, while Vattel says that looking for them to depart from a clear text is evasion; the rule is also in Grotius II.16.2.",
+    "date": "2026-12-16",
+    "labelWas": "loose paraphrase"
+   }
   },
   {
    "id": 9801,
@@ -71375,7 +71758,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "Admettez une fois cette dangereuse méthode, il n'est aucun acte qu'elle ne rende inutile.",
    "source": "Autrement, s'il étoit permis d'entendre comme on voudroit les Engagemens où l'on est entré, il n'y en a pas un dont on ne pût éluder l'effet",
@@ -71389,7 +71772,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n148/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Same reductio in parallel form: if engagements could be read at will, none could not be eluded / no act would not be made useless, with Vattel's preceding 'c'est vouloir l'éluder' echoing Pufendorf's 'éluder'.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9802,
@@ -71542,7 +71931,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "C'est un principe incontestable, que nous appliquons aux traités ; car s'ils ne sont pas de vains jeux, les contractans doivent y parler vrai & suivant leurs intentions.",
    "source": "Quoniam itaque quod quis sufficienter indicat, quando ad verum dicendum obligatur, id contra ipsum pro vero habetur (§. 427. part. 3. Jur. nat.)",
@@ -71553,7 +71942,13 @@
      "PDF p. 318",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=318"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's opening sentence nearly translates Wolff's rule (what one sufficiently declares is taken as true against him), and his 'doivent y parler vrai' supplies its condition 'quando ad verum dicendum obligatur', although JG 365 itself is about prescription.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9807,
@@ -71573,7 +71968,7 @@
    "inNote": false,
    "label": "shared argument",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "Si l'intention suffisamment déclarée n'étoit pas prise de droit pour la vraie intention de celui qui parle & qui s'engage, il seroit fort inutile de contracter & de faire des traités.",
    "source": "Sans cela, les Conventions n'aboutiroient à rien, & n'auroient aucun effet sur lequel on pût compter",
@@ -71587,7 +71982,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n148/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Same argument: unless the outwardly declared intention binds, conventions are pointless; Pufendorf's 'aucun effet sur lequel on pût compter' is echoed again in Vattel II.268 (Grotius II.16.1 has a shorter form).",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9808,
@@ -71600,7 +72001,7 @@
    "locus": "Liv. V ch. XI § 5, n. 4",
    "page": "PUF34T2.p153",
    "inNote": true,
-   "label": "shared argument",
+   "label": "loose paraphrase",
    "confidence": 0.35,
    "status": "possible",
    "step": "F",
@@ -71616,7 +72017,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n152/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel's heading renders the Digest maxim 'secundum promissorem interpretamur', a Roman-law commonplace, but gives a different reason; the note's main rule (against the one who should have spoken clearly) belongs to Vattel II.264.",
+    "date": "2026-12-16",
+    "labelWas": "shared argument"
+   }
   },
   {
    "id": 9809,
@@ -71647,7 +72054,12 @@
      "PDF p. 329",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=329"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The perfect promise as the ground of obligation is Wolffian, but JG 377 uses it to show that treaties give perfect rights, whereas Vattel uses it to make the promisor's words decisive.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9810,
@@ -71715,7 +72127,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n609/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel does qualify the offerer-rule (it holds only because the promisor adopts the offerer's words), but the Plutarch maxim is also in Grotius II.16.32, to which the note refers, and nothing ties Vattel to this note.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9812,
@@ -71814,7 +72231,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n148/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The need for 'certaines Régles' to find the meaning is a stock chapter opening (also in Wolff JG 375); Vattel's point about what the other party could reasonably understand is not here.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9815,
@@ -71899,7 +72321,7 @@
    "inNote": false,
    "label": "shared argument",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "Mais les souverains ne reconnoissant point de commun juge, point de supérieur, qui puisse les obliger à recevoir une interprétation fondée sur de justes regles, la foi des traités fait ici toute la sûreté des contractans.",
    "source": "propterea vero dici nequit, interpretationem foederum esse inutilem, & controversias non nisi vi armorum terminandam",
@@ -71910,7 +72332,13 @@
      "PDF p. 328",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=328"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Both meet the same problem, that nothing can compel nations to accept the right interpretation, by holding that the obligation stands anyway, at the same point in Wolff's § 375 sequence, though Vattel's answer is the faith of treaties.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9818,
@@ -71941,7 +72369,12 @@
      "PDF p. 330",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=330"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That breaking a treaty is an injury is common ground; the specific link is JG 375's 'qui interpretationem hanc rejicit, injuriam parti alteri facit', which Vattel equates with open breach.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9819,
@@ -71959,7 +72392,7 @@
    "locus": "§ 376",
    "page": "JG.pdf329",
    "inNote": false,
-   "label": "loose paraphrase",
+   "label": "shared argument",
    "confidence": 0.4,
    "status": "possible",
    "step": "F",
@@ -71972,7 +72405,13 @@
      "PDF p. 329",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=329"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both say that avoiding the name or appearance does not clear one of perfidy, but Wolff speaks of powerful rulers openly breaking faith, not of interpretive fraud; Pufendorf V.12.3 (Cicero on fraud) is closer.",
+    "date": "2026-12-16",
+    "labelWas": "loose paraphrase"
+   }
   },
   {
    "id": 9820,
@@ -71992,7 +72431,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.35,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "pour s'envelopper dans les subtilités de la fraude, elle n'en est pas moins odieuse.",
    "source": "Toutes ces subtilitez, & autres semblables, ne sont que de misérables chicanes & de grossiéres supercheries: car, comme le dit CICERON au sujet des Promesses faites avec serment, la fraude (e), bien loin d'empêcher qu'on ne se parjure, rend le Parjure plus criminel.",
@@ -72006,7 +72445,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n150/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's 'subtilités de la fraude' joins Pufendorf's 'subtilitez' and Cicero's 'fraude', with the same point that fraud does not lessen the breach of faith (Grotius II.16.2 has the Cicero maxim but not 'subtilitez').",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9821,
@@ -72060,7 +72505,7 @@
    "inNote": true,
    "label": "loose paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "il faut prendre ces expressions dans le sens le plus étendu, quand il est vraisemblable que celui qui parle a eu en vue tout ce qu'elles désignent dans ce sens étendu, & au contraire, on doit en resserrer la signification, s'il paroît que l'auteur a borné sa pensée à ce qui est compris dans le sens le plus resserré",
    "source": "il ne faut ni les étendre, ni les resserrer, qu'autant que le demande l'intention de leur Auteur.",
@@ -72074,7 +72519,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n163/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel applies Barbeyrac's rule of extending or restricting terms only as the author's intention requires, and he decides Cicero's legacy-of-money example (Pufendorf V.12.13) by probable intention rather than by favourable or odious.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9823,
@@ -72128,7 +72579,7 @@
    "inNote": true,
    "label": "loose paraphrase",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "Si donc ils doivent parler de maniere à être entendus, il faut qu'ils employent les mots dans le sens que l'usage leur attribue, dans leur sens propre ; qu'ils attachent aux termes dont ils se servent, à toutes leurs expressions, une signification reçue.",
    "source": "Toutes les fois qu'on est tenu de parler & de découvrir clairement ce que l'on pense, on doit aussi suivre l'usage reçû, & choisir même les termes les plus convenables",
@@ -72142,7 +72593,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n654/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Same specific derivation: whoever must make his mind clear to another must follow received usage ('usage reçû' / 'signification reçue').",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9825,
@@ -72162,7 +72619,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "& l'on présume qu'ils s'y sont conformés, tant que l'on n'a pas des raisons pressantes de présumer le contraire ; car la présomption est en général que les choses ont été faites comme elles ont dû l'être.",
    "source": "Car la nature de ces sortes d'actes demande, que l'on exprime clairement la pensée; & on présume pour l'ordinaire que chacun l'a ainsi fait.",
@@ -72176,7 +72633,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n165/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Same two steps: the nature of the act requires clear expression in the proper sense, and one presumes the parties did so; Vattel also has 'par la nature même de l'acte'.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9826,
@@ -72210,7 +72673,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n149/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Same rule, but it is also in Grotius II.16.2, and Wolff JG 1003 matches Vattel's wording (rationes urgentes / très-fortes raisons); the etymology clause of this sentence belongs to Vattel II.272.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9827,
@@ -72275,7 +72743,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n149/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The wording is close ('il faut connoître ... du tems où il a été écrit'), but this is a general rule of criticism, and Wolff JG 1003 ('usus ejus temporis quo pactio facta') holds the doctrine Vattel's section opens with.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9829,
@@ -72377,7 +72850,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n148/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel's 'intention ... plutôt que ... termes' matches Cicero's maxim as Pufendorf quotes it, but Grotius II.16.1 quotes the same maxim and it is a commonplace.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9832,
@@ -72442,7 +72920,12 @@
      "PDF p. 318",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=318"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Wolff rejects mental reservations where one is bound to declare one's mind, which parallels Vattel's ground, but the paragraph is about prescription and has no specific tie to Vattel's treaty rule.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9834,
@@ -72462,7 +72945,7 @@
    "inNote": false,
    "label": "shared argument",
    "confidence": 0.3,
-   "status": "possible",
+   "status": "rejected",
    "step": "F",
    "passage": "suivant la définition qu'en donnent les maîtres de l'art",
    "source": "qualis obtinet inter peritos",
@@ -72473,7 +72956,13 @@
      "PDF p. 826",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=826"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "wrong",
+    "reason": "Wolff's paragraph is about place names in peace treaties and mentions experts' usage only in passing; Vattel's rule on technical terms and his wording 'la définition qu'en donnent les maîtres de l'art' come almost word for word from Pufendorf V.12.4.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9835,
@@ -72507,7 +72996,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n150/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both follow the rule on terms of art by refusing to bind a term to a strict definition, with military examples, but Vattel's reason (definitions describe the most perfect state) and his examples are not Pufendorf's; this section's opening rule is the near-verbatim source of Vattel II.276.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9836,
@@ -72776,7 +73270,12 @@
      "PDF p. 768",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=768"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Wolff counts truce days as twenty-four hours each when computing a truce's duration; Vattel's point (one word may take different senses in different articles) is not in Wolff, and only the narrow detail is shared.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9844,
@@ -72810,7 +73309,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n467/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "This is the shared Maccabean example of Jews refusing to fight on the Sabbath, a common ancient example; Barbeyrac's note treats it as superstition, not as a case of absurd literal interpretation as Vattel does.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9845,
@@ -72912,7 +73416,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n157/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The Digest maxim (take the sense of an ambiguous word that is free of fault) fits Vattel's point, but it is a common legal maxim, and its 'vitium' is not specifically absurdity.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9848,
@@ -72946,7 +73455,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n165/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The rule matches (an improper or figurative sense only when needed to avoid absurdity, or nullity as in Vattel II.283), but Pufendorf is explicitly reporting Grotius's maxim, so nothing points to Pufendorf rather than Grotius.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9849,
@@ -73548,7 +74062,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n174/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The consequence that the failure of one of several jointly operative reasons defeats the ground follows directly from Vattel's own definition, and Barbeyrac's second branch (principal and subordinate reasons) has no counterpart in Vattel's case of reasons each sufficient.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9867,
@@ -73616,7 +74135,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n148/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "This is the Cicero commonplace that intention outweighs words, also in Grotius II.16.1; the extension rule and the walls-and-ramparts example in Vattel's paragraph come from Pufendorf V.12.17, not from this section.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9869,
@@ -73854,7 +74378,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n150/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Cicero's remark that fraud aggravates perjury is a commonplace, and Vattel here says 'non moins criminelle', not 'plus criminel'; this section is instead the clear source of Vattel II.273 (Mahomet, Tamerlan, Cicero's remark).",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9876,
@@ -74024,7 +74553,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n176/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That no one can foresee and specify every case is Aristotle's commonplace, and Grotius II.16.26 says the same in nearly the same words ('on ne peut ni prévoir ni spécifier tous les cas').",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9881,
@@ -74092,7 +74626,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n171/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Cicero's tacit exceptions for plain things say much the same, but Vattel gives the maxim to Seneca the rhetor, as Grotius II.16.26 quotes the elder rhetor ('Quintilien le Père') for exceptions that need not be expressed.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9883,
@@ -74129,10 +74668,15 @@
    ],
    "audit": {
     "verdict": "weak",
-    "reason": "Same Roman-law example of a stolen deposit, but Pufendorf uses it for restitution prevailing over contract; Vattel's pair of deposit examples as exceptions in restrictive interpretation follows Grotius II.xvi.26.",
-    "date": "2026-11-21",
-    "labelWas": "shared argument",
-    "statusWas": "match"
+    "reason": "Same Roman-law example (a stolen thing held on deposit goes to the owner, not the thief), but here it shows restitution overriding contracts, while Grotius II.16.26 gives it with the sword case in Vattel's interpretive setting and closer wording ('si le véritable Propriétaire la redemande').",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Same Roman-law example of a stolen deposit, but Pufendorf uses it for restitution prevailing over contract; Vattel's pair of deposit examples as exceptions in restrictive interpretation follows Grotius II.xvi.26.",
+     "date": "2026-11-21",
+     "labelWas": "shared argument",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -74153,7 +74697,7 @@
    "inNote": false,
    "label": "shared argument",
    "confidence": 0.35,
-   "status": "possible",
+   "status": "rejected",
    "step": "F",
    "passage": "le rendrai - je au voleur qui me l'a confié",
    "source": "Et les Jurisconsultes Romains veulent qu'on rende à un Voleur le dépôt qu'il nous a confié",
@@ -74167,7 +74711,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n605/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "wrong",
+    "reason": "This section is about promises extorted by fear and keeping faith with robbers, and the Roman-law rule of returning a thief's deposit is the opposite of Vattel's exception when the owner reclaims (the quoted sentence falls in the part of the section that was cut).",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9885,
@@ -74235,7 +74785,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n176/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Pufendorf's restriction of 'rendre à chacun le sien' fits the sword case only in general; the example itself, with the madman and harm to innocents, is in Grotius II.16.26.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9887,
@@ -74264,7 +74819,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n166/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Restricting terms because of absurdity or injustice is Grotius's rule, which Pufendorf only reports, and Vattel's treatment of the illicit follows Grotius II.16.26 and Pufendorf V.12.21 instead.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9888,
@@ -74298,7 +74858,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n172/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Restricting general terms to avoid absurdity is the stock first ground of restriction (Grotius II.16.22), and Vattel's example of the house and the garden is not Pufendorf's Protagoras case.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9889,
@@ -74429,7 +74994,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n177/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Barbeyrac does ground the restriction of too hard cases in a presumption of equity, but he hedges it (lawgivers do not always know or follow equity), and Vattel's flat 'ne veut que ce qui est juste & équitable' takes nothing specific from the note.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9893,
@@ -74593,7 +75163,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n574/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Pufendorf's case is an ally who could make a tolerable peace but runs to certain ruin, not a prince leaving an alliance to save his own state, so only the general idea of not perishing for an ally is shared; the section's earlier clause on preferring one's own subjects fits Vattel's preceding example better.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9898,
@@ -74712,7 +75287,7 @@
    "inNote": true,
    "label": "loose paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "lorsque l'état des choses se trouve tel , que l'auteur d'une disposition ne l'a point prévu , & n'a pu y penser",
    "source": "d'autres, qui sont tout à fait extraordinaires, en sorte qu'on ne peut guéres présumer que le Législateur ou les Contractans y aient pensé ou pû penser",
@@ -74726,7 +75301,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n172/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Barbeyrac's definition of the extraordinary case that lawgiver or parties neither thought of nor could think of ('y aient pensé ou pû penser'), to be judged by what they would have wanted had it come to mind, matches Vattel's definition of the cas imprévu.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9902,
@@ -75487,7 +76068,12 @@
      "PDF p. 370",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=370"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Wolff's 'nothing to fear' is about extending a favourable treaty to successors because that wrongs neither party, while Vattel's 'no risk' rests on the nation's prior natural obligation; they share only the general rationale for extending what is favourable.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9925,
@@ -75521,7 +76107,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n163/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel's ground (the nation is already naturally bound to what benefits humanity) does meet Barbeyrac's doubt about preferring the publicly useful sense, but he neither states the note's claim nor rejects it openly, and he frames the worry as one of equity, not of the parties' will.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9926,
@@ -75589,7 +76180,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n164/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel holds the opposite of Barbeyrac's view but gives only the stock ground that the clause burdens one party, and he does not take up the note's argument that penalties deter breach and make the act effective.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9928,
@@ -75657,7 +76253,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n164/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Barbeyrac's point is that a restriction made in the same convention is not a 'change'; Vattel argues that later derogating clauses cost a party only what he clearly gave up, and his in-act case is about nullity clauses.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9930,
@@ -75793,7 +76394,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n164/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Barbeyrac would read penal laws broadly in general because penalties make laws effective; Vattel allows a broad reading only in critical cases for the safety of the state, a different ground set within the mixed class he takes from Pufendorf V.12.12.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9934,
@@ -75920,7 +76526,7 @@
    "inNote": true,
    "label": "shared argument",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "comme on en use en toute matiere (§§. 22. 283.)",
    "source": "Cette Régle, & la suivante, ne sont pas particuliéres aux Choses Favorables, comme il est aisé de le voir. Elles regardent en général toute sorte d'actes faits avec connoissance & avec délibération.",
@@ -75934,7 +76540,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n166/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Barbeyrac's note 8 is attached to this very rule (an improper sense only to avoid absurdity or nullity) and says it holds for all acts, not just favourable things, which is Vattel's 'pour cette seule raison qu'une chose est favorable' and 'comme on en use en toute matiere'.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9938,
@@ -76067,7 +76679,12 @@
      "PDF p. 370",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=370"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "'Ne ... in nimium extendatur' and 'ne pas étendre trop loin' share the stock reason for reading odious burdens narrowly, but Wolff applies it to personal and real treaties, and the example of troops paid by the receiver comes from Grotius and Pufendorf.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9942,
@@ -76121,7 +76738,7 @@
    "inNote": true,
    "label": "shared argument",
    "confidence": 0.35,
-   "status": "possible",
+   "status": "rejected",
    "step": "F",
    "passage": "En matiere de peines en particulier , quand elles sont réellement odieuses",
    "source": "Lors que, dans un Contract, on impose quelque Peine à celui qui ne riendra pas ses engagemens, cela se fait pour le détourner plus efficacement de les violor.",
@@ -76135,7 +76752,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n164/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "wrong",
+    "reason": "The qualifier 'réellement odieuses' points back to Vattel's §306 (penalties count as favourable when the safety of society needs them), not to Barbeyrac's argument from deterrence; nothing in this passage shows the link.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9944,
@@ -76255,9 +76878,9 @@
    "locus": "Liv. V ch. XII § 15",
    "page": "PUF34T2.p168",
    "inNote": false,
-   "label": "shared argument",
+   "label": "open disagreement",
    "confidence": 0.35,
-   "status": "possible",
+   "status": "rejected",
    "step": "F",
    "passage": "On ne peut point dire que cette clause tient de l'odieux , parce qu'elle gêne la liberté d'un état souverain",
    "source": "Car, outre que la clause est odieuse, puis qu'elle renferme une diminution de la Souveraineté",
@@ -76271,7 +76894,14 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n167/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "wrong",
+    "reason": "Pufendorf calls a different clause (no war without Rome's leave) odious because it lessens sovereignty; Vattel denies that ground for the allies clause and is answering the grounds of Grotius II.16.13, so the two share no argument.",
+    "date": "2026-12-16",
+    "labelWas": "shared argument",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9948,
@@ -76682,7 +77312,12 @@
      "PDF p. 335",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=335"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The case where both cannot be performed, the exception and the preference all match Wolff's words, but Pufendorf V.12.23 frames conflict the same way and JG.386 applies the point only to prior and later allies.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9960,
@@ -76849,7 +77484,12 @@
      "PDF p. 333",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=333"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Wolff argues from lack of power (promising what one no longer has, moral impossibility) but applies it to later versus earlier treaties, not to prescribing versus forbidding; the moral-impossibility ground for Vattel's rule is also in Pufendorf V.12.23 rule 3, and Wolff's argument is taken up more clearly in Vattel II.315.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9965,
@@ -76867,9 +77507,9 @@
    "locus": "§ 383",
    "page": "JG.pdf332",
    "inNote": false,
-   "label": "shared argument",
+   "label": "loose paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "un traité ne peut déroger à un autre plus ancien , fait avec un autre état , ni en empêcher l'effet , directement ou indirectement",
    "source": "Foedera posteriora prioribus contraria injusta sunt, nec naturaliter valida.",
@@ -76880,7 +77520,14 @@
      "PDF p. 332",
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=332"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's clause states Wolff's specific proposition that a later treaty contrary to an earlier one (with another party) is invalid; it is a stated conclusion, not an argument, and the argument follows in II.315.",
+    "date": "2026-12-16",
+    "labelWas": "shared argument",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9966,
@@ -76994,7 +77641,7 @@
    "locus": "Liv. V ch. XII § 23, n. 2",
    "page": "PUF34T2.p181",
    "inNote": true,
-   "label": "shared argument",
+   "label": "loose paraphrase",
    "confidence": 0.45,
    "status": "possible",
    "step": "F",
@@ -77010,7 +77657,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n180/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel's 'ne souffre point de délai' renders Cicero's statim/moram rule quoted in the note, but Vattel quotes Cicero beyond Barbeyrac's extracts elsewhere in the chapter, and the same line is in Barbeyrac's Grotius notes, so nothing ties it to this note.",
+    "date": "2026-12-16",
+    "labelWas": "shared argument"
+   }
   },
   {
    "id": 9970,
@@ -77030,7 +77683,7 @@
    "inNote": false,
    "label": "shared argument",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "rejected",
    "step": "F",
    "passage": "Quand deux devoirs se trouvent en concurrence , le plus considérable",
    "source": "ou plûtôt la concurrence d'un Devoir moins impottant avec un autre plus noble, fait voir qu'en de telles circonstances l'omission du Devoir moins considérable n'est point un Péché",
@@ -77044,7 +77697,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n621/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "wrong",
+    "reason": "Pufendorf III.7.5 is about Hobbes on conventions not to resist; Vattel's rule with 'un plus haut degré d'honnêteté & d'utilité' comes from Grotius's fifth rule as given in Pufendorf V.12.23 ('un plus grand degré d'Honnêteté, ou d'Utilité').",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9971,
@@ -77140,7 +77799,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n179/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Barbeyrac says only that Grotius took all his rules from one passage of Cicero; Vattel's specific point, that Cicero puts the importance rule first, needs Cicero's text itself, which Vattel quotes directly elsewhere.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 9974,
@@ -77158,7 +77822,7 @@
    "locus": "Liv. I ch. III § 8",
    "page": "PUF34T1.p204",
    "inNote": false,
-   "label": "shared argument",
+   "label": "commonplace",
    "confidence": 0.4,
    "status": "possible",
    "step": "F",
@@ -77174,7 +77838,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur01pufe/page/n203/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel's 'a lesser good that excludes a greater takes on the nature of evil' is the scholastic commonplace, not a reversal of the lesser-evil maxim Pufendorf discusses; only the closing point that a less strict obligation yields to a stricter one is close, and that is general.",
+    "date": "2026-12-16",
+    "labelWas": "shared argument"
+   }
   },
   {
    "id": 9975,
@@ -77194,7 +77864,7 @@
    "inNote": true,
    "label": "shared argument",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "parce que le serment ajoute une nouvelle force à l'obligation",
    "source": "l'opinion de GROTIUS qui pretend, que le Serment ajoûte à une Promesse produit une Obligation nouvelle & toute particuliére",
@@ -77208,7 +77878,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n181/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Barbeyrac's note qualifies the oath rule with 'toutes choses d'ailleurs égales', limits it by priority, and rejects the view that an oath creates a new obligation; Vattel does the same (new force, but not a new nature, and no advantage to a new ally over an older one).",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 9976,
@@ -77288,7 +77964,7 @@
    "locus": "Liv. V ch. XII § 23, n. 5",
    "page": "PUF34T2.p181",
    "inNote": true,
-   "label": "citation",
+   "label": "commonplace",
    "confidence": 0.4,
    "status": "possible",
    "step": "F",
@@ -77304,7 +77980,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n180/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel names Cicero, not Pufendorf or Barbeyrac, and quotes a sentence the note lacks; the shared 'aussi' plus Cicero is only a common ancient authority for the rule.",
+    "date": "2026-12-16",
+    "labelWas": "citation"
+   }
   },
   {
    "id": 9979,
@@ -95836,7 +96518,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n48/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That civil law fixes the threshold of lesion is the Roman laesio enormis, which is common knowledge; Pufendorf's discussion fits, but Vattel's sentence shows nothing specific to it.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 11104,
@@ -95856,7 +96543,7 @@
    "inNote": false,
    "label": "open disagreement",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "mais les souverains ne reconnoissent point de juge. Comment faire conster entr'eux de la lézion ?",
    "source": "Sur quoi je dis, que ceux qui vivent dans l'indépendance de l'Etat de Nature, ne reconnoissant aucun Tribunal qui ait droit de décider de leurs démêlez, peuvent, de leur pure autorité, se dédire des engagemens d'un Contract où ils se trouvent injustement lézez, ou se faire dédommager de la lézion; pourvû qu'elle soit manifeste",
@@ -95870,7 +96557,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n605/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Both start from the absence of any tribunal over independent rulers, applied to a king harmed by lesion in a contract; Pufendorf concludes he may withdraw, and Vattel concludes that lesion cannot be established and so cannot void a treaty.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 11105,
@@ -95890,7 +96583,7 @@
    "inNote": false,
    "label": "open disagreement",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "match",
    "step": "F",
    "passage": "Qui en déterminera le degré suffisant pour invalider un traité ?",
    "source": "Or on juge du degré de la lézion, ou par l'énormité ou la vileté du prix; ou par les facultez de celui qui se trouve lézé",
@@ -95904,7 +96597,13 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n49/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Pufendorf holds that even under natural law alone a considerable lesion warrants rescission and gives criteria for its degree; Vattel's question about who sets the sufficient degree rejects exactly this for nations.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 11108,
@@ -95938,7 +96637,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n47/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both cases involve harm that emerges after a contract made in good faith, but Pufendorf requires redress of an inequality that existed at the outset while Vattel only commends relief; the closer echo is Pufendorf's later point that one must 'en conscience' repair a lesion the law tolerates.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 11110,
@@ -96006,7 +96710,12 @@
      "archive.org",
      "https://archive.org/details/ledroitdelanatur02pufe/page/n598/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Same principle (an oath to keep the crown's patrimony outweighs a treaty), but Barbeyrac's example is Francis I and Vattel's is Louis XII at Tours in 1506, so Vattel does not take this note's example.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 12156,

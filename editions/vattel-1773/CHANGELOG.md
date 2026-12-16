@@ -2,6 +2,11 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.21 (2026-12-16)
+
+- Book II, ch. 12–17: the 287 rows at status possible whose pair (section, source locus) no automatic detector found were read again by Claude Opus (`tools/reuse_methods/reread.py`, `REREAD_PROMPT.md`; `reports/reuse-methods-vattel.md`). 83 right (now match), 188 weak (stay possible), 16 wrong (now rejected). 28 labels changed. By table (right / weak / wrong): Pufendorf 38 / 96 / 7, Grotius 11 / 38 / 5, *Jus gentium* 26 / 32 / 3, *Droit politique* 8 / 19 / 1, Burlamaqui 1747 0 / 3 / 0. Every read row carries `audit`; an earlier audit is kept in `audit.earlier` (`audit/possible-reread-2026-12-16.json`).
+- Match rows: 4,196 → 4,279. Rejected rows: 31 → 47. Text and layers are unchanged.
+
 ## 1.20 (2026-12-14)
 
 - 3 rows of step F removed (`passes/additions.json`): 8884 and 8886 (*Jus gentium* §§ 155, 164) and 8885 (Pufendorf III.3). They stood on the heading of Book II (unit II.0), which the viewer does not show, and matched only the title of chapter II.1. All three had status possible. The *Jus gentium* table holds 3,151 rows, the Pufendorf table 2,124. The edition holds 8,056 reuse rows.

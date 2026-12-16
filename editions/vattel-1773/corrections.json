@@ -2039,20 +2039,43 @@
     "date": "2026-11-18"
    },
    "audit": {
-    "verdict": "weak",
-    "reason": "The rule is Wolff's, but this clause is his cross-reference in the section on protected nations; Vattel's general paragraph follows §§ 381-383, the passage this clause points back to.",
-    "date": "2026-11-21",
-    "flaggedBy": "§440 concerns treaties of a nation under protection and only recalls §381 in passing; Vattel's sentence follows §381 (Foedera inire non licet ... contraria), not this passage."
+    "verdict": "wrong",
+    "reason": "Wrong passage: JG 440 only recalls the rule in passing, for protection treaties; Vattel takes the rule and its reasoning ('ne sont plus en sa disposition' = 'non amplius a voluntate ipsius dependet') from JG 381.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "The rule is Wolff's, but this clause is his cross-reference in the section on protected nations; Vattel's general paragraph follows §§ 381-383, the passage this clause points back to.",
+     "date": "2026-11-21",
+     "flaggedBy": "§440 concerns treaties of a nation under protection and only recalls §381 in passing; Vattel's sentence follows §381 (Foedera inire non licet ... contraria), not this passage."
+    }
+   },
+   "status": "rejected"
+  },
+  {
+   "id": 688,
+   "status": "match",
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff's example of a prior exclusive sale barring a like treaty with another is Vattel's exception for a commercial treaty, and the same section's auxiliaries example and alienation of liberty match Vattel sections 165 and 166.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
    }
   },
   {
    "id": 691,
    "audit": {
     "verdict": "weak",
-    "reason": "That one may not aid an unjust belligerent is a stock maxim, mentioned only in passing in Wolff 696 on passage; commonplace fits.",
-    "date": "2026-11-21",
-    "flaggedBy": "§696 is about letting the stronger belligerent through one's territory; its passing maxim (from §656) is a commonplace. Vattel's argument about allies follows §§658, 667-668."
-   }
+    "reason": "Wolff cites the maxim only in passing in a section on transit; Grotius II.15.13 §2 states it where preference among allies is treated.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "That one may not aid an unjust belligerent is a stock maxim, mentioned only in passing in Wolff 696 on passage; commonplace fits.",
+     "date": "2026-11-21",
+     "flaggedBy": "§696 is about letting the stronger belligerent through one's territory; its passing maxim (from §656) is a commonplace. Vattel's argument about allies follows §§658, 667-668."
+    }
+   },
+   "status": "possible"
   },
   {
    "id": 692,
@@ -2099,6 +2122,36 @@
    "label": "loose paraphrase"
   },
   {
+   "id": 722,
+   "status": "possible",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both hold that a peace treaty lasts and binds successors, but Vattel treats it as a consummated act outside the real/personal question, not as a real treaty as Wolff does, and he is answering Pufendorf's rule.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 723,
+   "status": "possible",
+   "audit": {
+    "verdict": "weak",
+    "reason": "That the successor owes no auxiliaries once a personal alliance lapses is a generic consequence; what Vattel takes from this section is its first part (ceasing to rule for any cause ends the alliance, Rex qua Rex moritur), rendered in § 194.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 725,
+   "status": "match",
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's example renders Wolff's 'foedus factum ... ad defensionem Regis ac familiae regiae' word for word, though Wolff uses it for another question (survival of the treaty after expulsion).",
+    "date": "2026-12-16",
+    "labelWas": "loose paraphrase",
+    "statusWas": "possible"
+   },
+   "label": "translation"
+  },
+  {
    "id": 736,
    "locus": "§ 430",
    "locusCheck": {
@@ -2115,12 +2168,71 @@
    }
   },
   {
+   "id": 743,
+   "status": "possible",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Dissolving a treaty by mutual consent is a generic rule, which Wolff states in passing about a nation placing itself under another's protection, so the commonplace label fits.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 744,
+   "status": "possible",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both apply earlier doctrine to a neighbouring category and decline to repeat it ('superfluum foret' / 'il seroit inutile'), but Wolff extends pacts to treaties while Vattel extends treaties to conventions, so this is a shared rhetorical move, not a borrowed argument.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 745,
+   "status": "possible",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel only recalls his own §153 (where he draws Wolff's treaty/convention distinction) in order to say the same rules apply, without restating Wolff's criterion of transitory performances; the closer parallel is the opening of JG.464 ('pactiones, quae foederibus contradistinguuntur').",
+    "date": "2026-12-16"
+   }
+  },
+  {
    "id": 748,
    "audit": {
     "verdict": "right",
     "reason": "Vattel's definition of inferior powers, with magistrates and generals as examples, translates Wolff's closely.",
     "date": "2026-11-17"
    }
+  },
+  {
+   "id": 755,
+   "status": "match",
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's clause restates Wolff's commanders who make pacts by virtue of their office, as the business requires, when the sovereign cannot be consulted; Vattel's §207 renders the whole of JG.464, including the capitulation example and the deferral to the law of war.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
+  },
+  {
+   "id": 757,
+   "status": "match",
+   "audit": {
+    "verdict": "right",
+    "reason": "The specific idea that a sponsio rests on the hope of ratification comes from Wolff JG.465, which Vattel renders directly in §209 ('dans l'espérance de la ratification') and here turns into the claim that the acceptant bears the risk.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
+  },
+  {
+   "id": 758,
+   "status": "match",
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel takes up Wolff's category of a 'simple' promise of another's act ('promet purement & simplement le fait d'autrui') but reverses Wolff's conclusion that sponsio binds more strictly: he rejects reasoning from private natural law and holds that the public sponsor is bound less.",
+    "date": "2026-12-16",
+    "labelWas": "loose paraphrase",
+    "statusWas": "possible"
+   },
+   "label": "open disagreement"
   },
   {
    "id": 759,
@@ -2149,6 +2261,13 @@
    "locusCheck": {
     "was": "§ 17",
     "date": "2026-11-18"
+   },
+   "status": "match",
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel completes Wolff's sequence: faith in treaties assures the nations' safety and repose ('tranquillitatis & securitatis'), and the nations owe it to themselves to treat its violation as supremely shameful ('in hoc consentire debent ... nec quicquam turpius').",
+    "date": "2026-12-16",
+    "statusWas": "possible"
    }
   },
   {
@@ -2229,6 +2348,16 @@
    }
   },
   {
+   "id": 802,
+   "status": "match",
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff applies antichresis specifically to provinces and territories handed over as security, with their revenues taken 'in compensationem usurarum', which is the application and definition Vattel gives.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
+  },
+  {
    "id": 803,
    "locus": "§ 488",
    "locusCheck": {
@@ -2250,6 +2379,13 @@
    "locusCheck": {
     "was": "§ 757",
     "date": "2026-11-18"
+   },
+   "status": "match",
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff says the rules on pledges apply to hostages only with attention to the difference between persons and things, mentioning free persons ('personae liberae'), and Vattel repeats this at the same point in Wolff's order.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
    }
   },
   {
@@ -2266,6 +2402,16 @@
     "verdict": "right",
     "reason": "Wolff § 501: only the hostage's liberty is pledged, not his life, and the old contrary opinion assumed a right over one's own life; Vattel gives the same thesis and correction.",
     "date": "2026-11-17"
+   }
+  },
+  {
+   "id": 814,
+   "status": "match",
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff frees the hostage when the condition of the secured performance fails and treats his obligation as accessory, ending with the principal one; Vattel gives the same rule and ground, in the order he follows.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
    }
   },
   {
@@ -2290,9 +2436,15 @@
    "id": 818,
    "audit": {
     "verdict": "weak",
-    "reason": "Both hold the hostage liable for his own acts, but Wolff's section 533 concerns his personal suretyship for the main obligation, not crimes and private debts during hostageship (Wolff section 505).",
-    "date": "2026-11-17"
-   }
+    "reason": "Wolff separates the hostage's liability from his own act from the right that arises from hostageship, as Vattel does, but Wolff means his personal undertakings as surety for the principal debt, not crimes or private debts incurred during his stay.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Both hold the hostage liable for his own acts, but Wolff's section 533 concerns his personal suretyship for the main obligation, not crimes and private debts during hostageship (Wolff section 505).",
+     "date": "2026-11-17"
+    }
+   },
+   "status": "possible"
   },
   {
    "id": 820,
@@ -2402,6 +2554,28 @@
    }
   },
   {
+   "id": 849,
+   "status": "match",
+   "audit": {
+    "verdict": "right",
+    "reason": "Wolff's 'recta interpretatio' and especially his 'qui interpretationem hanc rejicit, injuriam parti alteri facit' in the same section are what Vattel renders as refusing an evidently right interpretation and calling it injustice.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
+  },
+  {
+   "id": 853,
+   "status": "match",
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's clause renders 'in pactis interpretandis a communi usu loquendi recedendum non est, nisi adsint rationes urgentes' almost word for word, and the next clause ('usus ejus temporis quo pactio facta') opens Vattel II.272.",
+    "date": "2026-12-16",
+    "labelWas": "close paraphrase",
+    "statusWas": "possible"
+   },
+   "label": "translation"
+  },
+  {
    "id": 862,
    "audit": {
     "verdict": "weak",
@@ -2431,9 +2605,14 @@
    "status": "possible",
    "audit": {
     "verdict": "weak",
-    "reason": "Only the stock maxim that no one can bind himself to the illicit is shared; Vattel uses it for restrictive interpretation, while Wolff § 658 uses it on the lawfulness of war alliances, a point Grotius and Pufendorf also make.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "Wolff states the same principle and applies it to war alliances, but Vattel's sentence, which follows a literal sense leading to something illicit, is closer to Grotius II.16.26 and Pufendorf V.12.21 ('personne ne pouvant être obligé à rien de semblable ... le prescrire à autrui').",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Only the stock maxim that no one can bind himself to the illicit is shared; Vattel uses it for restrictive interpretation, while Wolff § 658 uses it on the lawfulness of war alliances, a point Grotius and Pufendorf also make.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -2445,11 +2624,40 @@
    }
   },
   {
+   "id": 891,
+   "status": "possible",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel only invokes the stock definition of the favourable as the parties' common advantage (his §301), which Pufendorf V.12.12 also gives ('procurent également leur intérêt'), while Wolff's section is about personal and real treaties.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 893,
+   "status": "match",
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel applies the stock definition of the odious as what burdens one party (his §301), which Grotius, Pufendorf and Wolff all share.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
+  },
+  {
    "id": 898,
    "locus": "§ 809",
    "locusCheck": {
     "was": "§ 409",
     "date": "2026-11-18"
+   }
+  },
+  {
+   "id": 901,
+   "status": "match",
+   "audit": {
+    "verdict": "right",
+    "reason": "Both hold that a treaty's mention of allies means present, not future, allies (Wolff for allies excepted from a war alliance, Vattel for allies comprised in a peace treaty), the stock Grotian answer; Vattel's 'plus ancien allié' is closer to Wolff JG.386.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
    }
   },
   {
@@ -4184,6 +4392,33 @@
    }
   },
   {
+   "id": 1843,
+   "status": "possible",
+   "audit": {
+    "verdict": "weak",
+    "reason": "The inalienability of the crown domain is a commonplace; Vattel's sentence reports a French case of 1506 from a historian and refers back to his own Book I ch. XXI.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 1850,
+   "status": "possible",
+   "audit": {
+    "verdict": "weak",
+    "reason": "The correlation of perfect obligation with perfect right is standard Wolffian doctrine, and for treaties Wolff JG 377 (cited in JG 429) is the nearer source.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 1851,
+   "status": "possible",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Treating the violation of a perfect obligation as an injury is common doctrine; Burlamaqui's point concerns just causes of war, not treaties, and nothing ties Vattel to it.",
+    "date": "2026-12-16"
+   }
+  },
+  {
    "id": 1857,
    "status": "possible",
    "audit": {
@@ -4198,9 +4433,14 @@
    "status": "possible",
    "audit": {
     "verdict": "weak",
-    "reason": "The ancients' need for such treaties comes from Grotius II.15.5 (cited by Vattel) and Pufendorf VIII.9.2, which Burlamaqui paraphrases; Vattel's 'not among their allies' is closer to Grotius and Pufendorf than to Burlamaqui's 'Concitoyens'.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "Same point about the ancients, but Vattel names Grotius at the head of the section and Grotius II.15.5, which Burlamaqui copies, makes it; nothing singles out Burlamaqui.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "The ancients' need for such treaties comes from Grotius II.15.5 (cited by Vattel) and Pufendorf VIII.9.2, which Burlamaqui paraphrases; Vattel's 'not among their allies' is closer to Grotius and Pufendorf than to Burlamaqui's 'Concitoyens'.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -4254,13 +4494,45 @@
    }
   },
   {
+   "id": 1878,
+   "status": "possible",
+   "audit": {
+    "verdict": "weak",
+    "reason": "That nations owe each other the duties of individuals is stock, and Burlamaqui's 'mêmes égards' expresses equality among nations rather than Vattel's comparison with individuals.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 1879,
+   "status": "possible",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Same text as Burlamaqui's Droit naturel II.6.7: a stock principle, and 'mêmes égards' there means equality among nations, not Vattel's comparison with individuals.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 1880,
+   "status": "possible",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both hold princes to the natural law, but Vattel's dilemma and its application to unequal alliances are not in Burlamaqui; Wolff JG §409 holds them.",
+    "date": "2026-12-16"
+   }
+  },
+  {
    "id": 1881,
    "status": "possible",
    "audit": {
     "verdict": "weak",
-    "reason": "The division into personal and real treaties is stock (Grotius II.16.16, Pufendorf VIII.9.6, Wolff JG § 412).",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "The division and its wording (expire avec lui, corps de l'Etat, subsistent) are equally in Pufendorf VIII.IX.6, which Burlamaqui copies, so nothing ties Vattel to Burlamaqui in particular.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "The division into personal and real treaties is stock (Grotius II.16.16, Pufendorf VIII.9.6, Wolff JG § 412).",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -4295,24 +4567,36 @@
   },
   {
    "id": 1891,
-   "status": "possible",
+   "status": "match",
    "audit": {
-    "verdict": "weak",
-    "reason": "Burlamaqui's presumption is Barbeyrac's note 6 to Grotius II.16.16 (after Thomasius) verbatim, and Vattel, following Wolff JG § 423-424, states it only 'd'abord' and then qualifies it.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "Burlamaqui's rule 5 (in doubt a public treaty made with a king is real because the king acts as head of the state) is the presumption and reason Vattel states before qualifying it.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Burlamaqui's presumption is Barbeyrac's note 6 to Grotius II.16.16 (after Thomasius) verbatim, and Vattel, following Wolff JG § 423-424, states it only 'd'abord' and then qualifies it.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
    "id": 1893,
    "label": "loose paraphrase",
-   "status": "possible",
+   "status": "match",
    "audit": {
-    "verdict": "weak",
-    "reason": "Vattel's rule matches Wolff JG § 417 ('in perpetuum, aut ad certum tempus ... reale est') and Grotius II.16.16.4 ('certain tems limité') more closely than Burlamaqui's 'certain nombre d'années'.",
-    "date": "2026-11-18",
-    "labelWas": "close paraphrase",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "Burlamaqui pairs perpetuity and a fixed number of years as marks of a real treaty, as Vattel does, and his 'pour un certain nombre d'années' recurs in Vattel § 190.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel's rule matches Wolff JG § 417 ('in perpetuum, aut ad certum tempus ... reale est') and Grotius II.16.16.4 ('certain tems limité') more closely than Burlamaqui's 'certain nombre d'années'.",
+     "date": "2026-11-18",
+     "labelWas": "close paraphrase",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -4323,6 +4607,15 @@
     "reason": "'Pour lui & ses Successeurs ... on voit assez par là que le Traité est réel' is Barbeyrac's Grotius II.16.16.4 verbatim, which Burlamaqui copies; Vattel follows that common source.",
     "date": "2026-11-18",
     "statusWas": "match"
+   }
+  },
+  {
+   "id": 1916,
+   "status": "possible",
+   "audit": {
+    "verdict": "weak",
+    "reason": "That a treaty made for a fixed term ends when the term runs out is a truism that Pufendorf VIII.ix.11 also states, and Vattel's real interest here is uncertain terms (personal alliances, alliances for a particular enterprise), which Burlamaqui does not cover.",
+    "date": "2026-12-16"
    }
   },
   {
@@ -4362,9 +4655,14 @@
    "status": "possible",
    "audit": {
     "verdict": "weak",
-    "reason": "Vattel's choice between compelling the ally and breaking the treaty, with arms as the only means of compulsion, follows Wolff JG § 430 note; Burlamaqui only states Grotius II.15.15's stock rule.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "Burlamaqui's 5° (a breach lets the other party treat the treaty as broken, because each article works as a condition) matches Vattel's point, but it is the standard maxim also in Pufendorf III.viii.8 and VIII.ix.11, and it lacks Vattel's choice between compelling the ally and breaking the treaty.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel's choice between compelling the ally and breaking the treaty, with arms as the only means of compulsion, follows Wolff JG § 430 note; Burlamaqui only states Grotius II.15.15's stock rule.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -4388,15 +4686,29 @@
    }
   },
   {
+   "id": 1929,
+   "status": "possible",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Burlamaqui's definition of personal treaties copies Pufendorf VIII.ix.6 word for word, and Vattel only presupposes this stock distinction, so the commonplace label is right.",
+    "date": "2026-12-16"
+   }
+  },
+  {
    "id": 1933,
    "label": "loose paraphrase",
    "status": "possible",
    "audit": {
     "verdict": "weak",
-    "reason": "Stock doctrine; Vattel's distinction of conventions by subordinate powers under express order or within their office follows Wolff JG § 464, and the wording differs from Burlamaqui's.",
-    "date": "2026-11-18",
-    "labelWas": "close paraphrase",
-    "statusWas": "match"
+    "reason": "That a sovereign is bound by agreements his officers make on his formal orders is stock agency doctrine, and Vattel's §207 (express mandate or the scope of an office, the nature of the business, cases where orders cannot be awaited, a capitulation, more on this under war) actually renders Wolff JG.464.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Stock doctrine; Vattel's distinction of conventions by subordinate powers under express order or within their office follows Wolff JG § 464, and the wording differs from Burlamaqui's.",
+     "date": "2026-11-18",
+     "labelWas": "close paraphrase",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -4416,9 +4728,14 @@
    "status": "possible",
    "audit": {
     "verdict": "weak",
-    "reason": "Stock rule (Grotius II.15.16.3; Wolff JG §§ 465, 468: sponsio binds only if ratified expressly or tacitly), which Vattel follows; Burlamaqui only states it.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "That ministers' treaties bind only within their authority, followed by the foedus/sponsio contrast, is common to Grotius II.xv.3 and Pufendorf VIII.ix.12, and Vattel's 'pouvoir de sa charge' and 'bornes de sa commission' follow Wolff's 'intra fines praepositionis' rather than Burlamaqui.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Stock rule (Grotius II.15.16.3; Wolff JG §§ 465, 468: sponsio binds only if ratified expressly or tacitly), which Vattel follows; Burlamaqui only states it.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -4437,22 +4754,52 @@
    "status": "possible",
    "audit": {
     "verdict": "weak",
-    "reason": "Vattel's definition of sponsio translates Wolff JG § 465 ('sine mandato potestatis summae, nec intra fines praepositionis' = 'hors des termes de sa commission, et sans ordre'); Burlamaqui gives the stock Grotian definition in other words.",
-    "date": "2026-11-18",
-    "labelWas": "close paraphrase",
-    "statusWas": "match"
+    "reason": "Burlamaqui's definition of sponsio is close, but Vattel's wording ('touchant les affaires de l'état... hors des termes de sa commission... sans ordre ou mandement') and the sentences after it (the sponsor promises to obtain ratification, the hope of ratification) translate Wolff JG.465.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel's definition of sponsio translates Wolff JG § 465 ('sine mandato potestatis summae, nec intra fines praepositionis' = 'hors des termes de sa commission, et sans ordre'); Burlamaqui gives the stock Grotian definition in other words.",
+     "date": "2026-11-18",
+     "labelWas": "close paraphrase",
+     "statusWas": "match"
+    }
    }
   },
   {
    "id": 1945,
    "label": "loose paraphrase",
+   "status": "match",
+   "audit": {
+    "verdict": "right",
+    "reason": "Both treat a sovereign who learns of a treaty made without his order and say his silence alone does not ratify it, and Vattel's 'son silence seul' matches Burlamaqui's wording exactly.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel follows Wolff JG § 470 (silence alone is no ratification; dissent should be declared as soon as the sovereign learns of the sponsio); Burlamaqui only states the same Grotian point.",
+     "date": "2026-11-18",
+     "labelWas": "close paraphrase",
+     "statusWas": "match"
+    }
+   }
+  },
+  {
+   "id": 1955,
    "status": "possible",
    "audit": {
     "verdict": "weak",
-    "reason": "Vattel follows Wolff JG § 470 (silence alone is no ratification; dissent should be declared as soon as the sovereign learns of the sponsio); Burlamaqui only states the same Grotian point.",
-    "date": "2026-11-18",
-    "labelWas": "close paraphrase",
-    "statusWas": "match"
+    "reason": "Both call treaties sacred and inviolable and both mention the lack of a common judge, but Burlamaqui is arguing against the exception of fear in peace treaties, and these are stock motifs.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 1957,
+   "status": "match",
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel repeats Burlamaqui's chain of terms in the same order: one who violates and 'témoigne' that he 'foule aux pieds' the rules undermines the 'sûreté commune' and becomes an enemy of mankind whom others may repress.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
    }
   },
   {
@@ -4462,36 +4809,97 @@
     "was": "loose paraphrase",
     "reason": "Same phrase 'jusqu'à l'accomplissement de ce' about hostages, with only the relative clause reworded.",
     "date": "2026-11-18"
+   },
+   "status": "possible",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Holding hostages 'jusqu'à l'accomplissement' of the engagement is the stock definition of hostages and shows no specific debt to Burlamaqui.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 1969,
+   "status": "possible",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Burlamaqui copies Barbeyrac's note on Grotius III.20.53 and uses the point to argue that hostages may not escape, not to limit the holder's right; Wolff JG §515 also has the point.",
+    "date": "2026-12-16"
    }
   },
   {
    "id": 1971,
-   "status": "possible",
+   "status": "match",
    "audit": {
-    "verdict": "weak",
-    "reason": "Vattel's passage (only liberty pledged; hostages kept captive, not killed; killing them an error about a right over life) follows Wolff JG §§ 501, 532; Burlamaqui states the common doctrine.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "Vattel §247 condenses Burlamaqui §12's argument: only bodily liberty is pledged, so the holder may keep hostages captive but not kill them, because hostages are not masters of their lives and the state cannot stake them; Burlamaqui builds this from Pufendorf VIII.2.6 and Barbeyrac's note 2.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel's passage (only liberty pledged; hostages kept captive, not killed; killing them an error about a right over life) follows Wolff JG §§ 501, 532; Burlamaqui states the common doctrine.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
+   }
+  },
+  {
+   "id": 1973,
+   "status": "match",
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's second 'error' is the premise Burlamaqui refutes (hostages are not masters of their own lives and cannot give power over them); Burlamaqui copies this word for word from Barbeyrac's note 2 on Pufendorf VIII.2.6, so either could be the source.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
    }
   },
   {
    "id": 1974,
+   "status": "match",
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's sentence reuses Burlamaqui's words ('sujet', 'dès que', 'sont libres'), which Burlamaqui added to the Grotian rule of III.20.55.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Hostages free once the engagement is fulfilled is Wolff JG § 502, which Vattel follows; a commonplace in Burlamaqui.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
+   }
+  },
+  {
+   "id": 1977,
    "status": "possible",
    "audit": {
     "verdict": "weak",
-    "reason": "Hostages free once the engagement is fulfilled is Wolff JG § 502, which Vattel follows; a commonplace in Burlamaqui.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "Vattel rejects keeping hostages for another debt on the ground that subjects may be seized for their sovereign's act, but that claim and ground are stated in Burlamaqui §13 (copied from Grotius III.20.55); §15 only refers back to it for pledges, and the passage does not show which 'habiles gens' Vattel means.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 1978,
+   "status": "rejected",
+   "audit": {
+    "verdict": "wrong",
+    "reason": "Burlamaqui lets hostages be kept for a new debt of their sovereign, the view Vattel rejects in §249; §250 allows keeping them only for the hostage's own crimes and debts.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
    }
   },
   {
    "id": 1981,
    "audit": {
     "verdict": "weak",
-    "reason": "That the sovereign may compel subjects to be hostages is a stock Grotian point, and the wording differs too much for a close paraphrase.",
-    "date": "2026-11-17",
-    "labelWas": "close paraphrase",
-    "statusWas": "match"
+    "reason": "Pufendorf VIII.2.6, which Burlamaqui condenses, already pairs the sovereign's power to compel subjects to serve as hostages with the duty to indemnify them, and Vattel grounds both differently (service of the state; equal sharing of burdens).",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "That the sovereign may compel subjects to be hostages is a stock Grotian point, and the wording differs too much for a close paraphrase.",
+     "date": "2026-11-17",
+     "labelWas": "close paraphrase",
+     "statusWas": "match"
+    }
    },
    "label": "loose paraphrase",
    "status": "possible"
@@ -4502,10 +4910,15 @@
    "status": "possible",
    "audit": {
     "verdict": "weak",
-    "reason": "Vattel's ground (burdens borne equally by citizens) follows Wolff JG § 536 (obses solus id gratis subire non tenetur); Burlamaqui states indemnity in other words.",
-    "date": "2026-11-18",
-    "labelWas": "close paraphrase",
-    "statusWas": "match"
+    "reason": "Pufendorf VIII.2.6 also requires indemnity, and its 'des pertes & de la dépense extraordinaire' is closer to Vattel's 'défrayé & indemnisé'; neither source gives Vattel's ground, the equal sharing of public burdens.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel's ground (burdens borne equally by citizens) follows Wolff JG § 536 (obses solus id gratis subire non tenetur); Burlamaqui states indemnity in other words.",
+     "date": "2026-11-18",
+     "labelWas": "close paraphrase",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -4541,19 +4954,30 @@
    "status": "possible",
    "audit": {
     "verdict": "weak",
-    "reason": "Hostage kept as captive (perpetual captivity) after breach of faith follows Wolff JG § 532; Burlamaqui only states the common rule.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "That hostages become prisoners once the treaty is broken is a conclusion several sources share (Barbeyrac's note 2 on Pufendorf VIII.2.6, his note on Grotius III.20.53, Wolff), and the rest of Vattel §260 follows Wolff JG §539, not Burlamaqui.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Hostage kept as captive (perpetual captivity) after breach of faith follows Wolff JG § 532; Burlamaqui only states the common rule.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
    "id": 2054,
-   "status": "possible",
+   "status": "match",
    "audit": {
-    "verdict": "weak",
-    "reason": "Vattel's illicit-case exception is Grotius II.16.26.3 and the tacit just-war clause of alliances Wolff JG §§ 659-660; no aid in a manifestly unjust war is stock doctrine (also Pufendorf VIII.6.14).",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "Burlamaqui's alliance paragraph gives the same rule with 'donner du secours' and 'manifestement injuste', a qualifier missing from Pufendorf VIII.6.14 and Wolff, and then turns to preferring one's own subjects, as Vattel does in §294.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel's illicit-case exception is Grotius II.16.26.3 and the tacit just-war clause of alliances Wolff JG §§ 659-660; no aid in a manifestly unjust war is stock doctrine (also Pufendorf VIII.6.14).",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -4561,10 +4985,17 @@
    "status": "possible",
    "audit": {
     "verdict": "weak",
-    "reason": "Vattel's exceptions follow Grotius II.16.27 (aid not owed when one needs one's forces for one's own defence); Burlamaqui's not perishing with an ally echoes Pufendorf VIII.6.14, a related but general point.",
-    "date": "2026-11-18",
-    "statusWas": "match"
-   }
+    "reason": "Both limit the duty to an ally where it would bring ruin, but Burlamaqui's case is an ally who obstinately runs to ruin, Vattel's a prince who saves his own state by a separate peace, with no shared wording.",
+    "date": "2026-12-16",
+    "labelWas": "loose paraphrase",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel's exceptions follow Grotius II.16.27 (aid not owed when one needs one's forces for one's own defence); Burlamaqui's not perishing with an ally echoes Pufendorf VIII.6.14, a related but general point.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
+   },
+   "label": "shared argument"
   },
   {
    "id": 2145
