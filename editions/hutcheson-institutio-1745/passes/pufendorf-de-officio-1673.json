@@ -1,0 +1,147 @@
+{
+ "format": "nle-pass/1",
+ "edition": "hutcheson-institutio-1745",
+ "text": "pufendorf-de-officio-1673",
+ "date": "2026-12-15",
+ "textLayer": "The collection's edition pufendorf-de-officio-1673: vision transcription of the Rome copy of Lund 1673 (texts/pufendorf-de-officio-1673/).",
+ "table": {
+  "pass": "editions/hutcheson-institutio-1745/passes/pufendorf-de-officio-1673.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more; a row on a later author gives way to a Cicero or Seneca row on the same words (tools/transcription/hut_shared.py)",
+   "F": "Near each mention of Pufendorf that no S row covers, word stems against the named work (tools/transcription/hut_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop"
+  },
+  "description": "Hutcheson's quotations and paraphrases of Pufendorf in the Institutio (1745). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Pufendorf)"
+ },
+ "rows": [
+  {
+   "id": 3000,
+   "unit": "II.12.1",
+   "at": [
+    [
+     "t",
+     1380,
+     1404
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.14.3",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "nullum est pretium, quia",
+   "source": "nullum est pretium, quia",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.14.3",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Things useful but without price, appendices of other things: follows Pufendorf I.14.3.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 3001,
+   "unit": "II.13.6",
+   "at": [
+    [
+     "t",
+     959,
+     993
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.15.10",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "continuam alicujus operam conduxit",
+   "source": "continuam alicujus operam conduxit",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.15.10",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Follows Pufendorf I.15.10 on lease, incl. continuous service and illness.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 3002,
+   "unit": "II.13.7",
+   "at": [
+    [
+     "t",
+     33,
+     73
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.15.11",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "datur alicui res fungibilis, ea lege, ut",
+   "source": "datur alicui res fungibilis ea lege, ut",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.15.11",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Definition of mutuum follows Pufendorf I.15.11 on res fungibilis.",
+    "date": "2026-12-15"
+   }
+  },
+  {
+   "id": 3003,
+   "unit": "II.17.1",
+   "at": [
+    [
+     "t",
+     1395,
+     1429
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.16.5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "obligatio alterius partis perfidiâ",
+   "source": "obligatio alterius partis perfidia",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.16.5",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Pufendorf I.16.5 on obligation broken by the other party's perfidy.",
+    "date": "2026-12-15"
+   }
+  }
+ ]
+}

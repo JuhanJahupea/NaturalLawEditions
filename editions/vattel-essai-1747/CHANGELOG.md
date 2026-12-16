@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.4 (2026-12-11)
+
+- The table against Barbeyrac's *Devoirs de l'homme et du citoyen* carries a `dating` header (`tools/source_dating.py`). The viewer names the source "Pufendorf, Les devoirs de l'homme et du citoyen, trad. Barbeyrac (1707; the printing of 1756)" and says in each row card that the translation first appeared in 1707, that Barbeyrac revised it until his death in 1744, and that the collection holds the printing of 1756. The rows are unchanged.
+
 ## 1.3 (2026-12-02)
 
 The edition holds the three early essays Liberty Fund prints with *The Law of Nations* (2008). The id `vattel-essai-1747` stays; the title widens. No unit id changes.

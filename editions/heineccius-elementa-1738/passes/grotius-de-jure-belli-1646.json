@@ -1,0 +1,1474 @@
+{
+ "format": "nle-pass/1",
+ "edition": "heineccius-elementa-1738",
+ "text": "grotius-de-jure-belli-1646",
+ "date": "2026-12-09",
+ "textLayer": "The collection's edition grotius-de-jure-belli-1646: vision transcription of the Naples copy of Amsterdam 1646 (texts/grotius-de-jure-belli-1646/).",
+ "table": {
+  "pass": "editions/heineccius-elementa-1738/passes/grotius-de-jure-belli-1646.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more; a Grotius or Pufendorf row gives way to a Cicero or Seneca row on the same words (tools/transcription/hei_shared.py)",
+   "F": "Near each mention of Grotius that no S row covers, word stems against the named work (tools/transcription/hei_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet (every F row, every S row of fewer than eight matched words, every Grotius or Pufendorf row of fewer than twelve, a sample of the others): keep, weak (possible) or drop"
+  },
+  "description": "Heineccius's quotations and paraphrases of Grotius in the Elementa iuris naturae et gentium (1738): the text and the notes (*). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Grotius)"
+ },
+ "rows": [
+  {
+   "id": 1000,
+   "unit": "Praef.1",
+   "at": [
+    [
+     "t",
+     1770,
+     1860
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "Prol.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Nam turpe id esset, quum scias hominum ac Deûm Quod est, eritque, iusta te haud cognoscere",
+   "source": "Nam turpe id esset, cum scias hominum ac Deûm Quod est eritque, justa te haud cognoscere",
+   "reason": "16 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "Prol.2",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Euripides lines in Grotius's Latin rendering, copied almost word for word.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1001,
+   "unit": "I.11",
+   "at": [
+    [
+     "n0",
+     627,
+     733
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.16",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "testimonium reddente eorum conscientia, et cogitationibus, sese mutuo accusantibus, aut etiam excusantibus",
+   "source": "testimonium reddente ipsorum conscientia & cogitationibus sese mutuo accusantibus aut etiam excusantibus",
+   "reason": "9 words shared in a run (coverage 0.75).",
+   "links": [],
+   "toUnit": "I.1.16",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Romans 2:15 in Vulgate wording; Grotius quotes it too but Heineccius gives it from the Greek.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1002,
+   "unit": "I.18",
+   "at": [
+    [
+     "n0",
+     681,
+     718
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "Prol.6",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "S",
+   "passage": "natura potest iusto secernere iniquum",
+   "source": "natura potest justo secernere iniquum",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "Prol.6",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.45,
+    "reason": "Horace line that Grotius quotes as well; Heineccius may have it from either.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1003,
+   "unit": "I.18",
+   "at": [
+    [
+     "n0",
+     729,
+     755
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "Prol.17",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "S",
+   "passage": "VTILITAS IVSTI prope MATER",
+   "source": "Vtilitas justi prope mater",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "Prol.17",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.45,
+    "reason": "Horace line 'Utilitas justi prope mater'; Grotius quotes it and answers it.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1004,
+   "unit": "I.71",
+   "at": [
+    [
+     "n0",
+     310,
+     818
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "Prol.41",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "Vsus sum, inquit, ad iuris huius probationem testimoniis philosophorum, historicorum, poetarum, postremo et oratorum, non quod illis indiscrete credendum sit, (solent enim sectae argumento caussae seruire:) sed quod, vbi multi, diuersis temporibus et locis, idem pro certo adfirmant, id ad caussam vniuersalem referri debeat: quae in nostris quaestionibus alia esse non potest, quam aut recta illatio, ex naturae principiis procedens, aut communis aliquis consensus. Illa ius naturae indicat: hic ius gentium",
+   "source": "Vsus sum etiam ad juris hujus probationem * testimoniis philosophorum, historicorum, poëtarum, postremo & oratorum : non quod illis indiscrete credendum sit; solent enim sectæ, argumento, causæ servire : sed quod ubi multi diversis temporibus ac locis idem pro certo affirmant, id ad causam universalem referri debeat: quæ in nostris quæstionibus alia esse non potest, quam aut recta illatio ex naturæ principiis procedens, aut communis aliquis consensus. Illa jus naturæ indicat, hic jus gentium",
+   "reason": "65 words shared in a run (coverage 0.92).",
+   "links": [],
+   "toUnit": "Prol.41",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Grotius Prolegomena 41 quoted, named.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1005,
+   "unit": "I.71",
+   "at": [
+    [
+     "n0",
+     1131,
+     1498
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.14",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "Latius autem patens est ius gentium, id est, quod gentium omnium aut multarum, voluntate vim obligandi accepit. Multarum addidi, quia vix vllum ius reperitur, extra ius naturale, quod ipsum quoque gentium dici solet omnibus gentibus commune. Immo saepe in vna parte orbis terrarum est ius gentium, quod alibi non est, vt de captiuitate ac postliminio suo loco dicemus",
+   "source": "Latius autem patens est jus Gentium, id est quod Gentium omnium * aut multarum volnntate vim obligandi accepit. Multarum addidi, quia vix ullum jus reperitur extra jus naturale, quod ipsum quoque gentium dici solet, omnibus gentibus commune. Imo sæpe in una parte orbis terrarum est jus gentium quod alibi non est, ut de captivitate ac postliminio suo loco dicemus",
+   "reason": "56 words shared in a run (coverage 0.97).",
+   "links": [],
+   "toUnit": "I.1.14",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Grotius I.1.14 quoted, named.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1006,
+   "unit": "I.140",
+   "at": [
+    [
+     "n0",
+     125,
+     151
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "Prol.17",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "vtilitas iusti prope mater",
+   "source": "Vtilitas justi prope mater",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "Prol.17",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Horace line quoted by Grotius; Heineccius may have it from Horace or Grotius.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1007,
+   "unit": "I.159",
+   "at": [
+    [
+     "n0",
+     592,
+     660
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.4.7",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "ab hominibus leges solent et debent cum sensu humanae imbecillitatis",
+   "source": "ab hominibus solent & debent cum sensu humanæ imbecillitatis",
+   "reason": "7 words shared in a run (coverage 0.70).",
+   "links": [],
+   "toUnit": "I.4.7",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Grotius I.4.7 quoted, named.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1008,
+   "unit": "I.185",
+   "at": [
+    [
+     "n0",
+     279,
+     305
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.1.18",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "ab his ad illos transiisse",
+   "source": "ab his ad illos transiisse",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.1.18",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.93,
+    "reason": "Grotius II.1.18 on Aristides, Leuctrica I, cited.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1009,
+   "unit": "I.186",
+   "at": [
+    [
+     "n0",
+     36,
+     65
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.26.4 note",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "Augustinus de libero arbitrio",
+   "source": "Augustinus de libero Arbitrio",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.26.4",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Augustine De libero arbitrio cited for a different point; Grotius cites it elsewhere.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1010,
+   "unit": "I.216",
+   "at": [
+    [
+     "n0",
+     513,
+     561
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.2.12",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "S",
+   "passage": "Quid prohibetis aquas? vsus communis aquarum est",
+   "source": "Quid prohibetis aquas ? usus communis aquarum est",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.2.12",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.45,
+    "reason": "Ovid line that Grotius quotes as well.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1011,
+   "unit": "I.219",
+   "at": [
+    [
+     "n0",
+     128,
+     150
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.2.8",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.3,
+   "status": "possible",
+   "step": "S",
+   "passage": "solem suum oriri facit",
+   "source": "Solem suum oriri facit",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.2.8",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.3,
+    "reason": "Matthew 5:45 in the Vulgate; Grotius does not use it here.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1012,
+   "unit": "I.235",
+   "at": [
+    [
+     "n0",
+     113,
+     262
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.3.9",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.87,
+   "status": "match",
+   "step": "S",
+   "passage": "non ita, vti publica, quae in patrimonio sunt alicuius populi, sed vt ea, quae primum a natura prodita sunt, et in nullius adhuc dominium peruenerunt",
+   "source": "non ita esse publica, ut quæ in patrimonio sunt populi, sed ut ea quæ primum à natura prodita sunt, & in nullius adhuc dominium pervenerunt",
+   "reason": "21 words shared in a run (coverage 0.84).",
+   "links": [],
+   "toUnit": "II.3.9"
+  },
+  {
+   "id": 1013,
+   "unit": "I.246",
+   "at": [
+    [
+     "n0",
+     368,
+     391
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.8.3 note",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "armum cum septem costis",
+   "source": "armum cum septem costis",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.8.3",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Langobard law phrase, in a Grotius note; Heineccius may have it from Pufendorf.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1014,
+   "unit": "I.272",
+   "at": [
+    [
+     "n0",
+     59,
+     178
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.8",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "comes earum virtutum, quae aliis hominibus vtilitatem adferunt, vt liberalitatis, misericordiae, prouidentiae rectricis",
+   "source": "comes earum virtutum quæ aliis hominibus utilitatem adferunt, ut liberalitatis, misericordiæ,providentiæ rectricis",
+   "reason": "13 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.1.8"
+  },
+  {
+   "id": 1015,
+   "unit": "I.272",
+   "at": [
+    [
+     "n0",
+     353,
+     405
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.8",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ex eorum genere, quae saepe locum habent, non semper",
+   "source": "ex eorum genere est quæ sæpe locum habent, non semper",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.1.8",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Grotius I.1.8 quoted, named.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1016,
+   "unit": "I.275",
+   "at": [
+    [
+     "t",
+     598,
+     673
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.11.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "quam voluntatem domini, volentis rem suam in alium transferre, ratam haberi",
+   "source": "quam voluntatem domini volentis rem suam in alium transferre ratam haberi",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.11.1",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Digest maxim as quoted in Grotius II.11.1; Heineccius cites Grotius.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1017,
+   "unit": "I.290",
+   "at": [
+    [
+     "t",
+     158,
+     241
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.6.14",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "in mortis euentum, ante eam reuocabilem, retento interim iure possidendi ac fruendi",
+   "source": "in mortis eventum, ante eam revocabilis, retento interim jure possidendi ac fruendi",
+   "reason": "11 words shared in a run (coverage 0.92).",
+   "links": [],
+   "toUnit": "II.6.14",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Grotius's definition of the will, II.6.14, quoted, named.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1018,
+   "unit": "I.333",
+   "at": [
+    [
+     "n0",
+     531,
+     561
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.12.17 note",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "publica ac perpetua aestimatio",
+   "source": "publica ac perpetua æstimatio",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.12.17",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Phrase from the Digest (Paulus), also cited in a Grotius note.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1019,
+   "unit": "I.341",
+   "at": [
+    [
+     "t",
+     179,
+     202
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.12.3",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "VT FACIAS, FACIO VT DES",
+   "source": "ut facias, facio ut des",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.12.3",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Roman contract formulas also listed in Grotius II.12.3.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1020,
+   "unit": "I.350",
+   "at": [
+    [
+     "t",
+     612,
+     649
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.12.3",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "do vt des, do vt facias, facio vt des",
+   "source": "Do ut des, facio ut facias, facio ut des",
+   "reason": "8 words shared in a run (coverage 0.89).",
+   "links": [],
+   "toUnit": "II.12.3",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Roman-law formula do ut des, facio ut des, also in Grotius, but a stock formula.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1021,
+   "unit": "II.17",
+   "at": [
+    [
+     "n0",
+     661,
+     692
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.15.2",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "intra suam cuique patriam regna",
+   "source": "intra suam cuique patriam regna",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "III.15.2",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Justin's line quoted by Grotius too; Heineccius cites Justin.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1022,
+   "unit": "II.39",
+   "at": [
+    [
+     "t",
+     786,
+     812
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "Prol.17",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "vtilitas iusti prope mater",
+   "source": "Vtilitas justi prope mater",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "Prol.17",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Horace line quoted by Grotius Prolegomena; Heineccius may have it from either.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1023,
+   "unit": "II.80",
+   "at": [
+    [
+     "n0",
+     709,
+     747
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.3.8",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "suam quisque sedem, suos penates regit",
+   "source": "Suam quisque sedem, suos penates regit",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.3.8",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Tacitus Germ. quoted by Heineccius and by Grotius in the same context.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1024,
+   "unit": "II.88",
+   "at": [
+    [
+     "n0",
+     106,
+     159
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.14.6",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Feci, e seruo vt esses libertus mihi, Propterea, quod",
+   "source": "feci è servo ut esses libertus mihi Propterea * quod",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "III.14.6",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Terence line; Grotius also quotes it, so the source may be either.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1025,
+   "unit": "II.132",
+   "at": [
+    [
+     "n0",
+     681,
+     721
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.4.19",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Detrahimus dominos vrbi, seruire paratae",
+   "source": "Detrahimus dominos urbi servire paratæ",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.4.19",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Lucan line quoted in Grotius I.4.19; Heineccius may have it from either.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1026,
+   "unit": "II.144",
+   "at": [
+    [
+     "n0",
+     74,
+     304
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.8.1",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.88,
+   "status": "match",
+   "step": "S",
+   "passage": "imperium victori adquiri, vel tantum, vt est in rege, vel alio imperante, et tunc in eius tantum ius succeditur, non vltra: vel etiam vt in populo est, quo victor imperium habet ita, vt et alienare possit, sicut et populus poterat",
+   "source": "imperium victori acquiri vel tantum * ut est in rege aut alio imperante, & tunc in ejus duntaxat jus succeditur, non ultra, vel etiam * ut in populo est, quo casu victor imperium habet ita ut & alienare possit, sicut populus poterat",
+   "reason": "34 words shared in a run (coverage 0.85).",
+   "links": [],
+   "toUnit": "III.8.1"
+  },
+  {
+   "id": 1027,
+   "unit": "II.144",
+   "at": [
+    [
+     "n0",
+     1554,
+     1656
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.8.2",
+   "page": "",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "quae serui dominis praestant, προσέταττεν, ὅσα ἐλεύθεροι ἄρχουσι πείθονται· eaque tantum imperabat, in",
+   "source": "quæ servi dominis præstant, ea tantum imperabat in",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [],
+   "toUnit": "III.8.2",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Xenophon on Agesilaus in Grotius III.8.2 with the same Latin rendering.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1028,
+   "unit": "II.157",
+   "at": [
+    [
+     "n0",
+     1008,
+     1279
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.20.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "non tamen demonstrari posse, hoc esse necessarium, nisi vox superioris eo sumatur sensu, vt is, qui male egit, eo ipso se quouis alio inferiorem censeatur fecisse, et quasi ex hominum censu detrusisse in censum bestiarum, quae homini subiacent: quod a theologis quibusdam",
+   "source": "non tamen ut omnino hoc demonstret esse necessarium, nisi vox superioris eo sumatur sensu, ut is qui male egit, eo ipso se quovis alio inferiorem censeatur fecisse, & quasi ex hominum censu detrusisse * in censum bestiarum quæ homini subjacent, quod à Theologis quibusdam",
+   "reason": "38 words shared in a run (coverage 0.90).",
+   "links": [],
+   "toUnit": "II.20.3"
+  },
+  {
+   "id": 1029,
+   "unit": "II.157",
+   "at": [
+    [
+     "n0",
+     1709,
+     1800
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.19.3 note",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "Leno sum, fateor, pernicies communis adolescentium: Periurus, pestis: tamen tibi a me nulla",
+   "source": "Leno sum, fateor : pernities communis adolescentium : Perjurus, pestis : tamen tibi à me nulla",
+   "reason": "12 words shared in a run (coverage 0.92).",
+   "links": [],
+   "toUnit": "III.19.3"
+  },
+  {
+   "id": 1030,
+   "unit": "II.164",
+   "at": [
+    [
+     "n0",
+     1406,
+     1502
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.20.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "Adsit Regula, peccatis quae poenas irroget aequas : Ne scutica dignum horribili sectere flagello",
+   "source": "Adsit Regula peccatis quæ pœnas irroget æquas, Nec scutica dignum horribili sectere flagello",
+   "reason": "12 words shared in a run (coverage 0.92).",
+   "links": [],
+   "toUnit": "II.20.2"
+  },
+  {
+   "id": 1031,
+   "unit": "II.166",
+   "at": [
+    [
+     "n0",
+     295,
+     352
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.3.4",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "F",
+   "passage": "Ad Reges, inquit, POTESTAS omnium, ad singulos proprietas",
+   "source": "Ad reges potestas omnium pertinet, ad singulos proprietas",
+   "reason": "Near the mention \"Grotius de iure belli et pac. I, 1, 6. primus vocaui\": 7 words shared.",
+   "links": [],
+   "toUnit": "II.3.4",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Seneca line cited by Heineccius and also quoted in Grotius II.3.4.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1032,
+   "unit": "II.173",
+   "at": [
+    [
+     "n0",
+     97,
+     474
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.8.5",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "S",
+   "passage": "populi, quum principibus ac regibus bona quaedam essent adsignanda, vnde dignitatem suam sustinerent, sapienter existimarunt, ab illis rebus incipiendum, quae sine damno cuiusquam tribui possunt, cuiusmodi sunt res omnes. qaae in dominium nullius peruenerunt. Quo iure vsos et Aegyptios video. Nam et ibi Regum procurator, quem ἴδιον λόγον vocabant, vindicabat res eius generis",
+   "source": "populi, cum principibus ac regibus bona quædam essent assignanda, unde dignitatem suam sustinerent, * sapienter existimarunt ab illis rebus incipiendum quæ sine damno cujusquam tribui possint, cujusmodi sunt res omnes quæ in dominium nullius pervenerunt. Quo jure usos & Ægyptios video. Nam & ibi regum procurator, quem ἴδιον λόγον vocabant, vindicabat res ejus generis",
+   "reason": "46 words shared in a run (coverage 0.90).",
+   "links": [],
+   "toUnit": "II.8.5",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 1.0,
+    "reason": "Grotius II.8.5 quoted, cited.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1033,
+   "unit": "II.174",
+   "at": [
+    [
+     "t",
+     365,
+     406
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.6.11",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "non est, eius nec exiguam partem alienare",
+   "source": "non est, ejus nec exiguam partem alienare",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.6.11",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Grotius II.6.11 quoted, cited.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1034,
+   "unit": "II.188",
+   "at": [
+    [
+     "n0",
+     326,
+     387
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.2.1",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Dente lupus ; cornu taurus petit. Vnde, nisi intus Monstratum",
+   "source": "Dente lupus, cornu taurus petit. unde, nisi intus Monstratum",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.2.1",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Horace line; Grotius I.2.1 collects such texts, Heineccius cites Horace and Grotius.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1035,
+   "unit": "II.189",
+   "at": [
+    [
+     "n0",
+     308,
+     342
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "S",
+   "passage": "per vim certantium, qua tales sunt",
+   "source": "per vim certantium qua tales sunt",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.1.2",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 1.0,
+    "reason": "Grotius's definition of war quoted, cited.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1036,
+   "unit": "II.193",
+   "at": [
+    [
+     "n0",
+     46,
+     822
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.1.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Ac plane, quot actionum forensium sunt fontes, totidem sunt belli : nam vbi iudicia deficiunt, incipit bellum. Dantur autem actiones aut ob iniuriam non factam , aut ob factam. Ob non factam , vt , qua petitur cautio de non offendendo , item damni infecti, et interdicta alia, ne vis fiat. Ob factam, vt aut reparetur, aut vt puniatur, quos duos obligationum fontes recte distinguit Plato, nono de legibus. Quod reparandum venit, aut spectat id, quod nostrum est, vel fuit, vnde vindicationes et condictiones quaedam, aut id, quod nobis debetur, siue ex pactione, siue ex maleficio, siue ex lege, quo referenda, quae quasi ex contractu et quasi maleficio dicuntur, ex quibus capitibus nascuntur condictiones ceterae. Factum, vt puniendum, parit accusationem et iudicia publica",
+   "source": "Ac plane quot actionum forensium sunt fontes, totidem sunt belli : nam ubi judicia deficiunt incipit bellum. Dantur autem actiones aut ob injuriam non factam, aut ob factam. Ob non factam, ut qua petitur cautio de non offendendo, item damni infecti, & interdicta alia ne vis fiat. Factam, aut ut reparetur, aut ut puniatur : quos duos obligationum fontes * rectè distinguit Plato nono de legibus. Quod reparandum venit, aut spectat id quod nostrum est vel fuit : unde vindicationes & condictiones quædam ; aut id quod nobis debetur sive ex pactione, sive ex maleficio ; sive ex lege, quo referenda quæ ex quasi contractu & quasi maleficio dicuntur ; ex quibus capitibus nascuntur condictiones cæteræ. Factum ut puniendum parit accusationem & judicia publica",
+   "reason": "106 words shared in a run (coverage 0.90).",
+   "links": [],
+   "toUnit": "II.1.2"
+  },
+  {
+   "id": 1037,
+   "unit": "II.197",
+   "at": [
+    [
+     "n0",
+     239,
+     315
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.3.6",
+   "page": "",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "constet, alio modo fieri non posse, vt nostrum aut nobis debitum consequamur",
+   "source": "constet, alio modo fieri nequire ut nostrum aut nobis debitum consequamur",
+   "reason": "10 words shared in a run (coverage 0.83).",
+   "links": [],
+   "toUnit": "III.3.6",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Grotius III.3.6 on interpellation reused, cited.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1038,
+   "unit": "II.197",
+   "at": [
+    [
+     "n0",
+     344,
+     413
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.3.11",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "non priuato ausu, sed voluntate vtriusque populi capitum, geri bellum",
+   "source": "non privato ausu sed voluntate utriusque populi, aut populi capitum geri bellum",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "III.3.11",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Grotius III.3.11 on the cause of declaration, cited.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1039,
+   "unit": "II.198",
+   "at": [
+    [
+     "n0",
+     678,
+     770
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.23.7",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Omnia prius experiri, quam armis, sapientem decet. Qui scis, an, quae iubeam, sine vi faciat",
+   "source": "Omnia prius experiri quam armis sapientem decet: Qui scis, an quæ jubeam sine vi faciat",
+   "reason": "15 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.23.7",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Terence line also quoted in Grotius II.23.7; Heineccius names Terence.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1040,
+   "unit": "II.201",
+   "at": [
+    [
+     "n0",
+     107,
+     228
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.17.3",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "S",
+   "passage": "qui a bello abstinent, quo validior fiat is, qui improbam fouet caussam, aut quo iustum bellum gerentis motus impediantur",
+   "source": "qui à bello abstinent officium est nihil facere quo validior fiat is,qui improbam fovet causam,aut quo justum bellum gerentis motus impediantur",
+   "reason": "18 words shared in a run (coverage 0.95).",
+   "links": [],
+   "toUnit": "III.17.3",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 1.0,
+    "reason": "Grotius III.17.3 quoted, cited.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1041,
+   "unit": "II.207",
+   "at": [
+    [
+     "n0",
+     1032,
+     1084
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.20.27",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "contra id, quod omni paci inest, vel contra id, quod",
+   "source": "contra id quod omni paci inest, aut contra id quod",
+   "reason": "9 words shared in a run (coverage 0.90).",
+   "links": [],
+   "toUnit": "III.20.27",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Grotius III.20.27 on the three ways peace is broken, cited.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1042,
+   "unit": "II.207",
+   "at": [
+    [
+     "n0",
+     1118,
+     1174
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.20.27",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "contra id, quod ex cuiusque pacis natura debet intelligi",
+   "source": "contra id quod ex pacis cujusque natura debet intelligi",
+   "reason": "7 words shared in a run (coverage 0.78).",
+   "links": [],
+   "toUnit": "III.20.27",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Same Grotius III.20.27 passage.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1043,
+   "unit": "II.208",
+   "at": [
+    [
+     "n0",
+     104,
+     183
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.21.4",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "a quo die mensura aliqua temporis incipere dicatur, eum diem intra mensuram non",
+   "source": "à quo die mensura aliqua temporis incipere dicitur, is dies intra mensuram non",
+   "reason": "10 words shared in a run (coverage 0.77).",
+   "links": [],
+   "toUnit": "III.21.4",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Grotius III.21.4 on the starting day, cited as III,21,5.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1044,
+   "unit": "II.210",
+   "at": [
+    [
+     "n0",
+     639,
+     662
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.16.13",
+   "page": "",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "F",
+   "passage": "nouos socios adsciscere",
+   "source": "novos socios adsciscere",
+   "reason": "Near the mention \"Grotio, qui de iur. belli et pac. II, 16, 13. et Ca\": 3 words shared.",
+   "links": [],
+   "toUnit": "II.16.13",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Heineccius follows Grotius II.16.13 on Saguntum and new allies.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1045,
+   "unit": "II.219",
+   "at": [
+    [
+     "n0",
+     540,
+     591
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.20.54",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "S",
+   "passage": "si non dedita fuerit, pro rupto se foedus habiturum",
+   "source": "Si non dedatur obses pro rupto se fœdus habiturum",
+   "reason": "7 words shared in a run (coverage 0.78).",
+   "links": [],
+   "toUnit": "III.20.54",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "Porsena's demand in Grotius III.20.54 wording, cited with obsides.",
+    "date": "2026-12-09"
+   }
+  },
+  {
+   "id": 1046,
+   "unit": "II.219",
+   "at": [
+    [
+     "n0",
+     630,
+     666
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.20.54",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "S",
+   "passage": "pignus pacis ex foedere restituerunt",
+   "source": "pignus pacis ex fœdere restituerunt",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "III.20.54",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "'Pignus pacis ex foedere restituerunt' in the same Grotius passage.",
+    "date": "2026-12-09"
+   }
+  }
+ ]
+}

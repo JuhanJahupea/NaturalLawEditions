@@ -2,6 +2,11 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.15 (2026-12-11)
+
+- The tables against Barbeyrac's *Devoirs* (printing of 1756), Pouilly's *Théorie des sentimens agréables* (Dublin 1749), the *Élémens du droit naturel* (1783) and the *Principes du droit politique* (1751) carry a `dating` header (`tools/source_dating.py`). The viewer names each source with its dates and says in each row card which text is later: the *Devoirs* first appeared in 1707; Burlamaqui cites Pouilly's Geneva edition of 1747; the *Élémens* are his lecture course, printed in 1783 after his death; the *Principes du droit politique* is a later text that repeats the edition, not a source of it. The catalogue gives Pouilly's *Théorie* its first date, 1747. The rows are unchanged.
+- 11 of the 19 rows on Barbeyrac's French of Cumberland (1744) name the § of Cumberland's Latin (1672) that the source passage translates (`repeats`, placed by hand: `tools/transcription/cum44_map.py`). Added on 2026-12-10 with the Cumberland edition.
+
 ## 1.14 (2026-11-20)
 
 - Page breaks: the working edition dropped the space between the two words around a break ("de ses|actions" read "sesactions"). 232 spaces restored (`tools/migrate_pb_spaces.py`). The page-break marker now holds its spaces inside its span, so the text the viewer shows without markers equals `text.json`. The offsets of 378 pass rows, 4 attributions and the English sentence spans moved with the text. A few breaks fall on stray marks of the scan («, signatures); a space stands there too.

@@ -1,0 +1,162 @@
+{
+ "format": "nle-edition/1",
+ "id": "heineccius-elementa-1738",
+ "version": "1.1",
+ "changed": "2026-12-09",
+ "author": "Johann Gottlieb Heineccius",
+ "title": "Elementa iuris naturae et gentium, commoda auditoribus methodo adornata",
+ "short": "Elementa iuris naturae et gentium · 1738",
+ "imprint": "Halae [Halle]: Impensis Orphanotrophei, 1738",
+ "date": "1738",
+ "lang": "la",
+ "witness": {
+  "copy": "Getty Research Institute (Internet Archive scan, archive.org gottlheineccii00hein)",
+  "contents": "Dedication to Prince Frederick of Denmark (scans 7–16), preface (17–32), Libri I–II (pp. 1–576, scans 37–612). Pp. 190–191, missing from the Getty copy, from the Naples copy (Google scan, archive.org bub_gb_QeiUgZDCT_4C, scans 224–225). The title page, the table of chapters and the index are left out.",
+  "note": "The base is the first edition, Halle 1738, the text George Turnbull translated (London 1741). The §§ are numbered through each book; the units follow the printed numbers."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/heineccius-elementa-1738/HEI38.json); reading text with long s resolved and line-end hyphens joined; spelling, accents and the abbreviations as printed. Catchwords, signatures and running heads are left out. The marginal summaries of a § stand as its margin. Notes of a §: Heineccius's notes (*), in order.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Ded",
+   "label": "Dedicatio",
+   "chapterTitle": "Dedicatio",
+   "unitLabel": "Dedicatio",
+   "unitMark": "",
+   "cite": "{prefix}, dedication{page}."
+  },
+  {
+   "key": "Praef",
+   "label": "Praefatio",
+   "chapterTitle": "Praefatio",
+   "unitLabel": "Praef. {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface, paragraph {n}{unnum}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I",
+   "label": "Liber I",
+   "chapters": true,
+   "unitLabel": "I § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. I, cap. {chap}, § {n}{page}."
+  },
+  {
+   "key": "II",
+   "label": "Liber II",
+   "chapters": true,
+   "unitLabel": "II § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. II, cap. {chap}, § {n}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "A Methodical System of Universal Law (London 1741), George Turnbull's translation of the Latin of 1738, edited by Thomas Ahnert and Peter Schröder (Liberty Fund, 2008), p. {page}. Sentence alignment by machine.",
+   "toggle": false
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek in the Latin, in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Grotius or Pufendorf (De officio, or De jure naturae et gentium in Barbeyrac's French of the 1688 text) answers the question of the section and Heineccius answers it differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "A source answers this question differently",
+   "sourceTag": "Source",
+   "baseTag": "Heineccius",
+   "family": "G"
+  }
+ ],
+ "reuse": {
+  "baseTag": "Heineccius",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   },
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "S",
+    "label": "Seneca",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Heineccius, Elementa iuris naturae et gentium · 1738",
+  "start": "I.1",
+  "searchPlaceholder": "Search, or go to I 31, II 120",
+  "unitsWord": "§§",
+  "chapterWord": "Caput",
+  "unnumberedLabel": "no number in 1738 print",
+  "unnumberedTitle": "The preface's paragraphs carry no numbers; the number counts them.",
+  "citeUnnumbered": " (unnumbered in 1738)",
+  "citePrefix": "Heineccius, Elementa iuris naturae et gentium (Halle 1738)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/gottlheineccii00hein/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "HEI38": {
+    "label": "Getty copy",
+    "pageMark": ""
+   },
+   "HEI38N": {
+    "label": "Naples copy",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bub_gb_QeiUgZDCT_4C/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^praef(?:atio)?\\.?\\s*(\\d+)$",
+    "id": "Praef.{1}"
+   },
+   {
+    "re": "^ded",
+    "id": "Ded"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:1|I)[\\s.,§]+(\\d+)$",
+    "id": "I.{1}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:2|II)[\\s.,§]+(\\d+)$",
+    "id": "II.{1}"
+   }
+  ]
+ }
+}

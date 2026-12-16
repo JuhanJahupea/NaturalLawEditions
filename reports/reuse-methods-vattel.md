@@ -1,6 +1,6 @@
 # Six instruments for text reuse: Vattel, *Droit des gens* II.12–17
 
-*Experiment report, 2026-12-16, on edition vattel-1773 1.19; point 7 and change 4 updated after the re-read of edition 1.20. Code in `tools/reuse_methods/`. Run data in `work/rm/`, not in the repository.*
+*Experiment report, 2026-12-16, on edition vattel-1773 1.19; point 7 and change 4 updated after the re-read of edition 1.21. Code in `tools/reuse_methods/`. Run data in `work/rm/`, not in the repository.*
 
 **Test bed.** 171 §§ of Vattel (1773 text, Book II, ch. 12–17, 223,000 characters) against five sources in full: Barbeyrac's Pufendorf (1734) and Grotius (1724) with notes, Burlamaqui's *Principes du droit politique* (1751) and *du droit naturel* (1747), Wolff's *Jus gentium* (1749, Latin). 13,584 source segments. The reference (R) is the project's 1,292 accepted reuse rows for these §§, read by LLM readers: 744 pairs of Vattel § and source locus.
 
@@ -42,7 +42,7 @@ All six together find 138 of R's 744 pairs (18.5%).
 1. Run S, ungapped BLAST, passim and LaBSE before the LLM reading, as a screen. They take minutes.
 2. Send pairs found by two or more instruments and absent from R to a blind reader. Drop pairs found by one instrument.
 3. Where the instruments hit several links of a chain, let the reader pick the closest wording and record the other links as the chain.
-4. Done for this slice (edition 1.20): the 287 unsupported possible rows were read again. 83 became match, 16 were rejected. The shares are close to those of possible rows in general, so missing instrument support does not single out bad rows.
+4. Done for this slice (edition 1.21): the 287 unsupported possible rows were read again. 83 became match, 16 were rejected. The shares are close to those of possible rows in general, so missing instrument support does not single out bad rows.
 5. Read Burlamaqui's *Principes du droit politique* IV.9 against *Droit des gens* II.12 as an intermediary for Grotius and Pufendorf.
 6. Keep the LLM reading for paraphrase, translation and short quotations. 606 of R's 744 pairs are beyond every instrument.
 

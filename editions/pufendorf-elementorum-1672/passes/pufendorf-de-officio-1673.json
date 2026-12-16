@@ -1,0 +1,3003 @@
+{
+ "format": "nle-pass/1",
+ "edition": "pufendorf-elementorum-1672",
+ "text": "pufendorf-de-officio-1673",
+ "date": "2026-12-14",
+ "textLayer": "The collection's edition pufendorf-de-officio-1673: vision transcription of the Rome copy of Lund 1673 (texts/pufendorf-de-officio-1673/).",
+ "table": {
+  "pass": "editions/pufendorf-elementorum-1672/passes/pufendorf-de-officio-1673.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more; a Grotius or De officio row gives way to a Cicero or Seneca row on the same words (tools/transcription/ele_shared.py)",
+   "F": "Near each mention of Pufendorf that no S row covers, word stems against the named work (tools/transcription/ele_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet (every F row, every S row of fewer than eight matched words, every Grotius or De officio row of fewer than twelve, a sample of the others): keep, weak (possible) or drop"
+  },
+  "description": "Where Pufendorf's De officio (1673) repeats the wording of the Elementorum (1672): the later text, not a source. status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Pufendorf)"
+ },
+ "rows": [
+  {
+   "id": 3000,
+   "unit": "Def.5.4",
+   "at": [
+    [
+     "t",
+     21,
+     53
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.12.3",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "tanquam propriæ ad nos pertinent",
+   "source": "tanquam propriæ ad nos pertinent",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.12.3",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "De officio I.12.3 repeats this definition of dominium with the same wording and argument.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3001,
+   "unit": "Def.7.4",
+   "at": [
+    [
+     "t",
+     444,
+     487
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.12.8",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "S",
+   "passage": "servitutes prædiorum urbanorum & rusticorum",
+   "source": "servitutes prædiorum urbanorum, & rusticorum",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.12.8",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.65,
+    "reason": "De officio I.12.8 repeats the division into praedial servitudes, urban and rustic.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3002,
+   "unit": "Def.7.4",
+   "at": [
+    [
+     "t",
+     521,
+     608
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.12.8",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "iter, actus, via, aquæductus, haustus aquæ, pecoris ad aquam appulsus, jus pascendi, &c",
+   "source": "iter, actus, via, aquæductus, aquæ haustus, pecoris ad aquam appulsus, jus pascendi, &c",
+   "reason": "11 words shared in a run (coverage 0.85).",
+   "links": [],
+   "toUnit": "I.12.8",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "The list of rustic servitudes repeats the De officio list in the same order.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3003,
+   "unit": "Def.9.0",
+   "at": [
+    [
+     "t",
+     26,
+     165
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "II.14.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "est valor personarum in vita communi, secundum quam aptæ sunt cum aliis personis exæquari aut comparari, eisq; vel antehaberi, vel postponi",
+   "source": "est valor personarum in vita communi, secundum quem aptæ sunt aliis personis exæquari aut comparari, eisq; vel antehaberi, vel postponi",
+   "reason": "19 words shared in a run (coverage 0.90).",
+   "links": [],
+   "toUnit": "II.14.1",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The definition of existimatio is repeated word for word in De officio.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3004,
+   "unit": "Def.9.1",
+   "at": [
+    [
+     "t",
+     1284,
+     1325
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "II.14.8",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "deficit vel ex mero statu, vel ex delicto",
+   "source": "deficit vel ex mero statu, vel ex delicto",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.14.8",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The sentence on loss of existimatio by status or by delict is repeated in De officio II.14.8.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3005,
+   "unit": "Def.9.1",
+   "at": [
+    [
+     "t",
+     2043,
+     2085
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "II.14.9",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "deficit, quando quis juxta leges ob certum",
+   "source": "deficit, quando quis juxta leges civiles ob certum",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.14.9",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "De officio II.14.9 repeats the loss of existimatio through infamy for a delict.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3006,
+   "unit": "Def.9.2",
+   "at": [
+    [
+     "t",
+     6,
+     54
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "II.14.11",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Existimatio intensiva est, secundum quam personæ",
+   "source": "Existimatio intensiva est, secundum quam personæ",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.14.11",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The definition of existimatio intensiva is repeated in De officio II.14.11.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3007,
+   "unit": "Def.9.2",
+   "at": [
+    [
+     "t",
+     78,
+     289
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "II.14.11",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "sibi invicem præferuntur, prout uni præ altero adsunt, queis aliorum animi ad exhibendum honorem permoveri solent. Est autem honor, qui intensioni existimationis respondet, proprie significatio judicii nostri de",
+   "source": "sibi invicem præferuntur, prout uni præ altero insunt, queis aliorũ animi ad exhibendum honorem permoveri solent. Est autem honor proprie significatio judicij nostri de",
+   "reason": "21 words shared in a run (coverage 0.75).",
+   "links": [],
+   "toUnit": "II.14.11",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The definition of honor is repeated in De officio II.14.11.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3008,
+   "unit": "Def.10.1",
+   "at": [
+    [
+     "t",
+     543,
+     634
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.14.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Heic enim usque adeo necessitas rei aut nobilitas usus primas semper non obtinet, ut potius",
+   "source": "Heic enim usq; adeo necessitas rei aut nobilitas usus primas semper non tenent; ut potius",
+   "reason": "13 words shared in a run (coverage 0.87).",
+   "links": [],
+   "toUnit": "I.14.4",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The passage on necessity and nobility of use is repeated in De officio I.14.4.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3009,
+   "unit": "Def.10.1",
+   "at": [
+    [
+     "t",
+     806,
+     872
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.14.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "raritas, quæ non parum commendatur, ubi ex locis longe remotis res",
+   "source": "raritas; quæ non parum commendatur, ubi ex locis remotis res",
+   "reason": "10 words shared in a run (coverage 0.91).",
+   "links": [],
+   "toUnit": "I.14.4",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The passage on raritas is repeated in De officio I.14.4.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3010,
+   "unit": "Def.10.1",
+   "at": [
+    [
+     "t",
+     2404,
+     2444
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.14.6",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "S",
+   "passage": "ex copia aut paucitate ementium, pecuniæ",
+   "source": "ex copia aut paucitate ementium, pecuniæ",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.14.6",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "Sudden price changes from the number of buyers, money, goods are in De officio I.14.6 and in Grotius.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3011,
+   "unit": "Def.10.3",
+   "at": [
+    [
+     "t",
+     33,
+     60
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.14.2",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "in vulgare & eminens. Illud",
+   "source": "in vulgare & eminens. Illud",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.14.2",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "The division of pretium into vulgare and eminens is repeated in De officio I.14.2.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3012,
+   "unit": "Def.10.3",
+   "at": [
+    [
+     "t",
+     538,
+     712
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.14.7",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "quas alter cum suis mutare velit, aut quæ alterius rei æquipolleant ; & in civitatibus, ubi variis cives statibus distinguuntur, complura hominum genera dari necesse est, quæ",
+   "source": "quas alter suis mutare vellet, aut quæ alterius rebus æquivalerent. Et in civitatibus cultis, ubi cives variis statibus distinguuntur, complura hominum genera dari necessum est, quæ",
+   "reason": "17 words shared in a run (coverage 0.68).",
+   "links": [],
+   "toUnit": "I.14.7",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The argument on exchange and cives of different statuses is repeated in De officio I.14.7.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3013,
+   "unit": "Def.10.3",
+   "at": [
+    [
+     "t",
+     1041,
+     1071
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.14.7",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "S",
+   "passage": "eminens certæ rei imponere, ad",
+   "source": "eminens certæ rei imponere, ad",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.14.7",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "The pretium eminens passage is repeated in De officio I.14.7.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3014,
+   "unit": "Def.11.3",
+   "at": [
+    [
+     "t",
+     274,
+     349
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.1.22",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "Ut adsit commodus locus, ubi ab aliis non possimus in actione impediri, aut",
+   "source": "ut adsit commodus locus, ubi non possimus ab aliis impediri, aut",
+   "reason": "9 words shared in a run (coverage 0.69).",
+   "links": [],
+   "toUnit": "I.1.22",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "The conditions of occasio (place) are repeated in De officio I.1.22.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3015,
+   "unit": "Def.11.3",
+   "at": [
+    [
+     "t",
+     392,
+     513
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.1.22",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Ut adsit commodum tempus, quo non sint obeunda negotia magis necessaria, & quo nos atque alii, qui ad actionem concurrunt",
+   "source": "ut adsit oportunum tempus, quo non sint obeunda negotia magis necessaria, quodq; item alijs, qui ad actionem concurrunt",
+   "reason": "14 words shared in a run (coverage 0.74).",
+   "links": [],
+   "toUnit": "I.1.22",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "The condition of suitable time is repeated in De officio I.1.22.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3016,
+   "unit": "Def.11.5",
+   "at": [
+    [
+     "t",
+     266,
+     306
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.3.9",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "media, sine quibus finis obtineri nequit",
+   "source": "media, sine quibus finis obtineri nequit",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.3.9",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "The maxim that who wills the end wills the means is a commonplace, though De officio has the same wording.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3017,
+   "unit": "Def.12.1",
+   "at": [
+    [
+     "t",
+     89,
+     156
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.2.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "vinculum juris, quo necessitate adstringimur alicujus rei præstandæ",
+   "source": "vinculum juris, quo necessitate adstingimur alicujus rei præstandæ",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [],
+   "toUnit": "I.2.3",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "The common definition of obligatio as vinculum juris is repeated in De officio I.2.3.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3018,
+   "unit": "Def.12.2",
+   "at": [
+    [
+     "t",
+     991,
+     1025
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.17.13",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "S",
+   "passage": "ubi utriq; simul satisfieri nequit",
+   "source": "ubi utriq; simul satisfieri nequit",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.17.13",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "De officio I.17.13 treats the same collision of obligations, but the phrase is short.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3019,
+   "unit": "Def.12.12",
+   "at": [
+    [
+     "t",
+     338,
+     382
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.15.1",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "S",
+   "passage": "circa res & actiones in commercium venientes",
+   "source": "circa res & actiones in commercium venientes",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.15.1",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "The distinction of contractus as pacts on things and actions in commerce is repeated in De officio I.15.1.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3020,
+   "unit": "Def.12.18",
+   "at": [
+    [
+     "t",
+     878,
+     918
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.9.10",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "dilucidis intervallis furor distinguitur",
+   "source": "dilucidis intervallis furor distinguitur",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.9.10",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "The exception for madmen in lucid intervals is repeated in De officio I.9.10.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3021,
+   "unit": "Def.12.19",
+   "at": [
+    [
+     "t",
+     2369,
+     2432
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.9.12",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "à contractu relilire liceat, vel alterum ad defectum supplendum",
+   "source": "à contractu resilire potest, vel alterum ad defectum supplendum",
+   "reason": "7 words shared in a run (coverage 0.78).",
+   "links": [],
+   "toUnit": "I.9.12",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Rescission or supplying the defect for an error about the thing is repeated in De officio I.9.12.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3022,
+   "unit": "Def.12.21",
+   "at": [
+    [
+     "t",
+     1153,
+     1237
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.9.15",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "velut tolli obligatio intelligetur, si non solvitur id, quod statim restitui debebat",
+   "source": "velut tolli obligatio intelligitur, si non solvitur id, quod statim restitui debebat",
+   "reason": "11 words shared in a run (coverage 0.92).",
+   "links": [],
+   "toUnit": "I.9.15",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The compensation clause is repeated in De officio I.9.15.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3023,
+   "unit": "Def.12.28",
+   "at": [
+    [
+     "t",
+     1266,
+     1295
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.1.17",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "neq; in se, neq; in sua causa",
+   "source": "neq; in se neq; in sua causa",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.1.17",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "'neque in se neque in sua causa' repeats De officio I.1.17 on imputation.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3024,
+   "unit": "Def.12.36",
+   "at": [
+    [
+     "t",
+     1559,
+     1662
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.9.19",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "rebus aut actionibus, in quæ jam alteri jus fuit quæsitum, cum tertio valide possum pacisci, nisi forte",
+   "source": "rebus aut actionibus nostris, in quas jam alteri jus fuit quæsitum, tertio valide promittere non possum, nisi forte",
+   "reason": "12 words shared in a run (coverage 0.71).",
+   "links": [],
+   "toUnit": "I.9.19",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Repeats De officio I.9.19 on promising about things already promised to another.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3025,
+   "unit": "Def.12.36",
+   "at": [
+    [
+     "t",
+     1691,
+     1858
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.9.19",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.82,
+   "status": "match",
+   "step": "S",
+   "passage": "Nam qui prioribus pactis jus suum jam in alium transtulerat, ipse utiq; nullum amplius tale jus reliquum habet, quod in tertium conferre possit. Ac nullo negotio omnia",
+   "source": "Nam qui prioribus promissis aut pactis jus suum in alterum jam transtulit, ipse utiq; nullum tale jus reliquum amplius habet, quod in tertium possit conferre. Ac nullo negotio omnia",
+   "reason": "20 words shared in a run (coverage 0.74).",
+   "links": [],
+   "toUnit": "I.9.19"
+  },
+  {
+   "id": 3026,
+   "unit": "Def.12.36",
+   "at": [
+    [
+     "t",
+     1907,
+     1944
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.9.19",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "in quo contraria priori disponerentur",
+   "source": "in quo contraria priori disponerentur",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.9.19",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Repeats De officio I.9.19 on contrary later pacts.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3027,
+   "unit": "Def.12.36",
+   "at": [
+    [
+     "t",
+     2092,
+     2137
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.9.19",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "S",
+   "passage": "tritum illud ; Qui prior tempore, potior jure",
+   "source": "tritum illud : qui prior tempore, potior jure",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.9.19",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.65,
+    "reason": "The maxim 'qui prior tempore potior jure' recurs in the same argument in De officio I.9.19.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3028,
+   "unit": "Def.12.37",
+   "at": [
+    [
+     "t",
+     88,
+     125
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.17.13",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "S",
+   "passage": "quando utriq; simul satisfieri nequit",
+   "source": "quando utriq; simul satisfieri nequit",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.17.13",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.65,
+    "reason": "Collision of obligations is treated in De officio I.17.13 with the same clause.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3029,
+   "unit": "Def.12.40",
+   "at": [
+    [
+     "t",
+     50,
+     153
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.11.1",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "religiosa, qua misericordiæ divinæ renunciamus, aut divinam in nos pœnam deposcimus, nisi verum dicamus",
+   "source": "religiosa, qua divinæ misericordiæ renunciamus, aut divinam pœnam in nos deposcimus, nisi verum dicamus",
+   "reason": "11 words shared in a run (coverage 0.79).",
+   "links": [],
+   "toUnit": "I.11.1",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The definition of the oath is repeated in De officio I.11.1.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3030,
+   "unit": "Def.12.40",
+   "at": [
+    [
+     "t",
+     1476,
+     1683
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.11.2",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.81,
+   "status": "match",
+   "step": "S",
+   "passage": "ut homines ad enunciandum verum aut præstanda promissa eo firmius adstringerentur metu divini Numinis, omnipotentis & omniscii, cujus iram, si scientes fallant per juramentum, in se invocant, ubi alias metus",
+   "source": "ut homines ad enunciandum verum, aut servandum promissum pactumvè eo firmius adstringantur metu divini Numinis omniscij & omnipotentis; cujus vindictam, si scientes fallant, per jusjurandum in se invocant, ubi alias metus",
+   "reason": "21 words shared in a run (coverage 0.72).",
+   "links": [],
+   "toUnit": "I.11.2"
+  },
+  {
+   "id": 3031,
+   "unit": "Def.12.41",
+   "at": [
+    [
+     "t",
+     71,
+     172
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.11.6",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "obligationem, sed obligationi in se firmæ velut accessorium quoddam vinculum supervenire. Semper enim",
+   "source": "obligationem ; sed obligationi in se validæ velut accessorium quoddam vinculum superveniunt. Semper enim",
+   "reason": "11 words shared in a run (coverage 0.85).",
+   "links": [],
+   "toUnit": "I.11.6",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "The oath as an accessory bond is repeated in De officio I.11.6.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3032,
+   "unit": "Def.12.41",
+   "at": [
+    [
+     "t",
+     263,
+     356
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.11.6",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "esset, nisi illicitum foret non præstare illud, quod supponitur, adeóq; jam antea obligaremur",
+   "source": "esset, nisi illicitum foret non præstare id, quod supponitur ; adeoq; nisi jam antea obligaremur",
+   "reason": "12 words shared in a run (coverage 0.92).",
+   "links": [],
+   "toUnit": "I.11.6"
+  },
+  {
+   "id": 3033,
+   "unit": "Def.12.42",
+   "at": [
+    [
+     "t",
+     13,
+     99
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.11.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "in juramentis formula illa, sub qua DEUS testis aut vindex invocatur, accommodanda est",
+   "source": "In juramentis formula illa, qua Deus, dum testis & vindex invocatur, describitur, accommodanda est",
+   "reason": "10 words shared in a run (coverage 0.77).",
+   "links": [],
+   "toUnit": "I.11.4",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The rule on the oath formula is repeated in De officio I.11.4.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3034,
+   "unit": "Def.12.42",
+   "at": [
+    [
+     "t",
+     215,
+     319
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.11.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "nomine, quam quod suæ ipsius, hoc est, (ex opinione jurantis) veræ religionis præceptis continetur. Inde",
+   "source": "nomine, quam quod suæ, i. e. ex opinione jurantis, veræ religionis præceptis continetur. Inde",
+   "reason": "12 words shared in a run (coverage 0.80).",
+   "links": [],
+   "toUnit": "I.11.4",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The oath by one's own religion is repeated in De officio I.11.4.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3035,
+   "unit": "Def.12.42",
+   "at": [
+    [
+     "t",
+     351,
+     376
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.11.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "quos ipse tamen pro veris",
+   "source": "quos ipse tamen pro veris",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.11.4",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Repeated in De officio I.11.4.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3036,
+   "unit": "Def.12.42",
+   "at": [
+    [
+     "t",
+     715,
+     794
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.11.9",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "cui juratur. Hujus enim præcipue, non jurantis causa juramentum præstatur. Unde",
+   "source": "cui juratur. Hujus enim præcipue, non jurantis causa juramentum præstatur. Unde",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.11.9",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "The oath serves the one to whom it is sworn, repeated in De officio I.11.9.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3037,
+   "unit": "Def.12.48",
+   "at": [
+    [
+     "t",
+     487,
+     515
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "II.13.4",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "malum aliquod molestum, quod",
+   "source": "malum aliquod molestum, quod",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.13.4",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "De officio II.13.4 repeats the definition of poena as a malum molestum inflicted on account of an earlier fault.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3038,
+   "unit": "Def.12.51",
+   "at": [
+    [
+     "t",
+     598,
+     625
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "II.1.5",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "S",
+   "passage": "neq; beneficio neq; injuria",
+   "source": "neq; beneficio neq; injuria",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.1.5",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "De officio II.1.5 repeats the wording about men neither known by benefit nor by injury.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3039,
+   "unit": "Def.12.54",
+   "at": [
+    [
+     "t",
+     132,
+     171
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.15.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "dividi possunt in beneficos, & onerosos",
+   "source": "dividi possunt in beneficos & onerosos",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.15.2",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De officio I.15.2 repeats this division of contracts into beneficent and onerous.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3040,
+   "unit": "Def.12.59",
+   "at": [
+    [
+     "t",
+     2643,
+     2907
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.15.13",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "sponsiones, quando eventus alicujus nondum notorii existentiam duorum alter adfirmat, alter negat, certo pignore utrinq; deposito, quod illi cedat, cujus adsertioni eventu congruere deprehensus fuerit. Item quælibet ludorum genera, in quibus aliquo pretio certatur",
+   "source": "sponsiones, quando eventus alicujus, nondum utrinq; notorij, existentiam alter affirmat, alter negat, certo pretio utrinq; deposito, quod illi cedat, cujus assertioni eventus congruere deprehensus fuerit. Huc pertinent omnia ludorum genera, in quibus aliquo pretio certatur",
+   "reason": "26 words shared in a run (coverage 0.76).",
+   "links": [],
+   "toUnit": "I.15.13",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De officio I.15.13 repeats the wagers and games passage.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3041,
+   "unit": "Def.12.59",
+   "at": [
+    [
+     "t",
+     2957,
+     3040
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.15.13",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "quando plures de re collatitia pecunia empta post sorte decernunt, cui soli ea tota",
+   "source": "quando plures de re, quam collatitia pecunia emunt, post forte decernunt, cui soli ea tota",
+   "reason": "11 words shared in a run (coverage 0.79).",
+   "links": [],
+   "toUnit": "I.15.13",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De officio I.15.13 repeats the lottery passage.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3042,
+   "unit": "Def.12.59",
+   "at": [
+    [
+     "t",
+     3097,
+     3288
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.15.13",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.91,
+   "status": "match",
+   "step": "S",
+   "passage": "dejecto in urnam certo tesserarum seu schedularum numero inanium & inscriptarum, pretio redimitur facultas easdem extrahendi, ita ut extrahens id accipiat, quod illarum inscriptio præ se fert",
+   "source": "dejecto in urnam certo tesserarum seu schedularum numero inscriptarum & inanium, pretio redimitur facultas easdem extrahendi , ita ut extrahens id accipiat, quod illarum inscriptio præ se fert",
+   "reason": "24 words shared in a run (coverage 0.92).",
+   "links": [],
+   "toUnit": "I.15.13"
+  },
+  {
+   "id": 3043,
+   "unit": "Def.13.0",
+   "at": [
+    [
+     "t",
+     20,
+     109
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.2.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "est decretum, quo superior sibi subjectum obligat, ut ad istius præscriptum actiones suas",
+   "source": "est decretum, quo superior sibi subjectum obligat, ut ad istius præscriptum actiones suas",
+   "reason": "13 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.2.2"
+  },
+  {
+   "id": 3044,
+   "unit": "Def.13.10",
+   "at": [
+    [
+     "t",
+     94,
+     233
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.2.6",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "tum legislatoris, tum legis ipsius. Quomodo enim obedientiam præstare quis possit, si neq; cui parere debeat, neq; ad quid teneatur noverit",
+   "source": "tum legislatoris, tum ipsius legis. Nemo enim obedientiam præstare valebit, si neq; cui parere debeat, neq; ad quid teneatur noverit",
+   "reason": "16 words shared in a run (coverage 0.76).",
+   "links": [],
+   "toUnit": "I.2.6",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De officio I.2.6 repeats the requirement of knowing the lawgiver and the law.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3045,
+   "unit": "Def.13.10",
+   "at": [
+    [
+     "t",
+     860,
+     898
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.2.6",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Civiles autem leges per promulgationem",
+   "source": "Civiles autem leges per promulgationem",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.2.6",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "De officio I.2.6 repeats the promulgation of civil laws.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3046,
+   "unit": "Def.13.10",
+   "at": [
+    [
+     "t",
+     912,
+     943
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.2.6",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "in qua de duobus constare debet",
+   "source": "In qua de duobus constare debet",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.2.6",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "De officio I.2.6 repeats the two points that must be clear in promulgation.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3047,
+   "unit": "Def.13.10",
+   "at": [
+    [
+     "t",
+     1020,
+     1062
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.2.6",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "quæ sit legis sententia. Prius cognoscitur",
+   "source": "quæ sit legis sententia. Prius cognoscitur",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.2.6",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "De officio I.2.6 repeats the second point, the meaning of the law, and how it is known.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3048,
+   "unit": "Def.13.10",
+   "at": [
+    [
+     "t",
+     1707,
+     1829
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.2.6",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "Ut autem sensus legis recte percipiatur, promulgantibus incumbit, quanta fieri potest perspicuitate uti. De quibus si quid",
+   "source": "Ut autem sententia legis recte percipiatur, promulgantibus incumbit, quanta fieri potest perspicuitate uti. Si quid",
+   "reason": "14 words shared in a run (coverage 0.82).",
+   "links": [],
+   "toUnit": "I.2.6",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.92,
+    "reason": "De officio I.2.6 repeats the sentence on the clear sense of the law almost word for word.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3049,
+   "unit": "Def.13.10",
+   "at": [
+    [
+     "t",
+     1895,
+     1964
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.2.6",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "aut illis, qui ad jus secundum illas dicendum publice sunt constituti",
+   "source": "aut illis, qui ad jus secundum leges dicendum publice sunt constituti",
+   "reason": "10 words shared in a run (coverage 0.91).",
+   "links": [],
+   "toUnit": "I.2.6",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De officio I.2.6 repeats the sentence on interpretation by the lawgiver or judges.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3050,
+   "unit": "Def.13.11",
+   "at": [
+    [
+     "t",
+     735,
+     754
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.17.11",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "S",
+   "passage": "in quos ratio legis",
+   "source": "in quos ratio legis",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.17.11",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.5,
+    "reason": "De officio I.17.11 has the similar idea that a law's scope follows its ratio.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3051,
+   "unit": "Def.17.0",
+   "at": [
+    [
+     "t",
+     33,
+     95
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.2.13",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quæ ex proæresi recte adplicatur ad personam, cui illa debetur",
+   "source": "quæ ex proæresi, seu à sciente & volente adplicatur ad personam, cui illa debetur",
+   "reason": "9 words shared in a run (coverage 0.90).",
+   "links": [],
+   "toUnit": "I.2.13",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "De officio I.2.13 repeats the definition of actio justa.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3052,
+   "unit": "Def.17.1",
+   "at": [
+    [
+     "t",
+     478,
+     506
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.2.13",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "ad personam cui illa debetur",
+   "source": "ad personam, cui illa debetur",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.2.13",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "De officio I.2.13 repeats the idea of applying the action rightly to the person to whom it is owed.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3053,
+   "unit": "Def.17.3",
+   "at": [
+    [
+     "t",
+     60,
+     104
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.15.1",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "circa res & actiones in commercium venientes",
+   "source": "circa res & actiones in commercium venientes",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.15.1",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "De officio I.15.1 repeats the definition of contracts as about things and actions in commerce.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3054,
+   "unit": "Def.18.11",
+   "at": [
+    [
+     "t",
+     613,
+     651
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.17.1",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "nisi ex signis in sensus incurrentibus",
+   "source": "nisi ex actibus & signis in sensus incurrentibus",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.17.1",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "De officio I.17.1 repeats the point that another's will is known only from signs that meet the senses.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3055,
+   "unit": "Def.18.17",
+   "at": [
+    [
+     "t",
+     228,
+     265
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.17.13",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "affirmativum præceptum cedit negativo",
+   "source": "Affirmativum præceptum cedit negativo",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.17.13",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "De officio I.17.13 repeats the rule that an affirmative precept gives way to a negative one.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3056,
+   "unit": "Def.21.4",
+   "at": [
+    [
+     "t",
+     452,
+     580
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "II.13.9",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Quorum prius effici potest, si vel tollatur qui deliquit, vel si vires nocendi auferantur, vel si malo suo dedoceatur delinquere",
+   "source": "Quorum prius obtinetur, si vel tollatur, qui peccavit, vel vires nocendi, salva vita, ipsi adimantur; vel si malo suo dedoceatur delinquere",
+   "reason": "14 words shared in a run (coverage 0.70).",
+   "links": [],
+   "toUnit": "II.13.9",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De officio II.13.9 repeats the three ways of preventing future harm from the wrongdoer.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3057,
+   "unit": "Def.21.11",
+   "at": [
+    [
+     "t",
+     120,
+     183
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "II.13.17",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "quod in uno plectitur delictum, alteri citra gravissimam causam",
+   "source": "quod in uno vindicatur delictum, alteri citra gravissimam causam",
+   "reason": "8 words shared in a run (coverage 0.89).",
+   "links": [],
+   "toUnit": "II.13.17",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De officio II.13.17 repeats equality in punishing the same offence.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3058,
+   "unit": "Ax.1.0",
+   "at": [
+    [
+     "t",
+     10,
+     98
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.1.17",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Quælibet actio ad normam moralem dirigibilis, quam penes aliquem est fieri vel non fieri",
+   "source": "quælibet actio, directionis humanæ capax, quam penes aliquem est fieri vel non fieri",
+   "reason": "10 words shared in a run (coverage 0.71).",
+   "links": [],
+   "toUnit": "I.1.17",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De officio I.1.17 repeats the axiom of imputation.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3059,
+   "unit": "Ax.1.8",
+   "at": [
+    [
+     "t",
+     491,
+     514
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.1.27",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "alter agere non poterat",
+   "source": "alter agere non poterat",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.1.27",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "De officio I.1.27 gives a similar list of ways another's act is imputed to us.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3060,
+   "unit": "Obs.1.9",
+   "at": [
+    [
+     "t",
+     1195,
+     1225
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.1.8",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "ignorat, quæ nec scire poterat",
+   "source": "ignorat, quæ nec scire poterat",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.1.8",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "De officio I.1.8 repeats the division of ignorance, here 'ignorat quae nec scire poterat'.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3061,
+   "unit": "Obs.2.2",
+   "at": [
+    [
+     "t",
+     433,
+     465
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.1.16",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "quod voluntas pro præsenti statu",
+   "source": "quod voluntas pro præsenti statu",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.1.16",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "De officio I.1.16 repeats the account of mixed actions and the will in its present state.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3062,
+   "unit": "Obs.2.4",
+   "at": [
+    [
+     "t",
+     541,
+     655
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.1.16",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.89,
+   "status": "match",
+   "step": "S",
+   "passage": "ab extrinseco principio validiore adigitur quis membra sua adplicare, ita ut aversationem ac dissensum suum signis",
+   "source": "ab extrinseco principio validiore adigitur membra sua adplicare, ita ut aversationem & dissensum suum signis",
+   "reason": "14 words shared in a run (coverage 0.88).",
+   "links": [],
+   "toUnit": "I.1.16"
+  },
+  {
+   "id": 3063,
+   "unit": "Obs.2.5",
+   "at": [
+    [
+     "t",
+     85,
+     118
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.1.9",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "pluribus objectis propositis unum",
+   "source": "pluribus objectis propositis unum",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.1.9",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "De officio I.1.9 repeats the definition of freedom as choosing one of several objects.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3064,
+   "unit": "Obs.2.7",
+   "at": [
+    [
+     "t",
+     734,
+     756
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.1.11",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "bonum in genere semper",
+   "source": "bonum in genere semper",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.1.11",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "De officio I.1.11 repeats that the will always seeks the good in general.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3065,
+   "unit": "Obs.2.8",
+   "at": [
+    [
+     "t",
+     384,
+     407
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.1.9",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "impulsu ad agendum sese",
+   "source": "impulsu ad agendum sese",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.1.9",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "De officio I.1.9 repeats the will moving itself by an inner impulse.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3066,
+   "unit": "Obs.3.1",
+   "at": [
+    [
+     "t",
+     29,
+     59
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.3.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "cum omnibus animantibus, queis",
+   "source": "cum omnibus animantibus, queis",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.3.2",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De officio I.3.2 repeats the opening sentence on self-love shared with animals.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3067,
+   "unit": "Obs.3.1",
+   "at": [
+    [
+     "t",
+     94,
+     209
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.3.2",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "ut se maxime amet, seipsum studeat omni ratione conservare quæ bona sibi videntur adquirere nitatur, mala repellere",
+   "source": "ut se ipso nihil habeat carius, seipsum studeat omnibus modis conservare; ut quæ bona sibi videntur adquirere, mala repellere",
+   "reason": "11 words shared in a run (coverage 0.65).",
+   "links": [],
+   "toUnit": "I.3.2",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "De officio repeats the self-preservation clause almost word for word.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3068,
+   "unit": "Obs.4.0",
+   "at": [
+    [
+     "t",
+     992,
+     1028
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.5.9",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "cautio de non offendendo in posterum",
+   "source": "cautio de non offendendo in posterum",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.5.9",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Phrase appears in a table of contents; De officio I.5.9 uses it in a related topic but the link is thin.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3069,
+   "unit": "Obs.4.3",
+   "at": [
+    [
+     "t",
+     485,
+     724
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.3.11",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "servandam, tanquam medium non ex arbitrio hominum inventum, ac ex eorum libidine mutabile, sed expresse ab ipso DEO huic fini adsequendo constitutum. Qui enim alicui pro imperio injungit finem, censetur quoque eundem obligasse ad usurpanda",
+   "source": "servandam, tanquam medium non ex arbitrio hominum inventum, ac ex eorum libidine mutabile, sed expresse ab ipso Deo huic fini procurando constitutum. Qui enim obligat ad finem, censetur quoq; eundem obligasse ad usurpanda",
+   "reason": "29 words shared in a run (coverage 0.83).",
+   "links": [],
+   "toUnit": "I.3.11",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "De officio I.3.11 repeats the argument on God's obligation to observe the law of nature word for word.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3070,
+   "unit": "Obs.4.6",
+   "at": [
+    [
+     "t",
+     2366,
+     2761
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.5.21",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Sic in naufragio, ubi tabulam ego occupavi duorum non capacem, si quis adnatans eidem se quoq; injicere velit, me simul secum perditurus, nihil obstat, quo minus quavis violentia eundem à me rejiciam. Sic quando duobus fugientibus hostis necem intentans instat, unus vel ponte post se dejecto, vel porta clausa alterum in præsenti vitæ periculo destituere potest, si uterq; simul servari nequeat",
+   "source": "Sic in naufragio, ubi ego tabulam occupavi duorum non capacem, si quis adnatans eidem quoq; se velit injicere, me simul secum perditurus, potero eum quavis violentia à tabula repellere. Sic quando duobus fugientibus hostis necem intentans instat, unus vel porta post se clausa, vel ponte dejecto alterum in periculo vitæ destituere potest, si uterq; simul servari nequeat",
+   "reason": "39 words shared in a run (coverage 0.64).",
+   "links": [],
+   "toUnit": "I.5.21",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Plank and fleeing-men examples are repeated almost verbatim in De officio I.5.21.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3071,
+   "unit": "Obs.4.6",
+   "at": [
+    [
+     "t",
+     2773,
+     2863
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.5.22",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "si robustior aliquis mortem intentans me persequatur, ac in via, qua fugiendum, forte quis",
+   "source": "si robustior mortem intentans me persequatur, ac in angusta via, qua fugiendum, forte quis",
+   "reason": "13 words shared in a run (coverage 0.93).",
+   "links": [],
+   "toUnit": "I.5.22",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "De officio I.5.22 repeats the robust pursuer and narrow path case.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3072,
+   "unit": "Obs.4.6",
+   "at": [
+    [
+     "t",
+     2919,
+     3028
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.5.22",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "admonitus non cesserit, aut id temporis locíve angustia non admiserit ; licebit sane illum prosternere, & per",
+   "source": "admonitus non cesserit, aut id temporis locivè angustia non admiserit, licebit illum prosternere, & per",
+   "reason": "14 words shared in a run (coverage 0.93).",
+   "links": [],
+   "toUnit": "I.5.22",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "The 'admonitus non cesserit ... prosternere' wording is repeated in De officio I.5.22.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3073,
+   "unit": "Obs.4.6",
+   "at": [
+    [
+     "t",
+     3291,
+     3363
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.5.22",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "At vero si quis petulanter aut inhumane mihi obstiterit, & viam fugiendi",
+   "source": "At vero si quis petulanter vel inhumane mihi obstiterit, & viam fugiendi",
+   "reason": "10 words shared in a run (coverage 0.91).",
+   "links": [],
+   "toUnit": "I.5.22",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "The petulant obstructor case is repeated in De officio I.5.22 in compressed form.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3074,
+   "unit": "Obs.4.6",
+   "at": [
+    [
+     "t",
+     3506,
+     3571
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.5.20",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "in naufragio plures in cymbam insilierint, quam illa ferre possit",
+   "source": "in naufragio plures in scapham insiluerint, quam illa ferre possit",
+   "reason": "8 words shared in a run (coverage 0.80).",
+   "links": [],
+   "toUnit": "I.5.20",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The overloaded boat passage is repeated in De officio I.5.20.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3075,
+   "unit": "Obs.4.6",
+   "at": [
+    [
+     "t",
+     3701,
+     3771
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.5.20",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "ducendi, qui projiciantur ; si quis sortiri detrectaverit, tanquam qui",
+   "source": "ducendi, qui projiciantur : & si quis sortis periculum subire detrectaverit, tanquam qui",
+   "reason": "8 words shared in a run (coverage 0.89).",
+   "links": [],
+   "toUnit": "I.5.20",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "The lots for the overloaded boat passage is repeated in De officio I.5.20.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3076,
+   "unit": "Obs.4.10",
+   "at": [
+    [
+     "t",
+     4344,
+     4495
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.5.4",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "indignatione malorum, quæ humana ipsum societate inutilem non erant redditura, vel metu cruciatuum, queis fortiter toleratis exemplo suo prodesse aliis",
+   "source": "indignatione malorum, quæ humanæ ipsos societati erubescendos non erant redditura, vel metu dolorum, queis fortiter toleratis exemplo suo prodesse aliis",
+   "reason": "15 words shared in a run (coverage 0.75).",
+   "links": [],
+   "toUnit": "I.5.4",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "The suicide-reasons list is repeated in De officio I.5.4.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3077,
+   "unit": "Obs.4.11",
+   "at": [
+    [
+     "t",
+     1162,
+     1248
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.5.6",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "bona, quæ natura aut industria nobis dedit, frustra essent concessa, si alteri injuste",
+   "source": "bona, quæ natura aut industria nobis peperit, frustra forent concessa, si alteri injuste",
+   "reason": "10 words shared in a run (coverage 0.77).",
+   "links": [],
+   "toUnit": "I.5.6",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "The argument that goods would be granted in vain without defensive force is repeated in De officio I.5.6.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3078,
+   "unit": "Obs.4.16",
+   "at": [
+    [
+     "t",
+     471,
+     512
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.5.8",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Idq; non solum si vitam meam impetat, sed",
+   "source": "Idq́; non solum si vitam meam impetat, sed",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.5.8",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "The 'non solum si vitam meam impetat' clause is repeated in De officio I.5.8.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3079,
+   "unit": "Obs.4.22",
+   "at": [
+    [
+     "t",
+     373,
+     501
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.7.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "aut tenuis fortuna per se ad id condemnat, ut deterioris conditionis circa fruitionem communis inter homines juris sit quam alii",
+   "source": "aut tenuis fortuna per se ad id condemnat, ut deterioris conditionis circa fruitionem communis juris sit, quam alij",
+   "reason": "18 words shared in a run (coverage 0.90).",
+   "links": [],
+   "toUnit": "I.7.2"
+  },
+  {
+   "id": 3080,
+   "unit": "Obs.4.22",
+   "at": [
+    [
+     "t",
+     546,
+     580
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.3.8",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "S",
+   "passage": "commodum societatis humanæ membrum",
+   "source": "commodum societatis humanæ membrum",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.3.8",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "The distinctive phrase 'commodum societatis humanæ membrum' is repeated in De officio I.3.8.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3081,
+   "unit": "Obs.4.22",
+   "at": [
+    [
+     "t",
+     2553,
+     2611
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.7.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "idq; si quantitas rei permittat, quantum quisq; velit. Sin",
+   "source": "idq; si quantitas re, permittat, quantum quisq; velit. Sin",
+   "reason": "8 words shared in a run (coverage 0.89).",
+   "links": [],
+   "toUnit": "I.7.4",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "The rule for common use of indivisible things is repeated in De officio I.7.4.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3082,
+   "unit": "Obs.4.22",
+   "at": [
+    [
+     "t",
+     2657,
+     2690
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.7.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "proportionate ad numerum utentium",
+   "source": "proportionate ad numerum utentium",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.7.4",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Same equality passage repeated in De officio I.7.4.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3083,
+   "unit": "Obs.4.22",
+   "at": [
+    [
+     "t",
+     2702,
+     2768
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.7.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "neq; dividi, neq; communiter haberi possit, usus ejus vel alternus",
+   "source": "neq; dividi res, neq; communiter haberi possit, usus ejus sit vel alternus",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.7.4",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Alternating use of indivisible things is repeated in De officio I.7.4.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3084,
+   "unit": "Obs.4.29",
+   "at": [
+    [
+     "t",
+     724,
+     895
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.9.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "ego ex pacto quid præstiterim, altero fidem fallente, mea mihi frustra res aut opera periit ; sin vero nihil adhuc præstiti, nihilominus rationes meas turbari molestum est",
+   "source": "ego ex pacto aliquid præstiterim, altero fidem fallente, mea mihi res aut opera frustra periit. Sin vero nihil adhuc præstiti, rationes tamen, & destinata mea turbari molestum est",
+   "reason": "21 words shared in a run (coverage 0.81).",
+   "links": [],
+   "toUnit": "I.9.3"
+  },
+  {
+   "id": 3085,
+   "unit": "Obs.4.32",
+   "at": [
+    [
+     "t",
+     271,
+     371
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "II.1.10",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "nullum pactum aut promissum intercedere debere inter arbitrum & partes, cujus vi teneatur in gratiam",
+   "source": "nullum pactum aut promissum intercedere debet inter arbitrum & partes, cujus vi pronunciare in gratiam",
+   "reason": "12 words shared in a run (coverage 0.86).",
+   "links": [],
+   "toUnit": "II.1.10",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "De officio II.1.10 repeats the rule against a pact between arbiter and parties.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3086,
+   "unit": "Obs.4.33",
+   "at": [
+    [
+     "t",
+     827,
+     877
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.8.6",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "est, ut præcise tantum reddamus, quanti fuit, quod",
+   "source": "est, ut præcise tantum reddamus, quanti id fuit, quod",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.8.6",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "The gratitude clause is repeated in De officio I.8.6.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3087,
+   "unit": "Obs.4.34",
+   "at": [
+    [
+     "t",
+     11,
+     79
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.10.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Ne quis signis ad exprimenda animi sensa institutis alterum decipiat",
+   "source": "ne quis sermone, aut aliis signis ad exprimenda animi sensa institutis alterum decipiat",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.10.1",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The rule against deceiving through signs is repeated in De officio I.10.1.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3088,
+   "unit": "Obs.4.34",
+   "at": [
+    [
+     "t",
+     2789,
+     2822
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.10.7",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "obligatio perfecta aut imperfecta",
+   "source": "obligatio perfecta aut imperfecta",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.10.7",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "The definition of moral truth is repeated in De officio I.10.7.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3089,
+   "unit": "Obs.4.35",
+   "at": [
+    [
+     "t",
+     333,
+     366
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.10.7",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "S",
+   "passage": "obligatio perfecta aut imperfecta",
+   "source": "obligatio perfecta aut imperfecta",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.10.7",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "The obligation to express one's mind is repeated in De officio I.10.7.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3090,
+   "unit": "Obs.4.36",
+   "at": [
+    [
+     "t",
+     409,
+     434
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.10.10",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "à communi usu abhorrentem",
+   "source": "à communi usu abhorrentem",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.10.10",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Phrase shared with De officio I.10.10, but the point differs somewhat.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3091,
+   "unit": "Obs.5.3",
+   "at": [
+    [
+     "t",
+     2083,
+     2116
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "II.2.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "invito peregre abire aut secubare",
+   "source": "invito peregre abire aut secubare",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.2.4",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "The wife may not leave without her husband's consent: De officio II.2.4 repeats the wording.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3092,
+   "unit": "Obs.5.4",
+   "at": [
+    [
+     "t",
+     501,
+     527
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "II.2.3",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "humano generi aut civitati",
+   "source": "humano generi, aut civitati",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.2.3",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "The celibate's usefulness to mankind or the state is repeated in De officio II.2.3.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3093,
+   "unit": "Obs.5.16",
+   "at": [
+    [
+     "t",
+     914,
+     950
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "II.7.5",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "hostium ad communem defensionem opus",
+   "source": "hostium ad communem defensionem opus",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.7.5",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "The sovereign's power to unite and arm citizens is repeated in De officio II.7.5.",
+    "date": "2026-12-14"
+   }
+  },
+  {
+   "id": 3094,
+   "unit": "Obs.5.18",
+   "at": [
+    [
+     "t",
+     1102,
+     1126
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "II.13.4",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "S",
+   "passage": "pœnæ rationem non habent",
+   "source": "pœnæ rationem non habent",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.13.4",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.65,
+    "reason": "Harms in war are not punishments: De officio II.13.4 repeats the point.",
+    "date": "2026-12-14"
+   }
+  }
+ ]
+}

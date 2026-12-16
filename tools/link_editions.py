@@ -104,5 +104,61 @@ for entry in cat['reuse']:
         json.dump(tb, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
     if n: entry['repeats'] = ed
     print(entry['path'], 'rows', len(tb['rows']), 'repeat', ed, dict(n))
+# A text that translates an edition (Barbeyrac's Devoirs, DEV56, translates Pufendorf's De officio 1673 § by §) carries reuse into
+# that edition too: a row whose source passage is the translated author's text gets `repeats` with route "translation" and the
+# unit of the edition its locus translates (tools/transcription/off_map.py). Rows on Barbeyrac's notes, prefaces and discourses,
+# and on the §§ his French adds (I.5 §§ 3-9), get none. DEV56 marks only §§ 1-5 of I.13: its § 5 goes to I.13.5.
+# Barbeyrac's Grotius (GRO24) translates Grotius's De iure belli ac pacis (1646) the same way (tools/transcription/jbp_map.py);
+# rows on Barbeyrac's notes (a locus with "n.") and on his preface get none.
+import sys
+sys.path.insert(0, os.path.join(ROOT, 'tools', 'transcription'))
+import off_map, jbp_map
+TRANSLATED = {'pufendorf-devoirs-barbeyrac-1756': ('pufendorf-de-officio-1673', off_map.dev56, ('text', 'pufendorf_text', 'pufendorf_preface')),
+              'grotius-barbeyrac-1724': ('grotius-de-jure-belli-1646', jbp_map.gro24, ('text', None))}
+for tid, (ed, tomap, parts) in TRANSLATED.items():
+    if ed not in editions: continue
+    T = load(os.path.join(ROOT, editions[ed]['path'], 'text.json')); inv = {}
+    for u in T['units']:
+        for loc in tomap(u['id']): inv.setdefault(loc, u['id'])
+    for entry in cat['reuse']:
+        if entry['to'] != tid: continue
+        path = os.path.join(ROOT, entry['path']); tb = load(path); n = 0
+        for r in tb['rows']:
+            r.pop('repeats', None)
+            uid = inv.get(r['locus'])
+            if uid and r.get('sourcePart', 'text') in parts:
+                r['repeats'] = {'edition': ed, 'unit': uid, 'route': 'translation', 'score': 1.0}; n += 1
+        tb['repeatsNote'] = ('repeats: the unit of %s that the source passage translates (route "translation": the locus of the '
+                             "translation's §, tools/transcription/%s). Rows on the translator's notes, prefaces and additions have none.") % (ed, tomap.__module__ + '.py')
+        tb = {k: v for k, v in tb.items() if k != 'rows'} | {'rows': tb['rows']}
+        with open(path, 'w', encoding='utf-8') as f:
+            json.dump(tb, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
+        if n: entry['repeats'] = ed
+        print(entry['path'], 'rows', len(tb['rows']), 'translate', ed, n)
+# Barbeyrac's Cumberland (CUM44, 1744) has no § marks in its text layer: its rows are placed by hand (tools/transcription/cum44_map.py).
+import cum44_map
+for path_rel, rows in cum44_map.ROWS.items():
+    ed = 'cumberland-de-legibus-1672'
+    if ed not in editions: continue
+    entry = next(e for e in cat['reuse'] if e['path'] == path_rel); path = os.path.join(ROOT, path_rel); tb = load(path); n = 0
+    for r in tb['rows']:
+        r.pop('repeats', None); uid = rows.get(str(r['id']))
+        if uid: r['repeats'] = {'edition': ed, 'unit': uid, 'route': 'translation', 'score': 1.0}; n += 1
+    tb['repeatsNote'] = ('repeats: the unit of %s that the source passage translates (route "translation": placed by hand, '
+                         "tools/transcription/cum44_map.py). Rows on the translator's preliminary discourse and notes have none.") % ed
+    tb = {k: v for k, v in tb.items() if k != 'rows'} | {'rows': tb['rows']}
+    with open(path, 'w', encoding='utf-8') as f:
+        json.dump(tb, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
+    if n: entry['repeats'] = ed
+    print(path_rel, 'rows', len(tb['rows']), 'translate', ed, n)
+# Tables whose source text is dated after the edition: the `dating` header (tools/source_dating.py).
+import source_dating
+for entry in cat['reuse']:
+    path = os.path.join(ROOT, entry['path']); tb = load(path)
+    if not source_dating.apply(tb): continue
+    tb = {k: v for k, v in tb.items() if k != 'rows'} | {'rows': tb['rows']}
+    with open(path, 'w', encoding='utf-8') as f:
+        json.dump(tb, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
+    print(entry['path'], 'dating', 'set' if 'dating' in tb else 'removed')
 with open(os.path.join(ROOT, 'catalogue.json'), 'w', encoding='utf-8') as f:
     json.dump(cat, f, ensure_ascii=False, indent=2); f.write('\n')

@@ -7,7 +7,18 @@ B = WORK
 R = ROOT
 IA = {'GRO24T1': 'le-droit-de-la-guerre-t-1-grotius', 'GRO24T2': 'le-droit-de-la-guerre-t-2',
       'PUF34T1': 'ledroitdelanatur01pufe', 'PUF34T2': 'ledroitdelanatur02pufe',
-      'DEV56T1': 'bub_gb_dDKCHraV9BoC', 'DEV56T2': 'bub_gb_unXpgRJJud0C'}
+      'DEV56T1': 'bub_gb_dDKCHraV9BoC', 'DEV56T2': 'bub_gb_unXpgRJJud0C', 'OFF73': 'bub_gb_ogpvvNQzwfwC', 'JBP46': 'bub_gb_9GTcjhD3wRgC',
+      'HEI38': 'gottlheineccii00hein', 'HEI38N': 'bub_gb_QeiUgZDCT_4C',
+      'CUM72': 'delegibusnaturae00cumb', 'CUM72M': 'delegibusnatura00cumbgoog', 'MAX27': 'treatiseoflawsof00cumbuoft',
+      'CAR24': 'bim_eighteenth-century_s-puffendorfii-de-offic_pufendorf-samuel-freih_1724', 'ELE72': 'samuelispufendor00pufe'}
+# volumes transcribed from a first scan other than 1 (the leaves before it are the binding and blank leaves)
+FIRST = {'JBP46': 9, 'HEI38': 5, 'MAX27': 205}
+# archive.org volumes of which only some scans are transcribed (pages missing from the base copy)
+PART = {'HEI38N', 'CUM72', 'CUM72M', 'CAR24', 'ELE72'}
+# volumes whose scan numbers are not the item's images
+SCANNOTE = {'ELE72': 'scan = page of the item\'s PDF; image n (0-based) is scan n up to 245 and scan n - 2 after it (images 246-247 repeat scans 244-245)'}
+# volumes from MDZ, of which only some canvases are transcribed (scan = MDZ canvas)
+MDZ = {'OFF73B': 'bsb11706778', 'THO88': 'bsb10047156'}
 KEYS = ['scan', 'kind', 'page', 'head', 'margin', 'body', 'notes', 'catch', 'catch_notes', 'sig', 'notes_scan']
 tid, vols = sys.argv[1], sys.argv[2:]
 os.makedirs('%s/texts/%s' % (R, tid), exist_ok=True)
@@ -17,14 +28,21 @@ for vol in vols:
         d = json.load(open(f))
         p = {k: d.get(k, '' if k not in ('margin', 'notes') else []) for k in KEYS}
         p['scan'] = int(d['scan'])
+        if 'repeat_of' in d: p['repeat_of'] = d['repeat_of']
         p['margin'] = [m if isinstance(m, dict) else {'mark': '', 'text': str(m)} for m in p['margin']]
         p['notes'] = [{'mark': n.get('mark', ''), 'sec': n.get('sec', ''), 'by': n.get('by', ''), 'text': n.get('text', '')} for n in p['notes']]
         pages.append(p)
     scans = [p['scan'] for p in pages]
-    assert scans == list(range(1, len(scans) + 1)), (vol, 'gap')
-    out = {'format': 'nle-transcription/1', 'text': tid, 'volume': vol,
-           'scan': {'source': 'archive.org', 'item': IA[vol], 'url': 'https://archive.org/details/' + IA[vol], 'pages': len(pages)},
-           'pages': pages}
+    if vol in MDZ:
+        src = {'source': 'MDZ', 'item': MDZ[vol], 'url': 'https://www.digitale-sammlungen.de/view/' + MDZ[vol], 'pages': len(pages)}
+    elif vol in PART:
+        src = {'source': 'archive.org', 'item': IA[vol], 'url': 'https://archive.org/details/' + IA[vol], 'pages': len(pages), 'scans': scans}
+        if vol in SCANNOTE: src['note'] = SCANNOTE[vol]
+    else:
+        f0 = FIRST.get(vol, 1)
+        assert scans == list(range(f0, f0 + len(scans))), (vol, 'gap')
+        src = {'source': 'archive.org', 'item': IA[vol], 'url': 'https://archive.org/details/' + IA[vol], 'pages': len(pages)}
+    out = {'format': 'nle-transcription/1', 'text': tid, 'volume': vol, 'scan': src, 'pages': pages}
     with open('%s/texts/%s/%s.json' % (R, tid, vol), 'w', encoding='utf-8') as f:
         json.dump(out, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
     print(vol, len(pages), 'pages', sum(1 for p in pages if p['body']), 'with body', sum(len(p['notes']) for p in pages), 'notes')

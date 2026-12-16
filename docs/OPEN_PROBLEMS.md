@@ -1,0 +1,84 @@
+# Open problems
+
+Cases left open when an edition was finished. None has been worked on since. Newest first.
+
+## Thomasius, *Institutiones jurisprudentiae divinae* 1688 (version 1.0, 2026-12-15)
+
+- "Deus" set in small capitals inside italic passages (scan 852 "DEUM") is transcribed both as "DEUM" and as "Deum", in or out of the italics. Not made uniform.
+- Four marks of doubt are left in the transcription, on scans 49, 348, 542 and 789.
+- The German pages of the Dissertatio (scans 77–94) are in Fraktur. The MDZ OCR fails there, so the QC against the OCR does not check them; the second reading is their only check.
+- Two § numbers are misprinted and kept as printed: II.1.151 ("§. 51."), III.2.230 ("§. 203."). The unit ids follow the sequence.
+- The later editions (Halle 1694 to 1730) were not collated. Ahnert's notes name some of the changes; scans are listed in `provenance/PLAN.md`.
+- Ahnert follows a later edition at I.1.75 (his note 10). Other places where he does so may stand among the translation flags.
+- The reuse tables cover 7 of Thomasius's 59 mentions of Grotius and 1 of his 28 mentions of Pufendorf.
+- The Digest, which Thomasius cites, was not compared. The collection holds Book I only.
+
+## Hutcheson, *Philosophiae moralis institutio compendiaria* 1745 (version 1.0, 2026-12-15)
+
+- The base is Turco's text from the OLL PDF, not a print. No scan of 1745 was found. The text was checked against the Dublin reprint of 1787 by OCR collation, not read word by word.
+- The 1742 readings are Turco's. They were not checked against a 1742 copy (Boston copy, archive.org philosophiaemora00hutc). Turco leaves most changes of style unmarked.
+- Six readings inside Turco's 1742 text look like misprints and were corrected without a scan (sempre, servavetur, praeferibere, debunt, defunti, numera). Others were left: craebriora, ereditate, corpisve, provisiores.
+- Greek: g31 "ὑψικάρδιον" has an uncertain first letter. Four strings were restored without a scan (g47 on 1787 scan 244 not read; g50, g52, g54 in the English notes).
+- The English notes may keep short comments of Turco's in brackets under 60 characters; the longer ones (52) were removed.
+- Hutcheson's English works in the collection (*Inquiry* 1726, *Passions* 1730) were not compared: English against Latin.
+- Reuse finds shared wording only. Hutcheson paraphrases Carmichael and Pufendorf more than he copies them; most of that debt is not in the tables.
+- Translation flags may mark places where the 1747 translator follows the 1742 Latin.
+
+## Carmichael, *Supplementa et observationes* 1724 (version 1.3, 2026-12-15)
+
+- The 1724 print heads the observation on I.7 § 3 (the golden rule) "§ II.", so the edition keeps it under § 2 as its second observation. Silverthorne numbers it I.7.3.i. Moving it would change a note index that other layers may cite.
+- Silverthorne's numbers that do not match the Latin, read as: "[I.3.5.i]" in the chapter on parents and children = II.3.5 (1); the second "[II.2.4.i]" = II.2.4 (2); "[I.9.6.i and ii]" = one English text for I.9.6 (1) and (2). Thesis "XXXXVIII." of the OLL text is corrected to XXXVIII.
+- The observation on advocates and physicians (II.18.10, mark *) has no number in the 2002 edition; it ends the editors' chapter 21.
+- The editors give Carmichael's cross-references as their own pages and chapters ("chapter 18" for "Cap. XI."). The layer keeps them as printed.
+- 317 of the 517 observations have no English: the 2002 edition leaves them out.
+
+## Pufendorf, *Elementorum jurisprudentiae universalis* 1672 (version 1.2, 2026-12-15)
+
+- Who wrote the appendix on the moral sphere (App.0) is not settled. The appendix cites "Erhardi Weigelii disput. de Duratione" (Leipzig 1652) by name.
+- The preface is cut by page (Praef.1–6): the first readers marked no paragraphs. The English preface is cut at the same page breaks.
+- The English layer is Behme's revision of Oldfather (2009), not Oldfather's text of 1931. The Carnegie volume of 1931 is not in the collection.
+- Hobbes is not in the collection. Pufendorf names *De cive* in the preface (Praef.5) as a debt; no row can point to it.
+- The first edition (The Hague 1660, MDZ bsb10565726) is not collated.
+- Divergences: the screen paired 40 §§ with Grotius by vocabulary and the §§ with Grotius reuse rows. Differences in §§ that share no wording with Grotius may be missing.
+
+## Cumberland, *De legibus naturae* 1672 (version 1.1, 2026-12-10)
+
+- Hobbes is not in the collection. Cumberland argues against him in nearly every chapter; no reuse row and no divergence can point to *De cive* or *Leviathan*.
+- The Berkeley copy lacks the Prolegomena; they come from the Michigan copy, a dark Google scan. The two copies are not collated elsewhere. The Dublin 1720 and Lübeck 1683 editions are not collated.
+- 6 marks of doubt in the Latin on 5 pages: scan 200 "u[?]" (read "ut"?); 322 "ac[?][?]mò", under a blot; 428 "Ci[v?]."; the errata, 458 "a[?]."; Michigan 52 "[certum?]". 35 in Maxwell's English on 21 pages, the worst on faint scans 363–364 and 383. List: `editions/cumberland-de-legibus-1672/provenance/open.json`, `doubt`.
+- Maxwell's scans 331–332 (pp. 127–128) stopped the Sonnet readers twice at a content filter. They were built from the PDF text layer and corrected against the image by the main loop. No second reader has read them.
+- The English is aligned by sentence length. The flag readers report bad alignment in II.24, V.51, V.56, V.58 and VI.6–7, where Latin and English sit in different pairs. Flags there may be missing.
+- Maxwell numbers §§ differently in II, VIII and IX. Those §§ are aligned as blocks; the English of a block is split among the Latin §§ by sentence length.
+- Reuse: 14 of the 20 mentions of Grotius, Cicero and Seneca have no row. Most of the Grotius mentions cite a chapter without quoting it.
+- Divergences: the screen paired 60 §§ with Grotius by vocabulary. It found none beyond the cited places. Cumberland's chief difference from Grotius, the ground of obligation in divine sanctions, may lie in §§ the screen did not pair.
+- Incoming links: 8 of the 19 Burlamaqui rows on Barbeyrac's French (CUM44) name no Latin §. 3 of them (1113, 1120, 1149) quote phrases that may stand in Cumberland's text; they were not placed. CUM44 has no § marks in its text layer.
+- 3 glosses doubt the Greek. VII.9 "χῆμα" is a misprint of 1672, confirmed on the scan; the other two (II.24, V.13) are not checked. List: the same file, `greek`.
+- Lists regenerated by `python3 tools/transcription/jbp_open.py cumberland-de-legibus-1672`.
+
+## Heineccius, *Elementa iuris naturae et gentium* 1738 (version 1.1, 2026-12-09)
+
+- 6 marks of doubt on 5 pages are left in the transcription. Two are under an ink blot on scan 147 (p. 111): "ſaeuiu[...]on", "i[...]nt manus". The Naples copy is not read for them. List: `editions/heineccius-elementa-1738/provenance/open.json`, `doubt`.
+- 16 glosses say the Greek is corrupt. Some are misprints of 1738; others may be errors of the transcription. One is on the Naples p. 190 (I.238, "τὰς σφόδρα, δρα, εὐσεβεστάτους"). List: the same file, `greek`.
+- The print's § numerals run off in both books (241 §§). The edition numbers by place, which matches the English of 1741. Heineccius's cross-references cite the printed numerals; the viewer does not convert them.
+- The preface stands as one unit of 16 pages. The print has no paragraph indents.
+- Reuse: 48 of the 54 mentions of Pufendorf have no row. 31 cite *De iure naturae et gentium*; the collection has it only in Barbeyrac's French, so the Latin pass cannot reach it. 52 of the 87 mentions of Grotius have no row: most cite a place without quoting it.
+- Divergences against Barbeyrac's French of Pufendorf compare Heineccius's Latin with a translation of the 1688 text. Barbeyrac's wording, not Pufendorf's, is quoted.
+- Cost: three of the four Claude Opus divergence verifiers stopped at the usage limit after writing their files. All 55 verdicts are in; `agent_cost.py` may miss their last turns, so the $3.10 of step 5 may be low.
+- Lists regenerated by `python3 tools/transcription/jbp_open.py heineccius-elementa-1738`.
+
+## Grotius, *De iure belli ac pacis* 1646 (version 1.1, 2026-12-08)
+
+- 149 glosses say the Greek is corrupt or cut off. Some are misprints of 1646. Others may be errors of the transcription. The sense was taken from Grotius's Latin. List: `editions/grotius-de-jure-belli-1646/provenance/open.json`, `greek`.
+- 324 marks of doubt on 192 pages are left in the transcription, nearly all in the Greek and Hebrew of the annotations. List: the same file, `doubt`, with scan and context.
+- Two flags mark a negative the English lacks: Prol.42 ("it may be lawful to resist it" for "ne vi resistere liceat") and II.20.20 ("why it ought" for "cur non debeat"). The Liberty Fund print reads so (vol. 1, p. 113; vol. 2, p. 995). The print of 1738 is not checked.
+- Reuse: 60 of the 205 citations of Cicero or Seneca that name a work have no row, nor 94 of the 312 that name none. The gold set is built by `tools/transcription/jbp_shared.py` (`work/jbp_reuse/gold.json`, not in git).
+- Lists regenerated by `python3 tools/transcription/jbp_open.py`.
+
+## Pufendorf, *De officio* 1673 (version 1.1, 2026-12-08)
+
+- The Elenchus keeps three marks of doubt. It is not in the edition.
+- (2026-12-11, version 1.2) The 775 rows against *De iure naturae et gentium* rest on Barbeyrac's French of the revised Latin of 1688. Passages Pufendorf added in 1688 are later than *De officio*; the rows do not tell them apart. Only the Latin of 1672 would settle it, and the collection does not hold it. The source passages are Barbeyrac's wording, not Pufendorf's.
+
+## Collection
+
+- (Closed 2026-12-14, `wolff-jus-gentium-1749` 1.4.) The two Wolff tables both numbered rows from 0: 344 duplicate ids. The *Institutiones* rows now have ids 2000–2343. A link that cited one of the old ids 0–343 for an *Institutiones* row now opens the Grotius row. The check had printed only its first 40 problems, all duplicates; it now counts each kind first. Behind the duplicates it found 807 viewer errors (fixed in `go()`) and 3 Vattel rows on a heading unit (removed, `vattel-1773` 1.20).
