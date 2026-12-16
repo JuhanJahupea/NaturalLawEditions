@@ -2,6 +2,11 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.20 (2026-12-16)
+
+- Book II, ch. 12–17: the 287 rows at status possible whose pair (section, source locus) no automatic detector found were read again by Claude Opus (`tools/reuse_methods/reread.py`, `REREAD_PROMPT.md`; `reports/reuse-methods-vattel.md`). 83 right (now match), 188 weak (stay possible), 16 wrong (now rejected). 28 labels changed. By table (right / weak / wrong): Pufendorf 38 / 96 / 7, Grotius 11 / 38 / 5, *Jus gentium* 26 / 32 / 3, *Droit politique* 8 / 19 / 1, Burlamaqui 1747 0 / 3 / 0. Every read row carries `audit`; an earlier audit is kept in `audit.earlier` (`audit/possible-reread-2026-12-16.json`).
+- Match rows: 4,196 → 4,279. Rejected rows: 31 → 47. Text and layers are unchanged.
+
 ## 1.19 (2026-11-21)
 
 - A full pass with Wolff's *Jus gentium* and Barbeyrac's Pufendorf (step F in `passes/additions.json`, `audit/README.md`). Claude Opus read every section, each beside the §§ of the *Jus gentium* it follows and pages of Pufendorf with Barbeyrac's notes, and listed the reuse no row covered. 3,260 rows on 978 of 1,124 sections: *Jus gentium* 1,773 (1,119 match), Pufendorf 1,485 (482 match; 420 of them in Barbeyrac's notes). The *Jus gentium* table holds 3,153 rows (was 1,370), the Pufendorf table 2,125 (was 626).

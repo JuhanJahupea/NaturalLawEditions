@@ -1,6 +1,6 @@
 # Six instruments for text reuse: Vattel, *Droit des gens* II.12–17
 
-*Experiment report, 2026-12-16. Code in `tools/reuse_methods/`. Run data in `work/rm/`, not in the repository.*
+*Experiment report, 2026-12-16, on edition vattel-1773 1.19; point 7 and change 4 updated after the re-read of edition 1.20. Code in `tools/reuse_methods/`. Run data in `work/rm/`, not in the repository.*
 
 **Test bed.** 171 §§ of Vattel (1773 text, Book II, ch. 12–17, 223,000 characters) against five sources in full: Barbeyrac's Pufendorf (1734) and Grotius (1724) with notes, Burlamaqui's *Principes du droit politique* (1751) and *du droit naturel* (1747), Wolff's *Jus gentium* (1749, Latin). 13,584 source segments. The reference (R) is the project's 1,292 accepted reuse rows for these §§, read by LLM readers: 744 pairs of Vattel § and source locus.
 
@@ -31,7 +31,7 @@ All six together find 138 of R's 744 pairs (18.5%).
 
 6. **LaBSE reads French paraphrase and little Latin.** At 0.75 it finds 25 of R's 264 close paraphrases and no loose ones. At 0.65 it finds 29% of R's French pairs, but only 8% of its hits are in R. On Wolff it is weak. At 0.7 it finds 5 of R's 259 Latin pairs. Of 11 Latin hits absent from R, none was reuse and 2 were possible. Of 5 Latin hits in R, the reader confirmed 3, and 1 more as possible.
 
-7. **R's weakest rows fail a blind reading.** 606 of R's 744 pairs have no instrument support. The reader judged 30 of them: 6 reuse, 15 possible, 9 not reuse. R's "possible" rows failed 7 times in 14. R's "match" rows failed 2 times in 16.
+7. **Unsupported rows are not markedly worse.** 606 of R's 744 pairs have no instrument support. The blind reader judged 30 of them: 6 reuse, 15 possible, 9 not reuse. R's "possible" rows failed 7 times in 14. Claude Opus then read all 287 "possible" rows of the unsupported pairs under the project's audit rules: 83 right, 188 weak, 16 wrong. It rated 6 of the Sonnet reader's 7 failures weak, not wrong. Earlier audits of possible rows drawn at random found 33–41% right and 3–5% wrong.
 
 8. **Cost.** The string instruments take seconds for the whole slice and use no LLM. LaBSE takes 38 minutes on CPU, once. R's reading costs about 9,000 LLM tokens per § and source. The blind reading of 173 pairs cost $1.19.
 
@@ -42,7 +42,7 @@ All six together find 138 of R's 744 pairs (18.5%).
 1. Run S, ungapped BLAST, passim and LaBSE before the LLM reading, as a screen. They take minutes.
 2. Send pairs found by two or more instruments and absent from R to a blind reader. Drop pairs found by one instrument.
 3. Where the instruments hit several links of a chain, let the reader pick the closest wording and record the other links as the chain.
-4. Re-read R's "possible" rows with no instrument support. This slice has 264. Half of a sample failed.
+4. Done for this slice (edition 1.20): the 287 unsupported possible rows were read again. 83 became match, 16 were rejected. The shares are close to those of possible rows in general, so missing instrument support does not single out bad rows.
 5. Read Burlamaqui's *Principes du droit politique* IV.9 against *Droit des gens* II.12 as an intermediary for Grotius and Pufendorf.
 6. Keep the LLM reading for paraphrase, translation and short quotations. 606 of R's 744 pairs are beyond every instrument.
 

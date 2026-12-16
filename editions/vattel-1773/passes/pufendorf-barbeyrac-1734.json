@@ -7328,7 +7328,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.5,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "C'est à celui qui prend des engagemens , de bien peser toutes choses, avant que de conclure",
    "source": "quiconque ne veut pas se laisser tromper doit ouvrir les yeux, & bien examiner toutes choses, avant que de s'engager à rien",
@@ -7344,10 +7344,16 @@
     ]
    ],
    "audit": {
-    "verdict": "weak",
-    "reason": "Vattel's maxim and its sequel (the acceptor need not judge, nations have no superior) translate Wolff JG §407 ('omnia probe expenderit... antequam promittat'); Pufendorf V.3.9 says it of commercial bargains and still allows rescission for considerable lesion.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "Same maxim in partly the same words ('bien examiner/peser toutes choses, avant que de s'engager/conclure') and in the same argument that lesion should not undo a contract.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel's maxim and its sequel (the acceptor need not judge, nations have no superior) translate Wolff JG §407 ('omnia probe expenderit... antequam promittat'); Pufendorf V.3.9 says it of commercial bargains and still allows rescission for considerable lesion.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -7388,6 +7394,11 @@
     "confidence": 0.45,
     "reason": "That an engagement binds only within the contractor's power is a stock maxim; Vattel means a ruler's authority entrusted for the state's safety, Pufendorf the moral licitness of the object, and no wording ties them.",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "weak",
+    "reason": "That an engagement's force is bounded by the power to make it is a commonplace; Vattel's clause merely recalls his own section 157.",
+    "date": "2026-12-16"
    }
   },
   {
@@ -7407,7 +7418,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.55,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "par le défaut de pouvoir , un traité fait pour cause injuste ou deshonnête est absolument nul ; personne ne pouvant s'engager à faire des choses contraires à la loi naturelle",
    "source": "on ne sauroit s'engager validement à une chose illicite en elle-même",
@@ -7423,10 +7434,16 @@
     ]
    ],
    "audit": {
-    "verdict": "weak",
-    "reason": "Nullity of engagements to unlawful things for want of moral power is common doctrine already in Grotius II.11.8 (and II.16.26 for the wording 'personne ne pouvant s'engager'); nothing ties Vattel to Pufendorf III.7.6.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "Same specific argument: an engagement to something the law forbids is void because the force of an engagement depends on a moral power that the prohibition removes.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Nullity of engagements to unlawful things for want of moral power is common doctrine already in Grotius II.11.8 (and II.16.26 for the wording 'personne ne pouvant s'engager'); nothing ties Vattel to Pufendorf III.7.6.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -7475,6 +7492,11 @@
     "confidence": 0.6,
     "reason": "Preferring the older ally is Grotius's rule (II.15.13), which Barbeyrac's note merely summarises, and 'le plus ancien allié' is the natural French for it; Vattel's tacit-reservation reasoning is Grotius's, not Barbeyrac's.",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "weak",
+    "reason": "Same rule in nearly the same words, but it is Grotius's rule (II.15.13 §6) relayed by Barbeyrac in summary, and Vattel's ground (pure engagement to the first, tacit reservation) is his own.",
+    "date": "2026-12-16"
    }
   },
   {
@@ -7519,9 +7541,14 @@
    },
    "audit": {
     "verdict": "weak",
-    "reason": "Vattel's preference for the ally with the just cause, whether at war with another ally or a third state, follows Grotius II.15.13; Pufendorf VIII.6.14 only says one is not bound to aid an ally in an unjust war.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "Pufendorf only says one is not bound to aid an ally in an unjust war; Vattel's sequence (justice of the cause as ground of preference, whether against an ally or a third state) is in Grotius II.15.13 §§2-3 and Barbeyrac's summary note to Pufendorf VIII.9.5.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel's preference for the ally with the just cause, whether at war with another ally or a third state, follows Grotius II.15.13; Pufendorf VIII.6.14 only says one is not bound to aid an ally in an unjust war.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -7566,9 +7593,14 @@
    },
    "audit": {
     "verdict": "weak",
-    "reason": "Vattel copies and cites Grotius II.15.5 for this division of treaties; Pufendorf only restates the same Grotian division, so nothing points to him.",
-    "date": "2026-11-17",
-    "statusWas": "match"
+    "reason": "Near-identical wording, but Vattel names Grotius for the division and Barbeyrac's Grotius II.15.5 gives it in the same terms; Pufendorf repeats Grotius.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel copies and cites Grotius II.15.5 for this division of treaties; Pufendorf only restates the same Grotian division, so nothing points to him.",
+     "date": "2026-11-17",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -7626,7 +7658,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.7,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "Si l'assistance & les offices qui sont dûs en vertu d'un pareil traité , se trouvent , dans quelque rencontre, incompa-tibles avec les devoirs d'une nation envers elle-même , ou avec ce que le souverain doit à sa propre nation , le cas est tacitement & nécessairement excepté dans le traité.",
    "source": "tous les Traitez, par lesquels un Prince s'engage à assister des Etrangers, renferment cette exception tacite, autant qu'il pourra le faire commodément, sans préjudice des intérêts de son propre Roiaume",
@@ -7642,10 +7674,16 @@
     ]
    ],
    "audit": {
-    "verdict": "weak",
-    "reason": "Vattel's tacit exception and grain-in-famine example come from Wolff JG §388; Pufendorf VIII.9.5 states a looser version of the same exception (interests of one's kingdom).",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "Vattel takes Pufendorf's tacit exception, in all treaties of assistance, in favour of the sovereign's own state, narrowing it from interests to duties and preservation.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel's tacit exception and grain-in-famine example come from Wolff JG §388; Pufendorf VIII.9.5 states a looser version of the same exception (interests of one's kingdom).",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -8286,7 +8324,7 @@
    "locus": "Liv. VIII ch. IX § 6, n. 2",
    "page": "PUF34T2.p600",
    "inNote": true,
-   "label": "commonplace",
+   "label": "loose paraphrase",
    "confidence": 0.35,
    "status": "possible",
    "step": "T",
@@ -8309,6 +8347,12 @@
     "confidence": 0.55,
     "reason": "That a public treaty is presumed real in doubt is Barbeyrac's thesis, set out more fully in his note 6 on Grotius II.16.16 (the king acts as head of state) and also held by Wolff § 421; Vattel's sentence follows Wolff's 'omne foedus pro reali habendum, donec contrarium ex verbis, vel re' rather than this one-line cross-reference.",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "weak",
+    "reason": "Barbeyrac's presumption is a specific doctrine rather than a commonplace, but Burlamaqui P4.9.16 rule 5 states it with the reason Vattel also gives, so this note is not shown to be the source.",
+    "date": "2026-12-16",
+    "labelWas": "commonplace"
    }
   },
   {
@@ -8326,9 +8370,9 @@
    "locus": "Liv. VIII ch. IX § 7",
    "page": "PUF34T2.p601",
    "inNote": false,
-   "label": "commonplace",
+   "label": "loose paraphrase",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "Il faut donc chercher dans les termes du traité , ou dans la matiere qui en fait l'objet , dequoi découvrir l'intention des contractans.",
    "source": "aussi bien que la nature même de la chose sur quoi roule le Traité, & le motif ou les vûes des Contractans, peuvent quelquefois fournir des conjectures assez fortes, pour faire juger, si l'Alliance est Personnelle, ou Réelle",
@@ -8349,6 +8393,13 @@
     "confidence": 0.5,
     "reason": "Looking to the words and the subject matter of a treaty to find the parties' intention is generic, and Vattel's sentence renders Wolff §§ 415 and 421 ('ex verbis, vel re, de qua conventum', 'animus contrahentium') more closely than Pufendorf's 'termes... nature même de la chose... vûes des Contractans'.",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "right",
+    "reason": "Pufendorf's terms, nature of the thing and views of the contractants as grounds for judging real or personal match Vattel's terms, matter and intention, and § 183 echoes 'peuvent fournir ... si l'Alliance est Personnelle, ou Réelle'.",
+    "date": "2026-12-16",
+    "labelWas": "commonplace",
+    "statusWas": "possible"
    }
   },
   {
@@ -8366,7 +8417,7 @@
    "locus": "Liv. VIII ch. IX § 7",
    "page": "PUF34T2.p601",
    "inNote": false,
-   "label": "close paraphrase",
+   "label": "loose paraphrase",
    "confidence": 0.65,
    "status": "possible",
    "step": "T",
@@ -8385,9 +8436,15 @@
    ],
    "audit": {
     "verdict": "weak",
-    "reason": "The rule is Grotius II.16.16.4, which Pufendorf reports as Grotius's; Vattel's reason (duration cannot depend on the contractants' lives) follows Wolff JG §417.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "Same Grotian rule, but Pufendorf separates the perpetual and limited-time clauses and the wording is only loosely similar; Burlamaqui P4.9.16 gives the pairing Vattel follows.",
+    "date": "2026-12-16",
+    "labelWas": "close paraphrase",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "The rule is Grotius II.16.16.4, which Pufendorf reports as Grotius's; Vattel's reason (duration cannot depend on the contractants' lives) follows Wolff JG §417.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -8405,7 +8462,7 @@
    "locus": "Liv. VIII ch. IX § 7",
    "page": "PUF34T2.p601",
    "inNote": false,
-   "label": "close paraphrase",
+   "label": "loose paraphrase",
    "confidence": 0.75,
    "status": "possible",
    "step": "T",
@@ -8424,9 +8481,15 @@
    ],
    "audit": {
     "verdict": "weak",
-    "reason": "Grotius II.16.16.4 has the same clause and conclusion ('pour lui & ses Successeurs... on voit assez par là, que le Traité est réel'); Pufendorf merely reports Grotius's list.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "Pufendorf has 'pour lui & ses Successeurs' as one item of a list, but Burlamaqui P4.9.16 rule 1 ('on voit assez par là que le traité est réel') is closer to Vattel's sentence.",
+    "date": "2026-12-16",
+    "labelWas": "close paraphrase",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Grotius II.16.16.4 has the same clause and conclusion ('pour lui & ses Successeurs... on voit assez par là, que le Traité est réel'); Pufendorf merely reports Grotius's list.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -9030,9 +9093,14 @@
    },
    "audit": {
     "verdict": "weak",
-    "reason": "The personal/real alliance division is the stock Grotian one; Vattel's specific point (the alliance lapses when either ceases to reign, though alive) is not in Pufendorf's sentence.",
-    "date": "2026-11-21",
-    "flaggedBy": "Commonplace definition only: the Vattel stretch (personal alliance expires when a contracting sovereign ceases to reign, for whatever cause) translates Wolff §414; Pufendorf's definition shares no wording beyond 'expire'."
+    "reason": "The definition of a personal alliance as ending with the king is the stock Grotian one; Vattel's specific point (it ends when a party ceases to reign for any cause, since they contracted as sovereigns) comes from Wolff JG.414.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "The personal/real alliance division is the stock Grotian one; Vattel's specific point (the alliance lapses when either ceases to reign, though alive) is not in Pufendorf's sentence.",
+     "date": "2026-11-21",
+     "flaggedBy": "Commonplace definition only: the Vattel stretch (personal alliance expires when a contracting sovereign ceases to reign, for whatever cause) translates Wolff §414; Pufendorf's definition shares no wording beyond 'expire'."
+    }
    }
   },
   {
@@ -9248,6 +9316,11 @@
     "confidence": 0.6,
     "reason": "That an alliance made with a state survives a change in its government is the standard real-alliance rule (Grotius II.16.16, Wolff); Vattel's sentence on a deposed king or usurper shares no wording with Pufendorf's 'le Peuple ne laisse pas de demeurer le même' and turns on non-interference, not on the people's identity.",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both give the standard rule that an alliance with a people survives a change in its form of government, which Grotius II.xvi.16 also states, so the commonplace label fits and the link cannot be pinned to Pufendorf.",
+    "date": "2026-12-16"
    }
   },
   {
@@ -9331,9 +9404,14 @@
    ],
    "audit": {
     "verdict": "weak",
-    "reason": "Breach releasing the other party is common doctrine; Vattel's choice between compelling and breaking, and the promise as conditional, follow Wolff JG §§ 430, 117 and Grotius II.15.15 rather than Pufendorf.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "Both state the common rule that one party's breach releases the other, which Burlamaqui P4.9.18 and Pufendorf III.viii.8 also give, so nothing points to this passage in particular.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Breach releasing the other party is common doctrine; Vattel's choice between compelling and breaking, and the promise as conditional, follow Wolff JG §§ 430, 117 and Grotius II.15.15 rather than Pufendorf.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -9521,7 +9599,7 @@
    "locus": "Liv. VIII ch. IX § 13",
    "page": "PUF34T2.p605",
    "inNote": false,
-   "label": "commonplace",
+   "label": "loose paraphrase",
    "confidence": 0.4,
    "status": "possible",
    "step": "T",
@@ -9544,6 +9622,12 @@
     "confidence": 0.6,
     "reason": "That silence alone does not ratify is a stock rule (Grotius II.15.17.3, Pufendorf VIII.9.13); Vattel's sentence, with the duty to declare one's will once the treaty 'est parvenu à sa connoissance', renders Wolff § 470 ('ubi sponsio ad notitiam... pervenit', 'silentio solo'), not Pufendorf.",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "weak",
+    "reason": "Burlamaqui P4.9.21 copies this Pufendorf sentence, and Vattel's 'son silence seul' is closer to that copy than to Pufendorf's 'son silence tout seul', so a direct debt to Pufendorf is not shown; the point is a specific doctrine, not a commonplace.",
+    "date": "2026-12-16",
+    "labelWas": "commonplace"
    }
   },
   {
@@ -9694,9 +9778,9 @@
    "locus": "Liv. VIII ch. X § 8",
    "page": "PUF34T2.p608",
    "inNote": false,
-   "label": "commonplace",
+   "label": "shared argument",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "Dès qu'une puissance légitime contracte au nom de l'état, elle oblige la nation elle-même, & par conséquent tous les conducteurs futurs de la société.",
    "source": "Mais cela n'empêche pas qu'il ne soit tenu des dettes de son Prédécesseur médiatement, c'est-à-dire, entant que Chef de l'Etat",
@@ -9717,6 +9801,13 @@
     "confidence": 0.6,
     "reason": "That a ruler's lawful contracts bind the state and so his successors is Grotius's doctrine (II.14.11), restated by Pufendorf and Wolff § 478; Vattel's sentence lacks the distinctive 'médiatement / entant que Chef de l'Etat' distinction of this source passage (the closer echo is the later '& par conséquent le Successeur' sentence of the same §).",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel takes Pufendorf's specific argument that a ruler's contracts bind the state itself and therefore bind the successor only mediately, as head of state; this is not a commonplace, and the closest wording is the later sentence 'obligent le Corps de l'Etat; & par conséquent le Successeur'.",
+    "date": "2026-12-16",
+    "labelWas": "commonplace",
+    "statusWas": "possible"
    }
   },
   {
@@ -9736,7 +9827,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.6,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "elle oblige la nation elle-même, & par conséquent tous les conducteurs futurs de la société",
    "source": "obligent le Corps de l'Etat; & par conséquent le Successeur, entant que Chef de l'Etat",
@@ -9752,11 +9843,17 @@
     ]
    ],
    "audit": {
-    "verdict": "weak",
-    "reason": "Vattel II.214-216 follows Wolff JG § 478 (contract with the nation, 'unde sequitur' it binds nation and successors; same for foreigners and subjects); Pufendorf states the same doctrine in other words.",
-    "date": "2026-11-18",
-    "labelWas": "close paraphrase",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "Vattel's 'elle oblige la nation elle-même, & par conséquent tous les conducteurs futurs' follows the structure and logic of 'obligent le Corps de l'Etat; & par conséquent le Successeur, entant que Chef de l'Etat'.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel II.214-216 follows Wolff JG § 478 (contract with the nation, 'unde sequitur' it binds nation and successors; same for foreigners and subjects); Pufendorf states the same doctrine in other words.",
+     "date": "2026-11-18",
+     "labelWas": "close paraphrase",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -9923,9 +10020,14 @@
    ],
    "audit": {
     "verdict": "weak",
-    "reason": "Barbeyrac's note mentions Eugene IV voiding Ladislas's treaty with Amurath only in passing; Vattel cites Solignac's Histoire de Pologne, from which his details (Cesarini, Varna, epitaph) come.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "Eugene IV's release of Ladislas from his sworn treaty with Amurath is a widely told example, and Vattel's details (the legate Cesarini, Varna, the epitaph) are not in this note, so nothing shows he took it from Barbeyrac.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Barbeyrac's note mentions Eugene IV voiding Ladislas's treaty with Amurath only in passing; Vattel cites Solignac's Histoire de Pologne, from which his details (Cesarini, Varna, epitaph) come.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -9945,7 +10047,7 @@
    "inNote": false,
    "label": "close paraphrase",
    "confidence": 0.75,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "Le serment ne produit donc point une obligation nouvelle : il fortifie seulement celle que le traité impose",
    "source": "le Serment, de sa nature, ne produit point de nouvelle Obligation (1), propre & particuliére : il est seulement ajoûté, comme un lien accessoire, pour rendre plus fort un Engagement déja valable par lui-même",
@@ -9961,10 +10063,16 @@
     ]
    ],
    "audit": {
-    "verdict": "weak",
-    "reason": "Stock doctrine that the oath adds no new obligation; Vattel's wording and the nullity clause follow Wolff (JG § 425, Inst. § 446) as much as Pufendorf IV.2.6.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "Vattel's 'ne produit donc point une obligation nouvelle: il fortifie seulement' closely reproduces Pufendorf's sentence, and 'il devient nul avec le traité' matches Pufendorf's rule that an oath does not validate a void act.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Stock doctrine that the oath adds no new obligation; Vattel's wording and the nullity clause follow Wolff (JG § 425, Inst. § 446) as much as Pufendorf IV.2.6.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -9984,7 +10092,7 @@
    "inNote": false,
    "label": "close paraphrase",
    "confidence": 0.8,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "comme cet acte ne produit point une obligation nouvelle",
    "source": "le Serment, de sa nature, ne produit point de nouvelle Obligation",
@@ -10000,10 +10108,16 @@
     ]
    ],
    "audit": {
-    "verdict": "weak",
-    "reason": "Vattel II.226 follows Wolff JG § 425 step by step ('Quoniam juramentum non novam producit obligationem...', oath personal, sworn real treaty passes to successors); Pufendorf only states the same doctrine.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "'ne produit point une obligation nouvelle' nearly repeats Pufendorf's 'ne produit point de nouvelle Obligation', which is his thesis against Grotius and not a commonplace.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel II.226 follows Wolff JG § 425 step by step ('Quoniam juramentum non novam producit obligationem...', oath personal, sworn real treaty passes to successors); Pufendorf only states the same doctrine.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -10023,7 +10137,7 @@
    "inNote": false,
    "label": "close paraphrase",
    "confidence": 0.7,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "il ne change rien à la nature d'un traité",
    "source": "le Serment ne change point la nature & le fond des Promesses ou des Conventions auxquelles il est ajoûté",
@@ -10039,10 +10153,16 @@
     ]
    ],
    "audit": {
-    "verdict": "weak",
-    "reason": "'Ne change point la nature' echoes Pufendorf IV.2.11 (and its margin), but it is a stock maxim and Vattel's argument here follows Wolff JG § 425 ('juramentum in ipso foedere nil immutat').",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "'il ne change rien à la nature d'un traité' follows Pufendorf's 'le Serment ne change point la nature ... des Conventions auxquelles il est ajoûté', alongside the IV.ii.6 wording in the same sentence.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "'Ne change point la nature' echoes Pufendorf IV.2.11 (and its margin), but it is a stock maxim and Vattel's argument here follows Wolff JG § 425 ('juramentum in ipso foedere nil immutat').",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -10060,9 +10180,9 @@
    "locus": "Liv. IV ch. II § 6",
    "page": "PUF34T1.p690",
    "inNote": false,
-   "label": "commonplace",
+   "label": "loose paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "puisque le serment ne peut imposer d'autre obligation que celle qui résulte du traité même",
    "source": "le Serment, de sa nature, ne produit point de nouvelle Obligation (1), propre & particuliére",
@@ -10083,6 +10203,13 @@
     "confidence": 0.65,
     "reason": "That an oath adds no obligation of its own is the stock accessory-oath doctrine; Vattel's sentence and its application to treaty priority translate Wolff § 427 ('Juramentum enim non aliam inducit obligationem'), not Pufendorf IV.2.6.",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel takes Pufendorf IV.ii.6's premise that the oath adds no obligation of its own and draws the same consequences from it (a later oath does not override an earlier engagement; it cannot validate a vicious act), so this is not a commonplace.",
+    "date": "2026-12-16",
+    "labelWas": "commonplace",
+    "statusWas": "possible"
    }
   },
   {
@@ -10123,6 +10250,11 @@
     "confidence": 0.6,
     "reason": "That an oath does not change the substance of the promise it confirms is the same stock doctrine; Vattel's wording follows Wolff § 427, and nothing ties it to Pufendorf IV.2.11's list of applications.",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "weak",
+    "reason": "This is the same thesis, but 'ne peut imposer d'autre obligation' matches Pufendorf IV.ii.6 ('ne produit point de nouvelle Obligation'), not the §11 wording about the nature of the convention.",
+    "date": "2026-12-16"
    }
   },
   {
@@ -10163,6 +10295,11 @@
     "confidence": 0.6,
     "reason": "That an oath cannot validate an invalid or unjust engagement is a stock rule (Grotius II.13, Pufendorf IV.2); Vattel's wording and example follow Wolff §§ 428 and 660, while Pufendorf's passage on oaths not lending a hand to crime shares no wording or example.",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "weak",
+    "reason": "That an oath cannot bind to anything illicit is a stock doctrine. Pufendorf IV.ii.6 is closer for 'rendre valide un traité qui ne l'est pas'.",
+    "date": "2026-12-16"
    }
   },
   {
@@ -10495,9 +10632,14 @@
    ],
    "audit": {
     "verdict": "weak",
-    "reason": "Antichresis is a stock Roman-law definition; Vattel's sequence (towns and provinces pledged, by deed as hypothec or delivered, revenues for interest) follows Wolff JG §§ 484-485.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "Pufendorf gives the standard definition of antichresis for private pledges. The application to towns and provinces comes from Wolff JG §485.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Antichresis is a stock Roman-law definition; Vattel's sequence (towns and provinces pledged, by deed as hypothec or delivered, revenues for interest) follows Wolff JG §§ 484-485.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -10538,6 +10680,11 @@
     "confidence": 0.5,
     "reason": "Hostages as security for a treaty is a stock point of the law of nations; Vattel's wording ('très-ancienne & très-usitée') owes nothing to Pufendorf's sentence.",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both say hostages are given as security for treaties, which is common ground, and Vattel takes no wording or argument from Pufendorf here.",
+    "date": "2026-12-16"
    }
   },
   {
@@ -10557,7 +10704,7 @@
    "inNote": false,
    "label": "close paraphrase",
    "confidence": 0.6,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "La liberté seule des otages est engagée",
    "source": "que l'Etat n'engage directement que la liberté corporelle des personnes qu'il envoie pour Otages",
@@ -10581,10 +10728,16 @@
     "reason": "The Latin says the State directly pledges only the hostage's bodily liberty (verius videtur civitatem directe obsidis duntaxat libertatem corporalem oppignorare quam vitam), which Barbeyrac translates and Vattel condenses."
    },
    "audit": {
-    "verdict": "weak",
-    "reason": "Pufendorf reaches the same conclusion, but Vattel's paragraph (liberty pledged, captivity, killing as an error about one's right over one's life) follows Wolff JG §§ 501, 532.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "After weighing life against liberty, Pufendorf concludes that the state pledges only the hostages' bodily liberty, and Vattel states that thesis in the same restrictive form.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Pufendorf reaches the same conclusion, but Vattel's paragraph (liberty pledged, captivity, killing as an error about one's right over one's life) follows Wolff JG §§ 501, 532.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -10698,7 +10851,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.65,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "Un prince donné en otage parvenant à la couronne , il doit être délivré , en fournissant un autre otage recevable",
    "source": "si un Otage devient Héritier & Successeur de celui, qui l'avoit donné, il n'est plus tenu alors de demeurer en Otage",
@@ -10722,11 +10875,17 @@
     "reason": "Pufendorf's Latin opens the case of a hostage who becomes heir and successor of the prince who gave him, adding it to what Grotius had said (praeter tradita a Grotio); the chunk breaks off before the outcome, which Barbeyrac gives."
    },
    "audit": {
-    "verdict": "weak",
-    "reason": "Pufendorf VIII.8.6 has the rule, but Vattel's wording follows Wolff JG § 519 ('alio idoneo substituto', equal security, the treaty did not intend the king as hostage).",
-    "date": "2026-11-18",
-    "labelWas": "close paraphrase",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "Pufendorf's own addition to Grotius has the same rule and proviso: a hostage who succeeds the giver is released, the case being tacitly excepted, but must supply a replacement. Vattel argues it from presumed intention as Pufendorf does from tacit exception.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Pufendorf VIII.8.6 has the rule, but Vattel's wording follows Wolff JG § 519 ('alio idoneo substituto', equal security, the treaty did not intend the king as hostage).",
+     "date": "2026-11-18",
+     "labelWas": "close paraphrase",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -10785,7 +10944,7 @@
    "inNote": true,
    "label": "loose paraphrase",
    "confidence": 0.5,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "ce souverain n'est point en droit de sacrifier malà-propos leur liberté , & de mettre , sans juste raison, leur vie en péril",
    "source": "Pour ce qui est de l'Etat, il a bien pouvoir d'exposer au péril la vie de ses Sujets, lors que le Bien Public le demande",
@@ -10809,10 +10968,16 @@
     "reason": "Pufendorf's Latin already says the state engages only the hostage's liberty (not life) and wrongs him if it needlessly exposes him; Barbeyrac's note restates this and Vattel's 'sans juste raison' is close to Pufendorf's 'injuste'/'si hoc fine' reasoning."
    },
    "audit": {
-    "verdict": "weak",
-    "reason": "Vattel's sentence follows Wolff JG §534 (the sovereign may give hostages but has no right to hand an innocent citizen into captivity by breaking faith); Barbeyrac's remark that the state may risk subjects' lives for the public good is the common eminent-domain doctrine.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "Vattel adopts the concession and its limit: the state may expose subjects to danger but may not stake hostages' lives for its own breach of faith. The main text of Pufendorf VIII.2.6 also gives his frame: the faithless state wrongs its hostages, and may abandon them if the other side breaks faith first.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel's sentence follows Wolff JG §534 (the sovereign may give hostages but has no right to hand an innocent citizen into captivity by breaking faith); Barbeyrac's remark that the state may risk subjects' lives for the public good is the common eminent-domain doctrine.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -10933,10 +11098,15 @@
    ],
    "audit": {
     "verdict": "weak",
-    "reason": "Vattel follows Wolff JG §§538 and 532 (hostage ceases to be one and may be held as captive in perpetual prison); Barbeyrac's note only says they become like prisoners of war, in other words.",
-    "date": "2026-11-18",
-    "labelWas": "close paraphrase",
-    "statusWas": "match"
+    "reason": "This shared conclusion is also in Burlamaqui P4.14.12 and in Barbeyrac's note on Grotius III.20.53 ('tombent dans la même condition'); the rest of §260 follows Wolff JG §539.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel follows Wolff JG §§538 and 532 (hostage ceases to be one and may be held as captive in perpetual prison); Barbeyrac's note only says they become like prisoners of war, in other words.",
+     "date": "2026-11-18",
+     "labelWas": "close paraphrase",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -10973,9 +11143,14 @@
    ],
    "audit": {
     "verdict": "weak",
-    "reason": "Vattel's appeal to a generous prince sparing an innocent, and the following options of release on conditions, follow Wolff JG §539 (generosi animi, obsides innocentes); Barbeyrac makes forbearance a duty, not generosity.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "The wording echoes ('ne pas user ... droit'), but Barbeyrac forbids using rights of war beyond captivity, while Vattel praises giving up the captivity itself as generous; that is Wolff JG §539, 'Generosi ... est animi illaesos dimittere obsides', with 'innocentes' and 'infortunium'.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel's appeal to a generous prince sparing an innocent, and the following options of release on conditions, follow Wolff JG §539 (generosi animi, obsides innocentes); Barbeyrac makes forbearance a duty, not generosity.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -10995,7 +11170,7 @@
    "inNote": true,
    "label": "commonplace",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "on ne peut légitimement ôter la vie à un otage , pour la perfidie de celui qui l'a livré",
    "source": "Ainsi il n'engage nullement la vie des Otages",
@@ -11016,6 +11191,12 @@
     "confidence": 0.45,
     "reason": "That a hostage's life cannot be taken for the giver's perfidy is a standard position (Grotius's temperamenta, Pufendorf, Wolff); Vattel refers back to his own earlier section and shares no wording with Barbeyrac's note.",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "right",
+    "reason": "That a hostage may not rightly be killed for the giver's breach is common to Grotius III.20.53, Pufendorf, Barbeyrac, Burlamaqui and Wolff; the note's closest wording is 'il n's'ensuit pas qu'il aît droit en conscience de les faire mourir pour ce sujet seul'.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
    }
   },
   {
@@ -11466,9 +11647,14 @@
    },
    "audit": {
     "verdict": "weak",
-    "reason": "That intention, not bare words, fixes what a promise binds is a commonplace (Cicero, Grotius); Pufendorf's § argues for interpreting by signs, and nothing ties Vattel's rule to it.",
-    "date": "2026-11-21",
-    "flaggedBy": "Generic doctrine with no shared wording: Vattel's sentence renders Wolff (INST 801, row 858), not Pufendorf's statement of the promisee's right to compel."
+    "reason": "Pufendorf's sentence says the external signs, read by a right interpretation, bind as against secret intention; this agrees with Vattel's 'intention suffisamment connue' only as a general principle, and nothing specific links the two.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "That intention, not bare words, fixes what a promise binds is a commonplace (Cicero, Grotius); Pufendorf's § argues for interpreting by signs, and nothing ties Vattel's rule to it.",
+     "date": "2026-11-21",
+     "flaggedBy": "Generic doctrine with no shared wording: Vattel's sentence renders Wolff (INST 801, row 858), not Pufendorf's statement of the promisee's right to compel."
+    }
    }
   },
   {
@@ -11946,9 +12132,14 @@
    ],
    "audit": {
     "verdict": "weak",
-    "reason": "Vattel's rule ('Comme on ne présume point que personne veuille ce qui est absurde', interpret so as to avoid the absurd) translates Wolff Inst. §804 ('nemo absurdum velle praesumitur'); Pufendorf states the same presumption.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "The wording is close, but the presumption that no sensible person wills the absurd is a commonplace legal maxim, and Pufendorf applies it to restriction (Protagoras and Evathlus) rather than to Vattel's general rule against absurd readings.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel's rule ('Comme on ne présume point que personne veuille ce qui est absurde', interpret so as to avoid the absurd) translates Wolff Inst. §804 ('nemo absurdum velle praesumitur'); Pufendorf states the same presumption.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -11985,9 +12176,14 @@
    ],
    "audit": {
     "verdict": "weak",
-    "reason": "That no one can foresee every case is a commonplace (also Pufendorf V.12.21; Wolff Inst. §810 on circumstances not in mind); Vattel uses it for the absurdity rule, not for Pufendorf's extension of laws.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "Both share the phrase 'ne sauroit prévoir tous les cas', but the legislator's inability to foresee every case is a commonplace, and Pufendorf uses it to justify extension while Vattel uses it for the absurdity rule; this section's walls-and-ramparts example is used in Vattel II.290.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "That no one can foresee every case is a commonplace (also Pufendorf V.12.21; Wolff Inst. §810 on circumstances not in mind); Vattel uses it for the absurdity rule, not for Pufendorf's extension of laws.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -12045,7 +12241,7 @@
    "inNote": true,
    "label": "loose paraphrase",
    "confidence": 0.55,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "On ne présume point que des personnes sensées ayent prétendu ne rien faire en traitant ensemble, ou en faisant tout autre acte sérieux.",
    "source": "L'intention des Contractans, dans toute sorte d'acte sérieux, suffit pour faire rejetter une interprétation qui le rendroit nul.",
@@ -12068,11 +12264,17 @@
     "date": "2026-11-11"
    },
    "audit": {
-    "verdict": "weak",
-    "reason": "Vattel's sequence (no one is presumed to mean to do nothing, so an interpretation that nullifies the act is not admitted, as a branch of the absurdity rule) follows Wolff Inst. §804; Barbeyrac's note shares the doctrine and 'acte sérieux' but not the sentence structure.",
-    "date": "2026-11-18",
-    "labelWas": "close paraphrase",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "Barbeyrac's note gives Vattel's specific combination: the intention of the parties in any 'acte sérieux' rules out an interpretation that would make the act null, which is Vattel's opening of II.283 in other words.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel's sequence (no one is presumed to mean to do nothing, so an interpretation that nullifies the act is not admitted, as a branch of the absurdity rule) follows Wolff Inst. §804; Barbeyrac's note shares the doctrine and 'acte sérieux' but not the sentence structure.",
+     "date": "2026-11-18",
+     "labelWas": "close paraphrase",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -12448,9 +12650,14 @@
     "date": "2026-11-11"
    },
    "audit": {
-    "verdict": "right",
-    "reason": "Vattel takes up Pufendorf's specific point that the will of a lawgiver or contracting party may rest on several reasons, so the failure of one need not end the law, and develops it at more length.",
-    "date": "2026-11-17"
+    "verdict": "weak",
+    "reason": "Pufendorf only notes that when there are several reasons, the failure of one does not remove the others; Vattel's distinction between reasons that work jointly and reasons each sufficient on its own is not here.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "right",
+     "reason": "Vattel takes up Pufendorf's specific point that the will of a lawgiver or contracting party may rest on several reasons, so the failure of one need not end the law, and develops it at more length.",
+     "date": "2026-11-17"
+    }
    }
   },
   {
@@ -12915,6 +13122,11 @@
     "confidence": 0.5,
     "reason": "Not returning a deposit to the thief who left it is the classical Roman-law case (Tryphoninus), used several times in Pufendorf; here Pufendorf uses it against dispensation from natural law, not for restrictive interpretation.",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both exclude the thief from the duty to return a deposit, but in Pufendorf this is an aside in a section on God and natural law; Grotius II.16.26 gives Vattel's case (the true owner reclaims) together with the sword example, in the restrictive-interpretation setting.",
+    "date": "2026-12-16"
    }
   },
   {
@@ -12956,6 +13168,11 @@
     "confidence": 0.85,
     "reason": "Only the classical sword-deposit exception (Plato, Cicero, Seneca) is shared; Vattel uses it for restrictive interpretation alongside the thief-deposit and parricide cases, while Barbeyrac's note on deposit adds the money-to-an-enemy case and Ariarathes, so nothing ties Vattel to this page.",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "weak",
+    "reason": "The sword-deposit exception is the stock Cicero/Seneca example; Vattel's fury and danger to an innocent are closer to Grotius II.16.26 ('à un Furieux ... ou à d'autres personnes innocentes') than to this note's delirium.",
+    "date": "2026-12-16"
    }
   },
   {
@@ -12992,9 +13209,14 @@
    ],
    "audit": {
     "verdict": "weak",
-    "reason": "No aid is due to an ally in an unjust war is common doctrine (Grotius II.xxv.4, II.xvi.16; Wolff JG §656 ff.); Vattel's example shares no wording with Pufendorf VIII.vi.14.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "Same rule that no aid is owed to an ally in an unjust war, but this is common doctrine, and Burlamaqui P4.2.41 is closer in wording ('manifestement injuste').",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "No aid is due to an ally in an unjust war is common doctrine (Grotius II.xxv.4, II.xvi.16; Wolff JG §656 ff.); Vattel's example shares no wording with Pufendorf VIII.vi.14.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -13623,9 +13845,14 @@
    },
    "audit": {
     "verdict": "weak",
-    "reason": "Vattel's complaint is about the received definitions of Grotius and Pufendorf in general, not this clause, which he himself adopts almost unchanged in §301, so no rejection of this passage is shown.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "reason": "Vattel's complaint is aimed at the received definitions in general and names no one (it fits Grotius II.16.10 as well as Pufendorf), and in §301 he keeps Pufendorf's own test of what burdens one party only, or more than the other.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Vattel's complaint is about the received definitions of Grotius and Pufendorf in general, not this clause, which he himself adopts almost unchanged in §301, so no rejection of this passage is shown.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -13914,7 +14141,7 @@
    "inNote": false,
    "label": "close paraphrase",
    "confidence": 0.7,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "Tout ce qui contient une peine est odieux",
    "source": "ce (6) qui renferme quelque peine",
@@ -13930,10 +14157,16 @@
     ]
    ],
    "audit": {
-    "verdict": "weak",
-    "reason": "Penalty as odious is a stock maxim found identically in Grotius II.16.10. Vattel's 'contient une peine' and his argument that penal clauses burden one party follow Wolff Inst. §809 ('verba quae poenam continent', 'poena ... onus').",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "Vattel follows Pufendorf's list of odious things in order: the penalty here, then in §304 'rend un acte nul & sans effet' and 'apporte quelque changement aux choses déjà arrêtées', taken nearly word for word.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Penalty as odious is a stock maxim found identically in Grotius II.16.10. Vattel's 'contient une peine' and his argument that penal clauses burden one party follow Wolff Inst. §809 ('verba quae poenam continent', 'poena ... onus').",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -13953,7 +14186,7 @@
    "inNote": false,
    "label": "commonplace",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "il vaut mieux , sans contredit , laisser échapper un coupable , que punir un innocent",
    "source": "il vaut mieux sans contredit, qu'un petit nombre de Coupables ne soient pas punis, que si plusieurs Innocens étoient injustement condamnez",
@@ -13982,6 +14215,12 @@
     "confidence": 0.85,
     "reason": "The maxim that it is better to let the guilty go than to punish the innocent (Digest 48.19.5) is stock; the shared 'il vaut mieux sans contredit' is a common turn, and Pufendorf uses the maxim for the two-witness rule, not for penal clauses as odious.",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "right",
+    "reason": "The same maxim, used here for witnesses and by Vattel for penal law; Vattel's 'il vaut mieux, sans contredit' echoes Barbeyrac's Pufendorf word for word, but the maxim is common stock.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
    }
   },
   {
@@ -14060,6 +14299,11 @@
     "confidence": 0.35,
     "reason": "The sentence restates Vattel's own §283 rule against readings that make an act 'nul & sans effet', and §283 was taken from this Pufendorf section (same rule, same Athenian-Boeotian example), so the reuse here is only indirect.",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel's sentence points back to his own §283; the rule against readings that annul the act is stock (Grotius, Pufendorf, Wolff), and its source should be sought at §283.",
+    "date": "2026-12-16"
    }
   },
   {
@@ -14738,7 +14982,7 @@
    "inNote": true,
    "label": "shared argument",
    "confidence": 0.5,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "S'il est dit dans un traité , que l'un des alliés fournira un secours d'un certain nombre de troupes , à ses propres dépens",
    "source": "la promesse de donner du secours, ne renferme point, selon l'usage ordinaire des termes & la pratique commune, l'engagement de fournir des Troupes à ses propres dépens",
@@ -14761,11 +15005,17 @@
     "date": "2026-11-11"
    },
    "audit": {
-    "verdict": "weak",
-    "reason": "Both concern aid troops furnished 'à ses propres dépens', but Vattel's explicit-clause case only applies his clear-terms rule to the Grotius/Pufendorf example; nothing ties it specifically to Barbeyrac's note, and it is not the same content.",
-    "date": "2026-11-18",
-    "labelWas": "loose paraphrase",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "Only Barbeyrac's note extends the aid example to aid promised on both sides and to the express 'à ses propres dépens' clause, and Vattel's reciprocal examples turn on exactly those two points.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Both concern aid troops furnished 'à ses propres dépens', but Vattel's explicit-clause case only applies his clear-terms rule to the Grotius/Pufendorf example; nothing ties it specifically to Barbeyrac's note, and it is not the same content.",
+     "date": "2026-11-18",
+     "labelWas": "loose paraphrase",
+     "statusWas": "match"
+    }
    }
   },
   {
@@ -15021,6 +15271,11 @@
     "was": "loose paraphrase",
     "reason": "Keeps the clause 'ce que l'on a eu vraisemblablement dans l'esprit' nearly word for word with a reworded main verb.",
     "date": "2026-11-18"
+   },
+   "audit": {
+    "verdict": "weak",
+    "reason": "The phrase on donations is almost word for word, but here it is Pufendorf restating Grotius II.16.12 in the same words, and Vattel presents it as his own §270 rule; nothing points to Pufendorf rather than Grotius.",
+    "date": "2026-12-16"
    }
   },
   {
@@ -15153,6 +15408,11 @@
     "confidence": 0.45,
     "reason": "Vattel's numbered rules for conflicting laws follow Pufendorf's §23 list, and this second rule combines Pufendorf's rule 1 wording ('ce qui n'est que permis, doit céder à') with his rule 3 (prohibition over command).",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "weak",
+    "reason": "Pufendorf's first rule sets permission against positive command only; the case of a prohibition, and the reason that the permission then has no place, are in Grotius II.16.29 ('une Loi qui commande ou qui défend l'emporte sur une Loi qui permet').",
+    "date": "2026-12-16"
    }
   },
   {
@@ -15172,7 +15432,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "ce qui étoit permis en soi , ou en général , se trouve impraticable , quand on ne peut le faire sans violer une défense",
    "source": "l'on ne peut les accomplir sans violer quelque autre Loi; de sorte que, tant que les choses se trouvent ainsi disposées, l'observation de ces sortes de Loix est regardée comme moralement impossible",
@@ -15193,6 +15453,12 @@
     "confidence": 0.4,
     "reason": "Vattel's reason that what is permitted becomes impracticable 'quand on ne peut le faire sans violer une défense' takes over Pufendorf's rule-3 argument (an obligation that cannot be met 'sans violer quelque autre Loi' becomes morally impossible), which Vattel repeats almost word for word in §314.",
     "date": "2026-11-11"
+   },
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel turns Pufendorf's reason for the third rule (an act becomes morally impossible when it cannot be done without breaking another law) onto permissions: 'impraticable, quand on ne peut le faire sans violer une défense'.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
    }
   },
   {
@@ -15810,9 +16076,9 @@
    "locus": "Liv. V ch. XII § 23",
    "page": "PUF34T2.p182",
    "inNote": false,
-   "label": "close paraphrase",
+   "label": "loose paraphrase",
    "confidence": 0.8,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "s'il arrive qu'un traité confirmé par serment se trouve en conflict avec un traité non juré , toutes choses d'ailleurs égales , le premier l'emporte",
    "source": "Si l'on ne peut exécuter en même tems deux Conventions, dont l'une a été faite avec serment, & l'autre sans serment (7), celle-ci doit céder à la prémiére",
@@ -15836,10 +16102,17 @@
     "reason": "Pufendorf's Latin has the rule, but the same conflict rule (sworn over unsworn) already stands at the end of Grotius's II.16.29 in Barbeyrac's French, and Pufendorf is building on Grotius's list."
    },
    "audit": {
-    "verdict": "weak",
-    "reason": "Same oath rule, but Vattel's wording ('conflict', 'le premier l'emporte') is closer to Grotius II.16.29 and his limit follows Wolff JG § 427; Pufendorf's sentence only states the same rule.",
-    "date": "2026-11-18",
-    "statusWas": "match"
+    "verdict": "right",
+    "reason": "It is the same specific rule (a sworn convention prevails over an unsworn one in a conflict), from the Grotian list that Vattel follows in this chapter, but in different words, so it is not a close paraphrase.",
+    "date": "2026-12-16",
+    "labelWas": "close paraphrase",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "Same oath rule, but Vattel's wording ('conflict', 'le premier l'emporte') is closer to Grotius II.16.29 and his limit follows Wolff JG § 427; Pufendorf's sentence only states the same rule.",
+     "date": "2026-11-18",
+     "statusWas": "match"
+    }
    }
   },
   {

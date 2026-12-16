@@ -8451,8 +8451,13 @@
    ],
    "audit": {
     "verdict": "weak",
-    "reason": "That an agent acting within his commission binds the principal is the general rule of mandate, which Vattel invokes as such; Grotius's passage concerns subordinate powers.",
-    "date": "2026-11-17"
+    "reason": "Grotius states the general rule that an agent binds his principal within the extent of his employment, but this is the stock law of mandate that Vattel invokes as such, and Grotius here concerns subordinate officers, not plenipotentiaries.",
+    "date": "2026-12-16",
+    "earlier": {
+     "verdict": "weak",
+     "reason": "That an agent acting within his commission binds the principal is the general rule of mandate, which Vattel invokes as such; Grotius's passage concerns subordinate powers.",
+     "date": "2026-11-17"
+    }
    }
   },
   {
@@ -8486,7 +8491,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n341/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Power plus sufficient will is a generic formula for valid acts, and Grotius applies it to marriage; nothing points to this passage specifically.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4243,
@@ -8707,7 +8717,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.3,
-   "status": "possible",
+   "status": "rejected",
    "step": "T",
    "passage": "S'il arrive qu'un traité postérieur se trouve , dans quelque point, en contradiction avec un traité plus ancien, le nouveau est nul quant à ce point là",
    "source": "la Raison veut qu'il (7) donne la préférence au plus ancien Allié",
@@ -8721,7 +8731,13 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n541/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "wrong",
+    "reason": "Grotius asks which of two allies at war to aid when both cannot be helped (the matter of Vattel's later collision-of-treaties rule), not the nullity of a later contrary treaty; Vattel's wording here follows Wolff JG 381.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 4249,
@@ -8738,7 +8754,7 @@
    "locus": "Liv. II ch. XXV § 4",
    "page": "GRO24T2.p181",
    "inNote": false,
-   "label": "loose paraphrase",
+   "label": "shared argument",
    "confidence": 0.3,
    "status": "possible",
    "step": "T",
@@ -8762,6 +8778,12 @@
     "latin": "Defendendus autem socius est etiam contra alium itidem federatam, nisi priori sedere aliquid Ipecialius convenerit",
     "nearest": "intermediate",
     "reason": "Grotius already states that an ally is to be defended even against another ally unless an earlier treaty provided something more specific; Barbeyrac translates it."
+   },
+   "audit": {
+    "verdict": "weak",
+    "reason": "Grotius's 'unless an earlier treaty forbids it' concerns defending one ally against another, not granting the same advantages to several partners; the exception is generic, and the commercial case is in Wolff JG 381.",
+    "date": "2026-12-16",
+    "labelWas": "loose paraphrase"
    }
   },
   {
@@ -9266,7 +9288,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n531/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Stock definition of equal treaties, repeated by Pufendorf and Wolff; Vattel points back to his own §172, and his treaty/alliance distinction is not in Grotius.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4264,
@@ -9763,7 +9790,7 @@
    "inNote": true,
    "label": "close paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "dans le traité qui termina la seconde guerre Punique",
    "source": "Il a voulu dire, du Traité fait après la Seconde Guerre Punique",
@@ -9785,6 +9812,12 @@
     "latin": "ut in secundo sedere Carthaginiensium cum Romanis, necui Carthaginicnfes bellum facerent ini ulfu populi Romani.",
     "nearest": "intermediate",
     "reason": "Grotius cites the second Carthaginian treaty (no war without Roman consent) as an example of unequal treaties; the treaty itself is ancient (Livy, Appian) but Grotius is the earliest candidate."
+   },
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's sentence follows Grotius II.15.7 §5 (Carthage dependent from then on) but names the treaty as Barbeyrac's note on that very passage corrects it.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
    }
   },
   {
@@ -9887,7 +9920,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.3,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "il peut légitimement renoncer à ses traités précédens , si celui à qui il est contraint de s'allier l'exige de lui",
    "source": "de rompre les Traitez qu'on avoit fait avec d'autres",
@@ -9901,7 +9934,13 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n533/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel's §175 follows Grotius's list of onerous clauses in II.15.7 §8, and §176 takes up its last item, breaking earlier treaties at the stronger party's demand, adding his own reasoning on its legitimacy.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 4281,
@@ -9934,7 +9973,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n541/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both let a later engagement of subjection override earlier alliances, but Grotius argues from preference among allies by analogy with sale, Vattel from necessity and loss of sovereignty; the clause Vattel discusses is in Grotius II.15.7 §8.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4282,
@@ -9967,7 +10011,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n295/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Same rule of supplying necessaries at a fair price, but Vattel here only recalls his own § 5 and takes nothing specific to Grotius's formulation (the seller's-own-need exception, the foreigners case).",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4283,
@@ -10000,7 +10049,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n533/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Only the Scipio/Carthage treaty is shared; the note's point (Grotius misnaming it the second treaty) is absent from Vattel, whose use of it as a penal unequal treaty is his own.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4284,
@@ -10737,7 +10791,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "rejected",
    "step": "T",
    "passage": "On doit sans-doute défendre son allié contre toute invasion, contre toute violence étrangere, & même contre des sujets rebelles",
    "source": "ENCORE même qu'un Roi Allié, ou son Successeur, vienne à être chassé du Roiaume par ses Sujets, le Traité ne laisse pas de subsister dans toute sa force.",
@@ -10751,7 +10805,13 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n560/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "wrong",
+    "reason": "Grotius says a treaty with a king driven out by his subjects stays in force, but Vattel's passage is about defending an allied state against rebels, and the rest of his section (an ally must accept a lawful deposition and need not fight forever for an expelled king) goes against Grotius rather than following him.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 4304,
@@ -10855,7 +10915,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n558/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both hold that a treaty with a state survives a change of government because the body stays the same, but Pufendorf VIII.ix.6 says the same, and Vattel's exception (a right to renounce if the change makes the alliance useless or dangerous) is wider than Grotius's.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4307,
@@ -11797,7 +11862,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "Un général d'armée a bien, en vertu de sa charge, le pouvoir de faire des conventions particulieres, dans les cas qui se présentent, des pactes relatifs à lui - même, à ses troupes & aux occurrences de la guerre; mais non celui de conclure un traité de paix. Il ne peut se lier lui-même & les troupes qui sont sous son commandement, dans toutes les rencontres où ses fonctions exigent qu'il ait le pouvoir de traiter ; mais il ne peut lier l'état au-delà des termes de sa commission",
    "source": "ce n'est que pour eux & pour leurs Troupes qu'ils s'engagent à suspendre les actes d'hostilité, car ils n'imposent par là aucune obligation aux autres Commandans",
@@ -11814,8 +11879,14 @@
    ],
    "audit": {
     "verdict": "right",
-    "reason": "Vattel follows Grotius III.22.7-8: a general cannot make peace but can make conventions binding only himself and his troops.",
-    "date": "2026-11-17"
+    "reason": "Grotius III.xxii, on agreements made by generals, holds that a general binds only himself and his troops ('pour eux & pour leurs Troupes'), and the 'MAIS' of §8 implies the preceding exclusion of peace-making, so the same pairing as Vattel's, given here in looser and more general terms.",
+    "date": "2026-12-16",
+    "statusWas": "possible",
+    "earlier": {
+     "verdict": "right",
+     "reason": "Vattel follows Grotius III.22.7-8: a general cannot make peace but can make conventions binding only himself and his troops.",
+     "date": "2026-11-17"
+    }
    }
   },
   {
@@ -12323,7 +12394,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n419/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Grotius limits the sovereign's eminent right over rights acquired by promise to what the public good requires, which fits Vattel's point, but it concerns rebel subjects and the same doctrine is a stock one found in several places.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4348,
@@ -12356,7 +12432,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n431/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both use the standard definition of eminent domain as a power to dispose of subjects' goods for the public good; this is common stock, and Grotius applies it here to peace treaties.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4349,
@@ -12389,7 +12470,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n511/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The eminent-domain formula is stock (Pufendorf IV.2.24 has the same words), and this section concerns a superior annulling oaths, not the sovereign's contracts with private persons that Vattel discusses.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4350,
@@ -12422,7 +12508,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n516/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The principle that the king's public acts are acts of the state is a commonplace, and here Grotius uses it to deny restitution in integrum rather than to bind successors; Pufendorf VIII.10.8 is closer to Vattel's argument.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4351,
@@ -12488,7 +12579,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n430/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "This sentence only refers back to Grotius's earlier treatment of how far successors are bound by a king's promises; the point is shared, but nothing specific ties Vattel to this passage rather than to Pufendorf VIII.10.8.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4353,
@@ -12587,7 +12683,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n482/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "That good faith is the foundation of the society of nations is a Ciceronian commonplace, and Vattel does not take up Grotius's wording or his argument.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4356,
@@ -12694,7 +12795,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n498/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Barbeyrac only mentions in passing, as a false supposition, the double-obligation view that Vattel denies, and points to Pufendorf; Vattel's wording follows Pufendorf IV.ii.6 and IV.ii.11 more closely.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4359,
@@ -12727,7 +12833,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n541/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel restates his own §167 rule. Grotius's 'préférence au plus ancien Allié' is a narrower case (personal aid that cannot be given to both), and other writers repeat the maxim.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4360,
@@ -12760,7 +12871,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n516/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Barbeyrac's remark is a passing aside on Bodin. The closer statement is Pufendorf IV.ii.6 ('tout acte accompagné de quelque vice ... ne devient jamais obligatoire par l'interposition du Serment').",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4361,
@@ -13224,7 +13340,12 @@
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n55/mode/1up"
     ]
    ],
-   "quoting": "Horace"
+   "quoting": "Horace",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Horace's Achilles is a stock example used for a different argument. 'à la pointe de l'épée' also occurs in this Grotius section, but it is an idiom.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4374,
@@ -13291,7 +13412,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n378/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "'jusqu'à concurrence' is ordinary legal phrasing, and Grotius applies the limit to goods taken from the enemy rather than to pledges, though III.xiii.3's inclusion of war damage in the debt echoes the Vaud example.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4376,
@@ -13324,7 +13450,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n454/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Grotius does compare pledges and hostages (what is common and what is particular), but Wolff JG §540's 'differentia quae inter personas et res intercedit' is closer to Vattel's sentence.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4377,
@@ -13357,7 +13488,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n452/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Keeping hostages until the engagement is performed follows from their being security; Burlamaqui P4.14.11 and Wolff JG §515 ('non alia intentione ... quam ut manere debeant, donec praestitum') say the same, and Vattel says nothing of Barbeyrac's point about slavery.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4378,
@@ -13459,7 +13595,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n453/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Returning hostages once the engagement is performed is a generic rule, and Burlamaqui P4.14.13 is closer in wording ('sont libres dès qu'on y a satisfait'); Grotius's 'aussi tôt que ... aura été effectué' comes back in Vattel §249, where he turns this optional clause against Grotius.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4381,
@@ -13476,9 +13617,9 @@
    "locus": "Liv. III ch. XX",
    "page": "GRO24T2.p428",
    "inNote": false,
-   "label": "loose paraphrase",
+   "label": "shared argument",
    "confidence": 0.3,
-   "status": "possible",
+   "status": "rejected",
    "step": "T",
    "passage": "Ils doivent être rendus de même, si la raison pourlaquelle on les avoit demandés n'a pas lieu.",
    "source": "LVI. Qu'un Otage doit être relâché, du moment que celui pour qui il avoit été donné vient à mourir.",
@@ -13492,7 +13633,14 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n427/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "wrong",
+    "reason": "The locus is only the chapter summary, and §56 is about release when the person a hostage replaced dies, not about hostages whose reason never arose; Vattel's rule matches Wolff JG §523 ('conditione non existente, obses liberatur').",
+    "date": "2026-12-16",
+    "labelWas": "loose paraphrase",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 4382,
@@ -14117,7 +14265,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "Nous avons déjà observé qu'on ne peut légitimement ôter la vie à un otage , pour la perfidie de celui qui l'a livré.",
    "source": "NOUS avons dit, qu'on peut faire mourir un Otage selon le Droit des Gens extérieur, mais non pas selon les régles de la véritable Justice, qui obligent en conscience",
@@ -14131,7 +14279,13 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n452/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel restates Grotius's thesis with the same kind of back-reference, and his claim that the custom yields only impunity among nations that practise it recasts Grotius's distinction between the external law of nations and justice in conscience.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 4399,
@@ -14434,7 +14588,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "s'il faut s'arrêter à celles du promettant, plutôt qu'à celles de celui qui stipule ?",
    "source": "S'il faut avoir plus d'égard aux paroles de celui qui fait des offres & des propositions, qu'aux paroles de celui qui les accepte?",
@@ -14456,6 +14610,12 @@
     "latin": "XXXII. Verba condit rmrm acceptantu an efferentia magia f pedanda per difitndtauem explicatur.",
     "nearest": "same",
     "reason": "The question whether the words of the offerer or of the acceptor count more is the Latin heading of Grotius II.xvi.32; Barbeyrac's table of contents merely renders it."
+   },
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel takes up Grotius's question of § 32 (offerer's versus acceptor's words) and recasts it in terms of promisor and stipulator, explaining its origin in offer and acceptance; only the chapter summary is given here.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
    }
   },
   {
@@ -14541,7 +14701,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "il faut chercher quelle a été vraisemblablement la pensée de ceux qui l'ont dressé, & l'interpréter en conséquence. C'est la regle générale de toute interprétation.",
    "source": "La régle générale d'une bonne (5) INTERPRÉTATION, c'est de juger du sens qu'une personne a eu dans l'esprit par les signes & les indices les plus vraisemblables qu'elle en donne.",
@@ -14563,6 +14723,12 @@
     "latin": "Red* interpretationis xnenfura est collcdio mentis cx signis maxime probabilibus.",
     "nearest": "intermediate",
     "reason": "Barbeyrac's 'régle générale d'une bonne interprétation ... signes les plus vraisemblables' translates Grotius's 'recta interpretationis mensura est collectio mentis ex signis maxime probabilibus'; Vattel uses the French 'règle générale'/'vraisemblablement'."
+   },
+   "audit": {
+    "verdict": "right",
+    "reason": "Shared wording: 'la régle générale d'une bonne interprétation' / 'la regle générale de toute interprétation', with the author's meaning judged by what is most 'vraisemblable'; Pufendorf V.12.2 copies the same sentence.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
    }
   },
   {
@@ -14628,7 +14794,7 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.3,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "les recherches étymologiques & grammaticales, pour découvrir le vrai sens d'un mot, dans le commun usage, ne formeroient qu'une vaine théorie",
    "source": "non selon l'analogie ou l'étymologie grammaticale, mais selon l'usage commun, qui (2) est le maître absolu des Langues",
@@ -14642,7 +14808,13 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n548/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel sets etymological and grammatical inquiry against common usage, which is arbitrary, just as Grotius does with common usage as 'maître absolu des Langues'; the same wording is in Pufendorf V.12.3.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 4412,
@@ -14775,7 +14947,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n547/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Cicero's maxim that intention matters more than words is also in Pufendorf V.12.2 and is a commonplace, and Vattel's point about violating a treaty against its sufficiently manifest intention is not tied to Grotius's argument.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4416,
@@ -14843,7 +15020,12 @@
      "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n478/mode/1up"
     ]
    ],
-   "quoting": "Cicero, De officiis III.32"
+   "quoting": "Cicero, De officiis III.32",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel quotes the same Cicero sentence, but his context (Mahomet at Negrepont, Tamerlan at Sebaste, Cicero's remark that fraud aggravates perjury) comes from Pufendorf V.12.3, so this Grotius note on Regulus-type oath evasion only shares the quotation.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4418,
@@ -14917,7 +15099,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n548/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The wording is close ('le sens que ... a eu dans l'esprit', 'vraisemblable'), but this is the stock general rule of interpretation (also in Pufendorf V.12.2), and Vattel uses it in a different argument about terms that admit degrees.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4420,
@@ -15049,7 +15236,7 @@
    "locus": "Liv. II ch. XVI § 5, n. 2",
    "page": "GRO24T1.p551",
    "inNote": true,
-   "label": "loose paraphrase",
+   "label": "citation",
    "confidence": 0.3,
    "status": "possible",
    "step": "T",
@@ -15065,7 +15252,13 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n550/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both send the reader to Pufendorf V.12.7, but Vattel cites Pufendorf directly, and nothing shows he took the reference from Barbeyrac's note rather than from Pufendorf.",
+    "date": "2026-12-16",
+    "labelWas": "loose paraphrase"
+   }
   },
   {
    "id": 4424,
@@ -15372,7 +15565,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n551/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Connexion as a source of interpretation is a standard head in the Grotius/Pufendorf division of conjectures; Vattel's development (brevity, the whole discourse, the Digest maxim) is not in this section.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4433,
@@ -15391,7 +15589,7 @@
    "inNote": true,
    "label": "loose paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "Il faut considérer le discours tout entier ; pour en bien saisir le sens, & donner à chaque expression non point tant la signification qu'elle pourroit recevoir en elle - même, que celle qu'elle doit avoir par la contexture & l'esprit du discours.",
    "source": "sans faire attention à la suite du discours, qui découvre la pensée d'un Auteur",
@@ -15405,7 +15603,13 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n551/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel echoes the note's specific contrast between the sense words 'pourroient avoir ... en eux-mêmes' and the sense given by the 'suite du discours', both in the same place in the sequence (conjecture from connexion).",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 4434,
@@ -15660,7 +15864,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n552/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Grotius's remark that several reasons often determine the will matches the opening of Vattel II.288 better than this passage, and Vattel's Wolffian 'raison suffisante' framework is not in Grotius.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4441,
@@ -16234,7 +16443,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n566/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Grotius's third ground of restriction is the rule Vattel states, but Pufendorf V.12.19 gives the same rule in the same words together with Vattel's fief example (male descendants through daughters excluded).",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4456,
@@ -16380,7 +16594,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n565/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Barbeyrac's class of cases that could not be foreseen fits Vattel's cas imprévus, but his note on Pufendorf V.12.19 (n. 2) says the same in wording closer to Vattel's ('y aient pensé ou pû penser').",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4460,
@@ -16421,6 +16640,11 @@
     "latin": "ideo libettate quadam opus est eximendi casus quos qui locutus est si adclfct eximeret",
     "nearest": "intermediate",
     "reason": "Grotius's rule that one may except cases which the speaker would himself have excepted if present is the source of Barbeyrac's rendering."
+   },
+   "audit": {
+    "verdict": "weak",
+    "reason": "'Celui-là même qui a parlé, s'il étoit présent' is Aristotle's formula of equity, and Pufendorf V.12.21 gives it together with Vattel's second alternative ('s'il les avoit prévûs ... s'il étoit présent'), so nothing ties Vattel to Grotius in particular.",
+    "date": "2026-12-16"
    }
   },
   {
@@ -16462,6 +16686,11 @@
     "latin": "ideo libettate quadam opus est eximendi casus quos qui locutus est si adclfct eximeret",
     "nearest": "intermediate",
     "reason": "Grotius's rule that one may except cases which the speaker would himself have excepted if present is the source of Barbeyrac's rendering."
+   },
+   "audit": {
+    "verdict": "weak",
+    "reason": "The note's 'he would have excepted them' matches only the general doctrine; Vattel's 'comme il l'interpréteroit lui-même s'il étoit présent' is closer to Grotius II.16.26 and Pufendorf V.12.21.",
+    "date": "2026-12-16"
    }
   },
   {
@@ -16788,7 +17017,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n432/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "This is one of Barbeyrac's remarks on Grotius rejecting the favourable/odious distinction, but it only refers back to his main discussion 'ailleurs', which Vattel's general citation more likely means.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4471,
@@ -16840,7 +17074,7 @@
    "inNote": true,
    "label": "loose paraphrase",
    "confidence": 0.3,
-   "status": "possible",
+   "status": "rejected",
    "step": "T",
    "passage": "tout ce qui va à l'utilité commune dans les conventions , tout ce qui tend à mettre l'égalité entre les contractans , est favorable",
    "source": "pourroient signifier l'avantage commun des Parties",
@@ -16854,7 +17088,13 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n554/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "wrong",
+    "reason": "Barbeyrac mentions the 'common advantage of the parties' reading only to reject it; Vattel's equality, common utility, burden on one party and the Quintilian maxim come from Pufendorf V.12.12.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 4473,
@@ -16953,7 +17193,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n554/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Vattel's 'société humaine' echoes Barbeyrac's reading of Grotius's communem utilitatem, but Pufendorf V.12.12 already lists what tends to public utility as favourable beside the parties' equal advantage, so the class is not specific to this note.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4476,
@@ -17046,7 +17291,7 @@
    "inNote": false,
    "label": "commonplace",
    "confidence": 0.4,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "dans le doute , le juge doit se déterminer pour le parti le plus doux , & qu'il vaut mieux , sans contredit , laisser échapper un coupable , que punir un innocent",
    "source": "il vaut mieux courir risque d'absoudre un Coupable, que de s'exposer à condamner un Innocent",
@@ -17060,7 +17305,13 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-2/page/n159/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Vattel himself marks the maxim as one everyone accepts, and Grotius gives the same maxim in the same 'in doubt, decide for the safer side' frame, so this is a shared commonplace.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 4479,
@@ -17775,7 +18026,7 @@
    "inNote": true,
    "label": "loose paraphrase",
    "confidence": 0.45,
-   "status": "possible",
+   "status": "match",
    "step": "T",
    "passage": "on doit sans difficulté l'étendre à tous les alliés présens & à venir",
    "source": "chacun entend cela de ses Alliez à venir, aussi bien que de ses Alliez présens",
@@ -17789,7 +18040,13 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n556/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "right",
+    "reason": "Same question on the Roman-Carthaginian allies clause and the same answer against Grotius (present and future allies); Vattel also takes up the rupture-of-treaty ground the note discusses, though he argues from favour where Barbeyrac sets favour aside.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 4498,
@@ -17942,7 +18199,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n555/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The phrase on donations, 'ce que l'on a eu vraisemblablement dans l'esprit', is almost word for word, but Pufendorf V.12.13 repeats it in the same words, and Vattel presents it as his own general rule of §270 applied to liberality.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4502,
@@ -18008,7 +18270,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n569/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "The move from conflict to rules of precedence is generic and also appears in Pufendorf V.12.23, whose definition of conflict (laws that do not contradict but cannot be satisfied at once) Vattel paraphrases closely just before.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4504,
@@ -18177,7 +18444,7 @@
    "inNote": true,
    "label": "commonplace",
    "confidence": 0.3,
-   "status": "possible",
+   "status": "rejected",
    "step": "T",
    "passage": "deinde utra lex iubeat , utra vetet",
    "source": "utra lex jubeat aliquid, utra permittat",
@@ -18192,7 +18459,13 @@
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n569/mode/1up"
     ]
    ],
-   "quoting": "Cicero, De inventione II"
+   "quoting": "Cicero, De inventione II",
+   "audit": {
+    "verdict": "wrong",
+    "reason": "Barbeyrac's note 2 quotes Cicero's clause on command versus permission (Grotius's first rule), while Vattel quotes the different clause on command versus prohibition for his rule that the forbidding law prevails; the matching quotation would be in another note on II.16.29, if anywhere.",
+    "date": "2026-12-16",
+    "statusWas": "possible"
+   }
   },
   {
    "id": 4509,
@@ -18266,7 +18539,12 @@
      "archive.org",
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n570/mode/1up"
     ]
-   ]
+   ],
+   "audit": {
+    "verdict": "weak",
+    "reason": "'The later derogates from the earlier' is the stock lex posterior maxim; Barbeyrac's ground (change of will in absolute contrariety) and his distinction (contrariety versus occasional conflict) differ from Vattel's (same authority; same versus different states).",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4511,
@@ -18647,7 +18925,12 @@
      "https://archive.org/details/le-droit-de-la-guerre-t-1-grotius/page/n570/mode/1up"
     ]
    ],
-   "quoting": "Cicero, De inventione II"
+   "quoting": "Cicero, De inventione II",
+   "audit": {
+    "verdict": "weak",
+    "reason": "Both draw on the same Cicero passage for the penalty rule, but Vattel quotes the following sentence, which is not in the note, so he took it from Cicero directly; the note's sentence matches the rule as Vattel states it.",
+    "date": "2026-12-16"
+   }
   },
   {
    "id": 4521,

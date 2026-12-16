@@ -5,7 +5,7 @@
 # apply: the verdicts (work/rm/reread/out_<n>.json) into the rows, where they live: passes/<table>.json for pass rows,
 #   passes/additions.json for added rows, corrections.json rowEdits for rows of the working edition; and into the built tables
 #   in reuse/. right -> match, weak -> possible, wrong -> rejected; a label the reader would change is changed. Every read row
-#   carries audit {verdict, reason, date, statusWas, labelWas, earlier}. --write also writes audit/possible-reread-<date>.json.
+#   carries audit {verdict, reason, date, statusWas, labelWas, earlier: the audit it had}. --write also writes audit/possible-reread-<date>.json.
 import sys, os, json, glob, collections, textwrap
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'transcription'))
@@ -94,7 +94,7 @@ else:
             a['labelWas'] = b['label']; labs[(b['label'], newlab)] += 1
         new = {'right': 'match', 'weak': 'possible', 'wrong': 'rejected'}[v['verdict']]
         if new != was: a['statusWas'] = was
-        if b.get('audit'): a['earlier'] = {kk: b['audit'][kk] for kk in ('verdict', 'reason', 'date') if kk in b['audit']}
+        if b.get('audit'): a['earlier'] = b['audit']   # the whole earlier audit, flaggedBy included
         for r in (b, pr):
             if r is None: continue
             if newlab: r['label'] = newlab

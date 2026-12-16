@@ -246,3 +246,22 @@ A divergence is a place where a source offered Vattel an answer to the question 
 - Result (`essai_div_write.py`): 43 notes in `editions/vattel-essai-1747/passes/divergences-<text id>.json`, all passages placed exactly. Barbeyrac 18, Burlamaqui 8, Pufendorf 8, Wolff 5 (PPU I §§ 115, 255, 262, 266 twice), Grotius 4.
 - Open: Burlamaqui's *Principes* was printed in 1747, and parts of the Essai were written by 1742 (note to § 29). The 8 Burlamaqui notes compare Vattel with the printed text; Vattel could have known Burlamaqui's Geneva lectures, not the print. The verify verdicts (with the reasons for the 7 rejected pairs) and the 17 merged notes are in `audit/essai-divergences-2026-11-22.json`.
 
+
+## Vattel 1773: possible rows no detector supports, II.12–17 (2026-12-16)
+
+`possible-reread-2026-12-16.json` holds every verdict. Five automatic detectors (shared wording, TF-IDF, BLAST, passim, LaBSE) were run on Book II, ch. 12–17 against Pufendorf, Grotius, Burlamaqui's two works and the *Jus gentium* (`reports/reuse-methods-vattel.md`). 264 pairs of section and source locus have rows only at status possible and no detector finds them. Claude Opus read their 287 rows with the whole section and the whole source section or note (`tools/reuse_methods/reread.py`, `REREAD_PROMPT.md`; the verdicts of `PRECISION_PROMPT.md`).
+
+| Table | Rows | Right | Weak | Wrong |
+|---|---|---|---|---|
+| Pufendorf (Barbeyrac 1734) | 141 | 38 | 96 | 7 |
+| Grotius (Barbeyrac 1724) | 54 | 11 | 38 | 5 |
+| *Jus gentium* | 61 | 26 | 32 | 3 |
+| *Droit politique* (1751) | 28 | 8 | 19 | 1 |
+| Burlamaqui 1747 | 3 | 0 | 3 | 0 |
+| All | 287 | 83 (29%) | 188 | 16 (6%) |
+
+Earlier readings of possible rows drawn at random found 33–41% right and 3–5% wrong. Rows no detector finds are not markedly worse. 58 of the rows had an earlier Opus verdict of weak: 35 are weak again, 22 right, 1 wrong.
+
+A blind Sonnet reader of the detector experiment had judged 7 of these pairs "not reuse". Opus rates 6 of them weak and 1 wrong.
+
+The wrong rows pair passages that do not match: a source section that mentions the rule in passing where another holds it (Wolff §§ 440, 544, 1003), a citation Vattel makes to another author (Grotius, not Pufendorf, in II.190 and II.233), a different clause or case, or the view Vattel rejects (Burlamaqui, *Droit politique* IV.14.13, in II.250). Applied (Vattel 1.20): right rows have status match, wrong rows `rejected`, weak rows stay possible; 28 labels changed (`audit.labelWas`). An earlier audit is kept in `audit.earlier`.
