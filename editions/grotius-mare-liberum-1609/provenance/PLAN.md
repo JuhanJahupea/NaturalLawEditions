@@ -6,7 +6,7 @@ Rank 13 of `docs/NLEC_PLAN.md`, series no. 10. Edition id `grotius-mare-liberum-
 
 Choice: the first edition, Leiden: Louis Elzevir, 1609, anonymous.
 
-Editions: Leiden 1609; Leiden 1618, with Grotius's name (archive.org [bub_gb_9AutU4aFPyAC](https://archive.org/details/bub_gb_9AutU4aFPyAC), 123 leaves); later reprints with Merula and others. The 1609 text is the one Grotius issued from chapter XII of *De iure praedae*. The 1618 copy is the check copy for doubtful readings only.
+Editions: Leiden 1609; Leiden 1618, with Grotius's name (archive.org [bub_gb_9AutU4aFPyAC](https://archive.org/details/bub_gb_9AutU4aFPyAC), 123 leaves); later reprints. The 1609 text is the one Grotius issued from chapter XII of *De iure praedae*. The 1618 copy is the check copy for doubtful readings only.
 
 ## Witnesses
 
