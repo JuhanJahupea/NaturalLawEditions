@@ -1,6 +1,6 @@
 # Six instruments for text reuse: Vattel, *Droit des gens* II.12–17
 
-*Experiment report, 2026-12-16, on edition vattel-1773 1.19. Points 4, 7 and 8 and changes 4 and 5 updated after two follow-up readings (editions 1.21 and 1.22). Code in `tools/reuse_methods/`. Run data in `work/rm/`, not in the repository.*
+*Experiment report, 2026-12-16, on edition vattel-1773 1.19. Points 2, 3, 4, 7 and 8 and changes 4 and 5 updated after two follow-up readings (editions 1.21 and 1.22). Code in `tools/reuse_methods/`. Run data in `work/rm/`, not in the repository.*
 
 **Test bed.** 171 §§ of Vattel (1773 text, Book II, ch. 12–17, 223,000 characters) against five sources in full: Barbeyrac's Pufendorf (1734) and Grotius (1724) with notes, Burlamaqui's *Principes du droit politique* (1751) and *du droit naturel* (1747), Wolff's *Jus gentium* (1749, Latin). 13,584 source segments. The reference (R) is the project's 1,292 accepted reuse rows for these §§, read by LLM readers: 744 pairs of Vattel § and source locus.
 
@@ -21,7 +21,7 @@ All six together find 138 of R's 744 pairs (18.5%).
 
 1. **The instruments agree only on verbatim reuse.** Of R's 26 verbatim pairs, each string instrument finds 13 to 17. The 6 that none finds at R's locus are four Latin quotations and a Digest reference in Barbeyrac's notes to Grotius, and a chapter title. Of R's 272 loose paraphrases, S, B and P find 0 or 1 and T finds 29. Of R's 26 translations, none finds any.
 
-2. **The more instruments find a pair, the likelier R has it.** R has 18% of the pairs found by one instrument (79 of 436), 64% of those found by two (23 of 36), 79% by three, 83% by four and all 15 found by five. Of the two pairs found by four instruments and absent from R, one is a new find (II.193, point 4). The other is a quotation that runs into the next § of Grotius.
+2. **The more instruments find a pair, the likelier R has it.** R has 18% of the pairs found by one instrument (79 of 436), 64% of those found by two (23 of 36), 79% by three, 83% by four and all 15 found by five. Of the two pairs found by four instruments and absent from R, one ties II.193 to Burlamaqui, whose text there shares a source with Vattel (point 4). The other is a quotation that runs into the next § of Grotius.
 
 3. **One instrument alone is noise.** The blind reader judged 115 pairs found by one instrument and absent from R. 2 were reuse and 5 possible. The rest are stock phrases ("toutes choses d'ailleurs égales") and chance alignments. Of 23 pairs found by two or more instruments and absent from R, 6 were reuse and 4 possible. Four of the 6 later proved to be a shared source (point 4). Here LaBSE counts from cosine 0.7.
 
