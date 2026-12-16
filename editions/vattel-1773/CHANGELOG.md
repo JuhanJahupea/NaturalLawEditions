@@ -2,6 +2,12 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.22 (2026-12-16)
+
+- Book II, ch. 12 read against Burlamaqui, *Principes du droit politique* (1751) IV.9, with the Grotius and Pufendorf that Burlamaqui copies and Vattel's Wolff rows (Claude Opus, `tools/reuse_methods/pdp_chain.py`, `PDP_CHAIN_PROMPT.md`; `audit/burlamaqui-intermediary-2026-12-16.json`). 72 passages Vattel shares with Burlamaqui: Vattel's wording is nearest Burlamaqui's in 5 (2 specific), nearest Grotius's or Pufendorf's in 25, could come from either in 15, and reaches him through Wolff in 27.
+- The 16 Burlamaqui rows these passages cover carry the reading in `audit` (weak). Two match rows become possible (1891, II.186; 1893, II.187). Two rows added (step B, `passes/additions.json`): II.152 × § I (the chapter's opening) and II.190 × § XVI, règle 1 ("à perpétuité, ou pour un certain nombre d'années").
+- The Burlamaqui table holds 384 rows. The edition holds 8,058. Match rows: 4,279.
+
 ## 1.21 (2026-12-16)
 
 - Book II, ch. 12–17: the 287 rows at status possible whose pair (section, source locus) no automatic detector found were read again by Claude Opus (`tools/reuse_methods/reread.py`, `REREAD_PROMPT.md`; `reports/reuse-methods-vattel.md`). 83 right (now match), 188 weak (stay possible), 16 wrong (now rejected). 28 labels changed. By table (right / weak / wrong): Pufendorf 38 / 96 / 7, Grotius 11 / 38 / 5, *Jus gentium* 26 / 32 / 3, *Droit politique* 8 / 19 / 1, Burlamaqui 1747 0 / 3 / 0. Every read row carries `audit`; an earlier audit is kept in `audit.earlier` (`audit/possible-reread-2026-12-16.json`).

@@ -265,3 +265,18 @@ Earlier readings of possible rows drawn at random found 33–41% right and 3–5
 A blind Sonnet reader of the detector experiment had judged 7 of these pairs "not reuse". Opus rates 6 of them weak and 1 wrong.
 
 The wrong rows pair passages that do not match: a source section that mentions the rule in passing where another holds it (Wolff §§ 440, 544, 1003), a citation Vattel makes to another author (Grotius, not Pufendorf, in II.190 and II.233), a different clause or case, or the view Vattel rejects (Burlamaqui, *Droit politique* IV.14.13, in II.250). Applied (Vattel 1.21): right rows have status match, wrong rows `rejected`, weak rows stay possible; 28 labels changed (`audit.labelWas`). An earlier audit is kept in `audit.earlier`.
+
+## Vattel 1773: Burlamaqui's *Droit politique* as intermediary, II.12 (2026-12-16)
+
+`burlamaqui-intermediary-2026-12-16.json` holds every find. The detector experiment (`reports/reuse-methods-vattel.md`) found pairs of Vattel II.12 and Burlamaqui, *Principes du droit politique* (1751) IV.9 that the tables lacked. Burlamaqui copies Barbeyrac's Grotius and Pufendorf in most of IV.9. Claude Opus read the 46 sections of II.12 in 6 batches (`tools/reuse_methods/pdp_chain.py`, `PDP_CHAIN_PROMPT.md`), each with the whole of IV.9, the rows that tie IV.9 to Grotius and Pufendorf, the sections and notes these rows name, and Vattel's rows in every table. For each passage Vattel shares with Burlamaqui, the reader said whose wording Vattel's is nearest.
+
+| Nearest | Finds | Specific (right) | Sections |
+|---|---|---|---|
+| Burlamaqui | 5 | 2 | 4 |
+| Grotius or Pufendorf (Barbeyrac's French) | 25 | 25 | 15 |
+| Either: Burlamaqui copies his source word for word | 15 | 9 | 12 |
+| Wolff | 27 | 0 | 20 |
+
+Where Burlamaqui changes his source, Vattel keeps the source: Grotius's "déjà tenu par le droit naturel" for Burlamaqui's "déja obligé" (II.169); Grotius's "chacun des alliés fournira ... cavalerie & d'infanterie" for Burlamaqui's Pufendorf (II.172); Grotius's account of the Carthaginian treaty without Pufendorf's and Burlamaqui's "ni au dedans ni au dehors de l'Afrique" (II.175); Pufendorf's third rule with "est tenu" and the reason "qui a payé ce qu'il ne devoit pas", which Burlamaqui drops (II.193, where Vattel names Pufendorf). Two passages follow Burlamaqui: the chapter's opening, "LA matière des traités" with a claim of the subject's importance (II.152, § I), and "à perpétuité, pour un certain nombre d'années" (II.190, § XVI, règle 1), where Grotius and Pufendorf say "pour un certain tems limité".
+
+The detectors' Burlamaqui finds in II.12 are not Burlamaqui's: in II.154 Vattel follows Wolff; in II.169, II.172, II.175 and II.193 he keeps Grotius's or Pufendorf's wording, which Burlamaqui also copies. Applied (Vattel 1.22): the 16 Burlamaqui rows the finds cover carry the reading in `audit` (weak; two match rows, 1891 and 1893, become possible). The two passages that follow Burlamaqui are new rows (step B, match). The reader also noted that the Burlamaqui edition's row P4.9.3 ← Pufendorf VIII.3.15 is a chance phrase match; § III condenses Pufendorf III.4.2.

@@ -7,7 +7,8 @@
   "A": "Additions: the passage of Wolff or Grotius that an audit reader named as the one Vattel follows (audit/README.md)",
   "C": "Recall check: reuse a reader found in a random sample of sections that no row covered (audit/README.md)",
   "F": "Full pass: Claude Opus read every section with the §§ of the Jus gentium it follows and pages of Barbeyrac's Pufendorf, and wrote the reuse no row covered (audit/README.md)",
-  "V": "Reading of the passages added in 1773: Claude Opus read each addition (layer changes-1773) with Wolff, Grotius, Pufendorf and Burlamaqui (audit/README.md)"
+  "V": "Reading of the passages added in 1773: Claude Opus read each addition (layer changes-1773) with Wolff, Grotius, Pufendorf and Burlamaqui (audit/README.md)",
+  "B": "Burlamaqui as intermediary: Claude Opus read Droit des gens II.12 against Burlamaqui's Droit politique IV.9, with the Grotius and Pufendorf it copies and Vattel's Wolff rows (tools/reuse_methods/pdp_chain.py)"
  },
  "rows": [
   {
@@ -121434,6 +121435,60 @@
      "file:///C:/PhD_library/vattel-reuse/sources/Ius_Gentium_Methodo_Scientifica_Pertract.pdf#page=867"
     ]
    ]
+  },
+  {
+   "id": 12921,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "II.152",
+   "at": [
+    [
+     "t",
+     0,
+     144
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "§ I",
+   "page": "BUR51T2.s138",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "B",
+   "passage": "LA matiere des traités est sans doute l'une des plus importantes que les relations mutuelles & les affaires des nations puissent nous présenter.",
+   "source": "LA matière des traités publics fait une partie considérable du droit des gens , & mérite que l'on en développe les principes & les régles avec quelque exactitude.",
+   "toUnit": "P4.9.1",
+   "toScore": 1.0,
+   "reason": "Both chapters open with 'LA matière des traités' and a claim of the subject's importance, an opening that Grotius II.15.1 (which starts from Ulpian's division) lacks and that no Wolff row covers.",
+   "links": []
+  },
+  {
+   "id": 12922,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "II.190",
+   "at": [
+    [
+     "t",
+     2853,
+     2973
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "§ XVI, règle 1",
+   "page": "BUR51T2.s147",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "B",
+   "passage": "Ils traitent pour eux & leurs successeurs , pour eux & leurs royaumes à perpétuité, pour un certain nombre d'années, &c.",
+   "source": "s'il y a une clause expresse que le traité est fait à perpétuité , ou pour un certain nombre d'années , ou pour le bien de l'Etat , ou avec le Roi , pour lui & ses successeurs",
+   "toUnit": "P4.9.16",
+   "toScore": 1.0,
+   "reason": "Vattel's 'à perpétuité, pour un certain nombre d'années' is Burlamaqui's own 'à perpétuité , ou pour un certain nombre d'années', where Grotius and Pufendorf say 'pour (pendant) un certain tems limité' and put it last, apart from perpetuity; no Wolff row covers it, though the phrase is common treaty language.",
+   "links": []
   }
  ]
 }
