@@ -43,10 +43,14 @@ The edition is dated 1605 by the manuscript (Leiden: 1604–1605). The print is 
 - *Mare liberum* 1609: chapter XII revised. A reuse table from *Mare liberum* to chapter XII.
 - Cicero and Seneca (`cicero-latin`, `seneca-latin`). The Digest (Book I only). Others to list from Grotius's citations.
 
+## Step 1: transcription (2026-12-16)
+
+`texts/grotius-de-jure-praedae-1605/HAM68.json`, 359 scans; method and checks in its README. First reading by Claude Sonnet (16 batches), second reading of 101 pages by Claude Opus (10 batches): 96 corrections. Words neither OCR has: 0.6%. Hamaker's errata are applied in the edition (`tools/transcription/ham68_data.py`).
+
 ## Checklist
 
 - [x] 0. Witness: base print, scans, check copies, manuscript, Liberty Fund's text
-- [ ] 1. Transcription and QC against the hOCR
+- [x] 1. Transcription and QC against the hOCR
 - [ ] 2. Units, ids; English layer
 - [ ] 3. Sources: from Grotius's citations
 - [ ] 4. Reuse passes
