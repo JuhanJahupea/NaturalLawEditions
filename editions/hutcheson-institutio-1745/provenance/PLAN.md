@@ -54,7 +54,7 @@ No transcription. `tools/transcription/hut_pdf.py` reads the PDF blocks; `tools/
 - Cicero: named in the preface (*De officiis*, *De finibus*, the Tusculans).
 - Grotius 1646 and Cumberland 1672: named in the notes.
 - Hutcheson's *Inquiry* (1726) and *Essay on the Passions* (1730) are in the collection as English OCR texts; English against Latin, not run.
-- Not in the collection: Aristotle, Marcus Aurelius, Epictetus, Locke, Shaftesbury, Hutcheson's *System*.
+- Not in the collection: Aristotle, Marcus Aurelius, Epictetus, Locke, Shaftesbury. Hutcheson's *System* came in on 2026-12-16 (`hutcheson-system-1755`); its parallels with the *Institutio* are a table of that edition.
 
 ## Checklist
 

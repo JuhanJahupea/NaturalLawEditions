@@ -1,0 +1,198 @@
+{
+ "format": "nle-edition/1",
+ "id": "hutcheson-system-1755",
+ "version": "1.1",
+ "changed": "2026-12-16",
+ "author": "Francis Hutcheson",
+ "title": "A System of Moral Philosophy, in Three Books; Written by the Late Francis Hutcheson, L.L.D. Professor of Philosophy in the University of Glasgow. Published from the Original Manuscript, by his Son Francis Hutcheson, M.D. To which is prefixed Some Account of the Life, Writings, and Character of the Author, by the Reverend William Leechman, D.D. Professor of Divinity in the same University",
+ "short": "A System of Moral Philosophy · 1755",
+ "imprint": "Glasgow: Printed and sold by R. and A. Foulis, Printers to the University; London: sold by A. Millar and by T. Longman, 1755. Two volumes, quarto",
+ "date": "1755",
+ "lang": "en",
+ "witness": {
+  "copy": "The text of Knud Haakonssen and Christian Maurer's edition: Francis Hutcheson, A System of Moral Philosophy, ed. Haakonssen and Maurer (Indianapolis: Liberty Fund, 2025), from the text of its PDF (Hutcheson_System_web.pdf) as the user supplied it on 2026-12-16",
+  "contents": "The dedication, Leechman's preface (38 units), the list of subscribers, Books I–III (350 sections). The editors' foreword, introduction, note on the text, numbered notes, appendix, bibliography and index are left out, and so are their square-bracketed additions in Hutcheson's notes.",
+  "note": "The editors print the 1755 text and mark its page breaks; they report the readings of the manuscript (Glasgow University Library, MS Gen. 110) in their notes, which make the manuscript layer. Page links go to the Glasgow 1755 copy on archive.org (systemmoralphilo01hutc, systemmoralphilo02hutc), which also served to check the text (provenance/PLAN.md)."
+ },
+ "transcription": "The text of the Liberty Fund PDF as pasted; that text has no italics. The editors' note calls and notes are removed; Hutcheson's notes keep their marks. Hutcheson's marginal titles are the units' marginal summaries. Page breaks are the 1755 pages the editors mark; the volume and page link to the archive.org copy.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Ded",
+   "label": "Dedication",
+   "chapterTitle": "To the Right Reverend Father in God, Edward, Lord Bishop of Elphin",
+   "unitLabel": "Dedication",
+   "unitMark": "",
+   "cite": "{prefix}, dedication{page}."
+  },
+  {
+   "key": "Pref",
+   "label": "Preface",
+   "chapterTitle": "Preface (William Leechman)",
+   "unitLabel": "Pref. {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Leechman's preface, paragraph {n}{unnum}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Subs",
+   "label": "Subscribers",
+   "chapterTitle": "The Subscribers",
+   "unitLabel": "Subscribers",
+   "unitMark": "",
+   "cite": "{prefix}, list of subscribers{page}."
+  },
+  {
+   "key": "I",
+   "label": "Book I",
+   "chapters": true,
+   "unitLabel": "I.{chap}.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, book I, ch. {chap}, sect. {n}{unnum}{page}."
+  },
+  {
+   "key": "II",
+   "label": "Book II",
+   "chapters": true,
+   "unitLabel": "II.{chap}.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, book II, ch. {chap}, sect. {n}{unnum}{page}."
+  },
+  {
+   "key": "III",
+   "label": "Book III",
+   "chapters": true,
+   "unitLabel": "III.{chap}.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, book III, ch. {chap}, sect. {n}{unnum}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "manuscript",
+   "file": "layers/manuscript.json",
+   "kind": "variants",
+   "label": "Manuscript readings",
+   "default": false,
+   "tooltip": "Readings of Hutcheson's manuscript (Glasgow University Library, MS Gen. 110) as Haakonssen and Maurer report them. Green: the 1755 words a reading speaks of. Not checked against the manuscript.",
+   "tag": "1755",
+   "otherTag": "Ms.",
+   "otherLinkLabel": "",
+   "otherTitle": "manuscript reading"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Hutcheson answers a question of Pufendorf's De officio, of Carmichael's observations on it, or of his own Latin compend, the Institutio, differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Hutcheson answers this differently from Pufendorf, Carmichael or the Institutio",
+   "sourceTag": "source",
+   "baseTag": "Hutcheson",
+   "family": "P"
+  }
+ ],
+ "reuse": {
+  "baseTag": "Hutcheson",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "H",
+    "label": "Institutio",
+    "color": "#2e5c8a",
+    "dark": "#8fb8e3",
+    "sourceLabel": "parallel (Institutio)"
+   },
+   {
+    "key": "Hu",
+    "label": "Inquiry, Essay",
+    "color": "#7a5c1e",
+    "dark": "#d9b871"
+   },
+   {
+    "key": "Cm",
+    "label": "Carmichael",
+    "color": "#1f6f6a",
+    "dark": "#7fd0c8"
+   },
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Hutcheson, A System of Moral Philosophy · 1755",
+  "start": "I.1.1",
+  "searchPlaceholder": "Search, or go to II.5.3, pref 4",
+  "unitsWord": "sections",
+  "chapterWord": "Chapter",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The print numbers neither the paragraphs of the preface nor the first section of some chapters (I.7.1); the number counts them. A number the print repeats takes the letter b (I.6.1b).",
+  "citeUnnumbered": " (unnumbered)",
+  "citePrefix": "Hutcheson, A System of Moral Philosophy (Glasgow 1755), ed. Haakonssen and Maurer (Liberty Fund 2025)",
+  "citePage": ", vol. {vol}, p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/systemmoralphilo01hutc/page/n{leaf}/mode/1up",
+   "title": "Open the 1755 scan of the same page (vol. {vol}, p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> {vol} p. {printed} </span>",
+  "volumes": {
+   "I": {
+    "label": "Vol. I",
+    "pageMark": "I",
+    "pageLink": "https://archive.org/details/systemmoralphilo01hutc/page/n{leaf}/mode/1up"
+   },
+   "II": {
+    "label": "Vol. II",
+    "pageMark": "II",
+    "pageLink": "https://archive.org/details/systemmoralphilo02hutc/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^ded",
+    "id": "Ded"
+   },
+   {
+    "re": "^subs",
+    "id": "Subs"
+   },
+   {
+    "re": "^pref(?:ace)?\\.?\\s*(\\d+)$",
+    "id": "Pref.{1}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:c(?:h(?:ap)?)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+b?)$",
+    "id": "I.{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:c(?:h(?:ap)?)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+b?)$",
+    "id": "II.{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:c(?:h(?:ap)?)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+b?)$",
+    "id": "III.{1}.{2}"
+   }
+  ]
+ }
+}
