@@ -686,6 +686,30 @@
       "date": "1st c. AD",
       "lang": "la",
       "layer": "Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0): tragedies, De beneficiis, De clementia, Epistulae; the Dialogi and Naturales quaestiones from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository."
+    },
+    {
+      "id": "digest-latin",
+      "sigla": [
+        "DIG"
+      ],
+      "author": "Justinian",
+      "title": "Digesta",
+      "imprint": "The Latin Library",
+      "date": "533",
+      "lang": "la",
+      "layer": "The Latin Library (thelatinlibrary.com/justinian.html): the Digest, cut by lex by tools/transcription/justinian_sources.py; not kept in the repository."
+    },
+    {
+      "id": "codex-latin",
+      "sigla": [
+        "COD"
+      ],
+      "author": "Justinian",
+      "title": "Codex",
+      "imprint": "The Latin Library",
+      "date": "534",
+      "lang": "la",
+      "layer": "The Latin Library (thelatinlibrary.com/justinian.html): the Codex, cut by lex by tools/transcription/justinian_sources.py; not kept in the repository."
     }
   ],
   "reuse": [
@@ -1023,6 +1047,20 @@
       "rows": 228
     },
     {
+      "path": "reuse/grotius-de-jure-belli-1646__grotius-de-jure-praedae-1605.json",
+      "from": "grotius-de-jure-belli-1646",
+      "to": "grotius-de-jure-praedae-1605",
+      "rows": 268,
+      "toLayer": "The grotius-de-jure-praedae-1605 edition's transcription (editions/grotius-de-jure-praedae-1605/text.json)."
+    },
+    {
+      "path": "reuse/grotius-de-jure-belli-1646__grotius-mare-liberum-1609.json",
+      "from": "grotius-de-jure-belli-1646",
+      "to": "grotius-mare-liberum-1609",
+      "rows": 13,
+      "toLayer": "The grotius-mare-liberum-1609 edition's transcription (editions/grotius-mare-liberum-1609/text.json)."
+    },
+    {
       "path": "reuse/heineccius-elementa-1738__grotius-de-jure-belli-1646.json",
       "from": "heineccius-elementa-1738",
       "to": "grotius-de-jure-belli-1646",
@@ -1211,6 +1249,55 @@
       "from": "hutcheson-system-1755",
       "to": "cicero-latin",
       "rows": 4
+    },
+    {
+      "path": "reuse/grotius-de-jure-praedae-1605__cicero-latin.json",
+      "from": "grotius-de-jure-praedae-1605",
+      "to": "cicero-latin",
+      "rows": 47
+    },
+    {
+      "path": "reuse/grotius-de-jure-praedae-1605__seneca-latin.json",
+      "from": "grotius-de-jure-praedae-1605",
+      "to": "seneca-latin",
+      "rows": 48
+    },
+    {
+      "path": "reuse/grotius-de-jure-praedae-1605__digest-latin.json",
+      "from": "grotius-de-jure-praedae-1605",
+      "to": "digest-latin",
+      "rows": 30
+    },
+    {
+      "path": "reuse/grotius-de-jure-praedae-1605__codex-latin.json",
+      "from": "grotius-de-jure-praedae-1605",
+      "to": "codex-latin",
+      "rows": 3
+    },
+    {
+      "path": "reuse/grotius-mare-liberum-1609__grotius-de-jure-praedae-1605.json",
+      "from": "grotius-mare-liberum-1609",
+      "to": "grotius-de-jure-praedae-1605",
+      "rows": 136,
+      "toLayer": "The grotius-de-jure-praedae-1605 edition's transcription (editions/grotius-de-jure-praedae-1605/text.json)."
+    },
+    {
+      "path": "reuse/grotius-mare-liberum-1609__cicero-latin.json",
+      "from": "grotius-mare-liberum-1609",
+      "to": "cicero-latin",
+      "rows": 8
+    },
+    {
+      "path": "reuse/grotius-mare-liberum-1609__seneca-latin.json",
+      "from": "grotius-mare-liberum-1609",
+      "to": "seneca-latin",
+      "rows": 7
+    },
+    {
+      "path": "reuse/grotius-mare-liberum-1609__digest-latin.json",
+      "from": "grotius-mare-liberum-1609",
+      "to": "digest-latin",
+      "rows": 14
     }
   ],
   "skeletons": [

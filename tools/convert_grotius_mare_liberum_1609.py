@@ -12,8 +12,21 @@ ED = 'grotius-mare-liberum-1609'
 OUT = os.path.join(ROOT, 'editions', ED)
 MAN = load(os.path.join(OUT, 'edition.json'))
 D = load(DATA)
-TEXTS = []   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse and divergence passes
-EXTRA = {}
+TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse and divergence passes
+    ('HAM68', 'grotius-de-jure-praedae-1605', 'Hugo Grotius', 'De jure praedae commentarius', 'Hagae Comitum [The Hague]: apud Martinum Nijhoff, 1868 (ed. H. G. Hamaker)', '1605', 'la',
+     'The grotius-de-jure-praedae-1605 edition of this collection.'),
+    ('CIC', 'cicero-latin', 'Marcus Tullius Cicero', 'Speeches, rhetorical and philosophical works, letters', 'Perseus Digital Library; The Latin Library', '1st c. BC', 'la',
+     'Perseus Digital Library (TEI, CC BY-SA 4.0); De legibus from The Latin Library (tools/transcription/latin_sources.py).'),
+    ('SEN', 'seneca-latin', 'Lucius Annaeus Seneca', 'Tragedies, dialogues, De beneficiis, De clementia, Epistulae, Naturales quaestiones', 'Perseus Digital Library; The Latin Library', '1st c. AD', 'la',
+     'Perseus Digital Library (TEI, CC BY-SA 4.0); the Dialogi and Naturales quaestiones from The Latin Library (tools/transcription/latin_sources.py).'),
+    ('DIG', 'digest-latin', 'Justinian', 'Digesta', 'The Latin Library', '533', 'la',
+     'The Latin Library (thelatinlibrary.com/justinian.html), cut by lex (tools/transcription/justinian_sources.py).'),
+    ('INST', 'institutes-latin', 'Justinian', 'Institutiones', 'The Latin Library', '533', 'la',
+     'The Latin Library (thelatinlibrary.com/justinian.html), cut by paragraph (tools/transcription/justinian_sources.py).'),
+    ('COD', 'codex-latin', 'Justinian', 'Codex', 'The Latin Library', '534', 'la',
+     'The Latin Library (thelatinlibrary.com/justinian.html), cut by lex (tools/transcription/justinian_sources.py).'),
+]
+EXTRA = {t[1]: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t[1], t[1])} for t in TEXTS if t[1].startswith('grotius-')}
 
 def title(v):
     v = re.sub(r'-\n', '', v); v = re.sub(r'\s*\n\s*', ' ', v)
