@@ -2,7 +2,7 @@
 import os, sys, json, re, unicodedata
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'transcription'))
 from paths import ROOT, WORK
-D = os.path.join(WORK, 'rm')
+D = os.environ.get('RM_DIR') or os.path.join(WORK, 'rm')   # RM_DIR=work/rm2: the screen of the rest of the book
 def load(name): return json.load(open(os.path.join(D, name)))
 def save(name, x): json.dump(x, open(os.path.join(D, name), 'w'), ensure_ascii=False)
 REP = {'ſ': 's', 'œ': 'oe', 'Œ': 'oe', 'æ': 'ae', 'Æ': 'ae', '&': 'et', 'y': 'i', 'Y': 'i'}

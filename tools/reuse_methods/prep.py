@@ -6,13 +6,18 @@
 # Reference: the rows of the project's reuse tables reuse/vattel-1773__<source>.json for these §§ (LLM readers on retrieved
 # candidates, an Opus full pass, recall checks).
 # Writes work/rm/query.json, work/rm/sources.json ({key: {src, lang, text}}), work/rm/gold.json (rows keyed to source keys).
+# prep.py rest (with RM_DIR=work/rm2): the query is every other section of the book (the screen of the rest, change 1-2).
 import sys, os, json
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'transcription'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT, WORK
-OUT = os.path.join(WORK, 'rm'); os.makedirs(OUT, exist_ok=True)
+from common import D as OUT
+os.makedirs(OUT, exist_ok=True)
 CH = ('XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII')
 def units(ed): return json.load(open(os.path.join(ROOT, 'editions', ed, 'text.json')))['units']
-Q = {u['id']: u['text'] for u in units('vattel-1773') if u['div'] == 'II' and u['chap'] in CH}
+def slice_(u): return u['div'] == 'II' and u['chap'] in CH
+REST = len(sys.argv) > 1 and sys.argv[1] == 'rest'
+Q = {u['id']: u['text'] for u in units('vattel-1773') if (u['kind'] == 'section' and u['text'].strip() and not slice_(u) if REST else slice_(u))}
 SRC = {}
 for k, s in json.load(open(os.path.join(WORK, 'pdp_reuse', 'segments.json'))).items():
     if s['src'] in ('PUF34', 'GRO24'): SRC[k] = {'src': s['src'], 'lang': 'fr', 'text': s['text']}
