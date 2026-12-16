@@ -13,6 +13,7 @@
 #    the page's last line). Calls and marks as superior figures. Hamaker's bracketed additions are taken out of the notes.
 #  - Side notes: all of a unit's side notes, in order, joined by " | " (margin); the first divisional one is the unit's label.
 #  - Hamaker's errata (p. XII, scan 20) are applied: eleven readings and the side note "Probl. IV." (p. 242, line 32).
+#  - Five letters the readers marked as unclear ([?]) are filled (DOUBT), from the item's OCR or the word.
 #  - Reading text: line-end hyphens joined, italics kept (Greek taken out of italics), spelling, accents and punctuation as printed.
 import sys, os, re, json, glob, collections, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -92,11 +93,15 @@ ERRATA = [(35, 'ultraque', 'ultroque'), (64, 'si habere non', 'si haberi non'), 
           (181, 'Rasalata', 'Rasalala'), (182, 'Rasalata', 'Rasalala'), (184, 'Rasalata', 'Rasalala'), (202, 'Tiamaor', 'Tiamaon'),
           (267, 'CAPUT XII.', 'CAPUT XIII.'), (267, 'INFERUNTUR', 'INSERUNTUR')]   # Rasalala "et passim": pp. 181, 182, 184
 ERRATA_MARGIN = {(242, 32): 'Probl. IV.'}
-nerr = 0
+DOUBT = [('successo[?]es', 'successores'), ('accipe[?]et', 'acciperet'), ('frust[?]a', 'frustra'), ('Hype[?]bole', 'Hyperbole'), ('peccat[?]', 'peccata')]
+# letters the readers marked as unclear in the text, read from the item's OCR (acciperet, successo.es, peccata) or certain from the word
+nerr = ndoubt = 0
 for p in pages():
     s = int(p['scan']); printed = (p.get('page') or '').strip(); body = p.get('body', '')
     for pg, a0, b0 in ERRATA:
         if s == pg + 24 and a0 in body: body = body.replace(a0, b0); nerr += 1
+    for a0, b0 in DOUBT:
+        if a0 in body: body = body.replace(a0, b0); ndoubt += 1
     p = dict(p, margin=list(p.get('margin', [])))
     for (pg, vs), t in ERRATA_MARGIN.items():
         if s == pg + 24:   # printed line vs: count the text lines, not the marker lines
@@ -300,6 +305,6 @@ for x in secs:
     for p in x['pages']: p['leaf'] = p['scan'] - 1; p['z'] = LINK.format(leaf=p['leaf'])
 json.dump({'sections': secs, 'rows': [], 'titles': titles, 'problems': problems}, open(OUT, 'w'), ensure_ascii=False, indent=1)
 print(len(secs), 'units', dict(collections.Counter(x['book'] for x in secs)), 'duplicates', dup[:10])
-print('errata applied', nerr, 'Hamaker notes and calls taken out', len(HAMC), 'cuts', ncut, 'labelled', sum(1 for x in secs if x['label']), 'notes', sum(len(x['notes']) for x in secs), 'titles', len(titles))
+print('errata applied', nerr, 'doubtful letters filled', ndoubt, 'Hamaker notes and calls taken out', len(HAMC), 'cuts', ncut, 'labelled', sum(1 for x in secs if x['label']), 'notes', sum(len(x['notes']) for x in secs), 'titles', len(titles))
 L = sorted(len(re.sub(r'<[^>]+>', '', x['html'])) for x in secs); print('length min/median/max', L[0], L[len(L) // 2], L[-1])
 print('problems:', len(problems)); [print(' ', m) for m in problems[:40]]

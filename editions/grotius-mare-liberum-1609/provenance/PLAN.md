@@ -18,11 +18,17 @@ Editions: Leiden 1609; Leiden 1618, with Grotius's name (archive.org [bub_gb_9Au
 
 `texts/grotius-mare-liberum-1609/MLB09.json`, 80 scans; method and checks in its README. First reading by Claude Sonnet (4 batches), second reading of every page by Claude Opus (8 batches): 262 corrections, then 244 spaces before commas taken out.
 
+## Step 2: units and English (2026-12-16)
+
+- The print has no paragraph breaks inside the dedication or a chapter. `tools/transcription/mlb09_data.py` cuts them where Hakluyt's English begins a paragraph (alignment by sentence length, parts of 300 characters or more): 96 cuts. Units: Tit, Cap, Ded.1–12, I.1–XIII.5, App.1–3; 115 units, median 699 characters. The sixteen errata of the print applied; nine run-together words spaced. `tools/convert_grotius_mare_liberum_1609.py` writes `text.json`.
+- English: `tools/transcription/en_extract_freesea.py` reads the OLL PDF of *The Free Sea* (note calls and Armitage's notes dropped); `en_align_mare.py` aligns each section, divides the English among the units, aligns each unit again, and takes the Greek passages from the Latin (the PDF lacks many Greek letters). 113 units, 435 groups, 341 one to one. Tit and Cap have no English.
+- Checks: `check_edition.js` OK, `check_links.js` OK.
+
 ## Checklist
 
 - [x] 0. Witness: base print, scan, check copy, Liberty Fund's text
 - [x] 1. Transcription and QC against the OCR
-- [ ] 2. Units (dedication, chapters I–XIII by paragraph); English layer from Hakluyt
+- [x] 2. Units (dedication, chapters I–XIII, cut at Hakluyt's paragraphs); English layer from Hakluyt
 - [ ] 3. Sources
 - [ ] 4. Reuse: chapter XII of *De iure praedae*; Cicero, Seneca, the Digest
 - [ ] 5. Divergences

@@ -1,0 +1,281 @@
+{
+ "format": "nle-edition/1",
+ "id": "grotius-mare-liberum-1609",
+ "version": "1.0",
+ "changed": "2026-12-16",
+ "author": "Hugo Grotius",
+ "title": "Mare liberum sive de jure quod Batavis competit ad Indicana commercia dissertatio",
+ "short": "Mare liberum · 1609",
+ "imprint": "Lugduni Batavorum [Leiden]: ex officina Ludovici Elzevirij, 1609",
+ "date": "1609",
+ "lang": "la",
+ "witness": {
+  "copy": "Koninklijke Bibliotheek, The Hague, 893 G 6, archive.org ned-kbn-all-00009105-001 (images of Early European Books)",
+  "contents": "The title page (scan 12), the list of chapters (13), the dedication to the princes and free peoples of the Christian world (14–23), the text, chapters I–XIII (pp. 1–66, scans 24–89), and the two letters of the king of Spain (90–91). The errata of the print (scan 23) are applied.",
+  "note": "The first edition, anonymous. Grotius revised chapter XII of De jure praedae (written 1604–1605) into this book. Page 66 is misprinted 42. Left out: the errata list and the word FINIS."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/grotius-mare-liberum-1609/MLB09.json), every page read twice. Reading text with long s as s, line-end hyphens joined, the compositor's run-together words spaced; spelling, tildes, ligatures, e caudata and punctuation as printed. Running heads, signatures and catchwords are left out. Side notes stand as the unit's margin text.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Titulus",
+   "chapterTitle": "Titulus",
+   "unitLabel": "Titulus",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Cap",
+   "label": "Capita",
+   "chapterTitle": "Capita dissertationis",
+   "unitLabel": "Capita",
+   "unitMark": "",
+   "cite": "{prefix}, list of chapters{page}."
+  },
+  {
+   "key": "Ded",
+   "label": "Dedicatio",
+   "chapterTitle": "Ad principes populosque liberos orbis Christiani",
+   "unitLabel": "Ded. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, dedication, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I",
+   "label": "Caput I",
+   "chapterTitle": "Caput I. Iure gentium quibusvis ad quosvis liberam esse navigationem.",
+   "unitLabel": "I ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. I, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II",
+   "label": "Caput II",
+   "chapterTitle": "Caput II. Lusitanos nullum habere ius dominii in eos Indos ad quos Batavi navigant titulo inventionis.",
+   "unitLabel": "II ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. II, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "III",
+   "label": "Caput III",
+   "chapterTitle": "Caput III. Lusitanos in Indos non habere ius dominij titulo donationis Pontificiæ.",
+   "unitLabel": "III ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. III, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IV",
+   "label": "Caput IV",
+   "chapterTitle": "Caput IV. Lusitanos in Indos non habere ius dominii titulo belli.",
+   "unitLabel": "IV ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. IV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "V",
+   "label": "Caput V",
+   "chapterTitle": "Caput V. Mare ad Indos aut ius eo navigandi non esse proprium Lusitanorum titulo occupationis.",
+   "unitLabel": "V ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. V, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "VI",
+   "label": "Caput VI",
+   "chapterTitle": "Caput VI. Mare aut ius navigandi proprium non esse Lusitanorum titulo donationis Pontificiæ.",
+   "unitLabel": "VI ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. VI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "VII",
+   "label": "Caput VII",
+   "chapterTitle": "Caput VII. Mare aut ius navigandi proprium non essę Lusitanorum titulo præscriptionis aut cõsuetudinis.",
+   "unitLabel": "VII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. VII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "VIII",
+   "label": "Caput VIII",
+   "chapterTitle": "Caput VIII. Jure gentium inter quosvis liberam esse mercaturam.",
+   "unitLabel": "VIII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. VIII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IX",
+   "label": "Caput IX",
+   "chapterTitle": "Caput IX. Mercaturam cum Indis propriam non esse Lusitanorum titulo occupationis.",
+   "unitLabel": "IX ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. IX, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "X",
+   "label": "Caput X",
+   "chapterTitle": "Caput X. Mercaturam cum Indis propriam non esse Lusitanorum titulo donationis Pontificiæ.",
+   "unitLabel": "X ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. X, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XI",
+   "label": "Caput XI",
+   "chapterTitle": "Caput XI. Mercaturam cum Indis non esse Lusitanorum propriam iure præscriptionis aut consuetudinis.",
+   "unitLabel": "XI ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XII",
+   "label": "Caput XII",
+   "chapterTitle": "Caput XII. Nulla æquitate niti Lusitanos in prohibendo commercio.",
+   "unitLabel": "XII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XIII",
+   "label": "Caput XIII",
+   "chapterTitle": "Caput XIII. Batavis ius commercij Indicani qua pace, qua induciis, qua bello retinendum.",
+   "unitLabel": "XIII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XIII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "App",
+   "label": "Appendix",
+   "chapterTitle": "Appendix: two letters of the king of Spain to the viceroy of India",
+   "unitLabel": "App. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, appendix, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "The Free Sea, Richard Hakluyt's translation (Inner Temple, MS Petyt 529), ed. David Armitage (Liberty Fund, 2004), Online Library of Liberty PDF, p. {page}. Armitage's introduction and notes are left out. Hakluyt translates the text before its errata. Sentence alignment by machine.",
+   "toggle": false
+  }
+ ],
+ "reuse": {
+  "baseTag": "Grotius",
+  "sourceLabel": "source",
+  "families": []
+ },
+ "viewer": {
+  "brand": "Grotius, Mare liberum · 1609",
+  "start": "I.1",
+  "searchPlaceholder": "Search, or go to V 12, ded 3, app 2",
+  "unitsWord": "paragraphs",
+  "chapterWord": "Caput",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The print sets the dedication and each chapter as one paragraph. A unit is a part of it, cut where Hakluyt's English (ed. 2004) begins a paragraph. The number counts the units of the chapter.",
+  "citeUnnumbered": "",
+  "citePrefix": "Grotius, Mare liberum (Leiden 1609)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/ned-kbn-all-00009105-001/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "MLB09": {
+    "label": "Elzevir 1609",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^tit(?:ulus)?$",
+    "id": "Tit"
+   },
+   {
+    "re": "^cap(?:ita)?$",
+    "id": "Cap"
+   },
+   {
+    "re": "^ded(?:icatio)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Ded.{1}"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "App.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:1|I)[\\s.,¶]+(\\d+)$",
+    "id": "I.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:2|II)[\\s.,¶]+(\\d+)$",
+    "id": "II.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:3|III)[\\s.,¶]+(\\d+)$",
+    "id": "III.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:4|IV)[\\s.,¶]+(\\d+)$",
+    "id": "IV.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:5|V)[\\s.,¶]+(\\d+)$",
+    "id": "V.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:6|VI)[\\s.,¶]+(\\d+)$",
+    "id": "VI.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:7|VII)[\\s.,¶]+(\\d+)$",
+    "id": "VII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:8|VIII)[\\s.,¶]+(\\d+)$",
+    "id": "VIII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:9|IX)[\\s.,¶]+(\\d+)$",
+    "id": "IX.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:10|X)[\\s.,¶]+(\\d+)$",
+    "id": "X.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:11|XI)[\\s.,¶]+(\\d+)$",
+    "id": "XI.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:12|XII)[\\s.,¶]+(\\d+)$",
+    "id": "XII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:13|XIII)[\\s.,¶]+(\\d+)$",
+    "id": "XIII.{1}"
+   }
+  ]
+ }
+}

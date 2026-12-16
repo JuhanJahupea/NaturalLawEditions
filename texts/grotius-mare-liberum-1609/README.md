@@ -17,6 +17,6 @@ Scan = page of the item's PDF = archive.org image (leaf) + 1. Scans: 12 title pa
 
 ## The print
 
-- Page 66 is printed "42" (scan 89). The errata at the end of the dedication (scan 23) correct the text; they are listed, not applied here.
+- Page 66 is printed "42" (scan 89). The errata at the end of the dedication (scan 23) correct the text; they are listed, not applied here; the edition applies all sixteen (`tools/transcription/mlb09_data.py`). The print has no paragraph breaks inside the dedication or a chapter; nine places set two words without a space (perſuadereconantur, multaChriſtum ...), spaced in the edition.
 - The italic ß-shaped ligature of ſs: the first readers wrote it ſſ in the dedication (scans 13–21); the second readers wrote ſs on scans 27–71 where they read it. Both read as "ss".
 - A swash italic capital I in the chapter titles is written "J" on scans 32, 36 and 75 ("Jndos", "Jure") and "I" on 78 and 80.
