@@ -1,0 +1,56 @@
+# Plan: Grotius, *De iure praedae commentarius* (written 1604–1605)
+
+Rank 13 of `docs/NLEC_PLAN.md`, series no. 18. Edition id `grotius-de-jure-praedae-1605`. *Mare liberum* (no. 10) is a separate edition, `grotius-mare-liberum-1609`.
+
+## Step 0: the base (2026-12-16)
+
+Choice: the text of Grotius's manuscript as H. G. Hamaker printed it (The Hague: Nijhoff, 1868), transcribed from the scan. The manuscript is the check witness.
+
+The work stayed in manuscript until 1868. Chapter XII was revised and printed as *Mare liberum* (Leiden 1609). The manuscript, Leiden University Library BPL 917, was found among Grotius papers sold in 1864.
+
+Options:
+
+1. The manuscript, BPL 917. Not chosen. It is the autograph and the authority. It is a working draft: struck passages, interlinear additions, marginal citations, Greek, notes keyed by signs (seen on fol. 27r). A text from it would be a new critical edition. A transcript by Blom and Waszink (2004, TEI) is at DANS (doi 10.17026/DANS-X4T-X8ME) with restricted access.
+2. Hamaker 1868. Chosen. Hamaker printed the text "ex auctoris codice". The print is complete: chapters I–XV, Grotius's citations as footnotes, his list of documents at the end.
+3. The Carnegie edition (Oxford 1950): vol. I Williams's translation, vol. II a collotype of the manuscript. No Latin text. Liberty Fund reprints vol. I.
+
+The edition is dated 1605 by the manuscript (Leiden: 1604–1605). The print is 1868.
+
+## Witnesses
+
+- Base: Hamaker 1868, archive.org [HugonisGrotiiDeJurePraedaeCommentariusByH.G.Hamaker](https://archive.org/details/HugonisGrotiiDeJurePraedaeCommentariusByH.G.Hamaker): a Google scan uploaded at 600 ppi, 392 leaves, hOCR (`work/praedae/ham.*`).
+  - Leaves 12–19: Hamaker's Praefatio (pp. V–XII). Its last page lists corrections ("CAPUT XII ... vs. 26 INPERUNTUR: INSERUNTUR"). They are applied in the transcription.
+  - Leaves 20–23: Conspectus operis (pp. XIII–XVI), Hamaker's table of contents.
+  - Leaves 24–364: the text, pp. 1–341. Chapter starts: I p. 1, II (Prolegomena) 7, III 31, IV 43, V 57, VI about 60, VII 66, VIII 84, IX 122, X 127, XI 163, XII 204, XIII 267, XIV 300, XV 316.
+  - Leaves 366–382: Documenta, pp. 343–359. Grotius's list of the documents he meant to add, then the documents Hamaker printed.
+- Check copies of Hamaker: Google scans [ledroitdeprised02hamagoog](https://archive.org/details/ledroitdeprised02hamagoog) (Harvard) and [ledroitdeprised01hamagoog](https://archive.org/details/ledroitdeprised01hamagoog) (Oxford).
+- Manuscript: Leiden University Libraries, BPL 917, 164 fols., [362 scans](https://digitalcollections.universiteitleiden.nl/view/item/274332), IIIF, public domain. Read where Hamaker's text is in doubt.
+- English: *Commentary on the Law of Prize and Booty*, ed. Martine Julia van Ittersum (Liberty Fund, 2006), the translation of Gwladys L. Williams (1950). OLL [titles/1718](https://oll.libertyfund.org/titles/1718). OLL answers 403 to this session; the user supplies the PDF text.
+
+## Left out
+
+- Hamaker's Praefatio, Conspectus operis and his bracketed additions in the notes (exact loci such as "[p. 324. 1. vs. 5]", "[D. 47. 10.]").
+- The documents Hamaker printed after Grotius's list. They are not Grotius's text. The list itself is in.
+- The Liberty Fund editor's introduction, notes and appendices.
+
+## Units (to settle at step 2)
+
+- Chapters I–XV. Inside them Grotius divides by Quaestio, Articulus, Pars, Problema, Regula and Lex. Proposal: one unit per paragraph of Hamaker within the smallest division, ids such as `II.reg3`, `XI.p1.2`. To be fixed against the scan and the English.
+
+## Sources the collection holds (step 3, to check)
+
+- Grotius, *De iure belli ac pacis* 1646: later than this work. Its rows into this edition are incoming links (step 6).
+- *Mare liberum* 1609: chapter XII revised. A reuse table from *Mare liberum* to chapter XII.
+- Cicero and Seneca (`cicero-latin`, `seneca-latin`). The Digest (Book I only). Others to list from Grotius's citations.
+
+## Checklist
+
+- [x] 0. Witness: base print, scans, check copies, manuscript, Liberty Fund's text
+- [ ] 1. Transcription and QC against the hOCR
+- [ ] 2. Units, ids; English layer
+- [ ] 3. Sources: from Grotius's citations
+- [ ] 4. Reuse passes
+- [ ] 5. Divergences
+- [ ] 6. Incoming links (Grotius 1646, *Mare liberum*)
+- [ ] 7. Build; glosses; translation flags; catalogue; checks; changelog
+- [ ] Cost: agent calls and tokens per step
