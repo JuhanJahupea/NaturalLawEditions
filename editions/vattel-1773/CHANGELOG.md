@@ -2,6 +2,13 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.24 (2026-12-16)
+
+- The rest of the book read against Burlamaqui, *Principes du droit politique* (1751): every section outside II.12–17 with a row in the Burlamaqui table (279 sections, 327 rows), with the Burlamaqui units the rows name and the § before and after, the Grotius and Pufendorf that Burlamaqui copies, and Vattel's rows in every table (Claude Opus, `tools/reuse_methods/pdp_chain.py rest`; `audit/burlamaqui-intermediary-rest-2026-12-16.json`). 534 shared passages in 276 sections: Vattel's wording is nearest Burlamaqui's in 88 (43 specific, in 33 sections: Book I 19, Book III 10, Book IV 14), nearest Grotius's or Pufendorf's in 107, could come from either in 117, and reaches him through Wolff in 222.
+- The 320 Burlamaqui rows these passages cover carry the reading in `audit`: 28 right, 292 weak. 23 possible rows become match. Six match rows become possible (2152, 2298, 2480, 2505, 2660, 12927).
+- 14 rows added (step B, `passes/additions.json`): III.75, III.122, III.123, III.140, III.145, III.155, III.174 (2), I.35, IV.48, IV.54, IV.108, IV.110 (2).
+- The edition holds 8,082 rows. Match rows: 4,314. Possible: 3,721. Rejected: 47.
+
 ## 1.23 (2026-12-16)
 
 - Book II, ch. 13–17 read against the chapters of Burlamaqui, *Principes du droit politique* (1751), on the same matter (IV.9, IV.12–14, IV.2 §§ XXXVIII–XLVI, III.4 § VII), with the Grotius and Pufendorf that Burlamaqui copies and Vattel's rows in every table (Claude Opus, `tools/reuse_methods/pdp_chain.py II.13-17`; `audit/burlamaqui-intermediary-II13-17-2026-12-16.json`). 82 passages Vattel shares with Burlamaqui in 47 of 125 sections: Vattel's wording is nearest Burlamaqui's in 1 (II.222, "ennemi du genre-humain"), nearest Grotius's or Pufendorf's in 20, could come from either in 10, and reaches him through Wolff in 51.

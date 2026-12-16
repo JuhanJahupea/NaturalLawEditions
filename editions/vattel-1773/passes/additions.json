@@ -8,7 +8,7 @@
   "C": "Recall check: reuse a reader found in a random sample of sections that no row covered (audit/README.md)",
   "F": "Full pass: Claude Opus read every section with the §§ of the Jus gentium it follows and pages of Barbeyrac's Pufendorf, and wrote the reuse no row covered (audit/README.md)",
   "V": "Reading of the passages added in 1773: Claude Opus read each addition (layer changes-1773) with Wolff, Grotius, Pufendorf and Burlamaqui (audit/README.md)",
-  "B": "Burlamaqui as intermediary: Claude Opus read Droit des gens II.12-17 against the chapters of Burlamaqui's Droit politique on the same matter (IV.9, IV.12-14, IV.2 §§ XXXVIII-XLVI, III.4 § VII), with the Grotius and Pufendorf they copy and Vattel's rows in every table (tools/reuse_methods/pdp_chain.py)",
+  "B": "Burlamaqui as intermediary: Claude Opus read Droit des gens against Burlamaqui's Droit politique on the same matter (for II.12-17 the chapters IV.9, IV.12-14, IV.2 §§ XXXVIII-XLVI and III.4 § VII; elsewhere the units the table's rows name, with the § before and after), with the Grotius and Pufendorf they copy and Vattel's rows in every table (tools/reuse_methods/pdp_chain.py)",
   "D": "Detector screen: pairs that two or more of six detectors (shared rare word runs, TF-IDF, BLAST, passim twice, LaBSE) found and no table named, read by Claude Opus with every link of the chain (tools/reuse_methods/screen.py, reports/reuse-methods-vattel.md)"
  },
  "rows": [
@@ -121645,14 +121645,20 @@
    "inNote": false,
    "label": "loose paraphrase",
    "confidence": 0.55,
-   "status": "match",
+   "status": "possible",
    "step": "D",
    "passage": "entre ceux qui se font la guerre. Car s'il favorise l'un, au préjudice de l'autre, il ne pourra pas se plaindre, quand celui-ci le traitera comme adhérent & associé de son ennemi.",
    "source": "Comme l'on suppose ici que l'on vit sur le pied d'ami avec l'un & l'autre des Princes qui se font la guerre , on ne sçauroit favoriser l'un au préjudice de l'autre , sans donner sujet au dernier de nous regarder comme ses ennemis",
    "toUnit": "P4.2.22",
    "toScore": 1.0,
    "reason": "Same three-step sentence in the same order: 'qui se font la guerre', 'favoriser l'un au préjudice de l'autre', the other party then treating the favourer as enemy; Wolff's JG.684 (row 7243) makes the point but not in this wording.",
-   "links": []
+   "links": [],
+   "audit": {
+    "verdict": "weak",
+    "reason": "Read with Grotius, Pufendorf and Wolff (nearest: Wolff). Wolff JG.684 gives the same point in the same setting, the neutral's general duty of impartiality (row 7243, match). Burlamaqui says it only of granting an army passage, and 'au préjudice de l'autre' is the ordinary French phrase.",
+    "date": "2026-12-16",
+    "statusWas": "match"
+   }
   },
   {
    "id": 12928,
@@ -121815,6 +121821,389 @@
    "toUnit": "P4.15.11",
    "toScore": 1.0,
    "reason": "Both run the same sequence: the end of embassies makes privileges necessary, independence of civil and criminal jurisdiction is one of them, an ambassador who is \"assujetti\" and can be \"assigné/cité en justice\" cannot serve his master, the representative character is at stake, and the receiving prince takes him \"sur ce pied\"; for this stretch it is nearer than the Pufendorf and Wolff rows (12857, 12858).",
+   "links": [],
+   "audit": {
+    "verdict": "right",
+    "reason": "Read with Grotius, Pufendorf and Wolff (nearest: Burlamaqui). The argument that subjection to civil and criminal jurisdiction (cited in justice, arrested) would keep the minister from serving his master is Burlamaqui's own expansion of the end of embassies, absent from Grotius § 4 and Barbeyrac's note on Pufendorf, while Wolff's rows on this passage are disagreements.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 12933,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "III.75",
+   "at": [
+    [
+     "t",
+     402,
+     519
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "Part. IV ch. VII § XXII",
+   "page": "BUR51T2.s116",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "B",
+   "passage": "car, au défaut de cette preuve, on présume naturellement qu'une chose appartient à la nation chez qui elle se trouve.",
+   "source": "dans le doute, la présomption est toujours, que ce que l'on trouve en pays ennemi ou dans un de ses vaisseaux, est censé lui appartenir ; car outre que cette présomption est très-naturelle",
+   "toUnit": "P4.7.22",
+   "toScore": 1.0,
+   "reason": "Vattel's 'on présume naturellement' and his presumption tied to the place where a thing is found ('la nation chez qui elle se trouve') answer Burlamaqui's own 'cette présomption est très-naturelle' and 'ce que l'on trouve en pays ennemi', where Grotius III.6.6 speaks only of goods in enemy ships, presumed 'ordinairement' to have one owner.",
+   "links": []
+  },
+  {
+   "id": 12934,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "III.122",
+   "at": [
+    [
+     "t",
+     1074,
+     1313
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "Part. IV ch. II § XXI",
+   "page": "BUR51T2.s26",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "B",
+   "passage": "La tranquillité & la sûreté commune des nations exigent donc que chacune soit maîtresse de son territoire, & libre d'en refuser l'entrée à toute armée étrangere, quand elle n'a point dérogé là-dessus à sa liberté naturelle par des traités.",
+   "source": "à plus forte raison une Nation peut - elle refuser le passage à l'armée d'un autre , tant qu'il n'y a point de convention entr'elles là-dessus.",
+   "toUnit": "P4.2.21",
+   "toScore": 1.0,
+   "reason": "Vattel's limit 'quand elle n'a point dérogé là-dessus ... par des traités' answers Burlamaqui's 'tant qu'il n'y a point de convention entr'elles là-dessus', a treaty clause that is not in Pufendorf III.3.5 or in Barbeyrac's n. 1 on Grotius II.2.13 as given.",
+   "links": []
+  },
+  {
+   "id": 12935,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "III.123",
+   "at": [
+    [
+     "t",
+     594,
+     774
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "Part. IV ch. II § XXI",
+   "page": "BUR51T2.s25",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "B",
+   "passage": "D'ailleurs, le droit de passage n'est point un droit parfait, si ce n'est dans le cas d'une nécessité pressante, ou lorsque l'innocence du passage est de la plus parfaite évidence.",
+   "source": "il est incontestable que le droit de passer sur le territoire d'autrui , n'est point un droit parfait & dont on puisse exiger l'exécution à la rigueur",
+   "toUnit": "P4.2.21",
+   "toScore": 1.0,
+   "reason": "Like Burlamaqui, who answers Grotius ('je ne sçaurois entrer dans le sentiment de cet illustre politique ; car 1°.'), Vattel answers Grotius with the claim that the right of passage 'n'est point un droit parfait'; that is Burlamaqui's wording, where Barbeyrac's n. 1 has only 'tenu à la rigueur'.",
+   "links": []
+  },
+  {
+   "id": 12936,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "III.140",
+   "at": [
+    [
+     "t",
+     463,
+     626
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "Part. IV ch. VI § VII",
+   "page": "BUR51T2.s92",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "B",
+   "passage": "Si quelquefois, dans la chaleur de l'action, le soldat refuse quartier, c'est toujours malgré les officiers, qui s'empressent à sauver la vie aux ennemis désarmés.",
+   "source": "lorsque le feu de l'action emporte le Soldat comme malgré lui , & nonobstant les ordres des Supérieurs , à commettre ces actes d'inhumanité",
+   "toUnit": "P4.6.7",
+   "toScore": 1.0,
+   "reason": "The heat of action, the generic soldier and his acting 'malgré' his superiors are joined in Burlamaqui's § and absent from Grotius III.11.9 as given, and no Wolff row covers Vattel's sentence.",
+   "links": []
+  },
+  {
+   "id": 12937,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "III.145",
+   "at": [
+    [
+     "t",
+     663,
+     840
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "Part. IV ch. VI § VII",
+   "page": "BUR51T2.s92",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "B",
+   "passage": "Si quelquefois le soldat furieux & effréné se porte à violer les filles & les femmes, ou à les tuer, à massacrer les enfans & les viellards, les officiers gémissent de ces excès",
+   "source": "disons encore que lorsque le feu de l'action emporte le Soldat comme malgré lui , & nonobstant les ordres des Supérieurs , à commettre ces actes d'inhumanité , comme par exemple , à la prise d'une ville",
+   "toUnit": "P4.6.7",
+   "toScore": 1.0,
+   "reason": "Like Burlamaqui, and unlike Grotius III.11.9 as given, Vattel places the soldier's excess against women, children and old men, done against the officers' will, within the treatment of these persons, though he punishes what Burlamaqui excuses; the Wolff row (JG.876) is only 'possible'.",
+   "links": []
+  },
+  {
+   "id": 12938,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "III.155",
+   "at": [
+    [
+     "t",
+     198,
+     450
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "Part. IV ch. VI § X",
+   "page": "BUR51T2.s93",
+   "inNote": false,
+   "label": "open disagreement",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "B",
+   "passage": "Il s'agit de savoir si on peut légitimement employer toutes sortes de moyens pour ôter la vie à un ennemi ; s'il est permis de le faire assassiner, ou empoisonner. Quelques-uns ont dit que, si l'on a le droit d'ôter la vie, la maniere est indifférente.",
+   "source": "Mais dans les cas où il est permis d'ôter la vie à l'ennemi , peut-on se se servir pour cela de toutes sortes de moyens indifféremment ? Je réponds qu'à considérer la chose en elle-même & d'une manière abstraite , il n'importe de quelle manière on ôte la vie à un ennemi",
+   "toUnit": "P4.6.10",
+   "toScore": 1.0,
+   "reason": "Vattel's question 'toutes sortes de moyens pour ôter la vie à un ennemi' and the maxim 'la maniere est indifférente' that he rejects repeat Burlamaqui's own question and answer ('toutes sortes de moyens indifféremment', 'il n'importe de quelle manière on ôte la vie à un ennemi'), where Grotius has only 'il n'importe ... qu'on se serve ... de l'Epée, ou du Poison'; Wolff JG.877 states the maxim too, but not in these French words.",
+   "links": []
+  },
+  {
+   "id": 12939,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "III.174",
+   "at": [
+    [
+     "t",
+     590,
+     704
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "Part. IV ch. X § III",
+   "page": "BUR51T2.s155",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "B",
+   "passage": "les mêmes loix de la nature regnent encore sur eux. Si cela n'étoit pas, il n'y auroit point de loix de la guerre.",
+   "source": "Au contraire, tout le monde convient qu'il y a un droit de la guerre, obligatoire par lui-même entre ennemis",
+   "toUnit": "P4.10.3",
+   "toScore": 1.0,
+   "reason": "Vattel argues, like Burlamaqui's 2° right after his 1°, that obligation survives between enemies because there is a law of war; Grotius III.19.1 does not make this argument, though Vattel's 'les hommes ne cessent pas ... d'être hommes' is Grotius's 'un Ennemi n'en est pas moins Homme', which Burlamaqui left out.",
+   "links": []
+  },
+  {
+   "id": 12940,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "III.174",
+   "at": [
+    [
+     "t",
+     1948,
+     2141
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "Part. IV ch. X § III",
+   "page": "BUR51T2.s158",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "B",
+   "passage": "Et comment enfin pourroit - on la terminer & rétablir la paix ? S'il n'y a plus de foi entre ennemis, la guerre ne finira avec quelque sûreté, que par la destruction entiere de l'un des partis.",
+   "source": "Si donc les traités & les conventions faites entre ennemis n'étoient pas en eux-mêmes sacrés & inviolables, il ne resteroit d'autre moyen pour se procurer une paix solide, que de pousser la guerre à l'infini & à toute outrance, jusques à la destruction entière & totale de nos ennemis.",
+   "toUnit": "P4.10.3",
+   "toScore": 1.0,
+   "reason": "The dilemma that, without faith between enemies, war can end securely ('paix solide' / 'avec quelque sûreté') only by the entire destruction of the enemy is Burlamaqui's 4°. It is absent from Grotius III.19 and from Barbeyrac's n. 1, which speaks only of an 'obstacle invincible à toute sorte de Paix'.",
+   "links": []
+  },
+  {
+   "id": 12941,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "I.35",
+   "at": [
+    [
+     "t",
+     331,
+     564
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "Part. II ch. VI § VII",
+   "page": "BUR51T1.s174",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "B",
+   "passage": "un peuple doit être trèscirconspect sur cette matiere , & ne se porter jamais aux nouveautés , sans les raisons les plus pressantes , ou sans nécessité. L'esprit volage des Athéniens fut toujours contraire au bonheur de la république",
+   "source": "dépendre du caprice ou de l’inconstance des Peuples. Il seroit impossible que l’Etat pût prendre quelque consistence au milieu de ces révolutions continuelles , qui l’exposeroient à périr mille fois ; car où il faut convenir que les Peuples ne peuvent point déposséder leurs Souverains , ni changer la forme du Gouvernement , sans des raisons considérables & importantes",
+   "toUnit": "P2.6.7",
+   "toScore": 1.0,
+   "reason": "Vattel's people that must not innovate 'sans les raisons les plus pressantes' and his fickle Athenians answer Burlamaqui's peoples who may not change the form of government 'sans des raisons considérables & importantes' and his 'caprice ou ... inconstance des Peuples', in the same sequence after the right to change (Vattel § 33, Burlamaqui P2.6.4-5), Vattel only moving the caution from right to prudence.",
+   "links": []
+  },
+  {
+   "id": 12942,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "IV.48",
+   "at": [
+    [
+     "t",
+     335,
+     400
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "Part. IV ch. XIV § VIII",
+   "page": "BUR51T2.s198",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "B",
+   "passage": "D'ailleurs, quelle source de disputes qu'une pareille distinction",
+   "source": "mais cette distinction est peu sûre en elle-même , & d'une application difficile & délicate.",
+   "toUnit": "P4.14.8",
+   "toScore": 1.0,
+   "reason": "The objection that the distinction is hard to apply, and so a source of disputes, is Burlamaqui's own; Grotius § 35 objects only that every article is important.",
+   "links": []
+  },
+  {
+   "id": 12943,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "IV.54",
+   "at": [
+    [
+     "t",
+     272,
+     391
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "Part. IV ch. XIV § VIII",
+   "page": "BUR51T2.s199",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "B",
+   "passage": "Mais s'il aime mieux ne pas rompre , le traité demeure valide & obligatoire. Il seroit absurde que celui qui l'a violé,",
+   "source": "perfidie d'un côté , il est libre certainement à la partie innocente de laisser subsister la paix , & il seroit ridicule de prétendre que celui qui le premier enfreint la paix puisse se dégager de l'obligation où il étoit , en agissant contre cette même obligation.",
+   "toUnit": "P4.14.8",
+   "toScore": 1.0,
+   "reason": "'Il seroit absurde que celui qui l'a violé, le prétendît annullé' follows Burlamaqui's own recasting ('il seroit ridicule de prétendre que celui qui le premier enfreint la paix'), where Grotius has only the impersonal 'on ne sauroit se dégager'; Wolff JG.1033 gives the substance.",
+   "links": []
+  },
+  {
+   "id": 12944,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "IV.108",
+   "at": [
+    [
+     "t",
+     676,
+     883
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "Part. IV ch. XV § XI",
+   "page": "BUR51T2.s214",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "B",
+   "passage": "Il ne peut être traité comme sujet aux loix communes dès qu'il se fera connoître ; car on ne présume pas qu'il ait consenti à s'y soumettre, & si on ne veut pas le souffrir sur ce pied-là, il faut l'avertir.",
+   "source": "qu'il devienne sujet du Prince dans les terres duquel il se trouve : au contraire il doit être censé vouloir demeurer comme il étoit auparavant , égal & indépendant de toute Jurisdiction civile ou criminelle de celui chez qui il va , & celui-ci le reçoit sur ce pied-là",
+   "toUnit": "P4.15.11",
+   "toScore": 1.0,
+   "reason": "Vattel's presumption that a visiting prince has not consented to become subject to the local laws, with the host receiving him 'sur ce pied-là', matches Burlamaqui's own argument ('doit être censé vouloir demeurer ... indépendant'; 'le reçoit sur ce pied-là'), while Wolff's JG.1059 row is an open disagreement.",
+   "links": []
+  },
+  {
+   "id": 12945,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "IV.110",
+   "at": [
+    [
+     "t",
+     439,
+     643
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "Part. IV ch. XV § X",
+   "page": "BUR51T2.s213",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "B",
+   "passage": "Mais ce n'est pas parce que leur personne est sacrée, que les ambassadeurs ne peuvent être appellés en justice ; c'est par la raison qu'ils ne relevent point de la jurisdiction du pays où ils sont envoyés",
+   "source": "ce qui fait que l'on appelle sacrée & inviolable la personne des Ambassadeurs , c'est qu'ils ne sont point soumis à la Jurisdiction civile ou criminelle du Souverain auprès duquel ils sont envoyés",
+   "toUnit": "P4.15.10",
+   "toScore": 1.0,
+   "reason": "Burlamaqui's own 4° ties the 'sacrée & inviolable' character to the envoy's freedom from the civil and criminal jurisdiction of the sovereign 'auprès duquel ils sont envoyés', the very pairing Vattel takes apart in answering the Wolffian objection (JG.1061), whereas Grotius § 4 and PUF34 n. 1 speak only of safety or of punishment.",
+   "links": []
+  },
+  {
+   "id": 12946,
+   "table": "burlamaqui-droit-politique-1751",
+   "unit": "IV.110",
+   "at": [
+    [
+     "t",
+     2188,
+     2519
+    ]
+   ],
+   "family": "Bu",
+   "work": "Burlamaqui, Principes du droit politique (1751)",
+   "locus": "Part. IV ch. XV § XI",
+   "page": "BUR51T2.s214",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "B",
+   "passage": "C'est donc très-convenablement aux devoirs des nations, & conformément aux grands principes du droit des gens, que, par l'usage & le consentement de tous les peuples, l'ambassadeur, ou ministre public, est aujourd'hui absolument indépendent de toute jurisdiction, dans l'état où il réside, tant pour le civil, que pour le criminel.",
+   "source": "C'est donc avec raison que tous les peuples font en la personne des Ambassadeurs une exception à la coûtume reçue par-tout , de regarder comme soumis aux loix du pays , tous les étrangers qui se trouvent dans les terres de la dépendance de l'Etat.",
+   "toUnit": "P4.15.11",
+   "toScore": 1.0,
+   "reason": "Vattel's closing 'C'est donc très-convenablement ... que, par l'usage & le consentement de tous les peuples' follows Burlamaqui's frame 'C'est donc avec raison que tous les peuples' (the row has Grotius's word-for-word text start only at 'en la personne'), and 'indépendent de toute jurisdiction ... tant pour le civil, que pour le criminel' matches Burlamaqui's own 'indépendant de toute Jurisdiction civile ou criminelle' (P4.15.11).",
    "links": []
   }
  ]
