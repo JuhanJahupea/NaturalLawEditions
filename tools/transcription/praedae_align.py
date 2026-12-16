@@ -13,8 +13,9 @@ def plain(html):
     t = re.sub(r'<[^>]+>', '', t)
     import html as H
     return H.unescape(t)
-def align(F, E, C, band=None):
-    """Latin lengths F, English lengths E -> groups [[Latin indices], [English indices]], within a band of the diagonal."""
+def align(F, E, C, band=None, hard=()):
+    """Latin lengths F, English lengths E -> groups [[Latin indices], [English indices]], within a band of the diagonal.
+    hard: Latin indices that must begin a group (the first sentences of units)."""
     n, m = len(F), len(E); INF = float('inf')
     if band is None: band = max(40, int(0.08 * max(n, m)))
     D = {(0, 0): 0.0}; B = {}
@@ -24,7 +25,7 @@ def align(F, E, C, band=None):
             d = D.get((i, j))
             if d is None: continue
             for (p, q), pr in PRIOR.items():
-                if i + p > n or j + q > m: continue
+                if i + p > n or j + q > m or (p > 1 and any(i < b < i + p for b in hard)): continue
                 c = d - math.log(pr) + cost(sum(F[i:i + p]), sum(E[j:j + q]), C)
                 k = (i + p, j + q)
                 if c < D.get(k, INF): D[k] = c; B[k] = (p, q)
@@ -36,7 +37,7 @@ def align(F, E, C, band=None):
     k = 0
     while k + 1 < len(groups):
         g, h = groups[k], groups[k + 1]
-        if (not g[1] and not h[0]) or (not g[0] and not h[1]): groups[k:k + 2] = [[g[0] + h[0], g[1] + h[1]]]; k = max(0, k - 1)
+        if ((not g[1] and not h[0]) or (not g[0] and not h[1])) and not (h[0] and h[0][0] in hard): groups[k:k + 2] = [[g[0] + h[0], g[1] + h[1]]]; k = max(0, k - 1)
         else: k += 1
     return groups
 def la_sentences(t): return sentences(t, LA_ABBR)

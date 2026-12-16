@@ -68,6 +68,24 @@ def put(x, text, s, printed):
     if x['raw'] and x['raw'][-1][0] == 't' and x['raw'][-1][3] == s: x['raw'][-1] = ('t', x['raw'][-1][1] + '\n' + text, VOL, s)
     else: x['raw'].append(('t', text, VOL, s))
 def text_len(x): return sum(len(r[1]) for r in x['raw'] if r[0] == 't')
+SENT_END = re.compile(r'[.?!:](?:\[\^[^\]]+\]|</i>|[\U000F0000-\U000FFFFF])*\n')
+def backsplit(x):
+    """Start a new unit at the last sentence start of unit x that lies more than 60 characters past its heading; none, no split."""
+    hl = x.get('hlen', 0); acc = text_len(x)
+    for ri in range(len(x['raw']) - 1, -1, -1):
+        r = x['raw'][ri]
+        if r[0] != 't': continue
+        acc -= len(r[1])
+        cands = [c for c in [m.end() for m in SENT.finditer(r[1])] + [m.end() for m in SENT_END.finditer(r[1])] if acc + c - hl > 60]
+        if cands:
+            off = max(cands); sc = r[3]
+            tail = [('t', r[1][off:].lstrip(), r[2], sc)] + x['raw'][ri + 1:]
+            x['raw'] = x['raw'][:ri] + [('t', r[1][:off].rstrip(), r[2], sc)]
+            pages = x['pages']; x['pages'] = [q for q in pages if q['scan'] <= sc]
+            y = new(); y['raw'] = tail; y['pages'] = [q for q in pages if q['scan'] >= sc]
+            return y
+        if acc - hl <= 60: return None
+    return None
 SENT = re.compile(r'(?<=[.?!:])(?:\[\^[^\]]+\][\U000F0000-\U000FFFFF]?)?\s+(?=(?:<i>)?[A-Z])')
 ERRATA = [(35, 'ultraque', 'ultroque'), (64, 'si habere non', 'si haberi non'), (67, 'invertuntur,', 'invertantur,'), (70, 'consilii est:', 'consilii est,'),
           (79, 'obscero', 'obsecro'), (138, 'juris satisf', 'juris sui satisf'), (170, 'Dolium', 'Doleum'), (177, 'Cidorum', 'Cidaeum'),
@@ -135,10 +153,12 @@ for p in pages():
             mm = SENT.search(ln)
             prev = cur['raw'][-1][1].rstrip() if cur['raw'] and cur['raw'][-1][0] == 't' else ''
             prev = re.sub(r'(\[\^[^\]]+\]|</i>|[\U000F0000-\U000FFFFF])+$', '', prev)
-            if re.search(r'[.?!:]$', prev) or not mm: k = 0
-            else: k = mm.end()
+            if re.search(r'[.?!:]$', prev): k = 0
+            elif mm: k = mm.end()
+            else: k = None   # the label stands beside a sentence that began above: the unit starts with that sentence
             if k: put(cur, ln[:k].rstrip(), s, printed)
-            new(); ln = ln[k:]
+            if k is not None: new(); ln = ln[k:]
+            else: backsplit(cur)
         if notes_here:   # a mark for each side note, after the line's first word
             ids = ''.join(chr(MBASE + len(MARG) + q) for q in range(len(notes_here)))
             MARG.extend(notes_here)
@@ -277,7 +297,7 @@ for x in secs:
 LINK = 'https://archive.org/details/HugonisGrotiiDeJurePraedaeCommentariusByH.G.Hamaker/page/n{leaf}/mode/1up'
 for x in secs:
     x['book'] = x.pop('div'); x['citedBy'] = []
-    for p in x['pages']: p['leaf'] = p['scan'] - 1
+    for p in x['pages']: p['leaf'] = p['scan'] - 1; p['z'] = LINK.format(leaf=p['leaf'])
 json.dump({'sections': secs, 'rows': [], 'titles': titles, 'problems': problems}, open(OUT, 'w'), ensure_ascii=False, indent=1)
 print(len(secs), 'units', dict(collections.Counter(x['book'] for x in secs)), 'duplicates', dup[:10])
 print('errata applied', nerr, 'Hamaker notes and calls taken out', len(HAMC), 'cuts', ncut, 'labelled', sum(1 for x in secs if x['label']), 'notes', sum(len(x['notes']) for x in secs), 'titles', len(titles))

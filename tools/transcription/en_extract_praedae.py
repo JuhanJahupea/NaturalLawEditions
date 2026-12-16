@@ -52,6 +52,9 @@ def line_text(spans):
         isgr = 'Greek' in s['font']; buf = ''
         for c in s['chars']:
             ch = c['c']; x0, x1 = c['bbox'][0], c['bbox'][2]
+            if isgr and ch in GD:   # a Greek accent or breathing: no gap is measured to or from it
+                buf += ch; continue
+            if isgr and ch == ' ' and prev is not None and x1 <= prev[0] + 0.5: continue   # a space set inside a letter after its accent ("sw´ matoc")
             if prev is not None and ch != ' ' and prev[1] != ' ' and x0 - prev[0] > 0.1 * s['size']: buf += ' '
             buf += ch; prev = (x1, ch)
         parts.append(greek(buf) if isgr else buf)

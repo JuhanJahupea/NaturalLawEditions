@@ -33,9 +33,10 @@ The edition is dated 1605 by the manuscript (Leiden: 1604–1605). The print is 
 - The documents Hamaker printed after Grotius's list. They are not Grotius's text. The list itself is in.
 - The Liberty Fund editor's introduction, notes and appendices.
 
-## Units (to settle at step 2)
+## Units (settled at step 2)
 
-- Chapters I–XV. Inside them Grotius divides by Quaestio, Articulus, Pars, Problema, Regula and Lex. Proposal: one unit per paragraph of Hamaker within the smallest division, ids such as `II.reg3`, `XI.p1.2`. To be fixed against the scan and the English.
+- Chapters I–XV, numbered units: `II.10` = Caput II, ¶ 10. Ids like `II.reg3` were dropped: Grotius's divisions nest unevenly (Pars, Articulus, Problema, Conclusio, Corollarium) and many are side notes only.
+- A unit is a paragraph of Hamaker, split again where a divisional side note of Grotius stands beside a new sentence (if the note stands beside a sentence that began above, the unit starts with that sentence), and cut at a paragraph start of the English of 2006 where a paragraph runs past 6,000 characters (77 cuts). 322 units, median 1,766 characters, longest 5,885.
 
 ## Sources the collection holds (step 3, to check)
 
@@ -47,11 +48,17 @@ The edition is dated 1605 by the manuscript (Leiden: 1604–1605). The print is 
 
 `texts/grotius-de-jure-praedae-1605/HAM68.json`, 359 scans; method and checks in its README. First reading by Claude Sonnet (16 batches), second reading of 101 pages by Claude Opus (10 batches): 96 corrections. Words neither OCR has: 0.6%. Hamaker's errata are applied in the edition (`tools/transcription/ham68_data.py`).
 
+## Step 2: units and English (2026-12-16)
+
+- `tools/transcription/ham68_data.py` builds the units from the transcription; `tools/convert_grotius_de_jure_praedae_1605.py` writes `text.json`. 322 units in 15 chapters plus Doc; 1,465 notes of Grotius; 191 units with side notes. Seven notes without a call (scans 52, 53, 71, 257, 296) stand with the unit that holds the last line of their page.
+- English: `tools/transcription/en_extract_praedae.py` reads Liberty Fund's PDF (Greek font decoded; folio marks, side labels, note calls and notes dropped); `en_align_praedae.py` aligns each chapter, divides the English among the units, and aligns each unit again. 320 units, 3,103 groups, 1,947 one to one. II.4 and II.9 have no English of their own.
+- Checks: `check_edition.js` OK, `check_links.js` OK.
+
 ## Checklist
 
 - [x] 0. Witness: base print, scans, check copies, manuscript, Liberty Fund's text
 - [x] 1. Transcription and QC against the hOCR
-- [ ] 2. Units, ids; English layer
+- [x] 2. Units, ids; English layer
 - [ ] 3. Sources: from Grotius's citations
 - [ ] 4. Reuse passes
 - [ ] 5. Divergences
