@@ -622,6 +622,7 @@ def ms_sentences(t):
 
 
 ms_unplaced = []
+ed_unit = {}   # editors' note -> the unit its call stands in (work/sys/ednotes.json: for finding loci, not for the edition)
 for u in units:
     # the unit's text: its paragraphs, with the page marks
     paras_txt = []
@@ -633,6 +634,8 @@ for u in units:
         paras_txt.append(t)
     if u['id'] == 'Subs': paras_txt = [' '.join(paras_txt)]
     text = ''.join(paras_txt)
+    for g in map(int, re.findall(r'\ue000(\d+)\ue001', text + ' '.join(assigned.get(u['id'], [])) + ' '.join(n['text'] for n in hnotes.get(u['id'], [])))):
+        ed_unit.setdefault(g, u['id'])
     # the manuscript readings: wrap their words
     spans = []
     for g in map(int, re.findall(r'(\d+)', text)):
@@ -717,4 +720,5 @@ rep = {'units': len(sections), 'sections': sum(1 for s_ in sections if s_['kind'
        'hutcheson_notes': sum(len(s_['notes']) for s_ in sections), 'margin_titles': len(margin_report),
        'report': {k: v for k, v in report.items()}}
 json.dump(rep, open(os.path.join(OUT, 'report.json'), 'w'), ensure_ascii=False, indent=1)
+json.dump([{'g': e['g'], 'unit': ed_unit.get(e['g']), 'text': clean(e['text'])} for e in EDN], open(os.path.join(OUT, 'ednotes.json'), 'w'), ensure_ascii=False, indent=0)
 print({k: v for k, v in rep.items() if k not in ('flags',)})

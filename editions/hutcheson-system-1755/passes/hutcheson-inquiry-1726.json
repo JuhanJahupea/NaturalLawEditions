@@ -1,0 +1,595 @@
+{
+ "format": "nle-pass/1",
+ "edition": "hutcheson-system-1755",
+ "text": "hutcheson-inquiry-1726",
+ "date": "2026-12-16",
+ "textLayer": "archive.org OCR (hOCR) of inquiryintoorigi1726hutc, the second edition (London 1726), one segment a printed page.",
+ "table": {
+  "pass": "editions/hutcheson-system-1755/passes/hutcheson-inquiry-1726.json",
+  "steps": {
+   "S": "Shared wording, English against English: rare word 4-grams (in at most three pages), then word alignment; a run of five matched words or more with three content words; s, long s and f as one letter (tools/transcription/sys_shared.py)",
+   "F": "Near each mention of Hutcheson that no S row covers, word stems against the named work (tools/transcription/sys_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop"
+  },
+  "description": "Hutcheson's own earlier wording, from his Inquiry into the Original of our Ideas of Beauty and Virtue (2nd ed., 1726), in the System (1755). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Inquiry)"
+ },
+ "rows": [
+  {
+   "id": 10000,
+   "unit": "Pref.7",
+   "at": [
+    [
+     "t",
+     1060,
+     1096
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "leaf 25",
+   "page": "HUT26.leaf25",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "S",
+   "passage": "of the late Lord Viscount Molesworth",
+   "source": "of the late Lord Vifcount Molesworth",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "archive.org, leaf 25",
+     "https://archive.org/details/inquiryintoorigi1726hutc/page/n25/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "Leechman restates the Inquiry preface's acknowledgment of Lord Molesworth's help with the work.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 10001,
+   "unit": "Pref.15",
+   "at": [
+    [
+     "t",
+     1830,
+     1867
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "p. 46",
+   "page": "HUT26.p46",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "the intention of the Author of Nature",
+   "source": "the Intention of the Author of Nature",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "archive.org, p. 46",
+     "https://archive.org/details/inquiryintoorigi1726hutc/page/n80/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Phrase used by Hutcheson in a design argument; link to Leechman's point is loose.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 10002,
+   "unit": "Pref.27",
+   "at": [
+    [
+     "t",
+     2864,
+     2895
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "leaf 21",
+   "page": "HUT26.leaf21",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "from rational views of interest",
+   "source": "from rational Views of Intereft",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "archive.org, leaf 21",
+     "https://archive.org/details/inquiryintoorigi1726hutc/page/n21/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Same phrase and related question of interest versus moral sense.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 10003,
+   "unit": "I.1.3",
+   "at": [
+    [
+     "t",
+     858,
+     894
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "p. 113",
+   "page": "HUT26.p113",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "our first notions of natural good or",
+   "source": "our firft Idea of natural Good, or",
+   "reason": "6 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "archive.org, p. 113",
+     "https://archive.org/details/inquiryintoorigi1726hutc/page/n147/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Same point as the Inquiry: pleasure gives our first idea of natural good.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 10004,
+   "unit": "I.2.1",
+   "at": [
+    [
+     "t",
+     531,
+     563
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "p. 236",
+   "page": "HUT26.p236",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "senses of beauty and harmony, or",
+   "source": "Senfes of Beauty and Harmony, or",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "archive.org, p. 236",
+     "https://archive.org/details/inquiryintoorigi1726hutc/page/n270/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Terminology of the superior senses of beauty and harmony.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 10005,
+   "unit": "I.2.7",
+   "at": [
+    [
+     "t",
+     1896,
+     1923
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "p. 182",
+   "page": "HUT26.p182",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "a tenacious memory, a quick",
+   "source": "a tenacious Memory, a quick",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "archive.org, p. 182",
+     "https://archive.org/details/inquiryintoorigi1726hutc/page/n216/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "List of natural abilities admired but not moral, as in the Inquiry.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 10006,
+   "unit": "I.7.4",
+   "at": [
+    [
+     "t",
+     1328,
+     1384
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "p. 256",
+   "page": "HUT26.p256",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "good nature, friendliness, sweetness of temper, wit, and",
+   "source": "Good-nature, Faith, Tleafantry of Temper, Wit, and",
+   "reason": "6 words shared in a run (coverage 0.75).",
+   "links": [
+    [
+     "archive.org, p. 256",
+     "https://archive.org/details/inquiryintoorigi1726hutc/page/n290/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Moral qualities such as good nature and wit charm even in sensual pursuits, as in the Inquiry.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 10007,
+   "unit": "II.2.1",
+   "at": [
+    [
+     "t",
+     770,
+     797
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "p. 184",
+   "page": "HUT26.p184",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "excited by views of private",
+   "source": "excited by Views of private",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "archive.org, p. 184",
+     "https://archive.org/details/inquiryintoorigi1726hutc/page/n218/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Self-love as a motive to be deducted from virtue, as in the Inquiry.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 10008,
+   "unit": "II.2.5",
+   "at": [
+    [
+     "t",
+     2552,
+     2584
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "p. 279",
+   "page": "HUT26.p279",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Offices of no trouble or expence",
+   "source": "Offices of no trouble or expence",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "archive.org, p. 279",
+     "https://archive.org/details/inquiryintoorigi1726hutc/page/n313/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Offices of no trouble or expence, as in the Inquiry's imperfect rights.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 10009,
+   "unit": "II.3.1",
+   "at": [
+    [
+     "t",
+     2133,
+     2166
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "p. 277",
+   "page": "HUT26.p277",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "a right to do, possess, or demand",
+   "source": "a Right to do^ poffefs^ or demand",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "archive.org, p. 277",
+     "https://archive.org/details/inquiryintoorigi1726hutc/page/n311/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Definition of a right by its tendency to the public good, as in the Inquiry.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 10010,
+   "unit": "II.3.3",
+   "at": [
+    [
+     "t",
+     2080,
+     2123
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "p. 279",
+   "page": "HUT26.p279",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "all men to offices of no trouble or expence",
+   "source": "all Men have to Offices of no trouble or expence",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "archive.org, p. 279",
+     "https://archive.org/details/inquiryintoorigi1726hutc/page/n313/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Imperfect rights list from the Inquiry.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 10011,
+   "unit": "II.3.3",
+   "at": [
+    [
+     "t",
+     3290,
+     3326
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "p. 280",
+   "page": "HUT26.p280",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "is really detrimental to the publick",
+   "source": "is really detrimental to the ^Publick",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "archive.org, p. 280",
+     "https://archive.org/details/inquiryintoorigi1726hutc/page/n314/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "External rights definition from the Inquiry.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 10012,
+   "unit": "II.3.4",
+   "at": [
+    [
+     "t",
+     754,
+     783
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "p. 283",
+   "page": "HUT26.p283",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "The right of private judgment",
+   "source": "the \" Right of private Judgment",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "archive.org, p. 283",
+     "https://archive.org/details/inquiryintoorigi1726hutc/page/n317/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Right of private judgment unalienable, as in the Inquiry.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 10013,
+   "unit": "II.3.7",
+   "at": [
+    [
+     "t",
+     461,
+     519
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "p. 46",
+   "page": "HUT26.p46",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.3,
+   "status": "possible",
+   "step": "S",
+   "passage": "the intention of the God of Nature in all this, and cannot",
+   "source": "the Intention of the Author of Nature ; and cannot",
+   "reason": "8 words shared in a run (coverage 0.67).",
+   "links": [
+    [
+     "archive.org, p. 46",
+     "https://archive.org/details/inquiryintoorigi1726hutc/page/n80/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.3,
+    "reason": "Phrase 'intention of the Author of Nature' used by Hutcheson, but the Inquiry context is design arguments.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 10014,
+   "unit": "II.5.4",
+   "at": [
+    [
+     "t",
+     1012,
+     1040
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "p. 278",
+   "page": "HUT26.p278",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "the perfect rights of others",
+   "source": "the perfect Rights of others",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "archive.org, p. 278",
+     "https://archive.org/details/inquiryintoorigi1726hutc/page/n312/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Perfect rights discussion shared with the Inquiry but phrase generic.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 10015,
+   "unit": "II.8.7",
+   "at": [
+    [
+     "t",
+     2566,
+     2623
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "p. 162",
+   "page": "HUT26.p162",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "S",
+   "passage": "kind affections and suitable offices to make others happy",
+   "source": "kind Affections which incline us to make others happy",
+   "reason": "6 words shared in a run (coverage 0.67).",
+   "links": [
+    [
+     "archive.org, p. 162",
+     "https://archive.org/details/inquiryintoorigi1726hutc/page/n196/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.65,
+    "reason": "Kind affections inclining us to make others happy, as in the Inquiry.",
+    "date": "2026-12-16"
+   }
+  }
+ ]
+}

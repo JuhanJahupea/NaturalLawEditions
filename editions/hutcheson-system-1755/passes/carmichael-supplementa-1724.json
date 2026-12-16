@@ -1,0 +1,83 @@
+{
+ "format": "nle-pass/1",
+ "edition": "hutcheson-system-1755",
+ "text": "carmichael-supplementa-1724",
+ "date": "2026-12-16",
+ "textLayer": "The collection's edition carmichael-supplementa-1724: vision transcription of the British Museum copy of Edinburgh 1724 on microfilm (texts/carmichael-supplementa-1724/); Carmichael's own words only (preface, Supplementa, Appendix, observations).",
+ "table": {
+  "pass": "editions/hutcheson-system-1755/passes/carmichael-supplementa-1724.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin, in Hutcheson's Latin quotations: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/sys_shared.py)",
+   "F": "Near each mention of Carmichael that no S row covers, word stems against the named work (tools/transcription/sys_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop"
+  },
+  "description": "Hutcheson's quotations of Carmichael's own words (his preface, Supplementa and observations on Pufendorf's De officio) in the System (1755). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Carmichael)"
+ },
+ "rows": [
+  {
+   "id": 2000,
+   "unit": "II.8.5",
+   "at": [
+    [
+     "n0",
+     0,
+     29
+    ]
+   ],
+   "family": "Cm",
+   "work": "Carmichael, Supplementa et observationes ad Puffendorfii De officio (1724)",
+   "locus": "I.15.15, observation (2)",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "S",
+   "passage": "Lex commissoria in pignoribus",
+   "source": "Lex Commissoria, in pignoribus",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.15.15",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.45,
+    "reason": "Legal term (lex commissoria) also treated by Carmichael on Pufendorf.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 2001,
+   "unit": "II.14.4",
+   "at": [
+    [
+     "n1",
+     10,
+     37
+    ]
+   ],
+   "family": "Cm",
+   "work": "Carmichael, Supplementa et observationes ad Puffendorfii De officio (1724)",
+   "locus": "I.9.20, observation (1)",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "S",
+   "passage": "causa data causa non secuta",
+   "source": "causâ datâ, causâ non secutâ",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.9.20",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.45,
+    "reason": "Roman law condictio term, also used by Carmichael.",
+    "date": "2026-12-16"
+   }
+  }
+ ]
+}
