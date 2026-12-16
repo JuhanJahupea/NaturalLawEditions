@@ -1,0 +1,127 @@
+{
+ "format": "nle-pass/1",
+ "edition": "grotius-de-jure-praedae-1605",
+ "text": "codex-latin",
+ "date": "2026-12-16",
+ "textLayer": "The Latin Library (thelatinlibrary.com/justinian.html): the Codex, cut by lex by tools/transcription/justinian_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/grotius-de-jure-praedae-1605/passes/codex-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/praedae_shared.py)",
+   "F": "Near each mention of Justinian that no S row covers, word stems against the named work (tools/transcription/praedae_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop"
+  },
+  "description": "Grotius's quotations and paraphrases of Justinian's Codex in De jure praedae (1604-1605). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Justinian)"
+ },
+ "rows": [
+  {
+   "id": 4500,
+   "unit": "VIII.1",
+   "at": [
+    [
+     "t",
+     1574,
+     1613
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 8.4.7",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "judicialis arbitrii violenter invaserit",
+   "source": "iudicialis arbitrii violenter invaserit",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/codex8.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Codex 8.4.7 rule on violent seizure reused, with the same words.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 4501,
+   "unit": "X.18",
+   "at": [
+    [
+     "t",
+     1423,
+     1488
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 8.53.36",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "donationes rerum mobilium vel se moventium, quas magistri militum",
+   "source": "donationes rerum mobilium vel sese moventium, quas viri gloriosissimi magistri militum",
+   "reason": "8 words shared in a run (coverage 0.89).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/codex8.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Codex 8.53.36 wording reproduced.",
+    "date": "2026-12-16"
+   }
+  },
+  {
+   "id": 4502,
+   "unit": "X.18",
+   "at": [
+    [
+     "t",
+     1509,
+     1607
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 8.53.36",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "ex spoliis hostium, sive in ipsa bellorum occupatione, sive in quibuscunque locis degere noscuntur",
+   "source": "ex spoliis hostium, sive in ipsa bellorum occupatione sive in quibuscumque locis degere noscuntur",
+   "reason": "13 words shared in a run (coverage 0.93).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/codex8.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Codex 8.53.36 wording reproduced.",
+    "date": "2026-12-16"
+   }
+  }
+ ]
+}

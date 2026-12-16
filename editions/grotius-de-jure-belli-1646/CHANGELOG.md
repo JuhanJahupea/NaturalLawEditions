@@ -2,6 +2,11 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-16)
+
+- Reuse tables against Grotius's *De jure praedae* (1604–1605; 268 rows, 242 match, 26 possible) and *Mare liberum* (1609; 13 rows, 12 match, 1 possible), the collection's editions. Shared word runs gave 321 rows; Claude Sonnet read every row: 254 kept, 27 weak, 40 dropped (`tools/transcription/praedae_shared.py`, `praedae_merge.py`). Each row links to the unit it comes from.
+- Divergences from *De jure praedae*: 37 (diverges 16, partly 21; severity 3: 9, 2: 18, 1: 10). Claude Sonnet screened 164 sections (128 with reuse rows, 36 more among the 100 most like a section of the earlier works; 232 pairs) and flagged 45; Claude Opus kept 37 (`tools/transcription/praedae_div.py`, `LEAN_DIV_SCREEN_PROMPT_PRAEDAE.md`, `LEAN_DIV_VERIFY_PROMPT_PRAEDAE.md`). Examples: I.3.5, where a magistrate's war needs a mandate and Manlius was rightly accused, against *De jure praedae* VI.5; II.3.10, where a people may hold an enclosed part of the sea, against XII.24; II.26.4, on the subject who doubts whether a war is just, against VII.8.
+
 ## 1.1 (2026-12-08)
 
 - Reuse tables against Cicero and Seneca, the Latin of the Perseus Digital Library and The Latin Library: 424 rows (Cicero 196, Seneca 228; 420 match, 4 possible). Shared word runs gave 403 rows; stems near the citations no run covers gave 21 more. Claude Sonnet read every short row and a sample of 40 longer ones, and dropped 25. The rows cover 145 of the 205 citations of Cicero or Seneca that name a work (`provenance/PLAN.md`, step 4).

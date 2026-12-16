@@ -14,8 +14,12 @@ TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the 
      'Perseus Digital Library (TEI, CC BY-SA 4.0); De legibus from The Latin Library (tools/transcription/latin_sources.py).'),
     ('SEN', 'seneca-latin', 'Lucius Annaeus Seneca', 'Tragedies, dialogues, De beneficiis, De clementia, Epistulae, Naturales quaestiones', 'Perseus Digital Library; The Latin Library', '1st c. AD', 'la',
      'Perseus Digital Library (TEI, CC BY-SA 4.0); the Dialogi and Naturales quaestiones from The Latin Library (tools/transcription/latin_sources.py).'),
+    ('HAM68', 'grotius-de-jure-praedae-1605', 'Hugo Grotius', 'De jure praedae commentarius', 'Hagae Comitum [The Hague]: apud Martinum Nijhoff, 1868 (ed. H. G. Hamaker)', '1605', 'la',
+     'The grotius-de-jure-praedae-1605 edition of this collection.'),
+    ('MLB09', 'grotius-mare-liberum-1609', 'Hugo Grotius', 'Mare liberum sive de jure quod Batavis competit ad Indicana commercia dissertatio', 'Lugduni Batavorum [Leiden]: ex officina Ludovici Elzevirij, 1609', '1609', 'la',
+     'The grotius-mare-liberum-1609 edition of this collection.'),
 ]
-EXTRA = {}
+EXTRA = {t[1]: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t[1], t[1])} for t in TEXTS if t[1].startswith('grotius-')}
 
 titles = {k: html.unescape(re.sub(r'<[^>]+>', '', v)) for k, v in D['titles'].items()}
 

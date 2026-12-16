@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "grotius-de-jure-belli-1646",
- "version": "1.1",
- "changed": "2026-12-08",
+ "version": "1.2",
+ "changed": "2026-12-16",
  "author": "Hugo Grotius",
  "title": "De iure belli ac pacis libri tres",
  "short": "De iure belli ac pacis · 1646",
@@ -69,6 +69,19 @@
    "toggle": false
   },
   {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Grotius answers a question of his De jure praedae (1604–1605) differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Grotius answers this differently in De jure praedae",
+   "sourceTag": "De jure praedae",
+   "baseTag": "Grotius 1646",
+   "family": "G"
+  },
+  {
    "id": "glosses",
    "file": "layers/glosses.json",
    "kind": "glosses",
@@ -92,6 +105,12 @@
     "label": "Seneca",
     "color": "#2c4f86",
     "dark": "#8fb0ea"
+   },
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
    }
   ]
  },
