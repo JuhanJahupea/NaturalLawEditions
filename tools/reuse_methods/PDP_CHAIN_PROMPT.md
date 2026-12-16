@@ -1,11 +1,11 @@
 # Burlamaqui between Grotius, Pufendorf and Vattel
 
-Vattel, *Le droit des gens* (1758; text of 1773), Book II, ch. 12, on treaties of alliance. Burlamaqui, *Principes du droit politique* (1751), Part IV, ch. 9, on public treaties, was printed seven years before. Burlamaqui copies or condenses Barbeyrac's French Grotius (*Droit de la guerre et de la paix*, 1724) and Pufendorf (*Droit de la nature et des gens*, 1734; *Devoirs de l'homme et du citoyen*), and Barbeyrac's notes. Vattel also read Grotius and Pufendorf himself, and he follows Wolff's *Jus gentium* closely in this chapter. The question: where Vattel's text shares something with Burlamaqui IV.9, did he take it from Burlamaqui, or from Grotius or Pufendorf directly?
+Vattel, *Le droit des gens* (1758; text of 1773), Book II, ch. 12–17, on treaties: alliances, their end and renewal, conventions of inferior powers and the *sponsio*, the faith of treaties, securities (guarantees, pledges, hostages), interpretation. Burlamaqui, *Principes du droit politique* (1751), was printed seven years before. Its chapters on the same matter: Part IV ch. 9 (public treaties), ch. 12 and 13 (conventions of generals and of private persons in war), ch. 14 (conventions that end a war: faith, interpretation of peace treaties, hostages, pledges, guarantees), ch. 2 §§ XXXVIII–XLVI (allies and friends), Part III ch. 4 § VII. Burlamaqui copies or condenses Barbeyrac's French Grotius (*Droit de la guerre et de la paix*, 1724) and Pufendorf (*Droit de la nature et des gens*, 1734; *Devoirs de l'homme et du citoyen*), and Barbeyrac's notes. Vattel also read Grotius and Pufendorf himself, and he follows Wolff's *Jus gentium* closely in these chapters. The question: where Vattel's text shares something with Burlamaqui, did he take it from Burlamaqui, or from Grotius or Pufendorf directly?
 
-Input (a text file, path given): the whole of Burlamaqui IV.9; the project's rows that tie Burlamaqui IV.9 to Grotius and Pufendorf; about eight sections of Vattel, each with the project's rows for it in every table (Wolff, Grotius, Pufendorf, Burlamaqui); the sections and notes of Grotius and Pufendorf that these rows name.
+Input (a text file, path given): the Burlamaqui units named in its first header, whole; the project's rows that tie these units to Grotius and Pufendorf; up to twelve sections of Vattel, each with the project's rows for it in every table (Wolff, Grotius, Pufendorf, Burlamaqui); sections and notes of Grotius and Pufendorf that these rows name (some cut at a length).
 
-For each section of Vattel, find every passage that shares wording, a definition, a division, a list, an example, a rule or an order of points with a § of Burlamaqui IV.9. For each, write one find:
-- `unit`: Vattel's section. `pdp`: Burlamaqui's § (P4.9.n).
+For each section of Vattel, find every passage that shares wording, a definition, a division, a list, an example, a rule or an order of points with a § of the Burlamaqui units given. For each, write one find:
+- `unit`: Vattel's section. `pdp`: Burlamaqui's § (its id as given, e.g. P4.9.16, P4.14.11).
 - `vattel_passage`, `pdp_passage`: the shared passages, copied character for character from the input, 5 to 60 words each.
 - `label`: verbatim, close paraphrase, loose paraphrase, shared argument, citation (Vattel names Pufendorf or Grotius for something Burlamaqui also gives) or open disagreement.
 - `pdp_source`: the passage of Grotius or Pufendorf that Burlamaqui's passage takes, as `GRO24:<locus>` or `PUF34:<locus>` or `DEV56:<locus>` (add `|notes` for Barbeyrac's notes), or "own" if Burlamaqui's passage has no source among those given.
@@ -18,7 +18,7 @@ For each section of Vattel, find every passage that shares wording, a definition
 - `verdict`: "right" if Vattel's passage takes something specific from Burlamaqui's (when `nearest` is "Burlamaqui"), or shares it specifically (when "both" or "source"); "weak" if the link is only a doctrine every writer states.
 - `row`: the id of Vattel's existing row in the Burlamaqui table (PDP51) that covers this find, if one is listed for the section; else "".
 
-Do not write a find for a topic both treat without shared specifics. If a section of Vattel shares nothing specific with Burlamaqui IV.9, write no find for it.
+Do not write a find for a topic both treat without shared specifics. If a section of Vattel shares nothing specific with the Burlamaqui units given, write no find for it. A batch may have no finds: then write `{"finds": []}`.
 
 ## How to work
 - Read the input file with the Read tool, in parts with offset and limit if it is long.
