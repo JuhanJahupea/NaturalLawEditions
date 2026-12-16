@@ -24,13 +24,20 @@ Editions: Leiden 1609; Leiden 1618, with Grotius's name (archive.org [bub_gb_9Au
 - English: `tools/transcription/en_extract_freesea.py` reads the OLL PDF of *The Free Sea* (note calls and Armitage's notes dropped); `en_align_mare.py` aligns each section, divides the English among the units, aligns each unit again, and takes the Greek passages from the Latin (the PDF lacks many Greek letters). 113 units, 435 groups, 341 one to one. Tit and Cap have no English.
 - Checks: `check_edition.js` OK, `check_links.js` OK.
 
+## Steps 3–7 (2026-12-16)
+
+- Sources: *De jure praedae* (the collection's edition), Cicero, Seneca, Justinian (see `editions/grotius-de-jure-praedae-1605/provenance/PLAN.md`).
+- Reuse: *De jure praedae* 136 rows, Cicero 8, Seneca 7, Digest 14; every row read by Claude Sonnet.
+- Divergences: 112 sections against the *De jure praedae* sections they reuse or most resemble; 119 pairs give the same answer, none a different one.
+- Incoming: *De iure belli ac pacis* 13 rows. Translation flags 45; glosses 31.
+
 ## Checklist
 
 - [x] 0. Witness: base print, scan, check copy, Liberty Fund's text
 - [x] 1. Transcription and QC against the OCR
 - [x] 2. Units (dedication, chapters I–XIII, cut at Hakluyt's paragraphs); English layer from Hakluyt
-- [ ] 3. Sources
-- [ ] 4. Reuse: chapter XII of *De iure praedae*; Cicero, Seneca, the Digest
-- [ ] 5. Divergences
-- [ ] 6. Incoming links (Grotius 1646)
-- [ ] 7. Build; glosses; translation flags; catalogue; checks; changelog
+- [x] 3. Sources
+- [x] 4. Reuse: chapter XII of *De iure praedae*; Cicero, Seneca, the Digest
+- [x] 5. Divergences (none from *De jure praedae*)
+- [x] 6. Incoming links (Grotius 1646)
+- [x] 7. Build; glosses; translation flags; catalogue; checks; changelog

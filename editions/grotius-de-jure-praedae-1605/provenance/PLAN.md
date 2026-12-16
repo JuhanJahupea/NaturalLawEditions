@@ -38,11 +38,12 @@ The edition is dated 1605 by the manuscript (Leiden: 1604–1605). The print is 
 - Chapters I–XV, numbered units: `II.10` = Caput II, ¶ 10. Ids like `II.reg3` were dropped: Grotius's divisions nest unevenly (Pars, Articulus, Problema, Conclusio, Corollarium) and many are side notes only.
 - A unit is a paragraph of Hamaker, split again where a divisional side note of Grotius stands beside a new sentence (if the note stands beside a sentence that began above, the unit starts with that sentence), and cut at a paragraph start of the English of 2006 where a paragraph runs past 6,000 characters (77 cuts). 322 units, median 1,766 characters, longest 5,885.
 
-## Sources the collection holds (step 3, to check)
+## Sources (step 3, 2026-12-16)
 
-- Grotius, *De iure belli ac pacis* 1646: later than this work. Its rows into this edition are incoming links (step 6).
-- *Mare liberum* 1609: chapter XII revised. A reuse table from *Mare liberum* to chapter XII.
-- Cicero and Seneca (`cicero-latin`, `seneca-latin`). The Digest (Book I only). Others to list from Grotius's citations.
+- Cicero and Seneca (`cicero-latin`, `seneca-latin`, as for Thomasius and Grotius 1646).
+- Justinian: the whole Digest, the Institutes and the Codex from The Latin Library (`tools/transcription/justinian_sources.py`: 13,278 segments, by lex or paragraph; text ids `digest-latin`, `institutes-latin`, `codex-latin`). Grotius cites the Corpus iuris on almost every page.
+- *Mare liberum* and *De iure belli ac pacis* are later: their tables against this edition are its incoming links (step 6).
+- Not in the collection: Vázquez, Victoria, Covarruvias, the canonists, the Bible, the Greek authors.
 
 ## Step 1: transcription (2026-12-16)
 
@@ -54,14 +55,22 @@ The edition is dated 1605 by the manuscript (Leiden: 1604–1605). The print is 
 - English: `tools/transcription/en_extract_praedae.py` reads Liberty Fund's PDF (Greek font decoded; folio marks, side labels, note calls and notes dropped); `en_align_praedae.py` aligns each chapter, divides the English among the units, and aligns each unit again. 320 units, 3,103 groups, 1,947 one to one. II.4 and II.9 have no English of their own.
 - Checks: `check_edition.js` OK, `check_links.js` OK.
 
+## Steps 3–7 (2026-12-16)
+
+- Reuse (`tools/transcription/praedae_segments.py`, `praedae_shared.py`, `praedae_merge.py`): shared word runs and stems near citations; every row read by Claude Sonnet. Cicero 47, Seneca 48, Digest 30, Codex 3 (128 rows).
+- The same tools build the tables of *Mare liberum* (base `ml`: against this edition, Cicero, Seneca, the Digest) and of *De iure belli ac pacis* (base `jbp`: against this edition and *Mare liberum*).
+- Divergences (`tools/transcription/praedae_div.py`): *Mare liberum* against this edition, none; *De iure belli ac pacis* against it, 37.
+- English realigned: verse lines joined; names, numbers and Greek words count in the alignment. Translation flags 77; glosses 256.
+- Checks: `check_edition.js` OK for the three editions; `check_links.js` OK.
+
 ## Checklist
 
 - [x] 0. Witness: base print, scans, check copies, manuscript, Liberty Fund's text
 - [x] 1. Transcription and QC against the hOCR
 - [x] 2. Units, ids; English layer
-- [ ] 3. Sources: from Grotius's citations
-- [ ] 4. Reuse passes
-- [ ] 5. Divergences
-- [ ] 6. Incoming links (Grotius 1646, *Mare liberum*)
-- [ ] 7. Build; glosses; translation flags; catalogue; checks; changelog
-- [ ] Cost: agent calls and tokens per step
+- [x] 3. Sources: from Grotius's citations
+- [x] 4. Reuse passes
+- [x] 5. Divergences (none here; *De iure belli ac pacis* 1.2 holds those against this work)
+- [x] 6. Incoming links (Grotius 1646, *Mare liberum*)
+- [x] 7. Build; glosses; translation flags; catalogue; checks; changelog
+- [x] Cost: agent calls and tokens per step

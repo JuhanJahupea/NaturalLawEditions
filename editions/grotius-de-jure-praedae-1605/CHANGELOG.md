@@ -2,6 +2,15 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-16)
+
+- Reuse tables against Cicero and Seneca (Perseus Digital Library; The Latin Library) and Justinian's Digest and Codex (The Latin Library, cut by lex by `tools/transcription/justinian_sources.py`): 128 rows (Cicero 47, Seneca 48, Digest 30, Codex 3; 125 match, 3 possible). Shared word runs gave 152 rows and stems near Grotius's citations 2 more. Claude Sonnet read every row: 125 kept, 3 weak, 26 dropped (`tools/transcription/praedae_shared.py`, `praedae_merge.py`, `LEAN_CHECK_PROMPT_PRAEDAE.md`). The one Institutes row was dropped.
+- Incoming links: *Mare liberum* (136 rows) and *De iure belli ac pacis* (268 rows) now have tables against this edition; the viewer shows them as "reused in".
+- Divergences: none in this edition. Its rows are quotations of authorities Grotius cites in support. Grotius's later departures from it stand in the divergence layer of *De iure belli ac pacis* (1.2).
+- English realigned (`tools/transcription/en_align_praedae.py`): lines of verse and of block quotations, which the PDF sets as paragraphs, are joined to the sentence they belong to; unit boundaries and sentence groups now count shared names, numbers and Greek words as well as length. 320 units, 3,093 groups, 2,059 one to one. Units whose Latin names share more with a neighbour's English than with their own: 12 before, 5 after.
+- Translation flags: 77 in 59 units (mistranslation 34, terminology 19, shift 9, false friend 6, addition 6, omission 3; severity 2: 22), read by Claude Sonnet (`tools/transcription/TRANSLATE_CHECK_PROMPT_PRAEDAE.md`). Examples: XIII.11, "ne longissimi quidem temporis exceptione" (not even by the plea of the longest time) as "not even the exceptional conditions"; VIII.34, "ex tacito civitatum consensu" (of states) as "of the citizens".
+- Glosses: English for 256 Greek passages (`tools/transcription/jbp_gloss.py --ed`, `GLOSS_PROMPT_PRAEDAE.md`); 88 name their source where Grotius names it, 11 carry a note on the reading.
+
 ## 1.0 (2026-12-16)
 
 First version. Built by `tools/transcription/ham68_data.py` and `tools/convert_grotius_de_jure_praedae_1605.py`.

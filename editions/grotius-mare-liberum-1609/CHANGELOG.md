@@ -2,6 +2,15 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-16)
+
+- Reuse tables: against *De jure praedae* (136 rows; 135 match, 1 possible), Cicero (8), Seneca (7) and Justinian's Digest (14; 12 match, 2 possible). Shared word runs gave 168 rows; Claude Sonnet read every row: 161 kept, 4 weak, 3 dropped (`tools/transcription/praedae_shared.py`, `praedae_merge.py`). The rows against *De jure praedae* cover chapters I–XIII and the dedication; they link to the unit of chapter XII they come from.
+- Divergences from *De jure praedae*: none. Claude Sonnet compared all 112 sections with the *De jure praedae* sections they reuse or most resemble (134 pairs): 119 give the same answer, none a different one (`tools/transcription/praedae_div.py`, `LEAN_DIV_SCREEN_PROMPT_PRAEDAE.md`).
+- Incoming links: *De iure belli ac pacis* has a table against this edition (13 rows).
+- Transcription: "Adutrumq;" (Ded.6) spaced as the other ten places where the compositor set two words close. A c with a mark below it, on the last line of five pages (ç in the transcription), is read as c.
+- Translation flags: 45 in 33 units (mistranslation 18, terminology 10, false friend 7, omission 5, shift 4, addition 1; severity 2: 19), read by Claude Sonnet (`TRANSLATE_CHECK_PROMPT_PRAEDAE.md`). Hakluyt follows the uncorrected print at III.2 ("interpreters affirmed" for "intrepide affirmarunt") and at V.6 ("double signification" for "genuina", printed "gemina").
+- Glosses: English for 31 Greek passages; 23 name their source where Grotius names it, 9 carry a note.
+
 ## 1.0 (2026-12-16)
 
 First version. Built by `tools/transcription/mlb09_data.py` and `tools/convert_grotius_mare_liberum_1609.py`.
