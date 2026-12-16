@@ -58,6 +58,7 @@ FIX = [
     ('9 GUL Ms., p.\xa0284', '9. GUL Ms., p.\xa0284'),  # a note number without its full stop
     ('Archbishop King,93the', 'Archbishop King,9 the'),  # a stray figure after the call
     ('impossible, 24 but', 'impossible,24 but'),     # a call set apart
+    ('\nIf the legal names of our crown', '\n<59> If the legal names of our crown'),  # vol. II p. 59, unmarked: its first words in the 1755 copy
 ]
 raw = open(PASTE, encoding='utf-8').read()
 for a, b in FIX:
@@ -257,6 +258,10 @@ for a, nx in zip(pages, pages[1:] + [None]):
     if first[:1].islower() or first[:1] in ',;:' or a['body'][-1].endswith('\x02') or ends_open(head): a['amb'] = 'margin'
     else: a['body'].append(a['margin'].pop(0)); a['amb'] = 'text'
 
+# the dedication has no margins: its narrow last line is the signature
+for a in pages:
+    if a['heading'] == 'dedication': a['body'] += a['margin']; a['margin'] = []
+
 json.dump(pages, open(os.path.join(OUT, 'pages.json'), 'w'), ensure_ascii=False, indent=0)
 print('displaced text lines', report_displaced)
 print('continued notes found by the 1755 print', report_cont)
@@ -321,7 +326,10 @@ for p in pages:
         if not done: report['call not found'].append((p['pi'], n['n'], chap))
     # own-line calls: the marker stands alone on a line; join it to the line before
     for sg in segs:
-        segs[sg] = re.sub(r'\n(\d+)\n ?', r'\1\n', segs[sg])
+        # (a line going on with a space is the rest of the same printed line: the call split it)
+        n_split = len(re.findall(r'\n\d+\n ', segs[sg])); report['printed line split by a call, joined'].append(n_split) if n_split else None
+        segs[sg] = re.sub(r'\n(\d+)\n ', r'\1 ', segs[sg])
+        segs[sg] = re.sub(r'\n(\d+)\n', r'\1\n', segs[sg])
         segs[sg] = re.sub(r'\n(\d+)$', r'\1', segs[sg])
     p['body'] = segs['body'].split('\n') if segs['body'] else []
     p['title'] = segs['title'].split('\n') if segs['title'] else []
@@ -346,10 +354,25 @@ def roman(s):
     return v
 
 
-def leaf(vol, printed):
-    """The archive.org page index (n) of a 1755 page: vol. I systemmoralphilo01hutc, vol. II systemmoralphilo02hutc."""
+SCAN_URL = {'I': 'https://archive.org/details/systemmoralphilo01hutc/page/n%d/mode/1up',
+            'II': 'https://archive.org/details/systemmoralphilo02hutc/page/n%d/mode/1up'}
+
+
+def scan_no(vol, printed):
+    """The archive.org leaf number of a 1755 page (vol. I systemmoralphilo01hutc, vol. II systemmoralphilo02hutc), as in the items'
+    page_numbers.json. The BookReader's page index (/page/n...) is one less."""
     if vol == 'I' and not printed.isdigit(): return roman(printed) + 10
     return int(printed) + (66 if vol == 'I' else 10)
+
+
+def bare(l):
+    # the line without call markers, page marks, Hutcheson's note marks and edge spaces
+    t = re.sub(r'\ue000\d+\ue001|<\s?(?:\d+|[ivxl]+)\s?>', '', l)
+    return re.sub(r'[*†‡§|\s]+$', '', re.sub(r'^[*†‡§|\s]+', '', t))
+
+
+# lines that stand alone: the preface signature, the book and volume ends, and the lines of the two Latin verse quotations (pp. 156, 236 of vol. I)
+OWN_LINE = re.compile(r'W\. Leechman\.|glasgow-college,|Dec\. 24\. 1754\.|the end of the \w+ (?:book|volume)|Si quis,? (?:quae|in adversum)|———num triste|Quicquam\? nonne')
 
 
 def width_end(l):
@@ -392,14 +415,19 @@ for p in pages:
         elif mm and cur_ch['paras'] and roman(mm.group(1)) == cur_ch.get('secv', -1) and \
                 re.sub(r'\ue000\d+\ue001', '', cur_ch['paras'][-1]['lines'][-1]).rstrip()[-1:] in '.?!:”':
             cur_ch['paras'][-1]['end'] = True    # the print repeats a number
-        new = not cur_ch['paras'] or cur_ch['paras'][-1]['end']
+        new = not cur_ch['paras'] or cur_ch['paras'][-1]['end'] or bool(OWN_LINE.match(bare(l)))
+        # a line that starts lowercase continues a paragraph that a short line seemed to close
+        if new and cur_ch['paras'] and cur_ch['paras'][-1]['end'] == 'soft' and re.match(r'[a-z]', bare(l)): new = False
         if new: cur_ch['paras'].append({'pi': p['pi'], 'lines': [], 'end': False, 'pages': [p['pi']]})
         para = cur_ch['paras'][-1]
         if p['pi'] not in para['pages']: para['pages'].append(p['pi'])
         para['lines'].append(l)
-        short = width_end(l) < 62 and not l.endswith('\x02')
-        para['end'] = short
-        if cur_ch['key'] in ('Ded', 'Subs'): para['end'] = True
+        # a short line ends a paragraph only when it ends a sentence
+        short = width_end(l) < 62 and not l.endswith('\x02') and bare(l)[-1:] in '.?!:”’)'
+        para['end'] = 'soft' if short else False
+        if cur_ch['key'] == 'Subs' or OWN_LINE.match(bare(l)): para['end'] = True
+        # the dedication: address and closing lines are paragraphs each; the full-width body is one
+        if cur_ch['key'] == 'Ded': para['end'] = width_end(l) < 60
 
 # sections
 units = []; flags = collections.defaultdict(list)
@@ -557,7 +585,7 @@ for p in pages:
         for a, b in FIXT: txt = txt.replace(a, b)
         hnotes[target].append({'mark': mark, 'text': txt, 'adds': adds, 'pi': p['pi']})
 
-PB = re.compile(r'<\s?(\d+|[ivxl]+)>')
+PB = re.compile(r'<\s?(\d+|[ivxl]+)\s?>')    # (one is printed '<100 >')
 TAG_OPEN, TAG_CLOSE = '', ''
 vol, printed = 'I', ''
 pages_seen = []
@@ -637,25 +665,33 @@ for u in units:
     elif u['id'] == 'Pref.1': vol, printed = 'I', 'i'
     elif u['id'] == 'Subs': vol, printed = 'I', ''
     elif u['id'] == 'I.1.1': vol, printed = 'I', '1'
-    pg = [{'vol': vol, 'printed': printed, 'leaf': {'Ded': 9, 'Subs': 61}.get(u['id']) if not printed else leaf(vol, printed)}]
+    sc = {'Ded': 9, 'Subs': 61}.get(u['id']) if not printed else scan_no(vol, printed)
+    pg = [{'vol': vol, 'scan': sc, 'printed': printed, 'leaf': sc - 1}]
     def pb(m):
         global vol, printed
         n = m.group(1).strip()
         if m.group(0) == '< 1>' or (n == '1' and vol == 'I' and printed and printed.isdigit() and int(printed) > 300): vol = 'II'
         printed = n
-        rec = {'vol': vol, 'printed': n, 'leaf': leaf(vol, n)}
+        sc = scan_no(vol, n)
+        rec = {'vol': vol, 'scan': sc, 'printed': n, 'leaf': sc - 1}
         pg.append(rec)
-        return '%s:%d:%s' % (vol, rec['leaf'], n)
+        return '%s:%d:%s' % (vol, sc, n)
     text = PB.sub(pb, text)
     h = html.escape(text, quote=False)
-    h = re.sub(r'([^:]+):(\d+):([^]+)', r'<span class="pb" data-pg="\1:\2"> p. \3 </span>', h)
+    h = re.sub(r'([^:]+):(\d+):([^]+)', r'<span class="pb" data-pg="\1:\2"> \1 p. \3 </span>', h)
     h = re.sub(r'([^]+)', r'<span class="v73" data-v="\1">', h).replace('', '</span>')
     h = h.replace('', '<span class="para"></span>')
     h = re.sub(r'\s*(<span class="para"></span>)\s*', r'\1', h).strip()
+    # a page break before a paragraph comes after the paragraph mark; one at the end of the unit belongs to the next unit, whose pages
+    # begin there
+    h = re.sub(r'(<span class="pb"[^>]*>[^<]*</span>)(<span class="para"></span>)', r'\2\1', h)
+    m_end = re.search(r'\s*<span class="pb"[^>]*>[^<]*</span>\s*$', h)
+    if m_end: h = h[:m_end.start()]; pg.pop(); report['page break at the end of a unit, moved on'].append(u['id'])
     rec = {'id': u['id'], 'book': u['id'].split('.')[0] if u['kind'] == 'section' else u['id'].split('.')[0],
            'chap': u['id'].split('.')[1] if u['kind'] == 'section' else '0',
            'para': u['id'].split('.')[-1] if u['id'].count('.') else '0', 'kind': u['kind'], 'html': h,
-           'notes': [], 'pages': pg, 'margin': ' · '.join(clean(re.sub(r'\d+', '', t)) for t in assigned.get(u['id'], []))}
+           'notes': [], 'pages': [dict(q, z=SCAN_URL[q['vol']] % q['leaf']) for q in pg], 'margin': ' · '.join(clean(re.sub(r'\d+', '', t)) for t in assigned.get(u['id'], []))}
+    rec['citedBy'] = []
     if u.get('unnumbered'): rec['unnumbered'] = True
     if u.get('label'): rec['label'] = u['label']
     for n in hnotes.get(u['id'], []):

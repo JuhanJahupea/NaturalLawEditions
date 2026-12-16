@@ -20,9 +20,9 @@ Options:
 - Manuscript: Glasgow University Library, MS Gen. 110. Not seen; the editors report its readings in 237 notes ("GUL Ms.").
 - Left out: the editors' foreword, introduction, note on the text, numbered notes, square-bracketed additions inside Hutcheson's notes, appendix, bibliography and index; the Liberty Fund contents and running heads.
 
-## Units (planned)
+## Units
 
-- Ded: the son's dedication to Edward Synge. Pref.1–38: Leechman's preface by paragraph; the signature (name, place, date) goes with the last paragraph. Subs: the list of subscribers, one unit.
+- Ded: the son's dedication to Edward Synge. Pref.1–32: Leechman's preface by paragraph; the signature (name, place, date) goes with the last paragraph. Subs: the list of subscribers, one unit.
 - Books I–III by chapter and section: Book I 11 chapters (Part II from chapter VI), Book II 18, Book III 11; 40 chapters, 350 sections.
 - Ids are Book.Chapter.Section by the printed numeral. A repeated numeral takes the suffix `b` (I.6.1b, I.9.6b, I.9.16b, I.10.4b, II.10.4b, II.16.1b, III.5.5b, III.7.4b, III.9.10b, III.11.3b). A skipped numeral is left out (I.7.8, III.9.11). Text before section I is `.0` (II.1.0, II.4.0, II.11.0). A first section printed without a numeral is `.1` and marked unnumbered (I.7.1, I.8.1, I.9.1, I.11.1, II.2.1, II.9.1, II.10.1, II.13.1, II.18.1, III.2.1). The editors' corrected numerals in II.10 (`[V]`, `[VI]`) are dropped; the printed IV and V stand.
 - Hutcheson's marginal titles stand in the paste as separate lines between paragraphs. They become a field of the unit, not body text. Hutcheson's notes (*, †, ‡, §) stay as notes of the unit.
@@ -43,6 +43,19 @@ Decided 2026-12-16 (user): the manuscript readings the editors report become a l
 - Manuscript readings: 229 of the editors' notes report the manuscript. They give 235 items: 227 from notes on the text (174 placed by the quoted words, the rest on the word before the call), 2 from notes on marginal titles (II.16.6, III.6.4; shown under the unit), 6 from bracketed additions in Hutcheson's notes (only the sentences on the manuscript). Types by the editors' wording: added 121, replaced 74, deleted 20, other 20.
 - QC against the 1755 OCR (archive.org djvu text, long s read as f): 186,279 words in 40 chapters; 93.2% of the words matched; chapters 0.901–0.967; preface 0.964, subscribers 0.958, dedication 0.809 (short lines, small capitals). 27 runs of 8 or more words are not in the OCR; none has the editors' wording. They are pages the OCR reads badly (vol. I p. 124 has 1,346 characters of OCR against about 1,850).
 
+## Step 2: the build (2026-12-16)
+
+`tools/transcription/sys_data.py` writes the units; `tools/convert_hutcheson_system_1755.py` writes `text.json`, `layers/manuscript.json`, `provenance/README.md` and the catalogue entry.
+
+- Units: 384. Ded, Pref.1–32, Subs, 350 sections. 720 paragraphs, 740 page breaks, 212 notes, 345 sections with marginal titles.
+- Paragraphs: a line shorter than the measure ends a paragraph only when it ends a sentence; a line that starts lowercase goes on with the paragraph before. Lines that stand alone: the dedication's address and closing, the preface signature, the ends of books and volumes, the two Latin verse quotations (I.6.9, I.11.2).
+- The dedication's signature (Francis Hutcheson the son) is text, not a marginal title.
+- 43 printed lines split by an editors' call are joined (39 places).
+- Page breaks: vol. II p. 59 has no mark in the paste; it is added before "If the legal names of our crown" (found on the scan). Vol. II p. 148 is blank. A page break at the end of a unit moves to the start of the next (43 units).
+- Page links open archive.org at the page: `systemmoralphilo01hutc` (vol. I) and `systemmoralphilo02hutc` (vol. II), BookReader index = leaf − 1. Leaf = page + 66 in vol. I, page + 10 in vol. II; preface leaf = roman + 10.
+- Manuscript layer: 235 items, 233 placed on words, 2 shown under the unit (II.16.6, III.6.4).
+- `node tools/check_edition.js hutcheson-system-1755 work/sys/data.json`: OK.
+
 ## English
 
 The text is English. No translation layer.
@@ -51,7 +64,7 @@ The text is English. No translation layer.
 
 - [x] Step 0: base, witnesses, source text
 - [x] Step 1: extraction script, running heads and editors' note calls removed, marginal titles separated, QC against the 1755 OCR
-- [ ] Step 2: units, manuscript layer, converter, edition.json, catalogue
+- [x] Step 2: units, manuscript layer, converter, edition.json, catalogue
 - [ ] Step 3: sources the collection holds
 - [ ] Step 4: reuse
 - [ ] Step 5: divergences
