@@ -31,7 +31,7 @@ Choice: Lyon 1621. The one scan of the Coimbra print found is at the Universidad
 
 - [x] 0. Witness
 - [x] 1. Transcription and second reader
-- [ ] 2. Units; English layer
+- [~] 2. Units; English layer (units and build done 2026-12-18; English waits for the OLL PDF)
 - [ ] 3. Sources
 - [ ] 4. Reuse
 - [ ] 5. Divergences

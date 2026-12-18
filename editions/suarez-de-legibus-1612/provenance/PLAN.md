@@ -37,9 +37,9 @@ Choice: the first edition, Coimbra: Diego Gomez de Loureyro, 1612 (colophon 1611
 - The licences and censurae (leaves 8–9), the index of books (13), the chapter indexes before each book, the omitted chapters, Books IV, V, VIII–X.
 - Pink's introduction and notes; the Carnegie translators' notes in square brackets.
 
-## Units (to settle at step 2)
+## Units (settled at step 2, 2026-12-18)
 
-- Suárez numbers the paragraphs of each chapter in the margin. Proposed ids: `I.2.7` = Book I, chapter 2, § 7; `II.0.n` for the introduction of a book; `Ded.n`, `Pro.n`.
+- `I.2.7` = Book I, chapter 2, § 7; `II.0.n` = the paragraphs of a book's introduction (the viewer calls chapter 0 "intr."); `Tit`, `Ded.n`, `Pro.n`. TRV21: `XVIII.1.3` = De fide, disp. XVIII, sect. 1, § 3. The §§ are numbered in order, as Carnegie numbers them: the translators note each misprinted number ("The Latin text incorrectly has '34'"). The printed number, where it differs, opens the unit's margin. Unnumbered paragraphs where the print skips a number get it (LEG12 II.5.6, VII.3.4, VII.8.2–3; DFI13 III.5.13). Checked against the § numbers of the Carnegie translation in the OCR of an archive.org copy of the Liberty Fund book (used for the numbering only).
 
 ## Sources (to settle at step 3)
 
@@ -51,7 +51,7 @@ Choice: the first edition, Coimbra: Diego Gomez de Loureyro, 1612 (colophon 1611
 
 - [x] 0. Witness: base print, scans, check copy, Liberty Fund's copy text
 - [x] 1. Transcription and second reader; QC report
-- [ ] 2. Units, ids, title pages; English layer
+- [~] 2. Units, ids, title pages; English layer (units and build done 2026-12-18; English waits for the OLL PDF)
 - [ ] 3. Sources
 - [ ] 4. Reuse passes
 - [ ] 5. Divergences

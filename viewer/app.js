@@ -107,7 +107,7 @@ const FOC=()=>LAY.translation&&st.focus==='en'?'en':'orig';
 const ORIG=()=>LANG[(edEntry(ED)||{}).lang]||'Original';
 const enLabel=()=>(LAY.translation||{}).label||'English';
 // unit labels from the id and the manifest's divisions: <div>.<n> or <div>.<chap>.<n>
-function unitLabel(man,id){const p=id.split('.'),d=man&&man._divs[p[0]];return d?fill(d.unitLabel,{n:p[p.length-1],chap:p.length>2?p[1]:''}):id}
+function unitLabel(man,id){const p=id.split('.'),d=man&&man._divs[p[0]];return d?fill(p.length>2&&p[1]==='0'&&d.introLabel||d.unitLabel,{n:p[p.length-1],chap:p.length>2?p[1]:''}):id}
 const lbl=id=>unitLabel(M,id);
 // the surname of a source text's author, from the catalogue
 const textShort=id=>{const t=(CAT.texts||[]).find(x=>x.id===id)||edEntry(id)||{};return t.authorShort||String(t.author||id).split(' ').pop()};
@@ -141,7 +141,7 @@ const tpLabel=p=>p.label||'Title page'+(((TP&&TP.pages)||[]).length>1?', '+((V.v
 function tpHTML(p){const L=p.lines.map(([t,c])=>c==='rule'?'<hr class="tpr">':`<div class="tl ${c}">${esc(t).replace(/&lt;r&gt;(.*?)&lt;\/r&gt;/g,'<span class="rm">$1</span>')}</div>`).join('');
  return `<section class="tp" id="title-${esc(p.vol)}"><div class="chead">${esc(tpLabel(p))}</div><div class="tpg"><div class="tpt">${L}</div><figure class="tpi"><a href="${esc(p.source[1])}" title="Open the scan at the library"><img src="${esc(BASE+p.image)}" alt="${esc(tpLabel(p))}: scan" loading="lazy"></a><figcaption><a href="${esc(p.source[1])}">${esc(p.source[0])}</a></figcaption></figure></div></section>`}
 function rail(){let h='',last='';CH.forEach(c=>{const tp=tpBefore(c.secs[0].id);if(c.book!==last){if(tp)h+=`<a class="tpl" href="#title-${esc(tp.vol)}">${esc(tpLabel(tp))}</a>`;h+=`<h3>${esc(DIVS[c.book].label)}</h3>`;last=c.book}else if(tp)h+=`<a class="tpl" href="#title-${esc(tp.vol)}">${esc(tpLabel(tp))}</a>`
- const t=ctitle(c);h+=`<a href="#${c.secs[0].id}" data-ch="${c.key}" data-t="${esc(t)}"><span class="n">${DIVS[c.book].chapters?'ch. '+c.chap:''}</span><span>${esc(t)}</span><span class="meter"><b></b></span><span class="skm"></span></a>`;
+ const t=ctitle(c);h+=`<a href="#${c.secs[0].id}" data-ch="${c.key}" data-t="${esc(t)}"><span class="n">${DIVS[c.book].chapters?(c.chap==='0'?DIVS[c.book].introWord||'':'ch. '+c.chap):''}</span><span>${esc(t)}</span><span class="meter"><b></b></span><span class="skm"></span></a>`;
  if(DIVS[c.book].railUnits)h+=c.secs.map(s=>`<a class="ru" href="#${s.id}" data-u="${s.id}"><span class="n">${esc(DIVS[c.book].unitMark||'')} ${s.para}</span><span>${esc(incipit(s))}</span><span class="meter"><b></b></span></a>`).join('')});$('rail').innerHTML=h;meters()}
 // the opening words of a unit, after its printed number
 function incipit(s){const t=plainOf(s).replace(/^\s*\d+\s*\.\s*/,'').replace(/\s+/g,' ');return t.length>48?t.slice(0,48).replace(/\s\S*$/,'')+' …':t}
@@ -205,7 +205,7 @@ function skelView(){const c=CH.find(x=>x.key===LCH)||CH.find(x=>x.key===st.chap)
  $('skto').onchange=e=>{SKTO=e.target.value;skelView()}}
 // render chapter
 function cite(s){const d=DIVS[s.book]||{},pg=s.pages[0];
- return fill(d.cite,{prefix:V.citePrefix,n:s.para,chap:s.chap,unnum:s.unnum?V.citeUnnumbered:'',page:pg?fill(V.citePage,{vol:((V.volumes||{})[pg.vol]||{}).label||pg.vol,printed:pg.printed||'?'}):''})}
+ return fill(s.chap==='0'&&d.citeIntro||d.cite,{prefix:V.citePrefix,n:s.para,chap:s.chap,unnum:s.unnum?V.citeUnnumbered:'',page:pg?fill(V.citePage,{vol:((V.volumes||{})[pg.vol]||{}).label||pg.vol,printed:pg.printed||'?'}):''})}
 function secHTML(s){const vars=s.vars||[];const unplaced=vars.filter(v=>!v.placed);const LV=LAY.variants||{},LC=LAY.comments||{};
  const pages=s.pages.map(p=>`<a href="${p.z}" title="${esc(fill(V.pageLink&&V.pageLink.title,p))}">${p.vol?esc(((V.volumes||{})[p.vol]||{}).pageMark??p.vol)+' ':''}p. ${esc(p.printed||'s'+p.scan)}</a>`).join(' ');
  const cb=s.citedBy.length?`<span>cited at ${s.citedBy.map(x=>`<a href="#${x}">${lbl(x)}</a>`).join(', ')}</span>`:'';
@@ -229,7 +229,7 @@ function show(chKey,target,keep){const c=CH.find(x=>x.key===chKey)||CH[0];st.cha
  const d=DIVS[c.book]||{};const t=d.pageTitle||ctitle(c);
  const nr=c.secs.reduce((a,s)=>a+(rowsBySec[s.id]||[]).filter(visRow).length,0);
  const enNote=FOC()==='en'?`<p class="lsub ennote">${esc(enLabel())}: ${esc(String(LAY.translation.panelNote||'').replace(/,?\s*p\.\s*\{page\}/,''))} The marks of the original are carried over by that alignment and placed in proportion inside each aligned group of sentences: their ends are approximate.</p>`:'';
- const h=`<div class="chead">${esc(d.label)}${d.chapters?' · '+esc(d.chapterWord||V.chapterWord)+' '+c.chap:''}</div><h1 class="ctitle">${esc(t)}</h1>${enNote}${nr?`<p class="lsub"><a href="?ed=${encodeURIComponent(ED)}&view=list&ch=${encodeURIComponent(c.key)}" data-chlist="${esc(c.key)}">${nr} reuse rows in this chapter, as a list</a></p>`:''}`+c.secs.map((s,i)=>{const tp=i?tpBefore(s.id):null;return (tp?tpHTML(tp):'')+secHTML(s)}).join('');
+ const h=`<div class="chead">${esc(d.label)}${d.chapters?' · '+(c.chap==='0'?esc(d.introWord||''):esc(d.chapterWord||V.chapterWord)+' '+c.chap):''}</div><h1 class="ctitle">${esc(t)}</h1>${enNote}${nr?`<p class="lsub"><a href="?ed=${encodeURIComponent(ED)}&view=list&ch=${encodeURIComponent(c.key)}" data-chlist="${esc(c.key)}">${nr} reuse rows in this chapter, as a list</a></p>`:''}`+c.secs.map((s,i)=>{const tp=i?tpBefore(s.id):null;return (tp?tpHTML(tp):'')+secHTML(s)}).join('');
  const tp0=tpBefore(c.secs[0].id);
  $('page').innerHTML=(tp0?tpHTML(tp0):'')+h;layerClasses();applyFilters();
  if(target){const el=$(target);if(el){el.scrollIntoView({block:'start'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1300);if(!keep)select(target)}}else $('read').scrollTop=0;

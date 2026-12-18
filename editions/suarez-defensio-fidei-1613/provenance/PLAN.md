@@ -27,7 +27,7 @@ Choice: the first edition, Coimbra: Diego Gomez de Loureyro, 1613, the text the 
 
 - [x] 0. Witness
 - [x] 1. Transcription and second reader
-- [ ] 2. Units; English layer
+- [~] 2. Units; English layer (units and build done 2026-12-18; English waits for the OLL PDF)
 - [ ] 3. Sources
 - [ ] 4. Reuse (*De legibus* III.1–4 on the origin of civil power)
 - [ ] 5. Divergences from *De legibus*
