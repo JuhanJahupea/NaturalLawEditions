@@ -1,0 +1,379 @@
+{
+ "format": "nle-pass/1",
+ "edition": "suarez-de-triplici-virtute-1621",
+ "text": "aquinas-summa-latin",
+ "date": "2026-12-18",
+ "textLayer": "Corpus Thomisticum (corpusthomisticum.org): the Leonine text (Rome 1891-1892), keyed by Roberto Busa SJ, revised by Enrique Alarcón; I-II qq. 90-97, II-II qq. 1-16, 34-43, 57-60, cut by article part by tools/transcription/aquinas_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/suarez-de-triplici-virtute-1621/passes/aquinas-summa-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/suarez_shared.py; six words for Suárez's own earlier text)",
+   "F": "Near each mention of Aquinas that no S row covers, word stems against the named work (tools/transcription/suarez_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop"
+  },
+  "description": "Suárez's quotations and paraphrases of Aquinas's Summa theologiae in De triplici virtute (1621). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Aquinas)"
+ },
+ "rows": [
+  {
+   "id": 6000,
+   "unit": "XVIII.1.1",
+   "at": [
+    [
+     "t",
+     821,
+     852
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 2 a. 8 co.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "vlt. Euntes docete omnes gentes",
+   "source": "ult., euntes, docete omnes gentes",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#38901"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Matt 28:19 is Scripture quoted by both texts.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 6001,
+   "unit": "XVIII.1.2",
+   "at": [
+    [
+     "t",
+     1339,
+     1365
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 2 a. 8 co.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "Euntes docete omnes gentes",
+   "source": "euntes, docete omnes gentes",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#38901"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Matt 28:19 is Scripture quoted by both texts.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 6002,
+   "unit": "XVIII.1.5",
+   "at": [
+    [
+     "t",
+     1219,
+     1254
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 6 a. 1 co.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Quomodo prædicabunt, nisi mittantur",
+   "source": "quomodo praedicabunt nisi mittantur",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39053"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Rom 10:15 is quoted by both Aquinas and Suarez.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 6003,
+   "unit": "XVIII.1.9",
+   "at": [
+    [
+     "t",
+     414,
+     437
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 40 a. 2 ad 1",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Arma militiæ nostræ non",
+   "source": "arma militiae nostrae non",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3034.html#40652"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "2 Cor 10:4 is quoted by Aquinas, but Defensio III.23.3 matches better.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 6004,
+   "unit": "XVIII.4.9",
+   "at": [
+    [
+     "t",
+     94,
+     125
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 10 pr.",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "ritus infidelium sint tolerandi",
+   "source": "ritus infidelium sint tolerandi",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39176"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quotes the title of Aquinas II-II q.10 a.11, which Suarez names.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 6005,
+   "unit": "XVIII.4.9",
+   "at": [
+    [
+     "t",
+     1351,
+     1413
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 10 a. 8 arg. 1",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "respondit: Non, ne fortè eradicantes zizania, eradicetis simul",
+   "source": "respondit, non, ne forte, colligentes zizania, eradicetis simul",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39231"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Matt 13:29 is Scripture; Aquinas II-II 10.8 arg.1 uses it in the same context, but the link is uncertain.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 6006,
+   "unit": "XVIII.5.4",
+   "at": [
+    [
+     "t",
+     844,
+     894
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae I-II",
+   "locus": "ST I-II q. 96 a. 5 s. c.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Omnis anima potestatibus sublimioribus subdita sit",
+   "source": "omnis anima potestatibus sublimioribus subdita sit",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth2095.html#37698"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Rom 13:1 is quoted by both Aquinas and Suarez.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 6007,
+   "unit": "XIII.1.2",
+   "at": [
+    [
+     "t",
+     771,
+     794
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 40 a. 2 s. c.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "gladium tuum in vaginam",
+   "source": "gladium tuum in vaginam",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3034.html#40650"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Matt 26:52 and John 18:11 are Scripture; Aquinas uses it for clerics fighting, with a different wording.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 6008,
+   "unit": "XIII.1.6",
+   "at": [
+    [
+     "t",
+     1145,
+     1176
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 60 a. 6 ad 2",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "cum moderamine inculpatæ tutelæ",
+   "source": "cum moderamine inculpatae tutelae",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3057.html#41604"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "The legal formula 'moderamen inculpatae tutelae' appears in Aquinas on another case.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 6009,
+   "unit": "XIII.4.6",
+   "at": [
+    [
+     "t",
+     442,
+     489
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 40 a. 1 co.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "S",
+   "passage": "Non sine causa gladium portat, minister Dei est",
+   "source": "non sine causa gladium portat, minister enim Dei est",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3034.html#40641"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.45,
+    "reason": "Rom 13:4 is quoted by both Aquinas II-II 40.1 and Suarez in the war discussion.",
+    "date": "2026-12-18"
+   }
+  }
+ ]
+}

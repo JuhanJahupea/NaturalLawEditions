@@ -4,6 +4,5 @@
 import sys
 from suarez_convert import convert
 
-TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse and divergence passes
-]
-convert('suarez-defensio-fidei-1613', 'DFI13', sys.argv[1], TEXTS, 'Suárez', 'Suárez, Defensio fidei 1613', 'Suárez')
+SIGLA = ('LEG', 'STH', 'CIC', 'SEN', 'DIG', 'INST', 'COD')   # the texts of the reuse and divergence passes (tools/suarez_convert.py, TEXTS)
+convert('suarez-defensio-fidei-1613', 'DFI13', sys.argv[1], SIGLA, 'Suárez', 'Suárez, Defensio fidei 1613', 'Suárez')

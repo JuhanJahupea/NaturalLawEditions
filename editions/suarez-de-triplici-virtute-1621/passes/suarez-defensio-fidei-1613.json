@@ -1,0 +1,147 @@
+{
+ "format": "nle-pass/1",
+ "edition": "suarez-de-triplici-virtute-1621",
+ "text": "suarez-defensio-fidei-1613",
+ "date": "2026-12-18",
+ "textLayer": "The collection's edition suarez-defensio-fidei-1613: vision transcription of the Boston College copy of Coimbra 1613 (texts/suarez-defensio-fidei-1613/).",
+ "table": {
+  "pass": "editions/suarez-de-triplici-virtute-1621/passes/suarez-defensio-fidei-1613.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/suarez_shared.py; six words for Suárez's own earlier text)",
+   "F": "Near each mention of Suárez that no S row covers, word stems against the named work (tools/transcription/suarez_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop"
+  },
+  "description": "Suárez's quotations and paraphrases of his own Defensio fidei in De triplici virtute (1621). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Suárez)"
+ },
+ "rows": [
+  {
+   "id": 2000,
+   "unit": "XVIII.1.2",
+   "at": [
+    [
+     "t",
+     871,
+     946
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, Defensio fidei (1613)",
+   "locus": "III.5.16",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "S",
+   "passage": "dicitur: Ego autem constitutus sum Rex ab eo super Sion montem sanctum eius",
+   "source": "dicitur; Ego autẽ constitutus sum Rex ab eo super Sion montem Sanctum eius",
+   "reason": "13 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "III.5.16",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "Quotes Ps 2:6 as in Defensio fidei III.5.16, with the same 'praedicans praeceptum eius' gloss.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 2001,
+   "unit": "XVIII.1.2",
+   "at": [
+    [
+     "t",
+     1271,
+     1319
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, Defensio fidei (1613)",
+   "locus": "III.5.5",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Data est mihi omnis potestas in cœlo, & in terra",
+   "source": "Data est mihi omnis potestas in cœlo, & in terra",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "III.5.5",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Matt 28:18 is Scripture also quoted in Defensio III.5.5, but the link is uncertain.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 2002,
+   "unit": "XVIII.1.9",
+   "at": [
+    [
+     "t",
+     414,
+     475
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, Defensio fidei (1613)",
+   "locus": "III.23.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "Arma militiæ nostræ non carnalia sunt, sed potentia Deo. 2.ad",
+   "source": "Arma militiæ nostræ non carnalia sunt, sed potentia Deo ad",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "III.23.3",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Repeats the 2 Cor 10:4 quotation from Defensio fidei III.23.3, which is in the same coercion argument.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 2003,
+   "unit": "XVIII.5.4",
+   "at": [
+    [
+     "t",
+     844,
+     894
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, Defensio fidei (1613)",
+   "locus": "VI.4.20",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "S",
+   "passage": "Omnis anima potestatibus sublimioribus subdita sit",
+   "source": "Omnis anima potestatibus sublimioribus subdita sit",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "VI.4.20",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.45,
+    "reason": "Rom 13:1 is also quoted in Defensio VI.4.20, but it is Scripture.",
+    "date": "2026-12-18"
+   }
+  }
+ ]
+}

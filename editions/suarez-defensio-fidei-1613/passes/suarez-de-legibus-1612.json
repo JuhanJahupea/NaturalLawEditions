@@ -1,0 +1,83 @@
+{
+ "format": "nle-pass/1",
+ "edition": "suarez-defensio-fidei-1613",
+ "text": "suarez-de-legibus-1612",
+ "date": "2026-12-18",
+ "textLayer": "The collection's edition suarez-de-legibus-1612: vision transcription of the Boston College copy of Coimbra 1612 (texts/suarez-de-legibus-1612/).",
+ "table": {
+  "pass": "editions/suarez-defensio-fidei-1613/passes/suarez-de-legibus-1612.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/suarez_shared.py; six words for Suárez's own earlier text)",
+   "F": "Near each mention of Suárez that no S row covers, word stems against the named work (tools/transcription/suarez_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop"
+  },
+  "description": "Suárez's quotations and paraphrases of his own De legibus in Defensio fidei (1613). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Suárez)"
+ },
+ "rows": [
+  {
+   "id": 1000,
+   "unit": "III.23.2",
+   "at": [
+    [
+     "t",
+     163,
+     206
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "III.1.9",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "ex dictis sequitur. Quia vis directiua sine",
+   "source": "ex dictis iuribus, quia vis directiua sine",
+   "reason": "6 words shared in a run (coverage 0.86).",
+   "links": [],
+   "toUnit": "III.1.9",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Repeats the maxim 'vis directiua sine coerciua' from De legibus III.1.9, with inefficax for inualida.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 1001,
+   "unit": "III.23.6",
+   "at": [
+    [
+     "t",
+     382,
+     448
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "III.32.3",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "Si Ecclesiam non audierit, sit tibi tanquam ethnicus, & publicanus",
+   "source": "Si Ecclesiam non audierit, sit tibi tanquam ethnicus, & publicanus",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "III.32.3",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Matt 18:17 is Scripture and De legibus uses it for a different point.",
+    "date": "2026-12-18"
+   }
+  }
+ ]
+}

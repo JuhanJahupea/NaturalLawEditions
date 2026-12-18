@@ -1,0 +1,1243 @@
+{
+ "format": "nle-pass/1",
+ "edition": "suarez-de-legibus-1612",
+ "text": "digest-latin",
+ "date": "2026-12-18",
+ "textLayer": "The Latin Library (thelatinlibrary.com/justinian.html): the Digest, cut by lex by tools/transcription/justinian_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/suarez-de-legibus-1612/passes/digest-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/suarez_shared.py; six words for Suárez's own earlier text)",
+   "F": "Near each mention of Justinian that no S row covers, word stems against the named work (tools/transcription/suarez_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop"
+  },
+  "description": "Suárez's quotations and paraphrases of Justinian's Digest in De legibus (1612). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Justinian)"
+ },
+ "rows": [
+  {
+   "id": 3000,
+   "unit": "I.2.8",
+   "at": [
+    [
+     "t",
+     405,
+     444
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 2.1.20",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "S",
+   "passage": "Extra territorium ius dicẽti impunè non",
+   "source": "Extra territorium ius dicenti impune non",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest2.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "Digest maxim on jurisdiction, repeated in the Sext decretal he cites.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3001,
+   "unit": "I.2.8",
+   "at": [
+    [
+     "t",
+     574,
+     658
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.1.11",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "ius reddere, etiam cum iniquè decernit, nõ habito respectu ad id, quod facit, sed ad",
+   "source": "ius reddere dicitur etiam cum inique decernit, relatione scilicet facta non ad id quod ita praetor fecit, sed ad",
+   "reason": "11 words shared in a run (coverage 0.73).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Digest 1.1.11 (l. Penult. de Iust. et iur.) on the judge who decides unjustly.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3002,
+   "unit": "I.2.9",
+   "at": [
+    [
+     "t",
+     1848,
+     1889
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 12.6.14",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Hoc natura æquum est, neminẽ cum alterius",
+   "source": "hoc natura aequum est neminem cum alterius",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest12.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Digest 12.6.14, cited as l. Nam hoc de condict. indebiti.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3003,
+   "unit": "I.2.9",
+   "at": [
+    [
+     "t",
+     2037,
+     2090
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 50.17.90",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "In omnibus maximè tamen in iure æquitas spectanda est",
+   "source": "In omnibus quidem, maxime tamen in iure aequitas spectanda est",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest50.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Digest 50.17.90, cited as l. 91 de regulis iuris.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3004,
+   "unit": "I.6.10",
+   "at": [
+    [
+     "t",
+     97,
+     157
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.3.8",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Iura non in singulas personas, sed generaliter constituuntur",
+   "source": "Iura non in singulas personas, sed generaliter constituuntur",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Digest 1.3.8, cited as l. Iura.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3005,
+   "unit": "I.12.5",
+   "at": [
+    [
+     "t",
+     655,
+     680
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.3.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Lex est commune præceptum",
+   "source": "Lex est commune praeceptum",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Digest 1.3.1 definition, cited as Iureconsultus l. 1 de legib.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3006,
+   "unit": "II.12.5",
+   "at": [
+    [
+     "t",
+     522,
+     651
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 45.1.35",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Quod leges (inquit) probibent, si perpetuã causam seruaturum est, cessat obligatio, vt si sororẽ sibi nupturam aliquis stipuletur",
+   "source": "quod leges fieri prohibent, si perpetuam causam servaturum est, cessat obligatio, veluti si sororem nupturam sibi aliquis stipuletur",
+   "reason": "13 words shared in a run (coverage 0.72).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest45.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Digest 45.1.35 (cited as the law Si stipuletur).",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3007,
+   "unit": "II.17.3",
+   "at": [
+    [
+     "t",
+     402,
+     587
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.1.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Ius naturale est, quod natura omnia animalia docuit: nam ius istud non solum humani generis proprium est, sed omnium animalium, quæ in terra, marique nascuntur, auium quoque commune est",
+   "source": "Ius naturale est, quod natura omnia animalia docuit: nam ius istud non humani generis proprium, sed omnium animalium, quae in terra, quae in mari nascuntur, avium quoque commune est",
+   "reason": "26 words shared in a run (coverage 0.90).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Digest 1.1.1 (Ulpian) on natural right and animals.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3008,
+   "unit": "II.17.3",
+   "at": [
+    [
+     "t",
+     706,
+     775
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.1.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Gentium est, quo gentes humanæ vtuntur, & dicitur à naturali recedere",
+   "source": "gentium est, quo gentes humanae utuntur. quod a naturali recedere",
+   "reason": "9 words shared in a run (coverage 0.90).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Digest 1.1.1 on the ius gentium.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3009,
+   "unit": "II.17.3",
+   "at": [
+    [
+     "t",
+     782,
+     814
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.1.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "solis hominibus inter se commune",
+   "source": "solis hominibus inter se commune",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Part of the same Digest 1.1.1 quotation.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3010,
+   "unit": "II.17.3",
+   "at": [
+    [
+     "t",
+     878,
+     984
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.1.9",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "naturalis ratio inter omnes homines constituit, & apud omnes peræquè custoditur. Vnde constat, ius gentium",
+   "source": "naturalis ratio inter omnes homines constituit, id apud omnes peraeque custoditur vocaturque ius gentium",
+   "reason": "12 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Digest 1.1.9 (Gaius) on the ius gentium, cited as law 9.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3011,
+   "unit": "II.20.4",
+   "at": [
+    [
+     "t",
+     103,
+     139
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 4.4.16",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "naturaliter licere contrahentibus se",
+   "source": "naturaliter licere contrahentibus se",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest4.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Quotes Pomponius in Digest 4.4.16 (law In causae, cited).",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3012,
+   "unit": "II.20.5",
+   "at": [
+    [
+     "t",
+     728,
+     793
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 19.2.22",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "quod pluris est, minoris emere, & quod minoris est pluris vendere",
+   "source": "quod pluris sit minoris emere, quod minoris sit pluris vendere",
+   "reason": "8 words shared in a run (coverage 0.80).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest19.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quotes Digest 19.2.22 on buying cheaper and selling dearer, cited as the law Quemadmodum.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3013,
+   "unit": "III.1.10",
+   "at": [
+    [
+     "t",
+     1582,
+     1632
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.21.5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Quia iurisdictio sine modica coercitione nulla est",
+   "source": "quia iurisdictio sine modica coercitione nulla est",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Digest 1.21.5 on jurisdiction and coercion.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3014,
+   "unit": "III.4.7",
+   "at": [
+    [
+     "t",
+     984,
+     1032
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 2.1.20",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "extra territorium ius dicenti impunè non paretur",
+   "source": "Extra territorium ius dicenti impune non paretur",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest2.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Digest 2.1.20, cited as 'vt dicunt iura'.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3015,
+   "unit": "III.4.10",
+   "at": [
+    [
+     "t",
+     1509,
+     1535
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 49.3.1",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.3,
+   "status": "possible",
+   "step": "S",
+   "passage": "cui mãdata est iurisdictio",
+   "source": "cui mandata est iurisdictio",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest49.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.3,
+    "reason": "Digest title wording 'cui mandata est iurisdictio' cited as a law title, not from this passage.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3016,
+   "unit": "III.32.3",
+   "at": [
+    [
+     "t",
+     1035,
+     1076
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 2.1.20",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "extra territorium ius dicenti non paretur",
+   "source": "Extra territorium ius dicenti impune non paretur",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest2.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quotes Digest 2.1.20 as cited in the decretal.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3017,
+   "unit": "III.32.4",
+   "at": [
+    [
+     "t",
+     850,
+     891
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 2.1.20",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "extra territorium ius dicenti non paretur",
+   "source": "Extra territorium ius dicenti impune non paretur",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest2.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Digest 2.1.20 and names the law it comes from.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3018,
+   "unit": "III.32.9",
+   "at": [
+    [
+     "t",
+     1281,
+     1322
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 2.1.20",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "extra territorium ius dicenti non paretur",
+   "source": "Extra territorium ius dicenti impune non paretur",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest2.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quotes the maxim of Digest 2.1.20 with word order changed.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3019,
+   "unit": "VII.1.7",
+   "at": [
+    [
+     "t",
+     393,
+     456
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.3.32",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "scriptis legibus non vtimur, id custodiri oportet, quod moribus",
+   "source": "scriptis legibus non utimur, id custodiri oportet, quod moribus",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Digest 1.3.32 on custom, citing l. De quibus.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3020,
+   "unit": "VII.1.7",
+   "at": [
+    [
+     "t",
+     499,
+     602
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.3.32",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Inueterata consuetudo pro lege non immeritò custoditur, & hoc est ius, quod dicitur moribus constitutum",
+   "source": "Inveterata consuetudo pro lege non immerito custoditur, et hoc est ius quod dicitur moribus constitutum",
+   "reason": "14 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Digest 1.3.32 'Inveterata consuetudo pro lege...'.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3021,
+   "unit": "VII.9.6",
+   "at": [
+    [
+     "t",
+     494,
+     521
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.3.32",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "iudicio populi receptæ sunt",
+   "source": "iudicio populi receptae sunt",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quotes Digest 1.3.32 reason 'quia ipsae leges... iudicio populi receptae sunt'.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3022,
+   "unit": "VII.11.1",
+   "at": [
+    [
+     "t",
+     952,
+     1009
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.3.34",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "An etiam in contradictorio iudicio consuetudo firmata sit",
+   "source": "an etiam contradictio aliquando iudicio consuetudo firmata sit",
+   "reason": "6 words shared in a run (coverage 0.75).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quotes Digest 1.3.34 'an etiam in contradictorio iudicio consuetudo firmata sit'.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3023,
+   "unit": "VII.11.6",
+   "at": [
+    [
+     "t",
+     469,
+     499
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.3.34",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "iudicio consuetudo firmata sit",
+   "source": "iudicio consuetudo firmata sit",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Discusses and quotes Digest 1.3.34 'iudicio consuetudo firmata sit'.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3024,
+   "unit": "VII.11.14",
+   "at": [
+    [
+     "t",
+     685,
+     725
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.3.38",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Aut rerum perpetuò similiter iudicatarum",
+   "source": "aut rerum perpetuo similiter iudicatarum",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quotes Digest 1.3.38 (l. Nam Imperator).",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3025,
+   "unit": "VII.12.2",
+   "at": [
+    [
+     "t",
+     807,
+     885
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.3.36",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "magnæ auctoritatis, quia in tantum probatum est, vt non fuerit necesse scripto",
+   "source": "magnae auctoritatis hoc ius habetur, quod in tantum probatum est, ut non fuerit necesse scripto",
+   "reason": "11 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Digest 1.3.36 (l. Imo).",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3026,
+   "unit": "VII.12.3",
+   "at": [
+    [
+     "t",
+     75,
+     180
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.3.39",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "Quod non ratione introductum est, sed errore primum, deinde consuetudine obtentum, in alijs similibus non",
+   "source": "Quod non ratione introductum, sed errore primum, deinde consuetudine optentum est, in aliis similibus non",
+   "reason": "13 words shared in a run (coverage 0.87).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Quotes Digest 1.3.39 in full.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3027,
+   "unit": "VII.13.10",
+   "at": [
+    [
+     "t",
+     367,
+     461
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.3.32",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "receptum est, vt leges non solum suffragio legislatoris, sed etiam tacito consensu omnium, per",
+   "source": "receptum est, ut leges non solum suffragio legis latoris, sed etiam tacito consensu omnium per",
+   "reason": "13 words shared in a run (coverage 0.93).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Digest 1.3.32 final clause.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3028,
+   "unit": "VII.13.10",
+   "at": [
+    [
+     "t",
+     708,
+     736
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.3.35",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "per annos plurimos obseruata",
+   "source": "per annos plurimos observata",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Draws on Digest 1.3.35 (l. Sed et ea) 'per annos plurimos observata'.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3029,
+   "unit": "VII.14.8",
+   "at": [
+    [
+     "t",
+     119,
+     189
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.3.32",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Quid interest suffragio populus voluntatem suã declaret an rebus ipsis",
+   "source": "quid interest suffragio populus voluntatem suam declaret an rebus ipsis",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quotes Julian in Digest 1.3.32 and names it.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3030,
+   "unit": "VII.17.2",
+   "at": [
+    [
+     "t",
+     987,
+     1078
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.3.37",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Si de interpretatione legis quæratur, in primis inspiciendum est, quo iure ciuitas retro in",
+   "source": "Si de interpretatione legis quaeratur, in primis inspiciendum est, quo iure civitas retro in",
+   "reason": "14 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Digest 1.3.37 and says 'in dicta lege'.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3031,
+   "unit": "VII.17.3",
+   "at": [
+    [
+     "t",
+     351,
+     473
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.3.38",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "In ambiguitatibus, quæ ex legibus pro ficiscũtur, cõsuetudinẽ aut rerũ ꝑpetuo similiter iudicatarum authoritatẽ, vim legis",
+   "source": "in ambiguitatibus quae ex legibus proficiscuntur consuetudinem aut rerum perpetuo similiter iudicatarum auctoritatem vim legis",
+   "reason": "13 words shared in a run (coverage 0.81).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Digest 1.3.38 (l. Nam Imperator).",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3032,
+   "unit": "VII.18.2",
+   "at": [
+    [
+     "t",
+     631,
+     724
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.3.32",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "receptum est, vt leges non solum suffragio legislatoris, sed etiam tacito consensu omnium per",
+   "source": "receptum est, ut leges non solum suffragio legis latoris, sed etiam tacito consensu omnium per",
+   "reason": "13 words shared in a run (coverage 0.93).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Digest 1.3.32 final clause.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 3033,
+   "unit": "VII.19.3",
+   "at": [
+    [
+     "t",
+     1020,
+     1076
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 50.16.102",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "cum pars detrahitur, abrogatur vero cum prorsus tollitur",
+   "source": "cum pars detrahitur: abrogatur legi, cum prorsus tollitur",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest50.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Digest 50.16.102 on derogare and abrogare.",
+    "date": "2026-12-18"
+   }
+  }
+ ]
+}
