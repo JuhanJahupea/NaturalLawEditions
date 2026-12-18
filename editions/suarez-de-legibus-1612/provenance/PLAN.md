@@ -1,0 +1,60 @@
+# Plan: Suárez, *Tractatus de legibus ac Deo legislatore* (Coimbra 1612), selections
+
+Rank 14 of `docs/NLEC_PLAN.md`, series no. 38. Edition id `suarez-de-legibus-1612`, siglum LEG12. Two companion editions hold the other two works of the volume: `suarez-defensio-fidei-1613` (DFI13) and `suarez-de-triplici-virtute-1621` (TRV21).
+
+## Step 0: the base (2026-12-18)
+
+Choice: the first edition, Coimbra: Diego Gomez de Loureyro, 1612 (colophon 1611). Folio, two columns, printed side notes.
+
+- Liberty Fund prints the Carnegie translation (1944). Its note on the translation: "made from the following editions: *De legibus ac Deo legislatore*, first edition, Coimbra, 1612; *Defensio fidei* ..., first edition, Coimbra, 1613; *De triplici virtute theologica* ..., first edition, Coimbra, 1621." Carnegie's vol. I is a photographic reproduction of the selections from these prints, with a list of errata.
+- Other editions: Lyon: Horace Cardon, 1613 (archive.org [tractatusdelegib00suar_1](https://archive.org/details/tractatusdelegib00suar_1), 784 images) and 1619 ([bub_gb_JADLDb1rjwsC](https://archive.org/details/bub_gb_JADLDb1rjwsC)); the Opera omnia (Venice 1740–51; Paris: Vivès 1856–61); the Corpus Hispanorum de Pace edition of parts. Pink checked the translation against the CHP text. It is in copyright.
+- Scope: what Liberty Fund prints, no more (the open proposal of `docs/NLEC_PLAN.md`, Decisions).
+
+## Witnesses
+
+- Base: Boston College, Burns Library copy, archive.org [tractatusdelegib00suar](https://archive.org/details/tractatusdelegib00suar): 1,314 images at 375 ppi (2636 × 3928 px), hOCR. Signatures ¶⁴ A–5Q⁶. Running heads: "Lib. I. De natura legis in communi." on even pages, the chapter title on odd pages. Column letters A–D in the gutter. Side notes on the outer margin: the paragraph number, a summary, the authorities cited.
+- Leaf = archive.org image number (n0 = the first). Printed page = leaf − 13 from Book I to Book VII.
+- Check copy: Lyon 1613, for pages the base scan leaves in doubt.
+- English: *Selections from Three Works*, ed. Thomas Pink (Liberty Fund, 2015), the translation of Gwladys L. Williams, Ammi Brown and John Waldron, revised by Henry Davis (Carnegie, 1944). OLL [selections-from-three-works](https://oll.libertyfund.org/titles/selections-from-three-works). OLL answers 403 to this session; the user supplies the PDF.
+
+## The selections (from the Carnegie contents)
+
+| Part | Chapters | Leaves |
+|---|---|---|
+| Title page | | 6 |
+| Dedication to Afonso Furtado de Mendoça, bishop of Egitania | | 10–12 |
+| Prooemium | | 14–18 |
+| Book I, *De lege in communi* | 1–7, 9, 12, 18 (8, 10–11, 13–17, 19–20 omitted) | 20–56, 59–68, 73–78, 91–98 |
+| Book II, *De lege aeterna, naturali, ac iure gentium* | all, 1–20 | 112–207 |
+| Book III, *De lege positiva humana* | 1–4, 32–33 | 209–226, 345–358 |
+| Book VI, *De interpretatione, cessatione et mutatione legis humanae* | 9 | 677–686 |
+| Book VII, *De lege non scripta, quae consuetudo appellatur* | all, 1–20 | 783–878 |
+
+304 leaves. The ranges take in the pages where an omitted chapter ends or begins; the units drop the omitted text. Chapter starts found by the running heads of the hOCR (`work/suarez/leg12.*`).
+
+## Left out
+
+- The licences and censurae (leaves 8–9), the index of books (13), the chapter indexes before each book, the omitted chapters, Books IV, V, VIII–X.
+- Pink's introduction and notes; the Carnegie translators' notes in square brackets.
+
+## Units (to settle at step 2)
+
+- Suárez numbers the paragraphs of each chapter in the margin. Proposed ids: `I.2.7` = Book I, chapter 2, § 7; `II.0.n` for the introduction of a book; `Ded.n`, `Pro.n`.
+
+## Sources (to settle at step 3)
+
+- Cited on almost every page: Aquinas, *Summa theologiae* I–II qq. 90–97; Aristotle; Augustine; Isidore; Cicero; the Digest, Codex and Institutes; the Decretum and Decretals; Vitoria, Soto, Covarruvias, Vázquez, Molina, Bellarmine.
+- In the collection: Cicero and Seneca (`cicero-latin`, `seneca-latin`); Justinian (`digest-latin`, `institutes-latin`, `codex-latin`).
+- Incoming links: Grotius, Cumberland and Culverwell (rank 15) cite *De legibus*.
+
+## Checklist
+
+- [x] 0. Witness: base print, scans, check copy, Liberty Fund's copy text
+- [ ] 1. Transcription and second reader; QC report
+- [ ] 2. Units, ids, title pages; English layer
+- [ ] 3. Sources
+- [ ] 4. Reuse passes
+- [ ] 5. Divergences
+- [ ] 6. Incoming links
+- [ ] 7. Build; glosses; translation flags; catalogue; checks; changelog
+- [ ] Cost: agent calls and tokens per step
