@@ -50,7 +50,7 @@ Choice: the first edition, Coimbra: Diego Gomez de Loureyro, 1612 (colophon 1611
 ## Checklist
 
 - [x] 0. Witness: base print, scans, check copy, Liberty Fund's copy text
-- [ ] 1. Transcription and second reader; QC report
+- [x] 1. Transcription and second reader; QC report
 - [ ] 2. Units, ids, title pages; English layer
 - [ ] 3. Sources
 - [ ] 4. Reuse passes

@@ -6,7 +6,7 @@ Rank 14 of `docs/NLEC_PLAN.md`, series no. 38. Edition id `suarez-de-triplici-vi
 
 The work appeared after Suárez's death, edited by Baltasar Álvarez. Carnegie translated the Coimbra print (Nicolau Carvalho, 1621) and calls it the first edition. Other prints: Lyon: Jacques Cardon and Pierre Cavellat, 1621; Aschaffenburg: Birckmann, 1622; the Opera omnia.
 
-Choice: Lyon 1621. The one scan of the Coimbra print found is at the Universidad de Granada (DIGIBUG, [hdl 10481/106930](https://hdl.handle.net/10481/106930), a PDF of about 2 GB, CC BY-NC-ND). That site does not answer this session. The Lyon print is of the same year and has Álvarez's prefaces. If the user supplies the Granada PDF, the Coimbra pages replace the Lyon pages for the selections (43 leaves).
+Choice: Lyon 1621. The one scan of the Coimbra print found is at the Universidad de Granada (DIGIBUG, [hdl 10481/106930](https://hdl.handle.net/10481/106930), a PDF of about 2 GB, CC BY-NC-ND). That site does not answer this session. The Lyon print is of the same year and has Álvarez's prefaces. If the user supplies the Granada PDF, the Coimbra pages replace the Lyon pages for the selections (41 leaves).
 
 ## Witnesses
 
@@ -18,19 +18,19 @@ Choice: Lyon 1621. The one scan of the Coimbra print found is at the Universidad
 
 | Part | Leaves |
 |---|---|
-| Title page | 3–5 (to be identified) |
+| Title page (engraved; leaves 3 and 5 are blank) | 4 |
 | Dedication "Illustrissimo domino D. Ioanni Emmanueli" | 6–7 |
 | Álvarez to the readers, "E Collegio Conimbricensi" | 8–9 |
 | *De fide*, disputation XVIII, *De mediis quibus uti licet ad convertendos vel coercendos infideles*, sections I–VI | 301–317 |
 | "Benevolo lectori", Álvarez's note before *De spe* and *De charitate* (Carnegie: "On Charity: To the Gentle Reader") | 406 |
 | *De charitate*, disputation XIII, *De bello*, sections I–VIII and "ultima" | 500–517 |
 
-43 leaves. Left out: the approbations and licences (10–11), the indexes, the other disputations, the Liberty Fund editor's notes.
+41 leaves. Left out: the approbations and licences (10–11), the indexes, the other disputations, the Liberty Fund editor's notes.
 
 ## Checklist
 
 - [x] 0. Witness
-- [ ] 1. Transcription and second reader
+- [x] 1. Transcription and second reader
 - [ ] 2. Units; English layer
 - [ ] 3. Sources
 - [ ] 4. Reuse

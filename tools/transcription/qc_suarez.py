@@ -3,7 +3,8 @@
 # chapter, disputation and section markers in order; paragraph numbers (<<§ n>>) in sequence within each chapter or section;
 # marks of doubt; and each page's words against the OCR. A word of five letters or more (accents folded, long s and f as one
 # letter) is a suspect when the OCR has it neither on the same leaf or its neighbours (the base's hOCR) nor anywhere in a check
-# copy (LEG12: Lyon 1613, tractatusdelegib00suar_1; DFI13: Mainz 1619, rpfranciscisuare00suar_4; TRV21: Aschaffenburg 1622,
+# copy, or nowhere there once the key is loosened (ae and e, u and v, i and j as one; m or n after a vowel dropped, for the
+# tilde) (LEG12: Lyon 1613, tractatusdelegib00suar_1; DFI13: Mainz 1619, rpfranciscisuare00suar_4; TRV21: Aschaffenburg 1622,
 # rpfranciscisuare00suar_3; their djvu text). With --pages k: the k worst pages of each volume by suspects per 100 words.
 import os, sys, json, glob, re, gzip, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -31,6 +32,10 @@ def variants(w):
             if a in v:
                 for b in bs: out.add(v.replace(a, b))
     return out
+def skel(w):
+    # a looser key: ae, oe as e; v as u, j as i; m and n after a vowel dropped (the tilde for m or n is folded away)
+    w = w.replace('ae', 'e').replace('oe', 'e').replace('v', 'u').replace('j', 'i')
+    return re.sub(r'(?<=[aeiouy])[mn]', '', w)
 def ocr_pages(vol):
     b = WORK + '/suarez/' + BASE[vol]
     pi = json.loads(gzip.open(b + '.hocr_pageindex.json.gz').read())
@@ -42,8 +47,8 @@ def suspects(vol, P):
     out = {}
     for p in P:
         i = p['scan']
-        V = VC.union(*(W(pages[j]) for j in (i - 1, i, i + 1) if 0 <= j < len(pages)))
-        ws = W(text_of(p)); out[i] = (len(ws), sorted(w for w in ws if not any(v in V for v in variants(w))))
+        V = VC.union(*(W(pages[j]) for j in (i - 1, i, i + 1) if 0 <= j < len(pages))); K = {skel(v) for v in V}
+        ws = W(text_of(p)); out[i] = (len(ws), sorted(w for w in ws if not any(v in V or skel(v) in K for v in variants(w))))
     return out
 if __name__ == '__main__':
     k = int(sys.argv[sys.argv.index('--pages') + 1]) if '--pages' in sys.argv else 0

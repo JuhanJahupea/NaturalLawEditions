@@ -26,7 +26,7 @@ Choice: the first edition, Coimbra: Diego Gomez de Loureyro, 1613, the text the 
 ## Checklist
 
 - [x] 0. Witness
-- [ ] 1. Transcription and second reader
+- [x] 1. Transcription and second reader
 - [ ] 2. Units; English layer
 - [ ] 3. Sources
 - [ ] 4. Reuse (*De legibus* III.1–4 on the origin of civil power)

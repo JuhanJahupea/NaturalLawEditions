@@ -11,13 +11,15 @@ IA = {'GRO24T1': 'le-droit-de-la-guerre-t-1-grotius', 'GRO24T2': 'le-droit-de-la
       'HEI38': 'gottlheineccii00hein', 'HEI38N': 'bub_gb_QeiUgZDCT_4C',
       'CUM72': 'delegibusnaturae00cumb', 'CUM72M': 'delegibusnatura00cumbgoog', 'MAX27': 'treatiseoflawsof00cumbuoft',
       'CAR24': 'bim_eighteenth-century_s-puffendorfii-de-offic_pufendorf-samuel-freih_1724', 'ELE72': 'samuelispufendor00pufe',
-      'HAM68': 'HugonisGrotiiDeJurePraedaeCommentariusByH.G.Hamaker', 'MLB09': 'ned-kbn-all-00009105-001'}
+      'HAM68': 'HugonisGrotiiDeJurePraedaeCommentariusByH.G.Hamaker', 'MLB09': 'ned-kbn-all-00009105-001',
+      'LEG12': 'tractatusdelegib00suar', 'DFI13': 'defensiofideicat00suar', 'TRV21': 'rpfranciscisuare00suar_6'}
 # volumes transcribed from a first scan other than 1 (the leaves before it are the binding and blank leaves)
 FIRST = {'JBP46': 9, 'HEI38': 5, 'MAX27': 205, 'MLB09': 12}
 # archive.org volumes of which only some scans are transcribed (pages missing from the base copy)
-PART = {'HEI38N', 'CUM72', 'CUM72M', 'CAR24', 'ELE72', 'HAM68'}
+PART = {'HEI38N', 'CUM72', 'CUM72M', 'CAR24', 'ELE72', 'HAM68', 'LEG12', 'DFI13', 'TRV21'}
 # volumes whose scan numbers are not the item's images
-SCANNOTE = {'HAM68': 'scan = page of the item\'s PDF = image (leaf) + 1', 'MLB09': 'scan = page of the item\'s PDF = image (leaf) + 1', 'ELE72': 'scan = page of the item\'s PDF; image n (0-based) is scan n up to 245 and scan n - 2 after it (images 246-247 repeat scans 244-245)'}
+SCANNOTE = {'LEG12': 'scan = archive.org image n, counted from 0', 'DFI13': 'scan = archive.org image n, counted from 0',
+            'TRV21': 'scan = archive.org image n, counted from 0', 'HAM68': 'scan = page of the item\'s PDF = image (leaf) + 1', 'MLB09': 'scan = page of the item\'s PDF = image (leaf) + 1', 'ELE72': 'scan = page of the item\'s PDF; image n (0-based) is scan n up to 245 and scan n - 2 after it (images 246-247 repeat scans 244-245)'}
 # volumes from MDZ, of which only some canvases are transcribed (scan = MDZ canvas)
 MDZ = {'OFF73B': 'bsb11706778', 'THO88': 'bsb10047156'}
 KEYS = ['scan', 'kind', 'page', 'head', 'margin', 'body', 'notes', 'catch', 'catch_notes', 'sig', 'notes_scan']
@@ -30,6 +32,7 @@ for vol in vols:
         p = {k: d.get(k, '' if k not in ('margin', 'notes') else []) for k in KEYS}
         p['scan'] = int(d['scan'])
         if 'repeat_of' in d: p['repeat_of'] = d['repeat_of']
+        if d.get('foot'): p['foot'] = d['foot']
         p['margin'] = [m if isinstance(m, dict) else {'mark': '', 'text': str(m)} for m in p['margin']]
         p['notes'] = [{'mark': n.get('mark', ''), 'sec': n.get('sec', ''), 'by': n.get('by', ''), 'text': n.get('text', '')} for n in p['notes']]
         pages.append(p)
