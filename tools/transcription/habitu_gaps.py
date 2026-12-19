@@ -45,14 +45,8 @@ def fetch(src, dest):
     else: raise SystemExit('fetch failed ' + url)
     from PIL import Image
     im = Image.open(io.BytesIO(data)).convert('L')
-    small = im.resize((im.width // 8, im.height // 8))
-    W, H = small.size; px = small.load()
-    # the text block: columns and rows darker than the page's mean
-    cm = [sum(px[x, y] for y in range(H)) / H for x in range(W)]; rm = [sum(px[x, y] for x in range(W)) / W for y in range(H)]
-    mc, mr = sum(cm) / W, sum(rm) / H
-    cols = [x for x in range(W) if cm[x] < mc - 4]; rows = [y for y in range(H) if rm[y] < mr - 4]
-    x0, x1 = (max(cols[0] - 6, 0) * 8, min(cols[-1] + 6, W) * 8) if cols else (0, im.width)
-    y0, y1 = (max(rows[0] - 6, 0) * 8, min(rows[-1] + 6, H) * 8) if rows else (0, im.height)
+    # the whole width: the side notes stand in the outer margin and must not be cut
+    x0, y0, x1, y1 = 0, 0, im.width, im.height
     page = im.crop((x0, y0, x1, y1)); h = page.height; ov = int(h * 0.04)
     for n, (a, b) in enumerate([(0, h // 3 + ov), (h // 3 - ov, 2 * h // 3 + ov), (2 * h // 3 - ov, h)]):
         band = page.crop((0, a, page.width, b)); sc = 1500 / band.width
@@ -86,6 +80,9 @@ elif __name__ == "__main__" and sys.argv[1] == "prep":
             todo.append((k, t))
             for g in range(before + 1, gid[0] + 1): gaps['G%d' % g] = {'page': k}
     per = int(sys.argv[3]) if len(sys.argv) > 3 else 14
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(8) as ex:   # the images, eight at a time
+        list(ex.map(lambda kt: fetch(PM[str(kt[0])], os.path.join(img, 'p%03d.jpg' % kt[0])), todo))
     for b in range(0, len(todo), per):
         name = 'b%03d' % (b // per); o = []
         for k, t in todo[b:b + per]:
