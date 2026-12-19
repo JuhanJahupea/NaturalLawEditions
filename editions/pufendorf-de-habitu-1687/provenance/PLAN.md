@@ -23,7 +23,7 @@ Options:
 
 - Liberty Fund 2002: *Of the Nature and Qualification of Religion in Reference to Civil Society*, tr. Jodocus Crull (London 1698), ed. Simone Zurbuchen. Zurbuchen's introduction and notes stay out.
 - Text of the layer: the EEBO-TCP keyed text of Crull 1698, TCP A56257 (keyed 2010, CC0), `texts/pufendorf-de-habitu-1687/A56257.xml`, from github.com/textcreationpartnership/A56257. It has the dedication to Lord Craven (Crull's own), the contents, §§ 1–54 and the appendix. It marks 262 illegible spots and 9 foreign words. They are to be read from a scan of the 1698 print: archive.org [natureandqualif00crulgoog](https://archive.org/details/natureandqualif00crulgoog) (Google, 206 images) or [bim_early-english-books-1641-1700_of-the-nature-and-qualif_pufendorf-samuel_1698](https://archive.org/details/bim_early-english-books-1641-1700_of-the-nature-and-qualif_pufendorf-samuel_1698) (EEBO microfilm, 203 images).
-- TCP has no § 36: the section headed 35 holds two §§ (15,610 characters). To settle at alignment.
+- TCP has no § 36: the section headed 35 holds two §§ (15,610 characters). The 1687 print has no "§. 36." either: § 35 runs on to § 37, and only the Epitome and a side note on p. 112 mark § 36. Crull followed his copy. No unit 36.
 
 ## Scope
 
@@ -40,7 +40,8 @@ Pufendorf's own *De officio* (1673) and *De jure naturae et gentium* (through Ba
 ## Checklist
 
 - [x] 0. Witness: base text, scans, English text, scope
-- [ ] 1. Transcription (Claude Sonnet), QC against the OCR, second reading (Claude Opus); the English gaps read from the 1698 scans
+- [x] 1. Transcription (Claude Sonnet, `lean-reader`, `TRANSCRIBE_PROMPT_HAB87.md`): 239 scans in a pilot and 12 batches. QC (`qc_hab87.py`, OCR shingles); second reading of every page (Claude Opus, `CHECK_PROMPT_HAB87.md`, 20 batches, 903 corrections). `texts/pufendorf-de-habitu-1687/` (README there).
+- [ ] 1b. The English gaps (262 illegible, 9 foreign) read from the 1698 scans (`habitu_gaps.py`)
 - [ ] 2. Units, ids; English layer
 - [ ] 3. Sources
 - [ ] 4. Reuse passes

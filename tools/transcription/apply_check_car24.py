@@ -1,4 +1,4 @@
-# apply_check_car24.py [--write] [--vol CAR24|ELE72] [--dir CAR24_supply]: the second reader's corrections (work/tr/CAR24_check/*.json, CHECK_PROMPT_CAR24.md;
+# apply_check_car24.py [--write] [--vol CAR24|ELE72|HAB87] [--dir CAR24_supply]: the second reader's corrections (work/tr/CAR24_check/*.json, CHECK_PROMPT_CAR24.md;
 # with --dir, the logs of another pass, such as the Basel supply pass of SUPPLY_PROMPT_CAR24.md) applied to the
 # page files of Carmichael's Pufendorf (Edinburgh 1724; work/tr/CAR24), as apply_check_cum72.py does for Cumberland: a body line
 # or a line of an observation is replaced only where it still reads as the reader's "old" (at its line, also with accents aside,
@@ -10,14 +10,15 @@ bare = lambda x: ''.join(c for c in unicodedata.normalize('NFD', x) if not unico
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import WORK
 write = '--write' in sys.argv
-kinds = collections.Counter(); words = 0; pages = 0; miss = []; byscan = collections.defaultdict(list)
-VOL = sys.argv[sys.argv.index('--vol') + 1] if '--vol' in sys.argv else 'CAR24'   # also ELE72 (CHECK_PROMPT_ELE72.md)
+kinds = collections.Counter(); words = 0; pages = 0; miss = []; byscan = collections.defaultdict(list); margins = {}
+VOL = sys.argv[sys.argv.index('--vol') + 1] if '--vol' in sys.argv else 'CAR24'   # also ELE72, HAB87 (CHECK_PROMPT_ELE72.md, CHECK_PROMPT_HAB87.md)
 LOGDIR = sys.argv[sys.argv.index('--dir') + 1] if '--dir' in sys.argv else VOL + '_check'
 FLAG = 'checked' if LOGDIR == VOL + '_check' else 'checked_' + LOGDIR.split('_')[-1]   # a page is marked once per pass
 for f in sorted(glob.glob(WORK + '/tr/%s/*.json' % LOGDIR)):
     for pg in json.load(open(f))['pages']:
         pages += 1; words += int(pg.get('words') or 0)
         byscan[int(pg['scan'])] += pg['changes']
+        if 'margin' in pg: margins[int(pg['scan'])] = pg['margin']; byscan[int(pg['scan'])]   # a whole corrected list of side notes (HAB87)
 
 
 def apply_lines(L, ch, scan, where):
@@ -61,6 +62,7 @@ for scan, ch in sorted(byscan.items()):
             if (p.get(c['zone']) or '') == c.get('old', '') or c['zone'] == 'catch':
                 p[c['zone']] = c.get('new', ''); kinds[c.get('kind', 'other')] += 1; changed += 1
             else: miss.append((scan, c['zone'], c.get('old', '')[:40]))
+    if scan in margins and margins[scan] != p.get('margin'): p['margin'] = margins[scan]; kinds['margin'] += 1; changed += 1
     p[FLAG] = True
     if write: json.dump(p, open(fn, 'w', encoding='utf-8'), ensure_ascii=False)
 print('second reading: %d pages, about %d words, %d changes %s; not applied %d %s' % (pages, words, changed, dict(kinds), len(miss), miss[:10]))
