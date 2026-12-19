@@ -22,18 +22,25 @@ Choice: the first edition, London: T.R. and E.M. for John Rothwell, 1652 (Wing C
 
 | Part | TCP pages | Printed pages |
 |---|---|---|
-| Title page | 0 | |
-| Dedication to Anthony Tuckney and the Fellows of Emmanuel (Dillingham) | 1–4 | |
-| To the Reader (Dillingham) | 5–9 | |
-| Courteous Reader (Richard Culverwell) | 13–14 | |
-| A Discourse of the Light of Nature, chapters I–XVIII | 15–231 | 1–215 |
+| Title page | 1 | [i] |
+| Dedication to Anthony Tuckney and the Fellows of Emmanuel (Dillingham) | 3–5 | [iii]–[v] |
+| To the Reader (Dillingham) | 7–10 | [vii]–[x] |
+| Courteous Reader (Richard Culverwell) | 13–15 | [xiii]–[xv] |
+| A Discourse of the Light of Nature: the text (Proverbs 20.27) and chapters I–XVIII | 17–231 | 1–215 |
+
+TCP pages 0, 2, 6 and 16 are blank; 11 is the contents, 12 the errata.
 
 Left out: the contents and the errata (the errata are applied to the reading text and listed in the changelog), the other treatises of the volume (*The Schism*, *The Act of Oblivion*, *The Child's Return*, *The Panting Soul*, *Mount Ebal*, *The White Stone*, *Spiritual Opticks*, *The Worth of Souls*), Greene and MacCallum's introduction and notes.
 
-## Units (to settle at step 2)
+## Step 1: the gaps (2026-12-19)
 
-- `Tit`, `Ded.n`, `Rdr.n` (To the Reader), `CR.n` (Courteous Reader), and `III.4` = chapter III, paragraph 4. Paragraphs as the print sets them. Margins: the 29 side notes.
-- Reading text: the TCP text; long s as s; line-end hyphens joined; spelling, italics and punctuation as printed; the errata applied.
+See `texts/culverwell-light-of-nature-1652/README.md`. 651 gaps: Claude Sonnet read all from the scans (12 batches); Claude Opus read 353 again on close crops (15 batches) and changed 166. 170 stay not sure; 2 blots unread. The 28 errata placed by Claude Sonnet: 27 applied.
+
+## Step 2: units (2026-12-19)
+
+- `Tit`, `Ded.n`, `Rdr.n` (To the Reader), `CR.n` (Courteous Reader), `Text` (Proverbs 20.27, the head of the Discourse), and `III.4` = chapter III, unit 4. The print has no side notes and no footnotes.
+- A unit is a paragraph of the print. The later chapters run on for pages without a break (chapter XVI is one paragraph of 31,885 characters), so a paragraph over 5,000 characters is cut at the first sentence end after each page break, where both parts keep 1,500. A paragraph under 200 characters (an enumeration line, a lead-in to a quotation) joins the unit before it, or the one after where it ends with a colon or opens its chapter. 329 units.
+- Reading text: the TCP text; long s as s; line-end hyphens joined; spelling, italics and punctuation as keyed; the errata applied; the gap readings inserted. The corrections layer lists each reading and each erratum.
 
 ## Layers and sources (to settle at steps 2–4)
 
@@ -43,8 +50,8 @@ Left out: the contents and the errata (the errata are applied to the reading tex
 ## Checklist
 
 - [x] 0. Witness: base text, scans, scope
-- [ ] 1. Gaps: Greek, Hebrew and illegible letters read from the scans; second reading
-- [ ] 2. Units, ids; glosses
+- [x] 1. Gaps: Greek, Hebrew and illegible letters read from the scans; second reading
+- [~] 2. Units, ids; glosses
 - [ ] 3. Sources
 - [ ] 4. Reuse passes
 - [ ] 5. Divergences

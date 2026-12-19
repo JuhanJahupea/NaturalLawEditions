@@ -80,3 +80,31 @@ elif __name__ == "__main__" and sys.argv[1] == "apply":
     miss = [g for g in G if g not in R]
     print(len(R), 'read;', len(miss), 'missing', miss[:20])
     json.dump({g: {**G[g], **{k: v for k, v in R[g].items() if k != 'id'}} for g in G if g in R}, open(dest, 'w'), ensure_ascii=False, indent=0)
+elif __name__ == "__main__" and sys.argv[1] == "final":
+    # final <gaps dir> <zoom dir> <dest>: the first readings, replaced by the second (culverwell_zoom.py) where there is one
+    gd, zd, dest = sys.argv[2], sys.argv[3], sys.argv[4]; G = json.load(open(gd + '/gaps.json')); R = {}; Z = {}
+    for f in sorted(os.listdir(gd + '/out')):
+        for r in json.load(open(os.path.join(gd, 'out', f))).get('gaps', []): R[r['id']] = r
+    for f in sorted(os.listdir(zd + '/out')):
+        for r in json.load(open(os.path.join(zd, 'out', f))).get('gaps', []): Z[r['id']] = r
+    s = open(XML).read(); b = s[s.index('<text'):]; b = b[:b.index(END)]
+    kinds = ['foreign' if 'foreign' in m.group(1) else 'illegible' for m in re.finditer(r'<gap ([^>]*)>', b)]
+    out = {}
+    FIX = {   # readings set by hand
+        'G22': {'reading': 'that', 'word': 'that', 'sure': True, 'note': 'a blot in the scan; the errata name the word ("for there that read their")'},
+        'G554': {'reading': 'αἱ πύλαι φωτὸς', 'lang': 'grc', 'sure': False, 'note': 'read from the page crop by hand (the first reader left it out); the accent on φωτὸς is not clear'},
+    }
+    for n, g in enumerate(G, 1):
+        assert g == 'G%d' % n
+        rec = {'page': G[g]['page'], 'tcp': kinds[n - 1]}
+        r1 = R.get(g); r2 = Z.get(g)
+        if r2:
+            rec.update({k: v for k, v in r2.items() if k not in ('id', 'changed')}); rec['second'] = True
+            if r1 and r1.get('reading') != r2.get('reading'): rec['first'] = r1.get('reading')
+        elif r1: rec.update({k: v for k, v in r1.items() if k != 'id'})
+        out[g] = rec
+    for g, fix in FIX.items(): out[g].update(fix)
+    miss = [g for g in out if not out[g].get('reading')]
+    json.dump(out, open(dest, 'w'), ensure_ascii=False, indent=0)
+    print(len(out), 'gaps;', sum(1 for g in out if out[g].get('second')), 'read twice;', sum(1 for g in out if 'first' in out[g]), 'changed;',
+          sum(1 for g in out if not out[g].get('sure')), 'not sure; no reading', miss)
