@@ -23,14 +23,21 @@ Choice: the first edition, Coimbra: Diego Gomez de Loureyro, 1613, the text the 
 
 40 leaves. Left out: the censurae, licences and privilege (8–13), the indexes, the other chapters, the Liberty Fund editor's notes.
 
+## Steps 3–7 (2026-12-18 to 2026-12-19)
+
+- Sources and tools as for *De legibus* (see its plan), with *De legibus* 1612 as a source.
+- Reuse: Aquinas 6 rows, *De legibus* 2, Cicero 1.
+- Divergences: 67 units screened; 4 verified; 1 kept (partly, Aquinas). None against *De legibus*.
+- Glosses: no Greek. Translation flags wait for the English layer. Cost: see the *De legibus* plan.
+
 ## Checklist
 
 - [x] 0. Witness
 - [x] 1. Transcription and second reader
 - [~] 2. Units; English layer (units and build done 2026-12-18; English waits for the OLL PDF)
-- [ ] 3. Sources
-- [ ] 4. Reuse (*De legibus* III.1–4 on the origin of civil power)
-- [ ] 5. Divergences from *De legibus*
-- [ ] 6. Incoming links
-- [ ] 7. Build; glosses; flags; checks; changelog
-- [ ] Cost
+- [x] 3. Sources
+- [x] 4. Reuse (*De legibus* III.1–4 on the origin of civil power)
+- [x] 5. Divergences from *De legibus*
+- [x] 6. Incoming links
+- [~] 7. Build; glosses; flags; checks; changelog (2026-12-19; translation flags wait for the English layer)
+- [x] Cost

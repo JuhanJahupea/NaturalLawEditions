@@ -41,20 +41,30 @@ Choice: the first edition, Coimbra: Diego Gomez de Loureyro, 1612 (colophon 1611
 
 - `I.2.7` = Book I, chapter 2, § 7; `II.0.n` = the paragraphs of a book's introduction (the viewer calls chapter 0 "intr."); `Tit`, `Ded.n`, `Pro.n`. TRV21: `XVIII.1.3` = De fide, disp. XVIII, sect. 1, § 3. The §§ are numbered in order, as Carnegie numbers them: the translators note each misprinted number ("The Latin text incorrectly has '34'"). The printed number, where it differs, opens the unit's margin. Unnumbered paragraphs where the print skips a number get it (LEG12 II.5.6, VII.3.4, VII.8.2–3; DFI13 III.5.13). Checked against the § numbers of the Carnegie translation in the OCR of an archive.org copy of the Liberty Fund book (used for the numbering only).
 
-## Sources (to settle at step 3)
+## Sources (planned at step 0)
 
 - Cited on almost every page: Aquinas, *Summa theologiae* I–II qq. 90–97; Aristotle; Augustine; Isidore; Cicero; the Digest, Codex and Institutes; the Decretum and Decretals; Vitoria, Soto, Covarruvias, Vázquez, Molina, Bellarmine.
 - In the collection: Cicero and Seneca (`cicero-latin`, `seneca-latin`); Justinian (`digest-latin`, `institutes-latin`, `codex-latin`).
 - Incoming links: Grotius, Cumberland and Culverwell (rank 15) cite *De legibus*.
+
+## Steps 3–7 (2026-12-18 to 2026-12-19)
+
+- Sources (`tools/transcription/suarez_segments.py`): Cicero, Seneca, the Digest, Codex and Institutes (as for Grotius); Aquinas, *Summa theologiae* I-II qq. 90–97 and II-II qq. 1–16, 34–43, 57–60, Leonine text from the Corpus Thomisticum (`tools/transcription/aquinas_sources.py`), 1,575 segments.
+- Reuse (`suarez_shared.py`, `suarez_merge.py`): shared word runs; every candidate read by Claude Sonnet. Aquinas 75 rows, Digest 34, Cicero 13, Codex 9, Institutes 2 (133).
+- Divergences (`suarez_div.py`): Claude Sonnet screened 243 units against the articles of the *Summa* they cite or share wording with; Claude Opus verified 41; 24 kept (7 diverges, 17 partly).
+- Incoming links: shared wording with Grotius 1646, Cumberland 1672 and Carmichael 1724 (bases jbp, cum, car) gave 16 candidates, all common quotations (Augustine, Cicero, the Digest, the Institutes, the Bible) or set phrases. Grotius cites III.10 and III.18, outside the selections. Carmichael's two citations (II.15, II.16) are written as rows of his edition (`tools/transcription/suarez_incoming.py`).
+- Glosses: one Greek word (`suarez_glosses.py`).
+- Translation flags wait for the English layer.
+- Cost (the three editions, steps 0–7; `tools/agent_cost.py`): 81.9M agent tokens with cache reads, $100.34. Transcription 65.7M ($61.68), second reading 13.2M ($29.48), reuse check 0.75M ($1.15), divergences 2.2M ($8.01; screen $3.95, verify $4.06). Glosses and the two incoming citations: no agents.
 
 ## Checklist
 
 - [x] 0. Witness: base print, scans, check copy, Liberty Fund's copy text
 - [x] 1. Transcription and second reader; QC report
 - [~] 2. Units, ids, title pages; English layer (units and build done 2026-12-18; English waits for the OLL PDF)
-- [ ] 3. Sources
-- [ ] 4. Reuse passes
-- [ ] 5. Divergences
-- [ ] 6. Incoming links
-- [ ] 7. Build; glosses; translation flags; catalogue; checks; changelog
-- [ ] Cost: agent calls and tokens per step
+- [x] 3. Sources
+- [x] 4. Reuse passes
+- [x] 5. Divergences
+- [x] 6. Incoming links
+- [~] 7. Build; glosses; translation flags; catalogue; checks; changelog (2026-12-19; translation flags wait for the English layer)
+- [x] Cost: agent calls and tokens per step

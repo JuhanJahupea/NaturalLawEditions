@@ -2,14 +2,20 @@
 # a row's seg indexes the list. Sources: Cicero and Seneca (work/latlib/segments.json, latin_sources.py), the Corpus iuris
 # (justinian.json, justinian_sources.py), Aquinas's Summa theologiae (aquinas.json, aquinas_sources.py), and Suárez's own earlier
 # text in the collection: the Defensio fidei (1613) against the De legibus (1612); the De triplici virtute (1621) against both.
+# Bases jbp, cum, car: Grotius 1646, Cumberland 1672 and Carmichael 1724 against the three Suárez texts (incoming links).
 import os, json
 from paths import ROOT, WORK
 CL = ('CIC', 'SEN', 'DIG', 'INST', 'COD', 'STH')
 BASES = {'leg': {'ed': 'suarez-de-legibus-1612', 'src': CL, 'gold': True},
          'dfi': {'ed': 'suarez-defensio-fidei-1613', 'src': ('LEG',) + CL, 'gold': True},
-         'trv': {'ed': 'suarez-de-triplici-virtute-1621', 'src': ('LEG', 'DFI') + CL, 'gold': True}}
+         'trv': {'ed': 'suarez-de-triplici-virtute-1621', 'src': ('LEG', 'DFI') + CL, 'gold': True},
+         # incoming links: later works in the collection that cite Suárez, against his three texts
+         'jbp': {'ed': 'grotius-de-jure-belli-1646', 'src': ('LEG', 'DFI', 'TRV'), 'gold': False},
+         'cum': {'ed': 'cumberland-de-legibus-1672', 'src': ('LEG', 'DFI', 'TRV'), 'gold': False},
+         'car': {'ed': 'carmichael-supplementa-1724', 'src': ('LEG', 'DFI', 'TRV'), 'gold': False}}
 EDS = {'LEG': ('suarez-de-legibus-1612', 'Suárez, De legibus (1612)'),
-       'DFI': ('suarez-defensio-fidei-1613', 'Suárez, Defensio fidei (1613)')}
+       'DFI': ('suarez-defensio-fidei-1613', 'Suárez, Defensio fidei (1613)'),
+       'TRV': ('suarez-de-triplici-virtute-1621', 'Suárez, De triplici virtute (1621)')}
 OWN = tuple(EDS)
 def segments(base):
     want = BASES[base]['src']; seg = []

@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "suarez-defensio-fidei-1613",
- "version": "1.0",
- "changed": "2026-12-18",
+ "version": "1.1",
+ "changed": "2026-12-19",
  "author": "Francisco Suárez",
  "title": "Defensio fidei catholicae et apostolicae adversus Anglicanae sectae errores (selections)",
  "short": "Defensio fidei · 1613",
@@ -58,7 +58,21 @@
    "citeIntro": "{prefix}, lib. VI, introduction, § {n}{page}."
   }
  ],
- "layers": [],
+ "layers": [
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Suárez answers a question of Aquinas's Summa theologiae differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Suárez answers this differently from Aquinas",
+   "sourceTag": "Aquinas",
+   "baseTag": "Suárez",
+   "family": "T"
+  }
+ ],
  "reuse": {
   "baseTag": "Suárez",
   "sourceLabel": "source",

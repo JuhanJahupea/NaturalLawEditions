@@ -2,6 +2,14 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-19)
+
+- Reuse tables, Latin against Latin (`tools/transcription/suarez_shared.py`, `suarez_merge.py`): shared word runs, then every candidate read by Claude Sonnet (keep, weak or drop). 205 candidates; 133 rows. Aquinas, *Summa theologiae*: 75 (27 match, 48 possible). Digest: 34. Cicero: 13. Codex: 9. Institutes: 2. The source of the Aquinas table: Aquinas, *Summa theologiae* I-II qq. 90–97 and II-II qq. 1–16, 34–43, 57–60, Leonine text from the Corpus Thomisticum (`tools/transcription/aquinas_sources.py`, 1,575 segments, one per objection, sed contra, response and reply).
+- Divergences from Aquinas (`layers/divergences.json`, `tools/transcription/suarez_div.py`): 24 places where Suárez answers a question of the *Summa* differently (7 diverges, 17 partly; severity 3: 2). Claude Sonnet screened 243 units against the articles they cite or share wording with; Claude Opus read the 41 it flagged and kept 24.
+- Glosses (`layers/glosses.json`): the one Greek word, νομον (I.1.9).
+- Incoming links: Carmichael's observations on *De officio* I.2 (1724) cite II.15 and II.16; the rows are in `editions/carmichael-supplementa-1724/passes/suarez-de-legibus-1612.json`. Grotius 1646 cites III.10 and III.18, outside the selections.
+- English layer and translation flags: not yet (the OLL PDF of *Selections from Three Works*).
+
 ## 1.0 (2026-12-18)
 
 First version. Built by `tools/transcription/suarez_data.py LEG12` and `tools/convert_suarez_de_legibus_1612.py` (shared code in `tools/suarez_convert.py`).

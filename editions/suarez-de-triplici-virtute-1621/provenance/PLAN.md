@@ -27,14 +27,22 @@ Choice: Lyon 1621. The one scan of the Coimbra print found is at the Universidad
 
 41 leaves. Left out: the approbations and licences (10–11), the indexes, the other disputations, the Liberty Fund editor's notes.
 
+## Steps 3–7 (2026-12-18 to 2026-12-19)
+
+- Sources and tools as for *De legibus* (see its plan), with *De legibus* 1612 and *Defensio fidei* 1613 as sources.
+- Reuse: Aquinas 10 rows, *De legibus* 6, *Defensio fidei* 4, Cicero 1.
+- Divergences: 157 units screened; 13 verified; 8 kept (2 diverges, 6 partly; all Aquinas). None against Suárez's earlier works.
+- Incoming links: none. Grotius's chapters on war share only common quotations with these disputations.
+- Glosses: two Greek words. Translation flags wait for the English layer. Cost: see the *De legibus* plan.
+
 ## Checklist
 
 - [x] 0. Witness
 - [x] 1. Transcription and second reader
 - [~] 2. Units; English layer (units and build done 2026-12-18; English waits for the OLL PDF)
-- [ ] 3. Sources
-- [ ] 4. Reuse
-- [ ] 5. Divergences
-- [ ] 6. Incoming links (Grotius on war)
-- [ ] 7. Build; glosses; flags; checks; changelog
-- [ ] Cost
+- [x] 3. Sources
+- [x] 4. Reuse
+- [x] 5. Divergences
+- [x] 6. Incoming links (Grotius on war)
+- [~] 7. Build; glosses; flags; checks; changelog (2026-12-19; translation flags wait for the English layer)
+- [x] Cost

@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.4 (2026-12-19)
+
+- Reuse table against Suárez, *De legibus* 1612 (`passes/suarez-de-legibus-1612.json`, `tools/transcription/suarez_incoming.py`): Carmichael's two citations of Suárez in his observations, I.2.9 (God changes the matter of a natural precept as supreme lord and judge, not as legislator: *De legibus* II.15.20; Carmichael prints "Lib. I." for Lib. II) and I.2.10 (no epikeia in natural law: II.16.7). Label citation. The shared-word pass found no reuse of Suárez's own wording: the four candidates are the Institutes, the Gospel and a common thesis.
+
 ## 1.3 (2026-12-15)
 
 - English layer (`layers/english.json`, `tools/transcription/en_extract_car.py`, `tools/transcription/en_align_car.py`). Carmichael's text and observations: Michael Silverthorne's translation (Moore and Silverthorne, *Natural Rights on the Threshold of the Scottish Enlightenment*, Liberty Fund 2002), from the OLL text (title 1707). Pufendorf's text: the English of 1716 (*The Whole Duty of Man*, Liberty Fund 2003), as in the layer of *De officio* 1673, with its alignment and 127 flags; the 1673 sentence spans are carried to Carmichael's text by a character alignment of the two Latin texts. 565 units (all but Praef.16); 1,748 aligned groups.

@@ -1,0 +1,67 @@
+{
+"format": "nle-pass/1",
+"edition": "carmichael-supplementa-1724",
+"text": "suarez-de-legibus-1612",
+"date": "2026-12-19",
+"textLayer": "The collection's edition suarez-de-legibus-1612: vision transcription of the Boston College copy of Coimbra 1612 (texts/suarez-de-legibus-1612/).",
+"table": {
+"pass": "editions/carmichael-supplementa-1724/passes/suarez-de-legibus-1612.json",
+"steps": {
+"C": "Carmichael's citations of Suárez, each read against the De legibus by Claude Opus (tools/transcription/suarez_incoming.py); the shared-word pass (suarez_shared.py) found no reuse of Suárez's own wording"
+},
+"description": "Carmichael's citations of Suárez's De legibus in his observations (1724). status match: confidence >= 0.5.",
+"sourceLabel": "source (Suárez)"
+},
+"rows": [
+{
+"id": 11000,
+"unit": "I.2.9",
+"at": [
+[
+"n0",
+413,
+792
+]
+],
+"family": "Su",
+"work": "Suárez, De legibus (1612)",
+"locus": "II.15.20",
+"page": "",
+"inNote": true,
+"label": "citation",
+"confidence": 0.8,
+"status": "match",
+"step": "C",
+"passage": "haud ab re tamen plurimi, in his casibus, de ullo Juris naturalis præcepto DEUM dispensasse, negant ; contendentes, a DEO, non ut Legislatore, sed ut summo omnium rerum creatarum Domino, vel supremo Judice, objecti conditionem fuisse ita variatam, ut id jam Lege naturali præciperetur, quod extra eam singularem casum fuisset vetitum, aut contrà. Vid. Suarez. de Legibus, Lib. I.",
+"source": "non dispensauit cum Hæbreis, quãdo Ægyptiorum spolia illis cóncessit, sed vel tanqum supremus Dominus donauit , vel saltẽ tanquam supremus iudex reddidit eis mercedẽ laborũ suorũ",
+"reason": "Carmichael's note cites Suárez for the view that God, when he seems to dispense in natural law, does so not as legislator but as supreme lord or supreme judge, who changes the matter of the precept. Suárez argues this in De legibus II.15 (the Hebrews and the spoils of Egypt, II.15.20; a change of matter, not a dispensation, II.15.24). Carmichael's 'Lib. I.' is a slip for Lib. II. Cue: Vid. Suarez. de Legibus, Lib. I.",
+"links": [],
+"toUnit": "II.15.20"
+},
+{
+"id": 11001,
+"unit": "I.2.10",
+"at": [
+[
+"n0",
+221,
+357
+]
+],
+"family": "Su",
+"work": "Suárez, De legibus (1612)",
+"locus": "II.16.7",
+"page": "",
+"inNote": true,
+"label": "citation",
+"confidence": 0.8,
+"status": "match",
+"step": "C",
+"passage": "Ἐπιεικέιαν autem in Legibus naturalibus locum habere, rectè negat Suaresius, d. l. eò quòd hæ illud Æquum Bonumque in se actu contineant",
+"source": "Propria epijkia non habet locum in aliquo pręcepto naturali, vt naturale est, seu secũdum se spectato",
+"reason": "Carmichael's note says Suárez rightly denies that epikeia has a place in natural laws. De legibus II.16.7: proper epikeia has no place in any precept of natural law taken in itself, and so cannot be done by man or by God. Cue: rectè negat Suaresius, d. l.",
+"links": [],
+"toUnit": "II.16.7"
+}
+]
+}

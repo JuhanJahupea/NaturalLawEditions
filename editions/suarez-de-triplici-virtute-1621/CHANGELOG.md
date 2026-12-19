@@ -2,6 +2,13 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-19)
+
+- Reuse tables, Latin against Latin (`tools/transcription/suarez_shared.py`, `suarez_merge.py`): 33 candidates read by Claude Sonnet; 21 rows. Aquinas, *Summa theologiae*: 10 (1 match). *De legibus* 1612: 6. *Defensio fidei* 1613: 4. Cicero: 1. Aquinas: Aquinas, *Summa theologiae* I-II qq. 90–97 and II-II qq. 1–16, 34–43, 57–60, Leonine text from the Corpus Thomisticum (`tools/transcription/aquinas_sources.py`, 1,575 segments, one per objection, sed contra, response and reply).
+- Divergences from Aquinas (`layers/divergences.json`): 8 (2 diverges, 6 partly). Claude Sonnet screened 157 units against Aquinas and Suárez's two earlier works; Claude Opus read the 13 it flagged. None against Suárez's earlier works.
+- Glosses (`layers/glosses.json`): ἐκδικοῦντες (XIII.1.4), μονομαχία (XIII.9.1).
+- English layer and translation flags: not yet (the OLL PDF of *Selections from Three Works*).
+
 ## 1.0 (2026-12-18)
 
 First version. Built by `tools/transcription/suarez_data.py TRV21` and `tools/convert_suarez_de_triplici_virtute_1621.py` (shared code in `tools/suarez_convert.py`).
