@@ -132,6 +132,27 @@
       "label": "English",
       "panelNote": "Of the Nature and Qualification of Religion, in Reference to Civil Society, translated by Jodocus Crull (London, 1698), as keyed by EEBO-TCP (A56257), p. {page}. The keyers' gaps are read from the 1698 print. Crull's dedication to Lord Craven is left out. Crull does not translate Pufendorf's dedication. Sentence alignment by machine.",
       "toggle": false
+    },
+    {
+      "id": "glosses",
+      "file": "layers/glosses.json",
+      "kind": "glosses",
+      "label": "Translations",
+      "default": true,
+      "tooltip": "English translations of the Greek in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+    },
+    {
+      "id": "divergences",
+      "file": "layers/divergences.json",
+      "kind": "comments",
+      "label": "Divergences",
+      "default": true,
+      "tooltip": "Places where Pufendorf answers a question of Grotius's De iure belli ac pacis differently. Shown as notes under the section.",
+      "chip": "≠",
+      "chipTitle": "Pufendorf answers this differently from Grotius",
+      "sourceTag": "Grotius",
+      "baseTag": "Pufendorf",
+      "family": "G"
     }
   ]
 }

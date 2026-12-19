@@ -29,13 +29,15 @@ Options:
 
 The treatise and the appendix: the 1687 print and Crull's 1698 English both have the appendix. Whether Liberty Fund prints it is not confirmed (OLL turns away automated requests).
 
-## Units (to settle at step 2)
+## Units
 
-- `Tit`, `Ded.n`, `Epit`, `1` … `54` (the §§), `App.n` (the appendix, by paragraph, or by the § of Houtuyn it answers).
+- `Tit`, `Ded` (the dedication, one unit), `Epit`, `S.0` (the opening before § 1, unnumbered), `S.1` … `S.54` (no `S.36`), `App.0` … `App.9` (the appendix, by paragraph; `APP_CUTS` in `hab87_data.py`).
 
 ## Sources (step 3)
 
 Pufendorf's own *De officio* (1673) and *De jure naturae et gentium* (through Barbeyrac's French, PUF34); Grotius, *De iure belli ac pacis* (1646) and *De imperio summarum potestatum circa sacra* (not in the collection); Hobbes; Houtuyn's *Politica contracta generalis* (1681; not in the collection); the Bible. Thomasius, *Institutiones* (1688), is later: a link the other way.
+
+What the text names: the Bible on almost every page (side notes and text, Matthew 46 times); Houtuyn (App.0, and "Hutinus" in the appendix); Hobbes once (App.9, "primus commentus est Thomas Hobbes"); Tertullian once (S.31, "Tres faciunt Ecclesiam"); Tacitus once (S.35, a paraphrase of *Agricola* 2); Cicero, Plato, Aristotle and Zeno as names only (S.33, S.53, App.8). Pufendorf names neither Grotius nor his own earlier books. The collection holds none of the named texts except Cicero, whom he names but does not quote.
 
 ## Checklist
 
@@ -43,9 +45,23 @@ Pufendorf's own *De officio* (1673) and *De jure naturae et gentium* (through Ba
 - [x] 1. Transcription (Claude Sonnet, `lean-reader`, `TRANSCRIBE_PROMPT_HAB87.md`): 239 scans in a pilot and 12 batches. QC (`qc_hab87.py`, OCR shingles); second reading of every page (Claude Opus, `CHECK_PROMPT_HAB87.md`, 20 batches, 903 corrections). `texts/pufendorf-de-habitu-1687/` (README there).
 - [x] 1b. The English gaps (262 illegible, 9 foreign) read from the 1698 scans (`habitu_gaps.py`; Claude Sonnet, 19 batches): 268 read, 61 of them not sure; 2 empty in the print; 1 unread (G73). `texts/pufendorf-de-habitu-1687/crull_gaps.json`.
 - [x] 2. Units: `Tit`, `Ded`, `Epit`, `S.0` (the opening, unnumbered), `S.1` … `S.54` (no `S.36`), `App.0` … `App.9` (the appendix by paragraph, `hab87_data.py`). 67 units; edition 1.0. English layer (`en_align_habitu.py`): Crull's contents with the Epitome, his §§ with the §§, his 11 appendix paragraphs with the 10 units (his 7th holds App.5 and App.6); 65 units, 1,020 English sentences, 219 side notes.
-- [ ] 3. Sources
-- [ ] 4. Reuse passes
-- [ ] 5. Divergences
-- [ ] 6. Incoming links
-- [ ] 7. Build; glosses; checks; changelog
-- [ ] Cost
+- [x] 3. Sources: see "Sources" above. The text names the Bible, Houtuyn, Hobbes, Tertullian and Tacitus; no gold set of mentions of texts the collection holds (Cicero is named once, as a model of Latin, App.8).
+- [x] 4. Reuse: against JBP46, ELE72, OFF73, Cicero, Seneca and THO88 (a later text) (`tools/transcription/hab_shared.py`). 17 runs of four words, all stock phrases ("à summo imperio civili", "magis obedire quam hominibus") or the dedication's formula; none kept, no pass files. Judged by hand.
+- [x] 5. Divergences (`tools/transcription/hab_div.py`): 58 pairs on 37 units, chosen by vocabulary (at most 2 a unit, 3 a source section) and from Grotius II.20.44–51; Claude Sonnet flagged 2, Claude Opus kept 1 (S.49 × JBP II.20.50).
+- [x] 6. Incoming links. None: no table of the collection has *De habitu* as its source; Thomasius 1688 shares no wording with it beyond stock phrases.
+- [x] 7. Build 1.0; glosses (17, `jbp_gloss.py --ed pufendorf-de-habitu-1687`); translation flags (64, `en_flags.py`, `TRANSLATE_CHECK_PROMPT_HAB.md`); checks (`node tools/check_edition.js`, `node tools/check_links.js`); changelog.
+- [x] Cost: agent calls and tokens per step (below). Spent $34.87.
+
+## Costs
+
+| Step | Agents | Model | Cost |
+|---|---|---|---|
+| 1. Transcription (pilot and 12 batches) | 13 | Sonnet | $7.28 |
+| 1. Second reading (20 batches) | 20 | Opus | $19.98 |
+| 1b. Crull gaps, first run (discarded: crops cut the side notes, readers guessed) | 10 | Sonnet | $1.67 |
+| 1b. Crull gaps (19 batches) | 19 | Sonnet | $4.02 |
+| 5. Divergence screen (5 batches) | 2 | Sonnet | $0.51 |
+| 5. Divergence verify (1 batch) | 1 | Opus | $0.22 |
+| 7. Glosses | 1 | Sonnet | $0.04 |
+| 7. Translation flags (11 batches) | 4 | Sonnet | $1.15 |
+| Total | 70 | | $34.87 |

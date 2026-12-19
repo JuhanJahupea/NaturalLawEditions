@@ -11,7 +11,8 @@ pat = re.compile(args[0] if args else '.')
 since = sys.argv[sys.argv.index('--since') + 1] if '--since' in sys.argv else ''
 proj = os.path.join(os.path.expanduser('~'), '.claude', 'projects', re.sub(r'[^A-Za-z0-9]', '-', os.getcwd()))
 rows = []
-for meta in glob.glob(os.path.join(proj, '*', 'subagents', '*.meta.json')):
+# agents of a workflow run sit one level down: subagents/workflows/<run id>/
+for meta in glob.glob(os.path.join(proj, '*', 'subagents', '*.meta.json')) + glob.glob(os.path.join(proj, '*', 'subagents', 'workflows', '*', '*.meta.json')):
     desc = json.load(open(meta)).get('description', '')
     if not pat.search(desc): continue
     seen, first = {}, ''

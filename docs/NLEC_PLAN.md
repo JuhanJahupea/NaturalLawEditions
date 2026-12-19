@@ -83,7 +83,7 @@ Order proposed 2026-12-19, when group A was done, by the criteria above. Pufendo
 
 | Rank | No. | Book | Base (to debate at step 0) | Done in the collection |
 |---|---|---|---|---|
-| 16 | 4 | Pufendorf, *De habitu religionis christianae ad vitam civilem* (1687) | Bremen 1687 | Nothing. |
+| 16 | 4 | Pufendorf, *De habitu religionis christianae ad vitam civilem* (1687) | Bremen 1687 | Working edition 1.0, 2026-12-19, of the first edition with the appendix against Houtuyn (`editions/pufendorf-de-habitu-1687/`). 239 pages transcribed and read twice, 67 units. Crull's English (1698) from the EEBO-TCP text, its 271 gaps read from the 1698 scans; 64 translation flags. No reuse: Pufendorf names neither Grotius nor his own books, and no wording is shared. 1 divergence from Grotius. 17 Greek glosses. No incoming links. $35. |
 | 17 | 5 | Pufendorf, *Jus feciale divinum* (1695) | Lübeck 1695 | Nothing. |
 | 18 | 9 | Hutcheson, *Inquiry into the Original of Our Ideas of Beauty and Virtue* (1725) | London 1725, 1726 or 1738 | archive.org OCR of 1726 as a source of the *System*. |
 | 19 | 2 | Hutcheson, *Essay on the Nature and Conduct of the Passions and Affections* (1728) | London 1728 or 1742 | archive.org OCR of 1730 as a source of the *System*. |
