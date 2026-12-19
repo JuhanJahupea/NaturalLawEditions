@@ -1,0 +1,55 @@
+{
+ "format": "nle-pass/1",
+ "edition": "suarez-defensio-fidei-1613",
+ "text": "cicero-latin",
+ "date": "2026-12-18",
+ "textLayer": "Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0); De legibus from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/suarez-defensio-fidei-1613/passes/cicero-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/suarez_shared.py; six words for Suárez's own earlier text)",
+   "F": "Near each mention of Cicero that no S row covers, word stems against the named work (tools/transcription/suarez_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop"
+  },
+  "description": "Suárez's quotations and paraphrases of Cicero in Defensio fidei (1613). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Cicero)"
+ },
+ "rows": [
+  {
+   "id": 5000,
+   "unit": "III.23.20",
+   "at": [
+    [
+     "t",
+     1336,
+     1422
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De legibus",
+   "locus": "3 § 79",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Vitiosi Principes non solum vitia concipiunt ipsi, sed etiam ea infundunt in ciuitatem",
+   "source": "vitiosi principes, quod non solum vitia concipiunt ipsi, sed ea infundunt in civitatem",
+   "reason": "12 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/cicero/leg3.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Cicero, De legibus 3.32, as Suarez names him.",
+    "date": "2026-12-18"
+   }
+  }
+ ]
+}

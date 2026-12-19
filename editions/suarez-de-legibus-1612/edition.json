@@ -1,0 +1,201 @@
+{
+ "format": "nle-edition/1",
+ "id": "suarez-de-legibus-1612",
+ "version": "1.1",
+ "changed": "2026-12-19",
+ "author": "Francisco Suárez",
+ "title": "Tractatus de legibus ac Deo legislatore in decem libros distributus (selections)",
+ "short": "De legibus · 1612",
+ "imprint": "Conimbricae [Coimbra]: apud Didacum Gomez de Loureyro, 1612",
+ "date": "1612",
+ "lang": "la",
+ "witness": {
+  "copy": "Boston College, Burns Library, archive.org tractatusdelegib00suar",
+  "contents": "The title page (scan 6), the dedication to Afonso Furtado de Mendoça, bishop of Egitania (10–12), the Prooemium (pp. 1–5), and the chapters Liberty Fund prints: Book I, the introduction and chapters 1–7, 9, 12, 18; Book II entire; Book III, the introduction and chapters 1–4, 32, 33; Book VI, chapter 9; Book VII entire (pp. 7–865). Liberty Fund prints these parts in Selections from Three Works, ed. Thomas Pink (2015), the Carnegie translation (1944) by Gwladys L. Williams, Ammi Brown and John Waldron, revised by Henry Davis.",
+  "note": "The first edition (colophon 1611), the text the Carnegie translation follows. Pages 779, 786 and 806 are misprinted 77, 86 and 804. The §§ of a chapter are numbered in order, as Carnegie numbers them; where the print's number differs, or the print leaves a paragraph unnumbered, the unit's margin opens with it ([printed § 34]). Left out: the licences and censurae, the indexes, the omitted chapters (where a kept chapter begins or ends on a page, the rest of the page), \"FINIS LIBRI\"."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/suarez-de-legibus-1612/LEG12.json), 45 pages read a second time. Reading text with long s as s, line-end hyphens joined, and words the print breaks at a line end without a hyphen joined; spelling, tildes, accents, ligatures, e caudata and punctuation as printed. Running heads, column letters, signatures and catchwords are left out. Side notes stand as the unit's margin text; the paragraph numbers are the unit numbers.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Titulus",
+   "chapterTitle": "Titulus",
+   "unitLabel": "Titulus",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Ded",
+   "label": "Dedicatio",
+   "chapterTitle": "Ad Alphonsum Furtado à Mendoça, episcopum Egitaniensem",
+   "unitLabel": "Ded. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, dedication, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Pro",
+   "label": "Prooemium",
+   "chapterTitle": "Prooemium. Subiectum, & rationem totius operis continens.",
+   "unitLabel": "Pro. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, prooemium, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I",
+   "label": "Liber I",
+   "chapters": true,
+   "unitLabel": "I.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. I, cap. {chap}, § {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "I intr. § {n}",
+   "citeIntro": "{prefix}, lib. I, introduction, § {n}{page}."
+  },
+  {
+   "key": "II",
+   "label": "Liber II",
+   "chapters": true,
+   "unitLabel": "II.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. II, cap. {chap}, § {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "II intr. § {n}",
+   "citeIntro": "{prefix}, lib. II, introduction, § {n}{page}."
+  },
+  {
+   "key": "III",
+   "label": "Liber III",
+   "chapters": true,
+   "unitLabel": "III.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. III, cap. {chap}, § {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "III intr. § {n}",
+   "citeIntro": "{prefix}, lib. III, introduction, § {n}{page}."
+  },
+  {
+   "key": "VI",
+   "label": "Liber VI",
+   "chapters": true,
+   "unitLabel": "VI.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. VI, cap. {chap}, § {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "VI intr. § {n}",
+   "citeIntro": "{prefix}, lib. VI, introduction, § {n}{page}."
+  },
+  {
+   "key": "VII",
+   "label": "Liber VII",
+   "chapters": true,
+   "unitLabel": "VII.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. VII, cap. {chap}, § {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "VII intr. § {n}",
+   "citeIntro": "{prefix}, lib. VII, introduction, § {n}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Suárez answers a question of Aquinas's Summa theologiae differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Suárez answers this differently from Aquinas",
+   "sourceTag": "Aquinas",
+   "baseTag": "Suárez",
+   "family": "T"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "Suárez",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "T",
+    "label": "Aquinas",
+    "color": "#6a4c93",
+    "dark": "#b9a3e0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "S",
+    "label": "Seneca",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea"
+   },
+   {
+    "key": "R",
+    "label": "Roman law",
+    "color": "#7a5c1e",
+    "dark": "#d9b872"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Suárez, De legibus · 1612",
+  "start": "I.1.1",
+  "searchPlaceholder": "Search, or go to II.6 § 14",
+  "unitsWord": "§§",
+  "chapterWord": "Caput",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The print numbers the §§ of a chapter in the margin. The front matter and most introductions have no numbers: the unit number counts their paragraphs.",
+  "citeUnnumbered": "",
+  "citePrefix": "Suárez, De legibus (Coimbra 1612)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/tractatusdelegib00suar/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "LEG12": {
+    "label": "Coimbra 1612",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "I.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "II.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "III.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:6|VI)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "VI.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:7|VII)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "VII.{1}.{2}"
+   }
+  ]
+ }
+}

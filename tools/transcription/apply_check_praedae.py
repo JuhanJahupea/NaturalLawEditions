@@ -1,6 +1,6 @@
-# apply_check_praedae.py [--write] --vol HAM68|MLB09: the second reader's corrections (work/tr/<VOL>_check/*.json,
-# CHECK_PROMPT_HAM68.md, CHECK_PROMPT_MLB09.md) applied to the page files of Hamaker's De jure praedae (1868) or of Mare liberum
-# (1609), as apply_check_car24.py does for Carmichael: a body line is replaced only where it still reads as the reader's "old"
+# apply_check_praedae.py [--write] --vol HAM68|MLB09|LEG12|DFI13|TRV21: the second reader's corrections (work/tr/<VOL>_check/*.json,
+# CHECK_PROMPT_HAM68.md, CHECK_PROMPT_MLB09.md, CHECK_PROMPT_SUAREZ.md) applied to the page files of Hamaker's De jure praedae (1868), of Mare liberum
+# (1609) or of Suárez, as apply_check_car24.py does for Carmichael: a body line is replaced only where it still reads as the reader's "old"
 # (at its line, also with accents aside, or once elsewhere on the page); an empty "new" deletes the line; an empty "old" inserts a
 # line after the given one; head, page, catch, sig and kind are replaced where they still read as "old"; a page entry with "notes"
 # or "margin" replaces the page's whole list. A page is marked "checked" and is not done twice. Prints the counts.

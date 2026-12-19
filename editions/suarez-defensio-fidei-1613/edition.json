@@ -1,0 +1,133 @@
+{
+ "format": "nle-edition/1",
+ "id": "suarez-defensio-fidei-1613",
+ "version": "1.1",
+ "changed": "2026-12-19",
+ "author": "Francisco Suárez",
+ "title": "Defensio fidei catholicae et apostolicae adversus Anglicanae sectae errores (selections)",
+ "short": "Defensio fidei · 1613",
+ "imprint": "Conimbricae [Coimbra]: apud Didacum Gomez de Loureyro, 1613",
+ "date": "1613",
+ "lang": "la",
+ "witness": {
+  "copy": "Boston College, Burns Library, archive.org defensiofideicat00suar",
+  "contents": "The title page (scan 4), the dedication to the Catholic kings and princes (6–7), and the chapters Liberty Fund prints: Book III, chapters 5 and 23; Book VI, chapter 4 (pp. 237–244, 333–340, 715–724). Liberty Fund prints these parts in Selections from Three Works, ed. Thomas Pink (2015), the Carnegie translation (1944) by Gwladys L. Williams, Ammi Brown and John Waldron, revised by Henry Davis.",
+  "note": "The first edition, the text the Carnegie translation follows. Page 338 is misprinted 344. The §§ of a chapter are numbered in order, as Carnegie numbers them; where the print's number differs, or the print leaves a paragraph unnumbered, the unit's margin opens with it ([printed § 34]). The print sets circumflex accents (â, ê, ô) where the De legibus has graves. Left out: the censurae, licences and privilege, the indexes, the other chapters."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/suarez-defensio-fidei-1613/DFI13.json), 19 pages read a second time. Reading text with long s as s, line-end hyphens joined, and words the print breaks at a line end without a hyphen joined; spelling, tildes, accents, ligatures, e caudata and punctuation as printed. Running heads, column letters, signatures and catchwords are left out. Side notes stand as the unit's margin text; the paragraph numbers are the unit numbers.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Titulus",
+   "chapterTitle": "Titulus",
+   "unitLabel": "Titulus",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Ded",
+   "label": "Dedicatio",
+   "chapterTitle": "Serenissimis regibus, ac principibus Romanae, & Catholicae Ecclesiae filiis, ac defensoribus",
+   "unitLabel": "Ded. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, dedication, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "III",
+   "label": "Liber III",
+   "chapters": true,
+   "unitLabel": "III.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. III, cap. {chap}, § {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "III intr. § {n}",
+   "citeIntro": "{prefix}, lib. III, introduction, § {n}{page}."
+  },
+  {
+   "key": "VI",
+   "label": "Liber VI",
+   "chapters": true,
+   "unitLabel": "VI.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. VI, cap. {chap}, § {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "VI intr. § {n}",
+   "citeIntro": "{prefix}, lib. VI, introduction, § {n}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Suárez answers a question of Aquinas's Summa theologiae differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Suárez answers this differently from Aquinas",
+   "sourceTag": "Aquinas",
+   "baseTag": "Suárez",
+   "family": "T"
+  }
+ ],
+ "reuse": {
+  "baseTag": "Suárez",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "U",
+    "label": "Suárez",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   },
+   {
+    "key": "T",
+    "label": "Aquinas",
+    "color": "#6a4c93",
+    "dark": "#b9a3e0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Suárez, Defensio fidei · 1613",
+  "start": "III.5.1",
+  "searchPlaceholder": "Search, or go to III.23 § 4",
+  "unitsWord": "§§",
+  "chapterWord": "Caput",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The print numbers the §§ of a chapter in the margin. The front matter and most introductions have no numbers: the unit number counts their paragraphs.",
+  "citeUnnumbered": "",
+  "citePrefix": "Suárez, Defensio fidei (Coimbra 1613)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/defensiofideicat00suar/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "DFI13": {
+    "label": "Coimbra 1613",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "III.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:6|VI)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "VI.{1}.{2}"
+   }
+  ]
+ }
+}

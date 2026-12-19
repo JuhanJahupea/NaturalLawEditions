@@ -1,0 +1,91 @@
+{
+ "format": "nle-pass/1",
+ "edition": "suarez-de-legibus-1612",
+ "text": "institutes-latin",
+ "date": "2026-12-18",
+ "textLayer": "The Latin Library (thelatinlibrary.com/justinian.html): the Institutes, cut by paragraph by tools/transcription/justinian_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/suarez-de-legibus-1612/passes/institutes-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/suarez_shared.py; six words for Suárez's own earlier text)",
+   "F": "Near each mention of Justinian that no S row covers, word stems against the named work (tools/transcription/suarez_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop"
+  },
+  "description": "Suárez's quotations and paraphrases of Justinian's Institutes in De legibus (1612). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Justinian)"
+ },
+ "rows": [
+  {
+   "id": 4000,
+   "unit": "II.19.6",
+   "at": [
+    [
+     "t",
+     949,
+     1085
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Institutes",
+   "locus": "Inst. 1.2.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Ius autem gentium omni humano generi commune est; nam vsu exigente, & humanis necessitatibus, gẽtes humanæ iuraquædam sibi constituerunt",
+   "source": "Ius autem gentium omni humano generi commune est. nam usu exigente et humanis necessitatibus gentes humanae quaedam sibi constituerunt",
+   "reason": "17 words shared in a run (coverage 0.94).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/institutes1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Institutes 1.2.3 on the ius gentium, cited.",
+    "date": "2026-12-18"
+   }
+  },
+  {
+   "id": 4001,
+   "unit": "VII.20.19",
+   "at": [
+    [
+     "t",
+     575,
+     667
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Institutes",
+   "locus": "Inst. 1.2.8",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ciuitas constituit sæpe mutari solent, vel tacito consensu populi, vel alia postea lege lata",
+   "source": "civitas constituit, saepe mutari solent vel tacito consensu populi vel alia postea lege lata",
+   "reason": "14 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/institutes1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes Institutes 1.2.8 and cites it as the Penult. Instit. de Iur. natur.",
+    "date": "2026-12-18"
+   }
+  }
+ ]
+}

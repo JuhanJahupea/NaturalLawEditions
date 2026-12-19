@@ -17,12 +17,14 @@ TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the 
      'The grotius-de-jure-belli-1646 edition of this collection.'),
     ('CUM72', 'cumberland-de-legibus-1672', 'Richard Cumberland', 'De legibus naturae disquisitio philosophica', 'Londini [London]: Typis E. Flesher, prostat verò apud Nathanaelem Hooke, 1672', '1672', 'la',
      'The cumberland-de-legibus-1672 edition of this collection.'),
+    ('LEG12', 'suarez-de-legibus-1612', 'Francisco Suárez', 'Tractatus de legibus ac Deo legislatore', 'Conimbricae [Coimbra]: apud Didacum Gomez de Loureyro, 1612', '1612', 'la',
+     'The suarez-de-legibus-1612 edition of this collection.'),
     ('CIC', 'cicero-latin', 'Marcus Tullius Cicero', 'Speeches, rhetorical and philosophical works, letters', 'Perseus Digital Library; The Latin Library', '1st c. BC', 'la',
      'Perseus Digital Library (TEI, CC BY-SA 4.0); De legibus from The Latin Library (tools/transcription/latin_sources.py).'),
     ('SEN', 'seneca-latin', 'Lucius Annaeus Seneca', 'Tragedies, dialogues, De beneficiis, De clementia, Epistulae, Naturales quaestiones', 'Perseus Digital Library; The Latin Library', '1st c. AD', 'la',
      'Perseus Digital Library (TEI, CC BY-SA 4.0); the Dialogi and Naturales quaestiones from The Latin Library (tools/transcription/latin_sources.py).'),
 ]
-EXTRA = {t: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t, t)} for t in ('grotius-de-jure-belli-1646', 'pufendorf-de-officio-1673', 'cumberland-de-legibus-1672')}
+EXTRA = {t: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t, t)} for t in ('grotius-de-jure-belli-1646', 'pufendorf-de-officio-1673', 'cumberland-de-legibus-1672', 'suarez-de-legibus-1612')}
 
 titles = {k: html.unescape(re.sub(r'<[^>]+>', '', v)) for k, v in D['titles'].items()}
 

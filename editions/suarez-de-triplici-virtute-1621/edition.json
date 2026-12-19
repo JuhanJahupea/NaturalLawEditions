@@ -1,0 +1,167 @@
+{
+ "format": "nle-edition/1",
+ "id": "suarez-de-triplici-virtute-1621",
+ "version": "1.1",
+ "changed": "2026-12-19",
+ "author": "Francisco Suárez",
+ "title": "Opus de triplici virtute theologica, fide, spe, et charitate (selections)",
+ "short": "De triplici virtute · 1621",
+ "imprint": "Lugduni [Lyon]: sumptibus Iacobi Cardon et Petri Cavellat, 1621",
+ "date": "1621",
+ "lang": "la",
+ "witness": {
+  "copy": "Boston College, Burns Library, archive.org rpfranciscisuare00suar_6",
+  "contents": "The title page (scan 4), the dedication of the Coimbra college to João Manuel, bishop of Viseu (6–7), Baltasar Álvarez to the readers (8–9), De fide, disputation XVIII (pp. 282–297), \"Benevolo lectori\" before De spe and De charitate (p. 387), De charitate, disputation XIII, De bello (pp. 481–498). Liberty Fund prints these parts in Selections from Three Works, ed. Thomas Pink (2015), the Carnegie translation (1944) by Gwladys L. Williams, Ammi Brown and John Waldron, revised by Henry Davis.",
+  "note": "Published after Suárez's death by Baltasar Álvarez. Carnegie translated the Coimbra print of the same year (Nicolau Carvalho, 1621); its one scan found, at the Universidad de Granada, could not be reached, and the Lyon print stands in for it. De charitate XIII, \"Sectio ultima\", is section 9, as Carnegie numbers it. Left out: the approbations and licences, the indexes, the other disputations, \"LAVS DEO\"."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/suarez-de-triplici-virtute-1621/TRV21.json), 13 pages read a second time. Reading text with long s as s, line-end hyphens joined, and words the print breaks at a line end without a hyphen joined; spelling, tildes, accents, ligatures, e caudata and punctuation as printed. Running heads, column letters, signatures and catchwords are left out. Side notes stand as the unit's margin text; the paragraph numbers are the unit numbers.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Titulus",
+   "chapterTitle": "Titulus",
+   "unitLabel": "Titulus",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Ded",
+   "label": "Dedicatio",
+   "chapterTitle": "Illustrissimo domino D. Ioanni Emmanueli Visensium praesuli",
+   "unitLabel": "Ded. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, dedication, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Lect",
+   "label": "Ad lectores",
+   "chapterTitle": "Balthasar Alvarus ad lectores pro authore",
+   "unitLabel": "Lect. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Álvarez to the readers, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XVIII",
+   "label": "De fide, disp. XVIII",
+   "chapters": true,
+   "unitLabel": "XVIII.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, De fide, disp. XVIII, sect. {chap}, § {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "XVIII intr. § {n}",
+   "citeIntro": "{prefix}, De fide, disp. XVIII, introduction, § {n}{page}.",
+   "chapterWord": "Sectio"
+  },
+  {
+   "key": "BL",
+   "label": "Benevolo lectori",
+   "chapterTitle": "Benevolo lectori (before De spe and De charitate)",
+   "unitLabel": "BL ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Benevolo lectori, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XIII",
+   "label": "De charitate, disp. XIII",
+   "chapters": true,
+   "unitLabel": "XIII.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, De charitate, disp. XIII, sect. {chap}, § {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "XIII intr. § {n}",
+   "citeIntro": "{prefix}, De charitate, disp. XIII, introduction, § {n}{page}.",
+   "chapterWord": "Sectio"
+  }
+ ],
+ "layers": [
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Suárez answers a question of Aquinas's Summa theologiae differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Suárez answers this differently from Aquinas",
+   "sourceTag": "Aquinas",
+   "baseTag": "Suárez",
+   "family": "T"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "Suárez",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "U",
+    "label": "Suárez",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   },
+   {
+    "key": "T",
+    "label": "Aquinas",
+    "color": "#6a4c93",
+    "dark": "#b9a3e0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "S",
+    "label": "Seneca",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Suárez, De triplici virtute · 1621",
+  "start": "XIII.1.1",
+  "searchPlaceholder": "Search, or go to XIII.4 § 2",
+  "unitsWord": "§§",
+  "chapterWord": "Sectio",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The print numbers the §§ of a chapter in the margin. The front matter and most introductions have no numbers: the unit number counts their paragraphs.",
+  "citeUnnumbered": "",
+  "citePrefix": "Suárez, De triplici virtute (Lyon 1621)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/rpfranciscisuare00suar_6/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "TRV21": {
+    "label": "Lyon 1621",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:18|XVIII)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "XVIII.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:13|XIII)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "XIII.{1}.{2}"
+   }
+  ]
+ }
+}
