@@ -71,6 +71,9 @@ def runs():
                 add(u, toks[f0][1], toks[lastL][2], 'la', t)
             k = max(j, k + 1)
     return out
+# corrections after the readers: r840 is the Greek of gap G512, whose last word the errata of 1652 correct (ποκοὶ r. ἀσκοί, erratum 18)
+FIX = {'r840': {'text': 'κενέης οἰήσιος ἔμπλεοὶ ἀσκοί', 'translation': 'wineskins full of empty conceit',
+                'note': "Timon of Phlius on the dogmatic philosophers (κενεῆς οἰήσιος ἔμπλεοι ἀσκοί). The print has ποκοὶ; the errata of 1652 read ἀσκοί."}}
 NAME = {'la': ('Latin', 'LATIN'), 'grc': ('Greek', 'GREEK'), 'he': ('Hebrew', 'HEBREW')}
 mode, D = sys.argv[1], sys.argv[2]
 if mode == 'batches':
@@ -88,6 +91,7 @@ else:
     for f in sorted(glob.glob(D + '/out/g*.json')):
         for x in json.load(open(f)).get('glosses', []):
             r = R.get(x.get('id'))
+            if r and r['id'] in FIX: r = dict(r, text=FIX[r['id']]['text']); x = dict(x, **{k: v for k, v in FIX[r['id']].items() if k != 'text'})
             if not r or not (x.get('translation') or '').strip() or x.get('skip'): st['dropped'] += 1; continue
             g = {'unit': r['unit'], 'at': [[r['part'], r['at'][0], r['at'][1]]], 'lang': x.get('lang') or r['lang'], 'text': r['text'], 'translation': x['translation'].strip()}
             src = (x.get('source') or '').strip()

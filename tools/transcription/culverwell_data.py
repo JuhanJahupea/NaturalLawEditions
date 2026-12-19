@@ -335,6 +335,9 @@ def apply_errata(sec_list):
         s['html'] = s['html'][:hs] + lead + '<span class="v73" data-v="%s">%s</span>' % (vid, esc(new_words.strip())) + trail + s['html'][he:]
         corr.append({'id': vid, 'unit': None, 'type': 'erratum', 'erratum': e['erratum'], 'old': old_words, 'gaps': gone, 'sure': e['sure'], 'note': e.get('note', '')})
         applied.append(e['n'])
+        # an erratum on the last word of a gap reading (E18 in G512): the reading's span closes before it, as the viewer has it
+        s['html'] = re.sub(r'(<span class="v73" data-v="G\d+">[^<]*)(<span class="v73" data-v="E\d+">[^<]*</span>)</span>', r'\1</span>\2', s['html'])
+        assert not re.search(r'<span class="v73"[^>]*>[^<]*<span class="v73"', s['html']), (e['n'], 'nested spans')
 
 
 # ---------- sections ----------

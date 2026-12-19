@@ -4,4 +4,4 @@ Converted by `tools/convert_culverwell_light_of_nature_1652.py` from `texts/culv
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 882132 | `b515cfa979022c2e09581fd702abb206d49f56458ad5496dd08d943957482eb6` |
+| `data.json` | 882700 | `6aede57b17c439d3ddabb73cce414f8c1b9c891ea0405d5ef04fb17f8971a9f9` |
