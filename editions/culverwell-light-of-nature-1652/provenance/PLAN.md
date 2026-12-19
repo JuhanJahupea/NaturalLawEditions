@@ -61,4 +61,4 @@ See `CHANGELOG.md` 1.0: Latin reuse tables (53 rows), Suárez parallels (96 rows
 - [x] 5. Divergences
 - [x] 6. Incoming links (none)
 - [x] 7. Build; checks; changelog
-- [x] Cost
+- [x] Cost: 43 agents, 17.0M tokens with cache reads, $28.12 at API prices (second reading by Claude Opus $17.83)
