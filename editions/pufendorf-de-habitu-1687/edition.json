@@ -1,0 +1,158 @@
+{
+  "format": "nle-edition/1",
+  "id": "pufendorf-de-habitu-1687",
+  "version": "1.0",
+  "changed": "2026-12-19",
+  "author": "Samuel Pufendorf",
+  "title": "De habitu religionis christianae ad vitam civilem, liber singularis. Accedunt Animadversiones ad aliqua loca è Politica Adriani Houtuyn",
+  "short": "De habitu religionis · 1687",
+  "imprint": "Bremae [Bremen]: sumptibus Anthonii Guntheri Schwerdfegeri, 1687",
+  "date": "1687",
+  "lang": "la",
+  "witness": {
+    "copy": "Biblioteca Nazionale Centrale, Rome, Google scan, archive.org bub_gb_K5UKOICcYckC",
+    "contents": "The title page (scan 5), the dedication to Friedrich Wilhelm, Elector of Brandenburg (7–20), the Epitome (pp. 1–4, scans 21–24), the text, the opening paragraph and §§ 1–54 (pp. 5–195, scans 25–215), and the appendix, Animadversiones ad aliqua loca è Politica contracta Adriani Houtuyn (pp. 196–224, scans 216–244).",
+    "note": "The first edition. The print has no \"§. 36.\": § 35 runs on to § 37; the Epitome lists § 36 (An in Ecclesia opus sit judice controversiarum?) and its side note stands on p. 112. There is no unit S.36. Crull's English (1698) has no § 36 either."
+  },
+  "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/pufendorf-de-habitu-1687/HAB87.json), every page read twice. Reading text with long s as s, the swash J before a consonant as I, line-end hyphens joined, the quotation marks at line ends dropped, no space before a colon, semicolon, question or exclamation mark; spelling, tildes, \"q;\", \"qv\" and italics as printed. Running heads, signatures and catchwords are left out. Side notes stand as the unit's margin text. Marks of doubt in brackets: [?] a letter, [...] lost letters, [word?] a reading from the sense, where blots cover the print.",
+  "text": "text.json",
+  "aliases": {},
+  "reuse": {
+    "baseTag": "Pufendorf",
+    "sourceLabel": "source",
+    "families": [
+      {
+        "key": "P",
+        "label": "Pufendorf",
+        "color": "#6a4c93",
+        "dark": "#b9a1e0"
+      },
+      {
+        "key": "G",
+        "label": "Grotius",
+        "color": "#2f6b4f",
+        "dark": "#7cc4a0"
+      }
+    ]
+  },
+  "viewer": {
+    "brand": "Pufendorf, De habitu religionis · 1687",
+    "start": "S.0",
+    "searchPlaceholder": "Search, or go to § 12, app 3, epit",
+    "unitsWord": "§§",
+    "chapterWord": "Caput",
+    "unnumberedLabel": "no number in the print",
+    "unnumberedTitle": "The print numbers neither the opening paragraph (0) nor the paragraphs of the appendix; the number counts them (0 for the opening).",
+    "citeUnnumbered": " (unnumbered in 1687)",
+    "citePrefix": "Pufendorf, De habitu religionis christianae ad vitam civilem (Bremen 1687)",
+    "citePage": ", p. {printed}",
+    "pageLink": {
+      "url": "https://archive.org/details/bub_gb_K5UKOICcYckC/page/n{leaf}/mode/1up",
+      "title": "Open the scan of the same page (p. {printed})"
+    },
+    "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+    "volumes": {
+      "HAB87": {
+        "label": "Rome copy",
+        "pageMark": ""
+      }
+    },
+    "goto": [
+      {
+        "re": "^tit(?:ulus)?$",
+        "id": "Tit"
+      },
+      {
+        "re": "^ded",
+        "id": "Ded"
+      },
+      {
+        "re": "^epit(?:ome)?$",
+        "id": "Epit"
+      },
+      {
+        "re": "^app(?:endix)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+        "id": "App.{1}"
+      },
+      {
+        "re": "^(?:§\\s*)?(\\d+)$",
+        "id": "S.{1}"
+      }
+    ]
+  },
+  "divisions": [
+    {
+      "key": "Tit",
+      "label": "Titulus",
+      "chapterTitle": "Titulus",
+      "unitLabel": "Titulus",
+      "unitMark": "",
+      "cite": "{prefix}, title page{page}."
+    },
+    {
+      "key": "Ded",
+      "label": "Dedicatio",
+      "chapterTitle": "Dedicatio ad Fridericum Wilhelmum, Electorem Brandenburgicum",
+      "unitLabel": "Dedicatio",
+      "unitMark": "",
+      "cite": "{prefix}, dedication{page}."
+    },
+    {
+      "key": "Epit",
+      "label": "Epitome",
+      "chapterTitle": "Epitome",
+      "unitLabel": "Epitome",
+      "unitMark": "",
+      "cite": "{prefix}, Epitome{page}."
+    },
+    {
+      "key": "S",
+      "label": "De habitu religionis",
+      "chapterTitle": "De habitu religionis christianae ad vitam civilem",
+      "unitLabel": "§ {n}",
+      "unitMark": "§",
+      "cite": "{prefix}, § {n}{unnum}{page}.",
+      "railUnits": true
+    },
+    {
+      "key": "App",
+      "label": "Appendix in Houtuyn",
+      "chapterTitle": "Appendix: Animadversiones ad aliqua loca è Politica contracta Adriani Houtuyn",
+      "unitLabel": "App. ¶ {n}",
+      "unitMark": "¶",
+      "cite": "{prefix}, appendix, ¶ {n}{unnum}{page}.",
+      "railUnits": true
+    }
+  ],
+  "layers": [
+    {
+      "id": "english",
+      "file": "layers/english.json",
+      "kind": "translation",
+      "label": "English",
+      "panelNote": "Of the Nature and Qualification of Religion, in Reference to Civil Society, translated by Jodocus Crull (London, 1698), as keyed by EEBO-TCP (A56257), p. {page}. The keyers' gaps are read from the 1698 print. Crull's dedication to Lord Craven is left out. Crull does not translate Pufendorf's dedication. Sentence alignment by machine.",
+      "toggle": false
+    },
+    {
+      "id": "glosses",
+      "file": "layers/glosses.json",
+      "kind": "glosses",
+      "label": "Translations",
+      "default": true,
+      "tooltip": "English translations of the Greek in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+    },
+    {
+      "id": "divergences",
+      "file": "layers/divergences.json",
+      "kind": "comments",
+      "label": "Divergences",
+      "default": true,
+      "tooltip": "Places where Pufendorf answers a question of Grotius's De iure belli ac pacis differently. Shown as notes under the section.",
+      "chip": "≠",
+      "chipTitle": "Pufendorf answers this differently from Grotius",
+      "sourceTag": "Grotius",
+      "baseTag": "Pufendorf",
+      "family": "G"
+    }
+  ]
+}

@@ -79,7 +79,38 @@ No. is the number in `docs/nlec-titles.json`.
 
 ### B. The rest of the series
 
-Order to be proposed when group A is done.
+Order proposed 2026-12-19, when group A was done, by the criteria above. Pufendorf's two Latin works on religion and the state come first: they draw on *De officio*, the *Elementorum*, Grotius and Hobbes, and Thomasius answers them. Hutcheson's two English treatises follow: the *System* already reads them (41 rows from the archive.org OCR). The church-and-state group then runs on through Thomasius, Grotius's *De veritate*, Bellarmine and Bayle. The Scottish moral philosophers, Pufendorf's political and historical works, and the history, law and criticism group follow. Marcus Aurelius and Hutcheson's *Correspondence* come last.
+
+| Rank | No. | Book | Base (to debate at step 0) | Done in the collection |
+|---|---|---|---|---|
+| 16 | 4 | Pufendorf, *De habitu religionis christianae ad vitam civilem* (1687) | Bremen 1687 | Working edition 1.0, 2026-12-19, of the first edition with the appendix against Houtuyn (`editions/pufendorf-de-habitu-1687/`). 239 pages transcribed and read twice, 67 units. Crull's English (1698) from the EEBO-TCP text, its 271 gaps read from the 1698 scans; 64 translation flags. No reuse: Pufendorf names neither Grotius nor his own books, and no wording is shared. 1 divergence from Grotius. 17 Greek glosses. No incoming links. $35. |
+| 17 | 5 | Pufendorf, *Jus feciale divinum* (1695) | Lübeck 1695 | Nothing. |
+| 18 | 9 | Hutcheson, *Inquiry into the Original of Our Ideas of Beauty and Virtue* (1725) | London 1725, 1726 or 1738 | archive.org OCR of 1726 as a source of the *System*. |
+| 19 | 2 | Hutcheson, *Essay on the Nature and Conduct of the Passions and Affections* (1728) | London 1728 or 1742 | archive.org OCR of 1730 as a source of the *System*. |
+| 20 | 17 | Hutcheson, *Logicae compendium*, *Synopsis metaphysicae*, *De naturali hominum socialitate* | Glasgow 1756, 1744, 1730 | Nothing. |
+| 21 | 23 | Thomasius, essays and disputations on church and state | the first prints | Nothing. |
+| 22 | 33 | Grotius, *De veritate religionis christianae* (1627) | to debate | Nothing. |
+| 23 | 34 | Bellarmine, *De laicis*; *De potestate summi pontificis* | the first prints | Nothing. |
+| 24 | 15 | Bayle, *Commentaire philosophique* (1686–88) | Amsterdam 1686–88 | Nothing. |
+| 25 | 11 | Turnbull, *Principles of Moral and Christian Philosophy* (1740) | London 1740 | Nothing. |
+| 26 | 6 | Fordyce, *Elements of Moral Philosophy* (1754) | London 1754 | Nothing. |
+| 27 | 12 | Kames, *Essays on the Principles of Morality and Natural Religion* (1751) | Edinburgh 1751 | Nothing. |
+| 28 | 7 | Turnbull, *Observations upon Liberal Education* (1742) | London 1742 | Nothing. |
+| 29 | 36 | Turnbull, *Education for Life* (correspondence and writings) | to debate | Nothing. |
+| 30 | 27 | Pufendorf, *De statu imperii Germanici* (1667) | Geneva [The Hague] 1667 | Nothing. |
+| 31 | 35 | Pufendorf, *Einleitung zu der Historie* (1682) | Frankfurt 1682 | Nothing. |
+| 32 | 37 | Kames, *Principles of Equity* (1760) | Edinburgh 1760 | Nothing. |
+| 33 | 40 | Kames, *Historical Law-Tracts* (1758) | Edinburgh 1758 | Nothing. |
+| 34 | 21 | Millar, *Origin of the Distinction of Ranks* (1771) | London 1771 or 1779 | Nothing. |
+| 35 | 22 | Millar, *Historical View of the English Government* (1787) | London 1787 | Nothing. |
+| 36 | 26 | De Lolme, *Constitution de l'Angleterre* (1771) | Amsterdam 1771 | Nothing. |
+| 37 | 13 | Kames, *Elements of Criticism* (1762) | Edinburgh 1762 | Nothing. |
+| 38 | 25 | Kames, *Sketches of the History of Man* (1774) | Edinburgh 1774 | Nothing. |
+| 39 | 19 | Mackintosh, *Vindiciae Gallicae* (1791) | London 1791 | Nothing. |
+| 40 | 30 | Marcus Aurelius, Hutcheson and Moor's translation (1742) | Glasgow 1742 | Nothing. |
+| 41 | 41 | Hutcheson, *Correspondence and Occasional Writings* | to debate | Nothing. |
+
+The groups as first listed:
 - Church and state: Pufendorf's *De habitu religionis* (no. 4) and *Jus feciale divinum* (no. 5); Thomasius's essays (no. 23); Bellarmine (no. 34); Grotius's *De veritate* (no. 33); Bayle (no. 15).
 - Pufendorf's political and historical works: *De statu imperii Germanici* (no. 27), *Einleitung zu der Historie* (no. 35).
 - The Scottish moral philosophers: Hutcheson (nos. 2, 9, 17, 41), Turnbull (nos. 7, 11, 36), Fordyce (no. 6), Kames's *Essays* (no. 12).
