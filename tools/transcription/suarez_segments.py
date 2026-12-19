@@ -3,6 +3,7 @@
 # (justinian.json, justinian_sources.py), Aquinas's Summa theologiae (aquinas.json, aquinas_sources.py), and Suárez's own earlier
 # text in the collection: the Defensio fidei (1613) against the De legibus (1612); the De triplici virtute (1621) against both.
 # Bases jbp, cum, car: Grotius 1646, Cumberland 1672 and Carmichael 1724 against the three Suárez texts (incoming links).
+# Base ln: Culverwell 1652 against the three Suárez texts, Grotius 1646 and the classical and legal sources.
 import os, json
 from paths import ROOT, WORK
 CL = ('CIC', 'SEN', 'DIG', 'INST', 'COD', 'STH')
@@ -12,10 +13,13 @@ BASES = {'leg': {'ed': 'suarez-de-legibus-1612', 'src': CL, 'gold': True},
          # incoming links: later works in the collection that cite Suárez, against his three texts
          'jbp': {'ed': 'grotius-de-jure-belli-1646', 'src': ('LEG', 'DFI', 'TRV'), 'gold': False},
          'cum': {'ed': 'cumberland-de-legibus-1672', 'src': ('LEG', 'DFI', 'TRV'), 'gold': False},
-         'car': {'ed': 'carmichael-supplementa-1724', 'src': ('LEG', 'DFI', 'TRV'), 'gold': False}}
+         'car': {'ed': 'carmichael-supplementa-1724', 'src': ('LEG', 'DFI', 'TRV'), 'gold': False},
+         # Culverwell 1652: the Latin he quotes in his English, against Suárez, Grotius 1646 and the classical and legal sources
+         'ln': {'ed': 'culverwell-light-of-nature-1652', 'src': ('LEG', 'DFI', 'TRV', 'JBP') + CL, 'gold': False}}
 EDS = {'LEG': ('suarez-de-legibus-1612', 'Suárez, De legibus (1612)'),
        'DFI': ('suarez-defensio-fidei-1613', 'Suárez, Defensio fidei (1613)'),
-       'TRV': ('suarez-de-triplici-virtute-1621', 'Suárez, De triplici virtute (1621)')}
+       'TRV': ('suarez-de-triplici-virtute-1621', 'Suárez, De triplici virtute (1621)'),
+       'JBP': ('grotius-de-jure-belli-1646', 'Grotius, De iure belli ac pacis (1646)')}
 OWN = tuple(EDS)
 def segments(base):
     want = BASES[base]['src']; seg = []

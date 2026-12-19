@@ -248,6 +248,19 @@
       "lang": "la",
       "status": "working edition",
       "menu": "Suárez, De triplici virtute 1621"
+    },
+    {
+      "id": "culverwell-light-of-nature-1652",
+      "path": "editions/culverwell-light-of-nature-1652/",
+      "author": "Nathanael Culverwell",
+      "authorShort": "Culverwell",
+      "title": "An Elegant and Learned Discourse of the Light of Nature",
+      "short": "Light of Nature · 1652",
+      "imprint": "London: printed by T. R. and E. M. for John Rothwell, 1652",
+      "date": "1652",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "Culverwell, Light of Nature 1652"
     }
   ],
   "texts": [
@@ -1442,6 +1455,50 @@
       "path": "reuse/suarez-de-triplici-virtute-1621__cicero-latin.json",
       "from": "suarez-de-triplici-virtute-1621",
       "to": "cicero-latin",
+      "rows": 1
+    },
+    {
+      "path": "reuse/culverwell-light-of-nature-1652__suarez-de-legibus-1612.json",
+      "from": "culverwell-light-of-nature-1652",
+      "to": "suarez-de-legibus-1612",
+      "rows": 118,
+      "toLayer": "The suarez-de-legibus-1612 edition's transcription (editions/suarez-de-legibus-1612/text.json)."
+    },
+    {
+      "path": "reuse/culverwell-light-of-nature-1652__grotius-de-jure-belli-1646.json",
+      "from": "culverwell-light-of-nature-1652",
+      "to": "grotius-de-jure-belli-1646",
+      "rows": 7,
+      "toLayer": "The grotius-de-jure-belli-1646 edition's transcription (editions/grotius-de-jure-belli-1646/text.json)."
+    },
+    {
+      "path": "reuse/culverwell-light-of-nature-1652__aquinas-summa-latin.json",
+      "from": "culverwell-light-of-nature-1652",
+      "to": "aquinas-summa-latin",
+      "rows": 3
+    },
+    {
+      "path": "reuse/culverwell-light-of-nature-1652__cicero-latin.json",
+      "from": "culverwell-light-of-nature-1652",
+      "to": "cicero-latin",
+      "rows": 14
+    },
+    {
+      "path": "reuse/culverwell-light-of-nature-1652__seneca-latin.json",
+      "from": "culverwell-light-of-nature-1652",
+      "to": "seneca-latin",
+      "rows": 4
+    },
+    {
+      "path": "reuse/culverwell-light-of-nature-1652__digest-latin.json",
+      "from": "culverwell-light-of-nature-1652",
+      "to": "digest-latin",
+      "rows": 2
+    },
+    {
+      "path": "reuse/culverwell-light-of-nature-1652__institutes-latin.json",
+      "from": "culverwell-light-of-nature-1652",
+      "to": "institutes-latin",
       "rows": 1
     }
   ],

@@ -1,0 +1,3028 @@
+{
+ "format": "nle-pass/1",
+ "edition": "culverwell-light-of-nature-1652",
+ "text": "suarez-de-legibus-1612",
+ "date": "2026-12-19",
+ "textLayer": "The collection's edition suarez-de-legibus-1612: vision transcription of the Boston College copy of Coimbra 1612 (texts/suarez-de-legibus-1612/).",
+ "table": {
+  "pass": "editions/culverwell-light-of-nature-1652/passes/suarez-de-legibus-1612.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/suarez_shared.py; six words for the editions of the collection)",
+   "F": "Near each mention of Suárez that no S row covers, word stems against the named work (tools/transcription/suarez_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop",
+   "P": "Parallels, English against Latin: for each unit of chapters IV-X, the De legibus sections of the matching chapters nearest by shared stems and those the S rows name; read by Claude Sonnet, who quotes both passages (tools/transcription/culverwell_suarez.py, LEAN_PARALLEL_PROMPT_CULVERWELL.md)"
+  },
+  "description": "Culverwell's quotations and paraphrases of Suárez's De legibus in the Discourse of the Light of Nature (1652). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Suárez)"
+ },
+ "rows": [
+  {
+   "id": 1000,
+   "unit": "IV.1",
+   "at": [
+    [
+     "t",
+     193,
+     295
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.1.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Lex est quaedam regula & mensura, secundum quam inducitur aliquis ad agendum, vel ab agendo retrahitur",
+   "source": "Lex est quædam regula, & mensura, secundum quam inducitur aliquis ad agendum, vel ab agendo retrahitur",
+   "reason": "15 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.1.1",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Aquinas's definition quoted as Suárez gives it, with Suárez's objection following.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 30001,
+   "unit": "IV.1",
+   "at": [
+    [
+     "t",
+     297,
+     470
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.1.1",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "P",
+   "passage": "But Suarez is offended with the latitude of this definition, and esteems it too spreading and comprehensive, as that which extends to all Naturals, I, and to Artificials too",
+   "source": "Quæ descriptio nimis lata, & generalis videtur: sic enim lex non solùm in hominibus, seu rationalibus creaturis, sed etiam in reliquis locum habebit",
+   "links": [],
+   "toUnit": "I.1.1"
+  },
+  {
+   "id": 30002,
+   "unit": "IV.1",
+   "at": [
+    [
+     "t",
+     1018,
+     1100
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.1.3",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "Thus he tells us of Νόμος θανάτου, & Νόμος ἁμαρτίας, though sin be properly ἀνομία",
+   "source": "cum inclinationem sentientis appetitus legẽ mẽbrorum, & legem peccati appellat ad Rom. 7.",
+   "links": [],
+   "toUnit": "I.1.3"
+  },
+  {
+   "id": 30003,
+   "unit": "IV.1",
+   "at": [
+    [
+     "t",
+     1102,
+     1184
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.1.4",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "Thus he mentions Legem membrorum, the same which the Schoolmen call Legem fomitis.",
+   "source": "& ideò à Paulo lex membrorum vocata est, quia membris corporis specialiter dominatur",
+   "links": [],
+   "toUnit": "I.1.4"
+  },
+  {
+   "id": 1001,
+   "unit": "IV.2",
+   "at": [
+    [
+     "t",
+     92,
+     228
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.1.5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "mensura quaedam actuum moralium, it à ut per conformitatem ad illam, Rectitudinem moralem habeant, & si ab illa discordent, obliqui sint",
+   "source": "mensura quædam actuum moralium, itavt per conformitatem ad illam, rectitudinem moralem habeant, & si ab illa discordẽt, obliqui sint",
+   "reason": "17 words shared in a run (coverage 0.85).",
+   "links": [],
+   "toUnit": "I.1.5",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Suárez's own refined definition quoted word for word and named.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 30004,
+   "unit": "IV.3",
+   "at": [
+    [
+     "t",
+     409,
+     512
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.1.1",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "But yet this does not sufficiently paint out the being of a Law, to say that 'tis only regula & mensura",
+   "source": "Quæ descriptio nimis lata, & generalis videtur",
+   "links": [],
+   "toUnit": "I.1.1"
+  },
+  {
+   "id": 30005,
+   "unit": "IV.3",
+   "at": [
+    [
+     "t",
+     518,
+     691
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.1.5",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "P",
+   "passage": "Suarez himself is so ingenuous as to tell us that he cannot rest satisfied with this description, which he drew but with a coale as a rudiment rather then a full portraiture",
+   "source": "atq́ue ita restringenda est D. Thomæ descriptio",
+   "links": [],
+   "toUnit": "I.1.5"
+  },
+  {
+   "id": 30006,
+   "unit": "IV.4",
+   "at": [
+    [
+     "t",
+     314,
+     420
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.5.10",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "his second thoughts limit and contract it more, and tell us that a Law is Δόγμα πόλεως, Decretum civitatis",
+   "source": "Similiter adduci possunt Philosophi dicentes, legem esse, decretum, & institutum ciuitatis, vt est apud Plat. d. Dialog. Minos",
+   "links": [],
+   "toUnit": "I.5.10"
+  },
+  {
+   "id": 30007,
+   "unit": "IV.4",
+   "at": [
+    [
+     "t",
+     1774,
+     1884
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.1.6",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "Whereas turpe praeceptum non est lex, sed iniquitas, for obligation that's the very forme and essence of a Law",
+   "source": "turpe præceptum non esse legem, sed iniquitatem",
+   "links": [],
+   "toUnit": "I.1.6"
+  },
+  {
+   "id": 30008,
+   "unit": "IV.5",
+   "at": [
+    [
+     "t",
+     55,
+     172
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.4.3",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "P",
+   "passage": "That he did not lay stresse enough upon that binding vertue, which is the very sinew, nay the life and soul of a Law.",
+   "source": "quia lex dicitur, quæ habet vim proximã mouendi, & obligandi subditos",
+   "links": [],
+   "toUnit": "I.4.3"
+  },
+  {
+   "id": 1002,
+   "unit": "IV.8",
+   "at": [
+    [
+     "t",
+     15,
+     70
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.12.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "est ordinatio rationis ad bonum commune ab eo qui curam",
+   "source": "est ordinatio rationis ad bonum commune ab eo, qui curam",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.12.3",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Definition of law as in Suárez I.12.3 (from Aquinas), with promulgata following.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 30009,
+   "unit": "IV.8",
+   "at": [
+    [
+     "t",
+     103,
+     233
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.12.3",
+   "page": "",
+   "inNote": false,
+   "label": "translation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "P",
+   "passage": "It is a rational Ordinance for the advancing of publike good, made known by that power, which has care and tuition of the publike.",
+   "source": "Lex est ordinatio rationis ad bonum commune ab eo, qui curam cõmunitatis habet, promulgata.",
+   "links": [],
+   "toUnit": "I.12.3"
+  },
+  {
+   "id": 1003,
+   "unit": "IV.9",
+   "at": [
+    [
+     "t",
+     87,
+     159
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.12.5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Lex est commune praeceptum,  justum ac stabile, sufficienter promulgatum",
+   "source": "Lex est commune præceptum, iustũ, ac stabile sufficienter promulgatũ",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.12.5",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Suárez's own short definition, quoted and attributed to him.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 30010,
+   "unit": "IV.9",
+   "at": [
+    [
+     "t",
+     161,
+     254
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.12.5",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "P",
+   "passage": "A Law is a publike command, a just and immovable command, lifting up its voice like a trumpet",
+   "source": "Lex est commune præceptum, iustũ, ac stabile sufficienter promulgatũ.",
+   "links": [],
+   "toUnit": "I.12.5"
+  },
+  {
+   "id": 30011,
+   "unit": "IV.9",
+   "at": [
+    [
+     "t",
+     475,
+     663
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.4.5",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "P",
+   "passage": "But in respect of him that is subject to the Law it does consist in actu rationis, 'tis required only that he should know it, not in actu voluntatis, it does not depend upon his obedience.",
+   "source": "de lege, prout esse potest in homine legi subiecto, certum est, consistere in actu mentis, & per se solum requirere iudicium intellectus, & nõ actũ voluntatis",
+   "links": [],
+   "toUnit": "I.4.5"
+  },
+  {
+   "id": 30012,
+   "unit": "IV.9",
+   "at": [
+    [
+     "t",
+     796,
+     912
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.4.5",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "P",
+   "passage": "His will indeed is required to the execution and fulfilling of the Law, not to the validity and existence of the Law",
+   "source": "hic enim necessarius est ad obseruationem, seu ęxequutionẽ legis, non ad existentiã eius",
+   "links": [],
+   "toUnit": "I.4.5"
+  },
+  {
+   "id": 30013,
+   "unit": "IV.10",
+   "at": [
+    [
+     "t",
+     2198,
+     2312
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.3.17",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "P",
+   "passage": "and are participations of that eternal Law, which is the spring and original of all inferiour and derivative lawes",
+   "source": "quia primordialiter omnis lex humana deriuatur aliquo modo à lege æterna",
+   "links": [],
+   "toUnit": "I.3.17"
+  },
+  {
+   "id": 30014,
+   "unit": "IV.12",
+   "at": [
+    [
+     "t",
+     3,
+     87
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.4.6",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "P",
+   "passage": "In a Law-giver, there is to be judicium & prudentia Architectonica ad ferendas leges",
+   "source": "ita in principe requiritur prudentia politica, seu architectonica ad leges ferẽdas",
+   "links": [],
+   "toUnit": "I.4.6"
+  },
+  {
+   "id": 30015,
+   "unit": "IV.14",
+   "at": [
+    [
+     "t",
+     72,
+     270
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.4.11",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "P",
+   "passage": "after a sincere aime at publick good, and a clear discovery of the best means to promote it, there comes then a fixt and sacred resolution; Volumus & statuimus, this speaks the will of the Law-giver",
+   "source": "post electionem, seu actum voluntatis, quo determinatè, & efficaciter quis vult aliquid operari ad extra",
+   "links": [],
+   "toUnit": "I.4.11"
+  },
+  {
+   "id": 30016,
+   "unit": "IV.15",
+   "at": [
+    [
+     "t",
+     151,
+     218
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.4.12",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "P",
+   "passage": "as none can desire an unknown good, so none can obey an unknown Law",
+   "source": "quia aliàs non posset voluntas principis obligare subditũ, quia non innotesceret illi",
+   "links": [],
+   "toUnit": "I.4.12"
+  },
+  {
+   "id": 30017,
+   "unit": "IV.15",
+   "at": [
+    [
+     "t",
+     326,
+     568
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "I.4.4",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "But whether it be required to the publishing of a Law that it should be in way of writing, which is more fixt and durable, or whether the manifestation of it in a Vocal and Oral manner will suffice, (which yet is more transient and uncertain)",
+   "source": "Et eadem proportione, si lex solo verbo tradatur, quanuis sensibile verbum transeat, quatenus vero manet in memorijs hominum, lex sufficienter durare dicitur",
+   "links": [],
+   "toUnit": "I.4.4"
+  },
+  {
+   "id": 30018,
+   "unit": "V.1",
+   "at": [
+    [
+     "t",
+     280,
+     362
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.4.3",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "the Law of Nature is nothing but participatio Legis aeternae in Rationali creatura",
+   "source": "lex naturalis obligat ex diuino iure, solum quia est participatio legis æternæ",
+   "links": [],
+   "toUnit": "II.4.3"
+  },
+  {
+   "id": 30019,
+   "unit": "V.2",
+   "at": [
+    [
+     "t",
+     117,
+     225
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.3.11",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "'tis much of the same nature with those decrees of his, and that Providence which was awake from everlasting",
+   "source": "Quia prouidẽtia est ratio gubernationis rerum omniũ ex æternitate existens in mente diuina, sed hoc ipsum est lex æterna in sua generalitate sumpta",
+   "links": [],
+   "toUnit": "II.3.11"
+  },
+  {
+   "id": 1004,
+   "unit": "V.4",
+   "at": [
+    [
+     "t",
+     924,
+     974
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.1.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Omnis lex participata supponit legem per essentiam",
+   "source": "omnis lex participata supponit legem per essentiam",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.1.3",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Scholastic maxim given exactly as in Suárez II.1.3, in the same argument.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 1005,
+   "unit": "V.5",
+   "at": [
+    [
+     "t",
+     360,
+     548
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.1.2",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Hanc video sapientissimorum fuisse sontentiam, Legem nemque hominum ingeniis excogitatam, neque scitum aliquod esse Populorum, sed aeternum quiddam quod universum mundum regeret, imperandi",
+   "source": "Hanc video sapientissimorũ fuisse sententiã, legẽ neq; hominũ ingenijs excogitatã, neq; scitũ aliquod esse populorũ, sed æternũ quiddã, quod vniuersum mũdũ regeret, imperandi",
+   "reason": "19 words shared in a run (coverage 0.83).",
+   "links": [],
+   "toUnit": "II.1.2",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Cicero quoted as in Suárez II.1.2 (drops igitur, neque), same argument on eternal law.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 30020,
+   "unit": "V.5",
+   "at": [
+    [
+     "t",
+     700,
+     945
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.1.2",
+   "page": "",
+   "inNote": false,
+   "label": "translation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "P",
+   "passage": "Wise men did ever look upon a Law, not as on a spark struck from humane intellectuals, not blown up or kindled with popular breath, but they thought it an eternal light shining from God himself irradiating,  guiding and ruling the whole Universe",
+   "source": "legẽ neq; hominũ ingenijs excogitatã, neq; scitũ aliquod esse populorũ, sed æternũ quiddã, quod vniuersum mũdũ regeret, imperandi, prohibendiq; sapienttia.",
+   "links": [],
+   "toUnit": "II.1.2"
+  },
+  {
+   "id": 1006,
+   "unit": "V.9",
+   "at": [
+    [
+     "t",
+     34,
+     111
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.1.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Aeterna quaedam ratio practica totius dispositionis, & gubernationis Vniversi",
+   "source": "æterna quædam ratio practica totius dispositionis, & gubernationis vniuersi",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.1.3",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Phrase on eternal law as given in Suárez II.1.3 (from the Thomists).",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 30021,
+   "unit": "V.9",
+   "at": [
+    [
+     "t",
+     535,
+     735
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.3.3",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "but it vvas a binding determination in reference to the creature, vvhich yet in respect of all irrational beings, did only fortiter inclinare, but in respect of Rationals, it does formaliter obligare.",
+   "source": "sed lex æterna non imponitur Deo, vel personis diuinis, vt dictum est; ergo est propter creaturas; ergo dicit respectum liberũ ad illas.",
+   "links": [],
+   "toUnit": "II.3.3"
+  },
+  {
+   "id": 30022,
+   "unit": "V.10",
+   "at": [
+    [
+     "t",
+     0,
+     133
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.2.15",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "P",
+   "passage": "By this great and glorious Lavv every good action vvas commanded, and all evill vvas discountenanc'd, and forbidden from everlasting.",
+   "source": "Sic ergo nullum est opus bonum, quod sub illam legem, vt imperantem, non cadat.",
+   "links": [],
+   "toUnit": "II.2.15"
+  },
+  {
+   "id": 30023,
+   "unit": "V.10",
+   "at": [
+    [
+     "t",
+     518,
+     681
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.3.6",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "P",
+   "passage": "The life and vigour of this Lavv sprang from the vvill of God himself; from the voluntary decree of that eternal Lavv-giver, minding the publike vvelfare of being;",
+   "source": "legem æternam esse decretum liberum voluntatis Dei, statuentis ordinem seruandum",
+   "links": [],
+   "toUnit": "II.3.6"
+  },
+  {
+   "id": 30024,
+   "unit": "V.11",
+   "at": [
+    [
+     "t",
+     227,
+     394
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.3.3",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "P",
+   "passage": "For Idea est possibilium, Lex tantùm futurorum, God had before him the picture of every possibility, yet he did not intend to binde a possibility, but only a futurity.",
+   "source": "Differt enim idea ab exemplari, quod idea est merè naturalis in Deo; vnde est etiam de rebus possibilibus: exemplar autem inuoluit respectum liberum",
+   "links": [],
+   "toUnit": "II.3.3"
+  },
+  {
+   "id": 1007,
+   "unit": "V.11",
+   "at": [
+    [
+     "t",
+     557,
+     606
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.3.6",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "In Coelesti & Angelica curia voluntas Dei Lex est",
+   "source": "In cœlesti, & angelica curia voluntas Dei lex est",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.3.6",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Augustine's saying, in the same discussion of eternal law and the will of God, and he cites Suarez at once.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 30025,
+   "unit": "V.11",
+   "at": [
+    [
+     "t",
+     608,
+     815
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.3.3",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "P",
+   "passage": "And then an Idea does magìs respicere artificem, it stayes there where first it was; but a Law does Potiùs respicere subditum, it calls for the obedience of another, as Suarez does very well difference them.",
+   "source": "idea magis constituitur vt principium operãdi ex parte ipsius artificis, quam per modum pręcepti, vel impulsus respectu rei per ideam producendę",
+   "links": [],
+   "toUnit": "II.3.3"
+  },
+  {
+   "id": 30026,
+   "unit": "V.12",
+   "at": [
+    [
+     "t",
+     0,
+     97
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.3.11",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "P",
+   "passage": "Neither yet is this eternal Law the same with the providence of God, though that be eternal also.",
+   "source": "non videntur ergo distingui, vt duo attributa, sed esse idẽ, quod sub diuersis considerationibus diuersa nomina recipit.",
+   "links": [],
+   "toUnit": "II.3.11"
+  },
+  {
+   "id": 1008,
+   "unit": "V.12",
+   "at": [
+    [
+     "t",
+     134,
+     205
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.3.12",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "ad providentiam, sicut principium generale ad particulares conclusiones",
+   "source": "ad prouidentiã, sicut principium generale ad particulares conclusiones",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.3.12",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Aquinas's phrase on providence, as reported in Suárez II.3.12, followed by Suárez.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 1009,
+   "unit": "V.12",
+   "at": [
+    [
+     "t",
+     523,
+     559
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.3.12",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Lex dicit jus in communi constitutum",
+   "source": "lex dicit ius in communi constitutũ",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.3.12",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Suárez's contrast of lex and providentia, quoted and named.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 1010,
+   "unit": "V.12",
+   "at": [
+    [
+     "t",
+     573,
+     622
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.3.12",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "dicit curam quae de singulis actibus haberi debet",
+   "source": "dicit curam, quæ de singulis actibus haberi debet",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.3.12",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Same Suárez sentence, continuing the quotation.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 30027,
+   "unit": "V.13",
+   "at": [
+    [
+     "t",
+     146,
+     378
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.1.9",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "P",
+   "passage": "But that which vexes the Schoolmen most, is this, that they having required promulgation as a necessary condition to the existence of a Law, yet they cannot very easily shew how this eternal Law, should be publisht from everlasting.",
+   "source": "Tertio igitur D.Thom.suprà ad 2.conatur explicare, quomodo in illa lege non defuerit æterna promulgatio.",
+   "links": [],
+   "toUnit": "II.1.9"
+  },
+  {
+   "id": 30028,
+   "unit": "V.13",
+   "at": [
+    [
+     "t",
+     626,
+     845
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.1.11",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "P",
+   "passage": "But in God there being no variablenes nor shadow of turning, this his Law has a binding vertue as soon as it has a being, yet so as that it does not actually and formally oblige a creature till it be made known unto it:",
+   "source": "decretum Dei æternum immutabile est, & sine vlla sui mutatione pro suo tempore obligat; decretum autem hominis mutabile est",
+   "links": [],
+   "toUnit": "II.1.11"
+  },
+  {
+   "id": 30029,
+   "unit": "V.13",
+   "at": [
+    [
+     "t",
+     932,
+     1094
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.1.11",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "P",
+   "passage": "or else by the mediation of some other Law, of the Law of Nature, which is the usual and constant way that God takes for the promulgation of this his eternal Law.",
+   "source": "Ordinariè autemDeus non obligat homines per legem æternam, nisi mediante aliqua exteriori lege, quæ sit illius participatio,& significatio",
+   "links": [],
+   "toUnit": "II.1.11"
+  },
+  {
+   "id": 30030,
+   "unit": "VI.1",
+   "at": [
+    [
+     "t",
+     939,
+     1071
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.17.6",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "P",
+   "passage": "nay, sensitive beings cannot reach or aspire to so great a perfection as to be wrought upon in such an illuminative way as a Law is;",
+   "source": "lex naturalis non regulatur per conuenientiam ad naturam sensitiuam; sed ad rationalem",
+   "links": [],
+   "toUnit": "II.17.6"
+  },
+  {
+   "id": 1011,
+   "unit": "VI.1",
+   "at": [
+    [
+     "t",
+     1632,
+     1815
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.17.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Jus naturale est quod natura omnia animalia docuit, nam jus illud non solùm Humani Generis est proprium, sed omnium animalium quae in terra marique nascuntur, avium quoque commune est",
+   "source": "Ius naturale est, quod natura omnia animalia docuit: nam ius istud non solum humani generis proprium est, sed omnium animalium, quæ in terra, marique nascuntur, auium quoque commune est",
+   "reason": "26 words shared in a run (coverage 0.90).",
+   "links": [],
+   "toUnit": "II.17.3",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Digest text as Suárez II.17.3 quotes it (solum, est proprium); same argument.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 30031,
+   "unit": "VI.1",
+   "at": [
+    [
+     "t",
+     1817,
+     2040
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.17.3",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "Nay, they are so confident of it, as that they instance in several particulars, Maris & foeminae conjunctio, Liberorum procreatio, educatio, conservatio, Plurima in tutelam propriam facta, Apium respub. Columbarum conjugia.",
+   "source": "Et adhibentur exempla, vt maris, & fœminæ coniunctio, filiorum procreatio,& educatio.",
+   "links": [],
+   "toUnit": "II.17.3"
+  },
+  {
+   "id": 30032,
+   "unit": "VI.1",
+   "at": [
+    [
+     "t",
+     2041,
+     2149
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.17.5",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "P",
+   "passage": "But not only the Criticks, but the Schoolmen also do sufficiently correct the Lawyers for this their vanity;",
+   "source": "Hanc verò interpretationem iurisconsultorum reprehendit Laurentius Valla lib.4. elegantiar. cap. 48.",
+   "links": [],
+   "toUnit": "II.17.5"
+  },
+  {
+   "id": 30033,
+   "unit": "VI.2",
+   "at": [
+    [
+     "t",
+     413,
+     532
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.17.5",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "Now all that can be pleaded in the behalf of the Lawyers, is this, that they erre more in the word then in the reality.",
+   "source": "ius naturale dici commune brutis non formaliter quoad rationem iuris, & legis, sed materialiter quoad opera, quæ sub tale ius cadunt",
+   "links": [],
+   "toUnit": "II.17.5"
+  },
+  {
+   "id": 30034,
+   "unit": "VI.2",
+   "at": [
+    [
+     "t",
+     798,
+     940
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.17.5",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "P",
+   "passage": "but that there should a formal obligation lie upon Brutes; that they should be bound to the performance of natural commands in a legal manner;",
+   "source": "quia nullum est ius naturale commune hominibus, & alijs animalibus, quia bruta animalia non sunt capacia propriæ obedientiæ, aut iustitiæ, vel iniuriæ.",
+   "links": [],
+   "toUnit": "II.17.5"
+  },
+  {
+   "id": 30035,
+   "unit": "VI.5",
+   "at": [
+    [
+     "t",
+     0,
+     249
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.17.6",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "P",
+   "passage": "Let them also demurre awhile upon that argument which Suarez urges against them, that these sensitive creatures are totally defective in the most principal branches of the Law of Nature; as in the acknowledging of a Deity, in the adoring of a Deity,",
+   "source": "Hoc verò argumentũ euidentius ostenditur in præceptis colendi Deum, honorandi parentes, & proximum.",
+   "links": [],
+   "toUnit": "II.17.6"
+  },
+  {
+   "id": 30036,
+   "unit": "VI.6",
+   "at": [
+    [
+     "t",
+     211,
+     322
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.17.6",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "P",
+   "passage": "thus also that amorous Poet shews that these sensitive creatures, in respect of lust, are absolute Antinomians.",
+   "source": "in eodem opere materialiter cõmuni brutis multa prohibet lex naturalis in homine, à quibus bruta non arcentur per naturalem instinctũ, vt prohibet lex naturalis vagum concubitũ, seu fornicationem simplicem, & coniunctionem cum matre, vel sorore",
+   "links": [],
+   "toUnit": "II.17.6"
+  },
+  {
+   "id": 30037,
+   "unit": "VI.7",
+   "at": [
+    [
+     "t",
+     600,
+     743
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.17.5",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "P",
+   "passage": "can any therefore fancy that they dresse themselves by the glasse of a Law? Is it not rather a faithfulnesse to their own natural inclinations?",
+   "source": "quia bruta animalia non sunt capacia propriæ obedientiæ, aut iustitiæ, vel iniuriæ.",
+   "links": [],
+   "toUnit": "II.17.5"
+  },
+  {
+   "id": 30038,
+   "unit": "VI.14",
+   "at": [
+    [
+     "t",
+     923,
+     993
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.17.6",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "P",
+   "passage": "from whence it also flows that the Law of Nature is built upon Reason.",
+   "source": "lex naturalis non regulatur per conuenientiam ad naturam sensitiuam; sed ad rationalem",
+   "links": [],
+   "toUnit": "II.17.6"
+  },
+  {
+   "id": 30039,
+   "unit": "VI.15",
+   "at": [
+    [
+     "t",
+     0,
+     130
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.4",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "P",
+   "passage": "There is some good so proportionable and nutrimental to the being of man, and some evil so venemous and destructive to his nature,",
+   "source": "in qua conuenientia, vel disconuenientia actus liberi ad ipsam naturã rationalẽ vt talis est, constituit honestatẽ, vel turpitudinem",
+   "links": [],
+   "toUnit": "II.5.4"
+  },
+  {
+   "id": 30040,
+   "unit": "VI.15",
+   "at": [
+    [
+     "t",
+     276,
+     455
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.1",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "P",
+   "passage": "There is so much harmony in some actions, as that the soul must needs dance at them, and there is such an harsh discord and jarring in others, as that the soul cannot endure them.",
+   "source": "quatenus ratione talis essentię, quam habet, quædam sunt illi conuenientia, & alia disconuenientia",
+   "links": [],
+   "toUnit": "II.5.1"
+  },
+  {
+   "id": 30041,
+   "unit": "VI.16",
+   "at": [
+    [
+     "t",
+     68,
+     257
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.1",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "P",
+   "passage": "Jus naturale est dictatum Rectae Rationis, indicans, actui alicui, ex ejus convenientia vel disconvenientia cum ipsa natura Rationali, inesse Moralem turpitudinem, aut necessitatem Moralem;",
+   "source": "rationalem naturam dupliciter spectari posse, vno modum secundum se, id est, quatenus ratione talis essentię, quam habet, quædam sunt illi conuenientia, & alia disconuenientia",
+   "links": [],
+   "toUnit": "II.5.1"
+  },
+  {
+   "id": 30042,
+   "unit": "VI.16",
+   "at": [
+    [
+     "t",
+     644,
+     761
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.8",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "P",
+   "passage": "and so plainly shewing that God stampt and seal'd the one with his command, and branded the other with his disliking.",
+   "source": "Ergo ratio naturalis, quę indicat, quid sit per se malum, vel bonum homini, consequenter indicat, esse secundum diuinam volũtatem, vt vnum fiat, & aliud vitetur.",
+   "links": [],
+   "toUnit": "II.6.8"
+  },
+  {
+   "id": 30043,
+   "unit": "VI.17",
+   "at": [
+    [
+     "t",
+     2450,
+     2582
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.9.11",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "P",
+   "passage": "and in that of the Sabbath there is given an exposition of it, because in all its circumstances it was not founded in Natural Light.",
+   "source": " Theologi duo distinguũt, sc. cultum Dei, & circunstãtiam diei sabbati; & primũ dicũt, esse effectũ legis naturalis; nõ verò secundum",
+   "links": [],
+   "toUnit": "II.9.11"
+  },
+  {
+   "id": 1012,
+   "unit": "VI.20",
+   "at": [
+    [
+     "t",
+     479,
+     610
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.11",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Est quidem vera lex Recta Ratio, Naturae congruens, diffusa in omnes, constans, sempiterna; quae vocet ad officium jubendo, vetando",
+   "source": "Est quidem vera lex recta ratio naturæ congruens, diffusa in omnes, constans, sempiterna, quæ vocet ad officium, iubendo, vetando",
+   "reason": "19 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.5.11",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Suárez only cites the opening via Lactantius; Culverwell gives the whole Cicero passage, so the link to Suárez is uncertain.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 30044,
+   "unit": "VI.21",
+   "at": [
+    [
+     "t",
+     819,
+     1127
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.13.3",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "P",
+   "passage": "This Law never paints its face, it never changes its colour, it does not put on one Aspect at Athens and another face at Rome, but looks upon all Nations & persons with an impartial eye, it shines upon all ages and times, and conditions, with a perpetual light, it is yesterday and to day, the same for ever.",
+   "source": "At neuter illorum modorum habet locum in iure naturali. De priori patet, quia leges eius sunt necessariæ, & perpetuæ veritatis",
+   "links": [],
+   "toUnit": "II.13.3"
+  },
+  {
+   "id": 30045,
+   "unit": "VI.23",
+   "at": [
+    [
+     "t",
+     111,
+     309
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.3",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "the formality of this Law consists only in that harmony and proportion, or else that discord and disconvenience, which such and such an object, and such and such an action has with a Rational Nature",
+   "source": "ergo per conformitatem ad ipsam rationalẽ naturam; ergo ipsa natura secũdum se est lex naturalis respectu omnium",
+   "links": [],
+   "toUnit": "II.5.3"
+  },
+  {
+   "id": 30046,
+   "unit": "VI.23",
+   "at": [
+    [
+     "t",
+     311,
+     385
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.4",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "P",
+   "passage": "for, saies he, every Essence is Mensura Boni & Mali in respect of it self.",
+   "source": "Tertio in alijs naturis rerum inferiorum, mensura boni, & mali, conuenientis, & disconuenientis est vniuscuiusq́ue rei natura",
+   "links": [],
+   "toUnit": "II.5.4"
+  },
+  {
+   "id": 30047,
+   "unit": "VI.24",
+   "at": [
+    [
+     "t",
+     0,
+     254
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.4",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "P",
+   "passage": "Which, as he thinks, is plainly manifested and discovered also in corporal beings, which use to flie only from such things as are destructive to their own formes, and to embrace all such neighbourly and friendly beings as will close and comply with them.",
+   "source": "calor est disconueniens aquę, & frigus conueniens, quia aqua ex vi suæ formæ, & naturæ postulat frigus, & non calorem",
+   "links": [],
+   "toUnit": "II.5.4"
+  },
+  {
+   "id": 30048,
+   "unit": "VI.24",
+   "at": [
+    [
+     "t",
+     398,
+     631
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.1",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "P",
+   "passage": "naked Essence, though never so pure and noble, lay a Moral engagement upon it self, or binde its own being: for this would make the very same being superior to it self, as it gives a Law, and inferiour to it self, as it must obey it.",
+   "source": "hanc legem nihil aliud esse, quam ipsam naturam rationalem, vt talis est",
+   "links": [],
+   "toUnit": "II.5.1"
+  },
+  {
+   "id": 30049,
+   "unit": "VI.25",
+   "at": [
+    [
+     "t",
+     0,
+     276
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.7",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "P",
+   "passage": "So that the most high and Sovereigne being even God himself, does not subject himself to any Law; though there be some Actions also most agreeable to his Nature, and others plainly inconsistent with it, yet they cannot amount to such a power, as to lay any obligation upon him",
+   "source": "sequitur non minus propriè habere Deũ suam legem naturalẽ, quæ ipsum liget, & obliget, quam homines, quod videtur absurdum",
+   "links": [],
+   "toUnit": "II.5.7"
+  },
+  {
+   "id": 1013,
+   "unit": "VI.27",
+   "at": [
+    [
+     "t",
+     3,
+     103
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Deus non esset, vel si non uteretur Ratione, vel si non rectè judicaret de Rebus, si tamen in homine",
+   "source": "Deus non esset, vel nõ vteretur ratione, vel non rectè de rebus iudicaret, si in homine",
+   "reason": "14 words shared in a run (coverage 0.74).",
+   "links": [],
+   "toUnit": "II.6.3",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Gregory's hypothesis as reported in Suárez II.6.3, nearly word for word.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 1014,
+   "unit": "VI.27",
+   "at": [
+    [
+     "t",
+     169,
+     206
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "eandem Rationem Legis quam nunc habet",
+   "source": "eandem rationem legis, quam nunc habet",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.6.3",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Same sentence of Suárez, its conclusion.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 30050,
+   "unit": "VI.31",
+   "at": [
+    [
+     "t",
+     218,
+     360
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.15.18",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "such an intrinsecal lovelinesse in some objects as does not depend upon an external command, but by its own worth must needs win upon the Soul",
+   "source": "& è contrario præcipit bona, quatenus intrinsecam connexionem, & necessitatem habent cum natura rationali",
+   "links": [],
+   "toUnit": "II.15.18"
+  },
+  {
+   "id": 30051,
+   "unit": "VI.31",
+   "at": [
+    [
+     "t",
+     395,
+     486
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.15.4",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "P",
+   "passage": "deformity and malignity in some evill, as that Reason must needs loath it and abominate it.",
+   "source": "prorsus repugnat, ad id, quod per se, & intrinsece malum est, desinere esse malum, quia rei natura non potest mutari",
+   "links": [],
+   "toUnit": "II.15.4"
+  },
+  {
+   "id": 30052,
+   "unit": "VI.32",
+   "at": [
+    [
+     "t",
+     0,
+     153
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.7.1",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "Insomuch as that if there were no Law or Command, yet a Rational being of its own accord, out of meere love would espouse it self to such an amiable good",
+   "source": "hæc verò supponit in actu, seu obiecto honestatem, quam præcipiat, vel turpitudinem, quam prohibeat",
+   "links": [],
+   "toUnit": "II.7.1"
+  },
+  {
+   "id": 30053,
+   "unit": "VI.32",
+   "at": [
+    [
+     "t",
+     268,
+     391
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.9.4",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "P",
+   "passage": "in order to its own welfare, 'twould abhor and flie from some black evils, that spit out so much venome against its Nature.",
+   "source": "vnaquæq; res quodam modo sibi debet, vt nihil faciat suę naturę dissentaneum",
+   "links": [],
+   "toUnit": "II.9.4"
+  },
+  {
+   "id": 30054,
+   "unit": "VI.35",
+   "at": [
+    [
+     "t",
+     137,
+     292
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.11",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "P",
+   "passage": "Odium Dei, for a Being to hate the Creatour and cause of its being, if it were possible for this not to be forbidden; it were possible for it to be lawful;",
+   "source": "si odiũ Dei v.g. nõ haberet aliquã rationẽ intrinsecę malitię priorẽ ꝓ hibitione, posset nõ ꝓhiberi: Nã cur nõ poterit, si nõ est malũ de se? Ergo posset licere, vel esse honestũ, quod plane repugnat.",
+   "links": [],
+   "toUnit": "II.6.11"
+  },
+  {
+   "id": 30055,
+   "unit": "VI.35",
+   "at": [
+    [
+     "t",
+     648,
+     720
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.4",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "P",
+   "passage": "and therefore is an evil in order of Nature before the Prohibition of it",
+   "source": "honestas veritatis, & turpitudo mendacij talis est ex se, & secundum ęternam veritatem",
+   "links": [],
+   "toUnit": "II.5.4"
+  },
+  {
+   "id": 30056,
+   "unit": "VI.35",
+   "at": [
+    [
+     "t",
+     800,
+     885
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.11",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "P",
+   "passage": "Essences neither ebbe nor flow, but have in themselves a perpetual Unity and Identity",
+   "source": "Quod naturæ rerum quoad esse essentiæ sunt immutabiles, & consequenter etiã quoad cõuenientiã, vel discõuenientiã proprietatũ naturaliũ",
+   "links": [],
+   "toUnit": "II.6.11"
+  },
+  {
+   "id": 30057,
+   "unit": "VI.36",
+   "at": [
+    [
+     "t",
+     78,
+     207
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.1",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "there is such a constant conveniency and Analogy, which some objects have with its Essence, as that it cannot but encline to them",
+   "source": "Primus est, vt hoc intelligatur de ipsa natura secũdum se quatenus ratione suę essentiæ talis est, vt ei ex natura sua tales actiones sint conuenientes, & contrarię disconuenientes.",
+   "links": [],
+   "toUnit": "II.5.1"
+  },
+  {
+   "id": 30058,
+   "unit": "VI.38",
+   "at": [
+    [
+     "t",
+     430,
+     529
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.21",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "P",
+   "passage": "and of the validity and authority of this Law, as it comes from the minde and will of his Creatour.",
+   "source": "mouere autem alium ad operandum, opus voluntatis est.",
+   "links": [],
+   "toUnit": "II.6.21"
+  },
+  {
+   "id": 30059,
+   "unit": "VI.38",
+   "at": [
+    [
+     "t",
+     530,
+     789
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.22",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "P",
+   "passage": "Neither is it any eclipse or diminution of the Liberty of that first being; to say that there is some evill so foul and ill-favour'd, as that it cannot but be forbidden by him; and that there is some good so fair and eminent, as that he cannot but command it.",
+   "source": "non potuisse Deum non velle prohibere tali creaturæ actus intrinsecè malos, vel nolle præcipere honestos necessarios",
+   "links": [],
+   "toUnit": "II.6.22"
+  },
+  {
+   "id": 1015,
+   "unit": "VI.38",
+   "at": [
+    [
+     "t",
+     837,
+     946
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.22",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "licèt simpliciter libera sit ad extra, ex suppositione tamen unius, Actûs liberi, potest necessitari ad alium",
+   "source": "licèt simpliciter libera sit ad extra, tamen ex suppositione vnius actus liberi posse necessitari ad alium",
+   "reason": "14 words shared in a run (coverage 0.88).",
+   "links": [],
+   "toUnit": "II.6.22",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Suárez II.6.22 on Cajetan's point, in the same argument on God's liberty.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 30060,
+   "unit": "VI.39",
+   "at": [
+    [
+     "t",
+     104,
+     225
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.15.12",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "yet notwithstanding upon the voluntary and free precedency of one Act, we may justly conceive him necessitated to another",
+   "source": "etiam illo modo nõ esse incõueniẽs necessitari diuinam volũtatem ad illam prohibitionem ex suppositione, quod decreuit naturam humanam condere",
+   "links": [],
+   "toUnit": "II.15.12"
+  },
+  {
+   "id": 30061,
+   "unit": "VI.40",
+   "at": [
+    [
+     "t",
+     0,
+     276
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.22",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "P",
+   "passage": "Thus God has an absolute liberty and choyce, whether he will make a promise or no, but if he has made it, he cannot but fulfil it. Thus he is perfectly free, whether he will reveal his minde or no, but if he will reveal it, he cannot but speak truth, and manifest it as it is.",
+   "source": "vt si vult promittere absolutè necessitatur ad implẽdum promissum, & si vult loqui, aut reuelare, necessariò debet reuelare verum",
+   "links": [],
+   "toUnit": "II.6.22"
+  },
+  {
+   "id": 30062,
+   "unit": "VI.41",
+   "at": [
+    [
+     "t",
+     202,
+     343
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.22",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "P",
+   "passage": "and if he will provide for it, he cannot but have a perfect and indefective Providence agreeable to his own wisdome, and goodnesse, and being",
+   "source": "supposita prouidendi voluntate, non potest non habere prouidentiam perfectam, & consentaneam suæ bonitati, & sapientiæ",
+   "links": [],
+   "toUnit": "II.6.22"
+  },
+  {
+   "id": 30063,
+   "unit": "VI.41",
+   "at": [
+    [
+     "t",
+     568,
+     761
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.22",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "P",
+   "passage": "he cannot then but prohibit such acts as are intrinsecally prejudicial and detrimental to the being of it; neither can he but command such acts as are necessary to its preservation and welfare.",
+   "source": "non potuisse Deum non velle prohibere tali creaturæ actus intrinsecè malos, vel nolle præcipere honestos necessarios",
+   "links": [],
+   "toUnit": "II.6.22"
+  },
+  {
+   "id": 30064,
+   "unit": "VI.43",
+   "at": [
+    [
+     "t",
+     0,
+     303
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.7",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "P",
+   "passage": "Whence it is that every violation of this Law, is not only an injury to mans being, but ultra nativam rei malitiam, (as the Schools speak) 'tis also a vertual and interpretative contempt of that supreme Law-giver, who out of so much wisdome, love, and goodnesse did thus binde man to his own happinesse.",
+   "source": "contra legẽ naturalẽ est verè peccatũ; ergo est violatio diuini, & cœlestis mandati",
+   "links": [],
+   "toUnit": "II.6.7"
+  },
+  {
+   "id": 1016,
+   "unit": "VI.45",
+   "at": [
+    [
+     "t",
+     31,
+     162
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.12.1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "reatus ex intrinseca conditione culpae, Ità ut licèt poena per Legem non sit determinata, Arbitrio tamen competentis judicis puniri",
+   "source": "reatus ex natural[?], & intrinseca cõditione culpæ, ita vt licet pœna non esset per legẽ determinata, arbitrio competentis iudicis puniri",
+   "reason": "16 words shared in a run (coverage 0.84).",
+   "links": [],
+   "toUnit": "II.12.1",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Suárez II.12.1 quoted and named.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 30065,
+   "unit": "VI.45",
+   "at": [
+    [
+     "t",
+     537,
+     636
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.12.1",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "must be liable to such a punishment, as that glorious Law-giver shall judge fit for such an offence",
+   "source": "ad quã spectat pœnam illã taxare",
+   "links": [],
+   "toUnit": "II.12.1"
+  },
+  {
+   "id": 1017,
+   "unit": "VII.4",
+   "at": [
+    [
+     "t",
+     158,
+     200
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.7.2",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.42,
+   "status": "possible",
+   "step": "S",
+   "passage": "Quod tibi fieri non vis, alteri nè feceris",
+   "source": "quod tibi non vis, alteri ne feceris",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [],
+   "toUnit": "II.7.2",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.42,
+    "reason": "Golden-rule maxim; the list matches Suárez II.7.2 but the wording differs.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 30066,
+   "unit": "VII.5",
+   "at": [
+    [
+     "t",
+     832,
+     980
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.17.9",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "P",
+   "passage": "it does engage and oblige it, to all such commands as shall by just result, by genuine production, by kindly and evident derivation flow from these.",
+   "source": "si illatio est euidẽs ex principijs per se notis talis conclusio ad ius naturæ pertinet",
+   "links": [],
+   "toUnit": "II.17.9"
+  },
+  {
+   "id": 30067,
+   "unit": "VII.8",
+   "at": [
+    [
+     "t",
+     658,
+     786
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.7.5",
+   "page": "",
+   "inNote": false,
+   "label": "translation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "P",
+   "passage": "First, there come in the front Principia Generalia, (as some call them) per se Nota; ut Honestum est faciendum; Pravum vitandum.",
+   "source": "quædam sunt prima principia generalia morum, vt sunt illa; honestum est faciendum, prauum vitandum",
+   "links": [],
+   "toUnit": "II.7.5"
+  },
+  {
+   "id": 1018,
+   "unit": "VII.8",
+   "at": [
+    [
+     "t",
+     849,
+     906
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.7.5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "ut justitia est servanda; Deus est colendus; vivendum est",
+   "source": "vt, iustitia est seruanda, DEVS est colendus, temperatè viuendum est",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.7.5",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Suárez II.7.5's three ranks of precepts, with the same examples.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 30068,
+   "unit": "VII.8",
+   "at": [
+    [
+     "t",
+     918,
+     1074
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.7.5",
+   "page": "",
+   "inNote": false,
+   "label": "translation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "P",
+   "passage": "At length come up in the reare, conclusiones evidenter illatae, quae tamen cognosci nequeunt nisi per discursum; ut Mendacium, furtum, & similia prava esse.",
+   "source": "In tertio ordine ponimus conclusiones, quæ per euidentem illationem ex principijs naturalibus inferuntur, & non nisi per discursum cognosci possunt",
+   "links": [],
+   "toUnit": "II.7.5"
+  },
+  {
+   "id": 30069,
+   "unit": "VII.11",
+   "at": [
+    [
+     "t",
+     128,
+     255
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.7.7",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "P",
+   "passage": "Veritas Principii continetur in conclusione: so that he that questions the Conclusion, must needs also strike at the Principle.",
+   "source": "quia veritas principij in conclusione continetur, & qui vnũ præcipit, vel prohibet, necessariò prohibet id, quod in illo continetur",
+   "links": [],
+   "toUnit": "II.7.7"
+  },
+  {
+   "id": 30070,
+   "unit": "VII.11",
+   "at": [
+    [
+     "t",
+     256,
+     447
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.7.7",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "P",
+   "passage": "Nay, if we look to the notion of a Law, there is more of that to be seen in these more particular determinations, then in those more Universal notions; for Lex est proxima Regula operationum.",
+   "source": "Imò si propriè loquamur, magis exercetur lex naturalis in his principijs, vel cõclusionibus proximis, quàm in illis principijs vniuersalibus, quia lex est proxima regula operationis",
+   "links": [],
+   "toUnit": "II.7.7"
+  },
+  {
+   "id": 1019,
+   "unit": "VII.12",
+   "at": [
+    [
+     "t",
+     144,
+     273
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.7.7",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Naturae, & tendunt ad eundem finem, nimirum ad debitam conservationem, & Naturalem perfectionem, seu foelicitatem Humanae Naturae",
+   "source": "naturæ, & tendunt ad eũdem finem, nimirum ad debitam conseruationem, & naturalem perfectionem, seu felicitatem humanæ naturæ",
+   "reason": "14 words shared in a run (coverage 0.93).",
+   "links": [],
+   "toUnit": "II.7.7",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Suárez II.7.7 quoted and named.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 30071,
+   "unit": "VII.13",
+   "at": [
+    [
+     "t",
+     647,
+     874
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.15",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "P",
+   "passage": "Yet there's a great deale of difference between Natural Conscience, and the Law of Nature; for (as the School-men speak) Conscience, 'tis Dictamen Practicum in Particulari; 'tis a prosecution and application of this Natural Law",
+   "source": "consciẽtia vero dicit dictamen practicum in particulari; vnde potius est veluti applicatio legis ad particulare opus",
+   "links": [],
+   "toUnit": "II.5.15"
+  },
+  {
+   "id": 30072,
+   "unit": "VII.14",
+   "at": [
+    [
+     "t",
+     0,
+     186
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.15",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "P",
+   "passage": "Nay, Conscience sometimes does embrace only the shadow of a Law, and does engage men though erroneously to the observation of that which was never dictated by any just Legislative power.",
+   "source": "Imó conscientia non solum applicare solet veram legẽ, sed etiam existimatam; quomodo interdum datur conscientia erronea",
+   "links": [],
+   "toUnit": "II.5.15"
+  },
+  {
+   "id": 30073,
+   "unit": "VII.14",
+   "at": [
+    [
+     "t",
+     238,
+     378
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.15",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "P",
+   "passage": "but Janus-like it has a double aspect, and so looks back to what's past, as to call men to a strict accompt for every violation of this Law.",
+   "source": "consciẽtia autem etiam versatur circa ea, quæ iam facta sunt, & ideò illi tribuitur non solum ligare, sed accusare, testificari, & defendere",
+   "links": [],
+   "toUnit": "II.5.15"
+  },
+  {
+   "id": 30074,
+   "unit": "VII.16",
+   "at": [
+    [
+     "t",
+     0,
+     103
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.10.3",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "P",
+   "passage": "You know that amongst the Moralists only such acts are esteem'd Actus Humani that are Actus Voluntarii.",
+   "source": "secunda, vt liberè, & spontaneè fiat",
+   "links": [],
+   "toUnit": "II.10.3"
+  },
+  {
+   "id": 30075,
+   "unit": "VII.16",
+   "at": [
+    [
+     "t",
+     104,
+     248
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.10.3",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "P",
+   "passage": "When Nature has tuned a Rational Being, she expects that every string, every faculty should spontaneously and cheerfully sound forth his praise.",
+   "source": "vt actus fiat firmiter, prompte, ac delectabiliter",
+   "links": [],
+   "toUnit": "II.10.3"
+  },
+  {
+   "id": 30076,
+   "unit": "VII.18",
+   "at": [
+    [
+     "t",
+     255,
+     426
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.12.4",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "P",
+   "passage": "either ob defectum Potestatis & Incapacitatem Materiae, as if one should go about to give the same thing to two several Persons, the second Donation is a Moral  Non-entity",
+   "source": "quando actus prohibetur iure naturæ ob defectum potestatis, vel ob materię incapacitatem, tunc actus est nullus, & irritus ex natura sua",
+   "links": [],
+   "toUnit": "II.12.4"
+  },
+  {
+   "id": 30077,
+   "unit": "VII.18",
+   "at": [
+    [
+     "t",
+     428,
+     542
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.12.5",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "P",
+   "passage": "or else Propter Perpetuam rei indecentiam, & Turpitudinem Durantem; as in some Anomalous and incestuous marriages.",
+   "source": " quãdo actus prohibetur propter indecentiam, vel turpitudinem in materia eius inuentam, tunc etiam est irritus, quando eadẽ turpitudo dura in ipso effectu",
+   "links": [],
+   "toUnit": "II.12.5"
+  },
+  {
+   "id": 30078,
+   "unit": "VII.19",
+   "at": [
+    [
+     "t",
+     64,
+     188
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.15.30",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "P",
+   "passage": "but Nature herself does glosse upon her own Law, as in what circumstances such an Act is to be esteem'd murder, and when not",
+   "source": "præceptum negatiuum naturale prohibens talem actum, non prohibet illum abstractè, sed vt malum est, ac subinde vt versatur circa materiam talibus circunstãtijs affectum",
+   "links": [],
+   "toUnit": "II.15.30"
+  },
+  {
+   "id": 30079,
+   "unit": "VII.20",
+   "at": [
+    [
+     "t",
+     56,
+     109
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.20.1",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "Jus Gentium, Juri Naturali Propinquum & consanguineum",
+   "source": "est enim hoc ius tam propinquum naturæ",
+   "links": [],
+   "toUnit": "II.20.1"
+  },
+  {
+   "id": 30080,
+   "unit": "VII.20",
+   "at": [
+    [
+     "t",
+     169,
+     326
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.20.1",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "Now this Jus Gentium is either per similitudinem & concomitantiam, when several Nations in their distinct conditions have yet some of the same positive Lawes",
+   "source": "De alio vero modo iuris gẽtium facile explicari potest, vnde orta in illo sit magna similitudo inter gẽtes, licet aliàs per se ciuile sit.",
+   "links": [],
+   "toUnit": "II.20.1"
+  },
+  {
+   "id": 30081,
+   "unit": "VII.20",
+   "at": [
+    [
+     "t",
+     524,
+     731
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.20.1",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "P",
+   "passage": "that is, when all or many of the most refined Nations bunching and clustering together, do binde themselves by general compact, to the observation of such Lawes, as they judge to be for the good of them all.",
+   "source": "sine speciali conuentu, vel consensu omnium populorum",
+   "links": [],
+   "toUnit": "II.20.1"
+  },
+  {
+   "id": 30082,
+   "unit": "VII.21",
+   "at": [
+    [
+     "t",
+     0,
+     39
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.19.6",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "So that 'tis Jus humanum, non scriptum.",
+   "source": "Ius enim humanum duplex est, scilicet, scriptum, & non scriptũ",
+   "links": [],
+   "toUnit": "II.19.6"
+  },
+  {
+   "id": 1020,
+   "unit": "VII.21",
+   "at": [
+    [
+     "t",
+     97,
+     151
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.19.6",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Vsu exigente, & Humanis necessitatibus, Gentes humanae",
+   "source": "vsu exigente, & humanis necessitatibus, gẽtes humanæ",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.19.6",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Same words in Suárez II.19.6, whose reading and argument Culverwell follows.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 30083,
+   "unit": "VIII.1",
+   "at": [
+    [
+     "t",
+     209,
+     305
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.23",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "Promulgation being pre-requir'd as a necessary condition before a Law can be valid and vigorous.",
+   "source": "quia ad legẽ non sufficit voluntas legislatoris, nisi accedat insinuatio, seu intimatio talis voluntatis",
+   "links": [],
+   "toUnit": "II.6.23"
+  },
+  {
+   "id": 30084,
+   "unit": "VIII.1",
+   "at": [
+    [
+     "t",
+     306,
+     474
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.23",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "P",
+   "passage": "To this end therefore he has set up an Intellectual Lamp in the soul, by the light of which it can read this νόμος γραπτός, and can follow the commands of its Creatour.",
+   "source": "ipsum naturale lumen est de se sufficiens promulgatio legis naturalis",
+   "links": [],
+   "toUnit": "II.6.23"
+  },
+  {
+   "id": 30085,
+   "unit": "VIII.2",
+   "at": [
+    [
+     "t",
+     377,
+     559
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.10",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "P",
+   "passage": "Signatum est super nos lumen vultûs tui: and they do as erroneously interpret it of the light of Reason, which (say they) is Signaculum quoddam, & impressio increatae lucis in Anima.",
+   "source": "signatũ est super nos lumen vultus tui Domine: ibi enim significatur, per lumẽ rationis participare hominem legem ęternam dictãtem quid sit faciendum, quid ve vitandum",
+   "links": [],
+   "toUnit": "II.5.10"
+  },
+  {
+   "id": 30086,
+   "unit": "VIII.21",
+   "at": [
+    [
+     "t",
+     75,
+     124
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.1",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "P",
+   "passage": "Now the Law of Nature 'tis founded in Essentials.",
+   "source": "quatenus ratione talis essentię, quam habet, quædam sunt illi conuenientia, & alia disconuenientia",
+   "links": [],
+   "toUnit": "II.5.1"
+  },
+  {
+   "id": 30087,
+   "unit": "IX.1",
+   "at": [
+    [
+     "t",
+     5,
+     108
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.4",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "P",
+   "passage": "law of Nature having a firme and unshaken foundation in the necessity and conveniency of its materials,",
+   "source": "honestas veritatis, & turpitudo mendacij talis est ex se, & secundum ęternam veritatem",
+   "links": [],
+   "toUnit": "II.5.4"
+  },
+  {
+   "id": 30088,
+   "unit": "IX.2",
+   "at": [
+    [
+     "t",
+     37,
+     106
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.6",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "P",
+   "passage": "the obligation of this Law does not come from this Candle of the Lord",
+   "source": "iudicium autem illud non inducit obligationem, sed ostendit illam, quæ supponi debet",
+   "links": [],
+   "toUnit": "II.6.6"
+  },
+  {
+   "id": 30089,
+   "unit": "IX.2",
+   "at": [
+    [
+     "t",
+     223,
+     283
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.23",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "P",
+   "passage": "the Promulgation of this Law is made by the voice of Reason.",
+   "source": "ipsum naturale lumen est de se sufficiens promulgatio legis naturalis",
+   "links": [],
+   "toUnit": "II.6.23"
+  },
+  {
+   "id": 30090,
+   "unit": "IX.3",
+   "at": [
+    [
+     "t",
+     0,
+     146
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.4",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "P",
+   "passage": "In order of Nature, this Law, as all others, must be made, before it can be made known, Entity being the just Root and bottome of Intelligibility.",
+   "source": "quandoquidem ante omne iudicium sunt boni, vel mali, atq́ue adeo præcepti, vel prohibiti",
+   "links": [],
+   "toUnit": "II.5.4"
+  },
+  {
+   "id": 30091,
+   "unit": "IX.3",
+   "at": [
+    [
+     "t",
+     147,
+     305
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.2",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "P",
+   "passage": "So that Reason does not facere or ferre legem, but only invenire, as a Candle does not produce an object, but only present it to the eye, and make it visible.",
+   "source": "lex naturę non indicat Deum vt pręcipientẽ, sed indicat, quid in se bonũ vel malũ sit, sicut visio talis obiecti indicat, illud esse albũ, vel nigrũ",
+   "links": [],
+   "toUnit": "II.6.2"
+  },
+  {
+   "id": 30092,
+   "unit": "IX.4",
+   "at": [
+    [
+     "t",
+     156,
+     340
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.13",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "P",
+   "passage": "This eye of the soul 'tis to spy out all dangers and all advantages, all conveniences and disconveniences in reference to such a being, and to warne the soul in the name of its Creator",
+   "source": "non solum repręsentare naturalem disconuenientiam talis actus, vel obiecti cum rationali natura; sed etiam esse signum diuinæ voluntatis vetantis illud.",
+   "links": [],
+   "toUnit": "II.6.13"
+  },
+  {
+   "id": 30093,
+   "unit": "IX.5",
+   "at": [
+    [
+     "t",
+     1217,
+     1363
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.6.8",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "P",
+   "passage": "To obey right Reason, 'tis to be perswaded by God himself; who has furnisht and adorn'd a Rational Nature with this intrinsecal and essential Lamp",
+   "source": "quidquid contra rationẽ rectã fit, displicet Deo, & contrariũ illi placet",
+   "links": [],
+   "toUnit": "II.6.8"
+  },
+  {
+   "id": 30094,
+   "unit": "X.2",
+   "at": [
+    [
+     "t",
+     0,
+     95
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.20.1",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "P",
+   "passage": "So that by this pleasant consort of theirs you may know that the same Nature did tune them all.",
+   "source": "est tamen adeò propinqua, & adeo consentanea, vel commoda naturæ, vt facile potuerit singulas nationes ad talia iura inclinare",
+   "links": [],
+   "toUnit": "II.20.1"
+  },
+  {
+   "id": 30095,
+   "unit": "X.5",
+   "at": [
+    [
+     "t",
+     0,
+     85
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.19.2",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "P",
+   "passage": "For whatsoever is Natural and Essential is also universal in order to such a Species.",
+   "source": "Nam in vniuersalitate, & communitate ad omnes gentes naturale ius omnibus est commune",
+   "links": [],
+   "toUnit": "II.19.2"
+  },
+  {
+   "id": 30096,
+   "unit": "X.11",
+   "at": [
+    [
+     "t",
+     163,
+     345
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.20.1",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "P",
+   "passage": "That Law indeed which is peculiarly term'd Νόμιμον ἐθνικόν, Jus Gentium, has its vigor and validity from those mutual and reciprocal compacts, which they have made amongst themselves",
+   "source": "potuisse ipso vsu, & traditione in vniuerso introduci paulatim, & per successionem, propaga tionẽ, & imitationẽ mutuam populorũ sine speciali conuentu, vel consensu omnium populorum, vno tempore facto",
+   "links": [],
+   "toUnit": "II.20.1"
+  },
+  {
+   "id": 1021,
+   "unit": "XI.5",
+   "at": [
+    [
+     "t",
+     3341,
+     3400
+    ]
+   ],
+   "family": "U",
+   "work": "Suárez, De legibus (1612)",
+   "locus": "II.5.11",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "intelligentiae quam tamen ignorat pueritia, nescit infantia",
+   "source": "intelligentię, quam ignorat pueritia, nescit infantia",
+   "reason": "6 words shared in a run (coverage 0.86).",
+   "links": [],
+   "toUnit": "II.5.11",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Jerome's phrase as quoted in Suárez II.5.11, introduced by a Suárez-based argument on natural law.",
+    "date": "2026-12-19"
+   }
+  }
+ ]
+}

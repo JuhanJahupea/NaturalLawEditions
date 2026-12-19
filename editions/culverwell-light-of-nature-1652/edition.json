@@ -1,0 +1,421 @@
+{
+ "format": "nle-edition/1",
+ "id": "culverwell-light-of-nature-1652",
+ "version": "1.0",
+ "changed": "2026-12-19",
+ "author": "Nathanael Culverwell",
+ "title": "An Elegant and Learned Discourse of the Light of Nature",
+ "short": "Light of Nature · 1652",
+ "imprint": "London: printed by T. R. and E. M. for John Rothwell, 1652",
+ "date": "1652",
+ "lang": "en",
+ "witness": {
+  "copy": "Huntington Library copy (Wing C7569; EEBO image set 50910), as keyed by EEBO-TCP (A35416); scans: archive.org bim_early-english-books-1641-1700_an-elegant-and-learned-d_culverwell-nathaniel_1652",
+  "contents": "The title page, William Dillingham's dedication to Anthony Tuckney and the Fellows of Emmanuel College, his To the Reader, Richard Culverwell's Courteous Reader, the text of the Discourse (Proverbs 20.27) and its chapters I–XVIII (pp. 1–215). The errata of the Discourse are applied.",
+  "note": "The first edition, published after Culverwell's death (1651) by William Dillingham; the lectures were given at Emmanuel College, Cambridge, in 1645–46. The other treatises of the volume, the contents and the errata page are left out. The front matter is unpaged; its pages are counted from the title page in brackets."
+ },
+ "transcription": "The EEBO-TCP keyed text (A35416, double-keyed, CC0). Its gaps, every word in Greek or Hebrew and the letters the keyers could not read, were read from the scans of the 1652 print by Claude Sonnet; the unsure and the long ones again on close crops by Claude Opus. Reading text with long s as s and line-end hyphens joined; spelling, italics and punctuation as keyed. The 34 punctuation marks the keyers could not name stand as a full stop before a capital, else as a comma. The corrections layer lists each reading and each erratum.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Ded",
+   "label": "Dedication",
+   "chapterTitle": "Dedication to Anthony Tuckney and the Fellows of Emmanuel College (William Dillingham)",
+   "unitLabel": "Ded. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, dedication, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Rdr",
+   "label": "To the Reader",
+   "chapterTitle": "To the Reader (William Dillingham)",
+   "unitLabel": "Rdr. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, To the Reader, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "CR",
+   "label": "Courteous Reader",
+   "chapterTitle": "Courteous Reader (Richard Culverwell)",
+   "unitLabel": "CR ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Courteous Reader, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Text",
+   "label": "The text",
+   "chapterTitle": "A Discourse of the Light of Nature: the text, Proverbs 20.27",
+   "unitLabel": "Prov. 20.27",
+   "unitMark": "",
+   "cite": "{prefix}, the text{page}."
+  },
+  {
+   "key": "I",
+   "label": "Chap. I",
+   "chapterTitle": "Chap. I. The Porch or Introduction.",
+   "unitLabel": "I ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. I, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II",
+   "label": "Chap. II",
+   "chapterTitle": "Chap. II. The Explication of the words.",
+   "unitLabel": "II ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. II, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "III",
+   "label": "Chap. III",
+   "chapterTitle": "Chap. III. What Nature is.",
+   "unitLabel": "III ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. III, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IV",
+   "label": "Chap. IV",
+   "chapterTitle": "Chap. IV. Of the nature of a Law in general.",
+   "unitLabel": "IV ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. IV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "V",
+   "label": "Chap. V",
+   "chapterTitle": "Chap. V. Of the Eternal Law.",
+   "unitLabel": "V ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. V, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "VI",
+   "label": "Chap. VI",
+   "chapterTitle": "Chap. VI. Of the Law of Nature in general, its subject and nature.",
+   "unitLabel": "VI ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. VI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "VII",
+   "label": "Chap. VII",
+   "chapterTitle": "Chap. VII. The Extent of the Law of Nature.",
+   "unitLabel": "VII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. VII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "VIII",
+   "label": "Chap. VIII",
+   "chapterTitle": "Chap. VIII. How the Law of Nature is discovered? not by Tradition.",
+   "unitLabel": "VIII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. VIII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IX",
+   "label": "Chap. IX",
+   "chapterTitle": "Chap. IX. The Light of Reason.",
+   "unitLabel": "IX ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. IX, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "X",
+   "label": "Chap. X",
+   "chapterTitle": "Chap. X. Of the consent of Nations.",
+   "unitLabel": "X ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. X, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XI",
+   "label": "Chap. XI",
+   "chapterTitle": "Chap. XI. The light of Reason is a derivative light.",
+   "unitLabel": "XI ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. XI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XII",
+   "label": "Chap. XII",
+   "chapterTitle": "Chap. XII. The light of Reason is a Diminutive light.",
+   "unitLabel": "XII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. XII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XIII",
+   "label": "Chap. XIII",
+   "chapterTitle": "Chap. XIII. The light of Reason discovers present, not future things.",
+   "unitLabel": "XIII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. XIII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XIV",
+   "label": "Chap. XIV",
+   "chapterTitle": "Chap. XIV. The light of Reason is a certain light.",
+   "unitLabel": "XIV ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. XIV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XV",
+   "label": "Chap. XV",
+   "chapterTitle": "Chap. XV. The light of Reason is directive.",
+   "unitLabel": "XV ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. XV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XVI",
+   "label": "Chap. XVI",
+   "chapterTitle": "Chap. XVI. The light of Reason is calme and peaceable.",
+   "unitLabel": "XVI ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. XVI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XVII",
+   "label": "Chap. XVII",
+   "chapterTitle": "Chap. XVII. The light of Reason is a pleasant light.",
+   "unitLabel": "XVII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. XVII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XVIII",
+   "label": "Chap. XVIII",
+   "chapterTitle": "Chap. XVIII. The light of Reason is an ascendent light.",
+   "unitLabel": "XVIII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. XVIII, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "corrections",
+   "file": "layers/corrections.json",
+   "kind": "variants",
+   "label": "Corrections",
+   "default": false,
+   "tooltip": "What this text adds to the EEBO-TCP keyed text: the errata of 1652, applied, and the Greek, Hebrew and illegible letters read from the scans. Green: the words concerned.",
+   "tag": "1652",
+   "otherTag": "TCP",
+   "otherLinkLabel": "",
+   "otherTitle": "TCP reading"
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Suárez, Grotius or Aquinas answer a question of the Discourse differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Culverwell answers this differently from his source",
+   "sourceTag": "Source",
+   "baseTag": "Culverwell",
+   "family": "U"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin, Greek and Hebrew, by Claude Sonnet. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "Culverwell",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "U",
+    "label": "Suárez",
+    "color": "#0f7480",
+    "dark": "#6fc6cf"
+   },
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   },
+   {
+    "key": "T",
+    "label": "Aquinas",
+    "color": "#6a4c93",
+    "dark": "#b9a3e0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "S",
+    "label": "Seneca",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea"
+   },
+   {
+    "key": "R",
+    "label": "Roman law",
+    "color": "#7a5c1e",
+    "dark": "#d9b872"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Culverwell, Light of Nature · 1652",
+  "start": "I.1",
+  "searchPlaceholder": "Search, or go to VI 3, ded 1, cr 4",
+  "unitsWord": "paragraphs",
+  "chapterWord": "Chap.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The print numbers no paragraphs. A unit is a paragraph of the print; a paragraph of fewer than 200 characters joins its neighbour, and one longer than 5,000 is cut at the first sentence end after a page break. The number counts the units of the chapter.",
+  "citeUnnumbered": "",
+  "citePrefix": "Culverwell, Discourse of the Light of Nature (London 1652)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bim_early-english-books-1641-1700_an-elegant-and-learned-d_culverwell-nathaniel_1652/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "LN52": {
+    "label": "London 1652",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   },
+   {
+    "re": "^text$|^prov",
+    "id": "Text"
+   },
+   {
+    "re": "^ded(?:ication)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Ded.{1}"
+   },
+   {
+    "re": "^(?:rdr|reader|to the reader)\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Rdr.{1}"
+   },
+   {
+    "re": "^(?:cr|courteous(?: reader)?)\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "CR.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:1|I)[\\s.,¶]+(\\d+)$",
+    "id": "I.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:2|II)[\\s.,¶]+(\\d+)$",
+    "id": "II.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:3|III)[\\s.,¶]+(\\d+)$",
+    "id": "III.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:4|IV)[\\s.,¶]+(\\d+)$",
+    "id": "IV.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:5|V)[\\s.,¶]+(\\d+)$",
+    "id": "V.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:6|VI)[\\s.,¶]+(\\d+)$",
+    "id": "VI.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:7|VII)[\\s.,¶]+(\\d+)$",
+    "id": "VII.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:8|VIII)[\\s.,¶]+(\\d+)$",
+    "id": "VIII.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:9|IX)[\\s.,¶]+(\\d+)$",
+    "id": "IX.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:10|X)[\\s.,¶]+(\\d+)$",
+    "id": "X.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:11|XI)[\\s.,¶]+(\\d+)$",
+    "id": "XI.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:12|XII)[\\s.,¶]+(\\d+)$",
+    "id": "XII.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:13|XIII)[\\s.,¶]+(\\d+)$",
+    "id": "XIII.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:14|XIV)[\\s.,¶]+(\\d+)$",
+    "id": "XIV.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:15|XV)[\\s.,¶]+(\\d+)$",
+    "id": "XV.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:16|XVI)[\\s.,¶]+(\\d+)$",
+    "id": "XVI.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:17|XVII)[\\s.,¶]+(\\d+)$",
+    "id": "XVII.{1}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:18|XVIII)[\\s.,¶]+(\\d+)$",
+    "id": "XVIII.{1}"
+   }
+  ]
+ }
+}

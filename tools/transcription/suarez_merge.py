@@ -10,13 +10,15 @@ from paths import ROOT, WORK
 from suarez_segments import BASES, segments, OWN
 BASE, D, MODE = sys.argv[1], sys.argv[2], sys.argv[3]
 ED = BASES[BASE]['ed']
-WNAME = {'leg': 'De legibus', 'dfi': 'Defensio fidei', 'trv': 'De triplici virtute'}[BASE]
+WNAME = {'leg': 'De legibus', 'dfi': 'Defensio fidei', 'trv': 'De triplici virtute', 'ln': 'Light of Nature'}[BASE]
+AUTHOR = 'Culverwell' if BASE == 'ln' else 'Suárez'
 U = {u['id']: u for u in json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))['units']}
 SEG = segments(BASE)
 TID = {'CIC': 'cicero-latin', 'SEN': 'seneca-latin', 'DIG': 'digest-latin', 'INST': 'institutes-latin', 'COD': 'codex-latin',
-       'STH': 'aquinas-summa-latin', 'LEG': 'suarez-de-legibus-1612', 'DFI': 'suarez-defensio-fidei-1613'}
-FAM = {'CIC': 'C', 'SEN': 'S', 'DIG': 'R', 'INST': 'R', 'COD': 'R', 'STH': 'T', 'LEG': 'U', 'DFI': 'U'}
-NAME = {'CIC': 'Cicero', 'SEN': 'Seneca', 'DIG': 'Justinian', 'INST': 'Justinian', 'COD': 'Justinian', 'STH': 'Aquinas', 'LEG': 'Suárez', 'DFI': 'Suárez'}
+       'STH': 'aquinas-summa-latin', 'LEG': 'suarez-de-legibus-1612', 'DFI': 'suarez-defensio-fidei-1613',
+       'TRV': 'suarez-de-triplici-virtute-1621', 'JBP': 'grotius-de-jure-belli-1646'}
+FAM = {'CIC': 'C', 'SEN': 'S', 'DIG': 'R', 'INST': 'R', 'COD': 'R', 'STH': 'T', 'LEG': 'U', 'DFI': 'U', 'TRV': 'U', 'JBP': 'G'}
+NAME = {'CIC': 'Cicero', 'SEN': 'Seneca', 'DIG': 'Justinian', 'INST': 'Justinian', 'COD': 'Justinian', 'STH': 'Aquinas', 'LEG': 'Suárez', 'DFI': 'Suárez', 'TRV': 'Suárez', 'JBP': 'Grotius'}
 LAYER = {'CIC': 'Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0); De legibus from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository.',
          'SEN': 'Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0): tragedies, De beneficiis, De clementia, Epistulae; the Dialogi and Naturales quaestiones from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository.'}
 for k, w in (('DIG', 'Digest'), ('INST', 'Institutes'), ('COD', 'Codex')):
@@ -24,8 +26,11 @@ for k, w in (('DIG', 'Digest'), ('INST', 'Institutes'), ('COD', 'Codex')):
 LAYER['STH'] = "Corpus Thomisticum (corpusthomisticum.org): the Leonine text (Rome 1891-1892), keyed by Roberto Busa SJ, revised by Enrique Alarcón; I-II qq. 90-97, II-II qq. 1-16, 34-43, 57-60, cut by article part by tools/transcription/aquinas_sources.py; not kept in the repository."
 LAYER['LEG'] = "The collection's edition suarez-de-legibus-1612: vision transcription of the Boston College copy of Coimbra 1612 (texts/suarez-de-legibus-1612/)."
 LAYER['DFI'] = "The collection's edition suarez-defensio-fidei-1613: vision transcription of the Boston College copy of Coimbra 1613 (texts/suarez-defensio-fidei-1613/)."
-SEG_WORK = {'LEG': "his own De legibus", 'DFI': "his own Defensio fidei", 'DIG': "Justinian's Digest", 'INST': "Justinian's Institutes", 'COD': "Justinian's Codex", 'STH': "Aquinas's Summa theologiae"}
-BASE_ID = {'LEG': 1000, 'DFI': 2000, 'DIG': 3000, 'INST': 4000, 'COD': 4500, 'CIC': 5000, 'STH': 6000, 'SEN': 7000}
+LAYER['TRV'] = "The collection's edition suarez-de-triplici-virtute-1621: vision transcription of the Lyon 1621 print (texts/suarez-de-triplici-virtute-1621/)."
+LAYER['JBP'] = "The collection's edition grotius-de-jure-belli-1646: vision transcription of the Amsterdam 1646 print (texts/grotius-de-jure-belli-1646/)."
+SEG_WORK = {'LEG': "his own De legibus" if BASE != 'ln' else "Suárez's De legibus", 'DFI': "his own Defensio fidei" if BASE != 'ln' else "Suárez's Defensio fidei",
+            'TRV': "Suárez's De triplici virtute", 'JBP': "Grotius's De iure belli ac pacis", 'DIG': "Justinian's Digest", 'INST': "Justinian's Institutes", 'COD': "Justinian's Codex", 'STH': "Aquinas's Summa theologiae"}
+BASE_ID = {'LEG': 1000, 'DFI': 2000, 'DIG': 3000, 'INST': 4000, 'COD': 4500, 'CIC': 5000, 'STH': 6000, 'SEN': 7000, 'TRV': 2500, 'JBP': 8000}
 LABELS = {'verbatim', 'close paraphrase', 'loose paraphrase', 'shared argument', 'citation', 'commonplace'}
 def part_text(uid, part): return U[uid].get('text', '') if part == 't' else U[uid]['notes'][int(part[1:])]['text']
 rows = [dict(r, key='%s|S|%d' % (BASE, i), step='S') for i, r in enumerate(json.load(open(os.path.join(D, 'rows_S.json'))))]
@@ -82,11 +87,11 @@ if '--write' in sys.argv:
     for k, rs in out.items():
         P = {'format': 'nle-pass/1', 'edition': ED, 'text': TID[k], 'date': DATE, 'textLayer': LAYER[k],
              'table': {'pass': 'editions/%s/passes/%s.json' % (ED, TID[k]),
-                       'steps': {'S': "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/suarez_shared.py; six words for Suárez's own earlier text)",
+                       'steps': {'S': "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/suarez_shared.py; six words for %s)" % ("the editions of the collection" if BASE == 'ln' else "Suárez's own earlier text"),
                                  'F': "Near each mention of %s that no S row covers, word stems against the named work (tools/transcription/suarez_shared.py); every F row read by the second reader" % NAME[k],
                                  'K': 'Read again by Claude Sonnet, every row: keep, weak (possible) or drop'},
-                       'description': "Suárez's quotations and paraphrases of %s in %s. status match: confidence >= 0.5; possible: 0.3-0.5." % (
-                           SEG_WORK.get(k, NAME[k]), {'leg': 'De legibus (1612)', 'dfi': 'Defensio fidei (1613)', 'trv': 'De triplici virtute (1621)'}[BASE]),
+                       'description': "%s's quotations and paraphrases of %s in %s. status match: confidence >= 0.5; possible: 0.3-0.5." % (
+                           AUTHOR, SEG_WORK.get(k, NAME[k]), {'leg': 'De legibus (1612)', 'dfi': 'Defensio fidei (1613)', 'trv': 'De triplici virtute (1621)', 'ln': 'the Discourse of the Light of Nature (1652)'}[BASE]),
                        'sourceLabel': 'source (%s)' % NAME[k]},
              'rows': [dict({'id': BASE_ID[k] + i}, **r) for i, r in enumerate(rs)]}
         json.dump(P, open(os.path.join(pdir, '%s.json' % TID[k]), 'w'), ensure_ascii=False, indent=1)

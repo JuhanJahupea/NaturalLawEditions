@@ -1,0 +1,127 @@
+{
+ "format": "nle-pass/1",
+ "edition": "culverwell-light-of-nature-1652",
+ "text": "aquinas-summa-latin",
+ "date": "2026-12-19",
+ "textLayer": "Corpus Thomisticum (corpusthomisticum.org): the Leonine text (Rome 1891-1892), keyed by Roberto Busa SJ, revised by Enrique Alarcón; I-II qq. 90-97, II-II qq. 1-16, 34-43, 57-60, cut by article part by tools/transcription/aquinas_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/culverwell-light-of-nature-1652/passes/aquinas-summa-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/suarez_shared.py; six words for the editions of the collection)",
+   "F": "Near each mention of Aquinas that no S row covers, word stems against the named work (tools/transcription/suarez_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop"
+  },
+  "description": "Culverwell's quotations and paraphrases of Aquinas's Summa theologiae in the Discourse of the Light of Nature (1652). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Aquinas)"
+ },
+ "rows": [
+  {
+   "id": 6000,
+   "unit": "IV.1",
+   "at": [
+    [
+     "t",
+     201,
+     295
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae I-II",
+   "locus": "ST I-II q. 90 a. 1 co.",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "quaedam regula & mensura, secundum quam inducitur aliquis ad agendum, vel ab agendo retrahitur",
+   "source": "quaedam regula est et mensura actuum, secundum quam inducitur aliquis ad agendum, vel ab agendo retrahitur",
+   "reason": "12 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth2090.html#37430"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Same Aquinas definition; Culverwell's wording follows Suárez's form, but he names Aquinas.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 6001,
+   "unit": "IV.8",
+   "at": [
+    [
+     "t",
+     38,
+     70
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae I-II",
+   "locus": "ST I-II q. 90 a. 4 co.",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "ad bonum commune ab eo qui curam",
+   "source": "ad bonum commune, ab eo qui curam",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth2090.html#37454"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Same definition in the Aquinas text; the same quotation as ln|S|3.",
+    "date": "2026-12-19"
+   }
+  },
+  {
+   "id": 6002,
+   "unit": "V.1",
+   "at": [
+    [
+     "t",
+     313,
+     362
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae I-II",
+   "locus": "ST I-II q. 91 a. 2 co.",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "participatio Legis aeternae in Rationali creatura",
+   "source": "participatio legis aeternae in rationali creatura",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth2090.html#37471"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Aquinas's definition of natural law, named as Aquinas.",
+    "date": "2026-12-19"
+   }
+  }
+ ]
+}
