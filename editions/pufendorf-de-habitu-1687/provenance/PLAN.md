@@ -41,8 +41,8 @@ Pufendorf's own *De officio* (1673) and *De jure naturae et gentium* (through Ba
 
 - [x] 0. Witness: base text, scans, English text, scope
 - [x] 1. Transcription (Claude Sonnet, `lean-reader`, `TRANSCRIBE_PROMPT_HAB87.md`): 239 scans in a pilot and 12 batches. QC (`qc_hab87.py`, OCR shingles); second reading of every page (Claude Opus, `CHECK_PROMPT_HAB87.md`, 20 batches, 903 corrections). `texts/pufendorf-de-habitu-1687/` (README there).
-- [ ] 1b. The English gaps (262 illegible, 9 foreign) read from the 1698 scans (`habitu_gaps.py`)
-- [ ] 2. Units, ids; English layer
+- [x] 1b. The English gaps (262 illegible, 9 foreign) read from the 1698 scans (`habitu_gaps.py`; Claude Sonnet, 19 batches): 268 read, 61 of them not sure; 2 empty in the print; 1 unread (G73). `texts/pufendorf-de-habitu-1687/crull_gaps.json`.
+- [x] 2. Units: `Tit`, `Ded`, `Epit`, `S.0` (the opening, unnumbered), `S.1` … `S.54` (no `S.36`), `App.0` … `App.9` (the appendix by paragraph, `hab87_data.py`). 67 units; edition 1.0. English layer (`en_align_habitu.py`): Crull's contents with the Epitome, his §§ with the §§, his 11 appendix paragraphs with the 10 units (his 7th holds App.5 and App.6); 65 units, 1,020 English sentences, 219 side notes.
 - [ ] 3. Sources
 - [ ] 4. Reuse passes
 - [ ] 5. Divergences

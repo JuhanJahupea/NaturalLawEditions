@@ -24,3 +24,10 @@ Scan numbers are the pages of the item's PDF (254 pages). Scans: 5 title (Bremen
 - Catchwords that differ from the next page: scan 118 "§. 30." (p. 99 opens "§. 32."), 191 "quæ" ("qvæ"), 231 "quis" ("qvis").
 - Misprints kept: "Dverſa" (scan 23), "Æpyptiorum" (54), "ſctipturæ" (126), "dſpone-" (223), and others the readers noted in `notes_scan`.
 - The print sets both "qu" and "qv" ("qvæ", "qvod"), "ſ" and "s" in the same words, and "q́;" with and without the accent. All as printed.
+
+## The English: `A56257.xml` and `crull_gaps.json`
+
+- `A56257.xml`: Crull's translation (London 1698), as keyed by EEBO-TCP (CC0). It marks 271 gaps: 262 illegible spots and 9 foreign (Greek) words.
+- `crull_gaps.json`: the gaps read from the print (`tools/transcription/habitu_gaps.py`). Each TCP page is matched to a page of the Google scan of the 1698 print (archive.org natureandqualif00crulgoog) by its OCR; where that copy lacks the page or repeats it, the EEBO film (archive.org bim_early-english-books-1641-1700_of-the-nature-and-qualif_pufendorf-samuel_1698). 90 of the 93 pages with gaps come from the Google scan. Claude Sonnet read the 271 gaps on full-width page images, in 19 batches of 5 pages. Keys G1 … G271 in the order of the XML; `reading` replaces the gap; `sure`; `note`.
+- 61 readings are not sure: faint side notes (mostly Bible references), small Greek, damaged letters, and letters the Google copy loses in the gutter (read from the sense). G73 (a side note under an ink blot) has no reading. G57 and G182: the print has no letter there.
+- Where a reading and the keyed letters next to the gap overlap, `tools/transcription/en_align_habitu.py` (FIX) sets the words as the print has them (G57, G121, G148, G219–220, G227, G255).

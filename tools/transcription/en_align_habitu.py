@@ -21,14 +21,26 @@ T = json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))
 R = json.load(open(GAPS)) if os.path.exists(GAPS) else {}
 st = collections.Counter()
 src = open(XML).read(); body = src[src.index('<text'):]
+# G57 and G182: the print has no letter there. FIX: where a reading of the print and the keyers' letters next to the gap overlap
+# or disagree, the words as the print has them. G57: the Google copy reads "where he, by [the, lost in the gutter] force of Truth";
+# the keyers' "o" before the gap is the y of "by". G121, G219-220, G227, G255, G148: the readers' notes.
+NONE = {'G57', 'G182'}
+FIX = [('where he, o the force', 'where he, by the force'), ('Sove reign Right of Jurisdi cation', 'Sovereign Right of Jurisdiction'),
+       ('such a Tradition, as h as not', 'such a Tradition, as has not'), ('it will obe no', 'it will be no'),
+       ('controulued', 'controuled'), ('c. 34, 28', 'c. 34, 29')]
 gid = [0]
 def gap(m):
-    gid[0] += 1; r = R.get('G%d' % gid[0], {})
+    gid[0] += 1; k = 'G%d' % gid[0]; r = R.get(k, {})
     if r.get('reading'): st['gaps filled'] += 1; return r['reading']
+    if k in NONE: st['gaps empty in the print'] += 1; return ''
     st['gaps left'] += 1; return '[?]'
 body = re.sub(r'<gap [^>]*>.*?</gap>|<gap [^>]*/>', gap, body, flags=re.S)
 body = body.replace('<g ref="char:EOLhyphen"/>', '').replace('ſ', 's')
 body = re.sub(r'<g ref="char:[^"]*">([^<]*)</g>', lambda m: m.group(1).replace('Ʋ', 'V').replace('ʋ', 'v'), body)
+for a, b in FIX:
+    rx = r'\s+'.join(map(re.escape, a.split(' ')))
+    assert len(re.findall(rx, body)) == 1, a
+    body = re.sub(rx, b, body); st['fixes'] += 1
 def div(kind, n=None):
     a = body.index('<div n="%d" type="section">' % n) if n is not None else body.index('<div type="%s">' % kind)
     d, i = 0, a
