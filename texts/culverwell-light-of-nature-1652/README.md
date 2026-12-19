@@ -23,7 +23,7 @@ The TCP keyers left out every word in a non-Latin alphabet (`<gap reason="foreig
 
 ## The errata
 
-The print's list, "The most material escapes of the Impression" (TCP page 12), has two paragraphs. The first corrects the Discourse (28 entries); the second corrects the other treatises of the volume and is not used. Claude Sonnet placed each entry in the keyed text from the page and line it gives, with the scan's hOCR lines as a guide (`TRANSCRIBE_PROMPT_CULVERWELL_ERRATA.md`). 27 are placed and applied; one (p. 145, l. 16) gives only a Greek word and is not placed. Notes:
+The print's list, "The most material escapes of the Impression" (TCP page 12), has two paragraphs. The first corrects the Discourse (28 entries); the second corrects the other treatises of the volume and is not used. Claude Sonnet placed each entry in the keyed text from the page and line it gives, with the scan's hOCR lines as a guide (`TRANSCRIBE_PROMPT_CULVERWELL_ERRATA.md`). All 28 are applied. Notes:
 
 - p. 6, l. 16: "for there that read their"; the keyed text has "there" and an illegible word (G22).
 - p. 62, l. 3: "nor an intellectus agens dele" falls in the title of chapter VIII, which then reads "How the Law of Nature is discovered? not by Tradition."
@@ -31,6 +31,7 @@ The print's list, "The most material escapes of the Impression" (TCP page 12), h
 - p. 16[?], l. 20: "read judice", the last figure of the page illegible: placed at p. 162 ("de judice ac norma fidei", Davenant).
 - p. 194, l. 34: "be read not be": placed at "wouldst thou not be glad of him", on the second page of the scan image.
 - p. 210, l. 22: the list prints "manu-ten-ncy"; read "manu-tenency".
+- p. 145, l. 16: the Greek "ποκοὶ r. ἀσκοί" (read from the scan, gap G3; not sure). Line 16 holds the Greek of G512, whose last word the second reader saw as ποκοὶ. Applied there by hand (Timon's ἀσκοί, "wineskins"; Culverwell's English: "swelling bladders, empty bottles").
 
 ## The reading text
 
