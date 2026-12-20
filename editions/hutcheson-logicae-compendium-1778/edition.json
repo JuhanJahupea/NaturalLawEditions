@@ -1,0 +1,159 @@
+{
+ "format": "nle-edition/1",
+ "id": "hutcheson-logicae-compendium-1778",
+ "version": "1.0",
+ "changed": "2026-12-20",
+ "author": "Francis Hutcheson",
+ "title": "Logicae compendium. Praefixa est dissertatio de philosophiae origine, ejusque inventoribus aut excultoribus praecipuis",
+ "short": "Logicae compendium · 1778",
+ "imprint": "Glasguae [Glasgow]: excudebat Andreas Foulis, 1778",
+ "date": "1778",
+ "lang": "la",
+ "witness": {
+  "copy": "ECCO microfilm, archive.org bim_eighteenth-century_logicae-compendium-prae_hutcheson-francis_1778 (109 scans)",
+  "contents": "The half-title (scan 1), the title (3), the Dissertatio de philosophiae origine (pp. 1–11, scans 5–15), the Prolegomena (pp. 13–15, scans 17–19), Parts I–III (pp. 16–88, scans 20–92) and the Appendix de locis, fallaciis et methodo (pp. 89–104, scans 93–108).",
+  "note": "A Glasgow reprint of the first edition (Glasgow: R. and A. Foulis, 1756), which Liberty Fund translates; no copy of 1756 is open to this collection. The print has no chapter IV in Part I: chapter III runs on to chapter V. Liberty Fund's chapter 4 begins within chapter III, at \"Idea universalis, sive nomen praedicabile\". Liberty Fund amends the 1756 text in a few places from a student's manuscript; the amendments are its editors' and are not taken in."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/hutcheson-logicae-compendium-1778/LOG78.json), every page read twice. Reading text with long s as s, line-end hyphens joined, the quotation marks the print sets at the line starts of a quotation dropped, no space before a comma, colon, semicolon, question or exclamation mark; spelling, misprints, accents and italics as printed. Running heads, signatures and catchwords are left out; headings stand as titles. The two-column passages (Part I, cap. III; Part III, capp. VI–VII) are read left column, then right; a page break stands in the left column. The brace schemes and the figures of the syllogism are set as lines of text. Marks of doubt in brackets: [?] a letter, [...] lost letters, [word?] a reading from the sense.",
+ "text": "text.json",
+ "aliases": {},
+ "reuse": {
+  "baseTag": "Hutcheson",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "H",
+    "label": "Hutcheson",
+    "color": "#a0522d",
+    "dark": "#e8a070"
+   },
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Hutcheson, Logicae compendium · 1778",
+  "start": "D.0",
+  "searchPlaceholder": "Search, or go to diss 3, prol, I 3, III 6, app 2",
+  "unitsWord": "units",
+  "chapterWord": "Caput",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The opening of the dissertation has no number.",
+  "citeUnnumbered": " (unnumbered)",
+  "citePrefix": "Hutcheson, Logicae compendium (Glasgow 1778)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_logicae-compendium-prae_hutcheson-francis_1778/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "LOG78": {
+    "label": "ECCO film",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^tit(?:ulus)?$",
+    "id": "Tit"
+   },
+   {
+    "re": "^diss(?:ertatio)?\\.?\\s*([0-8])$",
+    "id": "D.{1}"
+   },
+   {
+    "re": "^diss(?:ertatio)?\\.?\\s*([ivx]+)$",
+    "id": "D.{1}",
+    "upper": true
+   },
+   {
+    "re": "^prol",
+    "id": "Prol"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(\\d)$",
+    "id": "App.{1}"
+   },
+   {
+    "re": "^(?:p(?:ars)?\\.?\\s*)?(i{1,3})[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)$",
+    "id": "{1}.{2}",
+    "upper": true
+   }
+  ]
+ },
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Titulus",
+   "chapterTitle": "Titulus",
+   "unitLabel": "Titulus",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "D",
+   "label": "Dissertatio",
+   "chapterTitle": "Dissertatio de philosophiae origine, ejusque inventoribus aut excultoribus praecipuis",
+   "unitLabel": "Diss. {n}",
+   "unitMark": "",
+   "cite": "{prefix}, Dissertatio, {n}{unnum}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Prol",
+   "label": "Prolegomena",
+   "chapterTitle": "Prolegomena. Definitiones et partitiones logicae",
+   "unitLabel": "Prolegomena",
+   "unitMark": "",
+   "cite": "{prefix}, Prolegomena{page}."
+  },
+  {
+   "key": "I",
+   "label": "Pars I",
+   "chapterTitle": "Pars I. De apprehensione",
+   "unitLabel": "Pars I, cap. {n}",
+   "unitMark": "Cap.",
+   "cite": "{prefix}, pars i, cap. {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II",
+   "label": "Pars II",
+   "chapterTitle": "Pars II. De judicio noetico et propositione",
+   "unitLabel": "Pars II, cap. {n}",
+   "unitMark": "Cap.",
+   "cite": "{prefix}, pars ii, cap. {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "III",
+   "label": "Pars III",
+   "chapterTitle": "Pars III. De discursu",
+   "unitLabel": "Pars III, cap. {n}",
+   "unitMark": "Cap.",
+   "cite": "{prefix}, pars iii, cap. {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "App",
+   "label": "Appendix",
+   "chapterTitle": "Appendix de locis, fallaciis et methodo",
+   "unitLabel": "Appendix, cap. {n}",
+   "unitMark": "Cap.",
+   "cite": "{prefix}, appendix, cap. {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": []
+}
