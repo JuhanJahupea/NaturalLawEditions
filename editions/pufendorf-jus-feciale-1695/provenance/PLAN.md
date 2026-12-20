@@ -33,7 +33,7 @@ Pufendorf's own *De habitu religionis* (1687), *De officio* (1673), the *Element
 ## Checklist
 
 - [x] 0. Witness: base text, scans, English text
-- [ ] 1. Transcription (Claude Sonnet, `lean-reader`, `TRANSCRIBE_PROMPT_JFD95.md`); QC; second reading (Claude Opus)
+- [x] 1. Transcription (Claude Sonnet, `lean-reader`, `TRANSCRIBE_PROMPT_JFD95.md`); QC; second reading (Claude Opus)
 - [ ] 2. Units, ids; English layer
 - [ ] 3. Sources
 - [ ] 4. Reuse passes
@@ -41,3 +41,13 @@ Pufendorf's own *De habitu religionis* (1687), *De officio* (1673), the *Element
 - [ ] 6. Incoming links
 - [ ] 7. Build; glosses; checks; changelog
 - [ ] Cost
+
+## Step 1: transcription (2026-12-20)
+
+- 388 scans (5–392) by Claude Sonnet in a pilot and 19 batches; checks by `qc_jfd95.py` and `qc_shingle.py` (median 0.71); a second reading by Claude Opus in 20 batches, 1,844 corrections. Details in `texts/pufendorf-jus-feciale-1695/README.md`.
+- § 13 quotes a union formula of 1683 in §§ I–XXIV, with Pufendorf's notes. Its §§ are units F.1–F.24 (division F), between S.13 and S.14. F.24 runs on to Pufendorf's comment on the whole formula and Hildebrand's opinion.
+
+## Step 2: units (2026-12-20)
+
+- `tools/transcription/jfd95_data.py` → `tools/convert_pufendorf_jus_feciale_1695.py`: 121 units: Tit (title and motto), Lect, Epit, S.1–S.94, F.1–F.24. Titles of the §§ from the Epitome; of the formula §§ their first words.
+- English: not yet. The layer waits for the Online Library of Liberty PDF of *The Divine Feudal Law* (2002); the fallback is a transcription of the 1703 film.

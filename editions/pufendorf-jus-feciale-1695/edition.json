@@ -1,0 +1,128 @@
+{
+ "format": "nle-edition/1",
+ "id": "pufendorf-jus-feciale-1695",
+ "version": "1.0",
+ "changed": "2026-12-20",
+ "author": "Samuel Pufendorf",
+ "title": "Jus feciale divinum, sive de consensu et dissensu Protestantium exercitatio posthuma",
+ "short": "Jus feciale divinum · 1695",
+ "imprint": "Lubecae [Lübeck]: [s.n.], 1695",
+ "date": "1695",
+ "lang": "la",
+ "witness": {
+  "copy": "Getty Research Institute, archive.org samuelislibbarde00pufe",
+  "contents": "The title page (scan 5), the motto on its verso (6), the heirs' address \"Lectori pio et candido salutem\" (7–8), the Epitome (pp. 5–9, scans 9–13), and the text, §§ 1–94 (pp. 9–388, scans 13–392). § 13 quotes a union formula of 1683, \"Methodus reducendae unionis ecclesiasticae inter Romanenses et Protestantes\", in its own §§ I–XXIV, with Pufendorf's notes after each (pp. 51–84, scans 55–88).",
+  "note": "The first edition, printed after Pufendorf's death from his manuscript. The print numbers § 37 as \"137.\" (p. 138) and p. 374 as \"364\"; the units follow the true numbers. § 1 has no number in the print."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/pufendorf-jus-feciale-1695/JFD95.json), every page read twice. Reading text with long s as s, line-end hyphens joined, no space before a colon, semicolon, question or exclamation mark; spelling, tildes, \"q;\", accents and italics as printed. Running heads, signatures and catchwords are left out. Side notes stand as the unit's margin text. Marks of doubt in brackets: [?] a letter, [...] lost letters, [word?] a reading from the sense, where blots cover the print.",
+ "text": "text.json",
+ "aliases": {},
+ "reuse": {
+  "baseTag": "Pufendorf",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Pufendorf, Jus feciale divinum · 1695",
+  "start": "S.1",
+  "searchPlaceholder": "Search, or go to § 12, formula 3, epit",
+  "unitsWord": "§§",
+  "chapterWord": "Caput",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The print does not number § 1; the Epitome does.",
+  "citeUnnumbered": " (unnumbered in 1695)",
+  "citePrefix": "Pufendorf, Jus feciale divinum (Lübeck 1695)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/samuelislibbarde00pufe/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "JFD95": {
+    "label": "Getty copy",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^tit(?:ulus)?$",
+    "id": "Tit"
+   },
+   {
+    "re": "^lect",
+    "id": "Lect"
+   },
+   {
+    "re": "^epit(?:ome)?$",
+    "id": "Epit"
+   },
+   {
+    "re": "^form(?:ula)?\\.?\\s*(?:§\\s*)?(\\d+)$",
+    "id": "F.{1}"
+   },
+   {
+    "re": "^(?:§\\s*)?(\\d+)$",
+    "id": "S.{1}"
+   }
+  ]
+ },
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Titulus",
+   "chapterTitle": "Titulus",
+   "unitLabel": "Titulus",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Lect",
+   "label": "Lectori",
+   "chapterTitle": "Lectori pio et candido salutem",
+   "unitLabel": "Lectori",
+   "unitMark": "",
+   "cite": "{prefix}, address to the reader{page}."
+  },
+  {
+   "key": "Epit",
+   "label": "Epitome",
+   "chapterTitle": "Epitome",
+   "unitLabel": "Epitome",
+   "unitMark": "",
+   "cite": "{prefix}, Epitome{page}."
+  },
+  {
+   "key": "S",
+   "label": "De consensu et dissensu",
+   "chapterTitle": "De consensu et dissensu Protestantium",
+   "unitLabel": "§ {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, § {n}{unnum}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "F",
+   "label": "Formula (§ 13)",
+   "chapterTitle": "§ 13: Methodus reducendae unionis ecclesiasticae (1683), with Pufendorf's notes",
+   "unitLabel": "§ 13, formula § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, § 13, formula § {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": []
+}
