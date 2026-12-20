@@ -49,7 +49,7 @@ Pufendorf's own *De habitu religionis* (1687), *De officio* (1673), the *Element
 
 ## Step 2: units (2026-12-20)
 
-- `tools/transcription/jfd95_data.py` → `tools/convert_pufendorf_jus_feciale_1695.py`: 121 units: Tit (title and motto), Lect, Epit, S.1–S.94, F.1–F.24. Titles of the §§ from the Epitome; of the formula §§ their first words.
+- `tools/transcription/jfd95_data.py` → `tools/convert_pufendorf_jus_feciale_1695.py`: 121 units: Tit (title and motto), Lect, Epit, S.1–S.94, F.1–F.24. Titles of the §§ from the Epitome; of the formula §§ their first words. §§ 14–94 follow the formula in the print, so they form a division of their own (S2); their ids stay S.14–S.94.
 - English: not yet. The layer waits for the Online Library of Liberty PDF of *The Divine Feudal Law* (2002); the fallback is a transcription of the 1703 film.
 
 ## Steps 3–7 (2026-12-20)

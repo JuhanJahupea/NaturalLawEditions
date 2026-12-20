@@ -119,6 +119,8 @@ for k, x in blocks.items():
     secs.append({'id': k, 'book': div, 'chap': '0', 'para': n, 'kind': kind, 'html': h, 'pages': x['pages'], 'notes': [],
                  'margin': ' | '.join(margin_text(t) for t in ms), 'citedBy': []})
     if k == 'S.1': secs[-1]['unnumbered'] = True
+    # §§ 14-94 follow the formula (F) in the print; the viewer groups a run of one division as one chapter, so they get a division of their own
+    if div == 'S' and int(n) >= 14: secs[-1]['book'] = 'S2'
 # the §§' titles from the Epitome: "Calamitatibus hominum causam praebet eorum malitia; 2. In quarum ..."
 ep = re.sub(r'<span class="pb"[^>]*>[^<]*</span>', ' ', next(x['html'] for x in secs if x['id'] == 'Epit'))
 ep = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', ep)).strip())
@@ -136,7 +138,7 @@ for x in secs:
         t = html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', t)).strip())
         t = re.sub(r'^§\s*\.?\s*[IVX]+\s*\.\s*', '', t)
         w = t.split(' '); titles[x['id']] = ' '.join(w[:7]).rstrip(',;:') + ' …'
-titles['Tit'] = 'Titulus'; titles['Lect'] = 'Lectori pio et candido salutem'; titles['Epit'] = 'Epitome'; titles['S'] = 'De consensu et dissensu Protestantium'; titles['F'] = 'Methodus reducendae unionis ecclesiasticae (1683)'
+titles['Tit'] = 'Titulus'; titles['Lect'] = 'Lectori pio et candido salutem'; titles['Epit'] = 'Epitome'; titles['S'] = 'De consensu et dissensu Protestantium, §§ 1–13'; titles['S2'] = 'De consensu et dissensu Protestantium, §§ 14–94'; titles['F'] = 'Methodus reducendae unionis ecclesiasticae (1683)'
 LINK = 'https://archive.org/details/samuelislibbarde00pufe/page/n{leaf}/mode/1up'
 for x in secs:
     for p in x['pages']: p['leaf'] = p['scan'] - 1; p['z'] = LINK.format(leaf=p['leaf'])
