@@ -1,0 +1,98 @@
+{
+ "format": "nle-edition/1",
+ "id": "thomasius-religionssachen-1724",
+ "version": "1.0",
+ "changed": "2026-12-20",
+ "author": "Christian Thomasius",
+ "title": "Kurtze Lehr-Sätze Vom Recht eines Christlichen Fürsten in Religions-Sachen",
+ "short": "Recht in Religions-Sachen · 1724",
+ "imprint": "Halle: Renger, 1724",
+ "date": "1724",
+ "lang": "de",
+ "witness": {
+  "copy": "Staats- und Stadtbibliothek Augsburg copy (Enc 711-2), digitized by the Bayerische Staatsbibliothek, archive.org 11246028bsb (scans 21–63)",
+  "contents": "The I. Handel of Thomasius, Vernünfftige und Christliche aber nicht Scheinheilige Thomasische Gedancken und Erinnerungen über allerhand Gemischte Philosophische und Juristische Händel, Zweyter Theil (Halle im Magdeburgischen: Renger, 1724), pp. 1–43: the Vorrede and 98 theses, with side notes and footnotes.",
+  "note": "The first print. Other copies on archive.org: 11301121bsb; per_witchcraft-in-europe-and-america_thomasius-christia_1724_2_968. Where the print misnumbers a thesis, the unit follows the sequence."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/thomasius-religionssachen-1724/REL24.json), every page read twice. Reading text with long s as s, line-end hyphens joined (a hyphen before a capital kept), no space before a comma, colon, semicolon, question or exclamation mark or before a virgule; spelling, misprints, umlauts, accents, abbreviations (ꝛc.) and italics as printed; roman type among Fraktur is not marked. Running heads, signatures and catchwords are left out; headings stand as titles. Side notes stand as the unit's margin text; footnotes as the unit's notes. Marks of doubt in brackets: [?] a letter, [...] lost letters, [word?] a reading from the sense.",
+ "text": "text.json",
+ "aliases": {},
+ "reuse": {
+  "baseTag": "Thomasius",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "T",
+    "label": "Thomasius",
+    "color": "#2e6f8e",
+    "dark": "#8cc4e0"
+   },
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#7a6a2e",
+    "dark": "#d8c98a"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Thomasius, Recht in Religions-Sachen · 1724",
+  "start": "S.0",
+  "searchPlaceholder": "Search, or go to ¶ 42, vorrede",
+  "unitsWord": "units",
+  "chapterWord": "Kapitel",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The Vorrede stands as ¶ 0.",
+  "citeUnnumbered": "",
+  "citePrefix": "Thomasius, Kurtze Lehr-Sätze vom Recht eines Christlichen Fürsten in Religions-Sachen (Gemischte Händel II, Halle 1724)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/11246028bsb/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "REL24": {
+    "label": "Augsburg copy",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^vor",
+    "id": "S.0"
+   },
+   {
+    "re": "^(?:¶\\s*)?(\\d+)$",
+    "id": "S.{1}"
+   }
+  ]
+ },
+ "divisions": [
+  {
+   "key": "S",
+   "label": "I. Handel",
+   "chapterTitle": "Kurtze Lehr-Sätze vom Recht eines Christlichen Fürsten in Religions-Sachen",
+   "unitLabel": "¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "Translated by Ian Hunter, Thomas Ahnert and Frank Grunert, in Christian Thomasius, Essays on Church, State, and Politics, ed. Ian Hunter, Thomas Ahnert and Frank Grunert (Indianapolis: Liberty Fund, 2007), essay 6, “On the Right of a Christian Prince in Religious Matters”, p. {page}. The editors' notes are left out. Sentence alignment by machine.",
+   "toggle": false
+  }
+ ]
+}

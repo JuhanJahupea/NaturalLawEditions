@@ -1,0 +1,148 @@
+{
+ "format": "nle-edition/1",
+ "id": "thomasius-mitteldingen-1705",
+ "version": "1.0",
+ "changed": "2026-12-20",
+ "author": "Christian Thomasius",
+ "title": "Abhandlung vom Recht Evangelischer Fürsten in Mittel-Dingen oder Kirchen-Ceremonien",
+ "short": "Recht in Mittel-Dingen · 1705",
+ "imprint": "Halle, 1705",
+ "date": "1705",
+ "lang": "de",
+ "witness": {
+  "copy": "archive.org ThomasensChristianAuserleseneUndInDeutschNochNieGedruckteSchriften1705854S.ScanFraktur (scans 78–211), bitonal scans",
+  "contents": "No. II of Thomasius, Auserlesene und in Deutsch noch nie gedruckte Schriften (Halle 1705): the section title (scan 78), the quotations of church ordinances and the Augsburg Confession (scan 79), chapter I with its Inhalt and §§ 1–17, chapter II with its Inhalt and §§ 1–12 (pp. 78–177, scans 80–179), Thomasius's Erinnerung to the respondent, dated the last day of August 1695 (pp. 177–204, scans 179–206), and the Zugabe (pp. 204–209, scans 206–211).",
+  "note": "The German version, published under Thomasius's name, of the disputation De jure principis circa adiaphora (Halle 1695, respondent Enno Rudolph Brenneisen). No copy of the Latin of 1695 is open to this collection. The print's page numbers skip and repeat in places; the edition gives the printed numbers. The section title has no imprint; place and date are the volume's."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/thomasius-mitteldingen-1705/MIT05.json), every page read twice. Reading text with long s as s, line-end hyphens joined (a hyphen before a capital kept), no space before a comma, colon, semicolon, question or exclamation mark or before a virgule; spelling, misprints, umlauts, accents, abbreviations (ꝛc.) and italics as printed; roman type among Fraktur is not marked. Running heads, signatures and catchwords are left out; headings stand as titles. Side notes stand as the unit's margin text; footnotes as the unit's notes. Marks of doubt in brackets: [?] a letter, [...] lost letters, [word?] a reading from the sense.",
+ "text": "text.json",
+ "aliases": {},
+ "reuse": {
+  "baseTag": "Thomasius",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "T",
+    "label": "Thomasius",
+    "color": "#2e6f8e",
+    "dark": "#8cc4e0"
+   },
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#7a6a2e",
+    "dark": "#d8c98a"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Thomasius, Recht in Mittel-Dingen · 1705",
+  "start": "H.1.1",
+  "searchPlaceholder": "Search, or go to 1 5, 2 12, erinnerung 4, zugabe 2",
+  "unitsWord": "units",
+  "chapterWord": "Hauptstück",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The Inhalt of a chapter stands as § 0; the opening of the Erinnerung, before its second paragraph (the first is not numbered), as ¶ 0.",
+  "citeUnnumbered": "",
+  "citePrefix": "Thomasius, Abhandlung vom Recht Evangelischer Fürsten in Mittel-Dingen (Halle 1705)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/ThomasensChristianAuserleseneUndInDeutschNochNieGedruckteSchriften1705854S.ScanFraktur/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "MIT05": {
+    "label": "bitonal scans",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^tit",
+    "id": "Tit"
+   },
+   {
+    "re": "^zeug",
+    "id": "Zeug"
+   },
+   {
+    "re": "^(?:e|erinnerung)\\s*(\\d+)$",
+    "id": "E.{1}"
+   },
+   {
+    "re": "^(?:z|zugabe)\\s*(\\d+)$",
+    "id": "Z.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?([12])[\\s.,§]+(\\d+)$",
+    "id": "H.{1}.{2}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?([12])$",
+    "id": "H.{1}.0"
+   }
+  ]
+ },
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Titel",
+   "chapterTitle": "Titel",
+   "unitLabel": "Titel",
+   "unitMark": "",
+   "cite": "{prefix}, title{page}."
+  },
+  {
+   "key": "Zeug",
+   "label": "Zeugnisse",
+   "chapterTitle": "Zeugnisse",
+   "unitLabel": "Zeugnisse",
+   "unitMark": "",
+   "cite": "{prefix}, quotations{page}."
+  },
+  {
+   "key": "H",
+   "label": "Abhandlung",
+   "chapters": true,
+   "unitLabel": "{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, Hauptstück {chap}, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "E",
+   "label": "Erinnerung",
+   "chapterTitle": "Erinnerung des Herrn Thomasii bey vorhergehender des Herrn Brenneisens Disputation",
+   "unitLabel": "Erinnerung ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Erinnerung, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Z",
+   "label": "Zugabe",
+   "chapterTitle": "Zugabe",
+   "unitLabel": "Zugabe {n}",
+   "unitMark": "",
+   "cite": "{prefix}, Zugabe {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "Translated by Ian Hunter, Thomas Ahnert and Frank Grunert, in Christian Thomasius, Essays on Church, State, and Politics, ed. Ian Hunter, Thomas Ahnert and Frank Grunert (Indianapolis: Liberty Fund, 2007), essay 2, “The Right of Protestant Princes Regarding Indifferent Matters or Adiaphora”, p. {page}. The editors' notes are left out. The translation draws on the Latin of 1695 and the German of 1705. Sentence alignment by machine.",
+   "toggle": false
+  }
+ ]
+}
