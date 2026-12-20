@@ -1,6 +1,6 @@
 # Provenance
 
-Converted by `tools/convert_hutcheson_de_socialitate_1756.py` from `texts/hutcheson-de-socialitate-1756/SOC56.json via tools/transcription/hutlat_data.py`:
+Converted by `tools/convert_hutcheson_latin.py` from `texts/hutcheson-de-socialitate-1756/SOC56.json` via `tools/transcription/hutlat_data.py`:
 
 | File | Bytes | SHA-256 |
 |---|---|---|

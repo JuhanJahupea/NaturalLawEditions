@@ -25,14 +25,24 @@ Liberty Fund's copy texts: *Logicae compendium* (Glasgow 1756), amended in a few
 - Transcription: Claude Sonnet by `tools/transcription/TRANSCRIBE_PROMPT_HUTLAT.md` (one prompt for the three volumes), a pilot, then batches of about 20 scans. QC against the OCR; a second reading by Claude Opus.
 - Units: the *Synopsis* by chapter and by the groups of paragraphs its side notes head; the *Logic* by chapter (its numbered paragraphs are short and often run on); the dissertation by sect; the oration by paragraph. The English layer aligned to the units from the headings of the translation.
 
+## Steps 1–7 (2026-12-20)
+
+- 1. Transcription: Claude Sonnet, a pilot and 13 batches (LOG78 5, MET44 6, SOC56 2); second reading by Claude Opus, 14 batches: 66, 151 and 13 corrections. QC by `tools/transcription/qc_hutlat.py` and `qc_shingle.py` (`texts/<edition>/README.md`).
+- 2. Units by `tools/transcription/hutlat_data.py`, built by `tools/convert_hutcheson_latin.py`: LOG78 37, MET44 213, SOC56 36. English layers by `tools/transcription/en_align_hutlat.py`.
+- 3. Sources: Hutcheson names Cicero, Pufendorf, Grotius, Cumberland and the ancient schools. The collection holds Cicero (Perseus), *De officio*, DIBP, Cumberland, Carmichael and the *Institutio*. Nothing to transcribe.
+- 4. Reuse by `tools/transcription/hutlat_shared.py`, every row read by hand (`hutlat_merge.py`): LOG78 1 of 4, MET44 22 of 38, SOC56 8 of 15. No incoming links: no text of the collection cites the three.
+- 5. Divergences: the oration against *De officio* and Grotius (`tools/transcription/soc_div.py`), 4 kept, all from *De officio*. None for the *Logic* and the *Synopsis*: no text of the collection treats logic or metaphysics.
+- 6. Glosses of the Greek: LOG78 18, MET44 8, SOC56 3.
+- 7. Changelogs 1.0; catalogue; checks.
+
 ## Checklist
 
 - [x] 0. Witness: base print, scans, second copy, page count, Liberty Fund's copy text
-- [ ] 1. Transcription and second reader; QC report
-- [ ] 2. Units, ids, title pages; English layer
-- [ ] 3. Sources
-- [ ] 4. Reuse passes; incoming links
-- [ ] 5. Divergences
-- [ ] 6. Glosses
-- [ ] 7. Changelog, catalogue, checks, PR
-- [ ] Cost
+- [x] 1. Transcription and second reader; QC report
+- [x] 2. Units, ids, title pages; English layer
+- [x] 3. Sources
+- [x] 4. Reuse passes; incoming links
+- [x] 5. Divergences
+- [x] 6. Glosses
+- [x] 7. Changelog, catalogue, checks, PR
+- [x] Cost: $27.55, 34 agents (transcription $7.96, second reading $18.71, divergences $0.82, glosses $0.06)

@@ -62,6 +62,13 @@ if div:
 # ---------- reuse tables, provenance, catalogue ----------
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
 cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
+# the `dating` header of a table whose source is dated after the edition (tools/source_dating.py), as tools/link_editions.py sets it
+import json, source_dating
+for c in cat_reuse:
+    path = os.path.join(ROOT, c['path']); tb = load(path)
+    if source_dating.apply(tb):
+        tb = {k: v for k, v in tb.items() if k != 'rows'} | {'rows': tb['rows']}
+        with open(path, 'w', encoding='utf-8') as f: json.dump(tb, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
 provenance(ED, 'texts/%s/%s.json` via `tools/transcription/hutlat_data.py' % (ED, VOL), [('data.json', DATA)], script='convert_hutcheson_latin')
 entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'authorShort': 'Hutcheson', 'title': MAN['title'], 'short': MAN['short'],
          'imprint': MAN['imprint'], 'date': MAN['date'], 'lang': MAN['lang'], 'status': 'working edition', 'menu': MENU}

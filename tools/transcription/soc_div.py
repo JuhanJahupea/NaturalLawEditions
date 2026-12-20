@@ -166,6 +166,6 @@ if '--write' in sys.argv:
         its = [d for d in items if d['text'] == tid]
         if not its: continue
         P = {'format': 'nle-pass/1', 'edition': ED, 'text': tid, 'date': DATE,
-             'source': '%s: pairs screened by Claude Sonnet on the units that share the most vocabulary with a section of it (the %d closest pairs of the two sources), kept or rejected by Claude Opus' % (SRC[k], TOP), 'items': its}
+             'source': '%s: pairs screened by Claude Sonnet (the %d pairs of a paragraph and a section closest in vocabulary, and the sections on sociability, the natural state and the origin of states closest to 16 paragraphs), kept or rejected by Claude Opus; and the paragraphs that name Pufendorf against De officio I.3.7, read by Claude Opus alone' % (SRC[k], TOP), 'items': its}
         json.dump(P, open(os.path.join(ROOT, 'editions', ED, 'passes', 'divergences-%s.json' % tid), 'w'), ensure_ascii=False, indent=1)
     print('written')

@@ -1,6 +1,6 @@
 # Provenance
 
-Converted by `tools/convert_hutcheson_synopsis_metaphysicae_1744.py` from `texts/hutcheson-synopsis-metaphysicae-1744/MET44.json via tools/transcription/hutlat_data.py`:
+Converted by `tools/convert_hutcheson_latin.py` from `texts/hutcheson-synopsis-metaphysicae-1744/MET44.json` via `tools/transcription/hutlat_data.py`:
 
 | File | Bytes | SHA-256 |
 |---|---|---|
