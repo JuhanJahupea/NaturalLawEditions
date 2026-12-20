@@ -23,7 +23,7 @@ Liberty Fund's copy texts: *Logicae compendium* (Glasgow 1756), amended in a few
 
 - Scans rendered by `tools/transcription/render2.py` into `work/scans/img/LOG78`, `MET44`, `SOC56`; djvu OCR in `work/scans/ocr/`.
 - Transcription: Claude Sonnet by `tools/transcription/TRANSCRIBE_PROMPT_HUTLAT.md` (one prompt for the three volumes), a pilot, then batches of about 20 scans. QC against the OCR; a second reading by Claude Opus.
-- Units: the *Synopsis* by chapter and by the paragraphs its side notes head; the *Logic* by part, chapter and numbered paragraph; the dissertation by sect; the oration by paragraph. The English layer aligned to the units from the headings of the translation.
+- Units: the *Synopsis* by chapter and by the groups of paragraphs its side notes head; the *Logic* by chapter (its numbered paragraphs are short and often run on); the dissertation by sect; the oration by paragraph. The English layer aligned to the units from the headings of the translation.
 
 ## Checklist
 

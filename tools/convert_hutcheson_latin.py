@@ -62,7 +62,7 @@ if div:
 # ---------- reuse tables, provenance, catalogue ----------
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
 cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
-provenance(ED, 'texts/%s/%s.json via tools/transcription/hutlat_data.py' % (ED, VOL), [('data.json', DATA)])
+provenance(ED, 'texts/%s/%s.json` via `tools/transcription/hutlat_data.py' % (ED, VOL), [('data.json', DATA)], script='convert_hutcheson_latin')
 entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'authorShort': 'Hutcheson', 'title': MAN['title'], 'short': MAN['short'],
          'imprint': MAN['imprint'], 'date': MAN['date'], 'lang': MAN['lang'], 'status': 'working edition', 'menu': MENU}
 used = {c['to'] for c in cat_reuse} | {d['text'] for d in div}
