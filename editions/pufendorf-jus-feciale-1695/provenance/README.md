@@ -4,4 +4,4 @@ Converted by `tools/convert_pufendorf_jus_feciale_1695.py` from `texts/pufendorf
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 570177 | `fdce8d427f483443aef8da33ae102f36e1fbded691f9a514c253d38eedc116ee` |
+| `data.json` | 570179 | `e63c6bc2b9a43c402607c658bfd7b34932055f731bc3cdc4fca3cb248c601b70` |

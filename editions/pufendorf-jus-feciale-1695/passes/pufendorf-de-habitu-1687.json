@@ -1,0 +1,179 @@
+{
+ "format": "nle-pass/1",
+ "edition": "pufendorf-jus-feciale-1695",
+ "text": "pufendorf-de-habitu-1687",
+ "date": "2026-12-20",
+ "textLayer": "The collection's edition pufendorf-de-habitu-1687: vision transcription of the Rome copy of Bremen 1687 (texts/pufendorf-de-habitu-1687/).",
+ "table": {
+  "pass": "editions/pufendorf-jus-feciale-1695/passes/pufendorf-de-habitu-1687.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/jfd_shared.py)",
+   "F": "Near each mention of Pufendorf that no S row covers, word stems against the named work (tools/transcription/jfd_shared.py)",
+   "K": "Every row read by hand against both texts (tools/transcription/jfd_merge.py): shared Bible verses and stock phrases left out"
+  },
+  "description": "Where Jus feciale divinum (1695) repeats the wording of Pufendorf's De habitu religionis (1687), and where it cites it. status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Pufendorf)"
+ },
+ "rows": [
+  {
+   "id": 2000,
+   "unit": "S.3",
+   "at": [
+    [
+     "t",
+     2467,
+     2497
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De habitu religionis christianae ad vitam civilem (1687)",
+   "locus": "S.53",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "S",
+   "passage": "per rerum naturam non nisi una",
+   "source": "per rerum naturam non potest esse nisi una",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "S.53",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "The same maxim: truth by the nature of things can only be one (De habitu § 53, of the one Church).",
+    "date": "2026-12-20"
+   }
+  },
+  {
+   "id": 2001,
+   "unit": "S.5",
+   "at": [
+    [
+     "t",
+     735,
+     783
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De habitu religionis christianae ad vitam civilem (1687)",
+   "locus": "S.51",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "de Habitu Religionis Christianæ ad vitam civilem",
+   "source": "§. 51. Cæterum cum in quovis negotio par est, ut liquida è scientia procedant Principes, quibus demum omnis culpa",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "S.51",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Pufendorf cites his De habitu religionis christianae ad vitam civilem, § 51, on political toleration.",
+    "date": "2026-12-20"
+   }
+  },
+  {
+   "id": 2002,
+   "unit": "S.27",
+   "at": [
+    [
+     "t",
+     1661,
+     1692
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De habitu religionis christianae ad vitam civilem (1687)",
+   "locus": "S.32",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "S",
+   "passage": "pro se citra respectum ad alios",
+   "source": "pro se, citra respectum ad alios",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "S.32",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.65,
+    "reason": "Each person enters for himself, \"citra respectum ad alios\": in De habitu § 32 the Church, here the covenant with God.",
+    "date": "2026-12-20"
+   }
+  },
+  {
+   "id": 2003,
+   "unit": "S.31",
+   "at": [
+    [
+     "t",
+     751,
+     780
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De habitu religionis christianae ad vitam civilem (1687)",
+   "locus": "S.12",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "S",
+   "passage": "tam circa sacra, quam civilia",
+   "source": "tam circa sacra, quam civilia",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "S.12",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "God gave Israel laws \"tam circa sacra, quam civilia\": the account of Moses in De habitu § 12.",
+    "date": "2026-12-20"
+   }
+  },
+  {
+   "id": 2004,
+   "unit": "S.83",
+   "at": [
+    [
+     "t",
+     1743,
+     1794
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De habitu religionis christianae ad vitam civilem (1687)",
+   "locus": "S.17",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "quia Deus non obtorto collo homines in cœlum rapere",
+   "source": "quia Deus non vult obtorto collo homines in cœlum rapere",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "S.17",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "God does not drag men into heaven \"obtorto collo\": De habitu § 17.",
+    "date": "2026-12-20"
+   }
+  }
+ ]
+}

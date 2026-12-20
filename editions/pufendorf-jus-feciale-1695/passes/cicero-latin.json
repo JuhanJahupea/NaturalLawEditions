@@ -1,0 +1,55 @@
+{
+ "format": "nle-pass/1",
+ "edition": "pufendorf-jus-feciale-1695",
+ "text": "cicero-latin",
+ "date": "2026-12-20",
+ "textLayer": "Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0); De legibus from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/pufendorf-jus-feciale-1695/passes/cicero-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/jfd_shared.py)",
+   "F": "Near each mention of Cicero that no S row covers, word stems against the named work (tools/transcription/jfd_shared.py)",
+   "K": "Every row read by hand against both texts (tools/transcription/jfd_merge.py): shared Bible verses and stock phrases left out"
+  },
+  "description": "Pufendorf's quotations of Cicero in Jus feciale divinum (1695). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Cicero)"
+ },
+ "rows": [
+  {
+   "id": 5000,
+   "unit": "S.39",
+   "at": [
+    [
+     "t",
+     3463,
+     3512
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De oratore",
+   "locus": "2.102",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "F",
+   "passage": "personas unus sustineo, meam, adversarii, judicis",
+   "source": "personas unus sustineo summa animi aequitate, meam, adversari, iudicis",
+   "reason": "Near the mention \"Cicero de Oratore dicit: tres personas unus sustine\": 6 words shared.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi037.perseus-lat2:2.102/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quoted by name: \"Cicero de Oratore\", one man bearing three personae.",
+    "date": "2026-12-20"
+   }
+  }
+ ]
+}

@@ -32,6 +32,12 @@
     "label": "Grotius",
     "color": "#2f6b4f",
     "dark": "#7cc4a0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
    }
   ]
  },
@@ -124,5 +130,27 @@
    "railUnits": true
   }
  ],
- "layers": []
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Pufendorf answers a question of Grotius's De iure belli ac pacis differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Pufendorf answers this differently from Grotius",
+   "sourceTag": "Grotius",
+   "baseTag": "Pufendorf",
+   "family": "G"
+  }
+ ]
 }

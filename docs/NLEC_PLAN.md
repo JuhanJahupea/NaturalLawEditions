@@ -84,7 +84,7 @@ Order proposed 2026-12-19, when group A was done, by the criteria above. Pufendo
 | Rank | No. | Book | Base (to debate at step 0) | Done in the collection |
 |---|---|---|---|---|
 | 16 | 4 | Pufendorf, *De habitu religionis christianae ad vitam civilem* (1687) | Bremen 1687 | Working edition 1.0, 2026-12-19, of the first edition with the appendix against Houtuyn (`editions/pufendorf-de-habitu-1687/`). 239 pages transcribed and read twice, 67 units. Crull's English (1698) from the EEBO-TCP text, its 271 gaps read from the 1698 scans; 64 translation flags. No reuse: Pufendorf names neither Grotius nor his own books, and no wording is shared. 1 divergence from Grotius. 17 Greek glosses. No incoming links. $35. |
-| 17 | 5 | Pufendorf, *Jus feciale divinum* (1695) | Lübeck 1695 | Nothing. |
+| 17 | 5 | Pufendorf, *Jus feciale divinum* (1695) | Lübeck 1695 | Working edition 1.0, 2026-12-20, of the first edition (`editions/pufendorf-jus-feciale-1695/`). 388 pages transcribed and read twice, 121 units (§§ 1–94 and the 24 §§ of the union formula quoted in § 13). No English yet: Dorrington's *Divine Feudal Law* (1703) waits for the OLL text. Reuse: 7 rows (*De habitu* 5, Grotius 1, Cicero 1). 1 divergence from Grotius. 69 Greek glosses. No incoming links. $51. |
 | 18 | 9 | Hutcheson, *Inquiry into the Original of Our Ideas of Beauty and Virtue* (1725) | London 1725, 1726 or 1738 | archive.org OCR of 1726 as a source of the *System*. |
 | 19 | 2 | Hutcheson, *Essay on the Nature and Conduct of the Passions and Affections* (1728) | London 1728 or 1742 | archive.org OCR of 1730 as a source of the *System*. |
 | 20 | 17 | Hutcheson, *Logicae compendium*, *Synopsis metaphysicae*, *De naturali hominum socialitate* | Glasgow 1756, 1744, 1730 | Nothing. |
@@ -198,6 +198,7 @@ Pilot of 2026-12-07 (`tools/transcription/pilot_score.py`, inputs in `work/pilot
 | 14 | Suárez, selections | 385 folio pages, 812 + 70 + 164 units (measured) | ~11M; measured 81.9M agent tokens with cache reads, $100.34 (transcription 65.7M, second reading 13.2M, reuse check 0.75M, divergences 2.2M) |
 | 15 | Culverwell (English from OLL) | ~220 pages, ~300 units | ~5M; measured 17.0M agent tokens with cache reads, $28.12 (gaps 5.4M, second reading 8.1M, errata 0.8M, glosses 1.0M, parallels 1.3M, checks and divergences 0.4M) |
 | | Group A | | ~160M |
+| 17 | Pufendorf, *Jus feciale divinum* | 388 pages, 121 units (measured) | measured $50.94, 44 agents (transcription $11.43, second reading $38.63, divergences $0.78, glosses $0.10) |
 
 ## Per book
 

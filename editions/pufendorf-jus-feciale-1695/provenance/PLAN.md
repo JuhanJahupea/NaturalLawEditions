@@ -34,13 +34,13 @@ Pufendorf's own *De habitu religionis* (1687), *De officio* (1673), the *Element
 
 - [x] 0. Witness: base text, scans, English text
 - [x] 1. Transcription (Claude Sonnet, `lean-reader`, `TRANSCRIBE_PROMPT_JFD95.md`); QC; second reading (Claude Opus)
-- [ ] 2. Units, ids; English layer
-- [ ] 3. Sources
-- [ ] 4. Reuse passes
-- [ ] 5. Divergences
-- [ ] 6. Incoming links
-- [ ] 7. Build; glosses; checks; changelog
-- [ ] Cost
+- [x] 2. Units, ids (English layer pending)
+- [x] 3. Sources
+- [x] 4. Reuse passes
+- [x] 5. Divergences
+- [x] 6. Incoming links
+- [x] 7. Build; glosses; checks; changelog
+- [x] Cost
 
 ## Step 1: transcription (2026-12-20)
 
@@ -51,3 +51,25 @@ Pufendorf's own *De habitu religionis* (1687), *De officio* (1673), the *Element
 
 - `tools/transcription/jfd95_data.py` → `tools/convert_pufendorf_jus_feciale_1695.py`: 121 units: Tit (title and motto), Lect, Epit, S.1–S.94, F.1–F.24. Titles of the §§ from the Epitome; of the formula §§ their first words.
 - English: not yet. The layer waits for the Online Library of Liberty PDF of *The Divine Feudal Law* (2002); the fallback is a transcription of the 1703 film.
+
+## Steps 3–7 (2026-12-20)
+
+- Sources: Pufendorf cites Grotius once (§ 37, DIBP III.9.10), his own *De habitu religionis* once (§ 5, its § 51), Cicero's *De oratore* once (§ 39); the rest are the Bible, the Lutheran and Reformed confessions, Jurieu, Calixtus and the theologians, none of them in the collection.
+- Reuse (`jfd_shared.py` against *De habitu*, *De officio*, the *Elementorum*, Grotius, Thomasius's *Institutiones*, Cicero, Seneca; `jfd_merge.py`): 53 candidates, every one read by hand; 7 kept (*De habitu* 5, Grotius 1, Cicero 1).
+- Divergences (`jfd_div.py`, Grotius and Thomasius): 58 pairs screened, 2 flagged, 1 kept (S.5 × DIBP II.20.44).
+- Incoming links: none.
+- Glosses: 69 Greek passages (`jbp_gloss.py --ed pufendorf-jus-feciale-1695`).
+- English layer and translation flags: wait for the OLL text of *The Divine Feudal Law*.
+
+## Cost
+
+| Step | Agents | Model | Cost |
+|---|---|---|---|
+| Transcription (pilot and 19 batches) | 20 | Sonnet | $11.43 |
+| Second reading | 20 | Opus | $38.63 |
+| Divergence screen | 2 | Sonnet | $0.55 |
+| Divergence verify | 1 | Opus | $0.23 |
+| Glosses | 1 | Sonnet | $0.10 |
+| Total | 44 | | $50.94 |
+
+The second reading ran into the usage limit; the 19 batches it stopped were resumed, which read their context again.

@@ -18,10 +18,12 @@ TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the 
      'The pufendorf-de-officio-1673 edition of this collection.'),
     ('ELE72', 'pufendorf-elementorum-1672', 'Samuel Pufendorf', 'Elementorum jurisprudentiae universalis libri II', 'Cantabrigiae [Cambridge]: ex officina Joann. Hayes, 1672', '1672', 'la',
      'The pufendorf-elementorum-1672 edition of this collection.'),
+    ('CIC', 'cicero-latin', 'Marcus Tullius Cicero', 'Speeches, rhetorical and philosophical works, letters', 'Perseus Digital Library; The Latin Library', '1st c. BC', 'la',
+     'Perseus Digital Library (TEI, CC BY-SA 4.0); De legibus from The Latin Library (tools/transcription/latin_sources.py).'),
     ('JBP46', 'grotius-de-jure-belli-1646', 'Hugo Grotius', 'De iure belli ac pacis libri tres', 'Amstelaedami [Amsterdam]: Ioannes Blaeu, 1646', '1646', 'la',
      'The grotius-de-jure-belli-1646 edition of this collection.'),
 ]
-EXTRA = {t[1]: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t[1], t[1])} for t in TEXTS}
+EXTRA = {t[1]: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t[1], t[1])} for t in TEXTS if t[0] != 'CIC'}
 
 def title(v):
     v = re.sub(r'-\n', '', v); v = re.sub(r'\s*\n\s*', ' ', v)
