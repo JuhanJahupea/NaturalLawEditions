@@ -2,7 +2,7 @@
 #  or in another Latin edition of the collection (--ed heineccius-elementa-1738, prompt GLOSS_PROMPT_HEI.md; --ed cumberland-de-legibus-1672,
 #  GLOSS_PROMPT_CUM.md; --ed carmichael-supplementa-1724, GLOSS_PROMPT_CAR.md; --ed pufendorf-elementorum-1672, GLOSS_PROMPT_ELE.md;
 #  --ed hutcheson-institutio-1745, GLOSS_PROMPT_HUT.md; --ed thomasius-institutiones-1688, GLOSS_PROMPT_THO.md; --ed grotius-de-jure-praedae-1605
-#  and --ed grotius-mare-liberum-1609, GLOSS_PROMPT_PRAEDAE.md; --ed pufendorf-de-habitu-1687, GLOSS_PROMPT_HAB.md).
+#  and --ed grotius-mare-liberum-1609, GLOSS_PROMPT_PRAEDAE.md; --ed pufendorf-de-habitu-1687, GLOSS_PROMPT_HAB.md; --ed pufendorf-jus-feciale-1695, GLOSS_PROMPT_JFD.md).
 #  - batches: every run of Greek (three Greek letters or more; spaces, accents and punctuation inside) in the text and the notes of
 #    each unit, with the 300 characters after it (where Grotius usually gives his own Latin version), in batches of about 100 runs:
 #    <dir>/in/gNNN.txt and <dir>/in/gNNN.json (the runs). Prompt: GLOSS_PROMPT_JBP.md.
@@ -21,8 +21,9 @@ LEAD = {'grotius-de-jure-belli-1646': 'Grotius gives his own Latin version after
         'thomasius-institutiones-1688': 'Thomasius sometimes gives a Latin version after the Greek. ',
         'grotius-de-jure-praedae-1605': 'Grotius often gives his own Latin version after the Greek. ',
         'grotius-mare-liberum-1609': 'Grotius often gives his own Latin version after the Greek. ',
-        'pufendorf-de-habitu-1687': 'Pufendorf usually explains the Greek words of the New Testament he discusses. '}
-SRC = {'grotius-de-jure-belli-1646': 'Grotius', 'heineccius-elementa-1738': 'Heineccius', 'cumberland-de-legibus-1672': 'Cumberland', 'carmichael-supplementa-1724': 'Carmichael', 'pufendorf-elementorum-1672': 'Pufendorf', 'hutcheson-institutio-1745': 'Hutcheson', 'thomasius-institutiones-1688': 'Thomasius', 'grotius-de-jure-praedae-1605': 'Grotius', 'grotius-mare-liberum-1609': 'Grotius', 'pufendorf-de-habitu-1687': 'Pufendorf'}
+        'pufendorf-de-habitu-1687': 'Pufendorf usually explains the Greek words of the New Testament he discusses. ',
+        'pufendorf-jus-feciale-1695': 'Pufendorf usually explains the Greek words of the New Testament he discusses. '}
+SRC = {'grotius-de-jure-belli-1646': 'Grotius', 'heineccius-elementa-1738': 'Heineccius', 'cumberland-de-legibus-1672': 'Cumberland', 'carmichael-supplementa-1724': 'Carmichael', 'pufendorf-elementorum-1672': 'Pufendorf', 'hutcheson-institutio-1745': 'Hutcheson', 'thomasius-institutiones-1688': 'Thomasius', 'grotius-de-jure-praedae-1605': 'Grotius', 'grotius-mare-liberum-1609': 'Grotius', 'pufendorf-de-habitu-1687': 'Pufendorf', 'pufendorf-jus-feciale-1695': 'Pufendorf'}
 T = json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))
 G = r'[Ͱ-Ͽἀ-῿]'
 RUN = re.compile(r'(?:' + G + r'[Ͱ-Ͽἀ-῿̀-ͯ’᾽\'·;:,.\s{}]*)+')   # braces: supplied letters inside a word
