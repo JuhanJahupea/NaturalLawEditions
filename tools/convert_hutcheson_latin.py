@@ -15,8 +15,8 @@ OUT = os.path.join(ROOT, 'editions', ED)
 MAN = load(os.path.join(OUT, 'edition.json'))
 D = load(DATA)
 TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse and divergence passes
-    ('INS42', 'hutcheson-institutio-1742', 'Francis Hutcheson', 'Philosophiae moralis institutio compendiaria', 'Glasguae [Glasgow]: R. Foulis, 1742', '1742', 'la',
-     'The hutcheson-institutio-1742 edition of this collection.'),
+    ('INST', 'hutcheson-institutio-1745', 'Francis Hutcheson', 'Philosophiae moralis institutio compendiaria', 'Glasguae [Glasgow]: Robert Foulis, 1745', '1745', 'la',
+     'The hutcheson-institutio-1745 edition of this collection.'),
     ('SYS55', 'hutcheson-system-1755', 'Francis Hutcheson', 'A System of Moral Philosophy', 'Glasgow: R. and A. Foulis; London: A. Millar and T. Longman, 1755', '1755', 'en',
      'The hutcheson-system-1755 edition of this collection.'),
     ('OFF73', 'pufendorf-de-officio-1673', 'Samuel Pufendorf', 'De officio hominis et civis juxta legem naturalem libri duo', 'Londini Scanorum [Lund]: Adam Junghans, 1673', '1673', 'la',

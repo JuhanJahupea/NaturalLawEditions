@@ -51,6 +51,14 @@ DATING = {
         'work': "Wolff, Institutiones (1750), a later text",
         'note': "A later text: Pars IV of the Institutiones (1750) condenses the Jus gentium (1749). The rows show where it repeats the "
                 "edition; it is not a source of the edition."},
+    ('hutcheson-de-socialitate-1756', 'hutcheson-institutio-1745'): {
+        'work': "Hutcheson, Philosophiae moralis institutio compendiaria (1742; the edition of 1745), a later text",
+        'note': "A later text by the same author: the oration was given and printed in 1730 (the collection holds the reprint of 1756); "
+                "the Institutio first appeared in 1742. The rows show where the Institutio repeats the oration; it is not a source of it."},
+    ('hutcheson-synopsis-metaphysicae-1744', 'hutcheson-institutio-1745'): {
+        'work': "Hutcheson, Philosophiae moralis institutio compendiaria (1742; the edition of 1745)",
+        'note': "The Synopsis metaphysicae and the Institutio both first appeared at Glasgow in 1742, for the same course; the collection "
+                "holds the Synopsis of 1744 and the Institutio of 1745. The rows show the wording the two share, not which came first."},
 }
 
 

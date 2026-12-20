@@ -1,0 +1,55 @@
+{
+ "format": "nle-pass/1",
+ "edition": "hutcheson-logicae-compendium-1778",
+ "text": "cicero-latin",
+ "date": "2026-12-20",
+ "textLayer": "Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0); De legibus from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/hutcheson-logicae-compendium-1778/passes/cicero-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/hutlat_shared.py)",
+   "F": "Near each mention of Cicero that no S row covers, word stems against the named work (tools/transcription/hutlat_shared.py)",
+   "K": "Every row read by hand against both texts (tools/transcription/hutlat_merge.py): stock phrases and terms of art left out"
+  },
+  "description": "Hutcheson's borrowings from Cicero in his Logicae compendium (1778). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Cicero)"
+ },
+ "rows": [
+  {
+   "id": 5000,
+   "unit": "App.1",
+   "at": [
+    [
+     "t",
+     2827,
+     2853
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Philippicae",
+   "locus": "2.35",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "S",
+   "passage": "illud Cassianum, “cui bono",
+   "source": "illud Cassianum, cui bono",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi035.perseus-lat2:2.35/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "The Cassian maxim 'cui bono', as Cicero gives it (Philippics 2.35; Pro Milone 32).",
+    "date": "2026-12-20"
+   }
+  }
+ ]
+}
