@@ -34,13 +34,26 @@ Options:
 - Variants: 420 of Garrett's textual notes have a lemma and a line; 416 are placed by their lemma, page and line (a match in the lemma's case preferred); 4 are not (two lemmas in marginal titles, a remark, a punctuation mismatch). Garrett's 5 remarks without a lemma and the 12 footnotes 1742 adds are unplaced items. 437 items.
 - QC against the djvu OCR of the film (`tools/transcription/pas_qc.py`): 0.91 of the words match; the differences are OCR noise, page-boundary offsets, and Garrett's word division ("ourselves" where 1728 prints "our selves"; "SelfPreservation"). Garrett's text is kept.
 
+## Steps 3–6: sources, reuse, divergences, glosses (2026-12-20)
+
+- Sources (`tools/transcription/pas_sources.py`): 29 rows from Hutcheson's own references. *Inquiry* 20 (to its units). Grotius, *De iure belli ac pacis* 2: II.22.1 (IV.1.7 note); III.1 at III.1.8 (IV.3.11). Barbeyrac on Grotius I.1.10 note 4 (IV.1.28, GRO24). Barbeyrac on Pufendorf, *Droit de la nature* IV.1.7 note 1 (IV.3.8, PUF34: the edition of 1734 stands in for the one Hutcheson read). Cicero 5: *De finibus* I.30 (III.1.3 note; IV.0.7), *Tusculans* IV.11 and IV.16 (III.3.1), *De natura deorum* II.95 (IV.6.5 note).
+- No reuse pass: Hutcheson writes in English and quotes no text of the collection at length beyond what he cites.
+- Incoming (`tools/transcription/pas_incoming.py`): the *System*'s 25 rows moved from `hutcheson-passions-1730` to this edition (`passes/hutcheson-passions-1728.json` of the *System*); every passage was found on its page.
+- Divergences (`tools/transcription/pas_div.py`): 63 items, 246 pairs; named sections IV.4.2, IV.1.28, IV.3.8; Claude Sonnet screen, 10 flagged (Cumberland 6, *De officio* 4); Claude Opus kept 9, rejected 1 (*De officio* I.10.7); one below 0.5 dropped. 8 items.
+- Glosses (`tools/transcription/pas_gloss.py`): 39 passages listed by hand from the 52 runs of `sys_gloss.py`; Claude Sonnet translated; sources and three translations set by hand.
+
+## Step 7 (2026-12-20)
+
+- `CHANGELOG.md` 1.0. Checks: `check_edition` (212 units; 29 rows, 8 divergence items), viewer smoke test without console errors.
+- Cost: 6 agents, $2.10 (divergences $2.02, glosses $0.08). No transcription.
+
 ## Checklist
 
 - [x] 0. Witness: base text, check copy, scope
 - [x] 1. Extraction, variants, QC
 - [x] 2. Units, ids, variants layer
-- [ ] 3. Sources
-- [ ] 4. Reuse passes; incoming links
-- [ ] 5. Divergences
-- [ ] 6. Glosses
-- [ ] 7. Changelog, catalogue, checks, PR
+- [x] 3. Sources
+- [x] 4. Reuse passes; incoming links
+- [x] 5. Divergences
+- [x] 6. Glosses
+- [x] 7. Changelog, catalogue, checks, PR
