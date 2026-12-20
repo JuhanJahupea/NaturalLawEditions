@@ -44,13 +44,25 @@ Options:
 - Sources in the collection: Cicero (the motto of the title page, *De officiis* I.14). Hutcheson names Pufendorf four times and Cumberland three times; those places are read against *De officio* and *De legibus naturae* for divergences. Shaftesbury, Mandeville, Locke and Horace are not in the collection.
 - Incoming: the *System* (16 rows) and Burlamaqui 1747 (4 rows) cite the 1726 text by archive.org leaf. Their rows can now link to the edition's units.
 
+## Steps 3–7 (2026-12-20)
+
+- Sources: Hutcheson quotes one text of the collection, Cicero's *De officiis* I.14–15 in the motto of the title page. `tools/transcription/inq_sources.py` writes the pass (2 rows) against the Perseus text. He names Pufendorf four times and Cumberland three times without quoting them.
+- Incoming links: `tools/transcription/inq_incoming.py` maps the *System*'s 16 rows on the 1726 text from archive.org leaves to units of this edition: each row's OCR source is aligned with the units of its leaf. 15 align fully; one at 0.88. Burlamaqui 1747's 4 rows are not relinked: the input of its converter is not in the repository.
+- Divergences: `tools/transcription/inq_div.py` against *De officio* (OFF73) and Cumberland (CUM72). Candidates: the sections where Hutcheson names them (I.3.5, II.1.4, II.7.1, II.7.12), with the doctrine he names them for, and the 60 sections nearest either source in vocabulary. 62 sections, 244 pairs, screened by Claude Sonnet (LEAN_DIV_SCREEN_PROMPT_INQ.md): 14 follows, 4 partly, 15 diverges, 211 other questions. Claude Opus verified the 18 pairs flagged at confidence 0.4 or more (LEAN_DIV_VERIFY_PROMPT_INQ.md) and kept 13: 9 diverges, 4 partly. II.7.12 was screened and flagged nothing.
+- Glosses: `tools/transcription/sys_gloss.py --ed hutcheson-inquiry-1726` finds 29 runs and cuts the quotations; `tools/transcription/inq_gloss.py` lists 21 whole passages by hand. Claude Sonnet translated them (GLOSS_PROMPT_INQ.md). Sources set by hand: 15, of which 6 Hutcheson names.
+- Checks: `node tools/check_edition.js hutcheson-inquiry-1726 work/inquiry/data.json` OK; viewer smoke test without errors; `node tools/check_links.js` OK.
+
+## Cost
+
+5 agents, $2.96: divergence screen 3 × Claude Sonnet ($1.13), verification 1 × Claude Opus ($1.77), glosses 1 × Claude Sonnet ($0.06). No transcription: the text is Leidhold's.
+
 ## Checklist
 
 - [x] 0. Witness: base text, check copy, scope
 - [x] 1. Extraction, variants, fractions, QC
 - [x] 2. Units, ids, variants layer
-- [ ] 3. Sources
-- [ ] 4. Reuse passes; incoming links
-- [ ] 5. Divergences
-- [ ] 6. Glosses
-- [ ] 7. Changelog, catalogue, checks, PR
+- [x] 3. Sources
+- [x] 4. Reuse passes; incoming links
+- [x] 5. Divergences
+- [x] 6. Glosses
+- [x] 7. Changelog, catalogue, checks, PR

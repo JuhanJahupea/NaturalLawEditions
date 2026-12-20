@@ -83,6 +83,27 @@
    "otherTag": "Leidhold",
    "otherLinkLabel": "",
    "otherTitle": "reading of another edition"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Hutcheson answers a question of Pufendorf or Cumberland, whom he names, differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Hutcheson answers this differently from Pufendorf or Cumberland",
+   "sourceTag": "source",
+   "baseTag": "Hutcheson",
+   "family": "P"
   }
  ],
  "reuse": {
