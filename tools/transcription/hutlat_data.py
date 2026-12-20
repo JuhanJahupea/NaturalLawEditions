@@ -117,7 +117,7 @@ def heading(t):   # "DE\nDIVISIONIBUS APPREHENSIONIS." -> "De divisionibus appre
         w = [x if re.fullmatch(r'[IVXL]+[.,]?', x) else (x[0] + x[1:].lower() if (not k or w[k - 1].endswith('.')) else x.lower())
              for k, x in enumerate(w)]
     return ' '.join(w)
-SENT = re.compile(r'[.?!:](?:</i>)?”?\)?\s+(?=(?:<i>)?“?[A-ZÆŒ])')
+SENT = re.compile(r'[.?!:](?:</i>)?”?\)?\s+(?=(?:<i>)?“?(?:[A-ZÆŒ]|\d+\.\s))')
 key = None; mode = None; head = None; quote = False; part = None; chap = 0; sect = 0; grp = 0; para = False; lastkey = None
 def new(k, m='TEXT'):
     global key, mode, quote, para
@@ -154,20 +154,28 @@ def cut_at(s, i):
     while hi + 1 < len(lines) and hi - k < 2 and not re.match(r'<<(?!P>>)', lines[hi + 1][3].strip()): hi += 1
     pos = {}; acc = 0
     for q in range(lo, hi + 1): pos[q] = acc; acc += len(lines[q][3]) + 1
-    cands = []; prevtext = None
+    cands = []   # (line, offset, penalty): a sentence or paragraph start; a clause after a semicolon or colon counts 150 characters more
+    prevtext = None if lo == 0 or MARKER.match(lines[lo - 1][3].strip()) else lines[lo - 1][3]
     for q in range(lo, hi + 1):
         t = lines[q][3]
         if MARKER.match(t.strip()): prevtext = None; continue
-        if q > lo and (prevtext is None or re.search(r'[.?!:](</i>)?”?\)?\s*$', prevtext)): cands.append((q, 0))
-        cands += [(q, m.end()) for m in SENT.finditer(t)]
+        if prevtext is None or (re.search(r'[.?!](</i>)?”?\)?\s*$', prevtext) and re.match(r'\s*(<i>)?“?[A-ZÆŒ]', t)): cands.append((q, 0, 0))
+        elif re.search(r'[;:](</i>)?”?\)?\s*$', prevtext): cands.append((q, 0, 150))
+        cands += [(q, m.end(), 0) for m in SENT.finditer(t) if not re.search(r'(^|[\s(>])([IVXLC]+|\d+)$', t[:m.start()])]   # not a number's stop
+        cands += [(q, m.end(), 150) for m in re.finditer(r'[;:](?:</i>)?”?\)?\s+(?=\S)', t)]
         prevtext = t
     if not cands:
         problems.append('scan %d line %d: side note opens a group inside a sentence' % (s, i)); return k, 0
-    q, off = min(cands, key=lambda c: (abs(pos[c[0]] + c[1] - pos[k]), pos[c[0]] + c[1]))
+    d = lambda c: pos[c[0]] + c[1] - pos[k]   # a start after the side note's line counts half again
+    q, off, _ = min(cands, key=lambda c: ((-d(c) if d(c) < 0 else 1.5 * d(c)) + c[2], d(c)))
     if abs(pos[q] + off - pos[k]) > 80: problems.append('scan %d line %d: side note group opens %+d characters off its line' % (s, i, pos[q] + off - pos[k]))
     return q, off
 IDX = {(r[0], r[2]): k for k, r in enumerate(lines)}
 CUTS = {}   # line index -> [(offset, side notes)]
+# side notes set high beside the lines before their paragraph, for want of room: (scan, line) -> the line of the paragraph
+MOVE = {('MET44', 67, 2): 5}
+for (s0, i0), ms in list(MARG.items()):
+    if (VOL, s0, i0) in MOVE: MARG[(s0, MOVE[(VOL, s0, i0)])] = MARG.pop((s0, i0))
 for (s, i), ms in sorted(MARG.items(), key=lambda kv: IDX.get(kv[0], 0)):
     if (s, i) not in IDX:
         near = [q for (sc, q) in IDX if sc == s]
