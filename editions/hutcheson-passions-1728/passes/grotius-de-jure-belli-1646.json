@@ -1,0 +1,67 @@
+{
+"format": "nle-pass/1",
+"edition": "hutcheson-passions-1728",
+"text": "grotius-de-jure-belli-1646",
+"date": "2026-12-20",
+"textLayer": "The collection's edition grotius-de-jure-belli-1646 (editions/grotius-de-jure-belli-1646/).",
+"table": {
+"pass": "editions/hutcheson-passions-1728/passes/grotius-de-jure-belli-1646.json",
+"steps": {
+"C": "Hutcheson's references, found by hand in his notes and text and read against the source (tools/transcription/pas_sources.py)"
+},
+"description": "Hutcheson's references to Grotius, De iure belli ac pacis, in the Essay on the Passions (1728). status match: confidence >= 0.5.",
+"sourceLabel": "source (Grotius)"
+},
+"rows": [
+{
+"id": 2000,
+"unit": "IV.1.7",
+"at": [
+[
+"n0",
+0,
+82
+]
+],
+"page": "",
+"inNote": true,
+"status": "match",
+"step": "C",
+"passage": "Thus Grotius distinguishes the Reasons of War, into the Justificae, and Suasoriae.",
+"family": "G",
+"work": "Grotius, De iure belli ac pacis (1646)",
+"locus": "II.22.1",
+"toUnit": "II.22.1",
+"label": "citation",
+"confidence": 0.9,
+"source": "DIximus supra, cum de causis agere institueremus, causas alias esse justificas, alias suasorias.",
+"reason": "Hutcheson names Grotius's division of the causes of war into justificae and suasoriae, which Grotius states in II.22.1 (first in II.1.1); he gives no place. His justifying and exciting reasons follow it.",
+"links": []
+},
+{
+"id": 2001,
+"unit": "IV.3.11",
+"at": [
+[
+"n0",
+0,
+39
+]
+],
+"page": "",
+"inNote": true,
+"status": "match",
+"step": "C",
+"passage": "See Grotius de Jure Bell. Lib. 3. c. 1.",
+"family": "G",
+"work": "Grotius, De iure belli ac pacis (1646)",
+"locus": "III.1",
+"toUnit": "III.1.8",
+"label": "citation",
+"confidence": 0.9,
+"source": "VIII. Dolus qui in actu positivo consistit, si in rebus, simulatio; si in sermone, mendacium vocatur. Quidam inter hæc duo hanc constituunt differentiam,quod dicant voces naturaliter signa esse intellectuum, res non item.",
+"reason": "Hutcheson cites the chapter (Lib. 3. c. 1). Its account of signs, speech and lies, which his distinction of signs answers, runs from III.1.8 to III.1.17.",
+"links": []
+}
+]
+}
