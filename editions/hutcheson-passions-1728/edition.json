@@ -1,0 +1,140 @@
+{
+ "format": "nle-edition/1",
+ "id": "hutcheson-passions-1728",
+ "version": "1.0",
+ "changed": "2026-12-20",
+ "author": "Francis Hutcheson",
+ "title": "An Essay on the Nature and Conduct of the Passions and Affections. With Illustrations on the Moral Sense",
+ "short": "An Essay on the Nature and Conduct of the Passions and Affections · 1728",
+ "imprint": "London: Printed by J. Darby and T. Browne, for John Smith and William Bruce, Booksellers in Dublin; and sold by J. Osborn and T. Longman in Pater-Noster-Row, and S. Chandler in the Poultrey, 1728. Octavo",
+ "date": "1728",
+ "lang": "en",
+ "witness": {
+  "copy": "The text of Aaron Garrett's edition: Francis Hutcheson, An Essay on the Nature and Conduct of the Passions and Affections, with Illustrations on the Moral Sense, ed. Garrett (Indianapolis: Liberty Fund, 2002), from the Online Library of Liberty XML (title 885, Hutcheson_0150.xml)",
+  "contents": "The title page, the preface (19 units), the contents, Treatise III, the Essay (sections I–VI), and Treatise IV, the Illustrations (introduction and sections I–VI), with Hutcheson's notes and marginal titles. Garrett's introduction, remarks on the editions, notes and index are left out.",
+  "note": "Garrett prints the first edition (London 1728) and gives the readings of the third (London 1742, 'with Additions') in his textual notes, which make the variants layer; the footnotes 1742 adds, which he prints in his text, are items of that layer. Page links go to the ECCO film of 1728 on archive.org (bim_eighteenth-century_an-essay-on-the-nature-a_hutcheson-francis_1728), which also served to check the text (provenance/PLAN.md)."
+ },
+ "transcription": "Garrett's text, with the spelling, punctuation and italics of 1728; small capitals are written as capitals. His notes are removed; Hutcheson's notes keep their marks (* and †). The footnotes Garrett marks as added in 1742 are left out of the text and stand in the variants layer. Hutcheson's marginal titles are the units' marginal summaries. Page breaks are the 1728 pages Garrett marks; two of his marks are corrected from the film (a [265] inside p. 260; [210] for [220]). A space lost in the XML after 141 italic runs and before 2 small-capital runs is restored. Treatise III and section VI of Treatise IV are divided by Hutcheson's numbered articles; the introduction and sections I–V of Treatise IV, which have no numbers, by paragraphs (a paragraph under 200 characters joins the one before).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Pref",
+   "label": "Preface",
+   "chapterTitle": "The Preface",
+   "unitLabel": "Pref. {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface, paragraph {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Cont",
+   "label": "Contents",
+   "chapterTitle": "The Contents",
+   "unitLabel": "Contents",
+   "unitMark": "",
+   "cite": "{prefix}, contents{page}."
+  },
+  {
+   "key": "III",
+   "label": "Treatise III",
+   "chapters": true,
+   "chapterWord": "Section",
+   "unitLabel": "III.{chap}.{n}",
+   "unitMark": "Art.",
+   "cite": "{prefix}, Treatise III, sect. {chap}, art. {n}{unnum}{page}."
+  },
+  {
+   "key": "IV",
+   "label": "Treatise IV",
+   "chapters": true,
+   "chapterWord": "Section",
+   "introWord": "Introduction",
+   "unitLabel": "IV.{chap}.{n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Treatise IV, sect. {chap}, paragraph {n}{page}.",
+   "citeIntro": "{prefix}, Treatise IV, introduction, paragraph {n}{page}."
+  },
+  {
+   "key": "IV6",
+   "label": "Treatise IV",
+   "chapters": true,
+   "chapterWord": "Section",
+   "unitLabel": "IV.6.{n}",
+   "unitMark": "Art.",
+   "cite": "{prefix}, Treatise IV, sect. 6, art. {n}{unnum}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "editions",
+   "file": "layers/editions.json",
+   "kind": "variants",
+   "label": "1742 edition",
+   "default": false,
+   "tooltip": "Readings of the third edition (London 1742), from Garrett's textual notes, and the footnotes 1742 adds. Green: the 1728 words a note speaks of. Not checked against 1742.",
+   "tag": "1728",
+   "otherTag": "1742",
+   "otherLinkLabel": "",
+   "otherTitle": "reading of 1742"
+  }
+ ],
+ "reuse": {
+  "baseTag": "Hutcheson",
+  "sourceLabel": "source",
+  "families": []
+ },
+ "viewer": {
+  "brand": "Hutcheson, An Essay on the Nature and Conduct of the Passions and Affections · 1728",
+  "start": "III.1.0",
+  "searchPlaceholder": "Search, or go to III.2.3, IV.1.5, pref 4",
+  "unitsWord": "articles",
+  "chapterWord": "Section",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The paragraphs before the first article of a section have no number in the print; the edition numbers them 0. The paragraphs of the preface and of Treatise IV, introduction and sections I–V, are counted.",
+  "citeUnnumbered": " (before art. I)",
+  "citePrefix": "Hutcheson, An Essay on the Nature and Conduct of the Passions and Affections, with Illustrations on the Moral Sense (London 1728), ed. Garrett (Liberty Fund 2002)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_an-essay-on-the-nature-a_hutcheson-francis_1728/page/n{leaf}/mode/1up",
+   "title": "Open the 1728 scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "1728": {
+    "label": "ECCO film",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^tit",
+    "id": "Tit"
+   },
+   {
+    "re": "^cont",
+    "id": "Cont"
+   },
+   {
+    "re": "^pref(?:ace)?\\.?\\s*(\\d+)$",
+    "id": "Pref.{1}"
+   },
+   {
+    "re": "^(?:t(?:r(?:eatise)?)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:s(?:ect?)?\\.?\\s*)?(\\d+)[\\s.,]+(?:art\\.?\\s*)?(\\d+)$",
+    "id": "III.{1}.{2}"
+   },
+   {
+    "re": "^(?:t(?:r(?:eatise)?)?\\.?\\s*)?(?:4|IV)[\\s.,]+(?:s(?:ect?)?\\.?\\s*)?(\\d+)[\\s.,]+(?:(?:art|par|¶)\\.?\\s*)?(\\d+)$",
+    "id": "IV.{1}.{2}"
+   }
+  ]
+ }
+}
