@@ -40,6 +40,7 @@ report['page markers inside a word, space dropped'] = nj
 BODY = BODY.replace('<pb ed="1742"/>', '')
 # Garrett's XML drops the space between an italic run and the next word ("Good</hi>is"); every case is a word boundary
 BODY = BODY.replace('Publick.</hi>Page 15', 'Publick.</hi> Page 15')
+BODY = BODY.replace('as the flaking the burning', 'as the slaking the burning')   # the XML's misreading of the long s (1728: ſlaking)
 BODY, nsp = re.subn(r'(?<=[A-Za-z])</hi>(?=[A-Za-z])', '</hi> ', BODY)
 BODY, nsp3 = re.subn(r'(?<=[a-z])<hi rend="csc">(?=[A-Z])', ' <hi rend="csc">', BODY)
 report['space restored before a small-capitals run'] = nsp3
