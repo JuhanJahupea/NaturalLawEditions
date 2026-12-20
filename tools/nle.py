@@ -383,9 +383,9 @@ def update_catalogue(edition, texts, reuse):
         json.dump(cat, f, ensure_ascii=False, indent=2); f.write('\n')
 
 
-def provenance(ed, src, inputs, note=''):
+def provenance(ed, src, inputs, note='', script=''):
     d = os.path.join(ROOT, 'editions', ed, 'provenance'); os.makedirs(d, exist_ok=True)
     with open(os.path.join(d, 'README.md'), 'w', encoding='utf-8') as f:
-        f.write('# Provenance\n\nConverted by `tools/convert_%s.py` from `%s`:\n\n| File | Bytes | SHA-256 |\n|---|---|---|\n' % (ed.replace('-', '_'), src))
+        f.write('# Provenance\n\nConverted by `tools/%s.py` from `%s`:\n\n| File | Bytes | SHA-256 |\n|---|---|---|\n' % (script or 'convert_' + ed.replace('-', '_'), src))
         for n, p in inputs: f.write('| `%s` | %d | `%s` |\n' % (n, os.path.getsize(p), sha(p)))
         if note: f.write('\n' + note + '\n')

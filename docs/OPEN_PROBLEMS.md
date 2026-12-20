@@ -2,6 +2,17 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Hutcheson, *Logicae compendium* 1778, *Synopsis metaphysicae* 1744, *De naturali hominum socialitate* 1756 (version 1.0, 2026-12-20)
+
+- The *Logic* rests on the reprint of 1778 and the oration on the reprint of 1756. Liberty Fund translates the first editions (1756; 1730). No copy of either is open to this session on archive.org; HathiTrust and Google Books are closed. A collation with a first edition would show whether the reprints change the text.
+- The oration's title page is wanting in the copy. The imprint "[Glasguae (Glasgow): R. and A. Foulis], 1756" is supplied.
+- The *Logic*'s Part I has no chapter IV in the print of 1778. Liberty Fund's chapter 4 stands inside unit I.3. Whether the edition of 1756 has a chapter IV is not checked.
+- The *Synopsis* units are cut at the side notes by script (`tools/transcription/hutlat_data.py`). Five cuts stand more than 80 characters from the side note's line (scans 60, 95, 101, 106, 115). Three units start after a colon or semicolon (II.2.3, II.4.4, III.5.10).
+- The errata of the *Synopsis* (scan 8) are not applied to the text.
+- 15 marks of doubt remain in the *Synopsis*, where the film's strip of the facing page hides the edge; 3 in the *Logic*, under dark patches. A second copy (the *Synopsis* of 1749, archive.org `synopsismetaphys00hutc_0`) would settle the *Synopsis* places.
+- On ten dark pages of the *Logic* film archive.org's OCR holds no words, so the shingle check says nothing there. Those pages rest on the two readings alone.
+- `tools/link_editions.py` was not run. Run now, it would also rewrite 26 older tables: it adds `toScore`; it drops 27 `toUnit` links that the passes set, all in the *System*'s tables against the *Inquiry* and the *Essay*; it changes 19 more in five tables (those two, Culverwell against Suárez, DIBP against *De jure praedae*, Thomasius against the *Elementorum*). The dating headers of the two new tables against the *Institutio* are set by the converter.
+
 ## Hutcheson, *A System of Moral Philosophy* 1755 (version 1.1, 2026-12-16)
 
 - The base is the Liberty Fund text from its PDF, not a print. It was checked against the 1755 OCR (93.2% of the words match), not read word by word. The PDF text has no italics.

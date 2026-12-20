@@ -1,0 +1,115 @@
+{
+ "format": "nle-pass/1",
+ "edition": "hutcheson-de-socialitate-1756",
+ "text": "hutcheson-institutio-1745",
+ "date": "2026-12-20",
+ "textLayer": "The collection's edition hutcheson-institutio-1745: Turco's text of the 1745 Latin (editions/hutcheson-institutio-1745/text.json).",
+ "table": {
+  "pass": "editions/hutcheson-de-socialitate-1756/passes/hutcheson-institutio-1745.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/hutlat_shared.py)",
+   "F": "Near each mention of Hutcheson that no S row covers, word stems against the named work (tools/transcription/hutlat_shared.py)",
+   "K": "Every row read by hand against both texts (tools/transcription/hutlat_merge.py): stock phrases and terms of art left out"
+  },
+  "description": "Where Hutcheson's De naturali hominum socialitate (1756) repeats the wording of his Philosophiae moralis institutio compendiaria (1745). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Hutcheson)"
+ },
+ "rows": [
+  {
+   "id": 2000,
+   "unit": "O.10",
+   "at": [
+    [
+     "t",
+     466,
+     493
+    ]
+   ],
+   "family": "H",
+   "work": "Hutcheson, Philosophiae moralis institutio compendiaria (1745)",
+   "locus": "I.1.17",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "S",
+   "passage": "animal acutum, sagax, memor",
+   "source": "animal acutum, sagax, memor",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.1.17",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.5,
+    "reason": "Man 'animal acutum, sagax, memor': the same words in Institutio I.1.17 (after Cicero, De legibus 1.22).",
+    "date": "2026-12-20"
+   }
+  },
+  {
+   "id": 2001,
+   "unit": "O.22",
+   "at": [
+    [
+     "t",
+     97,
+     211
+    ]
+   ],
+   "family": "H",
+   "work": "Hutcheson, Philosophiae moralis institutio compendiaria (1745)",
+   "locus": "I.1.9",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "aliorum consortio plurimum adaugeantur. Nulla est laeta aut hilaris animi commotio, quae non per plures dispertiri",
+   "source": "aliorum consortio non plurimum adaugeantur. Nulla est laeta aut hilaris animi commotio, quae non inter plures dispertiri",
+   "reason": "15 words shared in a run (coverage 0.94).",
+   "links": [],
+   "toUnit": "I.1.9",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Pleasures increased by company, joy that asks to be shared: the same sentences in Institutio I.1.9.",
+    "date": "2026-12-20"
+   }
+  },
+  {
+   "id": 2002,
+   "unit": "O.22",
+   "at": [
+    [
+     "t",
+     307,
+     436
+    ]
+   ],
+   "family": "H",
+   "work": "Hutcheson, Philosophiae moralis institutio compendiaria (1745)",
+   "locus": "I.1.9",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "facetum, aut jocosum quod non ex pectore humano exardescit et ebullit, atque inter alios prorumpere gestit. Neque quicquam homini",
+   "source": "facetum, aut jocosum, quod non ex pectore exardescat, ebulliat, atque inter alios prorumpere gestiat: neque quicquam homini",
+   "reason": "14 words shared in a run (coverage 0.74).",
+   "links": [],
+   "toUnit": "I.1.9",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "The same sentence in Institutio I.1.9: nothing jocose that does not break out of the breast towards others.",
+    "date": "2026-12-20"
+   }
+  }
+ ]
+}

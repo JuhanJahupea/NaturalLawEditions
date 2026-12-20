@@ -1,0 +1,163 @@
+{
+ "format": "nle-pass/1",
+ "edition": "hutcheson-de-socialitate-1756",
+ "text": "cicero-latin",
+ "date": "2026-12-20",
+ "textLayer": "Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0); De legibus from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/hutcheson-de-socialitate-1756/passes/cicero-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/hutlat_shared.py)",
+   "F": "Near each mention of Cicero that no S row covers, word stems against the named work (tools/transcription/hutlat_shared.py)",
+   "K": "Every row read by hand against both texts (tools/transcription/hutlat_merge.py): stock phrases and terms of art left out"
+  },
+  "description": "Hutcheson's borrowings from Cicero in his De naturali hominum socialitate (1756). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Cicero)"
+ },
+ "rows": [
+  {
+   "id": 5000,
+   "unit": "O.3",
+   "at": [
+    [
+     "t",
+     412,
+     535
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Archia",
+   "locus": "1",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "ratio aliqua ab optimarum artium studiis et disciplina profecta, a quibus nullum aetatis meae tempus abhorruit, earum rerum",
+   "source": "ratio aliqua ab optimarum artium studiis ac disciplina profecta, a qua ego nullum confiteor aetatis meae tempus abhorruisse, earum rerum",
+   "reason": "14 words shared in a run (coverage 0.78).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi016.perseus-lat2:1/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The exordium of Cicero's Pro Archia turned to the University: the studies 'a quibus nullum aetatis meae tempus abhorruit'.",
+    "date": "2026-12-20"
+   }
+  },
+  {
+   "id": 5001,
+   "unit": "O.3",
+   "at": [
+    [
+     "t",
+     609,
+     669
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Archia",
+   "locus": "1",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "ad suscipiendam, atque ingrediendam rationem horum studiorum",
+   "source": "ad suscipiendam et ad ingrediendam rationem horum studiorum",
+   "reason": "6 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi016.perseus-lat2:1/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Pro Archia 1 continued: the University, like Archias, 'princeps ad suscipiendam et ingrediendam rationem horum studiorum'.",
+    "date": "2026-12-20"
+   }
+  },
+  {
+   "id": 5002,
+   "unit": "O.19",
+   "at": [
+    [
+     "t",
+     158,
+     206
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De amicitia",
+   "locus": "50",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "populos universos tueri, eisque optime consulere",
+   "source": "populos universos tueri eisque optime consulere",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi052.perseus-lat2:50/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Benevolence 'quae populos universos tueri eisque optime consulere' (Cicero, De amicitia 50).",
+    "date": "2026-12-20"
+   }
+  },
+  {
+   "id": 5003,
+   "unit": "O.19",
+   "at": [
+    [
+     "t",
+     337,
+     430
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De amicitia",
+   "locus": "26",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ut dandis recipiundisque meritis, quod quisque minus per se ipse possit, id acciperet ab alio",
+   "source": "ut dandis recipiendisque meritis, quod quisque minus per se ipse posset, id acciperet ab alio",
+   "reason": "13 words shared in a run (coverage 0.87).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi052.perseus-lat2:26/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The question of De amicitia 26, whether friendship springs from weakness, 'ut dandis recipiendisque meritis' each gets from another what he lacks, put to benevolence.",
+    "date": "2026-12-20"
+   }
+  }
+ ]
+}

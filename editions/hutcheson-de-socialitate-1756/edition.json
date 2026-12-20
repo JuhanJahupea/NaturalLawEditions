@@ -1,0 +1,115 @@
+{
+ "format": "nle-edition/1",
+ "id": "hutcheson-de-socialitate-1756",
+ "version": "1.0",
+ "changed": "2026-12-20",
+ "author": "Francis Hutcheson",
+ "title": "De naturali hominum socialitate oratio inauguralis",
+ "short": "De naturali hominum socialitate · 1756",
+ "imprint": "[Glasguae (Glasgow): R. and A. Foulis], 1756",
+ "date": "1756",
+ "lang": "la",
+ "witness": {
+  "copy": "ECCO microfilm, archive.org bim_eighteenth-century_de-naturali-hominum-soci_hutcheson-francis_1756 (41 scans; the title page is wanting)",
+  "contents": "The oration (pp. 1–39, scans 1–39); scans 40–41 blank.",
+  "note": "A reprint of the first edition (Glasgow, 1730), which Liberty Fund translates; no copy of 1730 is open to this collection. The title page is wanting in this copy; the imprint is supplied. The ESTC record notes a leaf of advertisements, which is not filmed."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/hutcheson-de-socialitate-1756/SOC56.json), every page read twice. Reading text with long s as s, line-end hyphens joined, the quotation marks the print sets at the line starts of a quotation dropped, no space before a comma, colon, semicolon, question or exclamation mark; spelling, misprints, accents and italics as printed. Running heads, signatures and catchwords are left out; headings stand as titles. Marks of doubt in brackets: [?] a letter, [...] lost letters, [word?] a reading from the sense.",
+ "text": "text.json",
+ "aliases": {},
+ "reuse": {
+  "baseTag": "Hutcheson",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "H",
+    "label": "Hutcheson",
+    "color": "#a0522d",
+    "dark": "#e8a070"
+   },
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Hutcheson, De naturali hominum socialitate · 1756",
+  "start": "O.1",
+  "searchPlaceholder": "Search, or go to ¶ 12",
+  "unitsWord": "units",
+  "chapterWord": "Caput",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The print does not number the paragraphs; the number counts them.",
+  "citeUnnumbered": " (unnumbered)",
+  "citePrefix": "Hutcheson, De naturali hominum socialitate oratio inauguralis (Glasgow 1756)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_de-naturali-hominum-soci_hutcheson-francis_1756/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "SOC56": {
+    "label": "ECCO film",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:¶\\s*)?(\\d+)$",
+    "id": "O.{1}"
+   }
+  ]
+ },
+ "divisions": [
+  {
+   "key": "O",
+   "label": "Oratio",
+   "chapterTitle": "De naturali hominum socialitate oratio inauguralis",
+   "unitLabel": "¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ¶ {n}{unnum}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "Translated by Michael Silverthorne, in Francis Hutcheson, Logic, Metaphysics, and the Natural Sociability of Mankind, ed. James Moore and Michael Silverthorne (Indianapolis: Liberty Fund, 2006), p. {page}. The editors' notes are left out. The translation follows the first edition (1730). Sentence alignment by machine.",
+   "toggle": false
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Hutcheson answers a question of Pufendorf's De officio differently. Shown as notes under the paragraph.",
+   "chip": "≠",
+   "chipTitle": "Hutcheson answers this differently from Pufendorf",
+   "sourceTag": "Pufendorf",
+   "baseTag": "Hutcheson",
+   "family": "P"
+  }
+ ]
+}

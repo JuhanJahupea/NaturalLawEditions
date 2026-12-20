@@ -1,0 +1,51 @@
+{
+ "format": "nle-pass/1",
+ "edition": "hutcheson-de-socialitate-1756",
+ "text": "pufendorf-de-officio-1673",
+ "date": "2026-12-20",
+ "textLayer": "The collection's edition pufendorf-de-officio-1673: vision transcription of the Rome copy of Lund 1673 (texts/pufendorf-de-officio-1673/).",
+ "table": {
+  "pass": "editions/hutcheson-de-socialitate-1756/passes/pufendorf-de-officio-1673.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/hutlat_shared.py)",
+   "F": "Near each mention of Pufendorf that no S row covers, word stems against the named work (tools/transcription/hutlat_shared.py)",
+   "K": "Every row read by hand against both texts (tools/transcription/hutlat_merge.py): stock phrases and terms of art left out"
+  },
+  "description": "Hutcheson's borrowings from Pufendorf in his De naturali hominum socialitate (1756). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Pufendorf)"
+ },
+ "rows": [
+  {
+   "id": 3000,
+   "unit": "O.12",
+   "at": [
+    [
+     "t",
+     491,
+     517
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "II.1.9",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "animal nudum, mutum, inops",
+   "source": "animal nudum, mutum, inops",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.1.9",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Pufendorf's natural man, 'animal nudum, mutum, inops' (De officio II.1.9), extended into a list and mocked ('si Diis placet').",
+    "date": "2026-12-20"
+   }
+  }
+ ]
+}
