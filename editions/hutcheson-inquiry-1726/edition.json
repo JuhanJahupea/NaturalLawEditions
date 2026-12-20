@@ -1,0 +1,182 @@
+{
+ "format": "nle-edition/1",
+ "id": "hutcheson-inquiry-1726",
+ "version": "1.0",
+ "changed": "2026-12-20",
+ "author": "Francis Hutcheson",
+ "title": "An Inquiry into the Original of our Ideas of Beauty and Virtue; in Two Treatises. I. Concerning Beauty, Order, Harmony, Design. II. Concerning Moral Good and Evil. The Second Edition, Corrected and Enlarg'd",
+ "short": "An Inquiry into the Original of our Ideas of Beauty and Virtue · 1726",
+ "imprint": "London: Printed for J. Darby, A. Bettesworth, F. Fayram, J. Pemberton, C. Rivington, J. Hooke, F. Clay, J. Batley, and E. Symon, 1726. Octavo",
+ "date": "1726",
+ "lang": "en",
+ "witness": {
+  "copy": "The text of Wolfgang Leidhold's edition: Francis Hutcheson, An Inquiry into the Original of Our Ideas of Beauty and Virtue, revised edition, ed. Leidhold (Indianapolis: Liberty Fund, 2008), from the Online Library of Liberty XML (title 2462, Hutcheson_1458.xml)",
+  "contents": "The title page, the dedication to Lord Carteret, the preface (14 units), the contents, Treatise I (sections I–VIII) and Treatise II (introduction and sections I–VII), with Hutcheson's notes and marginal titles. Leidhold's introduction, note on the text, explanatory notes and index are left out.",
+  "note": "Leidhold prints the second edition (B, 1726) and gives the readings of the first (1725), the third (1729), the fourth (1738, in its versions D1–D3) and of the Alterations and Additions (1726) in his textual notes, which make the variants layer. Page links go to the Boston Public Library copy of 1726 on archive.org (inquiryintoorigi1726hutc), which also served to check the text (provenance/PLAN.md)."
+ },
+ "transcription": "Leidhold's text, with his spelling and punctuation of 1726. He leaves out the italics and small capitals of the print, except in titles, headings and some words; the text follows him. His explanatory notes are removed; Hutcheson's notes keep their marks (* and †). Hutcheson's marginal titles are the units' marginal summaries. Seven fractions that the XML gives as images are read from the 1726 print and written in one line (M/A). Page breaks are the 1726 pages Leidhold marks.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Ded",
+   "label": "Dedication",
+   "chapterTitle": "To His Excellency, John, Lord Carteret, Lord Lieutenant of Ireland",
+   "unitLabel": "Dedication",
+   "unitMark": "",
+   "cite": "{prefix}, dedication{page}."
+  },
+  {
+   "key": "Pref",
+   "label": "Preface",
+   "chapterTitle": "The Preface",
+   "unitLabel": "Pref. {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface, paragraph {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Cont",
+   "label": "Contents",
+   "chapterTitle": "The Contents",
+   "unitLabel": "Contents",
+   "unitMark": "",
+   "cite": "{prefix}, contents{page}."
+  },
+  {
+   "key": "I",
+   "label": "Treatise I",
+   "chapters": true,
+   "chapterWord": "Section",
+   "unitLabel": "I.{chap}.{n}",
+   "unitMark": "Art.",
+   "cite": "{prefix}, Treatise I, sect. {chap}, art. {n}{unnum}{page}."
+  },
+  {
+   "key": "II",
+   "label": "Treatise II",
+   "chapters": true,
+   "chapterWord": "Section",
+   "introWord": "Introduction",
+   "unitLabel": "II.{chap}.{n}",
+   "unitMark": "Art.",
+   "cite": "{prefix}, Treatise II, sect. {chap}, art. {n}{unnum}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "editions",
+   "file": "layers/editions.json",
+   "kind": "variants",
+   "label": "Other editions",
+   "default": false,
+   "tooltip": "Readings of the editions of 1725, 1729 and 1738 and of the Alterations and Additions (1726), from Leidhold's textual notes. Green: the 1726 words a note speaks of, or the word before a place where another edition adds words. Not checked against those editions.",
+   "tag": "1726",
+   "otherTag": "Leidhold",
+   "otherLinkLabel": "",
+   "otherTitle": "reading of another edition"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Hutcheson answers a question of Pufendorf or Cumberland, whom he names, differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Hutcheson answers this differently from Pufendorf or Cumberland",
+   "sourceTag": "source",
+   "baseTag": "Hutcheson",
+   "family": "P"
+  }
+ ],
+ "reuse": {
+  "baseTag": "Hutcheson",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "Cu",
+    "label": "Cumberland",
+    "color": "#2e5c8a",
+    "dark": "#8fb8e3"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Hutcheson, An Inquiry into the Original of our Ideas of Beauty and Virtue · 1726",
+  "start": "I.1.0",
+  "searchPlaceholder": "Search, or go to I.2.3, II.3.11, pref 4",
+  "unitsWord": "articles",
+  "chapterWord": "Section",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The paragraphs before the first article of a section have no number in the print; the edition numbers them 0. The preface's paragraphs are counted.",
+  "citeUnnumbered": " (before art. I)",
+  "citePrefix": "Hutcheson, An Inquiry into the Original of our Ideas of Beauty and Virtue (London 1726), ed. Leidhold (Liberty Fund 2008)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/inquiryintoorigi1726hutc/page/n{leaf}/mode/1up",
+   "title": "Open the 1726 scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "1726": {
+    "label": "Boston copy",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^tit",
+    "id": "Tit"
+   },
+   {
+    "re": "^ded",
+    "id": "Ded"
+   },
+   {
+    "re": "^cont",
+    "id": "Cont"
+   },
+   {
+    "re": "^pref(?:ace)?\\.?\\s*(\\d+)$",
+    "id": "Pref.{1}"
+   },
+   {
+    "re": "^(?:t(?:r(?:eatise)?)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:s(?:ect?)?\\.?\\s*)?(\\d+)[\\s.,]+(?:art\\.?\\s*)?(\\d+)$",
+    "id": "I.{1}.{2}"
+   },
+   {
+    "re": "^(?:t(?:r(?:eatise)?)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:s(?:ect?)?\\.?\\s*)?(\\d+)[\\s.,]+(?:art\\.?\\s*)?(\\d+)$",
+    "id": "II.{1}.{2}"
+   }
+  ]
+ }
+}

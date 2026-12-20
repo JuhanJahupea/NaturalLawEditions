@@ -287,6 +287,19 @@
       "lang": "la",
       "status": "working edition",
       "menu": "Pufendorf, Jus feciale divinum 1695"
+    },
+    {
+      "id": "hutcheson-inquiry-1726",
+      "path": "editions/hutcheson-inquiry-1726/",
+      "author": "Francis Hutcheson",
+      "authorShort": "Hutcheson",
+      "title": "An Inquiry into the Original of our Ideas of Beauty and Virtue; in Two Treatises. I. Concerning Beauty, Order, Harmony, Design. II. Concerning Moral Good and Evil. The Second Edition, Corrected and Enlarg'd",
+      "short": "An Inquiry into the Original of our Ideas of Beauty and Virtue · 1726",
+      "imprint": "London: Printed for J. Darby, A. Bettesworth, F. Fayram, J. Pemberton, C. Rivington, J. Hooke, F. Clay, J. Batley, and E. Symon, 1726. Octavo",
+      "date": "1726",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "Hutcheson, Inquiry 1726"
     }
   ],
   "texts": [
@@ -572,18 +585,6 @@
       },
       "lang": "fr",
       "layer": "archive.org djvu text in 369 chunks of about 3,000 characters; Barbeyrac's notes mixed in."
-    },
-    {
-      "id": "hutcheson-inquiry-1726",
-      "sigla": [
-        "HUT26"
-      ],
-      "author": "Francis Hutcheson",
-      "title": "An Inquiry into the Original of our Ideas of Beauty and Virtue",
-      "imprint": "1726. 2nd ed.",
-      "date": "1726",
-      "lang": "en",
-      "layer": "archive.org OCR."
     },
     {
       "id": "hutcheson-passions-1730",
@@ -1331,7 +1332,8 @@
       "path": "reuse/hutcheson-system-1755__hutcheson-inquiry-1726.json",
       "from": "hutcheson-system-1755",
       "to": "hutcheson-inquiry-1726",
-      "rows": 16
+      "rows": 16,
+      "toLayer": "The hutcheson-inquiry-1726 edition's transcription (editions/hutcheson-inquiry-1726/text.json)."
     },
     {
       "path": "reuse/hutcheson-system-1755__hutcheson-passions-1730.json",
@@ -1546,6 +1548,12 @@
       "to": "grotius-de-jure-belli-1646",
       "rows": 1,
       "toLayer": "The grotius-de-jure-belli-1646 edition's transcription (editions/grotius-de-jure-belli-1646/text.json)."
+    },
+    {
+      "path": "reuse/hutcheson-inquiry-1726__cicero-latin.json",
+      "from": "hutcheson-inquiry-1726",
+      "to": "cicero-latin",
+      "rows": 2
     }
   ],
   "skeletons": [

@@ -15,7 +15,8 @@ D = load(DATA)
 TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse and divergence passes
     ('INST', 'hutcheson-institutio-1745', 'Francis Hutcheson', 'Philosophiae moralis institutio compendiaria', 'Glasguae [Glasgow]: Robert Foulis, 1745', '1745', 'la',
      'The hutcheson-institutio-1745 edition of this collection.'),
-    ('HUT26', 'hutcheson-inquiry-1726', 'Francis Hutcheson', 'An Inquiry into the Original of our Ideas of Beauty and Virtue', '1726. 2nd ed.', '1726', 'en', 'archive.org OCR.'),
+    ('HUT26', 'hutcheson-inquiry-1726', 'Francis Hutcheson', 'An Inquiry into the Original of our Ideas of Beauty and Virtue', '1726. 2nd ed.', '1726', 'en',
+     'The hutcheson-inquiry-1726 edition of this collection.'),
     ('HUT30', 'hutcheson-passions-1730', 'Francis Hutcheson', 'An Essay on the Nature and Conduct of the Passions and Affections', '1730. 2nd ed.', '1730', 'en', 'archive.org OCR.'),
     ('CAR24', 'carmichael-supplementa-1724', 'Gershom Carmichael', "S. Puffendorfii De officio hominis et civis, with Carmichael's Supplementa and Observationes", 'Edinburgi [Edinburgh]: Mosman, 1724', '1724', 'la',
      'The carmichael-supplementa-1724 edition of this collection.'),
@@ -24,7 +25,7 @@ TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the 
     ('CIC', 'cicero-latin', 'Marcus Tullius Cicero', 'Speeches, rhetorical and philosophical works, letters', 'Perseus Digital Library; The Latin Library', '1st c. BC', 'la',
      'Perseus Digital Library (TEI, CC BY-SA 4.0); De legibus from The Latin Library (tools/transcription/latin_sources.py).'),
 ]
-EXTRA = {t[1]: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t[1], t[1])} for t in TEXTS if t[0] in ('INST', 'CAR24', 'OFF73')}
+EXTRA = {t[1]: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t[1], t[1])} for t in TEXTS if t[0] in ('INST', 'CAR24', 'OFF73', 'HUT26')}
 
 titles = {k: html.unescape(re.sub(r'<[^>]+>', '', v)) for k, v in D['titles'].items()}
 titles['Pref'] = 'The Preface, ' + titles['Pref'][:1].lower() + titles['Pref'][1:]

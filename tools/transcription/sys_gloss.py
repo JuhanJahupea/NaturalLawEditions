@@ -10,7 +10,7 @@
 import sys, os, re, json, glob, collections, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT, WORK
-ED = 'hutcheson-system-1755'
+ED = sys.argv[sys.argv.index('--ed') + 1] if '--ed' in sys.argv else 'hutcheson-system-1755'   # --ed hutcheson-inquiry-1726: the Inquiry (1726), prompt GLOSS_PROMPT_INQ.md
 T = json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))
 G = r'[Ͱ-Ͽἀ-῿]'
 GRUN = re.compile(r'(?:' + G + r'[Ͱ-Ͽἀ-῿̀-ͯ’᾽\'·;:,.\sòóàáèéìíùú]*)+')   # Latin letters with accents: misread Greek ones
