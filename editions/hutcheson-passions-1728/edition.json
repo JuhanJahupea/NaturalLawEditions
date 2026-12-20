@@ -14,7 +14,7 @@
   "contents": "The title page, the preface (19 units), the contents, Treatise III, the Essay (sections I–VI), and Treatise IV, the Illustrations (introduction and sections I–VI), with Hutcheson's notes and marginal titles. Garrett's introduction, remarks on the editions, notes and index are left out.",
   "note": "Garrett prints the first edition (London 1728) and gives the readings of the third (London 1742, 'with Additions') in his textual notes, which make the variants layer; the footnotes 1742 adds, which he prints in his text, are items of that layer. Page links go to the ECCO film of 1728 on archive.org (bim_eighteenth-century_an-essay-on-the-nature-a_hutcheson-francis_1728), which also served to check the text (provenance/PLAN.md)."
  },
- "transcription": "Garrett's text, with the spelling, punctuation and italics of 1728; small capitals are written as capitals. His notes are removed; Hutcheson's notes keep their marks (* and †). The footnotes Garrett marks as added in 1742 are left out of the text and stand in the variants layer. Hutcheson's marginal titles are the units' marginal summaries. Page breaks are the 1728 pages Garrett marks; two of his marks are corrected from the film (a [265] inside p. 260; [210] for [220]). One misreading of the long s in the XML is corrected (flaking: slaking, III.5.5). A space lost in the XML after 141 italic runs and before 2 small-capital runs is restored. Treatise III and section VI of Treatise IV are divided by Hutcheson's numbered articles; the introduction and sections I–V of Treatise IV, which have no numbers, by paragraphs (a paragraph under 200 characters joins the one before).",
+ "transcription": "Garrett's text, with the spelling, punctuation and italics of 1728; small capitals are written as capitals. His notes are removed; Hutcheson's notes keep their marks (* and †). The footnotes Garrett marks as added in 1742 are left out of the text and stand in the variants layer. Hutcheson's marginal titles are the units' marginal summaries. Page breaks are the 1728 pages Garrett marks; two of his marks are corrected from the film (a [265] inside p. 260; [210] for [220]). Two misreadings of the long s in the XML are corrected (flaking: slaking, III.5.5; surca: furca, III.6.2). Three Greek letters wrongly coded in the XML are corrected (a Latin Ḱ for Κ, III.1.1; an unassigned code for ί, III.3.5; ῃ for ὲ in a 1742 reading). A space lost in the XML after 141 italic runs and before 2 small-capital runs is restored. Treatise III and section VI of Treatise IV are divided by Hutcheson's numbered articles; the introduction and sections I–V of Treatise IV, which have no numbers, by paragraphs (a paragraph under 200 characters joins the one before).",
  "text": "text.json",
  "aliases": {},
  "divisions": [
@@ -85,6 +85,27 @@
    "otherTag": "1742",
    "otherLinkLabel": "",
    "otherTitle": "reading of 1742"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Hutcheson answers a question of Pufendorf or Cumberland, whom he names, differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Hutcheson answers this differently from Pufendorf or Cumberland",
+   "sourceTag": "source",
+   "baseTag": "Hutcheson",
+   "family": "P"
   }
  ],
  "reuse": {
@@ -114,6 +135,18 @@
     "label": "Cicero",
     "color": "#8a3b2e",
     "dark": "#e39a8c"
+   },
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "Cu",
+    "label": "Cumberland",
+    "color": "#2e5c8a",
+    "dark": "#8fb8e3"
    }
   ]
  },

@@ -50,10 +50,15 @@ BODY = BODY.replace('<pb ed="1742"/>', '')
 # Garrett's XML drops the space between an italic run and the next word ("Good</hi>is"); every case is a word boundary
 BODY = BODY.replace('Publick.</hi>Page 15', 'Publick.</hi> Page 15')
 BODY = BODY.replace('as the flaking the burning', 'as the slaking the burning')   # the XML's misreading of the long s (1728: ſlaking)
+BODY = BODY.replace('&#x1E30;&#x03BF;&#x03B9;&#x03BD;', '&#x039A;&#x03BF;&#x03B9;&#x03BD;')   # Greek capital kappa, not Latin K with acute
+BODY = BODY.replace('Naturam expellas surca licet', 'Naturam expellas furca licet')   # the same misreading (1728: furca)
+BODY = BODY.replace('named-entity="ioxgr" codepoints="1">&#x1F17;', 'named-entity="ioxgr" codepoints="1">&#x1F77;')   # iota with oxia: the XML's code point is unassigned
+BODY = BODY.replace('named-entity="evargr" codepoints="1">&#x1FC3;', 'named-entity="evargr" codepoints="1">&#x1F72;')   # epsilon with varia, not eta with iota
 BODY, nsp = re.subn(r'(?<=[A-Za-z])</hi>(?=[A-Za-z])', '</hi> ', BODY)
 BODY, nsp3 = re.subn(r'(?<=[a-z])<hi rend="csc">(?=[A-Z])', ' <hi rend="csc">', BODY)
 report['space restored before a small-capitals run'] = nsp3
 TNX, nsp2 = re.subn(r'(?<=[A-Za-z])</hi>(?=[A-Za-z])', '</hi> ', TNX)
+TNX = TNX.replace('&#x1F17;', '&#x1F77;').replace('named-entity="evargr" codepoints="1">&#x1FC3;', 'named-entity="evargr" codepoints="1">&#x1F72;')
 report['space restored after an italic run'] = nsp
 report['space restored after an italic run, textual notes'] = nsp2
 # Garrett's additions inside Hutcheson's notes: [[ ... ]]; those that say the note was added in 1742 mark it
