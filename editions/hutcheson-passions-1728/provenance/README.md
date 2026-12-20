@@ -4,4 +4,4 @@ Converted by `tools/convert_hutcheson_passions_1728.py` from `the Online Library
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 772010 | `200b10f5b325a1c60f4f7dde09e6dd9562fe15e244ed5c6291915bd627769c59` |
+| `data.json` | 774909 | `9b9318141765133016f943594cc66a3f25b0c7de8702f98995e05dc35c7be2ac` |

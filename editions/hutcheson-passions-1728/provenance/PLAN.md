@@ -28,7 +28,7 @@ Options:
 ## Steps 1–2: extraction and units (2026-12-20)
 
 - `tools/transcription/pas_data.py` reads Garrett's XML into `work/passions/data.json`; `tools/convert_hutcheson_passions_1728.py` writes the edition.
-- XML repairs: a space after 141 italic runs and before 2 small-capital runs ("Good</hi>is"); one 1728 page mark inside a word; Garrett's [265] inside p. 260 removed and his second [210] read as [220] (both checked on the film). Five other marks stand a line or two from the film's page break; they are kept.
+- XML repairs: a space after 141 italic runs and before 2 small-capital runs ("Good</hi>is"); one 1728 page mark inside a word; seven page marks with a hair space before the bracket and four with a line mark inside them, which the first runs left in the text as "[48]"; "flaking" for "slaking" (III.5.5); Garrett's [265] inside p. 260 removed and his second [210] read as [220] (both checked on the film). Five other marks stand a line or two from the film's page break; they are kept.
 - 212 units: title page, preface 19, contents, Treatise III 42 (articles; III.6 has no article I, so III.6.0), Treatise IV 149 (introduction and sections I–V by paragraphs, 140; section VI by articles, 9; its units have book `IV6`).
 - 55 notes of Hutcheson, 93 marginal titles.
 - Variants: 420 of Garrett's textual notes have a lemma and a line; 416 are placed by their lemma, page and line (a match in the lemma's case preferred); 4 are not (two lemmas in marginal titles, a remark, a punctuation mismatch). Garrett's 5 remarks without a lemma and the 12 footnotes 1742 adds are unplaced items. 437 items.

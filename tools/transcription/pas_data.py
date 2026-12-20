@@ -23,15 +23,24 @@ A = s.find('>the preface<'); A = s.rfind('<div', 0, A); B = s.find('>Textual Not
 BODY, TNX = s[A:B], s[B:s.find('>index<')]
 
 # ---------- page markers ----------
-def pb(m): return '<pb ed="1728" n="%s"/>' % m.group(1)
+def pb(m): return m.group(1) + '<pb ed="1728" n="%s"/>' % m.group(2)   # a line mark inside the brackets stays, before the page
 # two of Garrett's 1728 page markers are wrong (checked against the ECCO film): a [265] inside p. 260, and [210] for [220]
 for a, b in (('communicate</hi> &#x005B;<hi rend="ital">265</hi>&#x005D; ', 'communicate</hi> '),
              ('Rationals.</hi> &#x005B;<hi rend="ital">210</hi>&#x005D;', 'Rationals.</hi> &#x005B;<hi rend="ital">220</hi>&#x005D;')):
     assert BODY.count(a) == 1, a
     BODY = BODY.replace(a, b)
+# normalize the page marks: a hair space before the closing bracket goes, a line mark inside the brackets moves before them
+BODY = BODY.replace('&#x200A;' + RB, RB)
+def lift(m):
+    inner = m.group(1); ms = ''.join(re.findall(r'<milestone[^>]*/>', inner))
+    if not ms or not re.fullmatch(r'(?:\d+|[ivxlc]+)(?:(?:&#x002F;|/)\w+)?', re.sub(r'<[^>]+>', '', inner).strip()): return m.group(0)
+    report['line mark inside a page mark'] += 1
+    return ms + LB + re.sub(r'<milestone[^>]*/>', '', inner) + RB
+report['line mark inside a page mark'] = 0
+BODY = re.sub(re.escape(LB) + r'((?:(?!' + re.escape(RB) + r').){1,160}?)' + re.escape(RB), lift, BODY)
 n0 = BODY.count(LB)
-BODY = re.sub(LB + r'<hi rend="ital">(\d+|[ivxlc]+)</hi>(?:&#x002F;|/)\w+' + RB, pb, BODY)
-BODY = re.sub(LB + r'<hi rend="ital">(\d+|[ivxlc]+)</hi>\s*' + RB, pb, BODY)
+BODY = re.sub(LB + r'((?:<milestone[^>]*/>)?)<hi rend="ital">(\d+|[ivxlc]+)</hi>(?:&#x002F;|/)\w+' + RB, pb, BODY)
+BODY = re.sub(LB + r'((?:<milestone[^>]*/>)?)<hi rend="ital">(\d+|[ivxlc]+)</hi>(?:\s|&#x200A;)*' + RB, pb, BODY)
 n1742 = len(re.findall(LB + r'(?:\d+|[ivxlc]+)\s*' + RB, BODY))
 BODY = re.sub(LB + r'(?:\d+|[ivxlc]+)\s*' + RB, '<pb ed="1742"/>', BODY)
 # a marker inside a word, with a space after it ("re[xii] ceiv'd"): the space goes
