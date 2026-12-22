@@ -95,8 +95,12 @@ else:
     items.sort(key=lambda g: (order[g['unit']], g['at'][0][0] != 't', g['at'][0][0], g['at'][0][1]))
     for i, g in enumerate(items): g['id'] = 'g%d' % (i + 1)
     items = [dict({'id': g.pop('id')}, **g) for g in items]
+    def langs(items):
+        N = {'la': 'Latin', 'grc': 'Greek', 'fr': 'French', 'it': 'Italian', 'de': 'German', 'es': 'Spanish', 'he': 'Hebrew'}
+        ls = [N.get(c, c) for c in sorted({g['lang'] for g in items}, key=lambda c: ('la', 'fr', 'it', 'es', 'de', 'grc', 'he').index(c) if c in N else 99)]
+        return ' and '.join(ls) if len(ls) < 3 else ', '.join(ls[:-1]) + ' and ' + ls[-1]
     L = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'glosses', 'kind': 'glosses', 'date': DATE,
-         'description': "English translations of the Latin and Greek in the text and the notes. "
+         'description': 'English translations of the %s in the text and the notes. ' % langs(items) +
                         'at: the passage in the unit (part, start, end); lang: ISO 639 code; text: the passage; translation: English; source: the author and work, '
                         'where %s names them; note: a doubtful reading. Found by script (tools/transcription/sys_gloss.py); translated by Claude Sonnet; not checked by hand.' % {'turnbull': 'Turnbull', 'fordyce': 'Fordyce', 'kames': 'Kames', 'millar': 'Millar', 'delolme': 'De Lolme', 'mackintosh': 'Mackintosh', 'aurelius': 'the translators', 'pufendorf': 'Pufendorf'}.get(ED.split('-')[0], 'Hutcheson'), 'items': items}
     json.dump(L, open(os.path.join(ROOT, 'editions', ED, 'layers', 'glosses.json'), 'w'), ensure_ascii=False, separators=(',', ':'))

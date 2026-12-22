@@ -82,6 +82,19 @@ DATING = {
         'work': "Barbeyrac's notes to Grotius, Le droit de la guerre et de la paix (1724), a later text",
         'note': "Barbeyrac's translation appeared in 1724, after Bayle's death in 1706. A note cites and quotes the Suplément of the "
                 "Commentaire philosophique (1688). The rows show where it quotes the edition; it is not a source of it."},
+    ('millar-historical-view-1803', 'millar-ranks-1806'): {
+        'work': "Millar, The Origin of the Distinction of Ranks (1771; the fourth edition of 1806)",
+        'note': "Ranks first appeared in 1771 (third edition 1779), before the Historical View (1787; the collection holds the edition of "
+                "1803). The collection holds the fourth edition of 1806, later than the edition. The rows show where the Historical "
+                "View repeats passages of Ranks."},
+    ('millar-ranks-1806', 'millar-historical-view-1803'): {
+        'work': "Millar, An Historical View of the English Government (1787; the edition of 1803), a later work",
+        'note': "Ranks first appeared in 1771, the Historical View in 1787. The rows show where the later work repeats passages of "
+                "Ranks, and where John Craig's Account of Millar, prefixed to the edition of 1806, quotes the Historical View."},
+    ('turnbull-christianity-1732', 'turnbull-miracles-1739'): {
+        'work': "Turnbull, A Philosophical Enquiry concerning the Connexion between the Miracles and Doctrines of Jesus Christ (1731; the third edition of 1739)",
+        'note': "The Enquiry first appeared in 1731, before Christianity neither false nor useless (1732). The collection holds the "
+                "third edition of 1739, later than the edition; wording added in 1739 cannot be told apart in the rows."},
 }
 
 
