@@ -21,7 +21,7 @@ Liberty Fund's texts: Essays 1, 3 and 6 were first printed in German. Essays 2, 
 - MIT05: the Latin *De jure principis circa adiaphora* (Halle 1695, respondent Enno Rudolph Brenneisen) is not on archive.org; HathiTrust, Google Books and MDZ are closed to this session. Base: the German "Abhandlung vom Recht Evangelischer Fürsten in Mittel-Dingen oder Kirchen-Ceremonien", no. II of *Auserlesene und in Deutsch noch nie gedruckte Schriften* (Halle 1705). Archive.org `ThomasensChristianAuserleseneUndInDeutschNochNieGedruckteSchriften1705854S.ScanFraktur`, bitonal scans, trimmed; scans 78–211 (section title page, then pp. 77–209). Scan 212 is the title of no. III.
 - KIR25: *Gemischte Händel*, Dritter Theil (Halle 1725), III. Handel, pp. 177–208. BSB copy `11246029bsb`, scans 189–220. Both end pages are shared with the II. and IV. Handel; only the III. Handel is transcribed.
 - HAE97: *Problema juridicum An haeresis sit crimen?* (Halle 1697, respondent Johann Christoph Rube), the first print. Archive.org `bub_gb_tc8iWKzG2BEC` (a Google scan of the Naples copy), 48 PDF pages: title, pp. 1–42 (the dialogue, then "Summaria dissertationis"), and the praeses's letter to the respondent (4 unnumbered pages, Latin with German quotations from Luther). Liberty Fund does not print the letter; the edition keeps it, as part of the print. The German version (*Auserlesene … Schriften*, no. III, scans 212–309 of the 1705 item) is not transcribed.
-- MAG01: *Theses inaugurales de crimine magiae* (Halle 1701, respondent Johann Reiche), the first print. Archive.org `per_witchcraft-in-europe-and-america_thomasius-christia_1701_965` (from the microfilm collection *Witchcraft in Europe and America*; a Harvard copy), 40 PDF pages: title, Summaria, theses, and the praeses's letter to the respondent (pp. 39–40). Liberty Fund translates from both the Latin and the German of 1704 (*Kurtze Lehr-Sätze von dem Laster der Zauberey*); the German is not transcribed.
+- MAG01: *Theses inaugurales de crimine magiae* (Halle 1701, respondent Johann Reiche), the first print. Archive.org `per_witchcraft-in-europe-and-america_thomasius-christia_1701_965` (from the microfilm collection *Witchcraft in Europe and America*), 40 PDF pages: title, Summaria, theses, and the praeses's letter to the respondent (pp. 39–40). Liberty Fund translates from both the Latin and the German of 1704 (*Kurtze Lehr-Sätze von dem Laster der Zauberey*); the German is not transcribed.
 - REL24: *Gemischte Händel*, Zweyter Theil (Halle 1724), I. Handel, pp. 1–43. BSB copy `11246028bsb`, scans 21–63. Other copies: `11301121bsb`; `per_witchcraft-in-europe-and-america_…_1724_2_968`.
 - English: the translation from the Online Library of Liberty XML, title 1926 (`Thomasius_1394.xml`, from `oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/1926/`), saved in `work/thoess/oll/` with the PDF. It has no page marks of the originals. The introduction, the note on the texts, the editors' notes and the list of works cited are left out.
 
@@ -31,13 +31,24 @@ Liberty Fund's texts: Essays 1, 3 and 6 were first printed in German. Essays 2, 
 - Transcription: Claude Sonnet by `tools/transcription/TRANSCRIBE_PROMPT_THOESS.md` (one prompt for the six), a pilot of 15 pages, then batches of about 15 scans. Fraktur in plain letters with ſ. QC against the OCR; a second reading by Claude Opus.
 - Units: by numbered paragraph or §, the summaries and letters as units of their own. The English layer aligned from the numbering of the translation.
 
+## Steps 1–7 (2026-12-20 to 2026-12-22)
+
+- 1. Transcription: Claude Sonnet, a pilot and batches of about 15 scans; second reading by Claude Opus, 23 batches: HNR07 152, MIT05 340, KIR25 272, REL24 93, HAE97 255, MAG01 226 corrections. QC by `tools/transcription/qc_thoess.py` (`texts/<edition>/README.md`).
+- 2. Units by `tools/transcription/thoess_data.py`, built by `tools/convert_thomasius_essays.py`: HNR07 32, MIT05 60, KIR25 8, REL24 99, HAE97 15, MAG01 59. English layers by `tools/transcription/en_align_thoess.py` from the OLL XML.
+- 3. Sources: Thomasius cites Pufendorf's *De habitu*, Grotius, his own *Institutiones* and his earlier essays. The collection holds them, with Cicero, Seneca, *De officio* and the *Elementa*. Grotius's *De imperio summarum potestatum circa sacra*, which the *Mittel-Dingen* cites, is not in the collection. Nothing to transcribe.
+- 4. Reuse by `tools/transcription/thoess_shared.py`, every candidate read by hand (`thoess_merge.py`): 29 shared runs, 5 kept; 40 citation rows from the REL24 notes that cite *De habitu* by section. Tables: REL24–*De habitu* 41, HAE97–Grotius 2, KIR25–*Mittel-Dingen* 2. Incoming links: KIR25's 2 rows to MIT05. The later texts of the collection were not searched for the essays.
+- 5. Divergences by `tools/transcription/thoess_div.py`: 125 pairs screened by Claude Sonnet against *De habitu*, Grotius and the *Institutiones*; 9 flagged; Claude Opus kept 2 (REL24 S.49 against *De habitu* § 40; HAE97 S.10 against *De habitu* § 27).
+- 6. Glosses of the Greek: HAE97 14, MIT05 2, REL24 2, KIR25 1, MAG01 1. HNR07 has no Greek.
+- 7. Changelogs 1.0; catalogue; checks.
+
 ## Checklist
 
 - [x] 0. Witness: base print, scans, page count, Liberty Fund's texts
-- [ ] 1. Transcription and second reader; QC report
-- [ ] 2. Units, ids, title pages; English layer
-- [ ] 3. Sources
-- [ ] 4. Reuse passes; incoming links
-- [ ] 5. Divergences
-- [ ] 6. Glosses
-- [ ] 7. Changelog, catalogue, checks, PR
+- [x] 1. Transcription and second reader; QC report
+- [x] 2. Units, ids, title pages; English layer
+- [x] 3. Sources
+- [x] 4. Reuse passes; incoming links
+- [x] 5. Divergences
+- [x] 6. Glosses
+- [x] 7. Changelog, catalogue, checks, PR
+- [x] Cost: $55.11, 56 agents (transcription $11.56, second reading $41.34, divergences $2.14, glosses $0.07)
