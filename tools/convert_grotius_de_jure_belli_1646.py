@@ -18,8 +18,12 @@ TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the 
      'The grotius-de-jure-praedae-1605 edition of this collection.'),
     ('MLB09', 'grotius-mare-liberum-1609', 'Hugo Grotius', 'Mare liberum sive de jure quod Batavis competit ad Indicana commercia dissertatio', 'Lugduni Batavorum [Leiden]: ex officina Ludovici Elzevirij, 1609', '1609', 'la',
      'The grotius-mare-liberum-1609 edition of this collection.'),
+    ('LAI20', 'bellarmine-de-laicis-1620', 'Robert Bellarmine', 'De laicis sive saecularibus', 'Parisiis [Paris]: Petrus Billaine, 1620 (Disputationes, tom. II)', '1620', 'la',
+     'The bellarmine-de-laicis-1620 edition of this collection.'),
+    ('POT10', 'bellarmine-de-potestate-1610', 'Robert Bellarmine', 'Tractatus de potestate summi pontificis in rebus temporalibus adversus Gulielmum Barclaium',
+     'Romae [Rome]: ex typographia Bartholomaei Zannetti, 1610', '1610', 'la', 'The bellarmine-de-potestate-1610 edition of this collection.'),
 ]
-EXTRA = {t[1]: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t[1], t[1])} for t in TEXTS if t[1].startswith('grotius-')}
+EXTRA = {t[1]: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t[1], t[1])} for t in TEXTS if t[1].startswith(('grotius-', 'bellarmine-'))}
 
 titles = {k: html.unescape(re.sub(r'<[^>]+>', '', v)) for k, v in D['titles'].items()}
 

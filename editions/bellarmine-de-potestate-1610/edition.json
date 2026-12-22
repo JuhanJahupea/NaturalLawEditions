@@ -1,0 +1,950 @@
+{
+ "format": "nle-edition/1",
+ "id": "bellarmine-de-potestate-1610",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "Robert Bellarmine",
+ "title": "Tractatus de potestate summi pontificis in rebus temporalibus adversus Gulielmum Barclaium",
+ "short": "De potestate summi pontificis · 1610",
+ "imprint": "Romae [Rome]: ex typographia Bartholomaei Zannetti, 1610",
+ "date": "1610",
+ "lang": "la",
+ "witness": {
+  "copy": "Google scan, archive.org bub_gb_SAPwFvAuMVMC",
+  "contents": "The title page (scan 3); the imprimaturs (4); the preface (pp. 3–4); the testimonies of illustrious authors of Italy, France, Spain, Germany, England and Scotland, and of the councils (pp. 5–27); chapters I–XLII and the epilogue (pp. 28–277); the index of chapters (scans 282–284).",
+  "note": "The first edition, against William Barclay, De potestate papae (1609). The errata of the print (scan 284) are applied: sixteen readings. The scan repeats pp. 180–181 (scans 184–185); they are left out. Left out: the half-title, FINIS and the errata list."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/bellarmine-de-potestate-1610/POT10.json), every page read twice. Reading text with long s as s, line-end hyphens joined, no space before punctuation and one after a comma, colon or semicolon; spelling, tildes, e caudata, \"q;\", accents, capitals, italics and the paragraph sign ¶ before Barclay's words as printed. Running heads, signatures and catchwords are left out. Marks of doubt in brackets: [?] a letter, [...] lost letters, [word?] a reading from the sense.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Titulus",
+   "chapterTitle": "Titulus",
+   "unitLabel": "Titulus",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Imp",
+   "label": "Imprimatur",
+   "chapterTitle": "Imprimatur",
+   "unitLabel": "Imprimatur",
+   "unitMark": "",
+   "cite": "{prefix}, imprimatur{page}."
+  },
+  {
+   "key": "Praef",
+   "label": "Praefatio",
+   "chapterTitle": "Praefatio",
+   "unitLabel": "Praef. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, praefatio, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "S1",
+   "label": "Sententia 1",
+   "chapterTitle": "Sententia illustrium Scriptorum nationis Italicæ.",
+   "unitLabel": "Sent. 1 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Sententia illustrium Scriptorum nationis Italicæ, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "S2",
+   "label": "Sententia 2",
+   "chapterTitle": "Sententia illustrium Scriptorum nationis Gallicæ.",
+   "unitLabel": "Sent. 2 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Sententia illustrium Scriptorum nationis Gallicæ, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "S3",
+   "label": "Sententia 3",
+   "chapterTitle": "Sententia illustrium Scriptorum nationis Hispanicæ.",
+   "unitLabel": "Sent. 3 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Sententia illustrium Scriptorum nationis Hispanicæ, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "S4",
+   "label": "Sententia 4",
+   "chapterTitle": "Sententia illustrium Scriptorum nationis Germanicæ.",
+   "unitLabel": "Sent. 4 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Sententia illustrium Scriptorum nationis Germanicæ, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "S5",
+   "label": "Sententia 5",
+   "chapterTitle": "Sententia illustrium Scriptorum nationis Anglicæ, & Scoticæ.",
+   "unitLabel": "Sent. 5 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Sententia illustrium Scriptorum nationis Anglicæ, & Scoticæ, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "S6",
+   "label": "Sententia 6",
+   "chapterTitle": "Sententia Conciliorum de potestate summi Pontificis in temporalibus.",
+   "unitLabel": "Sent. 6 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Sententia Conciliorum de potestate summi Pontificis in temporalibus, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I",
+   "label": "Caput I",
+   "chapterTitle": "Caput I. DE EXCVSATIONE Barclaij.",
+   "unitLabel": "I ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. I, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II",
+   "label": "Caput II",
+   "chapterTitle": "Caput II. Excutitur Principium siue fundamentum doctrinæ Barclaÿ.",
+   "unitLabel": "II ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. II, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "III",
+   "label": "Caput III",
+   "chapterTitle": "Caput III. Potestatem Summi Pontificis in temporalibus, non esse rem dubiam, neque ab opinionibus Doctorum solùm pendere.",
+   "unitLabel": "III ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. III, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IV",
+   "label": "Caput IV",
+   "chapterTitle": "Caput IV. De falsa causa originis temporalis potestatis Pontificiæ à Barclaio assignata.",
+   "unitLabel": "IV ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. IV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "V",
+   "label": "Caput V",
+   "chapterTitle": "Caput V. De Potestate in temporalia, quam indirectè Theologi summo Pontifici tribuunt.",
+   "unitLabel": "V ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. V, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "VI",
+   "label": "Caput VI",
+   "chapterTitle": "Caput VI. Cur Primis septingentis annis Summi Pontifices non deposuerunt Reges hæreticos, vel Apostatas.",
+   "unitLabel": "VI ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. VI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "VII",
+   "label": "Caput VII",
+   "chapterTitle": "Caput VII. Cur Ecclesia Constantium hæreticum, & Iulianum Apostatam Imperatores non deposuit.",
+   "unitLabel": "VII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. VII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "VIII",
+   "label": "Caput VIII",
+   "chapterTitle": "Caput VIII. Cur Ecclesia non deposuit Valentinianum Iuniorem Arianum.",
+   "unitLabel": "VIII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. VIII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IX",
+   "label": "Caput IX",
+   "chapterTitle": "Caput IX. An potuerint posteriores Principes sine detrimento populi per Ecclesiæ auctoritatem Prin cipatu priuari: & simul, iusta ne, an iniusta fuerit Gregorÿ VII. sententia in Henricum Imperatorem.",
+   "unitLabel": "IX ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. IX, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "X",
+   "label": "Caput X",
+   "chapterTitle": "Caput X. Discutitur sententia Othonis Frisingensis de iudicio Gregorij septimi Pontificis.",
+   "unitLabel": "X ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. X, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XI",
+   "label": "Caput XI",
+   "chapterTitle": "Caput XI. De comparatione Iulij II. & Clementis VIII.",
+   "unitLabel": "XI ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XII",
+   "label": "Caput XII",
+   "chapterTitle": "Caput XII. Diluuntur argumenta aduersus Theologorum sententiam de Potestate Pontificis Maximi in temporalibus.",
+   "unitLabel": "XII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XIII",
+   "label": "Caput XIII",
+   "chapterTitle": "Caput XIII. Defenditur prima ratio Bellarmini pro potestate Pontificis in temporalibus.",
+   "unitLabel": "XIII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XIII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XIV",
+   "label": "Caput XIV",
+   "chapterTitle": "Caput XIV. Defenditur confirmatio primæ rationis Bellarmini.",
+   "unitLabel": "XIV ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XIV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XV",
+   "label": "Caput XV",
+   "chapterTitle": "Caput XV. Refutatur digressio Barclaÿ.",
+   "unitLabel": "XV ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XVI",
+   "label": "Caput XVI",
+   "chapterTitle": "Caput XVI. Refellitur alia digressio Barclaÿ.",
+   "unitLabel": "XVI ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XVI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XVII",
+   "label": "Caput XVII",
+   "chapterTitle": "Caput XVII. Defenditur secunda ratio pro potestate Summi Pontificis in temporalibus.",
+   "unitLabel": "XVII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XVII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XVIII",
+   "label": "Caput XVIII",
+   "chapterTitle": "Caput XVIII. Defenditur secunda pars rationis secundæ pro potestate Summi Pontificis in temporalibus.",
+   "unitLabel": "XVIII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XVIII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XIX",
+   "label": "Caput XIX",
+   "chapterTitle": "Caput XIX. De sententia S. Bernardì circa potestatem Pontificis Maximi in temporalibus.",
+   "unitLabel": "XIX ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XIX, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XX",
+   "label": "Caput XX",
+   "chapterTitle": "Caput XX. Defenditur tertia ratio Bellarmini.",
+   "unitLabel": "XX ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XX, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXI",
+   "label": "Caput XXI",
+   "chapterTitle": "Caput XXI. Defenditur confirmatio rationis tertiæ principalis.",
+   "unitLabel": "XXI ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXII",
+   "label": "Caput XXII",
+   "chapterTitle": "Caput XXII. Defenditur altera confirmatio rationis tertiæ principalis.",
+   "unitLabel": "XXII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXIII",
+   "label": "Caput XXIII",
+   "chapterTitle": "Caput XXIII. Defenditur tertia confirmatio tertiæ rationis principalis.",
+   "unitLabel": "XXIII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXIII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXIV",
+   "label": "Caput XXIV",
+   "chapterTitle": "Caput XXIV. Defenditur ratio quarta Bellarmini pro potestate Pontificis in temporalibus.",
+   "unitLabel": "XXIV ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXIV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXV",
+   "label": "Caput XXV",
+   "chapterTitle": "Caput XXV. Defenditur quinta ratio Bellarmini pro potestate Summi Pontificis in temporalibus.",
+   "unitLabel": "XXV ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXVI",
+   "label": "Caput XXVI",
+   "chapterTitle": "Caput XXVI. Defenditur prima pars rationis quintæ pro potestate summi Pontificis in temporalibus.",
+   "unitLabel": "XXVI ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXVI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXVII",
+   "label": "Caput XXVII",
+   "chapterTitle": "Caput XXVII. Vtrum votum, an iuramentum magis obliget.",
+   "unitLabel": "XXVII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXVII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXVIII",
+   "label": "Caput XXVIII",
+   "chapterTitle": "Caput XXVIII. Digressio circa sententiam cap. Inter corporalia, de translatione Episcopi.",
+   "unitLabel": "XXVIII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXVIII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXIX",
+   "label": "Caput XXIX",
+   "chapterTitle": "Caput XXIX. De vero sensu cap. Inter corporalia, de trarslatione Episcopi.",
+   "unitLabel": "XXIX ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXIX, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXX",
+   "label": "Caput XXX",
+   "chapterTitle": "Caput XXX. Respondetur ad obiectiones contra primam partem rationis quintæ pro potestate Summi Pontificis in temporalibus.",
+   "unitLabel": "XXX ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXX, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXXI",
+   "label": "Caput XXXI",
+   "chapterTitle": "Caput XXXI. Dialogismus inter Populum nimis addictum Regi terreno, & Pontificem Populo salubriter consulentem.",
+   "unitLabel": "XXXI ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXXI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXXII",
+   "label": "Caput XXXII",
+   "chapterTitle": "Caput XXXII. Refutantur falsa quædam pronunciata Barclaÿ, quæ digrediendo effutÿt.",
+   "unitLabel": "XXXII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXXII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXXIII",
+   "label": "Caput XXXIII",
+   "chapterTitle": "Caput XXXIII. Defenditur pars secunda rationis quintæ principalis pro potestate summi Pontificis in temporalibus.",
+   "unitLabel": "XXXIII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXXIII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXXIV",
+   "label": "Caput XXXIV",
+   "chapterTitle": "Caput XXXIV. Refutatur error Barclaÿ de exemptione Clericorum.",
+   "unitLabel": "XXXIV ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXXIV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXXV",
+   "label": "Caput XXXV",
+   "chapterTitle": "Caput XXXV. Refutatur grande verbum Barclaij, quo exemptio Clericorum funditus tollitur.",
+   "unitLabel": "XXXV ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXXV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXXVI",
+   "label": "Caput XXXVI",
+   "chapterTitle": "Caput XXXVI. Defenditur secunda, & tertia pars rationis quintæ principalis pro potestate Pontificis Maximi in temporalibus.",
+   "unitLabel": "XXXVI ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXXVI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXXVII",
+   "label": "Caput XXXVII",
+   "chapterTitle": "Caput XXXVII. Defenditur primum exemplum allatum pro potestate summi Pontificis in temporalibus.",
+   "unitLabel": "XXXVII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXXVII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXXVIII",
+   "label": "Caput XXXVIII",
+   "chapterTitle": "Caput XXXVIII. Defenditur secundum exemplum pro potestate Pontificis in temporalibus.",
+   "unitLabel": "XXXVIII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXXVIII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XXXIX",
+   "label": "Caput XXXIX",
+   "chapterTitle": "Caput XXXIX. Defenditur tertium exemplum allatum pro potestate Summi Pontificis in temporalibus.",
+   "unitLabel": "XXXIX ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XXXIX, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XL",
+   "label": "Caput XL",
+   "chapterTitle": "Caput XL. Defenditur exemplum quartum.",
+   "unitLabel": "XL ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XL, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XLI",
+   "label": "Caput XLI",
+   "chapterTitle": "Caput XLI. Defenditur exemplum quintum.",
+   "unitLabel": "XLI ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XLI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "XLII",
+   "label": "Caput XLII",
+   "chapterTitle": "Caput XLII. Defenditur exemplum sextum.",
+   "unitLabel": "XLII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, cap. XLII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Epil",
+   "label": "Epilogus",
+   "chapterTitle": "Epilogus",
+   "unitLabel": "Epil. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, epilogus, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Ind",
+   "label": "Index",
+   "chapterTitle": "Index capitum huius operis",
+   "unitLabel": "Index",
+   "unitMark": "",
+   "cite": "{prefix}, index of chapters{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "Robert Bellarmine, On Temporal and Spiritual Authority, edited and translated by Stefania Tutino (Indianapolis: Liberty Fund, 2012), from the Online Library of Liberty, p. {page}. Tutino translates the Vivès edition (Paris 1870–1874). Her introduction and notes are left out. Sentence alignment by machine.",
+   "toggle": false
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek and Hebrew in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Bellarmine answers a question of Aquinas's Summa theologiae, or of his own De laicis differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Bellarmine answers this differently from Aquinas or De laicis",
+   "sourceTag": "source",
+   "baseTag": "Bellarmine",
+   "family": "B"
+  }
+ ],
+ "viewer": {
+  "brand": "Bellarmine, De potestate summi pontificis · 1610",
+  "start": "Praef.1",
+  "searchPlaceholder": "Search, or go to XXI 4, praef, s 3",
+  "unitsWord": "paragraphs",
+  "chapterWord": "Caput",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the print (a short one joined to the next). The number counts the units of the chapter.",
+  "citeUnnumbered": "",
+  "citePrefix": "Bellarmine, De potestate summi pontificis (Rome 1610)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bub_gb_SAPwFvAuMVMC/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "POT10": {
+    "label": "Rome 1610",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^tit(?:ulus)?$",
+    "id": "Tit"
+   },
+   {
+    "re": "^imp(?:rimatur)?$",
+    "id": "Imp"
+   },
+   {
+    "re": "^praef(?:atio)?\\.?\\s*(?:¶\\s*)?(\\d+)?$",
+    "id": "Praef.1"
+   },
+   {
+    "re": "^ind(?:ex)?$",
+    "id": "Ind"
+   },
+   {
+    "re": "^epil(?:ogus)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Epil.{1}"
+   },
+   {
+    "re": "^epil(?:ogus)?$",
+    "id": "Epil.1"
+   },
+   {
+    "re": "^s(?:ent)?\\.?\\s*([1-6])[\\s.,¶]+(\\d+)$",
+    "id": "S{1}.{2}"
+   },
+   {
+    "re": "^s(?:ent)?\\.?\\s*([1-6])$",
+    "id": "S{1}.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:1|I)[\\s.,¶]+(\\d+)$",
+    "id": "I.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:1|I)$",
+    "id": "I.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:2|II)[\\s.,¶]+(\\d+)$",
+    "id": "II.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:2|II)$",
+    "id": "II.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:3|III)[\\s.,¶]+(\\d+)$",
+    "id": "III.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:3|III)$",
+    "id": "III.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:4|IV)[\\s.,¶]+(\\d+)$",
+    "id": "IV.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:4|IV)$",
+    "id": "IV.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:5|V)[\\s.,¶]+(\\d+)$",
+    "id": "V.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:5|V)$",
+    "id": "V.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:6|VI)[\\s.,¶]+(\\d+)$",
+    "id": "VI.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:6|VI)$",
+    "id": "VI.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:7|VII)[\\s.,¶]+(\\d+)$",
+    "id": "VII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:7|VII)$",
+    "id": "VII.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:8|VIII)[\\s.,¶]+(\\d+)$",
+    "id": "VIII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:8|VIII)$",
+    "id": "VIII.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:9|IX)[\\s.,¶]+(\\d+)$",
+    "id": "IX.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:9|IX)$",
+    "id": "IX.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:10|X)[\\s.,¶]+(\\d+)$",
+    "id": "X.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:10|X)$",
+    "id": "X.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:11|XI)[\\s.,¶]+(\\d+)$",
+    "id": "XI.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:11|XI)$",
+    "id": "XI.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:12|XII)[\\s.,¶]+(\\d+)$",
+    "id": "XII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:12|XII)$",
+    "id": "XII.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:13|XIII)[\\s.,¶]+(\\d+)$",
+    "id": "XIII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:13|XIII)$",
+    "id": "XIII.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:14|XIV)[\\s.,¶]+(\\d+)$",
+    "id": "XIV.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:14|XIV)$",
+    "id": "XIV.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:15|XV)[\\s.,¶]+(\\d+)$",
+    "id": "XV.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:15|XV)$",
+    "id": "XV.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:16|XVI)[\\s.,¶]+(\\d+)$",
+    "id": "XVI.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:16|XVI)$",
+    "id": "XVI.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:17|XVII)[\\s.,¶]+(\\d+)$",
+    "id": "XVII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:17|XVII)$",
+    "id": "XVII.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:18|XVIII)[\\s.,¶]+(\\d+)$",
+    "id": "XVIII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:18|XVIII)$",
+    "id": "XVIII.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:19|XIX)[\\s.,¶]+(\\d+)$",
+    "id": "XIX.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:19|XIX)$",
+    "id": "XIX.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:20|XX)[\\s.,¶]+(\\d+)$",
+    "id": "XX.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:20|XX)$",
+    "id": "XX.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:21|XXI)[\\s.,¶]+(\\d+)$",
+    "id": "XXI.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:21|XXI)$",
+    "id": "XXI.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:22|XXII)[\\s.,¶]+(\\d+)$",
+    "id": "XXII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:22|XXII)$",
+    "id": "XXII.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:23|XXIII)[\\s.,¶]+(\\d+)$",
+    "id": "XXIII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:23|XXIII)$",
+    "id": "XXIII.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:24|XXIV)[\\s.,¶]+(\\d+)$",
+    "id": "XXIV.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:24|XXIV)$",
+    "id": "XXIV.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:25|XXV)[\\s.,¶]+(\\d+)$",
+    "id": "XXV.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:25|XXV)$",
+    "id": "XXV.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:26|XXVI)[\\s.,¶]+(\\d+)$",
+    "id": "XXVI.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:26|XXVI)$",
+    "id": "XXVI.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:27|XXVII)[\\s.,¶]+(\\d+)$",
+    "id": "XXVII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:27|XXVII)$",
+    "id": "XXVII.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:28|XXVIII)[\\s.,¶]+(\\d+)$",
+    "id": "XXVIII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:28|XXVIII)$",
+    "id": "XXVIII.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:29|XXIX)[\\s.,¶]+(\\d+)$",
+    "id": "XXIX.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:29|XXIX)$",
+    "id": "XXIX.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:30|XXX)[\\s.,¶]+(\\d+)$",
+    "id": "XXX.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:30|XXX)$",
+    "id": "XXX.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:31|XXXI)[\\s.,¶]+(\\d+)$",
+    "id": "XXXI.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:31|XXXI)$",
+    "id": "XXXI.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:32|XXXII)[\\s.,¶]+(\\d+)$",
+    "id": "XXXII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:32|XXXII)$",
+    "id": "XXXII.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:33|XXXIII)[\\s.,¶]+(\\d+)$",
+    "id": "XXXIII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:33|XXXIII)$",
+    "id": "XXXIII.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:34|XXXIV)[\\s.,¶]+(\\d+)$",
+    "id": "XXXIV.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:34|XXXIV)$",
+    "id": "XXXIV.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:35|XXXV)[\\s.,¶]+(\\d+)$",
+    "id": "XXXV.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:35|XXXV)$",
+    "id": "XXXV.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:36|XXXVI)[\\s.,¶]+(\\d+)$",
+    "id": "XXXVI.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:36|XXXVI)$",
+    "id": "XXXVI.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:37|XXXVII)[\\s.,¶]+(\\d+)$",
+    "id": "XXXVII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:37|XXXVII)$",
+    "id": "XXXVII.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:38|XXXVIII)[\\s.,¶]+(\\d+)$",
+    "id": "XXXVIII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:38|XXXVIII)$",
+    "id": "XXXVIII.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:39|XXXIX)[\\s.,¶]+(\\d+)$",
+    "id": "XXXIX.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:39|XXXIX)$",
+    "id": "XXXIX.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:40|XL)[\\s.,¶]+(\\d+)$",
+    "id": "XL.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:40|XL)$",
+    "id": "XL.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:41|XLI)[\\s.,¶]+(\\d+)$",
+    "id": "XLI.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:41|XLI)$",
+    "id": "XLI.1"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:42|XLII)[\\s.,¶]+(\\d+)$",
+    "id": "XLII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:42|XLII)$",
+    "id": "XLII.1"
+   }
+  ]
+ },
+ "reuse": {
+  "baseTag": "Bellarmine",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "B",
+    "label": "Bellarmine",
+    "color": "#9b1b4b",
+    "dark": "#ec8db0"
+   },
+   {
+    "key": "T",
+    "label": "Aquinas",
+    "color": "#6a4c93",
+    "dark": "#b9a3e0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "R",
+    "label": "Roman law",
+    "color": "#7a5c1e",
+    "dark": "#d9b872"
+   }
+  ]
+ }
+}

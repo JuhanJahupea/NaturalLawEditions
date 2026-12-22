@@ -64,6 +64,16 @@ DATING = {
         'note': "The text of De iure belli ac pacis first appeared in 1625, before the Latin De veritate (1627). Grotius's notes to it "
                 "first appeared in 1642, after his annotations to De veritate (Paris 1640). Where a row's source is a note of De iure "
                 "belli ac pacis, the De veritate note is the earlier: the rows show where the two sets of notes repeat each other."},
+    ('bellarmine-de-potestate-1610', 'bellarmine-de-laicis-1620'): {
+        'work': "Bellarmine, De laicis (Ingolstadt 1588; the Paris edition of 1620)",
+        'note': "De laicis first appeared at Ingolstadt in 1588 and was revised for the Venice edition of 1599. The collection holds the "
+                "Paris print of 1620, later than the Tractatus (1610): the text of 1599 with the corrections Bellarmine printed in 1607 "
+                "and 1608. The rows show where the Tractatus repeats the quotations and arguments of De laicis."},
+    ('suarez-defensio-fidei-1613', 'bellarmine-de-laicis-1620'): {
+        'work': "Bellarmine, De laicis (Ingolstadt 1588; the Paris edition of 1620)",
+        'note': "De laicis first appeared at Ingolstadt in 1588 and was revised for the Venice edition of 1599. The collection holds the "
+                "Paris print of 1620, later than the Defensio fidei (1613): the text of 1599 with the corrections Bellarmine printed in "
+                "1607 and 1608."},
 }
 
 

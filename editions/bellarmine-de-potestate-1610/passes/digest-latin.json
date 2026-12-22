@@ -1,0 +1,91 @@
+{
+ "format": "nle-pass/1",
+ "edition": "bellarmine-de-potestate-1610",
+ "text": "digest-latin",
+ "date": "2026-12-22",
+ "textLayer": "The Latin Library (thelatinlibrary.com/justinian.html): the Digest, cut by lex by tools/transcription/justinian_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/bellarmine-de-potestate-1610/passes/digest-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/suarez_shared.py; six words for Bellarmine's own De laicis)",
+   "F": "Near each mention of Justinian that no S row covers, word stems against the named work (tools/transcription/suarez_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop"
+  },
+  "description": "Bellarmine's quotations and paraphrases of Justinian's Digest in the Tractatus de potestate summi pontificis (1610). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Justinian)"
+ },
+ "rows": [
+  {
+   "id": 3000,
+   "unit": "XXIII.5",
+   "at": [
+    [
+     "t",
+     447,
+     481
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 24.1.32",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "bona gratia, vel cum ira sui animi",
+   "source": "bona gratia discedunt, plerique cum ira sui animi",
+   "reason": "6 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest24.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Phrase from Innocent III's decretal that echoes Digest wording; link uncertain.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 3001,
+   "unit": "XXX.4",
+   "at": [
+    [
+     "t",
+     434,
+     475
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 2.1.20",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "extra territorium ius dicenti, impunè non",
+   "source": "Extra territorium ius dicenti impune non",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/digest2.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Barclay's maxim 'extra territorium ius dicenti impune non paretur' is Digest 2.1.20.",
+    "date": "2026-12-22"
+   }
+  }
+ ]
+}

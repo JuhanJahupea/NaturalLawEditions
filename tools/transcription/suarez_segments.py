@@ -15,11 +15,20 @@ BASES = {'leg': {'ed': 'suarez-de-legibus-1612', 'src': CL, 'gold': True},
          'cum': {'ed': 'cumberland-de-legibus-1672', 'src': ('LEG', 'DFI', 'TRV'), 'gold': False},
          'car': {'ed': 'carmichael-supplementa-1724', 'src': ('LEG', 'DFI', 'TRV'), 'gold': False},
          # Culverwell 1652: the Latin he quotes in his English, against Suárez, Grotius 1646 and the classical and legal sources
-         'ln': {'ed': 'culverwell-light-of-nature-1652', 'src': ('LEG', 'DFI', 'TRV', 'JBP') + CL, 'gold': False}}
+         'ln': {'ed': 'culverwell-light-of-nature-1652', 'src': ('LEG', 'DFI', 'TRV', 'JBP') + CL, 'gold': False},
+         # Bellarmine: De laicis (1620) and the Tractatus against Barclay (1610), with the same sources; the Tractatus also against De laicis
+         'lai': {'ed': 'bellarmine-de-laicis-1620', 'src': CL, 'gold': True},
+         'pot': {'ed': 'bellarmine-de-potestate-1610', 'src': ('LAI',) + CL, 'gold': True},
+         # incoming links: Suárez 1613 and 1621 and Grotius 1646 against the two Bellarmine texts
+         'dfib': {'ed': 'suarez-defensio-fidei-1613', 'src': ('LAI', 'POT'), 'gold': False},
+         'trvb': {'ed': 'suarez-de-triplici-virtute-1621', 'src': ('LAI', 'POT'), 'gold': False},
+         'jbpb': {'ed': 'grotius-de-jure-belli-1646', 'src': ('LAI', 'POT'), 'gold': False}}
 EDS = {'LEG': ('suarez-de-legibus-1612', 'Suárez, De legibus (1612)'),
        'DFI': ('suarez-defensio-fidei-1613', 'Suárez, Defensio fidei (1613)'),
        'TRV': ('suarez-de-triplici-virtute-1621', 'Suárez, De triplici virtute (1621)'),
-       'JBP': ('grotius-de-jure-belli-1646', 'Grotius, De iure belli ac pacis (1646)')}
+       'JBP': ('grotius-de-jure-belli-1646', 'Grotius, De iure belli ac pacis (1646)'),
+       'LAI': ('bellarmine-de-laicis-1620', 'Bellarmine, De laicis (1620)'),
+       'POT': ('bellarmine-de-potestate-1610', 'Bellarmine, De potestate summi pontificis (1610)')}
 OWN = tuple(EDS)
 def segments(base):
     want = BASES[base]['src']; seg = []

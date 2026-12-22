@@ -20,13 +20,20 @@ CONF = {'leg': {'ed': 'suarez-de-legibus-1612', 'src': ('STH',), 'top': 220, 'sk
         'dfi': {'ed': 'suarez-defensio-fidei-1613', 'src': ('LEG', 'STH'), 'top': 10 ** 6, 'skip': ('Tit',), 'sth': r'II-II q\. (1[0-2]|4[0-2]) ',
                 'name': 'SUÁREZ, DEFENSIO FIDEI (Coimbra 1613)', 'short': 'Defensio fidei'},
         'trv': {'ed': 'suarez-de-triplici-virtute-1621', 'src': ('LEG', 'DFI', 'STH'), 'top': 10 ** 6, 'skip': ('Tit',), 'sth': r'II-II q\. (1[0-2]|4[0-2]) ',
-                'name': 'SUÁREZ, DE TRIPLICI VIRTUTE THEOLOGICA (Lyon 1621)', 'short': 'De triplici virtute'}}[BASE]
+                'name': 'SUÁREZ, DE TRIPLICI VIRTUTE THEOLOGICA (Lyon 1621)', 'short': 'De triplici virtute'},
+        # Bellarmine (LEAN_DIV_SCREEN_PROMPT_BEL.md, LEAN_DIV_VERIFY_PROMPT_BEL.md): De laicis (1620) against Aquinas (II-II qq. 10-12 on
+        # unbelief, heresy and apostasy, 40 on war); the Tractatus against Barclay (1610) against Aquinas and De laicis (LAI)
+        'lai': {'ed': 'bellarmine-de-laicis-1620', 'src': ('STH',), 'top': 60, 'skip': ('Tit',), 'sth': r'II-II q\. (1[0-2]|40) ',
+                'name': 'BELLARMINE, DE LAICIS (Paris 1620)', 'short': 'De laicis'},
+        'pot': {'ed': 'bellarmine-de-potestate-1610', 'src': ('LAI', 'STH'), 'top': 50, 'skip': ('Tit', 'Imp', 'Ind'), 'sth': r'II-II q\. (1[0-2]|40) ',
+                'name': 'BELLARMINE, TRACTATUS DE POTESTATE SUMMI PONTIFICIS (Rome 1610)', 'short': 'De potestate'}}[BASE]
 ED = CONF['ed']
 U = {u['id']: u for u in json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))['units']
      if u.get('text') and u['kind'] not in ('heading', 'front') and u['div'] not in CONF['skip']}
-TID = {'LEG': 'suarez-de-legibus-1612', 'DFI': 'suarez-defensio-fidei-1613', 'STH': 'aquinas-summa-latin'}
-NAME = {'LEG': 'Suárez, De legibus (Coimbra 1612)', 'DFI': 'Suárez, Defensio fidei (Coimbra 1613)', 'STH': 'Aquinas, Summa theologiae (Leonine text)'}
-TITLE = {'LEG': 'De legibus', 'DFI': 'Defensio fidei', 'STH': 'Summa theologiae'}
+TID = {'LEG': 'suarez-de-legibus-1612', 'DFI': 'suarez-defensio-fidei-1613', 'STH': 'aquinas-summa-latin', 'LAI': 'bellarmine-de-laicis-1620'}
+NAME = {'LEG': 'Suárez, De legibus (Coimbra 1612)', 'DFI': 'Suárez, Defensio fidei (Coimbra 1613)', 'STH': 'Aquinas, Summa theologiae (Leonine text)',
+        'LAI': 'Bellarmine, De laicis (Paris 1620)'}
+TITLE = {'LEG': 'De legibus', 'DFI': 'Defensio fidei', 'STH': 'Summa theologiae', 'LAI': 'De laicis'}
 SEG = {}
 for k in CONF['src']:
     if k == 'STH':   # one segment per article: its arguments, sed contra, body and replies
@@ -128,7 +135,7 @@ for f in sorted(glob.glob(vd + '/out/v*.json')):
         items.append({'unit': u['id'], 'text': TID[k], 'locus': '%s, %s' % (TITLE[k], s['locus']), 'sourceId': source_id(key[1]),
                       'relation': v['relation'], 'severity': int(v['severity']), 'question': (v.get('question') or ins[key]['screen']['question']).strip(),
                       'comment': v['comment'].strip(), 'passage': full(u)[a[0]:a[1]], 'sourcePassage': s['text'][b[0]:b[1]],
-                      'confidence': round(float(v['confidence']), 2), 'family': {'STH': 'T'}.get(k, 'U'), 'links': links(key[1])})
+                      'confidence': round(float(v['confidence']), 2), 'family': {'STH': 'T', 'LAI': 'B'}.get(k, 'U'), 'links': links(key[1])})
 order = {uid: i for i, uid in enumerate(ORDER)}
 items.sort(key=lambda d: (order[d['unit']], -d['severity']))
 print(len(items), 'items', dict(collections.Counter(d['relation'] for d in items)), 'severity', dict(collections.Counter(d['severity'] for d in items)),
@@ -136,9 +143,12 @@ print(len(items), 'items', dict(collections.Counter(d['relation'] for d in items
 if '--write' in sys.argv:
     SRC = {'LEG': "Suárez, De legibus (Coimbra 1612), the collection's Latin edition",
            'DFI': "Suárez, Defensio fidei (Coimbra 1613), the collection's Latin edition",
-           'STH': "Aquinas, Summa theologiae, the Leonine text (Corpus Thomisticum), by article"}
+           'STH': "Aquinas, Summa theologiae, the Leonine text (Corpus Thomisticum), by article",
+           'LAI': "Bellarmine, De laicis (Paris 1620), the collection's Latin edition"}
     how = {'leg': 'the units that reuse it and the %d units that share the most vocabulary with an article' % CONF['top'],
-           'dfi': 'every unit of the Defensio fidei', 'trv': 'every unit of the De triplici virtute'}[BASE]
+           'dfi': 'every unit of the Defensio fidei', 'trv': 'every unit of the De triplici virtute',
+           'lai': 'the units that reuse it and the %d units that share the most vocabulary with it' % CONF['top'],
+           'pot': 'the units that reuse it and the %d units that share the most vocabulary with it' % CONF['top']}[BASE]
     for k in CONF['src']:
         its = [d for d in items if d['text'] == TID[k]]
         if not its: continue

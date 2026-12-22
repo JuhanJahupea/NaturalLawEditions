@@ -21,8 +21,13 @@ TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the 
      'The Latin Library (thelatinlibrary.com/justinian.html), cut by paragraph (tools/transcription/justinian_sources.py).'),
     ('COD', 'codex-latin', 'Justinian', 'Codex', 'The Latin Library', '534', 'la',
      'The Latin Library (thelatinlibrary.com/justinian.html), cut by lex (tools/transcription/justinian_sources.py).'),
+    # incoming links of the Bellarmine editions (rank 23)
+    ('LAI', 'bellarmine-de-laicis-1620', 'Robert Bellarmine', 'De laicis sive saecularibus', 'Paris: Pierre Billaine, 1620 (Disputationes, tom. II)', '1620', 'la',
+     "The bellarmine-de-laicis-1620 edition's transcription (editions/bellarmine-de-laicis-1620/text.json)."),
+    ('POT', 'bellarmine-de-potestate-1610', 'Robert Bellarmine', 'Tractatus de potestate summi pontificis in rebus temporalibus adversus Gulielmum Barclaium',
+     'Rome: Bartholomaeus Zannettus, 1610', '1610', 'la', "The bellarmine-de-potestate-1610 edition's transcription (editions/bellarmine-de-potestate-1610/text.json)."),
 ]
-EXTRA = {t[1]: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t[1], t[1])} for t in TEXTS if t[1].startswith('suarez-')}
+EXTRA = {t[1]: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t[1], t[1])} for t in TEXTS if t[1].startswith(('suarez-', 'bellarmine-'))}
 
 def title(v):
     v = re.sub(r'-\n', '', v); v = re.sub(r'\s*\n\s*', ' ', v)
