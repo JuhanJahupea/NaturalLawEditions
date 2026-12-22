@@ -508,6 +508,19 @@
       "lang": "en",
       "status": "working edition",
       "menu": "Fordyce, Elements of Moral Philosophy 1754"
+    },
+    {
+      "id": "kames-essays-1779",
+      "path": "editions/kames-essays-1779/",
+      "author": "Henry Home, Lord Kames",
+      "authorShort": "Kames",
+      "title": "Essays on the Principles of Morality and Natural Religion. Corrected and improved, in a third edition. Several Essays added concerning the Proof of a Deity",
+      "short": "Essays on Morality and Natural Religion · 1779",
+      "imprint": "Edinburgh: John Bell; London: John Murray, 1779",
+      "date": "1779",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "Kames, Essays on Morality and Natural Religion 1779"
     }
   ],
   "texts": [
@@ -2011,6 +2024,19 @@
       "to": "hutcheson-passions-1728",
       "rows": 27,
       "toLayer": "The hutcheson-passions-1728 edition's transcription (editions/hutcheson-passions-1728/text.json)."
+    },
+    {
+      "path": "reuse/kames-essays-1779__cicero-latin.json",
+      "from": "kames-essays-1779",
+      "to": "cicero-latin",
+      "rows": 3
+    },
+    {
+      "path": "reuse/kames-essays-1779__hutcheson-inquiry-1726.json",
+      "from": "kames-essays-1779",
+      "to": "hutcheson-inquiry-1726",
+      "rows": 2,
+      "toLayer": "The hutcheson-inquiry-1726 edition's transcription (editions/hutcheson-inquiry-1726/text.json)."
     }
   ],
   "skeletons": [

@@ -1,0 +1,126 @@
+{
+ "format": "nle-pass/1",
+ "edition": "kames-essays-1779",
+ "text": "cicero-latin",
+ "date": "2026-12-22",
+ "textLayer": "Perseus Digital Library (TEI, CC BY-SA 4.0); The Latin Library for De legibus (tools/transcription/latin_sources.py).",
+ "table": {
+  "pass": "editions/kames-essays-1779/passes/cicero-latin.json",
+  "steps": {
+   "S": "Shared wording, English and Latin: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/km_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop"
+  },
+  "description": "Kames's quotations of Cicero (De natura deorum, De fato), read against the Latin text. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Cicero)"
+ },
+ "rows": [
+  {
+   "id": 5000,
+   "unit": "I3.36",
+   "at": [
+    [
+     "n0",
+     251,
+     419
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De fato",
+   "locus": "13",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Id solum fieri posse, quod aut verum sit, aut futurum sit verum; at quicquid futurum sit, id dicit fieri necesse esse, et quicquid non sit futurum, id negat fieri posse",
+   "source": "id solum fieri posse dicit, quod aut sit verum aut futurum sit verum, et, quicquid futurum sit, id dicit fieri necesse esse et, quicquid non sit futurum, id negat fieri posse",
+   "reason": "25 words of Cicero, De fato 13, which Kames names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi054.perseus-lat2:13/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5001,
+   "unit": "I3.36",
+   "at": [
+    [
+     "n0",
+     1345,
+     1372
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De fato",
+   "locus": "28",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "nihil omnino agamus in vita",
+   "source": "nihil omnino agamus in vita",
+   "reason": "5 words of Cicero, De fato 28, which Kames names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi054.perseus-lat2:28/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5002,
+   "unit": "II3.2",
+   "at": [
+    [
+     "n0",
+     22,
+     104
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "1.84",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "confiteri potius nescire quod nescias, quam ista effutientem nauseare, atque ipsum",
+   "source": "confiteri potius nescire quod nescires quam ista effutientem nauseare atque ipsum",
+   "reason": "10 words of Cicero, De natura deorum 1.84, which Kames names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:1.84/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author.",
+    "date": "2026-12-22"
+   }
+  }
+ ]
+}
