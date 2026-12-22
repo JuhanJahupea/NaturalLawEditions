@@ -482,6 +482,19 @@
       "lang": "fr",
       "status": "working edition",
       "menu": "Bayle, Commentaire philosophique 1686"
+    },
+    {
+      "id": "turnbull-principles-1740",
+      "path": "editions/turnbull-principles-1740/",
+      "author": "George Turnbull",
+      "authorShort": "Turnbull",
+      "title": "The Principles of Moral and Christian Philosophy. Vol. I: The Principles of Moral Philosophy. An Enquiry into the Wise and Good Government of the Moral World. Vol. II: Christian Philosophy: or, the Christian Doctrine concerning God, Providence, Virtue, and a Future State",
+      "short": "Principles of Moral and Christian Philosophy · 1740",
+      "imprint": "London: printed for the Author, and sold by A. Millar, 1740 (vol. I); London: printed for J. Noon, 1740 (vol. II)",
+      "date": "1740",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "Turnbull, Principles of Moral and Christian Philosophy 1740"
     }
   ],
   "texts": [
@@ -1959,6 +1972,32 @@
       "to": "grotius-de-jure-belli-1646",
       "rows": 1,
       "toLayer": "The grotius-de-jure-belli-1646 edition's transcription (editions/grotius-de-jure-belli-1646/text.json)."
+    },
+    {
+      "path": "reuse/turnbull-principles-1740__cicero-latin.json",
+      "from": "turnbull-principles-1740",
+      "to": "cicero-latin",
+      "rows": 117
+    },
+    {
+      "path": "reuse/turnbull-principles-1740__seneca-latin.json",
+      "from": "turnbull-principles-1740",
+      "to": "seneca-latin",
+      "rows": 10
+    },
+    {
+      "path": "reuse/turnbull-principles-1740__hutcheson-inquiry-1726.json",
+      "from": "turnbull-principles-1740",
+      "to": "hutcheson-inquiry-1726",
+      "rows": 5,
+      "toLayer": "The hutcheson-inquiry-1726 edition's transcription (editions/hutcheson-inquiry-1726/text.json)."
+    },
+    {
+      "path": "reuse/turnbull-principles-1740__hutcheson-passions-1728.json",
+      "from": "turnbull-principles-1740",
+      "to": "hutcheson-passions-1728",
+      "rows": 27,
+      "toLayer": "The hutcheson-passions-1728 edition's transcription (editions/hutcheson-passions-1728/text.json)."
     }
   ],
   "skeletons": [

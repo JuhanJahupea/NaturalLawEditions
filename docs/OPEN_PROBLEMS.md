@@ -2,6 +2,16 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Turnbull, *Principles of Moral and Christian Philosophy* 1740 (version 1.0, 2026-12-22)
+
+- The text is Broadie's (OLL XML), not a new transcription. It was checked against the OCR of two copies of each volume; only places where both OCRs agree against it were read on the images. A slip that the OCR of either copy shares stays.
+- Restore or keep: a change of wording or spelling with no erratum behind it is restored from the print (37); a manifest misprint Broadie corrects is kept. The line between the two is a judgement ("does it follows", "an infinity wise", "carry one" kept).
+- No errata leaf of vol. 2 was found in either film.
+- The contents headings read "Chapter" where 1740 prints "CHAP.".
+- Long paragraphs are not split: C4.6.3 has 26,689 characters.
+- No divergence screen against Hutcheson was run.
+- `tools/link_editions.py` was not run (see the entry below).
+
 ## Bayle, *Commentaire philosophique* 1686–1688 (version 1.0, 2026-12-22)
 
 - The Toronto tome I repeats pp. 26–27 and lacks pp. 28–29. Those two pages come from the EEBO copy (microfilm, stained).

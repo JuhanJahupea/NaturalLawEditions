@@ -1,0 +1,310 @@
+{
+ "format": "nle-edition/1",
+ "id": "turnbull-principles-1740",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "George Turnbull",
+ "title": "The Principles of Moral and Christian Philosophy. Vol. I: The Principles of Moral Philosophy. An Enquiry into the Wise and Good Government of the Moral World. Vol. II: Christian Philosophy: or, the Christian Doctrine concerning God, Providence, Virtue, and a Future State",
+ "short": "Principles of Moral and Christian Philosophy · 1740",
+ "imprint": "London: printed for the Author, and sold by A. Millar, 1740 (vol. I); London: printed for J. Noon, 1740 (vol. II)",
+ "date": "1740",
+ "lang": "en",
+ "witness": {
+  "copy": "Eighteenth Century Collections Online films, archive.org bim_eighteenth-century_the-principles-of-moral-_turnbull-george_1740_1 and _1740_2 (page links). Checked against the Boston Public Library copy of vol. I (John Adams's, principlesofmora00turn) and a second film of vol. II (bim_eighteenth-century_christian-philosophy-or_turnbull-george_1740).",
+  "contents": "Vol. I: the title, the dedication to the Earl of Stanhope, the epistle dedicatory, the preface (pp. i–xv), Part I (introduction and chapters I–IX, pp. 1–273), Part II (introduction and chapters I–IV, pp. 275–395), the conclusion with twelve corolaries (pp. 396–457), the contents, the advertisement. Vol. II: the general title, the title of Christian Philosophy, the preface (pp. vi–xi), the introduction and sections I–IV (pp. 1–490), the contents.",
+  "note": "The text is Alexander Broadie's (Liberty Fund, 2005): London 1740 with the errata taken in, manifest misprints corrected and the spelling kept. Turnbull's notes are lettered as Broadie letters them (a, b, … anew on each page of his edition). Left out: Broadie's introduction, notes and additions to Turnbull's notes; the errata list, the publisher's list of books, catchwords, signatures and running heads."
+ },
+ "transcription": "Alexander Broadie's text in the Online Library of Liberty XML (titles 1342 and 1822), with the 1740 page breaks he marks. Small capitals as capitals. Checked word by word against the OCR of the films (tools/transcription/tur_qc.py).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "TitA",
+   "label": "Title page, vol. I",
+   "chapterTitle": "Title page (vol. I)",
+   "unitLabel": "Title page, vol. I",
+   "unitMark": "",
+   "cite": "{prefix}, vol. I, title page{page}."
+  },
+  {
+   "key": "Ded",
+   "label": "Dedication",
+   "chapterTitle": "Dedication to the Earl of Stanhope",
+   "unitLabel": "Dedication",
+   "unitMark": "",
+   "cite": "{prefix}, vol. I, dedication{page}."
+  },
+  {
+   "key": "Ep",
+   "label": "Epistle dedicatory",
+   "chapterTitle": "The Epistle Dedicatory",
+   "unitLabel": "Ep. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. I, epistle dedicatory, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Pref",
+   "label": "Preface",
+   "chapterTitle": "Preface",
+   "unitLabel": "Pref. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. I, preface, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "M1",
+   "label": "Part I",
+   "chapters": true,
+   "unitLabel": "M1.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. I, part I, chap. {chap}, ¶ {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "M1.0 ¶ {n}",
+   "citeIntro": "{prefix}, vol. I, part I, introduction, ¶ {n}{page}."
+  },
+  {
+   "key": "M2",
+   "label": "Part II",
+   "chapters": true,
+   "unitLabel": "M2.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. I, part II, chap. {chap}, ¶ {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "M2.0 ¶ {n}",
+   "citeIntro": "{prefix}, vol. I, part II, introduction, ¶ {n}{page}."
+  },
+  {
+   "key": "MC",
+   "label": "Conclusion",
+   "chapters": true,
+   "unitLabel": "MC.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. I, conclusion, cor. {chap}, ¶ {n}{page}.",
+   "introWord": "concl.",
+   "introLabel": "MC.0 ¶ {n}",
+   "citeIntro": "{prefix}, vol. I, conclusion, ¶ {n}{page}.",
+   "chapterWord": "cor."
+  },
+  {
+   "key": "CnA",
+   "label": "Contents, vol. I",
+   "chapterTitle": "The Contents (vol. I)",
+   "unitLabel": "Contents I {n}",
+   "unitMark": "",
+   "cite": "{prefix}, vol. I, contents{page}."
+  },
+  {
+   "key": "Adv",
+   "label": "Advertisement",
+   "chapterTitle": "Advertisement",
+   "unitLabel": "Advertisement",
+   "unitMark": "",
+   "cite": "{prefix}, vol. I, advertisement{page}."
+  },
+  {
+   "key": "TitB",
+   "label": "Title page, vol. II",
+   "chapterTitle": "Title page (vol. II)",
+   "unitLabel": "Title page, vol. II",
+   "unitMark": "",
+   "cite": "{prefix}, vol. II, title page{page}."
+  },
+  {
+   "key": "TitC",
+   "label": "Title page, Christian Philosophy",
+   "chapterTitle": "Title page of Christian Philosophy",
+   "unitLabel": "Title page, Christian Philosophy",
+   "unitMark": "",
+   "cite": "{prefix}, vol. II, title page of Christian Philosophy{page}."
+  },
+  {
+   "key": "PrefC",
+   "label": "Preface, vol. II",
+   "chapterTitle": "Preface (vol. II)",
+   "unitLabel": "Pref. II ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. II, preface, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C0",
+   "label": "Introduction, vol. II",
+   "chapterTitle": "Introduction. An Explication of the Text",
+   "unitLabel": "C0 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. II, introduction, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C1",
+   "label": "Section I",
+   "chapters": true,
+   "unitLabel": "C1.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. II, section I, C1.{chap} ¶ {n}{page}.",
+   "introWord": "",
+   "introLabel": "C1.0 ¶ {n}",
+   "citeIntro": "{prefix}, vol. II, section I, C1.0 ¶ {n}{page}.",
+   "chapterNumbers": false
+  },
+  {
+   "key": "C2",
+   "label": "Section II",
+   "chapters": true,
+   "unitLabel": "C2.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. II, section II, C2.{chap} ¶ {n}{page}.",
+   "introWord": "",
+   "introLabel": "C2.0 ¶ {n}",
+   "citeIntro": "{prefix}, vol. II, section II, C2.0 ¶ {n}{page}.",
+   "chapterNumbers": false
+  },
+  {
+   "key": "C3",
+   "label": "Section III",
+   "chapters": true,
+   "unitLabel": "C3.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. II, section III, C3.{chap} ¶ {n}{page}.",
+   "introWord": "",
+   "introLabel": "C3.0 ¶ {n}",
+   "citeIntro": "{prefix}, vol. II, section III, C3.0 ¶ {n}{page}.",
+   "chapterNumbers": false
+  },
+  {
+   "key": "C4",
+   "label": "Section IV",
+   "chapters": true,
+   "unitLabel": "C4.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. II, section IV, C4.{chap} ¶ {n}{page}.",
+   "introWord": "",
+   "introLabel": "C4.0 ¶ {n}",
+   "citeIntro": "{prefix}, vol. II, section IV, C4.0 ¶ {n}{page}.",
+   "chapterNumbers": false
+  },
+  {
+   "key": "CnB",
+   "label": "Contents, vol. II",
+   "chapterTitle": "The Contents (vol. II)",
+   "unitLabel": "Contents II {n}",
+   "unitMark": "",
+   "cite": "{prefix}, vol. II, contents{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "Turnbull",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "H",
+    "label": "Hutcheson",
+    "color": "#7a5c1e",
+    "dark": "#d9b871",
+    "sourceLabel": "source (Hutcheson)"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "S",
+    "label": "Seneca",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Turnbull, Principles of Moral and Christian Philosophy · 1740",
+  "start": "M1.0.1",
+  "searchPlaceholder": "Search, or go to I.3 ¶ 2, II.1, concl 4, C2.4",
+  "unitsWord": "paragraphs",
+  "chapterWord": "chap.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the print (a short one joined to the next). The number counts the units of the chapter.",
+  "citeUnnumbered": "",
+  "citePrefix": "Turnbull, Principles of Moral and Christian Philosophy (1740)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_the-principles-of-moral-_turnbull-george_1740_1/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "TUR40A": {
+    "label": "vol. I",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_the-principles-of-moral-_turnbull-george_1740_1/page/n{leaf}/mode/1up"
+   },
+   "TUR40B": {
+    "label": "vol. II",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_the-principles-of-moral-_turnbull-george_1740_2/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:c(?:hap)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "M1.{1}.{2}"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:c(?:hap)?\\.?\\s*)?(\\d+)$",
+    "id": "M1.{1}.1"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:c(?:hap)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "M2.{1}.{2}"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:c(?:hap)?\\.?\\s*)?(\\d+)$",
+    "id": "M2.{1}.1"
+   },
+   {
+    "re": "^concl(?:usion)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "MC.0.{1}"
+   },
+   {
+    "re": "^cor(?:olary)?\\.?\\s*(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "MC.{1}.{2}"
+   },
+   {
+    "re": "^cor(?:olary)?\\.?\\s*(\\d+)$",
+    "id": "MC.{1}.1"
+   },
+   {
+    "re": "^pref(?:ace)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Pref.{1}"
+   },
+   {
+    "re": "^ep(?:istle)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Ep.{1}"
+   },
+   {
+    "re": "^C([1-4])[\\s.,]+(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "C{1}.{2}.{3}"
+   },
+   {
+    "re": "^C([1-4])[\\s.,]+(\\d+)$",
+    "id": "C{1}.{2}.1"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "TitA"
+   }
+  ]
+ }
+}
