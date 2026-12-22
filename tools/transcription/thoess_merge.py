@@ -61,10 +61,12 @@ for vol, ed in ESS.items():
                 for x in secs:
                     if (uid, 'S.' + x) in taken: continue
                     t = re.sub(r'<[^>]+>', '', HAB['S.' + x]['text']); src = t[:t.index(' ', 100)] if len(t) > 110 else t
-                    row = {'unit': uid, 'at': [['n%d' % j, m.start(), m.end()]], 'family': 'P', 'work': WORK_NAME['HAB'], 'locus': 'S.' + x, 'page': '',
-                           'inNote': True, 'label': 'citation', 'confidence': 0.9, 'status': 'match', 'step': 'C', 'passage': n['text'][m.start():m.end()].strip(),
+                    e = m.end()
+                    while n['text'][e - 1].isspace(): e -= 1
+                    row = {'unit': uid, 'at': [['n%d' % j, m.start(), e]], 'family': 'P', 'work': WORK_NAME['HAB'], 'locus': 'S.' + x, 'page': '',
+                           'inNote': True, 'label': 'citation', 'confidence': 0.9, 'status': 'match', 'step': 'C', 'passage': n['text'][m.start():e],
                            'source': src, 'reason': "Thomasius's note cites De habitu § %s." % x, 'links': [], 'toUnit': 'S.' + x,
-                           'review': {'step': 'K', 'verdict': 'keep', 'confidence': 0.9, 'reason': 'The thesis restates De habitu § %s, as the note says.' % x, 'date': DATE}}
+                           'review': {'step': 'K', 'verdict': 'keep', 'confidence': 0.9, 'reason': 'The note names De habitu § %s; taken by script.' % x, 'date': DATE}}
                     out[(vol, 'HAB')].append(row); stat['C keep'] += 1
     for key in [k for k in out if k[0] == vol]:
         out[key].sort(key=lambda r: (order[r['unit']], r['at'][0][0] != 't', r['at'][0][0], r['at'][0][1]))
