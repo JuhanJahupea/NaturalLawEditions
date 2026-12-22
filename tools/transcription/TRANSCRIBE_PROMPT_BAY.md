@@ -14,7 +14,7 @@ You are transcribing scanned pages of a French book of 1686–1688: Pierre Bayle
 - Long s: write ſ wherever the print has a long s, in roman and in italic ("eſt", "auſſi", "Proteſtans"). Round s stays s.
 - "&" as printed (the italic ampersand too); æ and œ as printed; ct, st, ſſ and other ligatures as plain letters.
 - Line breaks as "\n"; keep end-of-line hyphens exactly as printed ("plu-\nſieurs"). The print sets the hyphen as "-" or "=": write "-". Do not join words.
-- Italics: <i>…</i>, opened and closed on each line. Small capitals and capitals as capital letters; letter-spaced words without the spaces ("C H A P." → "CHAP."). A large initial is a normal capital joined to its word ("CEt Ouvrage").
+- Italics: <i>…</i>, opened and closed on each line. Look at each line: a page can switch between roman and italic in mid-line. Small capitals and capitals as capital letters; letter-spaced words without the spaces ("C H A P." → "CHAP."). A large initial is a normal capital joined to its word ("CEt Ouvrage").
 - Latin, Greek and Hebrew as printed.
 - Note calls: the print sets a small raised figure or letter before or after a word, with the note at the foot of the page ("¹ S. Auguſtin"). Write [^n] at its place, n as printed ("[^1]S. Auguſtin"); an asterisk is [^*].
 - Illegible or damaged: [?] for one uncertain character, [...] for lost words, [word?] for a guess. In a tight gutter the first or last letters of a line may be hidden: write the letters you see and "[?]" once where letters are lost; do not complete the word from context; write "gutter" in notes_scan.
@@ -39,7 +39,7 @@ You are transcribing scanned pages of a French book of 1686–1688: Pierre Bayle
   - Keep the heading lines as printed after their marker ("<<CHAP 6>>\nCHAP. VI.\nComparaiſon des Juges qui ſe trompent ...").
 - notes: the footnotes in order: {"mark": "1", "text": "..."}, the text without the figure, italics as <i>…</i>; join a note's lines with a space, a line-end hyphen joining the word. A note continued from the page before: mark "cont". A page without notes: [].
 - margin: side notes, if any, in order, as {"line": k, "text": "..."}: k = the number of the body line (counting all body lines from 1, marker lines included) beside which the note begins. Usually [].
-- catch: the catchword at the foot of the page, or "". sig: the signature ("A 4", "B 3", "** 3"), or "".
+- catch: the catchword at the foot of the page (the first word of the next page, set alone at the right under the last line), or "". It goes in catch only, never as a body line. sig: the signature ("A 4", "B 3", "** 3"), or "".
 - kind: "title", "preface" (the publisher's note, the letter, the prefaces, the Discours préliminaire), "table", "text", "errata", "blank", "other".
 - notes_scan: anything odd (faint, a stain over words, a tight gutter, words read from context, a misprinted page number, a line you could not place), briefly.
 
