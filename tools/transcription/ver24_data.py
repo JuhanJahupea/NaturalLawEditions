@@ -129,7 +129,7 @@ for p in pages():
             else: head.append(st); continue
         if key is None: problems.append('scan %d: text outside a unit: %s' % (s, st[:40])); continue
         if key == 'Lect.1' and re.match(r'EIDEM\b', st): key = 'Lect.2'
-        if key.startswith('III.') and re.match(r'(<i>)?ADDENDA A SUPERIORIBUS NOTIS', st): key = 'III.Add'; titles[key] = 'Addenda a superioribus notis'; continue
+        if key.startswith('III.') and re.match(r'(<i>)?ADDENDA (A )?S[UV]PERIORIB[UV]S NOTIS', st): key = 'III.Add'; titles[key] = 'Addenda superioribus notis'; put(key, st, vol, s, printed); continue
         def call(mm):
             w = next((w for w in waiting if NOTES[w]['mark'] == mm.group(1)), None)
             if w is not None:   # its note stood before it in the opening
