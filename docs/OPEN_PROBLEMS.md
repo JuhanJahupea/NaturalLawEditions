@@ -2,6 +2,16 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Fordyce, *Elements of Moral Philosophy* 1754 (version 1.0, 2026-12-22)
+
+- The text is Kennedy's (OLL XML), checked against the OCR of two copies. Only places where an OCR reads a real word against the text were read on the images; a slip that both OCRs miss stays.
+- B1.4.3: Kennedy prints "repelled by such as are salutary"; 1754 has "repel such are salutary". The print is restored, defective as it stands. The line between a printer's error corrected and a rewording restored is a judgement.
+- The page breaks are placed by OCR alignment, not read from the XML. A break can stand a word or two from the true place where the OCR is poor (leaves 7 and 100 matched weakly).
+- The *Account* and the *Advices* rest on Kennedy's transcription of Aberdeen MS M 184 alone. His supplies 〈he refused〉 and 〈ideas〉 are kept; his other angle brackets are dropped.
+- The Greek of B1.4.8 ("Κ ιν νοημο κυνη") is garbled in 1754 and kept as printed; the gloss reads it as κοινονοημοσύνη.
+- No reuse table: the writers Fordyce names (Butler, Clarke, Wollaston) are not in the collection.
+- `tools/link_editions.py` was not run (see the entry below).
+
 ## Turnbull, *Principles of Moral and Christian Philosophy* 1740 (version 1.0, 2026-12-22)
 
 - The text is Broadie's (OLL XML), not a new transcription. It was checked against the OCR of two copies of each volume; only places where both OCRs agree against it were read on the images. A slip that the OCR of either copy shares stays.

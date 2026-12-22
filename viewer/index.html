@@ -55,6 +55,9 @@ body.resizing{user-select:none;cursor:col-resize}
 .srcpop .n{text-align:right;color:var(--mut);font-variant-numeric:tabular-nums}
 .srcpop .only{border:0;background:none;color:var(--accent);cursor:pointer;font:12px var(--ui);padding:0}
 .srcpop .spn{color:var(--mut);font-size:12px;margin:8px 0 0}
+.srcpop .srcq{width:100%;margin:0 0 6px;padding:4px 8px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--fg);font:13px var(--ui)}
+.srcpop ul.bks{grid-column:1/-1;margin:2px 0 2px 22px}.srcpop ul.bks li{border-top:0;padding:1px 0;font-size:12.5px}.srcpop ul.bks li label span{color:var(--fg)}.srcpop ul.bks li.off label span{color:var(--mut)}
+.srcpop .bk1{grid-column:1/-1;margin:-2px 0 0 38px;font-size:12px;color:var(--mut);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .laypop{width:min(340px,calc(100vw - 32px))}
 .laypop .lg{padding:6px 0;border-top:1px solid var(--soft)}.laypop .lg:first-child{border-top:0;padding-top:0}
 .laypop .tg{color:var(--fg);white-space:normal}.laypop .lsub{display:flex;flex-direction:column;gap:4px;margin:6px 0 2px 22px}
@@ -154,6 +157,9 @@ h2.lh{font:18px var(--display);margin:26px 0 8px}
 .dvb .lk{font:12px var(--ui);color:var(--mut);margin-top:3px}
 .sh .dvc{font:600 11px var(--ui);color:var(--cmt,var(--accent));border:1px solid var(--cmt,var(--accent));border-radius:8px;padding:0 6px;cursor:pointer;background:none}
 .nodiv .dvs,.nodiv .dvc{display:none}
+.sh .tfc{font:600 11px var(--ui);color:#a0561c;border:1px solid #c0762b;border-radius:8px;padding:0 6px;cursor:pointer;background:none}
+.tfs{margin-top:6px;border-top:1px dotted var(--line);padding-top:4px}.tfd{--cmt:#c0762b}.tfd summary .q{font-style:normal}
+.notf .tfs,.notf .tfc{display:none}.notf .tx mark.tf{background:none!important;border-bottom:0!important;cursor:auto}
 .noen [data-en]{display:none}
 /* panel */
 .panel{overflow:auto;border-left:1px solid var(--line);background:var(--paper);padding-block:14px 40px;padding-inline:16px;font:14px/1.5 var(--ui)}
@@ -238,9 +244,8 @@ body.listing .page{max-width:min(1100px,100%)}
 .popopen .bar{z-index:12}
 .optpop .ogh{font:600 11px var(--ui);color:var(--mut);text-transform:uppercase;letter-spacing:.06em;margin:2px 0 4px}.optpop .tg{color:var(--fg);white-space:normal;padding:2px 0}
 .optpop .orow{display:flex;align-items:center;justify-content:space-between;gap:8px}.optpop .orow .seg{margin:3px 0}
-.nx-marg .sh .marg,.nx-notes #page .notes,.nx-notes #page .onotes,.nx-pb #page .tx .pb,.nx-tools .sh .tools,.nx-dots .sh .dots,.nx-dots .sh .dvc,.nx-foot #page .foot,.nx-skn .foot .skn,.nx-tp #page .tp,.nx-tp .rail a.tpl,.nx-meter .rail .meter,.nx-skm .rail .skm,.nx-ru .rail a.ru{display:none!important}
+.nx-marg .sh .marg,.nx-notes #page .notes,.nx-notes #page .onotes,.nx-pb #page .tx .pb,.nx-tools .sh .tools,.nx-dots .sh .dots,.nx-dots .sh .dvc,.nx-dots .sh .tfc,.nx-foot #page .foot,.nx-skn .foot .skn,.nx-tp #page .tp,.nx-tp .rail a.tpl,.nx-meter .rail .meter,.nx-skm .rail .skm,.nx-ru .rail a.ru{display:none!important}
 .nx-col .u{text-decoration-color:var(--accent)}
-.nx-tf .tx mark.tf{background:none;cursor:auto}
 .sz-s .tx,.sz-s .notes{font-size:14.5px}.sz-l .tx{font-size:18.5px}.sz-l .notes{font-size:16px}
 @media (min-width:761px){.nx-rail .app{grid-template-columns:minmax(0,1fr) 6px var(--wp,400px)}.nx-rail .gut[data-g=r]{display:none}
  .optpop{left:auto;right:0}
@@ -262,7 +267,7 @@ body.listing .page{max-width:min(1100px,100%)}
     <button class="btn only-phone" id="filtBtn" aria-controls="filt">Filters</button>
     <div class="filt" id="filt" data-open="false">
     <div class="srcw" id="srcW">
-      <button class="btn srcbtn" id="srcBtn" aria-expanded="false" aria-controls="srcPop" title="Which authors the reuse rows and divergence notes show">Authors <span class="sdots" id="srcDots"></span><span class="srcn" id="srcN"></span></button>
+      <button class="btn srcbtn" id="srcBtn" aria-expanded="false" aria-controls="srcPop" title="Which authors and books the reuse rows and divergence notes show">Authors <span class="sdots" id="srcDots"></span><span class="srcn" id="srcN"></span></button>
       <div class="srcpop" id="srcPop" hidden></div>
     </div>
     <div class="srcw" id="layW">

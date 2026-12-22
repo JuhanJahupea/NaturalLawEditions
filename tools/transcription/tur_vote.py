@@ -7,6 +7,8 @@ D = sys.argv[1]
 data = json.load(open(os.path.join(D, 'data.json'), encoding='utf-8'))
 WIT = {'TUR40A': ['bim_eighteenth-century_the-principles-of-moral-_turnbull-george_1740_1', 'principlesofmora00turn'],
        'TUR40B': ['bim_eighteenth-century_the-principles-of-moral-_turnbull-george_1740_2', 'bim_eighteenth-century_christian-philosophy-or_turnbull-george_1740']}
+if os.path.basename(os.path.normpath(D)) == 'fordyce':   # Fordyce 1754: the Google copy and the ECCO film
+    WIT = {'FOR54': ['elementsmoralph00fordgoog', 'bim_eighteenth-century_the-elements-of-moral-ph_fordyce-david_1754']}
 
 
 def words(t):
@@ -78,6 +80,7 @@ for ed in sorted(os.listdir(os.path.join(ROOT, 'editions'))):
         VOCAB.update(words(u.get('text', '') + ' ' + ' '.join(n.get('text', '') for n in u.get('notes', []))))
 res = []; nonaligned = 0
 for s in data['sections']:
+    if not s['pages']: continue
     v = s['pages'][0]['vol']
     A = words(strip(s['html']))
     if len(A) < 8: continue
@@ -93,7 +96,7 @@ for s in data['sections']:
         if o and not all(w in VOCAB for w in o.split()): continue               # the OCR reading is no word
         if True:
             # same reading in both copies against the text
-            res.append({'unit': s['id'], 'text': ' '.join(A[k[0]:k[1]]), 'ocr': o, 'where': [where, d[1][k][1]],
+            res.append({'unit': s['id'], 'vol': v, 'text': ' '.join(A[k[0]:k[1]]), 'ocr': o, 'where': [where, d[1][k][1]],
                         'context': ' '.join(A[max(0, k[0] - 6):k[0]]) + ' [' + ' '.join(A[k[0]:k[1]]) + '] ' + ' '.join(A[k[1]:k[1] + 6])})
 json.dump(res, open(os.path.join(D, 'vote.json'), 'w'), ensure_ascii=False, indent=1)
 print('readings of both copies against the text', len(res), 'units not aligned', nonaligned)

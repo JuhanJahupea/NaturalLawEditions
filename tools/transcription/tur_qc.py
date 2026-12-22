@@ -9,6 +9,9 @@ D = sys.argv[1]
 data = json.load(open(os.path.join(D, 'data.json'), encoding='utf-8'))
 FILMS = {'TUR40A': 'bim_eighteenth-century_the-principles-of-moral-_turnbull-george_1740_1',
          'TUR40B': 'bim_eighteenth-century_the-principles-of-moral-_turnbull-george_1740_2'}
+SECOND = {'TUR40A': 'principlesofmora00turn', 'TUR40B': 'bim_eighteenth-century_christian-philosophy-or_turnbull-george_1740'}
+if os.path.basename(os.path.normpath(D)) == 'fordyce':   # Fordyce 1754 (tools/transcription/fd_data.py): the Google copy and the ECCO film
+    FILMS = {'FOR54': 'elementsmoralph00fordgoog'}; SECOND = {'FOR54': 'bim_eighteenth-century_the-elements-of-moral-ph_fordyce-david_1754'}
 
 
 def words(t):
@@ -28,6 +31,7 @@ def strip(h): return re.sub(r'<[^>]+>', ' ', re.sub(r'<span class="pb"[^>]*>[^<]
 
 out = {}; tot = [0, 0]
 for s in data['sections']:
+    if not s['pages']: continue
     v = s['pages'][0]['vol']
     A = words(strip(s['html']))
     side = set(words(' '.join(strip(n['html']) for n in s['notes']) + ' ' + s.get('margin', '')))
@@ -53,12 +57,11 @@ print('runs of three words or more in the text that the OCR lacks:', len(long_))
 for k, d in long_[:40]: print('  ', k, '|', d[0][:100], '|', d[1][:80])
 
 # a run of four words or more of the text that neither OCR of the volume holds anywhere: the candidates for a slip of the XML
-SECOND = {'TUR40A': 'principlesofmora00turn', 'TUR40B': 'bim_eighteenth-century_christian-philosophy-or_turnbull-george_1740'}
 ALL = {}
 for v in FILMS:
     x = open(os.path.join(D, 'ia', SECOND[v] + '_djvu.xml'), encoding='utf-8', errors='replace').read()
     ALL[v] = ' ' + ' '.join(w for L in LEAVES[v] for w in L) + ' ' + ' '.join(words(' '.join(re.findall(r'<WORD[^>]*>([^<]*)</WORD>', x)))) + ' '
-vol = {s['id']: s['pages'][0]['vol'] for s in data['sections']}
+vol = {s['id']: s['pages'][0]['vol'] for s in data['sections'] if s['pages']}
 sus = []
 for k, v in out.items():
     for d in v['diffs']:
