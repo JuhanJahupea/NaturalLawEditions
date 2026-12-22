@@ -166,5 +166,13 @@ L = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'english', 'kind': 'transl
      'units': layer}
 os.makedirs(os.path.dirname(p), exist_ok=True)
 with open(p, 'w', encoding='utf-8') as f: json.dump(L, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
+E = json.load(open(os.path.join(ROOT, 'editions', ED, 'edition.json')))
+NOTE = ("Robert Bellarmine, On Temporal and Spiritual Authority, edited and translated by Stefania Tutino (Indianapolis: Liberty Fund, 2012), "
+        "from the Online Library of Liberty, p. {page}. Tutino translates the Vivès edition (Paris 1870–1874). Her introduction and notes are left out. "
+        "Sentence alignment by machine.")
+if VOL == 'LAI20': NOTE += " Four passages Bellarmine added by hand to his copy of 1599, which the Latin of 1620 lacks, are flagged."
+E['layers'] = [{'id': 'english', 'file': 'layers/english.json', 'kind': 'translation', 'label': 'English', 'panelNote': NOTE, 'toggle': False}] + \
+              [l for l in E['layers'] if l['id'] != 'english']
+with open(os.path.join(ROOT, 'editions', ED, 'edition.json'), 'w') as f: json.dump(E, f, ensure_ascii=False, indent=1)
 print(dict(st), 'chars en/la %.2f' % C, 'divisions', len(secs))
 print('Latin units without English:', [u['id'] for u in T['units'] if u['id'] not in layer])

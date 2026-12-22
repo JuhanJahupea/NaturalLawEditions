@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.3 (2026-12-22)
+
+- Reuse tables against Bellarmine (`tools/transcription/suarez_shared.py jbpb`, every candidate read by Claude Sonnet in `suarez_merge.py`; 26 candidates, 22 kept): *De laicis* (Paris 1620) 15 rows (5 match, 10 possible); the *Tractatus de potestate summi pontificis* (1610) 7 (2 match, 5 possible). Most of the possible rows are verses of Scripture both authors quote. Each row links to the unit of the Bellarmine edition it comes from.
+
 ## 1.2 (2026-12-16)
 
 - Reuse tables against Grotius's *De jure praedae* (1604–1605; 268 rows, 242 match, 26 possible) and *Mare liberum* (1609; 13 rows, 12 match, 1 possible), the collection's editions. Shared word runs gave 321 rows; Claude Sonnet read every row: 254 kept, 27 weak, 40 dropped (`tools/transcription/praedae_shared.py`, `praedae_merge.py`). Each row links to the unit it comes from.

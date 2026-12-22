@@ -2,6 +2,18 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Bellarmine, *De laicis* 1620 and *Tractatus de potestate summi pontificis* 1610 (version 1.0, 2026-12-22)
+
+- *De officio primario summi pontificis* (the memorandum to Clement VIII) is not done. Liberty Fund prints it from Le Bachelet's *Auctarium Bellarminianum* (Paris 1913). No scan is on archive.org; Gallica and HathiTrust refuse this session.
+- *De laicis* rests on Paris 1620. It lacks the passages Bellarmine added by hand in 1608 to his copy of Venice 1599 (APUG 1363–1366). Tutino's English carries them. Four are flagged as additions (III.8, XI.11, XX.18, XXII.19). Shorter handwritten changes she does not mark are not found.
+- Letters lost at the cut edge of the Paris scan were supplied from Ingolstadt 1588 where the visible letters agree (87 corrections). Bellarmine revised the text after 1588; a supplied letter rests on that agreement. 34 marks of doubt remain.
+- The archive.org OCR of the Paris copy is very poor (shingle median 0.19). The *De laicis* pages rest on the two readings.
+- The Hebrew of coll. 507–508 is set left to right in the print. The transcription reverses it. The print's order is not kept.
+- English alignment: the unit boundaries were moved by machine to the English paragraph starts. Known misalignments: *Tractatus* III.13; *De laicis* XIX.3, XXII.14, XXII.21. Tutino translates the Vivès text (Paris 1870–1874), not the prints of 1610 and 1620; the two were not compared.
+- Reuse: 11 rows of the *Tractatus* against *De laicis* are verses of Scripture both works quote. They were set to possible by hand (`review.edit`). The incoming rows from Suárez and Grotius hold more such verses, left as the second reader marked them (most possible).
+- Scripture, the Fathers, the councils, canon law and the scholastics Bellarmine cites are not in the collection. Barclay's *De potestate papae* (1609), which the *Tractatus* quotes paragraph by paragraph, is not in the collection either.
+- `tools/link_editions.py` was not run (see the entry below). The `dating` headers of the two tables against *De laicis* were set by `tools/source_dating.py` alone.
+
 ## Grotius, *De veritate religionis christianae*, ed. Le Clerc 1724 (version 1.0, 2026-12-22)
 
 - The Naples copy lacks pp. 242 and 260. Their text comes from the London reprint of 1755, which prints Le Clerc's preface of 1724; its notes carry the numbers the 1724 opening would give them, inferred. Two blotted words of the 1755 copy are read from the Leipzig edition of 1726 and marked "[?]". A second copy of 1724 would settle both pages.

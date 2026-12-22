@@ -4,7 +4,7 @@
 # data.json is built from the page transcription by tools/transcription/bel_data.py (texts/<id>/<VOL>.json); edition.json by
 # tools/transcription/bel_edition.py. The English layer is written by tools/transcription/en_align_bel.py, after this script.
 # Reuse tables and divergences come from passes (editions/<id>/passes/).
-import collections, html, os, re, sys
+import collections, html, json, os, re, sys
 from nle import ROOT, Split, dump, load, load_pass, provenance, update_catalogue, write_tables, write_text
 
 VOL, DATA = sys.argv[1], sys.argv[2]
@@ -61,5 +61,25 @@ entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'author
          'menu': {'LAI20': 'Bellarmine, De laicis 1620', 'POT10': 'Bellarmine, De potestate 1610'}[VOL]}
 used = {c['to'] for c in cat_reuse} | {d['text'] for d in div}
 update_catalogue(entry, [t for t in TX if t['id'] in used], cat_reuse)
+# ---------- the manifest: source families and the divergences layer ----------
+FAMS = {'B': ('Bellarmine', '#9b1b4b', '#ec8db0'), 'T': ('Aquinas', '#6a4c93', '#b9a3e0'), 'C': ('Cicero', '#8a3b2e', '#e39a8c'),
+        'S': ('Seneca', '#2c4f86', '#8fb0ea'), 'R': ('Roman law', '#7a5c1e', '#d9b872')}
+FAM = {'aquinas-summa-latin': 'T', 'cicero-latin': 'C', 'seneca-latin': 'S', 'digest-latin': 'R', 'institutes-latin': 'R', 'codex-latin': 'R',
+       'bellarmine-de-laicis-1620': 'B'}
+used_f = [k for k in FAMS if k == 'B' or k in {FAM[c['to']] for c in cat_reuse} | {FAM[d['text']] for d in div}]
+p = os.path.join(OUT, 'edition.json'); MAN = load(p)
+MAN['reuse'] = {'baseTag': 'Bellarmine', 'sourceLabel': 'source',
+                'families': [{'key': k, 'label': FAMS[k][0], 'color': FAMS[k][1], 'dark': FAMS[k][2]} for k in used_f]}
+MAN['layers'] = [l for l in MAN['layers'] if l['id'] != 'divergences']
+if div:
+    for d in div: d['family'] = FAM[d['text']]
+    dump({**load(os.path.join(OUT, 'layers', 'divergences.json')), 'items': div}, os.path.join(OUT, 'layers', 'divergences.json'))
+    srcs = sorted({d['text'] for d in div})
+    what = {('aquinas-summa-latin',): ("Aquinas's Summa theologiae", 'Aquinas', 'T'),
+            ('aquinas-summa-latin', 'bellarmine-de-laicis-1620'): ("Aquinas's Summa theologiae, or of his own De laicis", 'Aquinas or De laicis', 'B')}[tuple(srcs)]
+    MAN['layers'].append({'id': 'divergences', 'file': 'layers/divergences.json', 'kind': 'comments', 'label': 'Divergences', 'default': True,
+        'tooltip': 'Places where Bellarmine answers a question of %s differently. Shown as notes under the section.' % what[0],
+        'chip': '≠', 'chipTitle': 'Bellarmine answers this differently from %s' % what[1], 'sourceTag': 'source', 'baseTag': 'Bellarmine', 'family': what[2]})
+with open(p, 'w', encoding='utf-8') as f: json.dump(MAN, f, ensure_ascii=False, indent=1); f.write('\n')
 print('units', len(X.units), dict(collections.Counter(u['div'] for u in X.units)), 'pb', sum(len(u.get('pb', [])) for u in X.units))
 print('divergences', len(div), 'tables', [(c['to'], c['rows']) for c in cat_reuse])

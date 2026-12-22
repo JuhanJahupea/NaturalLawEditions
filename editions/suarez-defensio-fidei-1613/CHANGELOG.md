@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-22)
+
+- Reuse tables against Bellarmine (`tools/transcription/suarez_shared.py dfib`, every candidate read by Claude Sonnet in `suarez_merge.py`; 13 candidates, 11 kept): the *Tractatus de potestate summi pontificis* (1610) 10 rows (7 match, 3 possible); *De laicis* 1 (possible). The *De laicis* table names the dates: the collection holds the Paris print of 1620, later than the *Defensio*. Each row links to the unit of the Bellarmine edition it comes from.
+
 ## 1.1 (2026-12-19)
 
 - Reuse tables, Latin against Latin (`tools/transcription/suarez_shared.py`, `suarez_merge.py`): 18 candidates read by Claude Sonnet; 9 rows. Aquinas, *Summa theologiae*: 6 (all possible). *De legibus* 1612: 2 (III.1.9 and III.32.3). Cicero: 1. Aquinas: Aquinas, *Summa theologiae* I-II qq. 90–97 and II-II qq. 1–16, 34–43, 57–60, Leonine text from the Corpus Thomisticum (`tools/transcription/aquinas_sources.py`, 1,575 segments, one per objection, sed contra, response and reply).

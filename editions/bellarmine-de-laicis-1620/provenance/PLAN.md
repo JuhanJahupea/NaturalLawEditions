@@ -34,13 +34,35 @@ The Online Library of Liberty XML, title 2788 (`Bellarmine_1607.xml`, from `oll-
 - Transcription: Claude Sonnet by `tools/transcription/TRANSCRIBE_PROMPT_BEL.md`, a pilot of each, then batches. QC against archive.org's OCR; a second reading by Claude Opus.
 - Units: *De laicis* by chapter (Tit, C.1 … C.22); the *Tractatus* by the title, the preface, the testimonies of each nation, and chapter (Tit, Imp, Praef, Test.1 …, C.1 … C.42, Index).
 
+## Step 1: transcription (2026-12-22)
+
+- LAI20: 26 pages, each cut into four images. A pilot, then 6 batches of Claude Sonnet; Claude Opus read every page again (7 batches, 452 corrections). The scan cuts off the last letters of the right column on some pages; the second reader supplied 87 of them from Ingolstadt 1588 (`ARes14206`), where the visible letters agree. Column 528 is printed "518". The three Hebrew words of coll. 507–508 are set left to right; the transcription gives them in Hebrew order. The archive.org OCR of this copy is very poor (shingle median 0.19).
+- POT10: 282 pages. A pilot, then 24 batches; Claude Opus read the 280 pages of text again (20 batches, 680 corrections). The page numbers run two ahead of the scans because scans 184–185 repeat pp. 180–181. p. 184 is printed "182", p. 262 "261". The errata (scan 284) list 16 corrections; two of them correct misprints the first reader had silently put right ("lineat", "sex"), which were restored.
+- `texts/bellarmine-de-laicis-1620/README.md`, `texts/bellarmine-de-potestate-1610/README.md`.
+
+## Step 2: units and English (2026-12-22)
+
+- Units: the print's paragraphs within each chapter, a paragraph under 300 characters joined to the next (`tools/transcription/bel_data.py`). The *Tractatus* also has Tit, Imp, Praef, S1–S6 (the testimonies by nation and of the councils), Epil and Ind. 253 and 472 units.
+- English: Tutino's translation, from the OLL XML, aligned by sentence within each unit (`tools/transcription/en_align_bel.py`): unit boundaries are moved to the nearest English paragraph start that shares a name or a number with the unit's first Latin sentence. Tutino translates the Vivès text, which carries the handwritten additions of 1608: four of them (her notes name APUG 1364, coll. 460, 473–474, 496, 504) are flagged as additions in *De laicis* III.8, XI.11, XX.18, XXII.19. Known misalignments: *Tractatus* III.13; *De laicis* XIX.3, XXII.14, XXII.21.
+
+## Steps 3–4: sources and reuse (2026-12-22)
+
+- Sources: the texts the collection already holds: Aquinas's *Summa theologiae* (the questions cut for Suárez), Cicero, Seneca and the Roman law. Bellarmine cites Scripture, the Fathers, the councils, canon law and the scholastics, which the collection does not hold.
+- Reuse by `tools/transcription/suarez_shared.py` (bases lai, pot, dfib, trvb, jbpb) and `suarez_merge.py`, every candidate read by Claude Sonnet. *De laicis*: Aquinas 38, Cicero 1. *Tractatus*: *De laicis* 32, Aquinas 37, Cicero 2, Digest 2, Codex 1. Eleven rows of the *Tractatus* against *De laicis* are verses of Scripture both works quote; they were set to possible by hand.
+- Incoming: Suárez's *Defensio fidei* (POT 10, LAI 1) and *De triplici virtute* (LAI 5, POT 4); Grotius's *De iure belli ac pacis* 1646 (LAI 15, POT 7). The three converters were run again; only the new tables, the catalogue and the families of `edition.json` changed.
+
+## Steps 5–6: divergences and glosses (2026-12-22)
+
+- Divergences by `tools/transcription/suarez_div.py` (Claude Sonnet screen, Claude Opus verify): *De laicis* against Aquinas 2 (partly); the *Tractatus* against *De laicis* 1 and against Aquinas 1 (partly).
+- Glosses: 10 and 3 Greek and Hebrew passages, translated in `tools/transcription/bel_glosses.py`.
+
 ## Checklist
 
 - [x] 0. Witness: base print, scans, page count, Liberty Fund's copy text
-- [ ] 1. Transcription and second reader; QC report
-- [ ] 2. Units, ids, title pages; English layer
-- [ ] 3. Sources
-- [ ] 4. Reuse passes; incoming links
-- [ ] 5. Divergences
-- [ ] 6. Glosses
-- [ ] 7. Changelog, catalogue, checks, PR
+- [x] 1. Transcription and second reader; QC report
+- [x] 2. Units, ids, title pages; English layer
+- [x] 3. Sources
+- [x] 4. Reuse passes; incoming links
+- [x] 5. Divergences
+- [x] 6. Glosses
+- [x] 7. Changelog, catalogue, checks, PR

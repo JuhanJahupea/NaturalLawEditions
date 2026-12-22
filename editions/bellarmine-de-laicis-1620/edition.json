@@ -217,7 +217,37 @@
    "railUnits": true
   }
  ],
- "layers": [],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "Robert Bellarmine, On Temporal and Spiritual Authority, edited and translated by Stefania Tutino (Indianapolis: Liberty Fund, 2012), from the Online Library of Liberty, p. {page}. Tutino translates the Vivès edition (Paris 1870–1874). Her introduction and notes are left out. Sentence alignment by machine. Four passages Bellarmine added by hand to his copy of 1599, which the Latin of 1620 lacks, are flagged.",
+   "toggle": false
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek and Hebrew in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Bellarmine answers a question of Aquinas's Summa theologiae differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Bellarmine answers this differently from Aquinas",
+   "sourceTag": "source",
+   "baseTag": "Bellarmine",
+   "family": "T"
+  }
+ ],
  "viewer": {
   "brand": "Bellarmine, De laicis · 1620",
   "start": "I.1",
@@ -416,6 +446,30 @@
    {
     "re": "^(?:c(?:ap)?\\.?\\s*)?(?:22|XXII)$",
     "id": "XXII.1"
+   }
+  ]
+ },
+ "reuse": {
+  "baseTag": "Bellarmine",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "B",
+    "label": "Bellarmine",
+    "color": "#9b1b4b",
+    "dark": "#ec8db0"
+   },
+   {
+    "key": "T",
+    "label": "Aquinas",
+    "color": "#6a4c93",
+    "dark": "#b9a3e0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
    }
   ]
  }
