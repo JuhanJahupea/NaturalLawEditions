@@ -42,7 +42,11 @@ ROMAN = {'i': 'I', 'ii': 'II', 'iii': 'III', 'iv': 'IV', 'v': 'V', 'vi': 'VI', '
 # Kennedy's angle brackets in the manuscript: kept where he supplies a word the sense needs
 ANGLE_KEEP = ('he refused', 'ideas')
 # Slips of the XML: where Kennedy's text departs from London 1754, read from both copies (fd_vote.py, fd_sheet.py)
-FIX = []
+# Slips of the XML: places where both copies of 1754 read against Kennedy's text, read from the page images (work/fordyce/vote.json,
+# tools/transcription/tur_sheet.py). The last restores the print where Kennedy rewrites a defective phrase.
+FIX = [('B1.4.3', 'Frame drawn to the', 'Frame drawing to the'),
+       ('B3.1.20', 'who practices most', 'who practises most'),
+       ('B1.4.3', 'or repelled by such as are salutary', 'or repel such are salutary')]
 # The Greek epigraph of Book I (Plato, Republic X 618c-e), read from the Google copy, leaf 7: the print's words and forms, its
 # ligatures written out. Kennedy prints a shorter, different text.
 EPIGRAPH = ('Μάλιστα ἐπιμελητέον ὅπως ἕκαστος ἡμῶν, τῶν ἄλλων Μαθημάτων ἀμελήσας, τούτου τοῦ Μαθήματος, καὶ τηρητὴς καὶ μαθητὴς '

@@ -1,0 +1,189 @@
+{
+ "format": "nle-edition/1",
+ "id": "fordyce-elements-1754",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "David Fordyce",
+ "title": "The Elements of Moral Philosophy. In Three Books. With A brief Account of the Nature, Progress, and Origin of Philosophy",
+ "short": "Elements of Moral Philosophy · 1754",
+ "imprint": "London: R. and J. Dodsley, 1754. The Account and the Advices: Aberdeen University Library, MS M 184",
+ "date": "1754",
+ "lang": "en",
+ "witness": {
+  "copy": "Google scan of London 1754, archive.org elementsmoralph00fordgoog (page links). Checked against the Eighteenth Century Collections Online film bim_eighteenth-century_the-elements-of-moral-ph_fordyce-david_1754.",
+  "contents": "The title page; Book I (preliminaries and sections I–IV, pp. 3–118); Book II (sections I–IV, pp. 119–233); Book III (sections I–IV, pp. 234–302); the conclusion (pp. 303–312). Then, from the manuscript, A brief Account of the Nature, Progress, and Origin of Philosophy (1743/4) and A Few advices … Concerning Reading.",
+  "note": "The text is Thomas Kennedy's (Liberty Fund, 2003): London 1754 with printer's errors corrected and the spelling and Fordyce's quotation marks kept. Three places are restored from the print (provenance/PLAN.md). The Greek epigraph of Book I is read from the print, which Kennedy does not follow. The Account and the Advices rest on Kennedy's transcription of the manuscript alone. Left out: Kennedy's introduction, notes, bracketed additions and dates; catchwords, signatures and running heads."
+ },
+ "transcription": "Thomas Kennedy's text in the Online Library of Liberty XML (title 886). The 1754 page breaks are placed by the OCR of the Google copy (the ECCO film where that OCR fails). Small capitals as capitals. Checked word by word against the OCR of both copies (tools/transcription/tur_qc.py, tur_vote.py).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "B1",
+   "label": "Book I",
+   "chapters": true,
+   "unitLabel": "I.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "chapterWord": "sect.",
+   "cite": "{prefix}, book I, section {chap}, ¶ {n}{page}.",
+   "chapterNumbers": false,
+   "introWord": "",
+   "introLabel": "I.0 ¶ {n}",
+   "citeIntro": "{prefix}, book I, preliminaries, ¶ {n}{page}."
+  },
+  {
+   "key": "B2",
+   "label": "Book II",
+   "chapters": true,
+   "unitLabel": "II.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "chapterWord": "sect.",
+   "cite": "{prefix}, book II, section {chap}, ¶ {n}{page}.",
+   "chapterNumbers": false,
+   "introWord": ""
+  },
+  {
+   "key": "B3",
+   "label": "Book III",
+   "chapters": true,
+   "unitLabel": "III.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "chapterWord": "sect.",
+   "cite": "{prefix}, book III, section {chap}, ¶ {n}{page}.",
+   "chapterNumbers": false,
+   "introWord": ""
+  },
+  {
+   "key": "Concl",
+   "label": "Conclusion",
+   "chapters": true,
+   "chapterNumbers": false,
+   "chapterTitle": "Conclusion",
+   "unitLabel": "Concl. ¶ {n}",
+   "introLabel": "Concl. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, conclusion, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, conclusion, ¶ {n}{page}.",
+   "introWord": ""
+  },
+  {
+   "key": "Acc",
+   "label": "A brief Account of Philosophy",
+   "chapters": true,
+   "chapterNumbers": false,
+   "chapterTitle": "A brief Account of the Nature, Progress, and Origin of Philosophy (manuscript, 1743/4)",
+   "unitLabel": "Acc. ¶ {n}",
+   "introLabel": "Acc. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "Fordyce, A brief Account of the Nature, Progress, and Origin of Philosophy (MS, 1743/4), ¶ {n}.",
+   "citeIntro": "Fordyce, A brief Account of the Nature, Progress, and Origin of Philosophy (MS, 1743/4), ¶ {n}.",
+   "introWord": ""
+  },
+  {
+   "key": "Adv",
+   "label": "Advices concerning Reading",
+   "chapters": true,
+   "chapterNumbers": false,
+   "chapterTitle": "A Few advices to his Scholars Concerning Reading (manuscript)",
+   "unitLabel": "Adv. ¶ {n}",
+   "introLabel": "Adv. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "Fordyce, A Few advices to his Scholars Concerning Reading (MS), ¶ {n}.",
+   "citeIntro": "Fordyce, A Few advices to his Scholars Concerning Reading (MS), ¶ {n}.",
+   "introWord": ""
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "Fordyce",
+  "sourceLabel": "source",
+  "families": []
+ },
+ "viewer": {
+  "brand": "Fordyce, The Elements of Moral Philosophy · 1754",
+  "start": "B1.0.1",
+  "searchPlaceholder": "Search, or go to I.2 ¶ 3, II.3, concl 4, acc 5",
+  "unitsWord": "paragraphs",
+  "chapterWord": "sect.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the print (a short one joined to the next). The number counts the units of the section.",
+  "citeUnnumbered": "",
+  "citePrefix": "Fordyce, The Elements of Moral Philosophy (1754)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/elementsmoralph00fordgoog/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "FOR54": {
+    "label": "1754",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/elementsmoralph00fordgoog/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "B1.{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)$",
+    "id": "B1.{1}.1"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "B2.{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)$",
+    "id": "B2.{1}.1"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "B3.{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)$",
+    "id": "B3.{1}.1"
+   },
+   {
+    "re": "^prel(?:im(?:inaries)?)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "B1.0.{1}"
+   },
+   {
+    "re": "^concl(?:usion)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Concl.0.{1}"
+   },
+   {
+    "re": "^acc(?:ount)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Acc.0.{1}"
+   },
+   {
+    "re": "^adv(?:ices)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Adv.0.{1}"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   }
+  ]
+ }
+}
