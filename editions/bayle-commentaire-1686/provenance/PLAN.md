@@ -1,0 +1,42 @@
+# Plan: Bayle, *Commentaire philosophique sur ces paroles de Jésus-Christ, Contrain-les d'entrer* (1686–1688)
+
+Rank 24 of `docs/NLEC_PLAN.md`, series no. 15. Liberty Fund prints: Pierre Bayle, *A Philosophical Commentary on These Words of the Gospel, Luke 14.23, "Compel Them to Come In, That My House May Be Full"*, ed. John Kilcullen and Chandran Kukathas (Indianapolis: Liberty Fund, 2005). It reprints the English translation of London 1708 (Online Library of Liberty, title 163): the English publisher's advertisement, the contents of the whole work, the Preliminary Discourse, Parts I–III and "The Fourth Part, or Supplement". One edition of the collection, `bayle-commentaire-1686`, in four volumes:
+
+| Siglum | Volume | Imprint | Copy | Scans |
+|---|---|---|---|---|
+| BAY86A | Tome I: the publisher to the reader; the *Discours préliminaire*; the table; Part I (chapters I–X, pp. 1–192) | "Cantorbery: Thomas Litwel" [Amsterdam: Wolfgang], 1686 | Toronto, Kelly Library, archive.org `commentairephilo01bayl` | 3–296 |
+| BAY86B | Tome II: Part II (chapters I–XI, pp. 193–584) | the same, 1686 | `commentairephilo02bayl` | 7–404 |
+| BAY87 | Part III: the author's letter to his publisher; the preface; the commentary on Augustine's letters (40 extracts, each with a "Réponse"); the table | the same, 1687 | `commentairephilo03bayl` | 7–280 |
+| BAY88 | *Suplément du Commentaire philosophique*: the preface; the table of chapters and articles; chapters I–XXXI; the errata | "Hambourg: Thomas Litwel" [Amsterdam], 1688 | `suplementducomme00bayl` | 5–472 |
+
+Scan = the item's page image n + 1. archive.org's OCR of these items has one leaf more at the start: OCR page = scan + 1.
+
+## Step 0: the base (2026-12-22)
+
+Candidates:
+- The first editions, 1686 (Parts I–II, 2 vols), 1687 (Part III) and 1688 (the *Supplément*), under false imprints. Bayle saw them through the press from Rotterdam. The Toronto copies of all four volumes are on archive.org (clear scans, tight gutters; the *Supplément* has "very tight margins"). A second copy of the two volumes of 1686 is in Early English Books (`bim_early-english-books-1641-1700_commentaire-philosophiqu_bayle-pierre_1686`, 695 images, microfilm, stained).
+- *Commentaire philosophique ... ou Traité de la tolérance universelle*, "nouvelle édition" (Rotterdam 1713, 2 vols; Rome copies `bub_gb_E1cCm1pvqfIC`, `bub_gb_dhg__JPlTH8C`). Posthumous (Bayle died in 1706). It adds a publisher's foreword and *Ce que c'est que la France toute catholique*.
+- *Œuvres diverses*, tome II (The Hague 1727). Posthumous. The scholarly citation (OD II), reprinted in facsimile by Labrousse (Olms 1965).
+
+Base: the first editions. They are the text Bayle printed, complete for the scope, and the copy the English of 1708 translates. The posthumous editions add nothing of Bayle's. The EEBO copy and the edition of 1713 are witnesses for letters lost in the gutter.
+
+## English
+
+The Online Library of Liberty XML of title 163 (`Bayle_1302.xml`, from `oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/163/`), saved in `work/bayle/oll/`. The introduction, the note on the translation and the editors' notes are left out. The 1708 translation has the advertisement of the English publisher, which has no French, and lacks the French tables except as its own contents.
+
+## Pipeline
+
+- Images: `tools/transcription/fetch_pages.py <item> <siglum> <first> <last>` into `work/scans/img/<siglum>/`.
+- Transcription: Claude Sonnet by `tools/transcription/TRANSCRIBE_PROMPT_BAY.md`, a pilot, then batches. QC against archive.org's OCR; a second reading by Claude Opus.
+- Units: the publisher's note (Lib), the *Discours préliminaire* (Disc), Part I and Part II by chapter and paragraph (I.3.2), Part III by Augustine's extract and its answer (III.12.1), the *Supplément* by chapter (IV.5.2, as the English calls it the fourth part), the prefaces and tables.
+
+## Checklist
+
+- [x] 0. Witness: base print, scans, page count, Liberty Fund's copy text
+- [ ] 1. Transcription and second reader; QC report
+- [ ] 2. Units, ids, title pages; English layer
+- [ ] 3. Sources
+- [ ] 4. Reuse passes; incoming links
+- [ ] 5. Divergences
+- [ ] 6. Glosses
+- [ ] 7. Changelog, catalogue, checks, PR
