@@ -1,0 +1,106 @@
+{
+ "format": "nle-edition/1",
+ "id": "thomasius-historie-naturrecht-1707",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "Christian Thomasius",
+ "title": "Vorrede Von der Historie des Rechts der Natur bis auf Grotium; von der Wichtigkeit des Grotianischen Wercks/ und von dem Nutzen gegenwärtiger Ubersetzung",
+ "short": "Historie des Rechts der Natur · 1707",
+ "imprint": "Leipzig: Groschuff, 1707",
+ "date": "1707",
+ "lang": "de",
+ "witness": {
+  "copy": "Staats- und Stadtbibliothek Augsburg copy (4 Stw 618), digitized by the Bayerische Staatsbibliothek, archive.org 11224313bsb (scans 13–57)",
+  "contents": "Thomasius's preface to the German translation Hugonis Grotii drey Bücher vom Rechte des Krieges und des Friedens (Leipzig 1707): the heading and the Kurtzer Begriff der Vorrede (pp. 1*–2*, scans 13–14), the preface in 31 numbered paragraphs (pp. 2*–45*, scans 14–57).",
+  "note": "The first and only print of the preface. The copy has a reader's underlining, strokes and handwritten words in the margins; the transcription leaves them out. The imprint is the volume's, from the library record."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/thomasius-historie-naturrecht-1707/HNR07.json), every page read twice. Reading text with long s as s, line-end hyphens joined (a hyphen before a capital kept), no space before a comma, colon, semicolon, question or exclamation mark or before a virgule; spelling, misprints, umlauts, accents, abbreviations (ꝛc.) and italics as printed; roman type among Fraktur is not marked. Running heads, signatures and catchwords are left out; headings stand as titles. Side notes stand as the unit's margin text; footnotes as the unit's notes. Marks of doubt in brackets: [?] a letter, [...] lost letters, [word?] a reading from the sense.",
+ "text": "text.json",
+ "aliases": {},
+ "reuse": {
+  "baseTag": "Thomasius",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "T",
+    "label": "Thomasius",
+    "color": "#2e6f8e",
+    "dark": "#8cc4e0"
+   },
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#7a6a2e",
+    "dark": "#d8c98a"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Thomasius, Historie des Rechts der Natur · 1707",
+  "start": "S.1",
+  "searchPlaceholder": "Search, or go to ¶ 12, begriff",
+  "unitsWord": "units",
+  "chapterWord": "Kapitel",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "",
+  "citeUnnumbered": "",
+  "citePrefix": "Thomasius, Vorrede von der Historie des Rechts der Natur (Leipzig 1707)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/11224313bsb/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "HNR07": {
+    "label": "Augsburg copy",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^beg",
+    "id": "Beg"
+   },
+   {
+    "re": "^(?:¶\\s*)?(\\d+)$",
+    "id": "S.{1}"
+   }
+  ]
+ },
+ "divisions": [
+  {
+   "key": "Beg",
+   "label": "Kurtzer Begriff",
+   "chapterTitle": "Kurtzer Begriff der Vorrede",
+   "unitLabel": "Kurtzer Begriff",
+   "unitMark": "",
+   "cite": "{prefix}, Kurtzer Begriff{page}."
+  },
+  {
+   "key": "S",
+   "label": "Vorrede",
+   "chapterTitle": "Vorrede von der Historie des Rechts der Natur bis auf Grotium",
+   "unitLabel": "¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "Translated by Ian Hunter, Thomas Ahnert and Frank Grunert, in Christian Thomasius, Essays on Church, State, and Politics, ed. Ian Hunter, Thomas Ahnert and Frank Grunert (Indianapolis: Liberty Fund, 2007), essay 1, “On the History of Natural Law Until Grotius”, p. {page}. The editors' notes are left out. The translation gives the heads of the Kurtzer Begriff as the side notes of the paragraphs and does not print the list. Sentence alignment by machine.",
+   "toggle": false
+  }
+ ]
+}

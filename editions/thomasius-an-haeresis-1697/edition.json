@@ -1,0 +1,151 @@
+{
+ "format": "nle-edition/1",
+ "id": "thomasius-an-haeresis-1697",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "Christian Thomasius (praeses); Johann Christoph Rube (respondent)",
+ "title": "Problema juridicum An haeresis sit crimen?",
+ "short": "An haeresis sit crimen · 1697",
+ "imprint": "Halae [Halle]: Christoph Salfeld, 1697",
+ "date": "1697",
+ "lang": "la",
+ "witness": {
+  "copy": "Biblioteca Nazionale di Napoli copy, Google scan, archive.org bub_gb_tc8iWKzG2BEC (48 PDF pages)",
+  "contents": "The title page (scan 1), the dialogue between Orthodoxus and Christianus in twelve sections (pp. 1–40, scans 3–42), the Summaria dissertationis (pp. 40–42, scans 42–44), and the praeses's letter to the respondent, dated 11 July 1697 (four unnumbered pages, scans 45–48).",
+  "note": "The first print, defended on 14 July 1697. The foot of scans 41, 43 and 47 is cut or damaged in the scan; the letters lost there are marked. Liberty Fund translates the dialogue and the Summaria from the Latin and the German of 1705, and does not print the letter."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/thomasius-an-haeresis-1697/HAE97.json), every page read twice. Reading text with long s as s, line-end hyphens joined (a hyphen before a capital kept), no space before a comma, colon, semicolon, question or exclamation mark or before a virgule; spelling, misprints, umlauts, accents, abbreviations (ꝛc.) and italics as printed; roman type among Fraktur is not marked. Running heads, signatures and catchwords are left out; headings stand as titles. Side notes stand as the unit's margin text; footnotes as the unit's notes. Marks of doubt in brackets: [?] a letter, [...] lost letters, [word?] a reading from the sense.",
+ "text": "text.json",
+ "aliases": {},
+ "reuse": {
+  "baseTag": "Thomasius",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "T",
+    "label": "Thomasius",
+    "color": "#2e6f8e",
+    "dark": "#8cc4e0"
+   },
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#7a6a2e",
+    "dark": "#d8c98a"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Thomasius, An haeresis sit crimen · 1697",
+  "start": "S.1",
+  "searchPlaceholder": "Search, or go to ¶ 7, summaria, epistola",
+  "unitsWord": "units",
+  "chapterWord": "Caput",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "",
+  "citeUnnumbered": "",
+  "citePrefix": "Thomasius (praes.), Rube (resp.), Problema juridicum an haeresis sit crimen? (Halle 1697)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bub_gb_tc8iWKzG2BEC/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "HAE97": {
+    "label": "Google scan",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^tit",
+    "id": "Tit"
+   },
+   {
+    "re": "^sum",
+    "id": "Sum"
+   },
+   {
+    "re": "^ep",
+    "id": "Ep"
+   },
+   {
+    "re": "^(?:¶\\s*)?(\\d+)$",
+    "id": "S.{1}"
+   }
+  ]
+ },
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Titulus",
+   "chapterTitle": "Titulus",
+   "unitLabel": "Titulus",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "S",
+   "label": "Dialogus",
+   "chapterTitle": "Problema juridicum an haeresis sit crimen?",
+   "unitLabel": "¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Sum",
+   "label": "Summaria",
+   "chapterTitle": "Summaria dissertationis",
+   "unitLabel": "Summaria",
+   "unitMark": "",
+   "cite": "{prefix}, Summaria{page}."
+  },
+  {
+   "key": "Ep",
+   "label": "Epistola",
+   "chapterTitle": "Praeses respondenti",
+   "unitLabel": "Epistola",
+   "unitMark": "",
+   "cite": "{prefix}, letter of the praeses{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "Translated by Ian Hunter, Thomas Ahnert and Frank Grunert, in Christian Thomasius, Essays on Church, State, and Politics, ed. Ian Hunter, Thomas Ahnert and Frank Grunert (Indianapolis: Liberty Fund, 2007), essay 4, “Is Heresy a Punishable Crime?”, p. {page}. The editors' notes are left out. Sentence alignment by machine.",
+   "toggle": false
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Thomasius answers a question of Pufendorf's De habitu religionis christianae differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Thomasius answers this differently from Pufendorf",
+   "sourceTag": "source",
+   "baseTag": "Thomasius",
+   "family": "P"
+  }
+ ]
+}

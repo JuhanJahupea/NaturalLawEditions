@@ -1,0 +1,17 @@
+# Changelog: thomasius-mitteldingen-1705
+
+Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
+
+## 1.0 (2026-12-22)
+
+First version. Built by `tools/transcription/thoess_data.py` and `tools/convert_thomasius_essays.py`.
+
+- Base: the German version of 1705, no. II of *Auserlesene und in Deutsch noch nie gedruckte Schriften* (Halle 1705), archive.org bitonal scans 78–211. No copy of the Latin disputation of 1695 is open to this collection.
+- Transcription: 134 pages read from the images by Claude Sonnet; Claude Opus read all of them again and made 340 corrections (`texts/thomasius-mitteldingen-1705/README.md`). 14 marks of doubt remain.
+- Reading text: long s as s; line-end hyphens joined; no space before a comma, colon, semicolon, question or exclamation mark or a virgule; spelling, umlauts, accents and abbreviations as printed. Running heads, signatures and catchwords are left out.
+- Units: the section title (Tit); the quotations of church ordinances and the Augsburg Confession (Zeug); Hauptstück I, its Inhalt and §§ 1–17 (H.1.0 … H.1.17); Hauptstück II, its Inhalt and §§ 1–12 (H.2.0 … H.2.12); the Erinnerung to the respondent, its opening and 19 numbered paragraphs (E.0 … E.19); the Zugabe (Z.1 … Z.7). 60 units. The print numbers the sixth article of the Zugabe "9."; the unit is Z.6.
+- English layer: Liberty Fund's translation (Hunter, Ahnert and Grunert, 2007), from the Online Library of Liberty XML, aligned by sentence to 59 units (792 sentences). The title has none. The editors' notes, which give the differences of the Latin, are left out.
+- Reuse (`tools/transcription/thoess_shared.py`, every candidate read by hand in `thoess_merge.py`) against Cicero, Seneca, Grotius's *De iure belli ac pacis*, Pufendorf's *Elementa*, *De officio* and *De habitu*, Thomasius's *Institutiones* and the earlier essays: no row kept. The *De imperio circa sacra* of Grotius, which Thomasius cites, is not in the collection.
+- Divergences: screened against *De habitu*, *De iure belli ac pacis* and the *Institutiones* (`tools/transcription/thoess_div.py`), flagged pairs verified by Claude Opus: none kept. One pair was rejected (H.1.1 against *Institutiones* I.5.20).
+- Incoming links: the III. Handel of 1725 (`thomasius-kirchengehen-1725`) has 2 rows from this text.
+- Glosses: English for 2 Greek words.

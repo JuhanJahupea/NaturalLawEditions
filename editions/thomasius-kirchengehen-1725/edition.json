@@ -1,0 +1,102 @@
+{
+ "format": "nle-edition/1",
+ "id": "thomasius-kirchengehen-1725",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "Christian Thomasius",
+ "title": "Von der Macht der weltlichen Obrigkeit ihren Unterthanen ein fleißiges Kirchen-Gehen anzubefehlen",
+ "short": "Kirchen-Gehen · 1725",
+ "imprint": "Halle: Renger, 1725",
+ "date": "1725",
+ "lang": "de",
+ "witness": {
+  "copy": "Staats- und Stadtbibliothek Augsburg copy (Enc 711-3), digitized by the Bayerische Staatsbibliothek, archive.org 11246029bsb (scans 189–220)",
+  "contents": "The III. Handel of Thomasius, Vernünfftige und Christliche aber nicht Scheinheilige Thomasische Gedancken und Erinnerungen über allerhand Gemischte Philosophische und Juristische Händel, Dritter Theil (Halle im Magdeburgischen: Renger, 1725), pp. 177–208: eight §§.",
+  "note": "The first print. Scans 189 and 220 share their pages with the end of the II. Handel and the beginning of the IV. Handel; only the III. Handel is transcribed."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/thomasius-kirchengehen-1725/KIR25.json), every page read twice. Reading text with long s as s, line-end hyphens joined (a hyphen before a capital kept), no space before a comma, colon, semicolon, question or exclamation mark or before a virgule; spelling, misprints, umlauts, accents, abbreviations (ꝛc.) and italics as printed; roman type among Fraktur is not marked. Running heads, signatures and catchwords are left out; headings stand as titles. Side notes stand as the unit's margin text; footnotes as the unit's notes. Marks of doubt in brackets: [?] a letter, [...] lost letters, [word?] a reading from the sense.",
+ "text": "text.json",
+ "aliases": {},
+ "reuse": {
+  "baseTag": "Thomasius",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "T",
+    "label": "Thomasius",
+    "color": "#2e6f8e",
+    "dark": "#8cc4e0"
+   },
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#7a6a2e",
+    "dark": "#d8c98a"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Thomasius, Kirchen-Gehen · 1725",
+  "start": "S.1",
+  "searchPlaceholder": "Search, or go to § 4",
+  "unitsWord": "units",
+  "chapterWord": "Kapitel",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "",
+  "citeUnnumbered": "",
+  "citePrefix": "Thomasius, Von der Macht der weltlichen Obrigkeit … Kirchen-Gehen (Gemischte Händel III, Halle 1725)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/11246029bsb/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "KIR25": {
+    "label": "Augsburg copy",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:§\\s*)?(\\d+)$",
+    "id": "S.{1}"
+   }
+  ]
+ },
+ "divisions": [
+  {
+   "key": "S",
+   "label": "III. Handel",
+   "chapterTitle": "Von der Macht der weltlichen Obrigkeit ihren Unterthanen ein fleißiges Kirchen-Gehen anzubefehlen",
+   "unitLabel": "§ {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, § {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "Translated by Ian Hunter, Thomas Ahnert and Frank Grunert, in Christian Thomasius, Essays on Church, State, and Politics, ed. Ian Hunter, Thomas Ahnert and Frank Grunert (Indianapolis: Liberty Fund, 2007), essay 3, “On the Power of Secular Government to Command Its Subjects to Attend Church Diligently”, p. {page}. The editors' notes are left out. Sentence alignment by machine.",
+   "toggle": false
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek in the German. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ]
+}

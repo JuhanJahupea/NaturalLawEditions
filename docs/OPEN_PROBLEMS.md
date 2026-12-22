@@ -2,6 +2,20 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Thomasius, six essays on church and state, 1697–1725 (version 1.0, 2026-12-22)
+
+- The *Mittel-Dingen* rests on the German of 1705. Liberty Fund's Essay 2 translates the Latin disputation *De jure principis circa adiaphora* (Halle 1695) with the German. No copy of the Latin is on archive.org; HathiTrust, Google Books and MDZ are closed to this session.
+- The German versions of *An haeresis* (1705) and *De crimine magiae* (1704) are not transcribed. The translators drew on them; their notes on the differences are left out with the other editors' notes.
+- *An haeresis* keeps the praeses's letter (4 pages). Liberty Fund does not print it.
+- *De crimine magiae*: the English side notes come from Liberty Fund's setting of the Summaria. The edition keeps the Summaria as one Latin unit without English.
+- The copy of the 1707 preface has a reader's underlining and marginalia. The transcription leaves them out.
+- The *Mittel-Dingen* section title has no imprint. "Halle, 1705" is the volume's; the publisher is not checked.
+- In the Fraktur volumes the transcribers write "J" for the I/J glyph. Some words in "I" (Ich, In) remain where the readers read a roman or a different glyph. They are left as read.
+- Print errors followed by sequence: *Mittel-Dingen* Zugabe "9." for 6 (scan 209); *An haeresis* section "IV." for VI (scan 19); *De crimine magiae* Summaria "§. IV." for LIV. *An haeresis* note (a) on p. 39 has no call; it stands with S.12.
+- The OCR check is weak for the Fraktur copies of 1705 and 1707 (median shares 0.17 and 0.31). Those pages rest on the two readings.
+- Incoming links: the later texts of the collection were not searched for the six essays.
+- `tools/link_editions.py` was not run (see the entry below).
+
 ## Hutcheson, *Logicae compendium* 1778, *Synopsis metaphysicae* 1744, *De naturali hominum socialitate* 1756 (version 1.0, 2026-12-20)
 
 - The *Logic* rests on the reprint of 1778 and the oration on the reprint of 1756. Liberty Fund translates the first editions (1756; 1730). No copy of either is open to this session on archive.org; HathiTrust and Google Books are closed. A collation with a first edition would show whether the reprints change the text.

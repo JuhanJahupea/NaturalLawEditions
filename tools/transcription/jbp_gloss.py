@@ -3,7 +3,8 @@
 #  GLOSS_PROMPT_CUM.md; --ed carmichael-supplementa-1724, GLOSS_PROMPT_CAR.md; --ed pufendorf-elementorum-1672, GLOSS_PROMPT_ELE.md;
 #  --ed hutcheson-institutio-1745, GLOSS_PROMPT_HUT.md; --ed thomasius-institutiones-1688, GLOSS_PROMPT_THO.md; --ed grotius-de-jure-praedae-1605
 #  and --ed grotius-mare-liberum-1609, GLOSS_PROMPT_PRAEDAE.md; --ed pufendorf-de-habitu-1687, GLOSS_PROMPT_HAB.md; --ed pufendorf-jus-feciale-1695, GLOSS_PROMPT_JFD.md;
-#  --ed hutcheson-logicae-compendium-1778, hutcheson-synopsis-metaphysicae-1744 and hutcheson-de-socialitate-1756, GLOSS_PROMPT_HUTLAT.md).
+#  --ed hutcheson-logicae-compendium-1778, hutcheson-synopsis-metaphysicae-1744 and hutcheson-de-socialitate-1756, GLOSS_PROMPT_HUTLAT.md;
+#  --ed one of the six Thomasius essays (thomasius-an-haeresis-1697 and others), GLOSS_PROMPT_THOESS.md).
 #  - batches: every run of Greek (three Greek letters or more; spaces, accents and punctuation inside) in the text and the notes of
 #    each unit, with the 300 characters after it (where Grotius usually gives his own Latin version), in batches of about 100 runs:
 #    <dir>/in/gNNN.txt and <dir>/in/gNNN.json (the runs). Prompt: GLOSS_PROMPT_JBP.md.
@@ -26,8 +27,16 @@ LEAD = {'grotius-de-jure-belli-1646': 'Grotius gives his own Latin version after
         'pufendorf-jus-feciale-1695': 'Pufendorf usually explains the Greek words of the New Testament he discusses. ',
         'hutcheson-logicae-compendium-1778': 'Hutcheson usually gives the Latin term beside the Greek. ',
         'hutcheson-synopsis-metaphysicae-1744': 'Hutcheson usually gives the Latin term beside the Greek. ',
-        'hutcheson-de-socialitate-1756': 'Hutcheson usually gives the Latin term beside the Greek. '}
+        'hutcheson-de-socialitate-1756': 'Hutcheson usually gives the Latin term beside the Greek. ',
+        'thomasius-historie-naturrecht-1707': 'Thomasius sometimes gives a German version after the Greek. ',
+        'thomasius-mitteldingen-1705': 'Thomasius sometimes gives a German version after the Greek. ',
+        'thomasius-kirchengehen-1725': 'Thomasius sometimes gives a German version after the Greek. ',
+        'thomasius-religionssachen-1724': 'Thomasius sometimes gives a German version after the Greek. ',
+        'thomasius-an-haeresis-1697': 'Thomasius sometimes gives a Latin version after the Greek. ',
+        'thomasius-de-crimine-magiae-1701': 'Thomasius sometimes gives a Latin version after the Greek. '}
 SRC = {'grotius-de-jure-belli-1646': 'Grotius', 'heineccius-elementa-1738': 'Heineccius', 'cumberland-de-legibus-1672': 'Cumberland', 'carmichael-supplementa-1724': 'Carmichael', 'pufendorf-elementorum-1672': 'Pufendorf', 'hutcheson-institutio-1745': 'Hutcheson', 'thomasius-institutiones-1688': 'Thomasius', 'grotius-de-jure-praedae-1605': 'Grotius', 'grotius-mare-liberum-1609': 'Grotius', 'pufendorf-de-habitu-1687': 'Pufendorf', 'pufendorf-jus-feciale-1695': 'Pufendorf', 'hutcheson-logicae-compendium-1778': 'Hutcheson', 'hutcheson-synopsis-metaphysicae-1744': 'Hutcheson', 'hutcheson-de-socialitate-1756': 'Hutcheson'}
+SRC.update({e: 'Thomasius' for e in LEAD if e.startswith('thomasius-') and e != 'thomasius-institutiones-1688'})
+LANGNAME = {'de': 'German'}.get(json.load(open(os.path.join(ROOT, 'editions', ED, 'edition.json'))).get('lang'), 'Latin')
 T = json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))
 G = r'[Ͱ-Ͽἀ-῿]'
 RUN = re.compile(r'(?:' + G + r'[Ͱ-Ͽἀ-῿̀-ͯ’᾽\'·;:,.\s{}]*)+')   # braces: supplied letters inside a word
@@ -71,7 +80,7 @@ else:
     for i, g in enumerate(items): g['id'] = 'g%d' % (i + 1)
     items = [dict({'id': g.pop('id')}, **g) for g in items]
     L = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'glosses', 'kind': 'glosses', 'date': DATE,
-         'description': "English translations of the Greek in the Latin, in the text and the notes. " + LEAD[ED] +
+         'description': "English translations of the Greek in the %s, in the text and the notes. " % LANGNAME + LEAD[ED] +
                         'at: the passage in the unit (part, start, end); lang: ISO 639 code; text: the passage; translation: English; source: the author and work, '
                         'where %s names them; note: a doubtful reading. Found by script; translated by Claude Sonnet; not checked by hand.' % SRC[ED], 'items': items}
     json.dump(L, open(os.path.join(ROOT, 'editions', ED, 'layers', 'glosses.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
