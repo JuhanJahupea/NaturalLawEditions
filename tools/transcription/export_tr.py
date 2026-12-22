@@ -17,11 +17,12 @@ IA = {'GRO24T1': 'le-droit-de-la-guerre-t-1-grotius', 'GRO24T2': 'le-droit-de-la
       'MET44': 'bim_eighteenth-century_synopsis-metaphysicae-o_hutcheson-francis_1744', 'SOC56': 'bim_eighteenth-century_de-naturali-hominum-soci_hutcheson-francis_1756',
       'HNR07': '11224313bsb', 'MIT05': 'ThomasensChristianAuserleseneUndInDeutschNochNieGedruckteSchriften1705854S.ScanFraktur',
       'KIR25': '11246029bsb', 'REL24': '11246028bsb', 'HAE97': 'bub_gb_tc8iWKzG2BEC', 'MAG01': 'per_witchcraft-in-europe-and-america_thomasius-christia_1701_965',
-      'VER24': 'bub_gb_yT1XXJjh-24C', 'LAI20': 'bub_gb_ro9lq_bPMkEC', 'POT10': 'bub_gb_SAPwFvAuMVMC'}
+      'VER24': 'bub_gb_yT1XXJjh-24C', 'LAI20': 'bub_gb_ro9lq_bPMkEC', 'POT10': 'bub_gb_SAPwFvAuMVMC',
+      'BAY86A': 'commentairephilo01bayl', 'BAY86B': 'commentairephilo02bayl', 'BAY87': 'commentairephilo03bayl', 'BAY88': 'suplementducomme00bayl'}
 # volumes transcribed from a first scan other than 1 (the leaves before it are the binding and blank leaves)
 FIRST = {'JBP46': 9, 'HEI38': 5, 'MAX27': 205, 'MLB09': 12, 'JFD95': 5}
 # archive.org volumes of which only some scans are transcribed (pages missing from the base copy)
-PART = {'HEI38N', 'CUM72', 'CUM72M', 'CAR24', 'ELE72', 'HAM68', 'LEG12', 'DFI13', 'TRV21', 'HAB87', 'HNR07', 'MIT05', 'KIR25', 'REL24', 'VER24', 'LAI20', 'POT10'}
+PART = {'HEI38N', 'CUM72', 'CUM72M', 'CAR24', 'ELE72', 'HAM68', 'LEG12', 'DFI13', 'TRV21', 'HAB87', 'HNR07', 'MIT05', 'KIR25', 'REL24', 'VER24', 'LAI20', 'POT10', 'BAY86A', 'BAY86B', 'BAY87', 'BAY88'}
 # volumes whose scan numbers are not the item's images
 SCANNOTE = {'JFD95': 'scan = page of the item\'s PDF = scandata leaf (leaf 0, a colour card, is not in the PDF); printed page = scan - 4 from scan 10', 'LEG12': 'scan = archive.org image n, counted from 0', 'DFI13': 'scan = archive.org image n, counted from 0',
             'TRV21': 'scan = archive.org image n, counted from 0', 'HAM68': 'scan = page of the item\'s PDF = image (leaf) + 1', 'MLB09': 'scan = page of the item\'s PDF = image (leaf) + 1', 'HAB87': 'scan = page of the item\'s PDF = image (leaf) + 1; printed page = scan - 20 from scan 21; scans 246-254 repeat pp. 216-224 and are not transcribed', 'ELE72': 'scan = page of the item\'s PDF; image n (0-based) is scan n up to 245 and scan n - 2 after it (images 246-247 repeat scans 244-245)',
@@ -42,7 +43,13 @@ SCANNOTE = {'JFD95': 'scan = page of the item\'s PDF = scandata leaf (leaf 0, a 
                      'scans 270-295 = coll. 505-556 of tom. II (De laicis); col. 528 is printed "518"',
             'POT10': 'scan = archive.org page image n + 1 (https://archive.org/download/<item>/page/n<scan - 1>.jpg); printed page = scan - 2 '
                      'from scan 5 (p. 3) to 183 (p. 181); scans 184-185 repeat pp. 180-181 (kind "other"); scan - 4 from 186 (p. 182) to 281 '
-                     '(p. 277); pp. 184 and 262 are printed "182" and "261"'}
+                     '(p. 277); pp. 184 and 262 are printed "182" and "261"',
+            'BAY86A': 'scan = archive.org page image n + 1 (https://archive.org/download/<item>/page/n<scan - 1>.jpg); printed page = scan - 102 from scan 103 (p. 1) to 294 (p. 192); the Discours is pp. i-lxx (scans 7-72); '
+                      'scans 130-131 of the item repeat pp. 26-27 and lack pp. 28-29: their files hold pp. 28-29 from the copy in Early English Books '
+                      '(bim_early-english-books-1641-1700_commentaire-philosophiqu_bayle-pierre_1686, images 132-133; "witness": "EEBO")',
+            'BAY86B': 'scan = archive.org page image n + 1 (https://archive.org/download/<item>/page/n<scan - 1>.jpg); printed page = scan + 184 from scan 9 (p. 193) to 400 (p. 584); p. 208 is printed "108"',
+            'BAY87': 'scan = archive.org page image n + 1 (https://archive.org/download/<item>/page/n<scan - 1>.jpg); printed page = scan - 14 from scan 15 (p. 1) to 247 (p. 233)',
+            'BAY88': 'scan = archive.org page image n + 1 (https://archive.org/download/<item>/page/n<scan - 1>.jpg); printed page = scan - 72 from scan 73 (p. 1) to 467 (p. 395); p. 164 is printed "64"'}
 # volumes from MDZ, of which only some canvases are transcribed (scan = MDZ canvas)
 MDZ = {'OFF73B': 'bsb11706778', 'THO88': 'bsb10047156'}
 KEYS = ['scan', 'kind', 'page', 'head', 'margin', 'body', 'notes', 'catch', 'catch_notes', 'sig', 'notes_scan']
@@ -55,6 +62,7 @@ for vol in vols:
         p = {k: d.get(k, '' if k not in ('margin', 'notes') else []) for k in KEYS}
         p['scan'] = int(d['scan'])
         if 'repeat_of' in d: p['repeat_of'] = d['repeat_of']
+        if d.get('witness'): p['witness'] = d['witness']
         if d.get('foot'): p['foot'] = d['foot']
         p['margin'] = [m if isinstance(m, dict) else {'mark': '', 'text': str(m)} for m in p['margin']]
         p['notes'] = [{'mark': n.get('mark', ''), 'sec': n.get('sec', ''), 'by': n.get('by', ''), 'text': n.get('text', '')} for n in p['notes']]

@@ -18,7 +18,7 @@ Candidates:
 - *Commentaire philosophique ... ou Traité de la tolérance universelle*, "nouvelle édition" (Rotterdam 1713, 2 vols; Rome copies `bub_gb_E1cCm1pvqfIC`, `bub_gb_dhg__JPlTH8C`). Posthumous (Bayle died in 1706). It adds a publisher's foreword and *Ce que c'est que la France toute catholique*.
 - *Œuvres diverses*, tome II (The Hague 1727). Posthumous. The scholarly citation (OD II), reprinted in facsimile by Labrousse (Olms 1965).
 
-Base: the first editions. They are the text Bayle printed, complete for the scope, and the copy the English of 1708 translates. The posthumous editions add nothing of Bayle's. The EEBO copy and the edition of 1713 are witnesses for letters lost in the gutter.
+Base: the first editions. They are the text Bayle printed, complete for the scope, and the copy the English of 1708 translates. The posthumous editions add nothing of Bayle's. The EEBO copy and the edition of 1713 are witnesses for letters lost in the gutter. The Toronto tome I repeats pp. 26–27 and lacks pp. 28–29: these come from the EEBO copy (images 132–133). Gutter letters on BAY88 scans 146 and 438 and two stained words on BAY86B scan 71 come from the edition of 1713.
 
 ## English
 
@@ -33,7 +33,7 @@ The Online Library of Liberty XML of title 163 (`Bayle_1302.xml`, from `oll-reso
 ## Checklist
 
 - [x] 0. Witness: base print, scans, page count, Liberty Fund's copy text
-- [ ] 1. Transcription and second reader; QC report
+- [x] 1. Transcription and second reader; QC report (`texts/bayle-commentaire-1686/README.md`)
 - [ ] 2. Units, ids, title pages; English layer
 - [ ] 3. Sources
 - [ ] 4. Reuse passes; incoming links
