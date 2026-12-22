@@ -1,5 +1,6 @@
 # praedae_merge.py <base> <reuse dir> check <check dir> | <base> <reuse dir> write <check dir> <date> [--write]
-# The reuse rows of Grotius's De jure praedae (base djp), Mare liberum (ml) and De iure belli ac pacis against them (jbp)
+# The reuse rows of Grotius's De jure praedae (base djp), Mare liberum (ml), De iure belli ac pacis against them (jbp) and
+# De veritate religionis christianae, Le Clerc's edition of 1724 (ver; prompt LEAN_CHECK_PROMPT_VER.md)
 # (tools/transcription/praedae_shared.py: step S, <dir>/rows_S.json; step F, <dir>/rows_F.json), as tools/transcription/tho_merge.py:
 # every row goes to the second reader (Claude Sonnet, LEAN_CHECK_PROMPT_PRAEDAE.md); keys carry the base (ml|S|12).
 #  - write: the reader's verdicts decide the rows (keep; weak: possible, 0.3-0.45; drop: left out). Rows go to
@@ -10,21 +11,22 @@ from paths import ROOT, WORK
 from praedae_segments import BASES, segments
 BASE, D, MODE = sys.argv[1], sys.argv[2], sys.argv[3]
 ED = BASES[BASE]['ed']
-WNAME = {'djp': 'De jure praedae', 'ml': 'Mare liberum', 'jbp': 'De iure belli ac pacis'}[BASE]
+WNAME = {'djp': 'De jure praedae', 'ml': 'Mare liberum', 'jbp': 'De iure belli ac pacis', 'ver': 'De veritate'}[BASE]
 U = {u['id']: u for u in json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))['units']}
 SEG = segments(BASE)
 TID = {'CIC': 'cicero-latin', 'SEN': 'seneca-latin', 'DIG': 'digest-latin', 'INST': 'institutes-latin', 'COD': 'codex-latin',
-       'DJP': 'grotius-de-jure-praedae-1605', 'ML': 'grotius-mare-liberum-1609'}
-FAM = {'CIC': 'C', 'SEN': 'S', 'DIG': 'R', 'INST': 'R', 'COD': 'R', 'DJP': 'G', 'ML': 'G'}
-NAME = {'CIC': 'Cicero', 'SEN': 'Seneca', 'DIG': 'Justinian', 'INST': 'Justinian', 'COD': 'Justinian', 'DJP': 'Grotius', 'ML': 'Grotius'}
+       'DJP': 'grotius-de-jure-praedae-1605', 'ML': 'grotius-mare-liberum-1609', 'JBP': 'grotius-de-jure-belli-1646'}
+FAM = {'CIC': 'C', 'SEN': 'S', 'DIG': 'R', 'INST': 'R', 'COD': 'R', 'DJP': 'G', 'ML': 'G', 'JBP': 'G'}
+NAME = {'CIC': 'Cicero', 'SEN': 'Seneca', 'DIG': 'Justinian', 'INST': 'Justinian', 'COD': 'Justinian', 'DJP': 'Grotius', 'ML': 'Grotius', 'JBP': 'Grotius'}
 LAYER = {'CIC': 'Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0); De legibus from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository.',
          'SEN': 'Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0): tragedies, De beneficiis, De clementia, Epistulae; the Dialogi and Naturales quaestiones from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository.'}
 for k, w in (('DIG', 'Digest'), ('INST', 'Institutes'), ('COD', 'Codex')):
     LAYER[k] = "The Latin Library (thelatinlibrary.com/justinian.html): the %s, cut by %s by tools/transcription/justinian_sources.py; not kept in the repository." % (w, 'paragraph' if k == 'INST' else 'lex')
 LAYER['DJP'] = "The collection's edition grotius-de-jure-praedae-1605: vision transcription of Hamaker's print (The Hague 1868) (texts/grotius-de-jure-praedae-1605/)."
 LAYER['ML'] = "The collection's edition grotius-mare-liberum-1609: vision transcription of the KB copy of Leiden 1609 (texts/grotius-mare-liberum-1609/)."
-SEG_WORK = {'DJP': "his own De jure praedae", 'ML': "his own Mare liberum", 'DIG': "Justinian's Digest", 'INST': "Justinian's Institutes", 'COD': "Justinian's Codex"}
-BASE_ID = {'DJP': 1000, 'ML': 2000, 'DIG': 3000, 'INST': 4000, 'COD': 4500, 'CIC': 5000, 'SEN': 7000}
+LAYER['JBP'] = "The collection's edition grotius-de-jure-belli-1646: vision transcription of the Naples copy of Amsterdam 1646 (texts/grotius-de-jure-belli-1646/)."
+SEG_WORK = {'DJP': "his own De jure praedae", 'ML': "his own Mare liberum", 'JBP': "his own De iure belli ac pacis", 'DIG': "Justinian's Digest", 'INST': "Justinian's Institutes", 'COD': "Justinian's Codex"}
+BASE_ID = {'DJP': 1000, 'ML': 2000, 'JBP': 1500, 'DIG': 3000, 'INST': 4000, 'COD': 4500, 'CIC': 5000, 'SEN': 7000}
 LABELS = {'verbatim', 'close paraphrase', 'loose paraphrase', 'shared argument', 'citation', 'commonplace'}
 def part_text(uid, part): return U[uid].get('text', '') if part == 't' else U[uid]['notes'][int(part[1:])]['text']
 rows = [dict(r, key='%s|S|%d' % (BASE, i), step='S') for i, r in enumerate(json.load(open(os.path.join(D, 'rows_S.json'))))]
@@ -70,7 +72,7 @@ for r in sorted(rows, key=lambda r: (order[r['unit']], r['part'] != 't', r['part
            'page': '', 'inNote': r['part'] != 't', 'label': lab, 'confidence': conf, 'status': 'match' if conf >= 0.5 else 'possible', 'step': r['step'],
            'passage': r['passage'], 'source': r['source'], 'reason': reason,
            'links': [['Perseus' if 'perseus' in r['url'] else 'The Latin Library', r['url']]] if r['url'] else []}
-    if k in ('DJP', 'ML'): row['work'] = SEG[r['seg']]['work']; row['toUnit'] = SEG[r['seg']]['unit']
+    if k in ('DJP', 'ML', 'JBP'): row['work'] = SEG[r['seg']]['work']; row['toUnit'] = SEG[r['seg']]['unit']
     elif k in ('DIG', 'INST', 'COD'): row['work'] = 'Justinian, ' + SEG[r['seg']]['work']
     if review: row['review'] = review
     out[k].append(row)
@@ -83,8 +85,10 @@ if '--write' in sys.argv:
                        'steps': {'S': "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/praedae_shared.py)",
                                  'F': "Near each mention of %s that no S row covers, word stems against the named work (tools/transcription/praedae_shared.py); every F row read by the second reader" % NAME[k],
                                  'K': 'Read again by Claude Sonnet, every row: keep, weak (possible) or drop'},
-                       'description': "Grotius's quotations and paraphrases of %s in %s. status match: confidence >= 0.5; possible: 0.3-0.5." % (
-                           SEG_WORK.get(k, NAME[k]), {'djp': 'De jure praedae (1604-1605)', 'ml': 'Mare liberum (1609)', 'jbp': 'De iure belli ac pacis (1646)'}[BASE]),
+                       'description': "%s quotations and paraphrases of %s in %s. status match: confidence >= 0.5; possible: 0.3-0.5." % (
+                           "Grotius's and Le Clerc's" if BASE == 'ver' else "Grotius's", SEG_WORK.get(k, NAME[k]),
+                           {'djp': 'De jure praedae (1604-1605)', 'ml': 'Mare liberum (1609)', 'jbp': 'De iure belli ac pacis (1646)',
+                            'ver': "De veritate religionis christianae (Le Clerc's edition, 1724)"}[BASE]),
                        'sourceLabel': 'source (%s)' % NAME[k]},
              'rows': [dict({'id': BASE_ID[k] + i}, **r) for i, r in enumerate(rs)]}
         json.dump(P, open(os.path.join(pdir, '%s.json' % TID[k]), 'w'), ensure_ascii=False, indent=1)
