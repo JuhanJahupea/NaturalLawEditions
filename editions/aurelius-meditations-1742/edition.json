@@ -1,0 +1,344 @@
+{
+ "format": "nle-edition/1",
+ "id": "aurelius-meditations-1742",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "Marcus Aurelius Antoninus; translated by Francis Hutcheson and James Moor",
+ "title": "The Meditations of the Emperor Marcus Aurelius Antoninus. Newly translated from the Greek: with Notes, and an Account of his Life",
+ "short": "The Meditations, tr. Hutcheson and Moor · 1742",
+ "imprint": "Glasgow: printed by Robert Foulis; and sold by him at the College; by Mess. Hamilton and Balfour, in Edinburgh; and by Andrew Millar, London, 1742",
+ "date": "1742",
+ "lang": "en",
+ "witness": {
+  "copy": "Microfilm of the series The Eighteenth Century (Research Publications), archive.org bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1742 (page links). Checked against the films of the second edition (Glasgow: R. and A. Foulis, 1749, two volumes) and the third (1752).",
+  "contents": "The title, the introduction with the life of the emperor (pp. 1–45), Books I–XII (pp. 46–295), the errata (an unnumbered leaf), the Maxims of the Stoics (pp. 296–302), Gataker’s Apology (pp. 303–308), the advertisement of the printer (the last leaf).",
+  "note": "The text is James Moore and Michael Silverthorne’s (Liberty Fund, 2008): Glasgow 1742 with errata 1–3 taken in. Twenty spellings they modernized are given as 1742 prints them (antient, eccho, any thing). The translators’ notes are marked as Moore and Silverthorne mark them (*, †, ‡ … anew on each page of their edition; the letters of the Maxims as printed). Left out: the editors’ introduction, notes and page references in the errata; catchwords, signatures and running heads. The advertisement is read from the film."
+ },
+ "transcription": "Moore and Silverthorne’s text in the Online Library of Liberty XML (title 2133), with the 1742 page breaks they mark. Small capitals as capitals. Checked word by word against the OCR of the films (tools/transcription/mam_qc.py); the places where two films agree against the text read on the page images.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Life",
+   "label": "Introduction",
+   "chapterTitle": "Introduction, containing some of the most memorable passages, preserv’d, of the Life of the Emperor Marcus Antoninus",
+   "unitLabel": "Life ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, introduction (life of the emperor), ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I",
+   "label": "Book I",
+   "chapterTitle": "Book I",
+   "unitLabel": "I.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, book I, art. {n}{page}."
+  },
+  {
+   "key": "II",
+   "label": "Book II",
+   "chapterTitle": "Book II",
+   "unitLabel": "II.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, book II, art. {n}{page}."
+  },
+  {
+   "key": "III",
+   "label": "Book III",
+   "chapterTitle": "Book III",
+   "unitLabel": "III.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, book III, art. {n}{page}."
+  },
+  {
+   "key": "IV",
+   "label": "Book IV",
+   "chapterTitle": "Book IV",
+   "unitLabel": "IV.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, book IV, art. {n}{page}."
+  },
+  {
+   "key": "V",
+   "label": "Book V",
+   "chapterTitle": "Book V",
+   "unitLabel": "V.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, book V, art. {n}{page}."
+  },
+  {
+   "key": "VI",
+   "label": "Book VI",
+   "chapterTitle": "Book VI",
+   "unitLabel": "VI.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, book VI, art. {n}{page}."
+  },
+  {
+   "key": "VII",
+   "label": "Book VII",
+   "chapterTitle": "Book VII",
+   "unitLabel": "VII.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, book VII, art. {n}{page}."
+  },
+  {
+   "key": "VIII",
+   "label": "Book VIII",
+   "chapterTitle": "Book VIII",
+   "unitLabel": "VIII.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, book VIII, art. {n}{page}."
+  },
+  {
+   "key": "IX",
+   "label": "Book IX",
+   "chapterTitle": "Book IX",
+   "unitLabel": "IX.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, book IX, art. {n}{page}."
+  },
+  {
+   "key": "X",
+   "label": "Book X",
+   "chapterTitle": "Book X",
+   "unitLabel": "X.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, book X, art. {n}{page}."
+  },
+  {
+   "key": "XI",
+   "label": "Book XI",
+   "chapterTitle": "Book XI",
+   "unitLabel": "XI.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, book XI, art. {n}{page}."
+  },
+  {
+   "key": "XII",
+   "label": "Book XII",
+   "chapterTitle": "Book XII",
+   "unitLabel": "XII.{n}",
+   "unitMark": "",
+   "cite": "{prefix}, book XII, art. {n}{page}."
+  },
+  {
+   "key": "Err",
+   "label": "Errata",
+   "chapterTitle": "Errata",
+   "unitLabel": "Errata",
+   "unitMark": "",
+   "cite": "{prefix}, errata{page}."
+  },
+  {
+   "key": "Max",
+   "label": "Maxims of the Stoics",
+   "chapters": true,
+   "unitLabel": "Max.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Maxims of the Stoics, part {chap}, ¶ {n}{page}.",
+   "chapterNumbers": false,
+   "introWord": "",
+   "introLabel": "Max.0 ¶ {n}",
+   "citeIntro": "{prefix}, Maxims of the Stoics, introduction, ¶ {n}{page}."
+  },
+  {
+   "key": "Apol",
+   "label": "Gataker’s Apology",
+   "chapterTitle": "Gataker’s Apology",
+   "unitLabel": "Apol. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Gataker’s Apology, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Adv",
+   "label": "Advertisement",
+   "chapterTitle": "Advertisement",
+   "unitLabel": "Advertisement",
+   "unitMark": "",
+   "cite": "{prefix}, advertisement{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin and Greek in the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "Aurelius",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Marcus Aurelius, Meditations, tr. Hutcheson and Moor · 1742",
+  "start": "I.1",
+  "searchPlaceholder": "Search, or go to IV.3, life 5, max 1.2, apol 3",
+  "unitsWord": "articles",
+  "chapterWord": "part",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The articles of the twelve books carry the translators’ numbers. In the introduction, the Maxims and the Apology a unit is a paragraph of the print (a short one joined to the next); the number counts them.",
+  "citeUnnumbered": "",
+  "citePrefix": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor (Glasgow 1742)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1742/page/n{leaf}/mode/1up",
+   "title": "Open the 1742 scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "MAM42": {
+    "label": "1742",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1742/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:a(?:rt)?\\.?\\s*)?(\\d+)$",
+    "id": "I.{1}"
+   },
+   {
+    "re": "^b(?:ook)?\\.?\\s*(?:1|I)$",
+    "id": "I.1"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:a(?:rt)?\\.?\\s*)?(\\d+)$",
+    "id": "II.{1}"
+   },
+   {
+    "re": "^b(?:ook)?\\.?\\s*(?:2|II)$",
+    "id": "II.1"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:a(?:rt)?\\.?\\s*)?(\\d+)$",
+    "id": "III.{1}"
+   },
+   {
+    "re": "^b(?:ook)?\\.?\\s*(?:3|III)$",
+    "id": "III.1"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:4|IV)[\\s.,]+(?:a(?:rt)?\\.?\\s*)?(\\d+)$",
+    "id": "IV.{1}"
+   },
+   {
+    "re": "^b(?:ook)?\\.?\\s*(?:4|IV)$",
+    "id": "IV.1"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:5|V)[\\s.,]+(?:a(?:rt)?\\.?\\s*)?(\\d+)$",
+    "id": "V.{1}"
+   },
+   {
+    "re": "^b(?:ook)?\\.?\\s*(?:5|V)$",
+    "id": "V.1"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:6|VI)[\\s.,]+(?:a(?:rt)?\\.?\\s*)?(\\d+)$",
+    "id": "VI.{1}"
+   },
+   {
+    "re": "^b(?:ook)?\\.?\\s*(?:6|VI)$",
+    "id": "VI.1"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:7|VII)[\\s.,]+(?:a(?:rt)?\\.?\\s*)?(\\d+)$",
+    "id": "VII.{1}"
+   },
+   {
+    "re": "^b(?:ook)?\\.?\\s*(?:7|VII)$",
+    "id": "VII.1"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:8|VIII)[\\s.,]+(?:a(?:rt)?\\.?\\s*)?(\\d+)$",
+    "id": "VIII.{1}"
+   },
+   {
+    "re": "^b(?:ook)?\\.?\\s*(?:8|VIII)$",
+    "id": "VIII.1"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:9|IX)[\\s.,]+(?:a(?:rt)?\\.?\\s*)?(\\d+)$",
+    "id": "IX.{1}"
+   },
+   {
+    "re": "^b(?:ook)?\\.?\\s*(?:9|IX)$",
+    "id": "IX.1"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:10|X)[\\s.,]+(?:a(?:rt)?\\.?\\s*)?(\\d+)$",
+    "id": "X.{1}"
+   },
+   {
+    "re": "^b(?:ook)?\\.?\\s*(?:10|X)$",
+    "id": "X.1"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:11|XI)[\\s.,]+(?:a(?:rt)?\\.?\\s*)?(\\d+)$",
+    "id": "XI.{1}"
+   },
+   {
+    "re": "^b(?:ook)?\\.?\\s*(?:11|XI)$",
+    "id": "XI.1"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:12|XII)[\\s.,]+(?:a(?:rt)?\\.?\\s*)?(\\d+)$",
+    "id": "XII.{1}"
+   },
+   {
+    "re": "^b(?:ook)?\\.?\\s*(?:12|XII)$",
+    "id": "XII.1"
+   },
+   {
+    "re": "^(?:life|intr(?:o(?:duction)?)?)\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Life.{1}"
+   },
+   {
+    "re": "^max(?:ims?)?\\.?\\s*([0-2])[\\s.,¶]+(\\d+)$",
+    "id": "Max.{1}.{2}"
+   },
+   {
+    "re": "^max(?:ims?)?\\.?\\s*([0-2])$",
+    "id": "Max.{1}.1"
+   },
+   {
+    "re": "^apol(?:ogy)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Apol.{1}"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   },
+   {
+    "re": "^err(?:ata)?$",
+    "id": "Err"
+   },
+   {
+    "re": "^adv(?:ertisement)?$",
+    "id": "Adv"
+   }
+  ]
+ }
+}

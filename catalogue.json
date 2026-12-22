@@ -521,6 +521,19 @@
       "lang": "en",
       "status": "working edition",
       "menu": "Kames, Essays on Morality and Natural Religion 1779"
+    },
+    {
+      "id": "aurelius-meditations-1742",
+      "path": "editions/aurelius-meditations-1742/",
+      "author": "Marcus Aurelius Antoninus; translated by Francis Hutcheson and James Moor",
+      "authorShort": "Marcus Aurelius",
+      "title": "The Meditations of the Emperor Marcus Aurelius Antoninus. Newly translated from the Greek: with Notes, and an Account of his Life",
+      "short": "The Meditations, tr. Hutcheson and Moor · 1742",
+      "imprint": "Glasgow: printed by Robert Foulis; and sold by him at the College; by Mess. Hamilton and Balfour, in Edinburgh; and by Andrew Millar, London, 1742",
+      "date": "1742",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "Marcus Aurelius, Meditations, tr. Hutcheson and Moor 1742"
     }
   ],
   "texts": [
@@ -2037,6 +2050,12 @@
       "to": "hutcheson-inquiry-1726",
       "rows": 2,
       "toLayer": "The hutcheson-inquiry-1726 edition's transcription (editions/hutcheson-inquiry-1726/text.json)."
+    },
+    {
+      "path": "reuse/aurelius-meditations-1742__cicero-latin.json",
+      "from": "aurelius-meditations-1742",
+      "to": "cicero-latin",
+      "rows": 1
     }
   ],
   "skeletons": [

@@ -107,7 +107,7 @@ Order proposed 2026-12-19, when group A was done, by the criteria above. Pufendo
 | 37 | 13 | Kames, *Elements of Criticism* (1762) | Edinburgh 1762 | Nothing. |
 | 38 | 25 | Kames, *Sketches of the History of Man* (1774) | Edinburgh 1774 | Nothing. |
 | 39 | 19 | Mackintosh, *Vindiciae Gallicae* (1791) | London 1791 | Nothing. |
-| 40 | 30 | Marcus Aurelius, Hutcheson and Moor's translation (1742) | Glasgow 1742 | Nothing. |
+| 40 | 30 | Marcus Aurelius, Hutcheson and Moor's translation (1742) | Glasgow 1742 | Working edition 1.0, 2026-12-22 (`editions/aurelius-meditations-1742/`): Moore and Silverthorne's text of the first edition (OLL XML), checked against the films of 1742, 1749 and 1752 (OCR; 1742 page images); 32 corrections (12 slips of the XML, 20 spellings of 1742 restored). 1742 page breaks linked to the film. 552 units, 337 notes. Reuse: Cicero 1. Glosses 15. |
 | 41 | 41 | Hutcheson, *Correspondence and Occasional Writings* | to debate | Nothing. |
 
 The groups as first listed:
@@ -209,6 +209,7 @@ Pilot of 2026-12-07 (`tools/transcription/pilot_score.py`, inputs in `work/pilot
 | 25 | Turnbull, *Principles* (English from the OLL XML) | 1,045 units (measured) | measured $1.26, 5 agents (no transcription; glosses $1.26; QC and reuse read by the main session) |
 | 26 | Fordyce, *Elements* (English from the OLL XML) | 296 units (measured) | measured $0.08, 1 agent (no transcription; glosses $0.08; QC, epigraph and reuse read by the main session) |
 | 27 | Kames, *Essays* (English from the OLL XML) | 394 units (measured) | measured $19.10, 25 agents (no transcription; slips 1st reading $1.78 Sonnet, 2nd reading $17.27 Opus; glosses $0.06; QC and reuse read by the main session) |
+| 40 | Marcus Aurelius, *Meditations* (English from the OLL XML) | 552 units (measured) | measured $28.02, 20 agents (no transcription; builder agent $24.01 Opus; slips 1st reading $0.70 Sonnet, 2nd reading $3.27 Opus; glosses $0.04) |
 
 ## Per book
 

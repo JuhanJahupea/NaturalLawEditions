@@ -1,0 +1,54 @@
+{
+ "format": "nle-pass/1",
+ "edition": "aurelius-meditations-1742",
+ "text": "cicero-latin",
+ "date": "2026-12-22",
+ "textLayer": "Perseus Digital Library (TEI, CC BY-SA 4.0); The Latin Library for De legibus (tools/transcription/latin_sources.py).",
+ "table": {
+  "pass": "editions/aurelius-meditations-1742/passes/cicero-latin.json",
+  "steps": {
+   "S": "Shared wording, English and Latin: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/mam_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop"
+  },
+  "description": "The translators' quotation of Cicero (De officiis) in their notes, read against the Latin text. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Cicero)"
+ },
+ "rows": [
+  {
+   "id": 5000,
+   "unit": "VII.24",
+   "at": [
+    [
+     "n0",
+     56,
+     171
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.102",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Licet ora ipsa cernere iratorum, aut eorum qui libidine aliqua, aut metu commoti sunt; aut voluptate nimia gestiunt",
+   "source": "Licet ora ipsa cernere iratorum aut eorum, qui aut libidine aliqua aut metu commoti sunt aut voluptate nimia gestiunt",
+   "reason": "18 words of Cicero, De officiis 1.102, which the translators name.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.102/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the translators quote the text and name its author.",
+    "date": "2026-12-22"
+   }
+  }
+ ]
+}
