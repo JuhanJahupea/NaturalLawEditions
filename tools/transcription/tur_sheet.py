@@ -6,11 +6,13 @@ D, OUT = sys.argv[1], sys.argv[2]; os.makedirs(OUT, exist_ok=True)
 V = json.load(open(os.path.join(D, 'vote.json'), encoding='utf-8'))
 WIT = {'TUR40A': ['bim_eighteenth-century_the-principles-of-moral-_turnbull-george_1740_1', 'principlesofmora00turn'],
        'TUR40B': ['bim_eighteenth-century_the-principles-of-moral-_turnbull-george_1740_2', 'bim_eighteenth-century_christian-philosophy-or_turnbull-george_1740']}
+if os.path.basename(os.path.normpath(D)) == 'fordyce':
+    WIT = {'FOR54': ['elementsmoralph00fordgoog', 'bim_eighteenth-century_the-elements-of-moral-ph_fordyce-david_1754']}
 SIZE = {}
 for fs in WIT.values():
     for f in fs:
         x = open(os.path.join(D, 'ia', f + '_djvu.xml'), encoding='utf-8', errors='replace').read()
-        SIZE[f] = [tuple(int(v) for v in m) for m in re.findall(r'<OBJECT[^>]*width="(\d+)" height="(\d+)"', x)]
+        SIZE[f] = [(int(re.search(r'width="(\d+)"', o).group(1)), int(re.search(r'height="(\d+)"', o).group(1))) for o in re.findall(r'<OBJECT[^>]*>', x)]
 IMG = os.path.join(D, 'img'); os.makedirs(IMG, exist_ok=True)
 
 
@@ -25,6 +27,7 @@ strips = []
 for n, r in enumerate(V):
     vol = 'TUR40A' if r['unit'][:2] in ('Ti', 'De', 'Ep', 'Pr', 'M1', 'M2', 'MC', 'Cn') and r['unit'][:3] not in ('CnB', 'Pre') or r['unit'][:3] in ('Pre',) and not r['unit'].startswith('PrefC') else 'TUR40B'
     if r['unit'].startswith(('CnB', 'PrefC', 'C0', 'C1', 'C2', 'C3', 'C4', 'TitB', 'TitC')): vol = 'TUR40B'
+    vol = r.get('vol', vol)
     row = []
     for f, w in zip(WIT[vol], r['where']):
         if not w: continue
