@@ -22,28 +22,21 @@ section{margin-top:44px}
 h2{display:flex;align-items:baseline;gap:10px;font:13px var(--ui);letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:0 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
 h2 .n{font-variant-numeric:tabular-nums;letter-spacing:0}
 .sub{font:14px/1.5 var(--ui);color:var(--mut);margin:-4px 0 14px;max-width:680px}
-/* editions */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
-.ed{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:14px 16px 12px;position:relative;overflow:hidden;isolation:isolate}
-/* the edition's printer's device or title, faint behind the text, clear on hover */
-.ed .th{position:absolute;inset:10px;z-index:-1;background:center/contain no-repeat;opacity:.09;mix-blend-mode:multiply;transition:opacity .15s ease;pointer-events:none}
-.ed:hover .th,.ed:focus-within .th{opacity:.95}
-/* on hover the image takes over and the text fades; the whole card opens the edition */
-.ed>*:not(.th){transition:opacity .15s ease}
-.ed:hover>*:not(.th){opacity:.08}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ed .th{filter:invert(1);mix-blend-mode:screen}}
-:root[data-theme="dark"] .ed .th{filter:invert(1);mix-blend-mode:screen}
-@media (prefers-reduced-motion:reduce){.ed .th,.ed>*{transition:none}}
-.ed:hover{border-color:var(--accent)}
-.ed .au{font:13px var(--ui);color:var(--mut)}
-a.ed{color:var(--fg);text-decoration:none;cursor:pointer}
-a.ed:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.ed .ti{font:22px/1.25 var(--display);margin:2px 0 4px;color:var(--fg)}
-.ed .im{font:13px/1.45 var(--ui);color:var(--mut)}
-.ed .st{font:13px/1.5 var(--ui);margin-top:10px;font-variant-numeric:tabular-nums}
-.chips{display:flex;flex-wrap:wrap;gap:4px;margin-top:8px}
-.chip{font:12px var(--ui);color:var(--mut);background:var(--soft);border-radius:3px;padding:0 6px}
-.ed .v{margin-top:auto;padding-top:12px;font:12px var(--ui);color:var(--mut)}
+/* editions: one line each */
+.edl{border:1px solid var(--line);border-radius:6px;background:var(--paper);overflow-x:auto}
+.edl table{font:13.5px/1.45 var(--ui)}
+.edl td{padding:7px 10px}
+.edl tbody tr:hover{background:var(--soft)}
+.edl .d{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mut)}
+.edl .au{white-space:nowrap}
+.edl .ti{font:16px/1.3 var(--text);text-decoration:none;color:var(--fg)}
+.edl .ti:hover{color:var(--accent);text-decoration:underline}
+.edl .im{display:block;font-size:12.5px;color:var(--mut)}
+.edl .ly{font-size:12.5px;color:var(--mut);min-width:160px}
+.edl .vv{white-space:nowrap;font-size:12.5px;color:var(--mut)}
+.edl th.s{cursor:pointer;user-select:none}.edl th.s:hover{color:var(--fg)}
+.edl th[aria-sort]::after{content:" ▴";font-size:10px}.edl th[aria-sort=descending]::after{content:" ▾"}
+@media (max-width:760px){.edl .ly,.edl .vv,.edl th.ly,.edl th.vv{display:none}}
 /* reports */
 .filt{display:flex;gap:6px;margin:0 0 12px}
 .filt button{font:13px var(--ui);color:var(--fg);background:none;border:1px solid var(--line);border-radius:14px;padding:2px 11px;cursor:pointer}
@@ -77,7 +70,8 @@ footer{margin-top:48px;padding-top:12px;border-top:1px solid var(--line);font:13
     <p class="lead" id="desc"></p>
     <nav><a href="#editions">Editions</a><a href="#reports">Reports and essays</a><a href="#issues">Issues</a><a href="#sources">Source texts</a><a href="https://github.com/JuhanJahupea/NaturalLawEditions">Repository</a></nav>
   </header>
-  <section id="editions"><h2>Editions <span class="n" id="edN"></span></h2><div class="grid" id="eds"></div></section>
+  <section id="editions"><h2>Editions <span class="n" id="edN"></span></h2>
+    <div class="edl"><table><thead id="edh"></thead><tbody id="eds"></tbody></table></div></section>
   <section id="reports"><h2>Reports and essays <span class="n" id="repN"></span></h2>
     <p class="sub">Data reports are built by a script from the reuse tables and are built again when the tables change. Essays make one argument from the editions and the secondary literature; each names the edition versions it rests on, and the list marks it when the data has changed since.</p>
     <div class="filt" id="filt" hidden></div><div id="reps"></div></section>
@@ -102,13 +96,23 @@ const KIND={report:'Data report',essay:'Essay',findings:'Findings'};
  const M=Object.fromEntries(await Promise.all(eds.map(async e=>[e.id,await fetch(e.path+'edition.json').then(r=>r.json()).catch(()=>({}))])));
  const tabs=id=>(C.reuse||[]).filter(r=>r.from===id);
  $('edN').textContent=eds.length;
- $('eds').innerHTML=eds.map(e=>{const m=M[e.id]||{},tb=tabs(e.id),rows=tb.reduce((a,r)=>a+r.rows,0);
-  const lay=(m.layers||[]).filter(l=>l.kind!=='reuse').map(l=>l.label);
-  return `<a class="ed" href="viewer/?ed=${encodeURIComponent(e.id)}" title="Open the edition">${m.thumbnail?`<span class="th" aria-hidden="true" style="background-image:url('${esc(e.path+m.thumbnail)}')"></span>`:''}<span class="au">${esc(e.author)} · ${esc(e.date)}</span><span class="ti">${esc((e.short||e.title).replace(/\s*·\s*\d{4}$/,''))}</span>
-  <span class="im">${esc(e.imprint)}</span>
-  <span class="st">${num(rows)} reuse rows from ${tb.length} source text${tb.length===1?'':'s'}</span>
-  ${lay.length?`<div class="chips">${lay.map(l=>`<span class="chip">${esc(l)}</span>`).join('')}</div>`:''}
-  ${m.version?`<span class="v">${esc(e.status||'')} · v${esc(m.version)}</span>`:''}</a>`}).join('');
+ const LANG={la:'Latin',en:'English',fr:'French',de:'German',nl:'Dutch',it:'Italian',es:'Spanish'};
+ const ROW=eds.map(e=>{const m=M[e.id]||{},tb=tabs(e.id);
+  return {e,m,date:String(e.date),author:e.author||'',title:(e.short||e.title||'').replace(/\s*·\s*\d{4}$/,''),lang:LANG[e.lang]||e.lang||'',
+   rows:tb.reduce((a,r)=>a+r.rows,0),src:tb.length,layers:(m.layers||[]).filter(l=>l.kind!=='reuse').map(l=>l.label),version:m.version||'',changed:m.changed||''}});
+ const COLS=[['date','Date','d'],['author','Author','au'],['title','Edition','tt'],['lang','Language','lg'],['rows','Reuse rows','c'],['layers','Layers','ly'],['version','Version','vv']];
+ let sortK='date',sortD=1;
+ const drawEds=()=>{
+  const L=[...ROW].sort((a,b)=>{const x=a[sortK],y=b[sortK];const c=typeof x==='number'?x-y:Array.isArray(x)?x.length-y.length:String(x).localeCompare(String(y));return sortD*c||a.date.localeCompare(b.date)||a.e.id.localeCompare(b.e.id)});
+  $('edh').innerHTML='<tr>'+COLS.map(([k,l,c])=>`<th class="s ${c}" data-k="${k}"${k===sortK?` aria-sort="${sortD>0?'ascending':'descending'}"`:''}>${l}</th>`).join('')+'</tr>';
+  $('eds').innerHTML=L.map(r=>`<tr><td class="d">${esc(r.date)}</td><td class="au">${esc(r.e.authorShort||r.author)}</td>
+   <td><a class="ti" href="viewer/?ed=${encodeURIComponent(r.e.id)}" title="${esc(r.author)}, ${esc(r.e.title)}">${esc(r.title)}</a><span class="im">${esc(r.e.imprint||'')}</span></td>
+   <td>${esc(r.lang)}</td>
+   <td class="c${r.rows?'':' z'}" title="${r.src} source text${r.src===1?'':'s'}">${r.rows?num(r.rows):'·'}${r.src?` <span class="y">/ ${r.src}</span>`:''}</td>
+   <td class="ly">${esc(r.layers.join(', '))}</td>
+   <td class="vv">${r.version?`v${esc(r.version)}`:''}${r.changed?` · ${esc(r.changed)}`:''}${r.e.status?`<br>${esc(r.e.status)}`:''}</td></tr>`).join('')};
+ $('edh').onclick=ev=>{const th=ev.target.closest('th');if(!th)return;const k=th.dataset.k;if(k===sortK)sortD=-sortD;else{sortK=k;sortD=['rows','layers','version'].includes(k)?-1:1}drawEds()};
+ drawEds();
  // reports and essays
  const I=await fetch('reports/index.json').then(r=>r.json()).catch(()=>({reports:[]}));
  const R=[...(I.reports||[])].sort((a,b)=>String(b.date).localeCompare(String(a.date)));

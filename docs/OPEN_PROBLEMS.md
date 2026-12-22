@@ -2,6 +2,17 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Marcus Aurelius, *The Meditations*, tr. Hutcheson and Moor 1742 (version 1.0, 2026-12-22)
+
+- The text is Moore and Silverthorne's (OLL XML), checked against the OCR of the films of 1742, 1749 and 1752. Places where the 1742 film reads otherwise were read on the images when picked: the agreements of two films and 93 of 447 places where the 1742 film alone differs. A slip that the 1742 OCR shares stays.
+- The note marks are the editors' (*, †, ‡ anew on each page of their edition), not 1742's.
+- Errata 1–3 are taken in, as the editors take them in. The note on IX.37 ("Others thus read the text") stands in 1742 only on the errata leaf.
+- Restore or keep: 20 spellings the editors modernized are restored; "their masters" (VIII.37; 1742 "there") is kept as the editors emend it; 1742's misprints that the editors keep stay ("possesss", "apointed", "see the Lord" for "seek"). IX.15 keeps "with out-doors" (1742, 1749; 1752 "without-doors"). The line is a judgement.
+- P. 249 has no OCR: its leaf is placed between its neighbours. The film's catalogue says p. 297 is misnumbered 296 and the pages after it follow; the edition gives the printed numbers, as Liberty Fund does.
+- The printer's advertisement (last leaf) is not in Liberty Fund's edition: it is transcribed from the film.
+- Four gloss source labels were dropped by the merge, where the note names the author in short ("Virg.", "HOR.") or not at all.
+- `tools/link_editions.py` was not run.
+
 ## Kames, *Essays on the Principles of Morality and Natural Religion* 1779 (version 1.0, 2026-12-22)
 
 - The base is 1779 (Liberty Fund's copy text), not 1751 as the plan's row had it. 1751 and 1758 are present only as Moran's appendix reports them.
