@@ -230,9 +230,12 @@ def first_words(h):
     return first_sentence(t, 80)
 byid = {x['id']: x for x in secs}
 def split_after(text):   # "summary §. n. summary §. n+1." -> {n: summary}
-    out = {}; prev = 0
+    out = {}; prev = 0; last = 0
+    text = re.sub(r'^\s*(?:SVMMARIA|SUMMARIA|[IJ]nhalt)\.?\s*', '', text)
     for m in re.finditer(r'§\s*\.?\s*([IVXLC]+|\d+)\s*[.,]?', text):
         num = m.group(1); n = int(num) if num.isdigit() else rom(num)
+        if last and n <= last: problems.append('summaries: § printed %s after § %d, taken as %d' % (num, last, last + 1)); n = last + 1
+        last = n
         seg = text[prev:m.start()].strip(' ,;.')
         if seg: out.setdefault(n, seg)
         prev = m.end()

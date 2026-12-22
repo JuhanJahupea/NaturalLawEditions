@@ -125,6 +125,19 @@
    "label": "English",
    "panelNote": "Translated by Ian Hunter, Thomas Ahnert and Frank Grunert, in Christian Thomasius, Essays on Church, State, and Politics, ed. Ian Hunter, Thomas Ahnert and Frank Grunert (Indianapolis: Liberty Fund, 2007), essay 4, “Is Heresy a Punishable Crime?”, p. {page}. The editors' notes are left out. Sentence alignment by machine.",
    "toggle": false
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Thomasius answers a question of Pufendorf's De habitu religionis christianae differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Thomasius answers this differently from Pufendorf",
+   "sourceTag": "source",
+   "baseTag": "Thomasius",
+   "family": "P"
   }
  ]
 }

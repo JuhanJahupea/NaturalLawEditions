@@ -19,14 +19,16 @@ OUT = os.path.join(ROOT, 'editions', ED)
 MAN = load(os.path.join(OUT, 'edition.json'))
 D = load(DATA)
 TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse and divergence passes
-    ('HAB87', 'pufendorf-de-habitu-1687', 'Samuel Pufendorf', 'De habitu religionis christianae ad vitam civilem', 'Bremae [Bremen]: Anthonius Guntherus Schwerdfeger, 1687', '1687', 'la',
+    ('HAB87', 'pufendorf-de-habitu-1687', 'Samuel Pufendorf', 'De habitu religionis christianae ad vitam civilem', 'Bremae [Bremen]: sumptibus Anthonii Guntheri Schwerdfegeri, 1687', '1687', 'la',
      'The pufendorf-de-habitu-1687 edition of this collection.'),
-    ('THO88', 'thomasius-institutiones-1688', 'Christian Thomasius', 'Institutiones jurisprudentiae divinae', 'Francofurti et Lipsiae [Frankfurt and Leipzig]: Moritz Georg Weidmann, 1688', '1688', 'la',
+    ('THO88', 'thomasius-institutiones-1688', 'Christian Thomasius', 'Institutiones jurisprudentiae divinae', 'Francofurti & Lipsiae [Frankfurt and Leipzig]: sumptib. Mauritii Georgii Weidmanni, 1688', '1688', 'la',
      'The thomasius-institutiones-1688 edition of this collection.'),
-    ('JBP46', 'grotius-de-jure-belli-1646', 'Hugo Grotius', 'De jure belli ac pacis libri tres', 'Amsterdami [Amsterdam]: Joan. Blaeu, 1646', '1646', 'la',
+    ('JBP46', 'grotius-de-jure-belli-1646', 'Hugo Grotius', 'De jure belli ac pacis libri tres', 'Amstelaedami [Amsterdam]: Ioannes Blaeu, 1646', '1646', 'la',
      'The grotius-de-jure-belli-1646 edition of this collection.'),
     ('OFF73', 'pufendorf-de-officio-1673', 'Samuel Pufendorf', 'De officio hominis et civis juxta legem naturalem libri duo', 'Londini Scanorum [Lund]: Adam Junghans, 1673', '1673', 'la',
      'The pufendorf-de-officio-1673 edition of this collection.'),
+    ('MIT05', 'thomasius-mitteldingen-1705', 'Christian Thomasius', 'Abhandlung vom Recht Evangelischer Fürsten in Mittel-Dingen oder Kirchen-Ceremonien', 'Halle, 1705', '1705', 'de',
+     'The thomasius-mitteldingen-1705 edition of this collection.'),
 ]
 EXTRA = {t[1]: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t[1], t[1])} for t in TEXTS}
 

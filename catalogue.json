@@ -404,6 +404,32 @@
       "lang": "de",
       "status": "working edition",
       "menu": "Thomasius, Historie des Rechts der Natur 1707"
+    },
+    {
+      "id": "thomasius-an-haeresis-1697",
+      "path": "editions/thomasius-an-haeresis-1697/",
+      "author": "Christian Thomasius (praeses); Johann Christoph Rube (respondent)",
+      "authorShort": "Thomasius",
+      "title": "Problema juridicum An haeresis sit crimen?",
+      "short": "An haeresis sit crimen · 1697",
+      "imprint": "Halae [Halle]: Christoph Salfeld, 1697",
+      "date": "1697",
+      "lang": "la",
+      "status": "working edition",
+      "menu": "Thomasius, An haeresis sit crimen 1697"
+    },
+    {
+      "id": "thomasius-de-crimine-magiae-1701",
+      "path": "editions/thomasius-de-crimine-magiae-1701/",
+      "author": "Christian Thomasius (praeses); Johann Reiche (respondent)",
+      "authorShort": "Thomasius",
+      "title": "Theses inaugurales de crimine magiae",
+      "short": "De crimine magiae · 1701",
+      "imprint": "Halae Magdeburgicae [Halle]: Christoph Salfeld, 1701",
+      "date": "1701",
+      "lang": "la",
+      "status": "working edition",
+      "menu": "Thomasius, De crimine magiae 1701"
     }
   ],
   "texts": [
@@ -1730,6 +1756,27 @@
       "from": "hutcheson-synopsis-metaphysicae-1744",
       "to": "cicero-latin",
       "rows": 16
+    },
+    {
+      "path": "reuse/thomasius-kirchengehen-1725__thomasius-mitteldingen-1705.json",
+      "from": "thomasius-kirchengehen-1725",
+      "to": "thomasius-mitteldingen-1705",
+      "rows": 2,
+      "toLayer": "The thomasius-mitteldingen-1705 edition's transcription (editions/thomasius-mitteldingen-1705/text.json)."
+    },
+    {
+      "path": "reuse/thomasius-religionssachen-1724__pufendorf-de-habitu-1687.json",
+      "from": "thomasius-religionssachen-1724",
+      "to": "pufendorf-de-habitu-1687",
+      "rows": 41,
+      "toLayer": "The pufendorf-de-habitu-1687 edition's transcription (editions/pufendorf-de-habitu-1687/text.json)."
+    },
+    {
+      "path": "reuse/thomasius-an-haeresis-1697__grotius-de-jure-belli-1646.json",
+      "from": "thomasius-an-haeresis-1697",
+      "to": "grotius-de-jure-belli-1646",
+      "rows": 2,
+      "toLayer": "The grotius-de-jure-belli-1646 edition's transcription (editions/grotius-de-jure-belli-1646/text.json)."
     }
   ],
   "skeletons": [
