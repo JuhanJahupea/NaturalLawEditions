@@ -1,4 +1,4 @@
-# apply_check_praedae.py [--write] --vol HAM68|MLB09|LEG12|DFI13|TRV21: the second reader's corrections (work/tr/<VOL>_check/*.json,
+# apply_check_praedae.py [--write] --vol HAM68|MLB09|LEG12|DFI13|TRV21|VER24: the second reader's corrections (work/tr/<VOL>_check/*.json,
 # CHECK_PROMPT_HAM68.md, CHECK_PROMPT_MLB09.md, CHECK_PROMPT_SUAREZ.md) applied to the page files of Hamaker's De jure praedae (1868), of Mare liberum
 # (1609) or of Suárez, as apply_check_car24.py does for Carmichael: a body line is replaced only where it still reads as the reader's "old"
 # (at its line, also with accents aside, or once elsewhere on the page); an empty "new" deletes the line; an empty "old" inserts a
@@ -41,7 +41,7 @@ for scan, pg in sorted(byscan.items()):
     L = p['body'].split('\n'); changed += apply_lines(L, [c for c in ch if c.get('zone') == 'body'], scan); p['body'] = '\n'.join(L)
     for c in ch:
         z = c.get('zone')
-        if z in ('head', 'page', 'catch', 'sig', 'kind'):
+        if z in ('head', 'page', 'sect', 'catch', 'sig', 'kind'):
             if (p.get(z) or '') == c.get('old', '') or z == 'catch':
                 p[z] = c.get('new', ''); kinds[c.get('kind', 'other')] += 1; changed += 1
             else: miss.append((scan, z, c.get('old', '')[:40]))

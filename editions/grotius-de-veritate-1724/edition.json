@@ -1,0 +1,294 @@
+{
+ "format": "nle-edition/1",
+ "id": "grotius-de-veritate-1724",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "Hugo Grotius",
+ "title": "De veritate religionis christianae. Editio adcuratior, quam tertium recensuit, notulisque illustravit Joannes Clericus",
+ "short": "De veritate religionis christianae · 1724",
+ "imprint": "Hagae-Comitis [The Hague]: apud fratres Vaillant & Prevost, 1724",
+ "date": "1724",
+ "lang": "la",
+ "witness": {
+  "copy": "Biblioteca Nazionale di Napoli, Google scan, archive.org bub_gb_yT1XXJjh-24C",
+  "contents": "The title page (scan 5); Le Clerc's dedication \"Veritatis et virtutis amantibus\" (1724; scans 7–9); his address to the reader (1709, with additions of 1717 and 1724; scans 10–12); Grotius's dedication to Jérôme Bignon (Paris, 27 August 1639; scan 13); the Analysis (scans 14–18); Books I–VI with Grotius's annotations and Le Clerc's notes (pp. 1–310, scans 21–342); the printer's address (p. 311) and the Loca praetermissa, the Greek of the notes printed apart (pp. 312–317, scans 343–349); Le Clerc, De eligenda inter dissentientes Christianos sententia (pp. 318–357, scans 350–389) and Contra indifferentiam religionum (pp. 358–375, scans 390–407); the testimonies on Grotius's affection for the Church of England (pp. 376–384, scans 408–416).",
+  "note": "Le Clerc's third recension, the text John Clarke translated (1743) and Liberty Fund reprints (2012). The scan repeats pp. 178–189 and 192–193 (scans 210–223); they are left out. The notes are Grotius's annotations and Le Clerc's notes, signed \"Clericus\" or \"Idem\". The Naples copy lacks pp. 242 and 260; their text and notes are read from the London reprint of 1755 (Nourse; New York Public Library copy, archive.org hugogrotiusdeve00clergoog), which prints Le Clerc's preface of 1724, and the page breaks there link to that copy."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/grotius-de-veritate-1724/VER24.json), every page read twice. Reading text with long s as s, line-end hyphens joined, no space before punctuation; spelling, accents and italics as printed. Running heads, signatures and catchwords are left out. The notes stand with the unit that holds their call; the calls are superior figures. Marks of doubt in brackets: [?] a letter, [...] lost letters, [word?] a reading from the sense.",
+ "text": "text.json",
+ "aliases": {},
+ "reuse": {
+  "baseTag": "Grotius",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "S",
+    "label": "Seneca",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Grotius, De veritate religionis christianae · 1724",
+  "start": "I.1",
+  "searchPlaceholder": "Search, or go to II.5, el 3, test 1",
+  "unitsWord": "§§",
+  "chapterWord": "Liber",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The print does not number this piece.",
+  "citeUnnumbered": "",
+  "citePrefix": "Grotius, De veritate religionis christianae, ed. Le Clerc (The Hague 1724)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bub_gb_yT1XXJjh-24C/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "VER24": {
+    "label": "Naples copy",
+    "pageMark": ""
+   },
+   "NOU55": {
+    "label": "London 1755 reprint (pp. 242 and 260, wanting in the Naples copy)",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/hugogrotiusdeve00clergoog/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^tit(?:ulus)?$",
+    "id": "Tit"
+   },
+   {
+    "re": "^ded",
+    "id": "Ded"
+   },
+   {
+    "re": "^lect",
+    "id": "Lect.1"
+   },
+   {
+    "re": "^big",
+    "id": "Big"
+   },
+   {
+    "re": "^anal",
+    "id": "Anal"
+   },
+   {
+    "re": "^typ",
+    "id": "Typ"
+   },
+   {
+    "re": "^loca\\.?\\s*(\\d+)$",
+    "id": "Loca.{1}"
+   },
+   {
+    "re": "^el(?:ig)?\\.?\\s*(?:§\\s*)?(\\d+)$",
+    "id": "El.{1}"
+   },
+   {
+    "re": "^in(?:d)?\\.?\\s*(?:§\\s*)?(\\d+)$",
+    "id": "In.{1}"
+   },
+   {
+    "re": "^test\\.?\\s*(\\d+)$",
+    "id": "Test.{1}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:1|I)[\\s.,§]+(\\d+)$",
+    "id": "I.{1}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:2|II)[\\s.,§]+(\\d+)$",
+    "id": "II.{1}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:3|III)[\\s.,§]+(\\d+)$",
+    "id": "III.{1}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:4|IV)[\\s.,§]+(\\d+)$",
+    "id": "IV.{1}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:5|V)[\\s.,§]+(\\d+)$",
+    "id": "V.{1}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:6|VI)[\\s.,§]+(\\d+)$",
+    "id": "VI.{1}"
+   }
+  ]
+ },
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Titulus",
+   "chapterTitle": "Titulus",
+   "unitLabel": "Titulus",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Ded",
+   "label": "Dedicatio",
+   "chapterTitle": "Le Clerc, Veritatis et virtutis amantibus (1724)",
+   "unitLabel": "Dedicatio",
+   "unitMark": "",
+   "cite": "{prefix}, Le Clerc's dedication{page}."
+  },
+  {
+   "key": "Lect",
+   "label": "Lectori",
+   "chapterTitle": "Le Clerc, Lectori (1709, 1717, 1724)",
+   "unitLabel": "Lectori {n}",
+   "unitMark": "",
+   "cite": "{prefix}, Le Clerc's address to the reader{page}."
+  },
+  {
+   "key": "Big",
+   "label": "Bignonio",
+   "chapterTitle": "Grotius, dedication to Jérôme Bignon (1639)",
+   "unitLabel": "Bignonio",
+   "unitMark": "",
+   "cite": "{prefix}, dedication to Bignon{page}."
+  },
+  {
+   "key": "Anal",
+   "label": "Analysis",
+   "chapterTitle": "Analysis",
+   "unitLabel": "Analysis",
+   "unitMark": "",
+   "cite": "{prefix}, Analysis{page}."
+  },
+  {
+   "key": "I",
+   "label": "Liber I",
+   "chapterTitle": "Liber primus",
+   "unitLabel": "I § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. I, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II",
+   "label": "Liber II",
+   "chapterTitle": "Liber secundus",
+   "unitLabel": "II § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. II, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "III",
+   "label": "Liber III",
+   "chapterTitle": "Liber tertius",
+   "unitLabel": "III § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. III, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IV",
+   "label": "Liber IV",
+   "chapterTitle": "Liber quartus",
+   "unitLabel": "IV § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. IV, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "V",
+   "label": "Liber V",
+   "chapterTitle": "Liber quintus",
+   "unitLabel": "V § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. V, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "VI",
+   "label": "Liber VI",
+   "chapterTitle": "Liber sextus",
+   "unitLabel": "VI § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. VI, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Typ",
+   "label": "Typographus",
+   "chapterTitle": "Typographus lectori",
+   "unitLabel": "Typographus",
+   "unitMark": "",
+   "cite": "{prefix}, the printer's address{page}."
+  },
+  {
+   "key": "Loca",
+   "label": "Loca praetermissa",
+   "chapterTitle": "Loca praetermissa (the Greek of the notes)",
+   "unitLabel": "Loca {n}",
+   "unitMark": "",
+   "cite": "{prefix}, Loca praetermissa{page}."
+  },
+  {
+   "key": "El",
+   "label": "Le Clerc, De eligenda",
+   "chapterTitle": "Joannes Clericus, De eligenda inter dissentientes Christianos sententia",
+   "unitLabel": "De eligenda § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, Le Clerc, De eligenda, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "In",
+   "label": "Le Clerc, Contra indifferentiam",
+   "chapterTitle": "Joannes Clericus, Contra indifferentiam religionum",
+   "unitLabel": "Contra indifferentiam § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, Le Clerc, Contra indifferentiam, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Test",
+   "label": "Testimonia",
+   "chapterTitle": "Testimonia de Hugonis Grotii affectu erga Ecclesiam Anglicanam",
+   "unitLabel": "Testimonium {n}",
+   "unitMark": "",
+   "cite": "{prefix}, Testimonia{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "The Truth of the Christian Religion, translated by John Clarke, with Le Clerc's notes and additions, as printed in London (William Baynes) 1829, from the Christian Classics Ethereal Library (ccel.org), p. {page}. Clarke's preface and his dedication to Archbishop Tenison are left out. Sentence alignment by machine.",
+   "toggle": false
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ]
+}

@@ -430,6 +430,19 @@
       "lang": "la",
       "status": "working edition",
       "menu": "Thomasius, De crimine magiae 1701"
+    },
+    {
+      "id": "grotius-de-veritate-1724",
+      "path": "editions/grotius-de-veritate-1724/",
+      "author": "Hugo Grotius",
+      "authorShort": "Grotius",
+      "title": "De veritate religionis christianae. Editio adcuratior, quam tertium recensuit, notulisque illustravit Joannes Clericus",
+      "short": "De veritate religionis christianae · 1724",
+      "imprint": "Hagae-Comitis [The Hague]: apud fratres Vaillant & Prevost, 1724",
+      "date": "1724",
+      "lang": "la",
+      "status": "working edition",
+      "menu": "Grotius, De veritate 1724"
     }
   ],
   "texts": [
@@ -1777,6 +1790,32 @@
       "to": "grotius-de-jure-belli-1646",
       "rows": 2,
       "toLayer": "The grotius-de-jure-belli-1646 edition's transcription (editions/grotius-de-jure-belli-1646/text.json)."
+    },
+    {
+      "path": "reuse/grotius-de-veritate-1724__grotius-de-jure-belli-1646.json",
+      "from": "grotius-de-veritate-1724",
+      "to": "grotius-de-jure-belli-1646",
+      "rows": 18,
+      "toLayer": "The grotius-de-jure-belli-1646 edition's transcription (editions/grotius-de-jure-belli-1646/text.json)."
+    },
+    {
+      "path": "reuse/grotius-de-veritate-1724__grotius-de-jure-praedae-1605.json",
+      "from": "grotius-de-veritate-1724",
+      "to": "grotius-de-jure-praedae-1605",
+      "rows": 4,
+      "toLayer": "The grotius-de-jure-praedae-1605 edition's transcription (editions/grotius-de-jure-praedae-1605/text.json)."
+    },
+    {
+      "path": "reuse/grotius-de-veritate-1724__cicero-latin.json",
+      "from": "grotius-de-veritate-1724",
+      "to": "cicero-latin",
+      "rows": 17
+    },
+    {
+      "path": "reuse/grotius-de-veritate-1724__seneca-latin.json",
+      "from": "grotius-de-veritate-1724",
+      "to": "seneca-latin",
+      "rows": 10
     }
   ],
   "skeletons": [

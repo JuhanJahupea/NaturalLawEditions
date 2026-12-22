@@ -1,7 +1,8 @@
 # praedae_shared.py <base> <out dir>: reuse rows of Grotius's De jure praedae (base djp), Mare liberum (ml) and De iure belli ac pacis
 # against the first two (jbp), from shared wording, Latin against Latin, as tools/transcription/tho_shared.py. Sources
 # (praedae_segments.py): djp, Cicero, Seneca and the Corpus iuris (Digest, Institutes, Codex); ml, the same and De jure praedae; jbp,
-# De jure praedae and Mare liberum. Step F (mentions of Cicero and Seneca that no S row covers) for djp and ml.
+# De jure praedae and Mare liberum; ver (De veritate, 1724: Grotius's text and notes, Le Clerc's notes and books), De iure belli ac
+# pacis, De jure praedae, Cicero and Seneca. Step F (mentions of Cicero and Seneca that no S row covers) for djp and ml.
 #  - Writes <out>/rows_S.json, <out>/rows_F.json and <out>/gold.json.
 import sys, os, re, json, difflib, collections, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
