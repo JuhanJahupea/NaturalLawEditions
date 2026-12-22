@@ -1,0 +1,178 @@
+{
+ "format": "nle-pass/1",
+ "edition": "turnbull-principles-1740",
+ "text": "hutcheson-inquiry-1726",
+ "date": "2026-12-22",
+ "textLayer": "The collection's edition hutcheson-inquiry-1726 (editions/hutcheson-inquiry-1726/text.json).",
+ "table": {
+  "pass": "editions/turnbull-principles-1740/passes/hutcheson-inquiry-1726.json",
+  "steps": {
+   "S": "Shared wording, English and Latin: content-word 5-grams, then word alignment; runs of five words or more (tools/transcription/tur_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop"
+  },
+  "description": "Turnbull's quotations of Hutcheson's Inquiry into the Original of our Ideas of Beauty and Virtue. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Hutcheson)"
+ },
+ "rows": [
+  {
+   "id": 8000,
+   "unit": "M1.1.23",
+   "at": [
+    [
+     "t",
+     443,
+     618
+    ]
+   ],
+   "family": "H",
+   "work": "Hutcheson, An Inquiry into the Original of our Ideas of Beauty and Virtue (1726)",
+   "locus": "Pref.6",
+   "page": "",
+   "inNote": false,
+   "label": "borrowing",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "not left quite indifferent in the affair of virtue to form itself, observations concerning the advantages and disadvantages of actions, and accordingly to regulate its conduct",
+   "source": "not left quite indifferent in the affair of Virtue, to form to it self Observations concerning the Advantage, or Disadvantage of Actions, and accordingly to regulate its Conduct",
+   "reason": "19 words of Hutcheson's Inquiry Pref.6 in runs of five or more.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Turnbull quotes or copies the text.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "Pref.6"
+  },
+  {
+   "id": 8001,
+   "unit": "M1.1.23",
+   "at": [
+    [
+     "t",
+     787,
+     971
+    ]
+   ],
+   "family": "H",
+   "work": "Hutcheson, An Inquiry into the Original of our Ideas of Beauty and Virtue (1726)",
+   "locus": "Pref.6",
+   "page": "",
+   "inNote": false,
+   "label": "borrowing",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "which shew some actions to be in the whole advantageous to the agent, and their contraries pernicious. But the Author of nature has much better furnished us for a virtuous conduct than",
+   "source": "which shew some Actions to be in the whole advantageous to the Agent, and their Contrarys pernicious. The Author of Nature has much better furnish’d us for a virtuous Conduct, than",
+   "reason": "28 words of Hutcheson's Inquiry Pref.6 in runs of five or more.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes or copies the text.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "Pref.6"
+  },
+  {
+   "id": 8002,
+   "unit": "M1.1.23",
+   "at": [
+    [
+     "t",
+     1042,
+     1209
+    ]
+   ],
+   "family": "H",
+   "work": "Hutcheson, An Inquiry into the Original of our Ideas of Beauty and Virtue (1726)",
+   "locus": "Pref.6",
+   "page": "",
+   "inNote": false,
+   "label": "borrowing",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "by almost as quick and powerful instructions as we have for the preservation of our bodies. He has given us strong affections to be the springs of each virtuous action",
+   "source": "by almost as quick and powerful Instructions, as we have for the preservation of our Bodys. He has made Virtue a lovely Form, to excite our pursuit of it; and has given us strong Affections to be the Springs of each virtuous Action",
+   "reason": "28 words of Hutcheson's Inquiry Pref.6 in runs of five or more.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes or copies the text.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "Pref.6"
+  },
+  {
+   "id": 8003,
+   "unit": "M1.1.23",
+   "at": [
+    [
+     "t",
+     1336,
+     1871
+    ]
+   ],
+   "family": "H",
+   "work": "Hutcheson, An Inquiry into the Original of our Ideas of Beauty and Virtue (1726)",
+   "locus": "II.1.8",
+   "page": "",
+   "inNote": false,
+   "label": "borrowing",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "As the Author of nature has determined us to receive by our outward senses, pleasant or disagreeable ideas of objects, according as they are useful or hurtful to our bodies, and to receive from uniform objects the pleasures of beauty and harmony, to excite us to the pursuit of knowledge, and to reward us for it; in the same manner, he has given us a moral sense to direct our actions, and to give us still nobler pleasures; so that while we are only intending the good of others, we undesignedly promote our own greatest private good",
+   "source": "as the Author of Nature has determin’d us to receive, by our external Senses, pleasant or disagreeable Ideas of Objects, according as they are useful or hurtful to our Bodys; and to receive from uniform Objects the Pleasures of Beauty and Harmony, to excite us to the Pursuit of Knowledge, and to reward us for it; or to be an Argument to us of his Goodness, as the Uniformity it self proves his Existence, whether we had a Sense of Beauty in Uniformity or not: in the same manner he has given us a Moral Sense, to direct our Actions, and to give us still nobler Pleasures; so that while we are only intending the Good of others, we  undesignedly promote our own greatest private Good",
+   "reason": "94 words of Hutcheson's Inquiry II.1.8 in runs of five or more.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes or copies the text.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "II.1.8"
+  },
+  {
+   "id": 8004,
+   "unit": "M1.4.29",
+   "at": [
+    [
+     "t",
+     553,
+     1030
+    ]
+   ],
+   "family": "H",
+   "work": "Hutcheson, An Inquiry into the Original of our Ideas of Beauty and Virtue (1726)",
+   "locus": "II.1.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "custom, education, example, or study, give us new ideas? “They might make us see private advantage  in actions whose uselessness did not at first appear; or give us opinions of some tendency of actions to our detriment, by some nice deductions of reason; or by a rash prejudice, when upon the first view of the action we should have observed no such thing: but they never could have made us apprehend actions as amiable or odious, without any consideration of our own advantage",
+   "source": "Custom, Education, Example, or Study.” These give us no new Ideas: They might make us see Advantage to our selves in Actions whose Usefulness did not at first appear; or give us Opinions of some Tendency of Actions to our Detriment, by some nice Deductions of Reason, or by a rash Prejudice, when upon the first View of the Action we should have observ’d no such thing: but they never could have made us apprehend Actions as amiable or odious, without any Consideration of our own Advantage",
+   "reason": "74 words of Hutcheson's Inquiry II.1.7 in runs of five or more; Turnbull names Hutcheson in a note of the paragraph.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes or copies the text.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "II.1.7"
+  }
+ ]
+}

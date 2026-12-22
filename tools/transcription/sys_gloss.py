@@ -10,7 +10,7 @@
 import sys, os, re, json, glob, collections, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT, WORK
-ED = sys.argv[sys.argv.index('--ed') + 1] if '--ed' in sys.argv else 'hutcheson-system-1755'   # --ed hutcheson-inquiry-1726: the Inquiry (1726), prompt GLOSS_PROMPT_INQ.md
+ED = sys.argv[sys.argv.index('--ed') + 1] if '--ed' in sys.argv else 'hutcheson-system-1755'   # --ed hutcheson-inquiry-1726: the Inquiry (1726), prompt GLOSS_PROMPT_INQ.md; --ed turnbull-principles-1740: Turnbull (1740), GLOSS_PROMPT_TUR.md
 T = json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))
 G = r'[Ͱ-Ͽἀ-῿]'
 GRUN = re.compile(r'(?:' + G + r'[Ͱ-Ͽἀ-῿̀-ͯ’᾽\'·;:,.\sòóàáèéìíùú]*)+')   # Latin letters with accents: misread Greek ones
@@ -98,6 +98,6 @@ else:
     L = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'glosses', 'kind': 'glosses', 'date': DATE,
          'description': "English translations of the Latin and Greek in the text and the notes. "
                         'at: the passage in the unit (part, start, end); lang: ISO 639 code; text: the passage; translation: English; source: the author and work, '
-                        'where Hutcheson names them; note: a doubtful reading. Found by script (tools/transcription/sys_gloss.py); translated by Claude Sonnet; not checked by hand.', 'items': items}
+                        'where %s names them; note: a doubtful reading. Found by script (tools/transcription/sys_gloss.py); translated by Claude Sonnet; not checked by hand.' % ('Turnbull' if ED.startswith('turnbull') else 'Hutcheson'), 'items': items}
     json.dump(L, open(os.path.join(ROOT, 'editions', ED, 'layers', 'glosses.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
     print(dict(st), 'missing', len(set(R) - {x.get('id') for f in glob.glob(D + '/out/g*.json') for x in json.load(open(f)).get('glosses', [])}))
