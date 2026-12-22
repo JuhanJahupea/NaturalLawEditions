@@ -44,12 +44,14 @@ def roman(n):
         while n >= v: out += r; n -= v
     return out
 # the errata of POT10 (scan 284): (page, as printed, as corrected); "Pag. 11. Lin. 22. Mediolanensis Meldensis" and so on
-ERRATA = [('11', 'Mediolanenſis', 'Meldenſis'), ('11', 'Origene', 'origine'), ('17', '§. q.', '§. 9.'), ('38', 'ſpiritualem', 'ſpiritualem poteſtatem'),
+ERRATA = [('11', 'Mediolanenſis', 'Meldenſis'), ('11', 'Origene', 'origine'), ('17', '§ q.', '§ 9.'), ('38', 'ſpiritualem', 'ſpiritualem poteſtatem'),
           ('49', 'exhauthorare', 'exauctorare'), ('52', 'lib. 2.', 'lib. 12.'), ('55', 'incolumen', 'incolumem'), ('88', 'apponeremus', 'opponeremus'),
           ('106', 'in perſona', 'in percuſſione'), ('163', 'lineat', 'liceat'), ('170', 'ſex', 'ſed'), ('195', 'cornubus', 'cornibus'),
-          ('220', 'parculari', 'particulari'), ('230', 'errant', 'errat'), ('239', 'coercerec', 'coercerent'), ('263', 'publicatiane', 'publicatione')]
-ERRLINE = {('11', 'Mediolanenſis'): 22, ('11', 'Origene'): 23, ('17', '§. q.'): 14, ('38', 'ſpiritualem'): 18, ('52', 'lib. 2.'): 17, ('170', 'ſex'): 10,
+          ('220', 'parculari', 'particulari'), ('230', 'errant', 'errat'), ('239', 'coërceret', 'coërcerent'), ('263', 'publicatiane', 'publicatione')]
+ERRLINE = {('11', 'Mediolanenſis'): 22, ('11', 'Origene'): 23, ('17', '§ q.'): 14, ('38', 'ſpiritualem'): 18, ('52', 'lib. 2.'): 17, ('170', 'ſex'): 10,
            ('230', 'errant'): 1, ('106', 'in perſona'): 15}
+# misprinted page and column numbers: the page break gives the right number (the page file keeps the print's)
+TRUE = {'LAI20': {281: '527-528'}, 'POT10': {188: '184', 266: '262'}}
 def pages():
     f = os.path.join(ROOT, 'texts', TID, VOL + '.json')
     if os.path.exists(f): P = json.load(open(f))['pages']
@@ -67,15 +69,16 @@ SENT = 0; key = None; mode = None; head = []
 for p in pages():
     s = int(p['scan']); body = p.get('body', '')
     pg = (p.get('page') or '').strip()
-    printed = pg.replace('-', '–') if pg else '[%d]' % s
+    printed = TRUE.get(VOL, {}).get(s, pg).replace('-', '–') if pg else '[%d]' % s
     if VOL == 'POT10':
         for pa, a0, b0 in ERRATA:
             if pa != pg: continue
             L = body.split('\n'); want = ERRLINE.get((pa, a0))
-            hits = [i for i, ln in enumerate(L) if re.search(r'(?<!\w)' + re.escape(a0) + r'(?!\w)', ln)]
+            rx = (r'(?<!\w)' if a0[0].isalnum() else '') + re.escape(a0) + (r'(?!\w)' if a0[-1].isalnum() else '')
+            hits = [i for i, ln in enumerate(L) if re.search(rx, ln)]
             if want and len(hits) > 1: hits = sorted(hits, key=lambda i: abs(i + 1 - want))[:1]
             if len(hits) == 1:
-                L[hits[0]] = re.sub(r'(?<!\w)' + re.escape(a0) + r'(?!\w)', lambda m: b0, L[hits[0]], count=1); body = '\n'.join(L); nerr += 1
+                L[hits[0]] = re.sub(rx, lambda m: b0, L[hits[0]], count=1); body = '\n'.join(L); nerr += 1
             else: problems.append('scan %d (p. %s): erratum %r found %d times' % (s, pa, a0, len(hits)))
     for ln in body.split('\n'):
         st = ln.strip()
@@ -104,9 +107,9 @@ for p in pages():
         if mode == 'IH':   # "INDEX CAPITVM / HVIVS OPERIS."
             if re.fullmatch(r'(INDEX CAPITVM|HVIVS OPERIS\.)', st): continue
             mode = 'TEXT'
-        if mode == 'SH':   # the italic heading of a testimony, to the line its italics close
+        if mode == 'SH':   # the italic heading of a testimony, to the line where its italics close after a full stop
             head.append(ln); h = '\n'.join(head)
-            if h.count('<i>') <= h.count('</i>') or len(head) > 3:
+            if (h.count('<i>') <= h.count('</i>') and re.sub(r'<[^>]+>', '', h).rstrip().endswith('.')) or len(head) > 3:
                 titles[key] = h; mode = 'TEXT'
                 if not h.lstrip().startswith('<i>'): problems.append('scan %d: heading of %s not in italics' % (s, key))
             continue

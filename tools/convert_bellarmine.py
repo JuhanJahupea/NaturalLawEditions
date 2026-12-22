@@ -12,18 +12,10 @@ ED = {'LAI20': 'bellarmine-de-laicis-1620', 'POT10': 'bellarmine-de-potestate-16
 OUT = os.path.join(ROOT, 'editions', ED)
 MAN = load(os.path.join(OUT, 'edition.json'))
 D = load(DATA)
-OTHER = {'LAI20': 'bellarmine-de-potestate-1610', 'POT10': 'bellarmine-de-laicis-1620'}[VOL]
-TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse and divergence passes
-    ('LAI20', 'bellarmine-de-laicis-1620', 'Robert Bellarmine', 'De laicis sive saecularibus', 'Parisiis [Paris]: Petrus Billaine, 1620 (Disputationes, tom. II)', '1620', 'la',
-     'The bellarmine-de-laicis-1620 edition of this collection.'),
-    ('POT10', 'bellarmine-de-potestate-1610', 'Robert Bellarmine', 'Tractatus de potestate summi pontificis in rebus temporalibus adversus Gulielmum Barclaium',
-     'Romae [Rome]: ex typographia Bartholomaei Zannetti, 1610', '1610', 'la', 'The bellarmine-de-potestate-1610 edition of this collection.'),
-    ('DFI13', 'suarez-defensio-fidei-1613', 'Francisco Suárez', 'Defensio fidei catholicae et apostolicae adversus anglicanae sectae errores',
-     'Conimbricae [Coimbra]: apud Didacum Gomez de Loureyro, 1613', '1613', 'la', 'The suarez-defensio-fidei-1613 edition of this collection.'),
-    ('LEG12', 'suarez-de-legibus-1612', 'Francisco Suárez', 'Tractatus de legibus ac Deo legislatore', 'Conimbricae [Coimbra]: apud Didacum Gomez de Loureyro, 1612', '1612', 'la',
-     'The suarez-de-legibus-1612 edition of this collection.'),
-    ('JBP', 'grotius-de-jure-belli-1646', 'Hugo Grotius', 'De iure belli ac pacis libri tres', 'Amstelaedami [Amsterdam]: Ioannes Blaeu, 1646', '1646', 'la',
-     'The grotius-de-jure-belli-1646 edition of this collection.')]
+from suarez_convert import TEXTS as _ST   # the classical and legal sources and Aquinas, as in the Suárez editions
+TEXTS = [t for t in _ST if t[0] in ('STH', 'CIC', 'SEN', 'DIG', 'INST', 'COD')] + [
+    ('LAI', 'bellarmine-de-laicis-1620', 'Robert Bellarmine', 'De laicis sive saecularibus', 'Paris: Pierre Billaine, 1620 (Disputationes, tom. II)', '1620', 'la',
+     "The bellarmine-de-laicis-1620 edition's transcription (editions/bellarmine-de-laicis-1620/text.json).")]
 TEXTS = [t for t in TEXTS if t[1] != ED]
 EXTRA = {t[1]: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t[1], t[1])} for t in TEXTS if os.path.isdir(os.path.join(ROOT, 'editions', t[1]))}
 

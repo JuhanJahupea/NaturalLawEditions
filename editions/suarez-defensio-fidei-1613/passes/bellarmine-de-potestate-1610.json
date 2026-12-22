@@ -1,0 +1,339 @@
+{
+ "format": "nle-pass/1",
+ "edition": "suarez-defensio-fidei-1613",
+ "text": "bellarmine-de-potestate-1610",
+ "date": "2026-12-22",
+ "textLayer": "The collection's edition bellarmine-de-potestate-1610: vision transcription of the Rome copy of Rome 1610 (texts/bellarmine-de-potestate-1610/).",
+ "table": {
+  "pass": "editions/suarez-defensio-fidei-1613/passes/bellarmine-de-potestate-1610.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/suarez_shared.py; six words for the editions of the collection)",
+   "F": "Near each mention of Bellarmine that no S row covers, word stems against the named work (tools/transcription/suarez_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop"
+  },
+  "description": "Suárez's quotations and paraphrases of Bellarmine's Tractatus de potestate summi pontificis in Defensio fidei (1613). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Bellarmine)"
+ },
+ "rows": [
+  {
+   "id": 9500,
+   "unit": "III.5.5",
+   "at": [
+    [
+     "t",
+     688,
+     736
+    ]
+   ],
+   "family": "B",
+   "work": "Bellarmine, De potestate summi pontificis (1610)",
+   "locus": "XXVII.9",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.3,
+   "status": "possible",
+   "step": "S",
+   "passage": "Data est mihi omnis potestas in cœlo, & in terra",
+   "source": "Data est mihi omnis potestas in cælo, & in terra",
+   "reason": "8 words shared in a run (coverage 0.89).",
+   "links": [],
+   "toUnit": "XXVII.9",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.3,
+    "reason": "Matt 28:18 quoted in both; Bellarmine takes it from Barclay.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 9501,
+   "unit": "III.5.9",
+   "at": [
+    [
+     "t",
+     646,
+     738
+    ]
+   ],
+   "family": "B",
+   "work": "Bellarmine, De potestate summi pontificis (1610)",
+   "locus": "II.5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "S",
+   "passage": "Nec Imperator iura Pontificatus arripuit, nec Pontifex nomen Imperatorium vsurpauit, quoniam",
+   "source": "nec Imperator iura pontificatus arripuit, nec Pontifex nomen imperatorium vsurpauit: quoniam",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.5",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "Nicholas I's words to Michael quoted as in Bellarmine, together with Gelasius to Anastasius.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 9502,
+   "unit": "III.5.9",
+   "at": [
+    [
+     "t",
+     752,
+     814
+    ]
+   ],
+   "family": "B",
+   "work": "Bellarmine, De potestate summi pontificis (1610)",
+   "locus": "II.5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "S",
+   "passage": "actibus proprijs, & dignitatibus distinctis officia potestatis",
+   "source": "actibus proprijs, & dignitatibus distinctis, officia potestatis",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.5",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.55,
+    "reason": "Same Nicholas I passage, repeated with Bellarmine's wording.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 9503,
+   "unit": "III.5.9",
+   "at": [
+    [
+     "t",
+     934,
+     1017
+    ]
+   ],
+   "family": "B",
+   "work": "Bellarmine, De potestate summi pontificis (1610)",
+   "locus": "II.3",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.5,
+   "status": "match",
+   "step": "S",
+   "passage": "quibus principaliter mundus regitur authoritas sacra Pontificum, & Regalis potestas",
+   "source": "quibus principaliter Mundus hic regitur, auctoritas sacra Pontificum, & regalis Potestas",
+   "reason": "7 words shared in a run (coverage 0.78).",
+   "links": [],
+   "toUnit": "II.3",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.5,
+    "reason": "Gelasius's two powers cited as Bellarmine does; the canon is a shared third-author text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 9504,
+   "unit": "III.23.3",
+   "at": [
+    [
+     "t",
+     359,
+     507
+    ]
+   ],
+   "family": "B",
+   "work": "Bellarmine, De potestate summi pontificis (1610)",
+   "locus": "III.17",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Nã & si ampliùs aliquid gloriatus fuero de potestate nostra, quã dedit nobis Dominus in ædificationem, & non in destructionem vestram, non erubescam",
+   "source": "Nam & si amplius gloriatus fuero de potestate nostra, quam dedit nobis Dominus in ædificationem, & non in destructionem, non erubescam",
+   "reason": "19 words shared in a run (coverage 0.90).",
+   "links": [],
+   "toUnit": "III.17",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "2 Cor 10:8 quoted by both on ecclesiastical power.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 9505,
+   "unit": "III.23.14",
+   "at": [
+    [
+     "t",
+     1328,
+     1430
+    ]
+   ],
+   "family": "B",
+   "work": "Bellarmine, De potestate summi pontificis (1610)",
+   "locus": "S6.5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "Apostolica firmiter inhibendo, ne quisquã de cætero sibi tanquã Imperatori, vel Regi pareat, & intẽdat",
+   "source": "Apostolica firmiter inhibendo, ne quisquam de cætero sibi tamquam Imperatori pareat, & intendat",
+   "reason": "10 words shared in a run (coverage 0.71).",
+   "links": [],
+   "toUnit": "S6.5",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Innocent IV's Lyon sentence against Frederick quoted as in Bellarmine.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 9506,
+   "unit": "III.23.14",
+   "at": [
+    [
+     "t",
+     1508,
+     1574
+    ]
+   ],
+   "family": "B",
+   "work": "Bellarmine, De potestate summi pontificis (1610)",
+   "locus": "S6.5",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "Imperatori, vel Regi cõsiliũ, vel auxiliũ pręstiterint, seu fauorẽ",
+   "source": "Imperatori, vel Regi consilium, vel auxilium præstiterint, seu fauorem",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "S6.5",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Same Lyon sentence; clause on consilium and auxilium.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 9507,
+   "unit": "III.23.16",
+   "at": [
+    [
+     "t",
+     419,
+     501
+    ]
+   ],
+   "family": "B",
+   "work": "Bellarmine, De potestate summi pontificis (1610)",
+   "locus": "S6.4",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "S",
+   "passage": "ab Ecclesia terram suã purga re neglexerit ab hæretica fæditate, per metropolitanũ",
+   "source": "ab Ecclesia, terram suam purgare neglexerit ab hæretica fœditate, per Metropolitanum",
+   "reason": "9 words shared in a run (coverage 0.75).",
+   "links": [],
+   "toUnit": "S6.4",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.65,
+    "reason": "Lateran IV canon 3 cited as in Bellarmine.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 9508,
+   "unit": "III.23.16",
+   "at": [
+    [
+     "t",
+     517,
+     694
+    ]
+   ],
+   "family": "B",
+   "work": "Bellarmine, De potestate summi pontificis (1610)",
+   "locus": "S6.4",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "Et si satisfacere neglexerit intra annũ, significetur hoc Sũmo Pontifici, vt ex tunc ipse vasallos ab eius fidelitate denunciet absolutos, & terram exponat catholicis occupandam",
+   "source": "Et si satisfacere contempserit infra annum, significetur hoc summo Pontifici, vt ex tunc ipse Vasallos ab eius fidelitate denunciet absolutos, & terram exponat Catholicis occupandam",
+   "reason": "22 words shared in a run (coverage 0.92).",
+   "links": [],
+   "toUnit": "S6.4",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Lateran IV canon 3 clause on vassals, same wording as Bellarmine.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 9509,
+   "unit": "III.23.22",
+   "at": [
+    [
+     "t",
+     835,
+     900
+    ]
+   ],
+   "family": "B",
+   "work": "Bellarmine, De potestate summi pontificis (1610)",
+   "locus": "V.9",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "ait, Nescitis, quia & Angelos iudicabimus, quanto magis secularia",
+   "source": "ait, Nescitis, quia & Angelos iudicabimus ? quanto magis secularia",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "V.9",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "1 Cor 6:3 quoted by both for the Church's temporal judgment.",
+    "date": "2026-12-22"
+   }
+  }
+ ]
+}

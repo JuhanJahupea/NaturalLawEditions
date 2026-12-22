@@ -1,0 +1,1351 @@
+{
+ "format": "nle-pass/1",
+ "edition": "bellarmine-de-potestate-1610",
+ "text": "aquinas-summa-latin",
+ "date": "2026-12-22",
+ "textLayer": "Corpus Thomisticum (corpusthomisticum.org): the Leonine text (Rome 1891-1892), keyed by Roberto Busa SJ, revised by Enrique Alarcón; I-II qq. 90-97, II-II qq. 1-16, 34-43, 57-60, cut by article part by tools/transcription/aquinas_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/bellarmine-de-potestate-1610/passes/aquinas-summa-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/suarez_shared.py; six words for Bellarmine's own De laicis)",
+   "F": "Near each mention of Aquinas that no S row covers, word stems against the named work (tools/transcription/suarez_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop"
+  },
+  "description": "Bellarmine's quotations and paraphrases of Aquinas's Summa theologiae in the Tractatus de potestate summi pontificis (1610). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Aquinas)"
+ },
+ "rows": [
+  {
+   "id": 6000,
+   "unit": "S1.2",
+   "at": [
+    [
+     "t",
+     210,
+     882
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 10 a. 10 co.",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Considerandũ est, inquit, quod dominium, vel prælatio introducta sunt ex iure humano: distinctio autem fidelium, vel infidelium est de iure diuino: ius autem diuinum quod est ex gratia, non tollit ius humanum, quod est ex naturali ratione: ideò distinctio fidelium, & infidelium secundùm se considerata, non tollit dominium, & prælationem infidelium supra fideles. Potest tamen iustè per sententiam, vel ordinationem Ecclesiæ, auctoritatem Dei habentis, tale ius dominij, vel prælationis tolli: quia infideles meritò suæ infidelitatis merentur potestatem amittere super fideles, qui transferuntur in filios Dei; sed hoc quidem Ecclesia quandoque facit, quandoque non facit",
+   "source": "considerandum est quod dominium et praelatio introducta sunt ex iure humano, distinctio autem fidelium et infidelium est ex iure divino. Ius autem divinum, quod est ex gratia, non tollit ius humanum, quod est ex naturali ratione. Et ideo distinctio fidelium et infidelium, secundum se considerata, non tollit dominium et praelationem infidelium supra fideles. Potest tamen iuste per sententiam vel ordinationem Ecclesiae, auctoritatem Dei habentis, tale ius dominii vel praelationis tolli, quia infideles merito suae infidelitatis merentur potestatem amittere super fideles, qui transferuntur in filios Dei sed hoc quidem Ecclesia quandoque facit, quandoque autem non facit",
+   "reason": "88 words shared in a run (coverage 0.96).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39253"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes ST II-II q.10 a.10 co. at length and names it.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6001,
+   "unit": "S1.2",
+   "at": [
+    [
+     "t",
+     1862,
+     2031
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 60 a. 6 ad 3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ad tertium Potestas, inquit, secularis subditur spirituali, sicut corpus animæ; & ideo non est vsurpatum iudicium, si spiritualis Prælatus se intromittat de temporalibus",
+   "source": "Ad tertium dicendum quod potestas saecularis subditur spirituali sicut corpus animae. Et ideo non est usurpatum iudicium si spiritualis praelatus se intromittat de temporalibus",
+   "reason": "19 words shared in a run (coverage 0.86).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3057.html#41605"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes ST II-II q.60 a.6 ad 3 with citation.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6002,
+   "unit": "S2.1",
+   "at": [
+    [
+     "t",
+     228,
+     260
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 40 a. 2 s. c.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.3,
+   "status": "possible",
+   "step": "S",
+   "passage": "Conuerte gladium tuum in vaginam",
+   "source": "converte gladium tuum in vaginam",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3034.html#40650"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.3,
+    "reason": "Scripture (Matt 26:52) that both texts quote.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6003,
+   "unit": "III.9",
+   "at": [
+    [
+     "t",
+     865,
+     962
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 10 a. 10 s. c.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Audet aliquis vestrum habens negocium aduersus alterum; iudicari apud iniquos, & non apud Sanctos",
+   "source": "audet aliquis vestrum, habens negotium adversus alterum, iudicari apud iniquos, idest infideles, et non apud sanctos",
+   "reason": "12 words shared in a run (coverage 0.92).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39252"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "1 Cor 6:1 quoted by Scripture; Aquinas has it too.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6004,
+   "unit": "III.15",
+   "at": [
+    [
+     "t",
+     848,
+     898
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae I-II",
+   "locus": "ST I-II q. 96 a. 5 s. c.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Omnis anima potestatibus sublimioribus subdita sit",
+   "source": "omnis anima potestatibus sublimioribus subdita sit",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth2095.html#37698"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Rom 13:1 Scripture also quoted by Aquinas.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6005,
+   "unit": "III.17",
+   "at": [
+    [
+     "t",
+     169,
+     219
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae I-II",
+   "locus": "ST I-II q. 96 a. 5 s. c.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Omnis anima potestatibus sublimioribus subdita sit",
+   "source": "omnis anima potestatibus sublimioribus subdita sit",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth2095.html#37698"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Rom 13:1 Scripture also in Aquinas.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6006,
+   "unit": "III.17",
+   "at": [
+    [
+     "t",
+     441,
+     466
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 40 a. 1 co.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "sine causa gladium portat",
+   "source": "sine causa gladium portat",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3034.html#40641"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Rom 13:4 fragment also quoted by Aquinas.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6007,
+   "unit": "III.27",
+   "at": [
+    [
+     "t",
+     668,
+     697
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae I-II",
+   "locus": "ST I-II q. 93 a. 3 ad 2",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "Omnis enim potestas à Deo est",
+   "source": "omnis enim potestas a domino Deo est",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth2093.html#37551"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Rom 13:1 Scripture, in Aquinas and elsewhere.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6008,
+   "unit": "III.29",
+   "at": [
+    [
+     "t",
+     4159,
+     4189
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 12 a. 2 co.",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "S",
+   "passage": "de his qui foris sunt iudicare",
+   "source": "de his qui foris sunt iudicare",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39321"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "Quotes 1 Cor 5:12 as cited in ST II-II q.12 a.2, which the text names.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6009,
+   "unit": "VII.1",
+   "at": [
+    [
+     "t",
+     646,
+     677
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 12 a. 2 ad 1",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "in sui nouitate, nondum habebat",
+   "source": "in sui novitate, nondum habebat",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39322"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes ST II-II q.12 a.2 ad 1 with citation.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6010,
+   "unit": "IX.20",
+   "at": [
+    [
+     "t",
+     36,
+     75
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 10 a. 8 ad 1",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Sinite vtraque crescere vsque ad messem",
+   "source": "sinite utraque crescere usque ad messem",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39237"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Matt 13:30 also treated by Aquinas on heretics; Scripture.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6011,
+   "unit": "IX.20",
+   "at": [
+    [
+     "t",
+     1259,
+     1282
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 15 a. 1 arg. 2",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.3,
+   "status": "possible",
+   "step": "S",
+   "passage": "excæca cor populi huius",
+   "source": "excaeca cor populi huius",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39395"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.3,
+    "reason": "Isaiah 6:10 Scripture, also in Aquinas.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6012,
+   "unit": "XII.3",
+   "at": [
+    [
+     "t",
+     442,
+     491
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae I-II",
+   "locus": "ST I-II q. 96 a. 5 ad 2",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "Subiecti estote omni humanæ creaturæ propter Deum",
+   "source": "subiecti estote omni humanae creaturae, propter Deum",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth2095.html#37701"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "1 Pet 2:13 Scripture also in Aquinas.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6013,
+   "unit": "XIV.3",
+   "at": [
+    [
+     "t",
+     2801,
+     2941
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 40 a. 2 ad 3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "vel ars, vel virtus, ad quam pertinet finis, habet disponere de his, quæ sunt ad finem: bella autem carnalia in populo fideli sunt referenda",
+   "source": "vel ars vel virtus ad quam pertinet finis habet disponere de his quae sunt ad finem. Bella autem carnalia in populo fideli sunt referenda",
+   "reason": "24 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3034.html#40654"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes ST II-II q.40 a.2 ad 3 with citation.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6014,
+   "unit": "XIV.3",
+   "at": [
+    [
+     "t",
+     2962,
+     3075
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 40 a. 2 ad 3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "diuinum, cui Clerici deputantur: & ideò ad Clericos pertinet disponere, & inducere alios ad bellandum bella iusta",
+   "source": "divinum, cui clerici deputantur. Et ideo ad clericos pertinet disponere et inducere alios ad bellandum bella iusta",
+   "reason": "15 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3034.html#40654"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes ST II-II q.40 a.2 ad 3 with citation.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6015,
+   "unit": "XVII.4",
+   "at": [
+    [
+     "t",
+     569,
+     630
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae I-II",
+   "locus": "ST I-II q. 91 a. 6 s. c.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Video aliam legem in membris meis repugnantem legi mentis meæ",
+   "source": "video aliam legem in membris meis, repugnantem legi mentis meae",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth2090.html#37502"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Rom 7:23 Scripture, also in Aquinas.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6016,
+   "unit": "XIX.8",
+   "at": [
+    [
+     "t",
+     1394,
+     1423
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 40 a. 1 arg. 2",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.3,
+   "status": "possible",
+   "step": "S",
+   "passage": "dico vobis non resistere malo",
+   "source": "dico vobis non resistere malo",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3034.html#40637"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.3,
+    "reason": "Matt 5:39 fragment, also in Aquinas.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6017,
+   "unit": "XXI.5",
+   "at": [
+    [
+     "t",
+     754,
+     844
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 10 a. 10 s. c.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "aliquis vestrum negocium habens aduersus alterum iudicari apud iniquos, & non apud Sanctos",
+   "source": "aliquis vestrum, habens negotium adversus alterum, iudicari apud iniquos, idest infideles, et non apud sanctos",
+   "reason": "10 words shared in a run (coverage 0.83).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39252"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "1 Cor 6:1 Scripture, also in Aquinas q.10 a.10.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6018,
+   "unit": "XXI.7",
+   "at": [
+    [
+     "t",
+     611,
+     670
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae I-II",
+   "locus": "ST I-II q. 96 a. 5 s. c.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "omnis anima potestatibus sublimioribus subdita sit: sed non",
+   "source": "omnis anima potestatibus sublimioribus subdita sit. Sed non",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth2095.html#37698"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Rom 13:1 Scripture, shared with Aquinas.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6019,
+   "unit": "XXI.9",
+   "at": [
+    [
+     "t",
+     384,
+     481
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 10 a. 10 s. c.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Audet aliquis vestrum negocium habens aduersus alterum, iudicari apud iniquos, & non apud sanctos",
+   "source": "audet aliquis vestrum, habens negotium adversus alterum, iudicari apud iniquos, idest infideles, et non apud sanctos",
+   "reason": "11 words shared in a run (coverage 0.85).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39252"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "1 Cor 6:1 Scripture, also in Aquinas.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6020,
+   "unit": "XXI.10",
+   "at": [
+    [
+     "t",
+     269,
+     336
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 10 a. 10 co.",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "per sententiam, vel ordinationem Ecclesiæ auctoritatem Dei habentis",
+   "source": "per sententiam vel ordinationem Ecclesiae, auctoritatem Dei habentis",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39253"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Barclay's quote of ST II-II q.10 a.10, which Bellarmine reproduces.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6021,
+   "unit": "XXI.10",
+   "at": [
+    [
+     "t",
+     929,
+     1044
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 10 a. 10 co.",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quia infideles meritò suæ infidelitatis merentur potestatem amittere super fideles, qui transferuntur in filios Dei",
+   "source": "quia infideles merito suae infidelitatis merentur potestatem amittere super fideles, qui transferuntur in filios Dei",
+   "reason": "15 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39253"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes ST II-II q.10 a.10 co.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6022,
+   "unit": "XXI.12",
+   "at": [
+    [
+     "t",
+     800,
+     884
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 10 a. 10 co.",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "suæ infidelitatis potestatem amittere super fideles, qui transferuntur in filios Dei",
+   "source": "suae infidelitatis merentur potestatem amittere super fideles, qui transferuntur in filios Dei",
+   "reason": "11 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39253"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Quotes ST II-II q.10 a.10 co.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6023,
+   "unit": "XXI.16",
+   "at": [
+    [
+     "t",
+     151,
+     226
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 12 a. 2 co.",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "secundùm illud Apostoli. 1.Cor.5. Quid mihi de ijs, qui foris sunt iudicare",
+   "source": "secundum illud apostoli, I ad Cor. V, quid mihi de his qui foris sunt iudicare",
+   "reason": "10 words shared in a run (coverage 0.83).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39321"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Cites 1 Cor 5:12 as in ST II-II q.12 a.2 co., which the passage discusses.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6024,
+   "unit": "XXI.17",
+   "at": [
+    [
+     "t",
+     706,
+     737
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 12 a. 2 co.",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "S",
+   "passage": "de his, qui foris sunt iudicare",
+   "source": "de his qui foris sunt iudicare",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39321"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "Cites 1 Cor 5:12 as read by Thomas in q.12 a.2.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6025,
+   "unit": "XXI.17",
+   "at": [
+    [
+     "t",
+     836,
+     866
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 12 a. 2 ad 2",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "infidelibus, qui nunquam fidem",
+   "source": "infidelibus, qui nunquam fidem",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39323"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Summarises Thomas q.12 a.2 on infidels who never received the faith.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6026,
+   "unit": "XXIII.4",
+   "at": [
+    [
+     "t",
+     439,
+     540
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 10 a. 12 arg. 1",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "quod si infidelis discedit, discedat: non enim seruituti subiectus est frater, aut soror in huiusmodi",
+   "source": "quod si infidelis discedit, discedat, non enim servituti subiectus est frater aut soror in huiusmodi",
+   "reason": "15 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39263"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "1 Cor 7:15 Scripture, also quoted by Aquinas.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6027,
+   "unit": "XXIV.8",
+   "at": [
+    [
+     "t",
+     937,
+     1011
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae I-II",
+   "locus": "ST I-II q. 97 a. 4 co.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.3,
+   "status": "possible",
+   "step": "S",
+   "passage": "Quis putas est fidelis seruus, quem constituit Dominus super familiam suam",
+   "source": "quis, putas, est fidelis dispensator et prudens, quem constituit dominus super familiam suam",
+   "reason": "10 words shared in a run (coverage 0.91).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth2095.html#37740"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.3,
+    "reason": "Gospel saying (Luke 12:42) that Aquinas also quotes; wording differs.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6028,
+   "unit": "XXIV.9",
+   "at": [
+    [
+     "t",
+     196,
+     234
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 34 a. 3 arg. 1",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "Si quis venit ad me, & non odit patrem",
+   "source": "si quis venit ad me et non odit patrem",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3034.html#40468"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Luke 14:26 Scripture, also in Aquinas.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6029,
+   "unit": "XXIV.9",
+   "at": [
+    [
+     "t",
+     284,
+     315
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 34 a. 3 arg. 1",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.3,
+   "status": "possible",
+   "step": "S",
+   "passage": "non potest meus esse discipulus",
+   "source": "non potest meus esse discipulus",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3034.html#40468"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.3,
+    "reason": "Luke 14:26 Scripture, fragment.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6030,
+   "unit": "XXVIII.1",
+   "at": [
+    [
+     "t",
+     481,
+     553
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 10 a. 12 arg. 1",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "non potest, iuxta illud Matth. 19. Quos Deus coniunxit, homo non separet",
+   "source": "non potest solvi per hominem, secundum illud Matth. XIX, quod Deus coniunxit homo non separet",
+   "reason": "9 words shared in a run (coverage 0.82).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39263"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Matt 19:6 Scripture, also in Aquinas.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6031,
+   "unit": "XXXI.10",
+   "at": [
+    [
+     "t",
+     877,
+     902
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae I-II",
+   "locus": "ST I-II q. 96 a. 4 co.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "Deo magis, quàm hominibus",
+   "source": "Deo magis quam hominibus",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth2095.html#37691"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Acts 5:29 Scripture, also in Aquinas.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6032,
+   "unit": "XXXI.12",
+   "at": [
+    [
+     "t",
+     100,
+     134
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 15 a. 1 co.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Noluit intelligere, vt benè ageret",
+   "source": "noluit intelligere ut bene ageret",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39398"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Psalm verse, also in Aquinas.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6033,
+   "unit": "XXXI.13",
+   "at": [
+    [
+     "t",
+     222,
+     270
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 10 a. 10 arg. 1",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "non tantùm bonis, & modestis, sed etiam dyscolis",
+   "source": "non tantum bonis et modestis, sed etiam dyscolis",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39249"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "1 Pet 2:18 Scripture, also in Aquinas.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6034,
+   "unit": "XXXI.20",
+   "at": [
+    [
+     "t",
+     42,
+     84
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 14 a. 4 co.",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Impius cùm in profundum venerit, contemnit",
+   "source": "impius, cum in profundum peccatorum venerit, contemnit",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39389"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Prov 18:3 Scripture, also in Aquinas.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6035,
+   "unit": "XXXIII.5",
+   "at": [
+    [
+     "t",
+     868,
+     1135
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 12 a. 2 s. c.",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "S",
+   "passage": "Nos sanctorum prædecessorum nostrorum statuta tenentes, eos qui excommunicatis fidelitate, aut sacramento constricti sunt, Apostolica auctoritate à iuramẽto absoluimus, & ne sibi fidelitatem obseruent, omnibus modis prohibemus, quousque ipsi ad satisfactionem veniant",
+   "source": "nos, sanctorum praedecessorum statuta tenentes, eos qui excommunicatis fidelitate aut sacramento sunt constricti, apostolica auctoritate a sacramento absolvimus, et ne sibi fidelitatem observent omnibus modis prohibemus, quousque ad satisfactionem veniant",
+   "reason": "25 words shared in a run (coverage 0.81).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39320"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.45,
+    "reason": "Gregory VII canon as in Gratian; Aquinas q.12 a.2 s.c. quotes it too.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6036,
+   "unit": "XXXIII.5",
+   "at": [
+    [
+     "t",
+     1423,
+     1603
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae II-II",
+   "locus": "ST II-II q. 12 a. 2 co.",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Quam cito aliquis per sententiam denunciatur excommunicatus propter apostasiam à fide, ipso facto subditi absoluti sunt à dominio eius, & à fidelitatis iuramento, quo ei tenebantur",
+   "source": "quam cito aliquis per sententiam denuntiatur excommunicatus propter apostasiam a fide, ipso facto eius subditi sunt absoluti a dominio eius et iuramento fidelitatis quo ei tenebantur",
+   "reason": "18 words shared in a run (coverage 0.72).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth3001.html#39321"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes ST II-II q.12 a.2 co. with citation.",
+    "date": "2026-12-22"
+   }
+  }
+ ]
+}
