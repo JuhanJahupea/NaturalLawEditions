@@ -4,7 +4,8 @@
 #  --ed hutcheson-institutio-1745, GLOSS_PROMPT_HUT.md; --ed thomasius-institutiones-1688, GLOSS_PROMPT_THO.md; --ed grotius-de-jure-praedae-1605
 #  and --ed grotius-mare-liberum-1609, GLOSS_PROMPT_PRAEDAE.md; --ed pufendorf-de-habitu-1687, GLOSS_PROMPT_HAB.md; --ed pufendorf-jus-feciale-1695, GLOSS_PROMPT_JFD.md;
 #  --ed hutcheson-logicae-compendium-1778, hutcheson-synopsis-metaphysicae-1744 and hutcheson-de-socialitate-1756, GLOSS_PROMPT_HUTLAT.md;
-#  --ed one of the six Thomasius essays (thomasius-an-haeresis-1697 and others), GLOSS_PROMPT_THOESS.md).
+#  --ed one of the six Thomasius essays (thomasius-an-haeresis-1697 and others), GLOSS_PROMPT_THOESS.md; --ed grotius-de-veritate-1724,
+#  GLOSS_PROMPT_VER.md).
 #  - batches: every run of Greek (three Greek letters or more; spaces, accents and punctuation inside) in the text and the notes of
 #    each unit, with the 300 characters after it (where Grotius usually gives his own Latin version), in batches of about 100 runs:
 #    <dir>/in/gNNN.txt and <dir>/in/gNNN.json (the runs). Prompt: GLOSS_PROMPT_JBP.md.
@@ -33,8 +34,9 @@ LEAD = {'grotius-de-jure-belli-1646': 'Grotius gives his own Latin version after
         'thomasius-kirchengehen-1725': 'Thomasius sometimes gives a German version after the Greek. ',
         'thomasius-religionssachen-1724': 'Thomasius sometimes gives a German version after the Greek. ',
         'thomasius-an-haeresis-1697': 'Thomasius sometimes gives a Latin version after the Greek. ',
-        'thomasius-de-crimine-magiae-1701': 'Thomasius sometimes gives a Latin version after the Greek. '}
-SRC = {'grotius-de-jure-belli-1646': 'Grotius', 'heineccius-elementa-1738': 'Heineccius', 'cumberland-de-legibus-1672': 'Cumberland', 'carmichael-supplementa-1724': 'Carmichael', 'pufendorf-elementorum-1672': 'Pufendorf', 'hutcheson-institutio-1745': 'Hutcheson', 'thomasius-institutiones-1688': 'Thomasius', 'grotius-de-jure-praedae-1605': 'Grotius', 'grotius-mare-liberum-1609': 'Grotius', 'pufendorf-de-habitu-1687': 'Pufendorf', 'pufendorf-jus-feciale-1695': 'Pufendorf', 'hutcheson-logicae-compendium-1778': 'Hutcheson', 'hutcheson-synopsis-metaphysicae-1744': 'Hutcheson', 'hutcheson-de-socialitate-1756': 'Hutcheson'}
+        'thomasius-de-crimine-magiae-1701': 'Thomasius sometimes gives a Latin version after the Greek. ',
+        'grotius-de-veritate-1724': 'Grotius and Le Clerc often give a Latin version after the Greek. '}
+SRC = {'grotius-de-jure-belli-1646': 'Grotius', 'heineccius-elementa-1738': 'Heineccius', 'cumberland-de-legibus-1672': 'Cumberland', 'carmichael-supplementa-1724': 'Carmichael', 'pufendorf-elementorum-1672': 'Pufendorf', 'hutcheson-institutio-1745': 'Hutcheson', 'thomasius-institutiones-1688': 'Thomasius', 'grotius-de-jure-praedae-1605': 'Grotius', 'grotius-mare-liberum-1609': 'Grotius', 'pufendorf-de-habitu-1687': 'Pufendorf', 'pufendorf-jus-feciale-1695': 'Pufendorf', 'hutcheson-logicae-compendium-1778': 'Hutcheson', 'hutcheson-synopsis-metaphysicae-1744': 'Hutcheson', 'hutcheson-de-socialitate-1756': 'Hutcheson', 'grotius-de-veritate-1724': 'Grotius'}
 SRC.update({e: 'Thomasius' for e in LEAD if e.startswith('thomasius-') and e != 'thomasius-institutiones-1688'})
 LANGNAME = {'de': 'German'}.get(json.load(open(os.path.join(ROOT, 'editions', ED, 'edition.json'))).get('lang'), 'Latin')
 T = json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))

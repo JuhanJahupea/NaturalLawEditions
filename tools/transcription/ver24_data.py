@@ -11,15 +11,15 @@
 #  - Titles: a book's heading; a section's heading without its number ("§ VI. Deum esse aeternum ..." gives "Deum esse
 #    aeternum ..."). The heading lines are not in the unit's text.
 #  - Notes (Grotius's annotations and Le Clerc's notes, the latter signed "Clericus" or "Idem"): each with the unit that holds its
-#    call. A call [^n] is matched to the next note marked n in reading order, within twelve scans (the notes run on under
-#    later pages); a note marked
-#    "cont" continues the note before it. A note without a call goes with the unit of the last call; the problems list it.
+#    call. The print numbers the notes of each opening (pages 2k and 2k + 1) from 1 and sets a note on either page of the opening,
+#    before or after its call. A note is matched to the first open call with its number in the same opening, else in the opening
+#    before (a numbered note run on); else it waits for its call later in the opening. A note marked "cont" continues the note before
+#    it. A note without a call goes with the unit of the note before it; the problems list it.
 #    Calls are set in the text as superior figures before their word, as printed.
 #  - Reading text: long s as s, line-end hyphens joined, italics kept, catchwords dropped.
 #  - Page numbers as printed; the front matter has none (its scan in brackets).
 #  - The Naples scan lacks pp. 242 and 260. Their text and notes come from the London reprint of 1755 (texts/<id>/NOU55.json),
-#    inserted after scans 275 and 292, with that copy's page breaks (volume NOU55). A note there marked "next" began on the lost
-#    page; it is held until the call with its number on the following page.
+#    inserted after scans 275 and 292, with that copy's page breaks (volume NOU55); their opening is that of the lost page.
 import sys, os, re, json, glob, collections, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT, WORK
@@ -64,11 +64,28 @@ def put(key, text, vol, s, printed):
         x['pages'].append({'vol': vol, 'scan': s, 'printed': printed})
     if x['raw'] and x['raw'][-1][0] == 't' and x['raw'][-1][2:] == (vol, s): x['raw'][-1] = ('t', x['raw'][-1][1] + '\n' + text, vol, s)
     else: x['raw'].append(('t', text, vol, s))
-key = None; mode = None; book = None; head = []; open_calls = []; last_note = None; loca = 0; lect2 = False; pending = {}
+key = None; mode = None; book = None; head = []; open_calls = []; waiting = []; last_note = None; loca = 0; lect2 = False
+cur_op = None; prev_n = None
+def tail(w):   # a note whose call never came: with the unit of the note before it
+    NOTES[w]['tail'] = True; NOTES[w]['unit'] = NOTES[w - 1]['unit'] if w else key
+    problems.append('scan %d: note %s has no call; with %s' % (NOTES[w]['scan'], NOTES[w]['mark'], NOTES[w]['unit']))
 for p in pages():
     s = int(p['scan']); body = p.get('body', ''); vol = p.get('vol', VOL)
-    pos = SCANS.index(s) if vol == VOL else SCANS.index(p['after'])   # the place in the book's sequence
+    # the opening (verso and recto, pages 2k and 2k + 1): the print numbers the notes of each opening from 1, and sets a note on
+    # either page of it, before or after its call; a note that runs on to the next opening continues there ("cont")
+    n = p.get('for') or (p.get('page') or '').strip()
+    if re.fullmatch(r'\d+', n):
+        n = int(n)
+        if prev_n and n < prev_n: n += 100 * round((prev_n - n) / 100)   # "141" for 241, "159" for 259
+        prev_n = n; op = n // 2
+    else: op = -s   # an unnumbered page is an opening of its own
+    if op != cur_op:
+        for w in [w for w in waiting if NOTES[w]['op'] != op]: waiting.remove(w); tail(w)
+        for j in [j for j in open_calls if NOTES[j]['op'] not in (op, op - 1)]:
+            open_calls.remove(j); problems.append('scan %d: call %s in %s has no note' % (NOTES[j]['scan'], NOTES[j]['mark'], NOTES[j]['unit']))
+        cur_op = op
     printed = (p.get('page') or '').strip() or '[%d]' % s
+    if vol != VOL: printed = '%s (1755 p. %s)' % (p['for'], p['page'])   # a lost page of 1724, from the 1755 reprint
     lines = body.split('\n')
     for i, ln in enumerate(lines, 1):
         st = ln.strip()
@@ -114,11 +131,10 @@ for p in pages():
         if key == 'Lect.1' and re.match(r'EIDEM\b', st): key = 'Lect.2'
         if key.startswith('III.') and re.match(r'(<i>)?ADDENDA A SUPERIORIBUS NOTIS', st): key = 'III.Add'; titles[key] = 'Addenda a superioribus notis'; continue
         def call(mm):
-            global last_note
-            if mm.group(1) in pending:   # a note that began on the page before its call (the supplied pages)
-                NOTES.append({'mark': mm.group(1), 'text': pending.pop(mm.group(1)), 'unit': key, 'scan': s, 'pos': pos}); last_note = len(NOTES) - 1
-            else:
-                NOTES.append({'mark': mm.group(1), 'text': None, 'unit': key, 'scan': s, 'pos': pos}); open_calls.append(len(NOTES) - 1)
+            w = next((w for w in waiting if NOTES[w]['mark'] == mm.group(1)), None)
+            if w is not None:   # its note stood before it in the opening
+                waiting.remove(w); NOTES[w]['unit'] = key; return chr(NBASE + w)
+            NOTES.append({'mark': mm.group(1), 'text': None, 'unit': key, 'scan': s, 'op': op}); open_calls.append(len(NOTES) - 1)
             return chr(NBASE + len(NOTES) - 1)
         ln = re.sub(r'\[\^([0-9*]+)\]', call, ln)
         put(key, ln, vol, s, printed)
@@ -129,18 +145,14 @@ for p in pages():
             a = NOTES[last_note]['text'] or ''
             if a.count('<i>') > a.count('</i>') and tx.lstrip().startswith('<i>'): tx = tx.lstrip()[3:]
             NOTES[last_note]['text'] = (a[:-1] + tx.lstrip()) if re.search(r'\w-$', a) else (a + ' ' + tx).strip(); continue
-        if nt.get('next'): pending[mk] = tx; continue
         if mk.startswith('Ad Not'):   # the addenda to the notes of Book III (scan 224)
-            NOTES.append({'mark': mk, 'text': tx, 'unit': 'III.Add', 'scan': s, 'pos': pos}); last_note = len(NOTES) - 1; continue
-        for j in [j for j in open_calls if pos - NOTES[j]['pos'] > 12]:   # a call whose note never came
-            open_calls.remove(j); problems.append('scan %d: call %s in %s has no note' % (NOTES[j]['scan'], NOTES[j]['mark'], NOTES[j]['unit']))
-        j = next((j for j in open_calls if NOTES[j]['mark'] == mk), None)
-        if j is None:
-            u = NOTES[last_note]['unit'] if last_note is not None else key
-            problems.append('scan %d: note %s has no call; with %s' % (s, mk, u))
-            NOTES.append({'mark': mk, 'text': tx, 'unit': u, 'scan': s, 'pos': pos, 'tail': True}); last_note = len(NOTES) - 1; continue
+            NOTES.append({'mark': mk, 'text': tx, 'unit': 'III.Add', 'scan': s, 'op': op}); last_note = len(NOTES) - 1; continue
+        j = next((j for j in open_calls if NOTES[j]['mark'] == mk and NOTES[j]['op'] == op), None)
+        if j is None: j = next((j for j in open_calls if NOTES[j]['mark'] == mk), None)   # a numbered note run on from the opening before
+        if j is None:   # its call follows in the opening
+            NOTES.append({'mark': mk, 'text': tx, 'unit': key, 'scan': s, 'op': op}); waiting.append(len(NOTES) - 1); last_note = len(NOTES) - 1; continue
         open_calls.remove(j); NOTES[j]['text'] = tx; last_note = j
-for k in pending: problems.append('a note %s that waits for its call never found it' % k)
+for w in waiting: tail(w)
 for j in open_calls: problems.append('scan %d: call %s in %s has no note' % (NOTES[j]['scan'], NOTES[j]['mark'], NOTES[j]['unit']))
 # ---------- html ----------
 def to_html(x):
