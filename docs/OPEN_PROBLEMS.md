@@ -2,6 +2,19 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Bayle, *Commentaire philosophique* 1686–1688 (version 1.0, 2026-12-22)
+
+- The Toronto tome I repeats pp. 26–27 and lacks pp. 28–29. Those two pages come from the EEBO copy (microfilm, stained).
+- Letters lost in the gutter (Suplément pp. 74 and 366) and under a stain (tome II p. 255) come from the edition of Rotterdam 1713. It is posthumous; the supplied letters rest on its agreement with the visible ones.
+- The second reader's accent changes were put to a vote against archive.org's OCR: 85 were turned down. Where the OCR is wrong in the same way as the first reader, a wrong accent stays.
+- The reading text makes the print's spacing before punctuation regular. The transcription keeps it.
+- Part III's extract XXIV is printed XXVI (scan 172); the units keep the sequence. A note on BAY87 scan 144 has no call; it stands with III.20.1.
+- The errata of the Suplément read "alice" for one word of p. 157; it was taken as "allée", which the text already prints. The correction adds the words the errata give.
+- The Greek of BAY86A scan 50 and BAY86B scan 379 is read from worn type.
+- The English layer leaves out the notes of the translation of 1708 (marked * in the OLL text) with the editors' notes. Le Libraire au lecteur, the letter and preface of Part III, the title pages and the tables have no English.
+- Bayle's sources (Augustine's letters, the Fathers, Maimbourg, the controversy of the 1680s) are not in the collection. Locke's *Epistola de tolerantia* (1689) is not in the collection either.
+- `tools/link_editions.py` was not run (see the entry below). The `dating` headers of the two Barbeyrac tables were set by `tools/source_dating.py` alone.
+
 ## Bellarmine, *De laicis* 1620 and *Tractatus de potestate summi pontificis* 1610 (version 1.0, 2026-12-22)
 
 - *De officio primario summi pontificis* (the memorandum to Clement VIII) is not done. Liberty Fund prints it from Le Bachelet's *Auctarium Bellarminianum* (Paris 1913). No scan is on archive.org; Gallica and HathiTrust refuse this session.

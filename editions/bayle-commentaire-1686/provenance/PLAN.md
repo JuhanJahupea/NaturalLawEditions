@@ -34,9 +34,16 @@ The Online Library of Liberty XML of title 163 (`Bayle_1302.xml`, from `oll-reso
 
 - [x] 0. Witness: base print, scans, page count, Liberty Fund's copy text
 - [x] 1. Transcription and second reader; QC report (`texts/bayle-commentaire-1686/README.md`)
-- [ ] 2. Units, ids, title pages; English layer
-- [ ] 3. Sources
-- [ ] 4. Reuse passes; incoming links
-- [ ] 5. Divergences
-- [ ] 6. Glosses
-- [ ] 7. Changelog, catalogue, checks, PR
+- [x] 2. Units, ids, title pages; English layer (`tools/transcription/bay_data.py`, `bay_edition.py`, `tools/convert_bayle.py`, `en_align_bay.py`)
+- [x] 3. Sources: none in the collection. Bayle's sources are Augustine's letters, the Fathers and the controversy of the 1680s (Maimbourg, Arnauld, the *Conformité de la conduite de l'Église de France*); the collection holds none of them.
+- [x] 4. Reuse passes; incoming links (`tools/transcription/bay_reuse.py`): content-word 5-grams of every unit against every edition and the French corpora of Barbeyrac (GRO24, PUF34, DEV56). 16 candidates, read by Claude Opus. Kept: Barbeyrac's preface to Pufendorf quotes the Suplément twice (IV.29.9, IV.29.10), his note to Grotius II.20.50 once (IV.30.2); Bayle shares Jerome on Daniel 6 with Grotius II.20.51 (possible). Dropped: verses and sayings both quote from a common source (Virgil, Terence, Publilius Syrus, Montaigne, Acts 5.29, the golden rule, Augustine's letters in Bellarmine). Barbeyrac's texts are later: the tables are `derivative` and carry a `dating` header.
+- [x] 5. Divergences: none. No source of the collection gives a passage Bayle paraphrases.
+- [x] 6. Glosses: none. The English layer translates Bayle's Latin and Greek quotations.
+- [x] 7. Changelog, catalogue, checks, PR
+
+## Notes
+
+- Spacing: the print sets a space before most punctuation and none after some commas; the reading text makes it regular (`reading()` in `bay_data.py`). The transcription keeps the print's spacing.
+- Accents: the second reader changed accents against the first reading; a vote against archive.org's OCR (`tools/transcription/bay_accent_vote.py`) kept a change only where the OCR does not side with the first reading.
+- Misprints kept in the transcription and corrected in the units: the page numbers 108 for 208 (tome II) and 64 for 164 (Suplément); Part III's extract XXIV is printed XXVI (scan 172) and keeps its place in the sequence.
+- Open: BAY87 scan 144 has a note with no call (it goes with III.20.1); the Greek on BAY86A scan 50 and BAY86B scan 379 is read from worn type.

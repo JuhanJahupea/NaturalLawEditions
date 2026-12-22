@@ -12,7 +12,14 @@ ED = 'bayle-commentaire-1686'
 OUT = os.path.join(ROOT, 'editions', ED)
 MAN = load(os.path.join(OUT, 'edition.json'))
 D = load(DATA)
-TEXTS = []   # (siglum, text id, author, title, imprint, date, lang, layer): none yet
+TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer)
+    ('PUF34', 'pufendorf-barbeyrac-1734', 'Samuel Pufendorf', 'Le droit de la nature et des gens, trad. Jean Barbeyrac', 'Amsterdam, 1734. 2 vols', '1734', 'fr',
+     "Vision transcription of the archive.org scans. Barbeyrac's preface and notes are credited to Barbeyrac (family Bb)."),
+    ('GRO24', 'grotius-barbeyrac-1724', 'Hugo Grotius', 'Le droit de la guerre et de la paix, trad. Jean Barbeyrac', 'Amsterdam, 1724. 2 vols', '1724', 'fr',
+     "Vision transcription of the archive.org scans. Barbeyrac's notes are credited to Barbeyrac (family Bb)."),
+    ('JBP46', 'grotius-de-jure-belli-1646', 'Hugo Grotius', 'De iure belli ac pacis libri tres', 'Amstelaedami [Amsterdam]: Ioannes Blaeu, 1646', '1646', 'la',
+     'The grotius-de-jure-belli-1646 edition of this collection.'),
+]
 EXTRA = {t[1]: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t[1], t[1])} for t in TEXTS if os.path.isdir(os.path.join(ROOT, 'editions', t[1]))}
 
 def title(v):
@@ -50,7 +57,8 @@ entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'author
 used = {c['to'] for c in cat_reuse} | {d['text'] for d in div}
 update_catalogue(entry, [t for t in TX if t['id'] in used], cat_reuse)
 p = os.path.join(OUT, 'edition.json'); MAN = load(p)
-MAN['reuse'] = {'baseTag': 'Bayle', 'sourceLabel': 'source', 'families': [{'key': 'B', 'label': 'Bayle', 'color': '#2f5d50', 'dark': '#8fd1bd'}]}
+MAN['reuse'] = {'baseTag': 'Bayle', 'sourceLabel': 'source', 'families': [{'key': 'B', 'label': 'Bayle', 'color': '#2f5d50', 'dark': '#8fd1bd'},
+    {'key': 'Bb', 'label': 'Barbeyrac', 'color': '#8a5a00', 'dark': '#e3b65a'}, {'key': 'G', 'label': 'Grotius', 'color': '#2f6b4f', 'dark': '#7cc4a0'}]}
 with open(p, 'w', encoding='utf-8') as f: json.dump(MAN, f, ensure_ascii=False, indent=1); f.write('\n')
 print('units', len(X.units), dict(collections.Counter(u['div'] for u in X.units)), 'pb', sum(len(u.get('pb', [])) for u in X.units),
       'notes', sum(len(u.get('notes', [])) for u in X.units))
