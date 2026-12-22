@@ -2,6 +2,15 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Grotius, *De veritate religionis christianae*, ed. Le Clerc 1724 (version 1.0, 2026-12-22)
+
+- The Naples copy lacks pp. 242 and 260. Their text comes from the London reprint of 1755, which prints Le Clerc's preface of 1724; its notes carry the numbers the 1724 opening would give them, inferred. Two blotted words of the 1755 copy are read from the Leipzig edition of 1726 and marked "[?]". A second copy of 1724 would settle both pages.
+- The English layer is the London printing of 1829 from the Christian Classics Ethereal Library. Liberty Fund prints Clarke's text of 1743. The two were compared only in sample passages.
+- The dedication "Veritatis et virtutis amantibus", the Analysis, the addenda to the notes, the printer's address and the Loca praetermissa have no English. Clarke's dedication to Tenison and his preface have no Latin.
+- 53 marks of doubt remain, most in the Greek of the notes. The second readers left some abbreviated Greek article endings and italic æ/a as the first readers had them (remarks in `work/tr/VER24_check/`, not kept in the repository).
+- Grotius's own edition (Paris 1640) is not transcribed. Readings of Grotius's text are not checked against it.
+- `tools/link_editions.py` was not run (see the entry below). The `dating` header of the table against *De iure belli ac pacis* was set by `tools/source_dating.py` alone.
+
 ## Thomasius, six essays on church and state, 1697–1725 (version 1.0, 2026-12-22)
 
 - The *Mittel-Dingen* rests on the German of 1705. Liberty Fund's Essay 2 translates the Latin disputation *De jure principis circa adiaphora* (Halle 1695) with the German. No copy of the Latin is on archive.org; HathiTrust, Google Books and MDZ are closed to this session.

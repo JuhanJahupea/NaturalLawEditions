@@ -1,6 +1,7 @@
 # praedae_div.py: the divergence layers of Grotius's Mare liberum (Leiden 1609; base ml) against his De jure praedae
 # (1604-1605, ed. Hamaker 1868: DJP), and of his De iure belli ac pacis (Amsterdam 1646; base jbp) against both, as
-# tools/transcription/tho_div.py does for Thomasius. The question is where Grotius answers a question of his earlier work differently.
+# tools/transcription/tho_div.py does for Thomasius; and of De veritate religionis christianae (1724; base ver, Books I-VI with
+# Grotius's and Le Clerc's notes) against De iure belli ac pacis (prompts LEAN_DIV_SCREEN_PROMPT_VER.md, LEAN_DIV_VERIFY_PROMPT_VER.md). The question is where Grotius answers a question of his earlier work differently.
 #   praedae_div.py <base> screen <out dir> [units per batch]: screen batches (LEAN_DIV_SCREEN_PROMPT_PRAEDAE.md). Candidates of a unit:
 #     the source sections of its reuse rows (the pass files); and, for the TOP units most like a source section by vocabulary
 #     (tf-idf of word stems, cosine; every unit for ml), the source section most like it. At most 3, each cut at 4000 characters.
@@ -16,13 +17,16 @@ BASE, MODE = sys.argv[1], sys.argv[2]
 CONF = {'ml': {'ed': 'grotius-mare-liberum-1609', 'src': ('DJP',), 'top': 10 ** 6, 'skip': ('Tit', 'Cap'),
                'name': 'GROTIUS, MARE LIBERUM (Leiden 1609)', 'short': 'Mare liberum'},
         'jbp': {'ed': 'grotius-de-jure-belli-1646', 'src': ('DJP', 'ML'), 'top': 100, 'skip': (),
-                'name': 'GROTIUS, DE IURE BELLI AC PACIS (Amsterdam 1646)', 'short': 'De iure belli ac pacis'}}[BASE]
+                'name': 'GROTIUS, DE IURE BELLI AC PACIS (Amsterdam 1646)', 'short': 'De iure belli ac pacis'},
+        'ver': {'ed': 'grotius-de-veritate-1724', 'src': ('JBP',), 'top': 40, 'skip': ('Tit', 'Ded', 'Lect', 'Big', 'Anal', 'Typ', 'Loca', 'El', 'In', 'Test'),
+                'name': "GROTIUS, DE VERITATE RELIGIONIS CHRISTIANAE (Le Clerc's edition, The Hague 1724)", 'short': 'De veritate'}}[BASE]
 ED = CONF['ed']
 U = {u['id']: u for u in json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))['units']
      if u.get('text') and u['kind'] not in ('heading', 'front') and u['div'] not in CONF['skip']}
-TID = {'DJP': 'grotius-de-jure-praedae-1605', 'ML': 'grotius-mare-liberum-1609'}
-NAME = {'DJP': 'Grotius, De jure praedae commentarius (manuscript of 1604-1605, ed. Hamaker 1868)', 'ML': 'Grotius, Mare liberum (Leiden 1609)'}
-TITLE = {'DJP': 'De jure praedae', 'ML': 'Mare liberum'}
+TID = {'DJP': 'grotius-de-jure-praedae-1605', 'ML': 'grotius-mare-liberum-1609', 'JBP': 'grotius-de-jure-belli-1646'}
+NAME = {'DJP': 'Grotius, De jure praedae commentarius (manuscript of 1604-1605, ed. Hamaker 1868)', 'ML': 'Grotius, Mare liberum (Leiden 1609)',
+        'JBP': 'Grotius, De iure belli ac pacis (Amsterdam 1646)'}
+TITLE = {'DJP': 'De jure praedae', 'ML': 'Mare liberum', 'JBP': 'De iure belli ac pacis'}
 SEG = {}
 for k in CONF['src']:
     for u in json.load(open(os.path.join(ROOT, 'editions', TID[k], 'text.json')))['units']:
@@ -120,8 +124,10 @@ print(len(items), 'items', dict(collections.Counter(d['relation'] for d in items
       'by source', dict(collections.Counter(d['text'] for d in items)), 'dropped', dict(fails))
 if '--write' in sys.argv:
     SRC = {'DJP': "Grotius, De jure praedae commentarius (1604-1605, ed. Hamaker 1868), the collection's Latin edition",
-           'ML': "Grotius, Mare liberum (Leiden 1609), the collection's Latin edition"}
-    how = {'ml': 'every section of Mare liberum', 'jbp': 'the sections that reuse it and the %d sections that share the most vocabulary with it' % CONF['top']}[BASE]
+           'ML': "Grotius, Mare liberum (Leiden 1609), the collection's Latin edition",
+           'JBP': "Grotius, De iure belli ac pacis (Amsterdam 1646), the collection's Latin edition"}
+    how = {'ml': 'every section of Mare liberum', 'jbp': 'the sections that reuse it and the %d sections that share the most vocabulary with it' % CONF['top'],
+           'ver': 'the sections of Books I-VI that reuse it and the %d that share the most vocabulary with it' % CONF['top']}[BASE]
     for k in CONF['src']:
         its = [d for d in items if d['text'] == TID[k]]
         if not its: continue

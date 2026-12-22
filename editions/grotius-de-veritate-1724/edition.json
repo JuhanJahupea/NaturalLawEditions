@@ -26,6 +26,18 @@
     "label": "Grotius",
     "color": "#2f6b4f",
     "dark": "#7cc4a0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "S",
+    "label": "Seneca",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea"
    }
   ]
  },
@@ -269,6 +281,14 @@
    "label": "English",
    "panelNote": "The Truth of the Christian Religion, translated by John Clarke, with Le Clerc's notes and additions, as printed in London (William Baynes) 1829, from the Christian Classics Ethereal Library (ccel.org), p. {page}. Clarke's preface and his dedication to Archbishop Tenison are left out. Sentence alignment by machine.",
    "toggle": false
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Greek in the Latin. Dotted underline in the text: hover to read; the list follows each section."
   }
  ]
 }

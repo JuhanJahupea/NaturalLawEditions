@@ -1,0 +1,595 @@
+{
+ "format": "nle-pass/1",
+ "edition": "grotius-de-veritate-1724",
+ "text": "grotius-de-jure-belli-1646",
+ "date": "2026-12-22",
+ "textLayer": "The collection's edition grotius-de-jure-belli-1646: vision transcription of the Naples copy of Amsterdam 1646 (texts/grotius-de-jure-belli-1646/).",
+ "table": {
+  "pass": "editions/grotius-de-veritate-1724/passes/grotius-de-jure-belli-1646.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/praedae_shared.py)",
+   "F": "Near each mention of Grotius that no S row covers, word stems against the named work (tools/transcription/praedae_shared.py); every F row read by the second reader",
+   "K": "Read again by Claude Sonnet, every row: keep, weak (possible) or drop"
+  },
+  "description": "Grotius's and Le Clerc's quotations and paraphrases of his own De iure belli ac pacis in De veritate religionis christianae (Le Clerc's edition, 1724). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Grotius)"
+ },
+ "rows": [
+  {
+   "id": 1500,
+   "unit": "I.2",
+   "at": [
+    [
+     "t",
+     1353,
+     1387
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.19.2",
+   "page": "",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.33,
+   "status": "possible",
+   "step": "S",
+   "passage": "à primis humani generis parentibus",
+   "source": "à primis humani generis parentibus",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.19.2",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.33,
+    "reason": "Short phrase about the first parents of mankind, used in a different sense.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 1501,
+   "unit": "I.7",
+   "at": [
+    [
+     "n8",
+     2487,
+     2601
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.2.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "S",
+   "passage": "Vetustissimi mortalium nulla adhuc mala libidine, sine probro, scelere, eoque sine pœna aut coërcitionibus agebant",
+   "source": "Vetustissimi mortalium, inquit Tacitus, * nulla adhuc mala libidine, sine probro, scelere, eoque sine pœna aut coercitionibus agebant",
+   "reason": "15 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.2.2",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.45,
+    "reason": "Same Tacitus Annals sentence quoted by both, but it is a third-author line.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 1502,
+   "unit": "I.16",
+   "at": [
+    [
+     "n20",
+     778,
+     991
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.19.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "mortuos gremio tegi: Res unde quæque sumpserat primordium, Eo recipitur. Spiritus cœlo redit, Corpusque terræ: jure, nec enim mancupi, Sed brevis ad ævi tempus utendum datur, Mox Terra repetit ipsa quod nutriverat",
+   "source": "mortuos gremio tegi : Res unde quæque sumpserat primordium Eo recipitur : spiritus cœlo redit Corpusque terra : jure nec enim mancupi, Sed brevis ad ævi tempus utendum datur : Mox terra repetit ipsa quod nutriverat",
+   "reason": "31 words shared in a run (coverage 0.97).",
+   "links": [],
+   "toUnit": "II.19.2",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Grotius's Euripides Supplices verses repeated verbatim from his own DIBP note.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 1503,
+   "unit": "I.16",
+   "at": [
+    [
+     "n47",
+     129,
+     192
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.2.2 note",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Exstinctis pariter feris, in quarum homines ingenia transierant",
+   "source": "exstinctis pariter feris in quarum homines ingenia transierant",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.2.2",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Same Seneca Naturales quaestiones phrase in Grotius's note, repeated.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 1504,
+   "unit": "I.16",
+   "at": [
+    [
+     "n5",
+     4534,
+     4823
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.11 note",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.45,
+   "status": "possible",
+   "step": "S",
+   "passage": "Satyra XV. ——— atque adeo venerabile soli Sortiti ingenium, divinorumque capaces, Atque exercendis capiendisque artibus apti, Sensum à cœlesti demissum traximus arce, Cujus egent prona & terram spectantia, Mundi Principio indulsit communis conditor illis Tantum animas, nobis animum quoque",
+   "source": "Satyra XV : venerabile soli Sortiti ingenium divinorumque capaces, Atque exercendis capiendisque artibus apti, Sensum è cælesti demissum traximus arce, Cujus egent prona & terram spectantia. Mundi Principio indulsit communis conditor illis Tantum animas, nobis animum quoque",
+   "reason": "33 words shared in a run (coverage 0.89).",
+   "links": [],
+   "toUnit": "I.1.11",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.45,
+    "reason": "Juvenal Satire XV lines quoted by both Grotius texts, so a third-author line.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 1505,
+   "unit": "II.2",
+   "at": [
+    [
+     "n2",
+     250,
+     310
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.20.49",
+   "page": "",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "ne furta, ne latrocinia, ne adulteria committerent, ne fidem",
+   "source": "ne furta, ne latrocinia committant, ne fidem",
+   "reason": "6 words shared in a run (coverage 0.67).",
+   "links": [],
+   "toUnit": "II.20.49",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Same paraphrase of Pliny's letter (no thefts, robberies, breach of faith) as in DIBP.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 1506,
+   "unit": "II.12",
+   "at": [
+    [
+     "n5",
+     2445,
+     2492
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.15.5 note",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "de Tyrrhenis: Servium ad VIII. & X. Æneïdos: de",
+   "source": "de Tyrrhenis scriptum est Servio ad VIII & X Æneidos, & de",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [],
+   "toUnit": "II.15.5",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Grotius repeats his own reference to Servius on the Tyrrhenians.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 1507,
+   "unit": "II.13",
+   "at": [
+    [
+     "n6",
+     304,
+     356
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.5.12 note",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Mos nobis patrius eodem tempore plures habere uxores",
+   "source": "Mos nobis patrius, eodem tempore plures habere uxores",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.5.12",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Grotius's Latin rendering of Josephus repeated exactly.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 1508,
+   "unit": "II.18",
+   "at": [
+    [
+     "n38",
+     158,
+     312
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.4.7",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.42,
+   "status": "possible",
+   "step": "S",
+   "passage": "sumus, & vestra omnia implevimus, urbes, in- sulas, castella, municipia, conciliabula, castra ipsa, tribus, decurias, palatium, senatum, forum. Sola vobis",
+   "source": "sumus, & vestra omnia implevimus, urbes, insulas, castella, municipia, conciliabula, castra ipsa, tribus, decurias, palatium, senatum, forum : sola vobis",
+   "reason": "17 words shared in a run (coverage 0.89).",
+   "links": [],
+   "toUnit": "I.4.7",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.42,
+    "reason": "Tertullian Apologeticum line; third-author quotation, link to DIBP uncertain.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 1509,
+   "unit": "II.19",
+   "at": [
+    [
+     "n3",
+     77,
+     112
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.7.8",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Generis nemo sibi conscius ipse est",
+   "source": "Generis nemo sibi conscius ipse est",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.7.8",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Grotius's Latin rendering of Homer repeated exactly.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 1510,
+   "unit": "IV.12",
+   "at": [
+    [
+     "n3",
+     257,
+     379
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.5.12 note",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "non etenim decet Vnum imperare feminis binis virum: Contentus uno conjugis vivat toro, Quicumque cupiet rite curatam domum",
+   "source": "non etenim decet Vnum imperare feminis geminis virum : Contentus uno conjugis vivat toro, Quicunque cupiet rite curatam domum",
+   "reason": "16 words shared in a run (coverage 0.89).",
+   "links": [],
+   "toUnit": "II.5.12",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Grotius's Latin version of Euripides repeated almost exactly.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 1511,
+   "unit": "IV.12",
+   "at": [
+    [
+     "n7",
+     117,
+     198
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.13.21",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "non jurandum per deos: quemque enim id curare debere, ut nec jurato sibi credatur",
+   "source": "non jurandum per Deos : quemque enim id curare debere, * ut nec jurato sibi credatur",
+   "reason": "14 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.13.21",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Grotius's Latin of the Pythagorean saying repeated exactly.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 1512,
+   "unit": "IV.12",
+   "at": [
+    [
+     "n7",
+     429,
+     466
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.13.21 note",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Nolo te adigere jurejurando, ut malum",
+   "source": "Nolo te adigere jurejurando ut malum",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.13.21",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Grotius's Latin of Sophocles repeated exactly.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 1513,
+   "unit": "IV.12",
+   "at": [
+    [
+     "n8",
+     319,
+     356
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.2.8",
+   "page": "",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "Satis est populis fluviusque Ceresque",
+   "source": "satis est populis fluviusque Ceresque",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.2.8",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Lucan's line, a third-author quotation; link to DIBP uncertain.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 1514,
+   "unit": "V.14",
+   "at": [
+    [
+     "n10",
+     81,
+     338
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.9.3 note",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Philo de Mundo: Οὐ γὰρ δήποθεν οὗ πάντα μέρη φθείρεται, φθαρτόν ἐστιν ἐκεῖνο, ἀλλ᾽ οὗ πάντα τὰ μέρη ἅμα καὶ ἐν τ᾽ αὐτῷ αἰθέρα κατὰ τὸν αὐτὸν χρόνον. Non cujus partes pereunt utique interitui obnoxium est, sed cujus omnes partes simul & eodem tempore pereunt",
+   "source": "Philo de Mundo : οὐ γὰρ δήπουθεν οὗ πάντα μέρη φθείρεται, φθαρτὸν ἐστὶν ἐκεῖνο, ἀλλ᾽ οὗ πάντα τὰ μέρη ἅμα καὶ ἐν ταὐτῷ ἀθρόα κατὰ τὸν αὐτὸν χρόνον. Non cujus partes pereunt utique interitui obnoxium est, sed cujus omnes partes simul & eodem tempore pereunt",
+   "reason": "19 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.9.3",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Philo De mundo quotation with Grotius's Latin repeated exactly.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 1515,
+   "unit": "V.18",
+   "at": [
+    [
+     "n0",
+     152,
+     186
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.20.29 note",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "S",
+   "passage": "Cur obscurum sit Vetus Testamentum",
+   "source": "cur obscurum sit vetus testamentum",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.20.29",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "Grotius repeats his reference to Chrysostom's homily on why the Old Testament is obscure.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 1516,
+   "unit": "VI.1",
+   "at": [
+    [
+     "n0",
+     196,
+     240
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.20.49 note",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Christianam Religionem absolutam & simplicem",
+   "source": "Christianam religionem absolutam & simplicem",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.20.49",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Ammianus phrase on the Christian religion repeated from the DIBP note.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 1517,
+   "unit": "VI.1",
+   "at": [
+    [
+     "n2",
+     108,
+     189
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.24.9 note",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "dictum apud Zonaram: Μὴ δεῖν ὅπλα βασιλέα κινεῖν, ἕως εἰρηνεύειν ἐξόν. Non debere",
+   "source": "dictum apud Zonaram : μὴ δεῖν ὅπλα βασιλέα κινεῖν, ἕως εἰρηνεύειν ἐξόν. Non debere",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.24.9",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Marcian's saying from Zonaras repeated with the same Latin.",
+    "date": "2026-12-22"
+   }
+  }
+ ]
+}

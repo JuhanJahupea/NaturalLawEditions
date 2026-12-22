@@ -59,6 +59,11 @@ DATING = {
         'work': "Hutcheson, Philosophiae moralis institutio compendiaria (1742; the edition of 1745)",
         'note': "The Synopsis metaphysicae and the Institutio both first appeared at Glasgow in 1742, for the same course; the collection "
                 "holds the Synopsis of 1744 and the Institutio of 1745. The rows show the wording the two share, not which came first."},
+    ('grotius-de-veritate-1724', 'grotius-de-jure-belli-1646'): {
+        'work': "Grotius, De iure belli ac pacis (1625; Grotius's notes 1642; the edition of 1646)",
+        'note': "The text of De iure belli ac pacis first appeared in 1625, before the Latin De veritate (1627). Grotius's notes to it "
+                "first appeared in 1642, after his annotations to De veritate (Paris 1640). Where a row's source is a note of De iure "
+                "belli ac pacis, the De veritate note is the earlier: the rows show where the two sets of notes repeat each other."},
 }
 
 

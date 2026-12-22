@@ -29,10 +29,21 @@ Base: the edition of 1724. It is the text Liberty Fund translates, and it is com
 ## Checklist
 
 - [x] 0. Witness: base print, scans, page count, Liberty Fund's copy text
-- [ ] 1. Transcription and second reader; QC report
-- [ ] 2. Units, ids, title pages; English layer
-- [ ] 3. Sources
-- [ ] 4. Reuse passes; incoming links
-- [ ] 5. Divergences
-- [ ] 6. Glosses
-- [ ] 7. Changelog, catalogue, checks, PR
+- [x] 1. Transcription and second reader; QC report
+- [x] 2. Units, ids, title pages; English layer
+- [x] 3. Sources
+- [x] 4. Reuse passes; incoming links
+- [x] 5. Divergences
+- [x] 6. Glosses
+- [x] 7. Changelog, catalogue, checks, PR
+
+## Steps 1–7 (2026-12-22)
+
+- Transcription (`texts/grotius-de-veritate-1724/README.md`): 398 pages read by Claude Sonnet, all read again by Claude Opus (701 line corrections; the notes of 271 pages read again whole, most of them for the Greek). 53 marks of doubt remain.
+- Lost pages: the Naples copy lacks pp. 242 and 260. Their text and notes come from the London reprint of 1755 (Nourse; archive.org hugogrotiusdeve00clergoog), which prints Le Clerc's preface of 1724 (`texts/grotius-de-veritate-1724/NOU55.json`). The page breaks there link to that copy.
+- Notes: the print numbers them by opening (verso and recto) and may set a note on the page before its call. `tools/transcription/ver24_data.py` matches each note within its opening. All 920 notes find their calls.
+- Units: 145 (Tit; Ded; Lect.1–2; Big; Anal; I.1–VI.11; III.Add, the addenda to the notes; Typ; Loca.1–8; El.1–13; In.1–5; Test.0–3).
+- English layer: the 1829 printing of Clarke's translation from the Christian Classics Ethereal Library (`tools/transcription/en_align_ver.py`), aligned to 132 units.
+- Sources and reuse (`tools/transcription/praedae_shared.py ver`, `praedae_merge.py ver`): 109 rows found against *De iure belli ac pacis*, *De jure praedae*, Cicero and Seneca; Claude Sonnet read every row; 49 kept (Grotius, *De iure belli ac pacis* 18, *De jure praedae* 4, Cicero 17, Seneca 10). The table against *De iure belli ac pacis* carries a `dating` header: its notes (1642) are later than the annotations to *De veritate* (1640). Step F found no rows: most mentions of Cicero and Seneca cite a place without quoting it.
+- Incoming links: none. No text of the collection cites Grotius's *De veritate* (Culverwell's "De Veritate" is Herbert of Cherbury's).
+- Divergences (`tools/transcription/praedae_div.py ver`): 56 pairs of a section of Books I–VI and a section of *De iure belli ac pacis* (reuse or vocabulary) screened by Claude Sonnet; none flagged at confidence 0.4 or more. No layer.
