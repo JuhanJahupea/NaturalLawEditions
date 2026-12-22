@@ -6,17 +6,17 @@ const fill=(t,o)=>String(t??'').replace(/\{(\w+)\}/g,(m,k)=>o[k]??'');
 const QS=new URLSearchParams(location.search);
 let VIEW=['list','skeleton'].includes(QS.get('view'))?QS.get('view'):'text',LTAB='out',LCH=QS.get('ch')||'',SKTO=QS.get('to')||'';
 const SK=[];   // skeleton maps of this edition (catalogue.json skeletons): {to, path, fam, d}
-let TP=null,CAT=null,ED='',BASE='',M=null,V={},RU={},DIVS={},TITLES={},FAMS=[],FAMI={},FN={},st={};
+let TP=null,CAT=null,ED='',BASE='',M=null,V={},RU={},DIVS={},TITLES={},FAMS=[],FAMI={},FN={},FB={},st={};
 const LAYS=[],LAY={},MAN={},GL={};
 const LANG={fr:'French',la:'Latin',grc:'Greek',en:'English',it:'Italian',es:'Spanish',de:'German',nl:'Dutch',pt:'Portuguese',he:'Hebrew'};
 const SEC=[],ROWS=[],byId={},rowsBySec={},CH=[],chOf={},IN={},INROWS=[];
-function save(){try{localStorage.setItem('nle:'+ED,JSON.stringify({src:st.src,pos:st.pos,att:st.att,layers:st.layers,widths:st.widths,fams:st.fams,chap:st.chap,sel:st.sel,fold:st.fold,focus:st.focus}))}catch(e){}}
+function save(){try{localStorage.setItem('nle:'+ED,JSON.stringify({src:st.src,pos:st.pos,att:st.att,layers:st.layers,widths:st.widths,fams:st.fams,boff:st.boff,chap:st.chap,sel:st.sel,fold:st.fold,focus:st.focus}))}catch(e){}}
 async function getJSON(u){const r=await fetch(u);if(!r.ok)throw new Error(u+' ('+r.status+')');return r.json()}
 function fail(h){$('page').innerHTML=`<div class="msg">${h}</div>`}
 const edEntry=id=>CAT.editions.find(e=>e.id===id);
 // options: parts of the interface the reader hides, and theme and text size, for every edition (localStorage nle:ui).
 // The html element carries nx-<key> for each hidden part and sz-<size>; CSS in index.html does the rest.
-const UI=(()=>{try{const u=JSON.parse(localStorage.getItem('nle:ui')||'{}');return u&&typeof u==='object'?u:{}}catch(e){return {}}})();UI.hide=Array.isArray(UI.hide)?UI.hide:[];
+const UI=(()=>{try{const u=JSON.parse(localStorage.getItem('nle:ui')||'{}');return u&&typeof u==='object'?u:{}}catch(e){return {}}})();UI.hide=Array.isArray(UI.hide)?UI.hide.filter(k=>k!=='tf'):[];
 const hid=k=>UI.hide.includes(k);
 const narrowR=()=>innerWidth<=760||hid('rail'),narrowP=()=>innerWidth<=1100||hid('panel');
 function applyUI(){const h=document.documentElement;[...h.classList].filter(c=>/^(nx|sz)-/.test(c)).forEach(c=>h.classList.remove(c));UI.hide.forEach(k=>h.classList.add('nx-'+k));if(UI.size&&UI.size!=='m')h.classList.add('sz-'+UI.size);
@@ -52,16 +52,20 @@ function famColors(fams){const L=fams.map(f=>`--f${f.key}:${f.color}`).join(';')
 // a reuse row in the viewer's internal shape
 // a source named by a later text (reuse header `dating`, tools/source_dating.py): the label the viewer shows for its work
 const workOf=r=>r.dating&&r.dating.work||r.work;
+// the book of a row: its work label to the date in brackets ("Wolff, Jus gentium (1749), Praefatio" is "Wolff, Jus gentium (1749)")
+const bookOf=w=>{w=String(w||'').trim();const m=w.match(/^(.*?\(\d{4}[^)]*\))/);return m?m[1]:w};
+// the key of a book in the Authors menu: family and book (one book can stand under two families)
+const bkey=(f,b)=>(f||'')+'|'+(b||'');
 function rowObj(r,tb){const o={id:r.id,sec:r.unit,fam:r.family,work:r.work,locus:r.locus,page:r.page,note:r.inNote,label:r.label,conf:r.confidence,status:r.status,vp:r.passage,sp:r.source,reason:r.reason,links:r.links||[],
   where:r.at.length?r.at[0][0]:r.where==='margin'?'m':'',step:r.step};
  if(r.french)o.fr=r.french;if(r.earliest)o.ew=r.earliest;if(r.nearer)o.near=r.nearer;if(r.quoting)o.qa=r.quoting;if(r.noteRef)o.noteref=r.noteRef;if(r.sourcePart)o.part=r.sourcePart;
  o.to=tb.to;if(r.toUnit)o.toUnit=r.toUnit;if(r.repeats)o.rep=r.repeats;if(r.review)o.rev=r.review;if(r.attributed)o.attr=r.attributed;if(r.audit)o.audit=r.audit;if(r.labelCheck)o.labelCheck=r.labelCheck;if(r.locusCheck)o.locusCheck=r.locusCheck;
- if(tb.sourceLabel)Object.defineProperty(o,'slab',{value:tb.sourceLabel,enumerable:false});if(tb.dating)Object.defineProperty(o,'dating',{value:tb.dating,enumerable:false});Object.defineProperty(o,'at',{value:r.at||[],enumerable:false});return o}
+ if(tb.sourceLabel)Object.defineProperty(o,'slab',{value:tb.sourceLabel,enumerable:false});if(tb.dating)Object.defineProperty(o,'dating',{value:tb.dating,enumerable:false});Object.defineProperty(o,'at',{value:r.at||[],enumerable:false});Object.defineProperty(o,'book',{value:bookOf(workOf(o)),enumerable:false});return o}
 function build(T,data,tables,incoming){
  TITLES=T.titles||{};DIVS=M._divs;
  const fams=RU.families||[];FAMS=fams.map(f=>[f.key,f.label]);FAMI=Object.fromEntries(fams.map(f=>[f.key,f]));FN=Object.fromEntries(FAMS);famColors(fams);
  const marks={},extra={};
- const mk=(u,kind,p)=>{const m=marks[u]=marks[u]||{reuse:{},vars:{},old:{},gloss:{}};return m[kind][p]=m[kind][p]||(kind==='old'?{}:[])};
+ const mk=(u,kind,p)=>{const m=marks[u]=marks[u]||{reuse:{},vars:{},old:{},gloss:{},flag:{}};return m[kind][p]=m[kind][p]||(kind==='old'?{}:[])};
  const ex=u=>extra[u]=extra[u]||{vars:[],div:[],added:new Set(),gl:[]};
  tables.forEach(tb=>tb.rows.forEach(r=>{const o=rowObj(r,tb);ROWS[r.id]=o;(rowsBySec[r.unit]=rowsBySec[r.unit]||[]).push(o);
   r.at.forEach(([p,a,b])=>mk(r.unit,'reuse',p).push([a,b,r.id]))}));
@@ -80,10 +84,21 @@ function build(T,data,tables,incoming){
    (v.at||[]).forEach(([p,a,b])=>mk(v.unit,'vars',p).push([a,b,v.id]));(v.wholeNotes||[]).forEach(n=>e.added.add(n));
    (v.otherReadings||[]).forEach(([p,pos,txt])=>{const o=mk(v.unit,'old',p);(o[pos]=o[pos]||[]).push(`<span class="old" data-v="${v.id}" title="${Compose.esc(l.otherTitle)}">${Compose.esc(txt)}</span>`)})});
   if(l.kind==='comments')L.items.forEach(d=>{const o={w:d.locus,wid:d.sourceId,rel:d.relation,sev:d.severity,c:d.comment,lat:d.sourcePassage,vp:d.passage,conf:d.confidence,q:d.question,link:d.links||[]};
-   Object.defineProperty(o,'src',{value:d.author||textShort(d.text),enumerable:false});Object.defineProperty(o,'fam',{value:d.family||'',enumerable:false});ex(d.unit).div.push(o)});
+   Object.defineProperty(o,'src',{value:d.author||textShort(d.text),enumerable:false});Object.defineProperty(o,'fam',{value:d.family||'',enumerable:false});Object.defineProperty(o,'txt',{value:d.text||'',enumerable:false});ex(d.unit).div.push(o)});
   // glosses: translations of foreign-language passages; left out of ?asbuilt=1, which rebuilds the working edition's HTML
   if(l.kind==='glosses'&&!QS.get('asbuilt'))L.items.forEach(g=>{GL[g.id]=g;(g.at||[]).forEach(([p,a,b])=>mk(g.unit,'gloss',p).push([a,b,g.id]));ex(g.unit).gl.push(g)});
   if(l.kind==='translation')Object.assign(EN,L.units)});
+ // translation divergences (the flags of the translation layer): a layer of their own, marked in the original and in the translation
+ let nf=0;T.units.forEach(u=>{const en=EN[u.id];if(!en)return;(en.flags||[]).forEach(f=>{nf++;f.id=TF.push(f);if(!f.fr||!u.text)return;const g=(en.align||[])[f.k]||[[],[]],fr=en.fr||[];
+  const lo=g[0].length?Math.min(...g[0].map(i=>(fr[i]||[0])[0])):0,hi=g[0].length?Math.max(...g[0].map(i=>(fr[i]||[0,u.text.length])[1])):u.text.length;
+  let i=u.text.slice(lo,hi).indexOf(f.fr),a=i>=0?lo+i:u.text.indexOf(f.fr);if(a>=0)mk(u.id,'flag','t').push([a,a+f.fr.length,f.id])})});
+ if(LAY.translation&&nf){const l={id:'tflags',kind:'tflags',label:LAY.translation.flagsLabel||'Translation divergences',default:true,
+  tooltip:`Where the ${LAY.translation.label||'English'} translation departs from the original: mistranslations, shifts, omissions, additions, terms. Marked in both texts and listed under each section. Click one to compare the passage.`};LAYS.push(l);LAY.tflags=l}
+ // books: the work labels of the rows, by family; a divergence note's book is the book of the rows into its text
+ const bt={};ROWS.forEach(r=>{if(!r)return;const k=r.fam;(FB[k]=FB[k]||{});FB[k][r.book]=(FB[k][r.book]||0)+1;(bt[r.to]=bt[r.to]||{})[r.book]=(bt[r.to][r.book]||0)+1});
+ const dvBook=d=>{const c=bt[d.txt];if(c){const L=Object.keys(c).sort((a,b)=>c[b]-c[a]);if(L.length===1)return L[0];const w=String(d.w||'').toLowerCase(),hit=L.find(b=>{const t=b.replace(/^[^,]*,\s*/,'').replace(/\s*\(.*$/,'').toLowerCase();return t&&w.includes(t)});return hit||L[0]}
+  const t=(CAT.texts||[]).find(x=>x.id===d.txt)||edEntry(d.txt);return t?`${textShort(d.txt)}, ${t.short||t.title}${t.date?' ('+t.date+')':''}`:(d.src||'')};
+ Object.values(extra).forEach(e=>e.div.forEach(d=>{Object.defineProperty(d,'book',{value:dvBook(d),enumerable:false});const f=dvFam(d);FB[f]=FB[f]||{};FB[f][d.book]=FB[f][d.book]||0}));
  const order={},cited={};T.units.forEach((u,i)=>order[u.id]=i);
  T.units.forEach(u=>[...(u.xr||[]),...(u.notes||[]).flatMap(n=>n.xr||[])].forEach(x=>(cited[x[2]]=cited[x[2]]||new Set()).add(u.id)));
  const famOf=id=>ROWS[id].fam;
@@ -96,9 +111,9 @@ function build(T,data,tables,incoming){
   Object.defineProperty(s,'_u',{value:u,enumerable:false});Object.defineProperty(s,'_mk',{value:marks[u.id]||{},enumerable:false});
   SEC.push(s);byId[s.id]=s});
  SEC.forEach(s=>{if(s.kind==='heading')return;const d=DIVS[s.book]||{};const k=d.chapters?s.book+'.'+s.chap:s.book;let c=CH[CH.length-1];if(!c||c.key!==k){c={key:k,book:s.book,chap:s.chap,secs:[]};CH.push(c)}c.secs.push(s);chOf[s.id]=c});
- st={src:true,pos:false,att:true,layers:{},fams:Object.fromEntries(FAMS.map(f=>[f[0],true])),chap:null,sel:null,fold:false,focus:'orig'};
+ st={src:true,pos:false,att:true,layers:{},fams:Object.fromEntries(FAMS.map(f=>[f[0],true])),boff:{},chap:null,sel:null,fold:false,focus:'orig'};
  LAYS.forEach(l=>{if(l.kind==='reuse'){if(l.default===false)st.fams[l.family]=false}else st.layers[l.id]=l.default!==false});
- try{const s=JSON.parse(localStorage.getItem('nle:'+ED)||'{}');Object.assign(st,s,{fams:Object.assign(st.fams,s.fams||{}),layers:Object.assign(st.layers,s.layers||{})})}catch(e){}
+ try{const s=JSON.parse(localStorage.getItem('nle:'+ED)||'{}');Object.assign(st,s,{fams:Object.assign(st.fams,s.fams||{}),layers:Object.assign(st.layers,s.layers||{}),boff:s.boff&&typeof s.boff==='object'?s.boff:{}})}catch(e){}
  LAYS.forEach(l=>{if(l.toggle===false)st.layers[l.id]=true});
  if(QS.get('focus'))st.focus=QS.get('focus')==='en'?'en':'orig'}
 const layerOn=kind=>!!LAY[kind]&&!!st.layers[LAY[kind].id];
@@ -123,11 +138,13 @@ const cmpKey=(a,b)=>{for(let i=0;i<Math.max(a.length,b.length);i++){const x=a[i]
 const isAtt=r=>!!r.attr||r.label==='citation';
 // a divergence note's family: its own, or the layer's
 const dvFam=d=>d.fam||((LAY.comments||{}).family)||'';
-const visDiv=d=>layerOn('comments')&&(!dvFam(d)||!!st.fams[dvFam(d)]);
+// a divergence note the Authors menu lets through: its family and its book on
+const dvPass=d=>{const f=dvFam(d);return (!f||!!st.fams[f])&&!st.boff[bkey(f,d.book)]};
+const visDiv=d=>layerOn('comments')&&dvPass(d);
 const shown=r=>r.status!=='rejected'&&((r.status==='match'&&r.label!=='commonplace')||st.pos)&&(st.att||!isAtt(r));
 const visIn=r=>st.src&&shown(r);
 const ctitle=c=>{const d=DIVS[c.book]||{};return d.chapters?(TITLES[c.key]||''):(d.chapterTitle||'')};
-const visRow=r=>st.src&&st.fams[r.fam]&&shown(r);
+const visRow=r=>st.src&&st.fams[r.fam]&&!st.boff[bkey(r.fam,r.book)]&&shown(r);
 function famDots(s){const c={};(rowsBySec[s.id]||[]).filter(visRow).forEach(r=>c[r.fam]=(c[r.fam]||0)+1);return FAMS.filter(f=>c[f[0]]).map(f=>`<span style="--c:var(--f${f[0]})" title="${esc(f[1])}: ${c[f[0]]}">${f[0]} ${c[f[0]]}</span>`).join('')}
 // edition menu
 function edMenu(){const s=$('edSel');if(!s)return;s.innerHTML=CAT.editions.map(e=>`<option value="${esc(e.id)}" title="${esc(e.author+', '+e.title+', '+e.date)}"${e.id===ED?' selected':''}>${esc(e.menu||((e.authorShort||e.author)+' '+e.date))}</option>`).join('');const E=edEntry(ED);if(E)s.title=`${E.author}, ${E.title} (${E.date})`;
@@ -215,15 +232,16 @@ function secHTML(s){const vars=s.vars||[];const unplaced=vars.filter(v=>!v.place
  const EF=FOC()==='en'&&s.en,B=EF?enCompose(s):null;
  const notes=EF?B.notes:frNotes(s);
  const gls=(s.gl||[]).length?`<div class="gls">${s.gl.map(g=>`<div class="gli" id="gl-${esc(g.id)}"><span class="gll">${esc(LANG[g.lang]||g.lang)}</span> <i lang="${esc(g.lang)}">${esc(glLead(g.text))}</i> → ${esc(g.translation)}${g.source?` <span class="gsrc">(${esc(g.source)})</span>`:''}${g.note?` <small class="gsrc">${esc(g.note)}</small>`:''}</div>`).join('')}</div>`:'';
- const dvs=(s.div||[]).length?`<div class="dvs">${s.div.map((d,i)=>`<details class="dv ${d.rel}" id="dv-${s.id}-${i}" data-fam="${esc(dvFam(d))}"${d.fam?` style="--cmt:var(--f${d.fam})"`:''}><summary><span class="wm">${esc(LC.chip)} ${esc(d.src)}</span><span class="q">${esc(d.q||'')}</span><span>${esc(d.w)}${d.rel==='partly'?' · partly':''}</span></summary><div class="dvb">${esc(d.c)}${d.lat?`<div class="q la"><small>${esc(d.src||LC.sourceTag)}</small>${esc(d.lat)}</div>`:''}${d.vp?`<div class="q fr"><small>${esc(LC.baseTag)}</small>${esc(d.vp)}</div>`:''}<div class="lk">${(d.link||[]).map(([t,u])=>`<a href="${u}">${esc(t)}</a>`).join(' ')}${d.conf?` · confidence ${Number(d.conf).toFixed(2)}`:''}</div></div></details>`).join('')}</div>`:'';
+ const dvs=(s.div||[]).length?`<div class="dvs">${s.div.map((d,i)=>`<details class="dv ${d.rel}" id="dv-${s.id}-${i}" data-di="${i}" data-fam="${esc(dvFam(d))}"${d.fam?` style="--cmt:var(--f${d.fam})"`:''}><summary><span class="wm">${esc(LC.chip)} ${esc(d.src)}</span><span class="q">${esc(d.q||'')}</span><span>${esc(d.w)}${d.rel==='partly'?' · partly':''}</span></summary><div class="dvb">${esc(d.c)}${d.lat?`<div class="q la"><small>${esc(d.src||LC.sourceTag)}</small>${esc(d.lat)}</div>`:''}${d.vp?`<div class="q fr"><small>${esc(LC.baseTag)}</small>${esc(d.vp)}</div>`:''}<div class="lk">${(d.link||[]).map(([t,u])=>`<a href="${u}">${esc(t)}</a>`).join(' ')}${d.conf?` · confidence ${Number(d.conf).toFixed(2)}`:''}</div></div></details>`).join('')}</div>`:'';
+ const tfs=s.en&&LAY.tflags&&s.en.f.length?`<div class="tfs">${s.en.f.map(f=>`<details class="dv tfd${f.sev>=3?'':' partly'}" data-tfi="${f.id}"><summary><span class="wm">${esc(tfType(f.type))}${f.sev>=3?' · major':''}</span><span class="q">${esc(f.fr||'')}</span><span>→ ${f.en?esc(f.en):'(not translated)'}</span></summary><div class="dvb">${esc(f.note||'')} <button class="lnk" data-tfk="${f.id}">Compare the passage</button></div></details>`).join('')}</div>`:'';
  const del=unplaced.map(v=>`<div class="del"><b style="font:12px var(--ui)">${esc(v.type)}</b> · ${esc(v.content)}${v.otherPassage?`<br>${esc(LV.otherTag)}: <i>${esc(v.otherPassage)}</i>`:''}${v.otherLink?` · <a href="${v.otherLink}">${esc(LV.otherLinkLabel)}</a>`:''}</div>`).join('');
- return `<section class="sec" id="${s.id}"><div class="sh">${s.para?`<span class="no">${esc((DIVS[s.book]||{}).unitMark||'')} ${s.para}</span>`:''}${s.unnum?`<span class="unn" title="${esc(V.unnumberedTitle)}">${esc(V.unnumberedLabel)}</span>`:''}${(s.div||[]).length?`<button class="dvc" data-dv="${s.id}" title="${esc(LC.chipTitle)}: ${s.div.length}">${esc(LC.chip)} ${s.div.length}</button>`:''}<button class="dots" data-s="${s.id}" aria-label="Show sources for ${lbl(s.id)}">${famDots(s)}</button>
+ return `<section class="sec" id="${s.id}"><div class="sh">${s.para?`<span class="no">${esc((DIVS[s.book]||{}).unitMark||'')} ${s.para}</span>`:''}${s.unnum?`<span class="unn" title="${esc(V.unnumberedTitle)}">${esc(V.unnumberedLabel)}</span>`:''}${(s.div||[]).length?`<button class="dvc" data-dv="${s.id}" title="${esc(LC.chipTitle)}: ${s.div.length}">${esc(LC.chip)} ${s.div.length}</button>`:''}${tfs?`<button class="tfc" data-tfs="${s.id}" title="${esc(LAY.tflags.label)}: ${s.en.f.length}">Tr ${s.en.f.length}</button>`:''}<button class="dots" data-s="${s.id}" aria-label="Show sources for ${lbl(s.id)}">${famDots(s)}</button>
  ${FOC()==='en'&&!s.en?`<span class="unn" title="The translation has no text here">no ${esc(enLabel())}</span>`:''}<span class="tools">${s.en?`<button data-en="${s.id}">${esc(FOC()==='en'?ORIG():LAY.translation.label)}</button>`:''}<button data-copy="${s.id}">Copy citation</button><button data-link="${s.id}">Link</button></span>${s.margin?`<span class="marg">${esc(s.margin)}</span>`:''}</div>
- <div class="tx"${EF?' lang="en"':''}>${EF?B.html:s.html}</div>${notes}${gls}${dvs}${del}<div class="foot">${pages}${EF&&s.en.p?`<span title="${esc(enLabel())}">${esc(enLabel())} p. ${esc(s.en.p)}</span>`:''}${cb}${vt}${ri}<span class="skn" data-skn="${s.id}"></span></div></section>`}
+ <div class="tx"${EF?' lang="en"':''}>${EF?B.html:s.html}</div>${notes}${gls}${dvs}${tfs}${del}<div class="foot">${pages}${EF&&s.en.p?`<span title="${esc(enLabel())}">${esc(enLabel())} p. ${esc(s.en.p)}</span>`:''}${cb}${vt}${ri}<span class="skn" data-skn="${s.id}"></span></div></section>`}
 // a unit's notes in the original, with their marks
 const frNotes=s=>s.notes.length?`<div class="notes">${s.notes.map(n=>`<div class="note${n.added?' added':''}"><span class="mk">${esc(n.mark)}</span>${n.html}</div>`).join('')}</div>`:'';
 function glLead(t){const w=t.split(/\s+/);return w.length>8?w.slice(0,6).join(' ')+' …':t}
-function layerClasses(){const p=$('page');p.classList.toggle('nogl',!layerOn('glosses'));p.classList.toggle('chg',layerOn('variants'));p.classList.toggle('nodiv',!layerOn('comments'));p.classList.toggle('noen',!layerOn('translation'))}
+function layerClasses(){const p=$('page');p.classList.toggle('nogl',!layerOn('glosses'));p.classList.toggle('chg',layerOn('variants'));p.classList.toggle('nodiv',!layerOn('comments'));p.classList.toggle('noen',!layerOn('translation'));p.classList.toggle('notf',!layerOn('tflags'))}
 function show(chKey,target,keep){const c=CH.find(x=>x.key===chKey)||CH[0];st.chap=c.key;save();
  document.querySelectorAll('.rail a').forEach(a=>a.classList.toggle('on',a.dataset.ch===c.key));
  const d=DIVS[c.book]||{};const t=d.pageTitle||ctitle(c);
@@ -236,8 +254,8 @@ function show(chKey,target,keep){const c=CH.find(x=>x.key===chKey)||CH[0];st.cha
  if(narrowR())$('rail').dataset.open='false'}
 function applyFilters(){if(VIEW==='list')listView();document.querySelectorAll('#page .u').forEach(u=>{const ids=u.dataset.m.split(',').map(Number).filter(i=>visRow(ROWS[i]));u.classList.toggle('off',!ids.length);u.classList.toggle('multi',new Set(ids.map(i=>ROWS[i].fam)).size>1);u.classList.toggle('poss',ids.length>0&&ids.every(i=>ROWS[i].status!=='match'||ROWS[i].label==='commonplace'));u.classList.toggle('att',ids.length>0&&ids.every(i=>isAtt(ROWS[i])));if(ids.length)u.style.setProperty('--c',`var(--f${ROWS[ids[0]].fam})`)});
  document.querySelectorAll('#page .dots').forEach(b=>b.innerHTML=famDots(byId[b.dataset.s]));
- document.querySelectorAll('#page details.dv').forEach(x=>{x.hidden=!!x.dataset.fam&&!st.fams[x.dataset.fam]});
- document.querySelectorAll('#page .dvc').forEach(b=>{const LC=LAY.comments||{};const n=(byId[b.dataset.dv].div||[]).filter(d=>!dvFam(d)||st.fams[dvFam(d)]).length;b.hidden=!n;b.textContent=`${LC.chip||''} ${n}`;b.title=`${LC.chipTitle||''}: ${n}`});meters()}
+ document.querySelectorAll('#page details.dv[data-di]').forEach(x=>{const s=byId[x.closest('.sec').id],d=s&&(s.div||[])[x.dataset.di];x.hidden=!!d&&!dvPass(d)});
+ document.querySelectorAll('#page .dvc').forEach(b=>{const LC=LAY.comments||{};const n=(byId[b.dataset.dv].div||[]).filter(dvPass).length;b.hidden=!n;b.textContent=`${LC.chip||''} ${n}`;b.title=`${LC.chipTitle||''}: ${n}`});meters()}
 // panel
 function ewHTML(ew){const C=RU.earliest||{},w=ew.witness,wl=(C.witnessLabels||{})[w]??w;
  const loc=ew.locus&&!(C.hideLocusFor||[]).includes(w)&&(!C.locusNeedsLatin||ew.latin);
@@ -307,7 +325,7 @@ const COLS={
 function layerItems(inCh){const out={comments:[],variants:[],translation:[],glosses:[]};let k=0;
  SEC.forEach(s=>{if(!inCh(s.id))return;(s.div||[]).filter(visDiv).forEach(d=>out.comments.push({id:k++,sec:s.id,d}));
   if(layerOn('variants'))(s.vars||[]).forEach(v=>out.variants.push({id:k++,sec:s.id,v}));
-  if(s.en&&LAY.translation&&(LAY.translation.toggle===false||layerOn('translation')))(s.en.f||[]).forEach(f=>out.translation.push({id:k++,sec:s.id,f}));
+  if(s.en&&layerOn('tflags'))(s.en.f||[]).forEach(f=>out.translation.push({id:k++,sec:s.id,f}));
   if(layerOn('glosses'))(s.gl||[]).forEach(g=>out.glosses.push({id:k++,sec:s.id,g}))});
  return out}
 const TBL={};
@@ -339,7 +357,7 @@ function listView(){const C=CH.find(c=>c.key===LCH);if(!C)LCH='';
  if(layerOn('comments'))T.push(['dv',(LAY.comments||{}).label||'Divergences',I.comments.length,`${I.comments.length} items`,()=>rowsTable('list:dv',I.comments,['iunit','dvsrc','dvrel','dvtext'])]);
  if(layerOn('variants'))T.push(['var',(LAY.variants||{}).label||'Variants',I.variants.length,`${I.variants.length} items`,()=>rowsTable('list:var',I.variants,['iunit','vtype','vtext'])]);
  if(layerOn('glosses'))T.push(['gl',(LAY.glosses||{}).label||'Translations',I.glosses.length,`${I.glosses.length} passages`,()=>rowsTable('list:gl',I.glosses,['iunit','gllang','gltext'])]);
- if(I.translation.length)T.push(['tf','Translation problems',I.translation.length,`${I.translation.length} flags`,()=>rowsTable('list:tf',I.translation,['iunit','tftype','tftext'])]);
+ if(layerOn('tflags'))T.push(['tf',LAY.tflags.label,I.translation.length,`${I.translation.length} places`,()=>rowsTable('list:tf',I.translation,['iunit','tftype','tftext'])]);
  const cur=T.find(t=>t[0]===LTAB)||T[0];
  const tabs=T.length>1?`<div class="seg ltabs" role="group">${T.map(t=>`<button data-ltab="${t[0]}" aria-pressed="${t===cur}">${esc(t[1])} (${t[2]})</button>`).join('')}</div>`:'';
  const sel=`<select id="lch" class="edsel lch" aria-label="Chapter"><option value="">All chapters</option>${CH.map(c=>`<option value="${esc(c.key)}"${c.key===LCH?' selected':''}>${esc(chLabel(c))}</option>`).join('')}</select>`;
@@ -416,6 +434,7 @@ function itemPanel(tab,x){const read=u=>`<a href="#${u}">Read ${esc(lbl(u))} in 
  if(h===undefined)return;panel(h);$('panel').dataset.open='true'}
 function resort(th){const tb=th.closest('table'),id=tb.dataset.t,t=TBL[id],c=th.dataset.sort;if(t.sort===c)t.dir=-t.dir;else{t.sort=c;t.dir=1}tb.outerHTML=rowsTable(id,t.rows,t.cols)}
 // translation layer
+const tfType=t=>({mistranslation:'Mistranslation',shift:'Shift',omission:'Omission',addition:'Addition',terminology:'Term','false friend':'False friend'}[t]||String(t||'').replace(/^./,c=>c.toUpperCase()));
 let enMode='tr';try{enMode=localStorage.getItem('nleEnMode')||'tr'}catch(e){}
 function txOffset(tx,node,off){const w=document.createTreeWalker(tx,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.old,.pb')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});let pos=0,n;
  if(node.nodeType!==3){const r=document.createRange();r.setStart(tx,0);r.setEnd(node,off);const f=r.cloneContents();const d=document.createElement('div');d.appendChild(f);d.querySelectorAll('.old,.pb').forEach(x=>x.remove());return d.textContent.length}
@@ -431,7 +450,7 @@ function markPhrase(text,phrases){let h=esc(text);phrases.forEach(f=>{if(!f.ph)r
 function showEN(sid,idx){const s=byId[sid];if(!s||!s.en)return;const E=s.en,L=LAY.translation;const frT=i=>{const sp=s.fs[i];return plainOf(s).slice(sp[0],sp[1])};
  const gs=E.g.map((g,k)=>({k,f:g[0],e:g[1]})).filter(g=>!idx||g.f.some(i=>idx.includes(i)));
  const fl=k=>(E.f||[]).filter(f=>f.k===k);
- const tl=t=>({mistranslation:'Mistranslation',shift:'Shift',omission:'Omission',addition:'Addition',terminology:'Term','false friend':'False friend'}[t]||t);
+ const tl=tfType;
  const flagHTML=k=>fl(k).map(f=>`<div class="tfl"><b>${tl(f.type)}${f.sev>=3?' · major':''}</b> · <i>${esc(f.fr)}</i>${f.en?` → “${esc(f.en)}”`:' → (not translated)'}. ${esc(f.note)}</div>`).join('');
  let body='';
  const OF=FOC()==='en',ES=enSents(s).S;
@@ -467,8 +486,10 @@ function enCompose(s){if(enCache[s.id])return enCache[s.id];
  const grp=x=>G.find(q=>x>=q.f0&&x<=q.f1),used=new Set(),xr=[];
  (u.xr||[]).forEach(([a,b,t])=>{const q=grp(a);if(!q)return;const num=String(t).split('.').pop();if(!/^\d+$/.test(num))return;
   const re=new RegExp('(§+\\.?\\s*)?\\b'+num+'\\b','g'),seg=text.slice(q.e0,q.e1);let m;while((m=re.exec(seg))){const A=q.e0+m.index;if(!used.has(A)){used.add(A);xr.push([A,A+m[0].length,t]);break}}});
- const flag=[];(s.en.f||[]).forEach(f=>{const q=G.find(x=>x.k===f.k);if(!q||!f.en)return;const i=text.slice(q.e0,q.e1).indexOf(f.en);if(i<0)return;TF.push(f);flag.push([q.e0+i,q.e0+i+f.en.length,TF.length])});
- const c=Compose.composeUnit({text,i:[],xr,para,notes:[],pb:pb.map(([at,pg])=>[at,'',0,pg])},{reuse:{t:mapR((mk.reuse||{}).t)},vars:{t:mapR((mk.vars||{}).t)},gloss:{t:mapR((mk.gloss||{}).t)},flag:{t:flag}},id=>ROWS[id].fam,`<span class="pb pbe" title="Page of the ${esc(enLabel())} edition">p. {printed}</span>`);
+ const flag=[];(s.en.f||[]).forEach(f=>{const q=G.find(x=>x.k===f.k);if(!q||!f.en)return;const i=text.slice(q.e0,q.e1).indexOf(f.en);if(i<0)return;flag.push([q.e0+i,q.e0+i+f.en.length,f.id])});
+ // the other readings of a variants layer (struck through in the original), at the carried-over place
+ const old={};Object.entries((mk.old||{}).t||{}).forEach(([p,h])=>{const X=snapA(mapX(Number(p),false));(old[X]=old[X]||[]).push(...h)});
+ const c=Compose.composeUnit({text,i:[],xr,para,notes:[],pb:pb.map(([at,pg])=>[at,'',0,pg])},{reuse:{t:mapR((mk.reuse||{}).t)},vars:{t:mapR((mk.vars||{}).t)},gloss:{t:mapR((mk.gloss||{}).t)},flag:{t:flag},old:{t:old}},id=>ROWS[id].fam,`<span class="pb pbe" title="Page of the ${esc(enLabel())} edition">p. {printed}</span>`);
  // notes: the English notes, not aligned; the original's notes after them when they carry marks
  const en=(s.en.n||[]).filter(x=>x.trim().length>2),marked=['reuse','vars','gloss'].some(k=>Object.keys(mk[k]||{}).some(p=>p!=='t'));
  let notes=en.length?`<div class="notes" lang="en">${en.map(x=>`<div class="note">${esc(x)}</div>`).join('')}</div>`:'';
@@ -482,7 +503,7 @@ function enOf(r){if(FOC()!=='en'||r.from)return '';const s=byId[r.sec];if(!s||!s
 function plainOf(s){if(!plainCache[s.id]){const d=document.createElement('div');d.innerHTML=s.html;d.querySelectorAll('.old,.pb').forEach(x=>x.remove());plainCache[s.id]=d.textContent}return plainCache[s.id]}
 const onSelEnd=e=>{if(e.target.closest('#enPop'))return;if(hid('sel')){$('enPop').hidden=true;return}setTimeout(()=>{const r=selIdx();const pop=$('enPop');if(!r){pop.hidden=true;return}pop.hidden=false;pop.style.left=Math.min(innerWidth-90,r.rect.right+6)+'px';pop.style.top=Math.max(4,r.rect.top-30)+'px';pop.onclick=ev=>{ev.stopPropagation();pop.hidden=true;showEN(r.sid,r.idx)}},10)};
 document.addEventListener('mouseup',onSelEnd);
-document.addEventListener('mouseover',e=>{const t=e.target.closest&&e.target.closest('mark.tf[data-tf]');if(t&&!t.title){const f=TF[t.dataset.tf-1];if(f)t.title=`Translation problem: ${f.type}${f.sev>=3?' (major)':''}. ${f.fr} → ${f.en}. ${f.note}`}
+document.addEventListener('mouseover',e=>{const t=e.target.closest&&e.target.closest('mark.tf[data-tf]');if(t)t.title='';if(t&&layerOn('tflags')){const f=TF[t.dataset.tf-1];if(f)t.title=`${LAY.tflags.label.replace(/s$/,'')}: ${tfType(f.type)}${f.sev>=3?' (major)':''}. ${f.fr} → ${f.en||'(not translated)'}. ${f.note}`}
  const g=e.target.closest&&e.target.closest('.gl');if(!g)return;const x=GL[g.dataset.g];g.title=x&&layerOn('glosses')?(LANG[x.lang]||x.lang)+': '+x.translation:''});document.addEventListener('touchend',e=>setTimeout(()=>onSelEnd(e),250));
 $('read').addEventListener('scroll',()=>{$('enPop').hidden=true},{passive:true});
 // search, and go to a unit by the patterns in the manifest
@@ -528,7 +549,9 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-close]')){$('pa
  const en=e.target.closest('[data-en]');if(en){showEN(en.dataset.en,null);return}
  const ea=e.target.closest('[data-enall]');if(ea){showEN(ea.dataset.enall,null);return}
  const em=e.target.closest('[data-enmode]');if(em){enMode=em.dataset.enmode;try{localStorage.setItem('nleEnMode',enMode)}catch(x){}if(enState)showEN(enState.sid,enState.idx);return}
- const tfm=e.target.closest('.tx mark.tf[data-tf]');if(tfm){const f=TF[tfm.dataset.tf-1],sec=tfm.closest('.sec'),s=sec&&byId[sec.id];if(f&&s&&s.en.g[f.k]){showEN(s.id,s.en.g[f.k][0]);return}}
+ const tfm=e.target.closest('.tx mark.tf[data-tf]');if(tfm&&layerOn('tflags')){const f=TF[tfm.dataset.tf-1],sec=tfm.closest('.sec'),s=sec&&byId[sec.id];if(f&&s&&s.en&&s.en.g[f.k]){showEN(s.id,s.en.g[f.k][0]);return}}
+ const tk=e.target.closest('[data-tfk]');if(tk){const f=TF[tk.dataset.tfk-1],sec=tk.closest('.sec'),s=sec&&byId[sec.id];if(f&&s&&s.en&&s.en.g[f.k])showEN(s.id,s.en.g[f.k][0]);return}
+ const tc=e.target.closest('[data-tfs]');if(tc){document.querySelectorAll(`#${CSS.escape(tc.dataset.tfs)} details.tfd`).forEach((x,i)=>{x.open=true;if(!i)x.scrollIntoView({block:'nearest'})});return}
  const d=e.target.closest('.dots');if(d){select(d.dataset.s);if(narrowP())$('panel').dataset.open='true';return}
  const dv=e.target.closest('[data-dv]');if(dv){if(!layerOn('comments')){setLayer(LAY.comments,true)}document.querySelectorAll(`#${CSS.escape(dv.dataset.dv)} details.dv:not([hidden])`).forEach((x,i)=>{x.open=true;if(!i)x.scrollIntoView({block:'nearest'})});return}
  const c=e.target.closest('[data-copy]');if(c){copy(cite(byId[c.dataset.copy]));return}
@@ -546,17 +569,37 @@ function setLayer(l,on){if(l.kind==='reuse'){setFams({[l.family]:on});return}
  st.layers[l.id]=on;layerClasses();applyFilters();if(l.kind==='translation'&&!on)$('enPop').hidden=true;save();srcPop();layPop()}
 // families: switch some on or off, then redraw everything that shows them
 function setFams(ch){Object.assign(st.fams,ch);redraw()}
-// the Authors menu: one line per family with its colour, what it shows under the current layers, a bar, and "only"
-function srcPop(){const n={};ROWS.forEach(r=>{if(r&&st.src&&shown(r))n[r.fam]=(n[r.fam]||0)+1});
- if(layerOn('comments'))SEC.forEach(s=>(s.div||[]).forEach(d=>{const f=dvFam(d);if(f)n[f]=(n[f]||0)+1}));
- const fs=FAMS.map(([k,l])=>({k,l,n:n[k]||0})).sort((a,b)=>b.n-a.n),max=Math.max(1,...fs.map(f=>f.n)),on=fs.filter(f=>st.fams[f.k]);
- $('srcDots').innerHTML=on.slice(0,12).map(f=>`<i style="--c:var(--f${f.k})"></i>`).join('');$('srcN').textContent=`${on.length}/${fs.length}`;
+// the Authors menu: one line per family with its colour, what it shows under the current layers, a bar, and "only"; under
+// each family its books (the work labels of its rows and divergence notes), each with its own box when there are two or more
+let SRCQ='';
+const famBooks=k=>Object.keys(FB[k]||{});
+function srcPop(){const n={},nb={},cnt=(f,b)=>{n[f]=(n[f]||0)+1;const k=bkey(f,b);nb[k]=(nb[k]||0)+1};
+ ROWS.forEach(r=>{if(r&&st.src&&shown(r))cnt(r.fam,r.book)});
+ if(layerOn('comments'))SEC.forEach(s=>(s.div||[]).forEach(d=>{const f=dvFam(d);if(f)cnt(f,d.book)}));
+ const fs=FAMS.map(([k,l])=>({k,l,n:n[k]||0,books:famBooks(k).sort((a,b)=>(nb[bkey(k,b)]||0)-(nb[bkey(k,a)]||0)||a.localeCompare(b))})).sort((a,b)=>b.n-a.n),max=Math.max(1,...fs.map(f=>f.n)),on=fs.filter(f=>st.fams[f.k]);
+ $('srcDots').innerHTML=on.slice(0,12).map(f=>`<i style="--c:var(--f${f.k})"></i>`).join('');const boffN=Object.keys(st.boff).filter(k=>st.boff[k]).length;$('srcN').textContent=`${on.length}/${fs.length}${boffN?` · ${boffN} book${boffN>1?'s':''} off`:''}`;
  const what=[st.src?'reuse rows'+(st.pos?' (possible matches included)':'')+(st.att?'':' (attributed rows left out)'):'',layerOn('comments')?'divergence notes':''].filter(Boolean);
- $('srcPop').innerHTML=`<div class="sph"><b>Authors</b><span class="spa"><button class="btn" data-fa="all">All</button><button class="btn" data-fa="none">None</button></span></div>
- <ul>${fs.map(f=>`<li class="${st.fams[f.k]?'':'off'}" style="--c:var(--f${f.k})"><label title="${esc(f.l)}"><input type="checkbox" data-f="${f.k}"${st.fams[f.k]?' checked':''}><i></i><span>${esc(f.l)}</span></label><span class="mb"><b style="width:${Math.round(100*f.n/max)}%"></b></span><span class="n">${f.n}</span><button class="only" data-only="${f.k}">only</button></li>`).join('')}</ul>
- <p class="spn">${what.length?'Counts: '+what.join(' and ')+'. The Layers menu sets which.':'No layer that shows sources is on. Turn on Reuse or Divergences in the Layers menu.'}</p>${ROWS.length?'<p class="spn"><a href="#" data-her="1">Heritage: how these texts relate</a></p>':''}`}
+ // a book's name under its author: without the author's name when the family's label has it
+ const bname=(f,b)=>{const p=b.split(',')[0].trim();return p&&p!==b&&f.l.includes(p.split('-')[0])?b.slice(b.indexOf(',')+1).trim():b};
+ const nBooks=fs.reduce((a,f)=>a+f.books.length,0);
+ $('srcPop').innerHTML=`<div class="sph"><b>Authors and books</b><span class="spa"><button class="btn" data-fa="all">All</button><button class="btn" data-fa="none">None</button></span></div>
+ ${fs.length>6||nBooks>8?`<input type="search" class="srcq" placeholder="Find an author or a book" aria-label="Find an author or a book" value="${esc(SRCQ)}">`:''}
+ <ul>${fs.map(f=>`<li class="fl${st.fams[f.k]?'':' off'}" style="--c:var(--f${f.k})" data-q="${esc((f.l+' '+f.books.join(' ')).toLowerCase())}"><label title="${esc(f.l)}"><input type="checkbox" data-f="${f.k}"${st.fams[f.k]?' checked':''}><i></i><span>${esc(f.l)}</span></label><span class="mb"><b style="width:${Math.round(100*f.n/max)}%"></b></span><span class="n">${f.n}</span><button class="only" data-only="${f.k}">only</button>
+  ${f.books.length>1?`<ul class="bks">${f.books.map(b=>{const k=bkey(f.k,b),c=st.fams[f.k]&&!st.boff[k],x=nb[k]||0;return `<li class="${c?'':'off'}" data-q="${esc(b.toLowerCase())}"><label title="${esc(b)}"><input type="checkbox" data-b="${esc(k)}"${c?' checked':''}><span>${esc(bname(f,b))}</span></label><span class="mb"><b style="width:${Math.round(100*x/max)}%"></b></span><span class="n">${x}</span><button class="only" data-bonly="${esc(k)}">only</button></li>`}).join('')}</ul>`
+   :f.books.length===1?`<div class="bk1" title="${esc(f.books[0])}">${esc(bname(f,f.books[0]))}</div>`:''}</li>`).join('')}</ul>
+ <p class="spn">${what.length?'Counts: '+what.join(' and ')+'. The Layers menu sets which.':'No layer that shows sources is on. Turn on Reuse or Divergences in the Layers menu.'}</p>${ROWS.length?'<p class="spn"><a href="#" data-her="1">Heritage: how these texts relate</a></p>':''}`;
+ document.querySelectorAll('#srcPop [data-f]').forEach(c=>{const k=c.dataset.f;c.indeterminate=!!st.fams[k]&&famBooks(k).some(b=>st.boff[bkey(k,b)])});srcFind()}
+// the find box of the Authors menu: hide the lines that do not match
+function srcFind(){const q=SRCQ.trim().toLowerCase();document.querySelectorAll('#srcPop li.fl').forEach(li=>{const fm=!q||li.querySelector('label').textContent.toLowerCase().includes(q);
+ let any=fm;li.querySelectorAll('.bks li').forEach(b=>{const m=!q||fm||b.dataset.q.includes(q);b.hidden=!m;any=any||m});li.hidden=!any})}
+// switch a family on or off (its books all on again), or one book
+function setFam(k,on){st.fams[k]=on;famBooks(k).forEach(b=>delete st.boff[bkey(k,b)]);redraw()}
+function setBook(key,on){const i=key.indexOf('|'),f=key.slice(0,i),bs=famBooks(f);
+ if(on){if(!st.fams[f]){st.fams[f]=true;bs.forEach(b=>st.boff[bkey(f,b)]=true)}delete st.boff[key]}
+ else{st.boff[key]=true;if(bs.every(b=>st.boff[bkey(f,b)])){st.fams[f]=false;bs.forEach(b=>delete st.boff[bkey(f,b)])}}
+ redraw()}
 // the Layers menu: Reuse (with possible matches, attributed rows and the edition's reuse layers), then every other layer
-const KORD={comments:0,variants:1,glosses:2};
+const KORD={comments:0,tflags:1,variants:2,glosses:3};
 function layPop(){const RL=LAYS.filter(l=>l.kind==='reuse'&&l.toggle!==false),OL=LAYS.filter(l=>l.kind!=='reuse'&&l.toggle!==false&&l.kind!=='translation').sort((a,b)=>(KORD[a.kind]??3)-(KORD[b.kind]??3)),hasRows=ROWS.length>0;
  const cb=(attrs,on,label,tip,cls)=>`<label class="tg${cls?' '+cls:''}"${tip?` title="${esc(tip)}"`:''}><input type="checkbox" ${attrs}${on?' checked':''}> ${label}</label>`;
  const sub=[cb('id="tPos"',st.pos,'<span class="dash">Possible matches</span>','Rows the judge rated below 0.5, and commonplaces'),
@@ -568,7 +611,7 @@ function layPop(){const RL=LAYS.filter(l=>l.kind==='reuse'&&l.toggle!==false),OL
 // the Options menu: what the interface shows
 function optList(){return [
  ['Reading',[['marg','Marginal summaries',1],['notes','Notes',1],['pb','Page breaks in the text',1],['tools','Section tools (citation, link, translation)',1],['dots','Source counts beside section numbers',ROWS.length||LAY.comments],
-  ['foot','Pages and links under each section',1],['skn','Skeleton notes under sections',SK.length],['col','Author colours on underlines',ROWS.length],['tf','Translation problems in the English text',LAY.translation],
+  ['foot','Pages and links under each section',1],['skn','Skeleton notes under sections',SK.length],['col','Author colours on underlines',ROWS.length],
   ['sel','Translation button on selected text',LAY.translation],['tp','Title pages',TP&&TP.pages&&TP.pages.length]]],
  ['Contents',[['rail','Contents column (off: a Contents button opens it)',1],['meter','Reuse meters',ROWS.length],['skm','Skeleton stripes',SK.length],['ru','Sections listed under chapters',Object.values(DIVS).some(d=>d.railUnits)]]],
  ['Panel',[['panel','Side panel always open (off: it opens on a click)',1]]]].map(([g,L])=>[g,L.filter(x=>x[2])]).filter(g=>g[1].length)}
@@ -589,10 +632,12 @@ function filters(){const hasRows=ROWS.length>0;$('srcW').hidden=!hasRows&&!LAY.c
  const pops=[['srcW','srcBtn','srcPop'],['layW','layBtn','layPop'],['optW','optBtn','optPop']];
  const open=(i,o)=>{pops.forEach(([w,b,p],k)=>{const on=k===i&&o;$(p).hidden=!on;$(b).setAttribute('aria-expanded',on)});document.body.classList.toggle('popopen',i>=0&&!!o)};
  pops.forEach(([w,b,p],i)=>{$(b).onclick=e=>{e.stopPropagation();open(i,$(p).hidden)};$(p).onclick=e=>e.stopPropagation()});
- $('srcPop').addEventListener('click',e=>{const o=e.target.closest('[data-only]'),a=e.target.closest('[data-fa]');if(e.target.closest('[data-her]')){e.preventDefault();openHeritage();return}
-  if(o)setFams(Object.fromEntries(FAMS.map(([k])=>[k,k===o.dataset.only])));
-  if(a)setFams(Object.fromEntries(FAMS.map(([k])=>[k,a.dataset.fa==='all'])))});
- $('srcPop').onchange=e=>{const c=e.target;if(c.dataset.f)setFams({[c.dataset.f]:c.checked})};
+ $('srcPop').addEventListener('click',e=>{const o=e.target.closest('[data-only]'),a=e.target.closest('[data-fa]'),bo=e.target.closest('[data-bonly]');if(e.target.closest('[data-her]')){e.preventDefault();openHeritage();return}
+  if(o){famBooks(o.dataset.only).forEach(b=>delete st.boff[bkey(o.dataset.only,b)]);setFams(Object.fromEntries(FAMS.map(([k])=>[k,k===o.dataset.only])))}
+  if(bo){const k=bo.dataset.bonly,f=k.slice(0,k.indexOf('|'));famBooks(f).forEach(b=>{if(bkey(f,b)===k)delete st.boff[k];else st.boff[bkey(f,b)]=true});setFams(Object.fromEntries(FAMS.map(([x])=>[x,x===f])))}
+  if(a){if(a.dataset.fa==='all')st.boff={};setFams(Object.fromEntries(FAMS.map(([k])=>[k,a.dataset.fa==='all'])))}});
+ $('srcPop').addEventListener('input',e=>{if(e.target.classList.contains('srcq')){SRCQ=e.target.value;srcFind()}});
+ $('srcPop').onchange=e=>{const c=e.target;if(c.dataset.f)setFam(c.dataset.f,c.checked);else if(c.dataset.b)setBook(c.dataset.b,c.checked)};
  $('layPop').onchange=e=>{const c=e.target;
   if(c.id==='tSrc'){st.src=c.checked;redraw();return}
   if(c.id==='tPos'){st.pos=c.checked;redraw();return}
