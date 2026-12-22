@@ -469,6 +469,19 @@
       "lang": "la",
       "status": "working edition",
       "menu": "Bellarmine, De potestate 1610"
+    },
+    {
+      "id": "bayle-commentaire-1686",
+      "path": "editions/bayle-commentaire-1686/",
+      "author": "Pierre Bayle",
+      "authorShort": "Bayle",
+      "title": "Commentaire philosophique sur ces paroles de Jésus-Christ, Contrain-les d'entrer; Suplément du Commentaire philosophique",
+      "short": "Commentaire philosophique · 1686–1688",
+      "imprint": "\"Cantorbery: chez Thomas Litwel\" [Amsterdam: Wolfgang], tomes I–II 1686, troisième partie 1687; Suplément, \"Hambourg: pour Thomas Litwel\" [Amsterdam], 1688. Anonymous, \"traduit de l'Anglois du Sieur Jean Fox de Bruggs par M. J. F.\"",
+      "date": "1686",
+      "lang": "fr",
+      "status": "working edition",
+      "menu": "Bayle, Commentaire philosophique 1686"
     }
   ],
   "texts": [
@@ -1927,6 +1940,25 @@
       "to": "bellarmine-de-laicis-1620",
       "rows": 32,
       "toLayer": "The bellarmine-de-laicis-1620 edition's transcription (editions/bellarmine-de-laicis-1620/text.json)."
+    },
+    {
+      "path": "reuse/bayle-commentaire-1686__pufendorf-barbeyrac-1734.json",
+      "from": "bayle-commentaire-1686",
+      "to": "pufendorf-barbeyrac-1734",
+      "rows": 2
+    },
+    {
+      "path": "reuse/bayle-commentaire-1686__grotius-barbeyrac-1724.json",
+      "from": "bayle-commentaire-1686",
+      "to": "grotius-barbeyrac-1724",
+      "rows": 1
+    },
+    {
+      "path": "reuse/bayle-commentaire-1686__grotius-de-jure-belli-1646.json",
+      "from": "bayle-commentaire-1686",
+      "to": "grotius-de-jure-belli-1646",
+      "rows": 1,
+      "toLayer": "The grotius-de-jure-belli-1646 edition's transcription (editions/grotius-de-jure-belli-1646/text.json)."
     }
   ],
   "skeletons": [

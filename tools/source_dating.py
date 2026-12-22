@@ -74,6 +74,14 @@ DATING = {
         'note': "De laicis first appeared at Ingolstadt in 1588 and was revised for the Venice edition of 1599. The collection holds the "
                 "Paris print of 1620, later than the Defensio fidei (1613): the text of 1599 with the corrections Bellarmine printed in "
                 "1607 and 1608."},
+    ('bayle-commentaire-1686', 'pufendorf-barbeyrac-1734'): {
+        'work': "Barbeyrac, preface to Pufendorf, Le droit de la nature et des gens (1706; the printing of 1734), a later text",
+        'note': "Barbeyrac's translation first appeared in 1706; the collection holds the printing of 1734. Its preface quotes the "
+                "Suplément of the Commentaire philosophique (1688). The rows show where it quotes the edition; it is not a source of it."},
+    ('bayle-commentaire-1686', 'grotius-barbeyrac-1724'): {
+        'work': "Barbeyrac's notes to Grotius, Le droit de la guerre et de la paix (1724), a later text",
+        'note': "Barbeyrac's translation appeared in 1724, after Bayle's death in 1706. A note cites and quotes the Suplément of the "
+                "Commentaire philosophique (1688). The rows show where it quotes the edition; it is not a source of it."},
 }
 
 

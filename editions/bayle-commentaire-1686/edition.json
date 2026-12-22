@@ -1,0 +1,309 @@
+{
+ "format": "nle-edition/1",
+ "id": "bayle-commentaire-1686",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "Pierre Bayle",
+ "title": "Commentaire philosophique sur ces paroles de Jésus-Christ, Contrain-les d'entrer; Suplément du Commentaire philosophique",
+ "short": "Commentaire philosophique · 1686–1688",
+ "imprint": "\"Cantorbery: chez Thomas Litwel\" [Amsterdam: Wolfgang], tomes I–II 1686, troisième partie 1687; Suplément, \"Hambourg: pour Thomas Litwel\" [Amsterdam], 1688. Anonymous, \"traduit de l'Anglois du Sieur Jean Fox de Bruggs par M. J. F.\"",
+ "date": "1686",
+ "lang": "fr",
+ "witness": {
+  "copy": "University of Toronto, Kelly Library: four volumes, archive.org commentairephilo01bayl, commentairephilo02bayl, commentairephilo03bayl, suplementducomme00bayl",
+  "contents": "Tome I: the title, Le Libraire au lecteur, the Discours préliminaire (pp. v–lxx), the table of tomes I–II, Part I (chapters I–X, pp. 1–192). Tome II: the title, Part II (chapters I–XI, pp. 193–584). Troisième partie (1687): the title, the author's letter to his publisher, the preface, the commentary on Augustine's letters (40 extracts, each with Bayle's answer, pp. 1–233), the table. Suplément (1688): the title, the preface, the table of chapters and articles, chapters I–XXXI (pp. 1–395).",
+  "note": "The Toronto tome I repeats pp. 26–27 and lacks pp. 28–29: these come from the copy in Early English Books (archive.org bim_early-english-books-1641-1700_commentaire-philosophiqu_bayle-pierre_1686). Letters hidden in the gutter or under a stain (Suplément pp. 74 and 366, tome II p. 255) come from the edition of Rotterdam 1713. The errata are applied: tome I's note on the title of Part II chapter X, Part III's one reading, the Suplément's seventeen and its heading on p. 205. Left out: the errata lists, FIN., catchwords, signatures and running heads. Pages misprinted: tome II p. 208 (\"108\"), Suplément p. 164 (\"64\"); Part III's extract XXIV is numbered \"XXVI\"."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/bayle-commentaire-1686/BAY86A.json, BAY86B.json, BAY87.json, BAY88.json), every page read twice. Reading text with long s as s, line-end hyphens joined (kept in words the print hyphenates within a line, as \"plus-grand\"), no space before punctuation and one after a comma, colon or semicolon; spelling, accents, capitals and italics as printed. Marks of doubt in brackets: [?] a letter, [...] lost letters.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "TitA",
+   "label": "Titre, tome I",
+   "chapterTitle": "Titre (tome I, 1686)",
+   "unitLabel": "Titre, tome I",
+   "unitMark": "",
+   "cite": "{prefix}, t. I, title page{page}."
+  },
+  {
+   "key": "Lib",
+   "label": "Le Libraire au lecteur",
+   "chapterTitle": "LE LIBRAIRE AU LECTEUR.",
+   "unitLabel": "Le Libraire au lecteur",
+   "unitMark": "",
+   "cite": "{prefix}, Le Libraire au lecteur{page}."
+  },
+  {
+   "key": "Disc",
+   "label": "Discours préliminaire",
+   "chapterTitle": "Discours préliminaire",
+   "unitLabel": "Disc. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Discours préliminaire, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "TabA",
+   "label": "Table, tomes I–II",
+   "chapterTitle": "Table des matières (tomes I–II)",
+   "unitLabel": "Table, tomes I–II {n}",
+   "unitMark": "",
+   "cite": "{prefix}, t. I, table{page}."
+  },
+  {
+   "key": "I",
+   "label": "Première partie",
+   "chapters": true,
+   "unitLabel": "I.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part. I, chap. {chap}, ¶ {n}{page}.",
+   "introWord": "titre",
+   "introLabel": "I intr. ¶ {n}",
+   "citeIntro": "{prefix}, part. I, heading and introduction, ¶ {n}{page}."
+  },
+  {
+   "key": "TitB",
+   "label": "Titre, tome II",
+   "chapterTitle": "Titre (tome II, 1686)",
+   "unitLabel": "Titre, tome II",
+   "unitMark": "",
+   "cite": "{prefix}, t. II, title page{page}."
+  },
+  {
+   "key": "II",
+   "label": "Seconde partie",
+   "chapters": true,
+   "unitLabel": "II.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part. II, chap. {chap}, ¶ {n}{page}.",
+   "introWord": "titre",
+   "introLabel": "II intr. ¶ {n}",
+   "citeIntro": "{prefix}, part. II, heading and introduction, ¶ {n}{page}."
+  },
+  {
+   "key": "TitC",
+   "label": "Titre, troisième partie",
+   "chapterTitle": "Titre (troisième partie, 1687)",
+   "unitLabel": "Titre, troisième partie",
+   "unitMark": "",
+   "cite": "{prefix}, part. III, title page{page}."
+  },
+  {
+   "key": "Let",
+   "label": "Lettre de l'auteur à son libraire",
+   "chapterTitle": "LETTRE DE L'AUTEUR A SON LIBRAIRE.",
+   "unitLabel": "Lettre de l'auteur à son libraire",
+   "unitMark": "",
+   "cite": "{prefix}, part. III, Lettre de l'auteur à son libraire{page}."
+  },
+  {
+   "key": "PrC",
+   "label": "Préface, troisième partie",
+   "chapterTitle": "Préface, troisième partie",
+   "unitLabel": "Préf. III ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part. III, préface, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "III",
+   "label": "Troisième partie",
+   "chapters": true,
+   "unitLabel": "III.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part. III, extr. {chap}, ¶ {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "III intr. ¶ {n}",
+   "citeIntro": "{prefix}, part. III, heading and introduction, ¶ {n}{page}.",
+   "chapterWord": "extr."
+  },
+  {
+   "key": "TabC",
+   "label": "Table, troisième partie",
+   "chapterTitle": "Table des matières (troisième partie)",
+   "unitLabel": "Table, troisième partie {n}",
+   "unitMark": "",
+   "cite": "{prefix}, part. III, table{page}."
+  },
+  {
+   "key": "TitD",
+   "label": "Titre, Suplément",
+   "chapterTitle": "Titre (Suplément, 1688)",
+   "unitLabel": "Titre, Suplément",
+   "unitMark": "",
+   "cite": "{prefix}, Suplément, title page{page}."
+  },
+  {
+   "key": "PrD",
+   "label": "Préface, Suplément",
+   "chapterTitle": "Préface, Suplément",
+   "unitLabel": "Préf. Supl. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Suplément, préface, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "TabD",
+   "label": "Table, Suplément",
+   "chapterTitle": "Table des chapitres et des articles (Suplément)",
+   "unitLabel": "Table, Suplément {n}",
+   "unitMark": "",
+   "cite": "{prefix}, Suplément, table{page}."
+  },
+  {
+   "key": "IV",
+   "label": "Suplément",
+   "chapters": true,
+   "unitLabel": "IV.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Suplément, chap. {chap}, ¶ {n}{page}.",
+   "introWord": "titre",
+   "introLabel": "IV intr. ¶ {n}",
+   "citeIntro": "{prefix}, Suplément, heading and introduction, ¶ {n}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "A Philosophical Commentary on These Words of the Gospel, Luke 14.23, ed. John Kilcullen and Chandran Kukathas (Indianapolis: Liberty Fund, 2005), from the Online Library of Liberty, p. {page}: the English translation of London 1708, amended by the editors. Their introduction and notes are left out. Sentence alignment by machine.",
+   "toggle": false
+  }
+ ],
+ "reuse": {
+  "baseTag": "Bayle",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "B",
+    "label": "Bayle",
+    "color": "#2f5d50",
+    "dark": "#8fd1bd"
+   },
+   {
+    "key": "Bb",
+    "label": "Barbeyrac",
+    "color": "#8a5a00",
+    "dark": "#e3b65a"
+   },
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Bayle, Commentaire philosophique · 1686–1688",
+  "start": "I.1.1",
+  "searchPlaceholder": "Search, or go to I.3 ¶ 2, III.12, disc 4",
+  "unitsWord": "paragraphs",
+  "chapterWord": "chap.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the print (a short one joined to the next). The number counts the units of the chapter.",
+  "citeUnnumbered": "",
+  "citePrefix": "Bayle, Commentaire philosophique (1686–1688)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/commentairephilo01bayl/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "BAY86A": {
+    "label": "tome I, 1686",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/commentairephilo01bayl/page/n{leaf}/mode/1up"
+   },
+   "BAY86B": {
+    "label": "tome II, 1686",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/commentairephilo02bayl/page/n{leaf}/mode/1up"
+   },
+   "BAY87": {
+    "label": "troisième partie, 1687",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/commentairephilo03bayl/page/n{leaf}/mode/1up"
+   },
+   "BAY88": {
+    "label": "Suplément, 1688",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/suplementducomme00bayl/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:(?:c(?:hap)?|extr)\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "I.{1}.{2}"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:(?:c(?:hap)?|extr)\\.?\\s*)?(\\d+)$",
+    "id": "I.{1}.1"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:(?:c(?:hap)?|extr)\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "II.{1}.{2}"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:(?:c(?:hap)?|extr)\\.?\\s*)?(\\d+)$",
+    "id": "II.{1}.1"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:(?:c(?:hap)?|extr)\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "III.{1}.{2}"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:(?:c(?:hap)?|extr)\\.?\\s*)?(\\d+)$",
+    "id": "III.{1}.1"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:4|IV)[\\s.,]+(?:(?:c(?:hap)?|extr)\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "IV.{1}.{2}"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:4|IV)[\\s.,]+(?:(?:c(?:hap)?|extr)\\.?\\s*)?(\\d+)$",
+    "id": "IV.{1}.1"
+   },
+   {
+    "re": "^supl?(?:ément)?\\.?\\s*(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "IV.{1}.{2}"
+   },
+   {
+    "re": "^supl?(?:ément)?\\.?\\s*(\\d+)$",
+    "id": "IV.{1}.1"
+   },
+   {
+    "re": "^disc(?:ours)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Disc.{1}"
+   },
+   {
+    "re": "^disc(?:ours)?$",
+    "id": "Disc.1"
+   },
+   {
+    "re": "^lib(?:raire)?$",
+    "id": "Lib"
+   },
+   {
+    "re": "^(?:let|lettre)$",
+    "id": "Let"
+   },
+   {
+    "re": "^pr(?:éf|ef)?\\.?\\s*(?:III|3)\\s*(?:¶\\s*)?(\\d+)?$",
+    "id": "PrC.1"
+   },
+   {
+    "re": "^pr(?:éf|ef)?\\.?\\s*(?:supl?|IV|4)\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "PrD.{1}"
+   },
+   {
+    "re": "^tit(?:re)?$",
+    "id": "TitA"
+   }
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "format": "nle-pass/1",
+ "edition": "bayle-commentaire-1686",
+ "text": "grotius-de-jure-belli-1646",
+ "date": "2026-12-22",
+ "textLayer": "The collection's edition grotius-de-jure-belli-1646 (editions/grotius-de-jure-belli-1646/text.json).",
+ "table": {
+  "pass": "editions/bayle-commentaire-1686/passes/grotius-de-jure-belli-1646.json",
+  "steps": {
+   "S": "Shared wording, French and Latin: content-word 5-grams, then word alignment; runs of five words or more (tools/transcription/bay_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep, weak (possible) or drop"
+  },
+  "description": "Quotations Bayle shares with Grotius, De iure belli ac pacis. status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (transcription)"
+ },
+ "rows": [
+  {
+   "id": 9003,
+   "unit": "II.10.45",
+   "at": [
+    [
+     "t",
+     1393,
+     1465
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.20.51",
+   "page": "",
+   "inNote": false,
+   "label": "shared quotation",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "rem Dei secundum pravam quidem opinionem tamen divino cultui consecrasse",
+   "source": "rem Dei secundum pravam quidem opinionem, tamen divino cultui consecrasse",
+   "reason": "10 words shared in runs of five or more.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Bayle quotes Jerome on Daniel 6 (the sacred vessels of the Temple at Babylon: videbantur rem Dei secundum pravam quidem opinionem tamen divino cultui consecrasse) as Grotius does in II.20.51, in the same argument: God spares a false worship sincerely held and punishes profanation. Bayle may have read Jerome himself.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "II.20.51"
+  }
+ ]
+}
