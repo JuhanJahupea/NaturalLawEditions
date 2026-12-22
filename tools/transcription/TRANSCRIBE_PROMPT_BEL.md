@@ -10,8 +10,9 @@ You are transcribing scanned pages of two Latin books by Robert Bellarmine (Rome
 
 ## Images
 - LAI20: a page has four images in `/home/user/NaturalLawEditions/work/scans/img/LAI20/`: `p<NNNN>_a.jpg` the left column, top half; `_b.jpg` the left column, bottom half; `_c.jpg` the right column, top half; `_d.jpg` the right column, bottom half (NNNN = scan number, 4 digits). Read all four, once each. The book's heading on scan 270 runs across both columns at the top of a and c: write it once, before the left column.
+- On some LAI20 pages the scan cuts off the outer edge of the page, with the last letters of the lines of the outer column. Write the letters you see, then "[?]" once where the line is cut ("ligno" cut after "lign" → "lign[?]"), whatever the number of letters lost. Do not complete the word from context. Write "edge cut" in notes_scan.
 - At each cut a sliver of the line beyond may show at the edge (the bottom of a or c, the top of b or d). A line belongs to the image where it stands whole. Do not write it twice and do not leave it out.
-- POT10: one image a page, `/home/user/NaturalLawEditions/work/scans/img/POT10/p<NNNN>.jpg`. If a word is too small to read, crop it: `python3 /home/user/NaturalLawEditions/tools/transcription/crop2.py <image> x0 y0 x1 y1` (fractions of the width and height, e.g. 0 0.5 1 1 = the lower half) prints the path of a crop at full resolution; read that with the Read tool.
+- POT10: two images a page at full resolution, the upper part `/home/user/NaturalLawEditions/work/scans/img/POT10H/p<NNNN>_a.jpg` and the lower part `_b.jpg`. The parts overlap by a few lines: a line belongs to the image where it stands whole; do not write it twice. Small italic and the tilde and hook signs are easy to misread at a glance ("prælatio" is not "præſatio"; "alieniſſimus"): look at each word.
 
 ## Diplomatic rules
 - Keep original spelling, accents (à, è, ò, quàm, verò, ità, planè), capitalization and punctuation exactly. Keep u and v, i and j as printed ("vt", "vnde", "iuris", "eius", "Barclaij").
