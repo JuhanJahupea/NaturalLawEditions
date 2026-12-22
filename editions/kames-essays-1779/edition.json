@@ -1,0 +1,298 @@
+{
+ "format": "nle-edition/1",
+ "id": "kames-essays-1779",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "Henry Home, Lord Kames",
+ "title": "Essays on the Principles of Morality and Natural Religion. Corrected and improved, in a third edition. Several Essays added concerning the Proof of a Deity",
+ "short": "Essays on Morality and Natural Religion · 1779",
+ "imprint": "Edinburgh: John Bell; London: John Murray, 1779",
+ "date": "1779",
+ "lang": "en",
+ "witness": {
+  "copy": "No scan of 1779 was found (archive.org, OLL). The earlier editions: Edinburgh 1751 in the keyed text of ECCO-TCP (K059833.000) and its ECCO film on archive.org (bim_eighteenth-century_essays-on-the-principles_kames-henry-home-lord_1751); London 1758, ECCO film (bim_eighteenth-century_essays-on-the-principles_kames-henry-home-lord_1758).",
+  "contents": "The title page; the preface to the former editions and the preface to the present edition (1779); the contents; Part I, Essays I–IV and the Appendix in defence of the third essay; Part II, Essays I–VIII.",
+  "note": "The text is Mary Catherine Moran's (Liberty Fund, 2005): the third edition of 1779, Kames's last revision. Her appendix of significant variant readings of 1751 and 1758 is the variants layer. 90 slips of her XML are corrected (provenance/PLAN.md). Left out: Moran's introduction, note on the text, notes, bracketed additions, bibliography and index. The XML has no 1779 page numbers, so the edition has no page breaks."
+ },
+ "transcription": "Moran's text in the Online Library of Liberty XML (title 1352). Small capitals as capitals. Checked word by word against 1751 (ECCO-TCP) and the OCR of the 1758 film (tools/transcription/km_qc.py); read for slips of the XML by two readers (tools/transcription/SLIPS_PROMPT_KM.md).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page."
+  },
+  {
+   "key": "PrefA",
+   "label": "Preface to the former editions",
+   "chapterTitle": "Preface to the former editions",
+   "unitLabel": "Pref. A ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface to the former editions, ¶ {n}.",
+   "railUnits": true
+  },
+  {
+   "key": "PrefB",
+   "label": "Preface to the present edition",
+   "chapterTitle": "Preface to the present edition",
+   "unitLabel": "Pref. B ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface to the present edition, ¶ {n}.",
+   "railUnits": true
+  },
+  {
+   "key": "Cn",
+   "label": "Contents",
+   "chapterTitle": "Contents",
+   "unitLabel": "Contents",
+   "unitMark": "",
+   "cite": "{prefix}, contents."
+  },
+  {
+   "key": "I1",
+   "label": "Part I, Essay I",
+   "chapterTitle": "Our Attachment to Objects of Distress",
+   "unitLabel": "I.1 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part I, essay I, ¶ {n}.",
+   "railUnits": true
+  },
+  {
+   "key": "I2",
+   "label": "Part I, Essay II",
+   "chapters": true,
+   "chapterNumbers": false,
+   "chapterWord": "chap.",
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "I.2.{chap} ¶ {n}",
+   "introLabel": "I.2.0 ¶ {n}",
+   "cite": "{prefix}, part I, essay II, chap. {chap}, ¶ {n}.",
+   "citeIntro": "{prefix}, part I, essay II, introduction, ¶ {n}."
+  },
+  {
+   "key": "I3",
+   "label": "Part I, Essay III",
+   "chapterTitle": "Liberty and Necessity",
+   "unitLabel": "I.3 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part I, essay III, ¶ {n}.",
+   "railUnits": true
+  },
+  {
+   "key": "I4",
+   "label": "Part I, Essay IV",
+   "chapterTitle": "Personal Identity",
+   "unitLabel": "I.4 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part I, essay IV, ¶ {n}.",
+   "railUnits": true
+  },
+  {
+   "key": "IA",
+   "label": "Part I, Appendix",
+   "chapterTitle": "Containing the Substance of a Pamphlet wrote in Defence of the Third Essay",
+   "unitLabel": "I.App. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part I, appendix, ¶ {n}.",
+   "railUnits": true
+  },
+  {
+   "key": "II1",
+   "label": "Part II, Essay I",
+   "chapterTitle": "Belief",
+   "unitLabel": "II.1 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part II, essay I, ¶ {n}.",
+   "railUnits": true
+  },
+  {
+   "key": "II2",
+   "label": "Part II, Essay II",
+   "chapters": true,
+   "chapterNumbers": false,
+   "chapterWord": "sect.",
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "II.2.{chap} ¶ {n}",
+   "introLabel": "II.2.0 ¶ {n}",
+   "cite": "{prefix}, part II, essay II, sect. {chap}, ¶ {n}.",
+   "citeIntro": "{prefix}, part II, essay II, introduction, ¶ {n}."
+  },
+  {
+   "key": "II3",
+   "label": "Part II, Essay III",
+   "chapterTitle": "Different Theories of Vision",
+   "unitLabel": "II.3 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part II, essay III, ¶ {n}.",
+   "railUnits": true
+  },
+  {
+   "key": "II4",
+   "label": "Part II, Essay IV",
+   "chapterTitle": "Matter and Spirit",
+   "unitLabel": "II.4 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part II, essay IV, ¶ {n}.",
+   "railUnits": true
+  },
+  {
+   "key": "II5",
+   "label": "Part II, Essay V",
+   "chapterTitle": "Power, Cause and Effect",
+   "unitLabel": "II.5 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part II, essay V, ¶ {n}.",
+   "railUnits": true
+  },
+  {
+   "key": "II6",
+   "label": "Part II, Essay VI",
+   "chapterTitle": "Knowledge of Future Events",
+   "unitLabel": "II.6 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part II, essay VI, ¶ {n}.",
+   "railUnits": true
+  },
+  {
+   "key": "II7",
+   "label": "Part II, Essay VII",
+   "chapterTitle": "Dread of Supernatural Powers in the Dark",
+   "unitLabel": "II.7 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part II, essay VII, ¶ {n}.",
+   "railUnits": true
+  },
+  {
+   "key": "II8",
+   "label": "Part II, Essay VIII",
+   "chapters": true,
+   "chapterNumbers": false,
+   "chapterWord": "sect.",
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "II.8.{chap} ¶ {n}",
+   "introLabel": "II.8.0 ¶ {n}",
+   "cite": "{prefix}, part II, essay VIII, part {chap}, ¶ {n}.",
+   "citeIntro": "{prefix}, part II, essay VIII, introduction, ¶ {n}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "editions",
+   "file": "layers/editions.json",
+   "kind": "variants",
+   "label": "1751 and 1758 editions",
+   "default": false,
+   "tooltip": "Significant readings of the first two editions (1751, 1758), from Moran's appendix. Green: the 1779 paragraph a note speaks of. Moran does not record every change.",
+   "tag": "1779",
+   "otherTag": "1751 / 1758",
+   "otherLinkLabel": "",
+   "otherTitle": "reading of 1751 or 1758"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "Kames",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "H",
+    "label": "Hutcheson",
+    "color": "#7a5c1e",
+    "dark": "#d9b871",
+    "sourceLabel": "source (Hutcheson)"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Kames, Essays on the Principles of Morality and Natural Religion · 1779",
+  "start": "I1.1",
+  "searchPlaceholder": "Search, or go to I.2.3.4, I.3.12, II.8.1.2, pref 1",
+  "unitsWord": "paragraphs",
+  "chapterWord": "chap.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the print (a short one joined to the next). The number counts the units of the essay or chapter.",
+  "citeUnnumbered": "",
+  "citePrefix": "Kames, Essays on the Principles of Morality and Natural Religion (3rd ed., Edinburgh 1779), ed. Moran (Liberty Fund 2005)",
+  "citePage": "",
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {},
+  "goto": [
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:e(?:ssay)?\\.?\\s*)?2[\\s.,]+(?:(?:c(?:hap)?|s(?:ect)?)\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "I2.{1}.{2}"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:e(?:ssay)?\\.?\\s*)?2[\\s.,]+(?:(?:c(?:hap)?|s(?:ect)?)\\.?\\s*)?(\\d+)$",
+    "id": "I2.{1}.1"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:e(?:ssay)?\\.?\\s*)?2[\\s.,]+(?:(?:c(?:hap)?|s(?:ect)?)\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "II2.{1}.{2}"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:e(?:ssay)?\\.?\\s*)?2[\\s.,]+(?:(?:c(?:hap)?|s(?:ect)?)\\.?\\s*)?(\\d+)$",
+    "id": "II2.{1}.1"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:e(?:ssay)?\\.?\\s*)?8[\\s.,]+(?:(?:c(?:hap)?|s(?:ect)?)\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "II8.{1}.{2}"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:e(?:ssay)?\\.?\\s*)?8[\\s.,]+(?:(?:c(?:hap)?|s(?:ect)?)\\.?\\s*)?(\\d+)$",
+    "id": "II8.{1}.1"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:e(?:ssay)?\\.?\\s*)?([1-4])[\\s.,¶]+(\\d+)$",
+    "id": "I{1}.{2}"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:e(?:ssay)?\\.?\\s*)?([1-8])[\\s.,¶]+(\\d+)$",
+    "id": "II{1}.{2}"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:app(?:endix)?)\\.?[\\s.,¶]*(\\d+)$",
+    "id": "IA.{1}"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "IA.{1}"
+   },
+   {
+    "re": "^pref(?:ace)?\\.?\\s*a?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "PrefA.{1}"
+   },
+   {
+    "re": "^pref(?:ace)?\\.?\\s*b\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "PrefB.{1}"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   },
+   {
+    "re": "^cont(?:ents)?$",
+    "id": "Cn"
+   }
+  ]
+ }
+}

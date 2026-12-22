@@ -2,6 +2,16 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Kames, *Essays on the Principles of Morality and Natural Religion* 1779 (version 1.0, 2026-12-22)
+
+- The base is 1779 (Liberty Fund's copy text), not 1751 as the plan's row had it. 1751 and 1758 are present only as Moran's appendix reports them.
+- No copy of 1779 was found (archive.org has 1751 and 1758 only; HathiTrust and Google Books refuse this session). The XML could be checked only where Kames did not revise. A slip in a revised passage that the two readers missed stays.
+- No 1779 page breaks: the XML has none.
+- 90 slips of the XML corrected on the evidence of 1751 and 1758 and of the sense. Word divisions that give real words and stand in both earlier editions are kept ("where ever", "other ways", "over balance").
+- Moran's appendix records the significant variants only. Many smaller changes of 1758 and 1779 are not in the layer.
+- Kames argues with Hume, Clarke, Wollaston, Butler, Locke and Shaftesbury; none of the works he uses is in the collection.
+- `tools/link_editions.py` was not run (see the entry below).
+
 ## Fordyce, *Elements of Moral Philosophy* 1754 (version 1.0, 2026-12-22)
 
 - The text is Kennedy's (OLL XML), checked against the OCR of two copies. Only places where an OCR reads a real word against the text were read on the images; a slip that both OCRs miss stays.
