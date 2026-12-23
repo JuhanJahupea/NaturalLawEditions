@@ -2,6 +2,25 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Kames, *Elements of Criticism* 1785 (version 1.0, 2026-12-23)
+
+- The base is 1785, not 1762 as the plan's row had it. 1785 is Liberty Fund's copy text, the sixth edition, "with the author's last corrections and additions". 1762 serves only as a check text. Kames's revisions between 1762 and 1785 are not recorded. Jones's notes on some readings of 1762 (about 17) are left out with his other notes.
+- Jones corrected "printer's errors" and gives no list. The QC found seven corrections of plain misprints of 1785 and kept them (`provenance/PLAN.md`, step 1). Any others stay as Jones made them.
+- Slips of the 1785 print and Kames's misquotations stay as printed. Among them: "Centention" (C2.p1s7.14), "Shadow." for Shallow and "Slender." for Silence (C21.11), "Hubibras" (C19.26), "Henry VI." for Henry IV (C20.s6.12), "tenez-vous centre les deux" (C21.19), and much of the French of Racine, Corneille and Boileau ("plaisible", "pouissiez", "conservir", "Ses superbs coursiers"). They are listed in `provenance/PLAN.md`, step 5.
+- Readings decided on the page image:
+  - "d’inefficabil" (C16.19): ffi ligature or long s. Kept.
+  - "tuorum" (C13.15): the print has "tu." at a line end. Joined.
+  - "male sit" (C2.p4.10) and "fou" (C20.s1.18): long s or f.
+  - "Fortune’s scar" (C17.9, note): the print's reading. The XML has "fear" and Shakespeare has "star".
+- A slip of the XML that the two 1785 OCRs, 1762 (where Kames did not revise), the screens and both readers all missed stays. The BSB OCR is weak (mean match 0.85).
+- Compounds are hyphenated or joined as the XML has them where the print divides them at a line end ("fellow-creatures", "water-nymph", "coach-house", "kitchen-garden", "Whit-sun-week").
+- The glosses were translated on the text before the last corrections and moved by script (`kec_gloss_shift.py`). They are not checked by hand.
+  - The merge kept 110 of the 233 sources the translator named. The rest fail the merge's test of the first word against the context, because Kames names the work ("Aeneid. iv. 158") or shortens the author ("Virg.", "Horat.").
+  - The Quintilian passage in C20.s6.12 is glossed only in part.
+- The index is one unit per letter. Its page references are not linked.
+- Kames's later books repeat passages of this one. Those passages are tables of `kames-sketches-1788` and `kames-equity-1778`, not of this edition.
+- `tools/link_editions.py` was not run.
+
 ## Kames, *Historical Law-Tracts* 1792 (version 1.0, 2026-12-22)
 
 - The base is 1792 (Liberty Fund's copy text, Kames's last revision), not 1758 as the plan's row had it. 1758, 1761 and 1776 are present only as Harris's notes report them, and Harris does not record every change.

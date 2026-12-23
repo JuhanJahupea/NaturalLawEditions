@@ -1,0 +1,483 @@
+{
+ "format": "nle-edition/1",
+ "id": "kames-criticism-1785",
+ "version": "1.0",
+ "changed": "2026-12-23",
+ "author": "Henry Home, Lord Kames",
+ "title": "Elements of Criticism. The sixth edition. With the author’s last corrections and additions",
+ "short": "Elements of Criticism · 1785",
+ "imprint": "Edinburgh: John Bell and William Creech; London: T. Cadell and G. Robinson, 1785. 2 vols.",
+ "date": "1785",
+ "lang": "en",
+ "witness": {
+  "copy": "Eighteenth Century Collections Online films, archive.org bim_eighteenth-century_elements-of-criticism-t_home-henry-lord-kames_1785_1 and _1785_2 (page links). Checked against the OCR of these films and of the Bayerische Staatsbibliothek copy (10574056bsb, 10574057bsb), and against the first edition (Edinburgh 1762) in the keyed text of ECCO-TCP (K035616.001–.003).",
+  "contents": "Vol. I: the title, the dedication to the King (pp. v–ix), the preface to the second edition (pp. xi–xii), the contents of both volumes (pp. xiii–xvi), the introduction and chapters I–XVII (pp. 1–518), with the appendix to chapter IX. Vol. II: the title, chapters XVIII–XXV (pp. 3–504), the appendix of terms defined or explained (pp. 505–537), the index (pp. 539–573).",
+  "note": "The text is Peter Jones's (Liberty Fund, 2005): the sixth edition of 1785, the last Kames prepared, published after his death. 30 slips and changes of the XML are corrected against the 1785 print (provenance/PLAN.md). Left out: Jones's introduction, editor's note, numbered notes, bracketed additions, bibliography and index. Kames's notes and his index are kept."
+ },
+ "transcription": "Peter Jones's text in the Online Library of Liberty XML (titles 1430 and 1431), with the 1785 page breaks he marks. Small capitals as capitals. Checked word by word against the OCR of two 1785 copies and the keyed text of 1762 (tools/transcription/kec_qc.py); the places where they agree against the text read on the page image.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "TitA",
+   "label": "Title page, vol. I",
+   "chapterTitle": "Title page, vol. I",
+   "unitLabel": "Title page, vol. I",
+   "unitMark": "",
+   "cite": "{prefix}, vol. I, title page{page}."
+  },
+  {
+   "key": "Ded",
+   "label": "Dedication",
+   "chapterTitle": "To the King",
+   "unitLabel": "Ded. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, dedication, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Pref",
+   "label": "Preface",
+   "chapterTitle": "Preface to the second edition",
+   "unitLabel": "Pref. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface to the second edition, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Cn",
+   "label": "Contents",
+   "chapterTitle": "Contents",
+   "unitLabel": "Contents",
+   "unitMark": "",
+   "cite": "{prefix}, contents{page}."
+  },
+  {
+   "key": "In",
+   "label": "Introduction",
+   "chapterTitle": "Introduction",
+   "unitLabel": "In. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, introduction, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C1",
+   "label": "Chapter I",
+   "chapterTitle": "Perceptions and Ideas in a Train",
+   "unitLabel": "C1 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. I, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C2",
+   "label": "Chapter II",
+   "chapters": true,
+   "chapterNumbers": false,
+   "chapterWord": "part",
+   "introWord": "",
+   "unitLabel": "C2.{chap} ¶ {n}",
+   "introLabel": "C2.0 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. II, C2.{chap} ¶ {n}{page}.",
+   "citeIntro": "{prefix}, chap. II, opening, ¶ {n}{page}."
+  },
+  {
+   "key": "C3",
+   "label": "Chapter III",
+   "chapterTitle": "Beauty",
+   "unitLabel": "C3 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. III, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C4",
+   "label": "Chapter IV",
+   "chapterTitle": "Grandeur and Sublimity",
+   "unitLabel": "C4 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. IV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C5",
+   "label": "Chapter V",
+   "chapterTitle": "Motion and Force",
+   "unitLabel": "C5 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. V, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C6",
+   "label": "Chapter VI",
+   "chapterTitle": "Novelty, and the Unexpected Appearance of Objects",
+   "unitLabel": "C6 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. VI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C7",
+   "label": "Chapter VII",
+   "chapterTitle": "Risible Objects",
+   "unitLabel": "C7 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. VII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C8",
+   "label": "Chapter VIII",
+   "chapterTitle": "Resemblance and Dissimilitude",
+   "unitLabel": "C8 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. VIII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C9",
+   "label": "Chapter IX",
+   "chapterTitle": "Uniformity and Variety",
+   "unitLabel": "C9 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. IX, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C9A",
+   "label": "Appendix to Chapter IX",
+   "chapterTitle": "Concerning the Works of Nature, chiefly with respect to Uniformity and Variety",
+   "unitLabel": "C9A ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, appendix to chap. IX, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C10",
+   "label": "Chapter X",
+   "chapterTitle": "Congruity and Propriety",
+   "unitLabel": "C10 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. X, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C11",
+   "label": "Chapter XI",
+   "chapterTitle": "Dignity and Grace",
+   "unitLabel": "C11 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. XI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C12",
+   "label": "Chapter XII",
+   "chapterTitle": "Ridicule",
+   "unitLabel": "C12 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. XII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C13",
+   "label": "Chapter XIII",
+   "chapterTitle": "Wit",
+   "unitLabel": "C13 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. XIII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C14",
+   "label": "Chapter XIV",
+   "chapterTitle": "Custom and Habit",
+   "unitLabel": "C14 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. XIV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C15",
+   "label": "Chapter XV",
+   "chapterTitle": "External Signs of Emotions and Passions",
+   "unitLabel": "C15 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. XV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C16",
+   "label": "Chapter XVI",
+   "chapterTitle": "Sentiments",
+   "unitLabel": "C16 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. XVI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C17",
+   "label": "Chapter XVII",
+   "chapterTitle": "Language of Passion",
+   "unitLabel": "C17 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. XVII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "TitB",
+   "label": "Title page, vol. II",
+   "chapterTitle": "Title page, vol. II",
+   "unitLabel": "Title page, vol. II",
+   "unitMark": "",
+   "cite": "{prefix}, vol. II, title page{page}."
+  },
+  {
+   "key": "C18",
+   "label": "Chapter XVIII",
+   "chapters": true,
+   "chapterNumbers": false,
+   "chapterWord": "sect.",
+   "introWord": "",
+   "unitLabel": "C18.{chap} ¶ {n}",
+   "introLabel": "C18.0 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. XVIII, C18.{chap} ¶ {n}{page}.",
+   "citeIntro": "{prefix}, chap. XVIII, opening, ¶ {n}{page}."
+  },
+  {
+   "key": "C19",
+   "label": "Chapter XIX",
+   "chapterTitle": "Comparisons",
+   "unitLabel": "C19 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. XIX, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C20",
+   "label": "Chapter XX",
+   "chapters": true,
+   "chapterNumbers": false,
+   "chapterWord": "sect.",
+   "introWord": "",
+   "unitLabel": "C20.{chap} ¶ {n}",
+   "introLabel": "C20.0 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. XX, C20.{chap} ¶ {n}{page}.",
+   "citeIntro": "{prefix}, chap. XX, opening, ¶ {n}{page}."
+  },
+  {
+   "key": "C21",
+   "label": "Chapter XXI",
+   "chapterTitle": "Narration and Description",
+   "unitLabel": "C21 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. XXI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C22",
+   "label": "Chapter XXII",
+   "chapterTitle": "Epic and Dramatic Composition",
+   "unitLabel": "C22 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. XXII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C23",
+   "label": "Chapter XXIII",
+   "chapterTitle": "The Three Unities",
+   "unitLabel": "C23 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. XXIII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C24",
+   "label": "Chapter XXIV",
+   "chapterTitle": "Gardening and Architecture",
+   "unitLabel": "C24 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. XXIV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C25",
+   "label": "Chapter XXV",
+   "chapterTitle": "Standard of Taste",
+   "unitLabel": "C25 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. XXV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "App",
+   "label": "Appendix",
+   "chapterTitle": "Terms defined or explained",
+   "unitLabel": "App. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, appendix, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Ix",
+   "label": "Index",
+   "chapterTitle": "Index",
+   "unitLabel": "Index, {n}",
+   "unitMark": "",
+   "cite": "{prefix}, index, {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin, French and Italian in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "Kames",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Kames, Elements of Criticism · 1785",
+  "start": "In.1",
+  "searchPlaceholder": "Search, or go to 14.3, 2.1.5 4, 18.4 12, app 3, index C",
+  "unitsWord": "paragraphs",
+  "chapterWord": "chap.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the print with its quotations (a short one joined to the next). The number counts the units of the chapter or section.",
+  "citeUnnumbered": "",
+  "citePrefix": "Kames, Elements of Criticism (6th ed., Edinburgh 1785), ed. Jones (Liberty Fund 2005)",
+  "citePage": ", {vol}, p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_elements-of-criticism-t_home-henry-lord-kames_1785_1/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "KEC85A": {
+    "label": "vol. I",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_elements-of-criticism-t_home-henry-lord-kames_1785_1/page/n{leaf}/mode/1up"
+   },
+   "KEC85B": {
+    "label": "vol. II",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_elements-of-criticism-t_home-henry-lord-kames_1785_2/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?(?:2|II)[\\s.,]+p(?:art)?\\.?\\s*([1-7])[\\s.,]+s(?:ect)?\\.?\\s*([1-7])[\\s.,¶]+(\\d+)$",
+    "id": "C2.p{1}s{2}.{3}"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?(?:2|II)[\\s.,]+([1-7])[\\s.,]+([1-7])[\\s.,¶]+(\\d+)$",
+    "id": "C2.p{1}s{2}.{3}"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?(?:2|II)[\\s.,]+p(?:art)?\\.?\\s*([1-7])[\\s.,]+s(?:ect)?\\.?\\s*([1-7])$",
+    "id": "C2.p{1}s{2}.1"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?(?:2|II)[\\s.,]+p(?:art)?\\.?\\s*5[\\s.,]+app(?:endix)?\\.?[\\s.,¶]*(\\d+)$",
+    "id": "C2.p5a.{1}"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?(?:2|II)[\\s.,]+p(?:art)?\\.?\\s*([1-7])[\\s.,¶]+(\\d+)$",
+    "id": "C2.p{1}.{2}"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?(?:2|II)[\\s.,]+p(?:art)?\\.?\\s*([1-7])$",
+    "id": "C2.p{1}.1"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?(18|20|XVIII|XX)[\\s.,]+s(?:ect)?\\.?\\s*([1-7])[\\s.,¶]+(\\d+)$",
+    "id": "C{1}.s{2}.{3}"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?(18|20)[\\s.,]+([1-7])[\\s.,¶]+(\\d+)$",
+    "id": "C{1}.s{2}.{3}"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?(18|20)[\\s.,]+s?(?:ect)?\\.?\\s*([1-7])$",
+    "id": "C{1}.s{2}.1"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?(2|18|20)[\\s.,¶]+(\\d+)$",
+    "id": "C{1}.0.{2}"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?9[\\s.,]+app(?:endix)?\\.?[\\s.,¶]*(\\d+)$",
+    "id": "C9A.{1}"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "C{1}.{2}"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?(2|18|20)$",
+    "id": "C{1}.0.1"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?(\\d+)$",
+    "id": "C{1}.1"
+   },
+   {
+    "re": "^intr(?:o(?:duction)?)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "In.{1}"
+   },
+   {
+    "re": "^ded(?:ication)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Ded.{1}"
+   },
+   {
+    "re": "^pref(?:ace)?\\.?\\s*(?:¶\\s*)?(\\d*)$",
+    "id": "Pref.1"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "App.{1}"
+   },
+   {
+    "re": "^(?:index|ix)\\.?\\s*([a-z])$",
+    "id": "Ix.{1}",
+    "upper": true
+   },
+   {
+    "re": "^(?:index|ix)$",
+    "id": "Ix.A"
+   },
+   {
+    "re": "^tit(?:le)?\\.?\\s*(?:1|I)?$",
+    "id": "TitA"
+   },
+   {
+    "re": "^tit(?:le)?\\.?\\s*(?:2|II)$",
+    "id": "TitB"
+   },
+   {
+    "re": "^cont(?:ents)?$",
+    "id": "Cn"
+   }
+  ]
+ }
+}
