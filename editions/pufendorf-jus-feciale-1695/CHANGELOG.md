@@ -2,6 +2,15 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-23)
+
+- English layer: Dorrington's translation, *The Divine Feudal Law* (London 1703), from the Online Library of Liberty XML of Liberty Fund's edition (ed. Simone Zurbuchen, 2002), written to `provenance/english_dorrington.json` by `tools/transcription/jfd_english.py`. It holds Dorrington's text and his 94 side notes. Zurbuchen's 78 notes and Liberty Fund's page numbers are left out. The Epitomy (Epit) is aligned entry by entry. Tit and Lect have no English. Dorrington's own Advertisement to the reader is not a translation of Lect and is left out.
+- Slips of the XML: the ECCO film of the 1703 print (archive.org bim_eighteenth-century_the-divine-feudal-law-o_pufendorf-samuel-freih_1703) was read with Tesseract and compared with the XML (`tools/transcription/jfd_ocr.py`, `jfd_qc.py`). 8 slips were confirmed on the images and set right: S.11 "Wisdome" (Wisdom), "the force" (the same); S.20 "or themselves" (of themselves); S.46 "this Master" (this Matter), "bear the Fruits" (but the Fruits); S.49 "insisted" (invited); F.24 "the One or Two" (tho’ One or Two); S.91 "least of all" (lest of all). Liberty Fund's silent changes of the print's form (Bible references, § labels, capitals) stay.
+- 1703 pages: the English carries the page breaks of the 1703 print (365 pages), placed from the OCR of the first lines of each page. 82 breaks were read on the images: 76 are exact, 6 are one word off. The pages are counted in order. The print misnumbers p. 255 (as 245), p. 308 (as 208) and the inner forme of the sheet pp. 337–352 (one too low).
+- Alignment by machine (`tools/transcription/jfd_en_align.py`): 2,531 Latin and 2,154 English sentences in 1,910 groups, 1,427 of them one to one.
+- Translation flags: 279 in 100 units (severity 1: 134, 2: 118, 3: 27; mistranslation 107, shift 77, omission 38, terminology 31, false friend 21, addition 5). They come from one reading by Claude Sonnet (`tools/transcription/TRANSLATE_CHECK_PROMPT_JFD.md`) and were not read again. The 38 omission flags and the 27 flags of severity 3 were checked against the alignment; none came from a pair off by one sentence, and none was dropped. 3 flags were moved to the pair that holds their Latin, and 3 English phrases were set to the layer's text (`tools/transcription/jfd_flags.py`).
+- The Latin text, the units and the reuse tables are unchanged.
+
 ## 1.0 (2026-12-20)
 
 First version. Built by `tools/transcription/jfd95_data.py` and `tools/convert_pufendorf_jus_feciale_1695.py`.

@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "pufendorf-jus-feciale-1695",
- "version": "1.0",
- "changed": "2026-12-20",
+ "version": "1.1",
+ "changed": "2026-12-23",
  "author": "Samuel Pufendorf",
  "title": "Jus feciale divinum, sive de consensu et dissensu Protestantium exercitatio posthuma",
  "short": "Jus feciale divinum · 1695",
@@ -140,6 +140,14 @@
   }
  ],
  "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "The Divine Feudal Law, translated by Theophilus Dorrington (London, 1703), the text Liberty Fund prints (ed. Simone Zurbuchen, 2002), p. {page} of the 1703 print. Zurbuchen's notes are left out; eight slips of the XML are set right on the 1703 print. The 1703 page breaks are placed from an OCR of the ECCO film; pages are counted in order, where the print misnumbers pp. 255, 308 and 338-351. The heirs' address to the reader has no English; Dorrington's own Advertisement stands in its place and is left out. Sentence alignment by machine.",
+   "toggle": false
+  },
   {
    "id": "glosses",
    "file": "layers/glosses.json",

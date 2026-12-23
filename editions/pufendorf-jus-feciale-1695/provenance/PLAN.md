@@ -24,7 +24,7 @@ Options:
 - Not in EEBO-TCP (1703 is after its range); no ECCO-TCP text found.
 - The 1703 print: archive.org [bim_eighteenth-century_the-divine-feudal-law-o_pufendorf-samuel-freih_1703](https://archive.org/details/bim_eighteenth-century_the-divine-feudal-law-o_pufendorf-samuel-freih_1703) (ECCO microfilm, 389 images). Legible on the images; its OCR is useless.
 - The Liberty Fund volume on archive.org (divinefeudallawo0000pufe) is a lending copy: not used.
-- Text of the layer: the Online Library of Liberty PDF, if the user supplies it; otherwise a vision transcription of the 1703 film.
+- Text of the layer: the Online Library of Liberty XML of the Liberty Fund volume (OLL S3, title 177, `Pufendorf_0123.xml`), checked against a Tesseract OCR of the 1703 film.
 
 ## Sources (step 3)
 
@@ -34,7 +34,7 @@ Pufendorf's own *De habitu religionis* (1687), *De officio* (1673), the *Element
 
 - [x] 0. Witness: base text, scans, English text
 - [x] 1. Transcription (Claude Sonnet, `lean-reader`, `TRANSCRIBE_PROMPT_JFD95.md`); QC; second reading (Claude Opus)
-- [x] 2. Units, ids (English layer pending)
+- [x] 2. Units, ids; English layer and translation flags (version 1.1)
 - [x] 3. Sources
 - [x] 4. Reuse passes
 - [x] 5. Divergences
@@ -50,7 +50,7 @@ Pufendorf's own *De habitu religionis* (1687), *De officio* (1673), the *Element
 ## Step 2: units (2026-12-20)
 
 - `tools/transcription/jfd95_data.py` → `tools/convert_pufendorf_jus_feciale_1695.py`: 121 units: Tit (title and motto), Lect, Epit, S.1–S.94, F.1–F.24. Titles of the §§ from the Epitome; of the formula §§ their first words. §§ 14–94 follow the formula in the print, so they form a division of their own (S2); their ids stay S.14–S.94.
-- English: not yet. The layer waits for the Online Library of Liberty PDF of *The Divine Feudal Law* (2002); the fallback is a transcription of the 1703 film.
+- English: see the section English layer below.
 
 ## Steps 3–7 (2026-12-20)
 
@@ -59,7 +59,16 @@ Pufendorf's own *De habitu religionis* (1687), *De officio* (1673), the *Element
 - Divergences (`jfd_div.py`, Grotius and Thomasius): 58 pairs screened, 2 flagged, 1 kept (S.5 × DIBP II.20.44).
 - Incoming links: none.
 - Glosses: 69 Greek passages (`jbp_gloss.py --ed pufendorf-jus-feciale-1695`).
-- English layer and translation flags: wait for the OLL text of *The Divine Feudal Law*.
+- English layer and translation flags: see below (version 1.1).
+
+## English layer (2026-12-23)
+
+- Text: `tools/transcription/jfd_english.py` reads the OLL XML (`work/jus_feciale_en/oll/`). It keeps Dorrington's text and his 94 side notes. It leaves out Zurbuchen's 78 notes, Liberty Fund's page numbers, the heads and FINIS. The Epitomy is one unit (Epit) without its page column. Dorrington's title page and his Advertisement are kept apart in `work/jus_feciale_en/english.json`. Lect and Tit have no English.
+- Check against the print: `tools/transcription/jfd_ocr.py` reads the 389 film images with Tesseract (four readings). `tools/transcription/jfd_qc.py` places each page in the XML and lists the places where the OCR has other words. The 77 places where the two readings agree against the XML and 118 single-reading word swaps were read; 8 slips of the XML were confirmed on the images and set right (FIX in `jfd_english.py`).
+- 1703 pages: 365 pages, leaves 18 to 384; leaves 171-172 repeat 169-170. Each page break is placed from the page's first lines in the OCR. 82 breaks were checked on the images: 76 exact, 6 one word off (a word divided across two pages, or a speck before the first word). The print misnumbers pp. 255 (245), 308 (208) and the inner forme of the sheet pp. 337-352 (one too low). The layer counts the pages in order.
+- Alignment: `tools/transcription/jfd_en_align.py` (Gale-Church with number and cognate anchors, after `en_align_habitu.py`): 119 units, 2,531 Latin and 2,154 English sentences, 1,910 groups, 1,427 of them one to one. The Epitomy is aligned entry by entry (94).
+- Flags: 30 batches in `work/jus_feciale_en/flags/`, prompt `tools/transcription/TRANSLATE_CHECK_PROMPT_JFD.md`, 15 readers (Claude Sonnet, two batches each), one reading. 279 flags in 100 units (severity 1: 134, 2: 118, 3: 27). The 38 omission flags and the 27 of severity 3 were checked against the alignment: none came from a pair off by one sentence. 3 flags were moved to the pair of their Latin and 3 English phrases set to the layer's text (FIX in `jfd_flags.py`); `jfd_flags.py merge` kept all 279.
+- Version 1.1 (2026-12-23).
 
 ## Cost
 
@@ -73,3 +82,5 @@ Pufendorf's own *De habitu religionis* (1687), *De officio* (1673), the *Element
 | Total | 44 | | $50.94 |
 
 The second reading ran into the usage limit; the 19 batches it stopped were resumed, which read their context again.
+
+Not in the table: the English layer (2026-12-23). The OCR ran locally (Tesseract); the 15 readers of the translation flags (Claude Sonnet) ran outside this session, and their cost is not measured here.
