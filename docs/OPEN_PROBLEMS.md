@@ -2,6 +2,18 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Kames, *Historical Law-Tracts* 1792 (version 1.0, 2026-12-22)
+
+- The base is 1792 (Liberty Fund's copy text, Kames's last revision), not 1758 as the plan's row had it. 1758, 1761 and 1776 are present only as Harris's notes report them, and Harris does not record every change.
+- No scan of 1776 was found. Harris's readings of 1776 are not checked.
+- Slips of 1792 itself stay as printed, among them "Henry IV." for Henry VI (T14.17), "1759" for 1579 (T7.41, note), "revolution" for "re-valuation" (T14.14) and "writ out to issue" for "ought" (T14.2). They are listed in `provenance/PLAN.md`, step 6.
+- A slip of the XML that the 1792 OCR, the screens and both readers missed stays. The OCR of the footnotes is weak (mean match 0.72).
+- Five hyphens at a line end of the source can be read either way. Harris's forms are kept.
+- The contents of 1792 (two pages without numbers) are not in the XML and are left out.
+- Variant T3~8, a note of 1758 and 1761, has no place in 1792 and is not placed. Page 318 is placed between its neighbours.
+- The glosses were translated on the text before the last corrections and moved by script (`klt_glossfix.py`). They are not checked by hand.
+- `tools/link_editions.py` was not run.
+
 ## Pufendorf, *De statu imperii Germanici* "Veronae" 1667 (version 1.0, 2026-12-23)
 
 - The base is not the first printing. "Genevae, apud Petrum Columesium" 1667 (The Hague: Vlacq) was not reachable: archive.org has no copy, and MDZ, HathiTrust, Google Books and the Deutsche Digitale Bibliothek refuse this session. The Berlin printing ("Veronae, apud Franciscum Giulium" 1667) agrees with the first at the two places checked (III.2 "feudum", VIII.7 "sana"). Its place among the 1667 printings is not known.

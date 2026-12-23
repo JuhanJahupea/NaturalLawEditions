@@ -718,6 +718,19 @@
       "lang": "la",
       "status": "working edition",
       "menu": "Pufendorf, De statu imperii 1667"
+    },
+    {
+      "id": "kames-law-tracts-1792",
+      "path": "editions/kames-law-tracts-1792/",
+      "author": "Henry Home, Lord Kames",
+      "authorShort": "Kames",
+      "title": "Historical Law-Tracts. The Fourth Edition. With Additions and Corrections",
+      "short": "Historical Law-Tracts · 1792",
+      "imprint": "Edinburgh: printed for T. Cadell, London; and Bell & Bradfute, and W. Creech, Edinburgh, 1792",
+      "date": "1792",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "Kames, Historical Law-Tracts 1792"
     }
   ],
   "texts": [
@@ -1231,6 +1244,30 @@
       "date": "533",
       "lang": "la",
       "layer": "The Latin Library (thelatinlibrary.com/justinian.html): the Institutes, cut by paragraph by tools/transcription/justinian_sources.py; not kept in the repository."
+    },
+    {
+      "id": "tacitus-latin",
+      "sigla": [
+        "TAC"
+      ],
+      "author": "Publius Cornelius Tacitus",
+      "title": "Germania; Annales I",
+      "imprint": "The Latin Library",
+      "date": "1st c. AD",
+      "lang": "la",
+      "layer": "The Latin Library (thelatinlibrary.com/tacitus.html): the Germania and Annals I, cut by chapter by tools/transcription/klt_reuse.py; saved in work/kames_tracts/latin/, not kept in the repository."
+    },
+    {
+      "id": "caesar-latin",
+      "sigla": [
+        "CAES"
+      ],
+      "author": "Gaius Julius Caesar",
+      "title": "De bello Gallico VI",
+      "imprint": "The Latin Library",
+      "date": "1st c. BC",
+      "lang": "la",
+      "layer": "The Latin Library (thelatinlibrary.com/caesar.html): De bello Gallico VI, cut by chapter by tools/transcription/klt_reuse.py; saved in work/kames_tracts/latin/, not kept in the repository."
     }
   ],
   "reuse": [
@@ -2357,6 +2394,36 @@
       "to": "turnbull-ancient-painting-1740",
       "rows": 15,
       "toLayer": "The turnbull-ancient-painting-1740 edition's transcription (editions/turnbull-ancient-painting-1740/text.json)."
+    },
+    {
+      "path": "reuse/kames-law-tracts-1792__digest-latin.json",
+      "from": "kames-law-tracts-1792",
+      "to": "digest-latin",
+      "rows": 7
+    },
+    {
+      "path": "reuse/kames-law-tracts-1792__codex-latin.json",
+      "from": "kames-law-tracts-1792",
+      "to": "codex-latin",
+      "rows": 3
+    },
+    {
+      "path": "reuse/kames-law-tracts-1792__tacitus-latin.json",
+      "from": "kames-law-tracts-1792",
+      "to": "tacitus-latin",
+      "rows": 3
+    },
+    {
+      "path": "reuse/kames-law-tracts-1792__caesar-latin.json",
+      "from": "kames-law-tracts-1792",
+      "to": "caesar-latin",
+      "rows": 1
+    },
+    {
+      "path": "reuse/kames-law-tracts-1792__cicero-latin.json",
+      "from": "kames-law-tracts-1792",
+      "to": "cicero-latin",
+      "rows": 1
     }
   ],
   "skeletons": [

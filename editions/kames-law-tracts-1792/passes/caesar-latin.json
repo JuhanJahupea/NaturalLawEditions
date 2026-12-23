@@ -1,0 +1,54 @@
+{
+ "format": "nle-pass/1",
+ "edition": "kames-law-tracts-1792",
+ "text": "caesar-latin",
+ "date": "2026-12-22",
+ "textLayer": "The Latin Library (thelatinlibrary.com/caesar.html): De bello Gallico VI, cut by chapter by tools/transcription/klt_reuse.py; saved in work/kames_tracts/latin/, not kept in the repository.",
+ "table": {
+  "pass": "editions/kames-law-tracts-1792/passes/caesar-latin.json",
+  "steps": {
+   "S": "Shared wording, English and Latin: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/klt_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop"
+  },
+  "description": "Kames's quotation of Caesar's Gallic War. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Caesar)"
+ },
+ "rows": [
+  {
+   "id": 7500,
+   "unit": "T8.2",
+   "at": [
+    [
+     "n1",
+     82,
+     314
+    ]
+   ],
+   "family": "A",
+   "work": "Caesar, De bello Gallico VI",
+   "locus": "23",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "defendit, aut infert; magistratus, qui ei bello presint, ut vitae necisque habeant potestatem, diliguntur. In pace nullus communis est magistratus, sed principes regionum atque pagorum inter suos jus dicunt, controversiasque minuunt",
+   "source": "defendit aut infert, magistratus, qui ei bello praesint, ut vitae necisque habeant potestatem, deliguntur. In pace nullus est communis magistratus, sed principes regionum atque pagorum inter suos ius dicunt controversiasque minuunt",
+   "reason": "24 words of Caesar, De bello Gallico VI 23 in runs of four or more. Kames names Caesar.",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/caesar/gall6.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author or cites the place.",
+    "date": "2026-12-22"
+   }
+  }
+ ]
+}

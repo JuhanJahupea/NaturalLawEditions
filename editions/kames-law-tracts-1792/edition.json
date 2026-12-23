@@ -1,0 +1,461 @@
+{
+ "format": "nle-edition/1",
+ "id": "kames-law-tracts-1792",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "Henry Home, Lord Kames",
+ "title": "Historical Law-Tracts. The Fourth Edition. With Additions and Corrections",
+ "short": "Historical Law-Tracts · 1792",
+ "imprint": "Edinburgh: printed for T. Cadell, London; and Bell & Bradfute, and W. Creech, Edinburgh, 1792",
+ "date": "1792",
+ "lang": "en",
+ "witness": {
+  "copy": "Eighteenth Century Collections Online film of Edinburgh 1792 on archive.org (bim_eighteenth-century_historical-law-tracts_kames-henry-home-lord_1792): page links and OCR. Checked against the keyed text of Edinburgh 1758 (ECCO-TCP K057665.001 and K057665.002) and the OCR of the Boston copy of Edinburgh 1761 (archive.org historicallawtra00kame).",
+  "contents": "The title page; the preface (pp. iii–xiv); Tracts I–XIV (pp. 1–456); the appendix, Numbers I–XI (pp. 457–487). The contents of 1792 (two pages without numbers, leaves 14–15 of the film) are not in the XML and are left out.",
+  "note": "The text is James A. Harris's (Liberty Fund, 2019): the fourth edition of 1792, Kames's final text, ten years after his death. Harris's notes on the readings of 1758, 1761 and 1776 are the variants layer. 126 slips of his XML are corrected, and the cross-references of the appendix and of one note take back the pages of 1792, where Harris gives the pages of his own edition (provenance/PLAN.md). Left out: Harris's introduction, editorial principles, explanatory notes, bracketed additions, glossary, bibliography and index; catchwords, signatures and running heads."
+ },
+ "transcription": "Harris's text in the Online Library of Liberty XML (title 2793). Small capitals as capitals. The 1792 page breaks are Harris's, placed on the leaves of the film by its OCR. Checked word by word against the OCR of the 1792 film, the OCR of 1761 and the keyed text of 1758 (tools/transcription/klt_qc.py, klt_slips.py); doubtful places read in the page images of the film. Read for slips of the XML by two readers (tools/transcription/SLIPS_PROMPT_KLT.md); each proposal read in the 1792 film.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Pref",
+   "label": "Preface",
+   "chapterTitle": "Preface",
+   "unitLabel": "Pref. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "T1",
+   "label": "Tract I",
+   "chapterTitle": "Criminal Law",
+   "unitLabel": "Tr. I ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, tract I, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "T2",
+   "label": "Tract II",
+   "chapterTitle": "Promises and Covenants",
+   "unitLabel": "Tr. II ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, tract II, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "T3",
+   "label": "Tract III",
+   "chapterTitle": "Property",
+   "unitLabel": "Tr. III ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, tract III, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "T4",
+   "label": "Tract IV",
+   "chapterTitle": "Securities upon Land for Payment of Debt",
+   "unitLabel": "Tr. IV ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, tract IV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "T5",
+   "label": "Tract V",
+   "chapterTitle": "Privilege of an Heir-apparent in a Feudal Holding to Continue the Possession of His Ancestor",
+   "unitLabel": "Tr. V ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, tract V, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "T6",
+   "label": "Tract VI",
+   "chapterTitle": "Regalities, and the Privilege of Repledging",
+   "unitLabel": "Tr. VI ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, tract VI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "T7",
+   "label": "Tract VII",
+   "chapterTitle": "Courts",
+   "unitLabel": "Tr. VII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, tract VII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "T8",
+   "label": "Tract VIII",
+   "chapterTitle": "Brieves",
+   "unitLabel": "Tr. VIII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, tract VIII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "T9",
+   "label": "Tract IX",
+   "chapterTitle": "Process in Absence",
+   "unitLabel": "Tr. IX ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, tract IX, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "T10",
+   "label": "Tract X",
+   "chapterTitle": "Execution against Moveables and Land for Payment of Debt",
+   "unitLabel": "Tr. X ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, tract X, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "T11",
+   "label": "Tract XI",
+   "chapterTitle": "Personal Execution for Payment of Debt",
+   "unitLabel": "Tr. XI ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, tract XI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "T12",
+   "label": "Tract XII",
+   "chapterTitle": "Execution for Obtaining Payment after the Death of the Debtor",
+   "unitLabel": "Tr. XII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, tract XII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "T13",
+   "label": "Tract XIII",
+   "chapterTitle": "Limited and Universal Representation of Heirs",
+   "unitLabel": "Tr. XIII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, tract XIII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "T14",
+   "label": "Tract XIV",
+   "chapterTitle": "Old and New Extent",
+   "unitLabel": "Tr. XIV ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, tract XIV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "App",
+   "label": "Appendix",
+   "chapters": true,
+   "chapterNumbers": false,
+   "chapterWord": "No.",
+   "introWord": "",
+   "unitLabel": "App. {chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, appendix, number {chap}, ¶ {n}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "editions",
+   "file": "layers/editions.json",
+   "kind": "variants",
+   "label": "1758, 1761 and 1776 editions",
+   "default": false,
+   "tooltip": "The major differences of the earlier editions (1758, 1761, 1776), from Harris's notes. Green: the 1792 words a note speaks of; struck through: words of 1758 and 1761 that 1792 drops. Harris does not record every change.",
+   "tag": "1792",
+   "otherTag": "1758 / 1761",
+   "otherLinkLabel": "",
+   "otherTitle": "reading of 1758 and 1761"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin and French in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "Kames",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "R",
+    "label": "Roman law",
+    "color": "#7a5c1e",
+    "dark": "#d9b872",
+    "sourceLabel": "source (Justinian)"
+   },
+   {
+    "key": "A",
+    "label": "Tacitus and Caesar",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Kames, Historical Law-Tracts · 1792",
+  "start": "T1.1",
+  "searchPlaceholder": "Search, or go to 1.3, VII.12, app 9.2, pref 4",
+  "unitsWord": "paragraphs",
+  "chapterWord": "No.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the print (a short one joined to the next). The number counts the units of the tract.",
+  "citeUnnumbered": "",
+  "citePrefix": "Kames, Historical Law-Tracts (4th ed., Edinburgh 1792), ed. Harris (Liberty Fund 2019)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_historical-law-tracts_kames-henry-home-lord_1792/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "KLT92": {
+    "label": "1792",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_historical-law-tracts_kames-henry-home-lord_1792/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:tr(?:act)?\\.?\\s*)?(?:14|xiv)[\\s.,¶]+(\\d+)$",
+    "id": "T14.{1}"
+   },
+   {
+    "re": "^tr(?:act)?\\.?\\s*(?:14|xiv)$",
+    "id": "T14.1"
+   },
+   {
+    "re": "^(?:tr(?:act)?\\.?\\s*)?(?:13|xiii)[\\s.,¶]+(\\d+)$",
+    "id": "T13.{1}"
+   },
+   {
+    "re": "^tr(?:act)?\\.?\\s*(?:13|xiii)$",
+    "id": "T13.1"
+   },
+   {
+    "re": "^(?:tr(?:act)?\\.?\\s*)?(?:12|xii)[\\s.,¶]+(\\d+)$",
+    "id": "T12.{1}"
+   },
+   {
+    "re": "^tr(?:act)?\\.?\\s*(?:12|xii)$",
+    "id": "T12.1"
+   },
+   {
+    "re": "^(?:tr(?:act)?\\.?\\s*)?(?:11|xi)[\\s.,¶]+(\\d+)$",
+    "id": "T11.{1}"
+   },
+   {
+    "re": "^tr(?:act)?\\.?\\s*(?:11|xi)$",
+    "id": "T11.1"
+   },
+   {
+    "re": "^(?:tr(?:act)?\\.?\\s*)?(?:10|x)[\\s.,¶]+(\\d+)$",
+    "id": "T10.{1}"
+   },
+   {
+    "re": "^tr(?:act)?\\.?\\s*(?:10|x)$",
+    "id": "T10.1"
+   },
+   {
+    "re": "^(?:tr(?:act)?\\.?\\s*)?(?:9|ix)[\\s.,¶]+(\\d+)$",
+    "id": "T9.{1}"
+   },
+   {
+    "re": "^tr(?:act)?\\.?\\s*(?:9|ix)$",
+    "id": "T9.1"
+   },
+   {
+    "re": "^(?:tr(?:act)?\\.?\\s*)?(?:8|viii)[\\s.,¶]+(\\d+)$",
+    "id": "T8.{1}"
+   },
+   {
+    "re": "^tr(?:act)?\\.?\\s*(?:8|viii)$",
+    "id": "T8.1"
+   },
+   {
+    "re": "^(?:tr(?:act)?\\.?\\s*)?(?:7|vii)[\\s.,¶]+(\\d+)$",
+    "id": "T7.{1}"
+   },
+   {
+    "re": "^tr(?:act)?\\.?\\s*(?:7|vii)$",
+    "id": "T7.1"
+   },
+   {
+    "re": "^(?:tr(?:act)?\\.?\\s*)?(?:6|vi)[\\s.,¶]+(\\d+)$",
+    "id": "T6.{1}"
+   },
+   {
+    "re": "^tr(?:act)?\\.?\\s*(?:6|vi)$",
+    "id": "T6.1"
+   },
+   {
+    "re": "^(?:tr(?:act)?\\.?\\s*)?(?:5|v)[\\s.,¶]+(\\d+)$",
+    "id": "T5.{1}"
+   },
+   {
+    "re": "^tr(?:act)?\\.?\\s*(?:5|v)$",
+    "id": "T5.1"
+   },
+   {
+    "re": "^(?:tr(?:act)?\\.?\\s*)?(?:4|iv)[\\s.,¶]+(\\d+)$",
+    "id": "T4.{1}"
+   },
+   {
+    "re": "^tr(?:act)?\\.?\\s*(?:4|iv)$",
+    "id": "T4.1"
+   },
+   {
+    "re": "^(?:tr(?:act)?\\.?\\s*)?(?:3|iii)[\\s.,¶]+(\\d+)$",
+    "id": "T3.{1}"
+   },
+   {
+    "re": "^tr(?:act)?\\.?\\s*(?:3|iii)$",
+    "id": "T3.1"
+   },
+   {
+    "re": "^(?:tr(?:act)?\\.?\\s*)?(?:2|ii)[\\s.,¶]+(\\d+)$",
+    "id": "T2.{1}"
+   },
+   {
+    "re": "^tr(?:act)?\\.?\\s*(?:2|ii)$",
+    "id": "T2.1"
+   },
+   {
+    "re": "^(?:tr(?:act)?\\.?\\s*)?(?:1|i)[\\s.,¶]+(\\d+)$",
+    "id": "T1.{1}"
+   },
+   {
+    "re": "^tr(?:act)?\\.?\\s*(?:1|i)$",
+    "id": "T1.1"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(?:no\\.?\\s*|number\\s*)?(?:11|xi)[\\s.,¶]+(\\d+)$",
+    "id": "App.11.{1}"
+   },
+   {
+    "re": "^(?:app(?:endix)?\\.?\\s*)?(?:no\\.?\\s*|number\\s*)(?:11|xi)$|^app(?:endix)?\\.?\\s*(?:11|xi)$",
+    "id": "App.11.1"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(?:no\\.?\\s*|number\\s*)?(?:10|x)[\\s.,¶]+(\\d+)$",
+    "id": "App.10.{1}"
+   },
+   {
+    "re": "^(?:app(?:endix)?\\.?\\s*)?(?:no\\.?\\s*|number\\s*)(?:10|x)$|^app(?:endix)?\\.?\\s*(?:10|x)$",
+    "id": "App.10.1"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(?:no\\.?\\s*|number\\s*)?(?:9|ix)[\\s.,¶]+(\\d+)$",
+    "id": "App.9.{1}"
+   },
+   {
+    "re": "^(?:app(?:endix)?\\.?\\s*)?(?:no\\.?\\s*|number\\s*)(?:9|ix)$|^app(?:endix)?\\.?\\s*(?:9|ix)$",
+    "id": "App.9.1"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(?:no\\.?\\s*|number\\s*)?(?:8|viii)[\\s.,¶]+(\\d+)$",
+    "id": "App.8.{1}"
+   },
+   {
+    "re": "^(?:app(?:endix)?\\.?\\s*)?(?:no\\.?\\s*|number\\s*)(?:8|viii)$|^app(?:endix)?\\.?\\s*(?:8|viii)$",
+    "id": "App.8.1"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(?:no\\.?\\s*|number\\s*)?(?:7|vii)[\\s.,¶]+(\\d+)$",
+    "id": "App.7.{1}"
+   },
+   {
+    "re": "^(?:app(?:endix)?\\.?\\s*)?(?:no\\.?\\s*|number\\s*)(?:7|vii)$|^app(?:endix)?\\.?\\s*(?:7|vii)$",
+    "id": "App.7.1"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(?:no\\.?\\s*|number\\s*)?(?:6|vi)[\\s.,¶]+(\\d+)$",
+    "id": "App.6.{1}"
+   },
+   {
+    "re": "^(?:app(?:endix)?\\.?\\s*)?(?:no\\.?\\s*|number\\s*)(?:6|vi)$|^app(?:endix)?\\.?\\s*(?:6|vi)$",
+    "id": "App.6.1"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(?:no\\.?\\s*|number\\s*)?(?:5|v)[\\s.,¶]+(\\d+)$",
+    "id": "App.5.{1}"
+   },
+   {
+    "re": "^(?:app(?:endix)?\\.?\\s*)?(?:no\\.?\\s*|number\\s*)(?:5|v)$|^app(?:endix)?\\.?\\s*(?:5|v)$",
+    "id": "App.5.1"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(?:no\\.?\\s*|number\\s*)?(?:4|iv)[\\s.,¶]+(\\d+)$",
+    "id": "App.4.{1}"
+   },
+   {
+    "re": "^(?:app(?:endix)?\\.?\\s*)?(?:no\\.?\\s*|number\\s*)(?:4|iv)$|^app(?:endix)?\\.?\\s*(?:4|iv)$",
+    "id": "App.4.1"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(?:no\\.?\\s*|number\\s*)?(?:3|iii)[\\s.,¶]+(\\d+)$",
+    "id": "App.3.{1}"
+   },
+   {
+    "re": "^(?:app(?:endix)?\\.?\\s*)?(?:no\\.?\\s*|number\\s*)(?:3|iii)$|^app(?:endix)?\\.?\\s*(?:3|iii)$",
+    "id": "App.3.1"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(?:no\\.?\\s*|number\\s*)?(?:2|ii)[\\s.,¶]+(\\d+)$",
+    "id": "App.2.{1}"
+   },
+   {
+    "re": "^(?:app(?:endix)?\\.?\\s*)?(?:no\\.?\\s*|number\\s*)(?:2|ii)$|^app(?:endix)?\\.?\\s*(?:2|ii)$",
+    "id": "App.2.1"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(?:no\\.?\\s*|number\\s*)?(?:1|i)[\\s.,¶]+(\\d+)$",
+    "id": "App.1.{1}"
+   },
+   {
+    "re": "^(?:app(?:endix)?\\.?\\s*)?(?:no\\.?\\s*|number\\s*)(?:1|i)$|^app(?:endix)?\\.?\\s*(?:1|i)$",
+    "id": "App.1.1"
+   },
+   {
+    "re": "^pref(?:ace)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Pref.{1}"
+   },
+   {
+    "re": "^app(?:endix)?$",
+    "id": "App.1.1"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   }
+  ]
+ }
+}
