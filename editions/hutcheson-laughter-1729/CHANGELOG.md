@@ -1,0 +1,15 @@
+# Changelog: hutcheson-laughter-1729
+
+Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
+
+## 1.0 (2026-12-23)
+
+First version. Built by `tools/transcription/hoc_data.py`, `hoc_variants.py`, `hoc_edition.py` and `tools/convert_hutcheson_occasional.py`. The plan for this edition and three others made from Liberty Fund's *Correspondence and Occasional Writings* (rank 41) is `editions/hutcheson-laughter-1729/provenance/PLAN.md`.
+
+- Base: Hutcheson's three letters on laughter, Nos 10 to 12 of James Arbuckle's *A Collection of Letters and Essays on Several Subjects, Lately Publish'd in the Dublin Journal*, vol. I (London 1729), pp. 77 to 107, with the volume's title page. First printed in the *Dublin Weekly Journal*, 5, 12 and 19 June 1725.
+- Transcription: from the page images of the ECCO film on archive.org (vol. I of the Collection), read by Claude Sonnet and read again by Claude Opus (84 changes from the second reading in the 70 pages of the volume used here and in hutcheson-fable-1729). Spelling, capitals, italics and punctuation as printed; long s as s; the space the print sets before ; : ? ! removed. QC: `hoc_qc.py` (markers, catchwords, page numbers) and a word collation with archive.org's OCR of other copies and of the later prints (`hoc_collate.py`). Four pages (pp. 87, 89, 91, 99) were cut again whole after the first crop lost the line ends, and their lines read again.
+- Units: the paragraphs of each paper; a paragraph under 300 characters joins the next. 47 units (the title page and 46 in the three papers); 1 note; 24 page breaks, linked to the film.
+- Variants layer `journal` (`tools/transcription/hoc_variants.py`): the readings of the *Dublin Weekly Journal* (Nos X to XII, 1725), transcribed from the Oxford copy (Google scan on archive.org) and aligned word by word with the 1729 text. 170 items: 89 of spelling, 33 of other words, 18 passages added in 1729 (the paragraph on Aristotle among them), 29 passages of the journal not in 1729 (Hibernicus's covering letter to No X among them), 1 note added in 1729. 41 places where the journal's words are lost in the scan are counted, not listed as readings. Off by default.
+- Reuse (`tools/transcription/hoc_reuse.py`): 1 row. No 10 quotes Hobbes's definition of laughter (*Humane Nature*, ch. 9, §13, London 1684, EEBO-TCP).
+- Slips: Two readings of the four texts for slips (Claude Sonnet, then Claude Opus) proposed 19 changes; each was checked on the page image. Those on this text are readings of the print and stay: "Laughter" for "Laugher" twice (No 11 ¶ 11, No 12 ¶ 7) and "if any polite Assembly" (No 11 ¶ 12).
+- Glosses: English translations of the 8 Latin and 2 Greek passages: the mottoes from Horace, the verses of Lucretius and Juvenal, "Sensus communis" and "Honestum", Aristotle's definition of the ridiculous and the line of Homer (Claude Sonnet; `tools/transcription/hoc_gloss.py`).

@@ -1,0 +1,402 @@
+{
+ "format": "nle-pass/1",
+ "edition": "hutcheson-passions-1728",
+ "text": "hutcheson-burnet-letters-1735",
+ "date": "2026-12-23",
+ "textLayer": "The collection's edition hutcheson-burnet-letters-1735: a transcription of the London print of 1735 from the ECCO film (editions/hutcheson-burnet-letters-1735/).",
+ "table": {
+  "pass": "editions/hutcheson-passions-1728/passes/hutcheson-burnet-letters-1735.json",
+  "steps": {
+   "S": "Shared wording: content-word 4-grams, then word alignment; runs of seven words or more (tools/transcription/hoc_reuse.py, tools/transcription/hoc_passions.py)",
+   "K": "Verdict by Claude Opus, both passages read in full: keep or drop"
+  },
+  "description": "Section I of the Illustrations on the Moral Sense reworks Hutcheson's letter 6 in the exchange with Burnet (London Journal, 1725), linked to the letter in the edition of 1735. status match: confidence >= 0.5.",
+  "sourceLabel": "source (the letter of 1725)"
+ },
+ "rows": [
+  {
+   "id": 9500,
+   "unit": "IV.1.2",
+   "at": [
+    [
+     "t",
+     121,
+     166
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "between every true Proposition and its Object",
+   "family": "HL",
+   "work": "Hutcheson, letter 6 to Britannicus, on Burnet (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 2",
+   "toUnit": "L.6.2",
+   "label": "verbatim",
+   "confidence": 0.8,
+   "source": "between every true Proposition and its Object",
+   "reason": "7 words shared with Hutcheson's letter 6 (L.6.2), in runs of seven or more. Hutcheson repeats the argument of his letter that the conformity of an action to truth cannot be the ground of approbation.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Both passages read in full. Hutcheson repeats the argument of his letter that the conformity of an action to truth cannot be the ground of approbation.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": 9501,
+   "unit": "IV.1.2",
+   "at": [
+    [
+     "t",
+     546,
+     680
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "conformable to their several Truths, with that sort of Conformity which is between a Truth and its Object. This Conformity then cannot",
+   "family": "HL",
+   "work": "Hutcheson, letter 6 to Britannicus, on Burnet (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 3",
+   "toUnit": "L.6.3",
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "source": "conformable to their several Truths: This Conformity then cannot",
+   "reason": "9 words shared with Hutcheson's letter 6 (L.6.3), in runs of seven or more. Hutcheson repeats the argument of his letter that the conformity of an action to truth cannot be the ground of approbation.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Both passages read in full. Hutcheson repeats the argument of his letter that the conformity of an action to truth cannot be the ground of approbation.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": 9502,
+   "unit": "IV.1.2",
+   "at": [
+    [
+     "t",
+     798,
+     873
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "may make as many Truths about Villany, as about Heroism, by ascribing to it",
+   "family": "HL",
+   "work": "Hutcheson, letter 6 to Britannicus, on Burnet (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 3",
+   "toUnit": "L.6.3",
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "source": "may make as many Truths about Villany as about Heroism, by ascribing to it",
+   "reason": "14 words shared with Hutcheson's letter 6 (L.6.3), in runs of seven or more. Hutcheson repeats the argument of his letter that the conformity of an action to truth cannot be the ground of approbation.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Both passages read in full. Hutcheson repeats the argument of his letter that the conformity of an action to truth cannot be the ground of approbation.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": 9503,
+   "unit": "IV.1.7",
+   "at": [
+    [
+     "t",
+     50,
+     103
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "When we ask the Reason of an Action we sometimes mean",
+   "family": "HL",
+   "work": "Hutcheson, letter 6 to Britannicus, on Burnet (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 4",
+   "toUnit": "L.6.4",
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "source": "When we ask the Reason of an Action, we sometimes mean",
+   "reason": "11 words shared with Hutcheson's letter 6 (L.6.4), in runs of seven or more. Hutcheson repeats the distinction of exciting and justifying reasons, with the example of the man who pursues wealth.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Both passages read in full. Hutcheson repeats the distinction of exciting and justifying reasons, with the example of the man who pursues wealth.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": 9504,
+   "unit": "IV.1.7",
+   "at": [
+    [
+     "t",
+     178,
+     337
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "Thus, why does a Luxurious Man pursue Wealth? The Reason is given by this Truth, “Wealth is useful to purchase Pleasures.” Sometimes for a Reason of Actions we",
+   "family": "HL",
+   "work": "Hutcheson, letter 6 to Britannicus, on Burnet (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 4",
+   "toUnit": "L.6.4",
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "source": "Thus, Why does a sensual Man pursue Wealth? The Reason, in this Meaning of the Word, is this Truth, viz. Wealth is useful to purchase Pleasures. At other Times, by the Reason of Actions we",
+   "reason": "19 words shared with Hutcheson's letter 6 (L.6.4), in runs of seven or more. Hutcheson repeats the distinction of exciting and justifying reasons, with the example of the man who pursues wealth.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Both passages read in full. Hutcheson repeats the distinction of exciting and justifying reasons, with the example of the man who pursues wealth.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": 9505,
+   "unit": "IV.1.10",
+   "at": [
+    [
+     "t",
+     0,
+     290
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "But are there not also exciting Reasons, even previous to any end, moving us to propose one end rather than another? To this Aristotle long ago answered, “that there are ultimate Ends desired without a view to any thing else, and subordinate Ends or Objects desired with a view to something",
+   "family": "HL",
+   "work": "Hutcheson, letter 6 to Britannicus, on Burnet (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 7",
+   "toUnit": "L.6.7",
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "source": "BUT are there not Exciting Reasons even antecedent to any End, moving us to propose one End rather than another? To this ARISTOTLE long ago answered, That there are Ultimate Ends, not desired with a view to any thing further; and Subordinate Ends, desired with a view to something",
+   "reason": "38 words shared with Hutcheson's letter 6 (L.6.7), in runs of seven or more. Hutcheson repeats the appeal to Aristotle on ultimate and subordinate ends.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Both passages read in full. Hutcheson repeats the appeal to Aristotle on ultimate and subordinate ends.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": 9506,
+   "unit": "IV.1.10",
+   "at": [
+    [
+     "t",
+     600,
+     679
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "no ultimate End, but that we desire one thing for another in an infinite Series",
+   "family": "HL",
+   "work": "Hutcheson, letter 6 to Britannicus, on Burnet (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 7",
+   "toUnit": "L.6.7",
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "source": "no Ultimate End; but we should desire One thing for the Sake of Another in an infinite Series",
+   "reason": "13 words shared with Hutcheson's letter 6 (L.6.7), in runs of seven or more. Hutcheson repeats the appeal to Aristotle on ultimate and subordinate ends.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Both passages read in full. Hutcheson repeats the appeal to Aristotle on ultimate and subordinate ends.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": 9507,
+   "unit": "IV.1.12",
+   "at": [
+    [
+     "t",
+     306,
+     359
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "of Mankind? If his Affections be really disinterested",
+   "family": "HL",
+   "work": "Hutcheson, letter 6 to Britannicus, on Burnet (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 9",
+   "toUnit": "L.6.9",
+   "label": "verbatim",
+   "confidence": 0.8,
+   "source": "of Mankind? If his Affections be really disinterested",
+   "reason": "8 words shared with Hutcheson's letter 6 (L.6.9), in runs of seven or more. Hutcheson repeats the question on the reasons of disinterested affections.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Both passages read in full. Hutcheson repeats the question on the reasons of disinterested affections.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": 9508,
+   "unit": "IV.1.14",
+   "at": [
+    [
+     "t",
+     596,
+     698
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "this, “The DEITY is our Benefactor?” Then what Reason excites to concur with Benefactors? Here we must",
+   "family": "HL",
+   "work": "Hutcheson, letter 6 to Britannicus, on Burnet (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 13",
+   "toUnit": "L.6.13",
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "source": "this, “The Deity is our Benefactor?” Then what Truth justifies Concurrence with Benefactors? Here we must",
+   "reason": "13 words shared with Hutcheson's letter 6 (L.6.13), in runs of seven or more. Hutcheson repeats the regress of justifying truths (\"The Deity is our Benefactor\").",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Both passages read in full. Hutcheson repeats the regress of justifying truths (\"The Deity is our Benefactor\").",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": 9509,
+   "unit": "IV.1.15",
+   "at": [
+    [
+     "t",
+     1004,
+     1083
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "than one,” will excite a Man, who has no desire of Heaps, to cast them together",
+   "family": "HL",
+   "work": "Hutcheson, letter 6 to Britannicus, on Burnet (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 11",
+   "toUnit": "L.6.11",
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "source": "than One,” will excite a Man, who has no Desire of Heaps, to cast them together",
+   "reason": "16 words shared with Hutcheson's letter 6 (L.6.11), in runs of seven or more. Hutcheson repeats the example of the man who casts up heaps.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Both passages read in full. Hutcheson repeats the example of the man who casts up heaps.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": 9510,
+   "unit": "IV.1.24",
+   "at": [
+    [
+     "t",
+     380,
+     704
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "must be about the Ends themselves, especially the ultimate Ends. The Question then is, “Does a Conformity to any Truth make us approve an ultimate End, previously to any moral Sense?” For example, we approve pursuing the publick Good. For what Reason? or what is the Truth for Conformity to which we call it a reasonable End",
+   "family": "HL",
+   "work": "Hutcheson, letter 6 to Britannicus, on Burnet (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 13",
+   "toUnit": "L.6.13",
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "source": "must be about the Ends themselves. Now what are the Justifying Truths about Ultimate Ends? What is the Truth, for Conformity to which we approve the Desire of Publick Good as an End, or call it a Reasonable End",
+   "reason": "20 words shared with Hutcheson's letter 6 (L.6.13), in runs of seven or more. Hutcheson repeats the question of the truth for conformity to which an ultimate end is called reasonable.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Both passages read in full. Hutcheson repeats the question of the truth for conformity to which an ultimate end is called reasonable.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "id": 9511,
+   "unit": "IV.1.36",
+   "at": [
+    [
+     "t",
+     2399,
+     2454
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "morally good or evil, than we call the Sense of Tasting",
+   "family": "HL",
+   "work": "Hutcheson, letter 6 to Britannicus, on Burnet (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 14",
+   "toUnit": "L.6.14",
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "source": "morally Good or Evil, than we call the Sense of Tasting",
+   "reason": "11 words shared with Hutcheson's letter 6 (L.6.14), in runs of seven or more. Hutcheson repeats the comparison of the moral sense with the sense of tasting.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Both passages read in full. Hutcheson repeats the comparison of the moral sense with the sense of tasting.",
+    "date": "2026-12-23"
+   }
+  }
+ ]
+}

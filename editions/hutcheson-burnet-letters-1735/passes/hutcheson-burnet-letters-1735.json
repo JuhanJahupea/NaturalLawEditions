@@ -1,0 +1,754 @@
+{
+ "format": "nle-pass/1",
+ "edition": "hutcheson-burnet-letters-1735",
+ "text": "hutcheson-burnet-letters-1735",
+ "date": "2026-12-23",
+ "textLayer": "The collection's edition hutcheson-burnet-letters-1735 (editions/hutcheson-burnet-letters-1735/text.json).",
+ "table": {
+  "pass": "editions/hutcheson-burnet-letters-1735/passes/hutcheson-burnet-letters-1735.json",
+  "steps": {
+   "S": "Shared wording: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/hoc_reuse.py). For the Fable of the Bees, the pages the footnotes cite are compared whole.",
+   "K": "Verdict by Claude Opus on the printed candidates, keep or drop; the Fable rows kept by rule (a run on a cited page)"
+  },
+  "description": "The letters quote one another: each row stands in the later letter and names the earlier one; its family is the writer of the earlier letter (H Hutcheson, G Burnet, P Philopatris). status match: confidence >= 0.5.",
+  "sourceLabel": "source (the earlier letter)"
+ },
+ "rows": [
+  {
+   "family": "P",
+   "work": "Philopatris, letter 1 (London Journal, 1725)",
+   "locus": "Letter 1 ¶ 4",
+   "label": "quotation",
+   "confidence": 0.85,
+   "links": [],
+   "toUnit": "L.1.4",
+   "reason": "10 words shared with Philopatris, letter 1, L.1.4, in runs of four or more. Burnet's first letter takes up Philopatris's words.",
+   "id": 9000,
+   "unit": "L.2.1",
+   "at": [
+    [
+     "t",
+     411,
+     468
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "the Philosophy of Virtue, and the Nature of true Religion",
+   "source": "the Philosophy of Virtue, and the Nature of True Religion",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read in the screen printout, both passages: Burnet's first letter takes up Philopatris's words.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "G",
+   "work": "Burnet (Philaretus), letter 2 (London Journal, 1725)",
+   "locus": "Letter 2 ¶ 13",
+   "label": "quotation",
+   "confidence": 0.9,
+   "links": [],
+   "toUnit": "L.2.13",
+   "reason": "9 words shared with Burnet, L.2.13, in runs of four or more. Hutcheson quotes Burnet's proposition.",
+   "id": 9001,
+   "unit": "L.3.16",
+   "at": [
+    [
+     "t",
+     2411,
+     2460
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "that the Advantage of the Whole should take place",
+   "source": "that the Advantage of the Whole should take place",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read in the screen printout, both passages: Hutcheson quotes Burnet's proposition.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 3 (London Journal, 1725)",
+   "locus": "Letter 3 ¶ 1",
+   "label": "quotation",
+   "confidence": 0.9,
+   "links": [],
+   "toUnit": "L.3.1",
+   "reason": "6 words shared with Hutcheson, L.3.1, in runs of four or more. Burnet quotes the words Philanthropus names.",
+   "id": 9002,
+   "unit": "L.4.2",
+   "at": [
+    [
+     "t",
+     131,
+     165
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "used in our Discourses of Morality",
+   "source": "used in our Discourses of Morality",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read in the screen printout, both passages: Burnet quotes the words Philanthropus names.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 3 (London Journal, 1725)",
+   "locus": "Letter 3 ¶ 1",
+   "label": "quotation",
+   "confidence": 0.9,
+   "links": [],
+   "toUnit": "L.3.1",
+   "reason": "7 words shared with Hutcheson, L.3.1, in runs of four or more. Burnet quotes the words Philanthropus names.",
+   "id": 9003,
+   "unit": "L.4.2",
+   "at": [
+    [
+     "t",
+     268,
+     318
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "Reasonable, Fit, Right, Just, Conformable to Truth",
+   "source": "Reasonable, Fit, Right, Just, Conformable to Truth",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read in the screen printout, both passages: Burnet quotes the words Philanthropus names.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 3 (London Journal, 1725)",
+   "locus": "Letter 3 ¶ 1",
+   "label": "quotation",
+   "confidence": 0.95,
+   "links": [],
+   "toUnit": "L.3.1",
+   "reason": "22 words shared with Hutcheson, L.3.1, in runs of four or more. Burnet quotes Philanthropus.",
+   "id": 9004,
+   "unit": "L.4.3",
+   "at": [
+    [
+     "t",
+     1183,
+     1316
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "what Objects are naturally apt to give any Person the highest Gratifications, or what Means are most effectual to obtain such Objects",
+   "source": "what Objects are naturally apt to give any Person the highest Gratifications, or what Means are most effectual to obtain such Objects",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 3 (London Journal, 1725)",
+   "locus": "Letter 3 ¶ 6",
+   "label": "quotation",
+   "confidence": 0.9,
+   "links": [],
+   "toUnit": "L.3.6",
+   "reason": "8 words shared with Hutcheson, L.3.6, in runs of four or more. Burnet quotes Philanthropus.",
+   "id": 9005,
+   "unit": "L.4.6",
+   "at": [
+    [
+     "t",
+     57,
+     100
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "Benevolence, or a Study of Publick Good, is",
+   "source": "Benevolence, or a Study of Publick Good? Is",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 3 (London Journal, 1725)",
+   "locus": "Letter 3 ¶ 6",
+   "label": "quotation",
+   "confidence": 0.9,
+   "links": [],
+   "toUnit": "L.3.6",
+   "reason": "6 words shared with Hutcheson, L.3.6, in runs of four or more. Burnet quotes Philanthropus.",
+   "id": 9006,
+   "unit": "L.4.6",
+   "at": [
+    [
+     "t",
+     208,
+     244
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "a Moral Sense and Publick Affections",
+   "source": "a Moral Sense and Publick Affections",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 3 (London Journal, 1725)",
+   "locus": "Letter 3 ¶ 6",
+   "label": "quotation",
+   "confidence": 0.95,
+   "links": [],
+   "toUnit": "L.3.6",
+   "reason": "22 words shared with Hutcheson, L.3.6, in runs of four or more. Burnet quotes Philanthropus.",
+   "id": 9007,
+   "unit": "L.4.7",
+   "at": [
+    [
+     "t",
+     452,
+     572
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "equal Intenseness of Pleasure enjoyed by Twenty was a greater Sum of Happiness, than if it were enjoyed only by One. But",
+   "source": "equal Intenseness of Pleasure enjoyed by Twenty, was a greater Sum of Happiness than if it were enjoyed only by One; but",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 3 (London Journal, 1725)",
+   "locus": "Letter 3 ¶ 2",
+   "label": "quotation",
+   "confidence": 0.9,
+   "links": [],
+   "toUnit": "L.3.2",
+   "reason": "11 words shared with Hutcheson, L.3.2, in runs of four or more. Burnet quotes Philanthropus.",
+   "id": 9008,
+   "unit": "L.4.8",
+   "at": [
+    [
+     "t",
+     646,
+     707
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "the Cruelty of the Means, or the bad Influence on a Community",
+   "source": "the Cruelty of the Means, or their bad Influence on a Community",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 3 (London Journal, 1725)",
+   "locus": "Letter 3 ¶ 7",
+   "label": "quotation",
+   "confidence": 0.85,
+   "links": [],
+   "toUnit": "L.3.7",
+   "reason": "7 words shared with Hutcheson, L.3.7, in runs of four or more. Burnet quotes Philanthropus.",
+   "id": 9009,
+   "unit": "L.4.10",
+   "at": [
+    [
+     "t",
+     101,
+     145
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "absolute antecedent Fitness in the Nature of",
+   "source": "absolute antecedent Fitness in the Nature of",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 3 (London Journal, 1725)",
+   "locus": "Letter 3 ¶ 16",
+   "label": "quotation",
+   "confidence": 0.95,
+   "links": [],
+   "toUnit": "L.3.16",
+   "reason": "18 words shared with Hutcheson, L.3.16, in runs of four or more. Burnet quotes Philanthropus.",
+   "id": 9010,
+   "unit": "L.4.11",
+   "at": [
+    [
+     "t",
+     147,
+     264
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "that the Advantage of the Whole should take place.” Fit, says he, for what End? ——— Not for Private, but Publick Good",
+   "source": "that the Advantage of the Whole should take place, is fit. Again, fit! for what End? — Not for Private, but Publick Good",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 3 (London Journal, 1725)",
+   "locus": "Letter 3 ¶ 16",
+   "label": "quotation",
+   "confidence": 0.95,
+   "links": [],
+   "toUnit": "L.3.16",
+   "reason": "9 words shared with Hutcheson, L.3.16, in runs of four or more. Burnet quotes Philanthropus.",
+   "id": 9011,
+   "unit": "L.4.11",
+   "at": [
+    [
+     "t",
+     854,
+     900
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "Why should I in my Actions regard Publick Good",
+   "source": "Why should I in my Actions regard Publick Good",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 3 (London Journal, 1725)",
+   "locus": "Letter 3 ¶ 13",
+   "label": "quotation",
+   "confidence": 0.95,
+   "links": [],
+   "toUnit": "L.3.13",
+   "reason": "14 words shared with Hutcheson, L.3.13, in runs of four or more. Burnet quotes Philanthropus (\"PHILANTHROPUS thinks, I have not happened ...\").",
+   "id": 9012,
+   "unit": "L.5.6",
+   "at": [
+    [
+     "t",
+     42,
+     113
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "to observe the Author of the Inquiry's Definition of the Moral Sense, p",
+   "source": "to observe the Author of the Inquiry’s Definition of the Moral Sense, p",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus (\"PHILANTHROPUS thinks, I have not happened ...\").",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 6 (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 12",
+   "label": "quotation",
+   "confidence": 0.95,
+   "links": [],
+   "toUnit": "L.6.12",
+   "reason": "30 words shared with Hutcheson, L.6.12, in runs of four or more. Burnet quotes Philanthropus.",
+   "id": 9013,
+   "unit": "L.7.3",
+   "at": [
+    [
+     "t",
+     62,
+     293
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "we may form True Propositions concerning all Sorts of Actions, Good and Evil; and each Sort of Action is conformable to the Truths formed concerning it: And therefore this Conformity cannot distinguish Good Actions from Evil.—— But",
+   "source": "we may form true Propositions concerning all sorts of Actions Good or Evil: Each sort of Action is conformable to the Truths formed concerning it; this Conformity then cannot distinguish Good Actions from Evil. But",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 6 (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 10",
+   "label": "quotation",
+   "confidence": 0.95,
+   "links": [],
+   "toUnit": "L.6.10",
+   "reason": "12 words shared with Hutcheson, L.6.10, in runs of four or more. Burnet quotes Philanthropus.",
+   "id": 9014,
+   "unit": "L.7.12",
+   "at": [
+    [
+     "t",
+     40,
+     102
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "the Truth exciting Men to pursue the End proposed by the Deity",
+   "source": "the Truth exciting Men to pursue the End proposed by the Deity",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 6 (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 10",
+   "label": "quotation",
+   "confidence": 0.95,
+   "links": [],
+   "toUnit": "L.6.10",
+   "reason": "17 words shared with Hutcheson, L.6.10, in runs of four or more. Burnet quotes Philanthropus.",
+   "id": 9015,
+   "unit": "L.7.12",
+   "at": [
+    [
+     "t",
+     482,
+     575
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "is the “Truth, a Conformity to which makes the Desire of Publick Good reasonable in the Deity",
+   "source": "is the Truth, a Conformity to which makes the Desire of Publick Good reasonable in the Deity",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 6 (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 13",
+   "label": "quotation",
+   "confidence": 0.9,
+   "links": [],
+   "toUnit": "L.6.13",
+   "reason": "6 words shared with Hutcheson, L.6.13, in runs of four or more. Burnet quotes Philanthropus (\"as PHILANTHROPUS afterwards puts it\").",
+   "id": 9016,
+   "unit": "L.7.13",
+   "at": [
+    [
+     "t",
+     209,
+     241
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "Publick Good is a reasonable End",
+   "source": "Publick Good is a reasonable End",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus (\"as PHILANTHROPUS afterwards puts it\").",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 6 (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 14",
+   "label": "quotation",
+   "confidence": 0.95,
+   "links": [],
+   "toUnit": "L.6.14",
+   "reason": "50 words shared with Hutcheson, L.6.14, in runs of four or more. Burnet quotes Philanthropus.",
+   "id": 9017,
+   "unit": "L.8.2",
+   "at": [
+    [
+     "t",
+     219,
+     481
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "by the Moral Sense. But, as to the Moral Sense it self, it can no more be called morally Good or Evil, than we call the Sense of Tasting, Sweet or Bitter. —— No Man can immediately judge of his own Moral Sense, or Sense of Tasting, whether they be Right or Wrong",
+   "source": "by the Moral Sense, according as they are kind or malicious. But as to the Moral Sense itself, it can no more be called morally Good or Evil, than we call the Sense of Tasting, sweet or bitter. Each Person judges the Sense of others by his own: But no Man can immediately judge of his own Moral Sense, or Sense of Tasting, whether they be right or wrong",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 6 (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 14",
+   "label": "quotation",
+   "confidence": 0.9,
+   "links": [],
+   "toUnit": "L.6.14",
+   "reason": "7 words shared with Hutcheson, L.6.14, in runs of four or more. Burnet quotes Philanthropus.",
+   "id": 9018,
+   "unit": "L.8.4",
+   "at": [
+    [
+     "t",
+     243,
+     280
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "the Sense of Tasting, sweet or bitter",
+   "source": "the Sense of Tasting, sweet or bitter",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 6 (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 14",
+   "label": "quotation",
+   "confidence": 0.95,
+   "links": [],
+   "toUnit": "L.6.14",
+   "reason": "28 words shared with Hutcheson, L.6.14, in runs of four or more. Burnet quotes Philanthropus (\"he admits that\").",
+   "id": 9019,
+   "unit": "L.8.6",
+   "at": [
+    [
+     "t",
+     88,
+     244
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "Reason may shew Men, that their moral Sense, as it is now constituted, tends to make the Species happy; and that a contrary Sense would have been pernicious",
+   "source": "Reason may shew Men, that their Moral Sense, as it is now constituted, tends to make the Species Happy; and that a contrary Sense would have been pernicious",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus (\"he admits that\").",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 6 (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 15",
+   "label": "quotation",
+   "confidence": 0.95,
+   "links": [],
+   "toUnit": "L.6.15",
+   "reason": "24 words shared with Hutcheson, L.6.15, in runs of four or more. Burnet quotes Philanthropus.",
+   "id": 9020,
+   "unit": "L.8.9",
+   "at": [
+    [
+     "t",
+     69,
+     206
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "That if there is no moral Standard antecedent to a Sense, then all Constitution of Senses had been alike good and reasonable in the Deity",
+   "source": "that if there is no Moral Standard antecedent to a Sense, then all Constitutions of Senses had been alike Good and Reasonable in the Deity",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 6 (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 15",
+   "label": "quotation",
+   "confidence": 0.95,
+   "links": [],
+   "toUnit": "L.6.15",
+   "reason": "64 words shared with Hutcheson, L.6.15, in runs of four or more. Burnet quotes Philanthropus.",
+   "id": 9021,
+   "unit": "L.8.9",
+   "at": [
+    [
+     "t",
+     274,
+     661
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "That we can conceive no exciting Reasons of the Divine Actions, antecedent to something in the Divine Nature, of a nobler kind, corresponding to our Kindness and sweetest Affections; by which the Deity desires universal Happiness as an End——The justifying Reasons of the Divine Actions must end in our moral Sense, which makes us approve such a kind beneficent Constitution of our Nature",
+   "source": "that we can conceive no exciting Reasons of the Divine Actions, antecedent to something in the Divine Nature, of a nobler Kind, corresponding to our Kindness and sweetest Affections; by which the Deity desires universal Happiness as an End. The Divine Wisdom did, no doubt, suggest the implanting of such a Sense in Men, to be the fittest Means of obtaining this End. The Justifying Reasons of the Divine Actions, when we judge of them, must end in our Moral Sense, which makes us approve such a kind beneficent Constitution of our Nature",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "H",
+   "work": "Hutcheson (Philanthropus), letter 6 (London Journal, 1725)",
+   "locus": "Letter 6 ¶ 15",
+   "label": "quotation",
+   "confidence": 0.95,
+   "links": [],
+   "toUnit": "L.6.15",
+   "reason": "42 words shared with Hutcheson, L.6.15, in runs of four or more. Burnet quotes Philanthropus (\"he admits that\").",
+   "id": 9022,
+   "unit": "L.8.11",
+   "at": [
+    [
+     "t",
+     77,
+     288
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "our Reason might have suggested, that if the Deity did study our Happiness as an End, the omitting to give us such a Sense, if we could have had an Idea of it, was omitting the proper Means for obtaining his End",
+   "source": "Our Reason might have suggested indeed, that if the Deity did study our Happiness as an End, the omitting to give us such a Sense, if we could have had an Idea of it, was omitting the proper Means for obtaining his End",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read in the screen printout, both passages: Burnet quotes Philanthropus (\"he admits that\").",
+    "date": "2026-12-23"
+   }
+  }
+ ]
+}

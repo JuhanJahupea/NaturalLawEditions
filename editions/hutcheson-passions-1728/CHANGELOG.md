@@ -2,6 +2,11 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-23)
+
+- Reuse: a table on Hutcheson's letters in the exchange with Gilbert Burnet (`hutcheson-burnet-letters-1735`; London Journal, 1725, in the reprint of 1735). 12 rows: section I of the Illustrations on the Moral Sense (IV.1.2 to IV.1.36) reworks Hutcheson's letter 6. Each row links to the paragraph of the letter. The table's dating header says the letter of 1725 is the earlier text (`tools/source_dating.py`). Found by `tools/transcription/hoc_reuse.py`, written by `tools/transcription/hoc_passions.py`; Claude Opus read the 14 runs found and kept 12. Family HL.
+- `tools/convert_hutcheson_passions_1728.py` names the new text and applies the dating headers. The other tables, the text and the layers are unchanged.
+
 ## 1.0 (2026-12-20)
 
 First version. Built by `tools/transcription/pas_data.py` and `tools/convert_hutcheson_passions_1728.py`.

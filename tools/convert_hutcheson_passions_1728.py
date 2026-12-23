@@ -5,6 +5,7 @@
 # Garrett's textual notes (the readings of 1742). Reuse tables and divergences come from passes (editions/<id>/passes/).
 import collections, html, os, re, sys
 from nle import ROOT, Split, dump, load, load_pass, provenance, update_catalogue, write_tables, write_text
+import source_dating
 
 DATA = sys.argv[1]
 ED = 'hutcheson-passions-1728'
@@ -27,8 +28,10 @@ TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the 
      'The pufendorf-de-officio-1673 edition of this collection.'),
     ('CUM72', 'cumberland-de-legibus-1672', 'Richard Cumberland', 'De legibus naturae disquisitio philosophica', 'Londini [London]: E. Flesher, 1672', '1672', 'la',
      'The cumberland-de-legibus-1672 edition of this collection.'),
+    ('BUR35', 'hutcheson-burnet-letters-1735', 'Francis Hutcheson and Gilbert Burnet', 'Letters between the Late Mr. Gilbert Burnet, and Mr. Hutchinson',
+     'London 1735', '1735', 'en', 'The hutcheson-burnet-letters-1735 edition of this collection (tools/transcription/hoc_passions.py).'),
 ]
-EXTRA = {t[1]: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t[1], t[1])} for t in TEXTS if t[0] in ('HUT26', 'JBP46', 'OFF73', 'CUM72')}
+EXTRA = {t[1]: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t[1], t[1])} for t in TEXTS if t[0] in ('HUT26', 'JBP46', 'OFF73', 'CUM72', 'BUR35')}
 
 titles = {k: html.unescape(re.sub(r'<[^>]+>', '', v)) for k, v in D['titles'].items()}
 
@@ -90,6 +93,9 @@ if div:
 # ---------- reuse tables, provenance, catalogue ----------
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
 cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
+for c in cat_reuse:   # the dating header (tools/source_dating.py): the letter of 1725 on the Burnet table
+    f = os.path.join(ROOT, c['path']); TB = load(f)
+    if source_dating.apply(TB): dump(TB, f)
 provenance(ED, "the Online Library of Liberty XML (Hutcheson_0150.xml) via tools/transcription/pas_data.py", [('data.json', DATA)])
 entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'authorShort': 'Hutcheson', 'title': MAN['title'], 'short': MAN['short'],
          'imprint': MAN['imprint'], 'date': MAN['date'], 'lang': MAN['lang'], 'status': 'working edition', 'menu': 'Hutcheson, Passions 1728'}
