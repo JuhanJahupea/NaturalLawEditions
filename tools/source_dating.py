@@ -117,6 +117,11 @@ DATING = {
         'work': "Kames, Historical Law-Tracts (1758; the fourth edition of 1792)",
         'note': "The Law-Tracts first appeared in 1758. The collection holds the fourth edition of 1792, printed after Kames's death "
                 "in 1782 and later than the edition. The rows show the wording the two books share."},
+    ('hutcheson-passions-1728', 'hutcheson-burnet-letters-1735'): {
+        'work': "Hutcheson, letter 6 to Britannicus, on Burnet (London Journal, 1725; the reprint of 1735)",
+        'note': "Hutcheson's letters in the exchange with Gilbert Burnet first appeared in the London Journal in 1725. The collection "
+                "holds the reprint of 1735, later than the edition. Section I of the Illustrations on the Moral Sense (1728) reworks "
+                "his letter 6: the letter is the earlier text."},
 }
 
 

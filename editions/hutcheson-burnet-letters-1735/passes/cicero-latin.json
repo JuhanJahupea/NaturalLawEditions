@@ -1,0 +1,90 @@
+{
+ "format": "nle-pass/1",
+ "edition": "hutcheson-burnet-letters-1735",
+ "text": "cicero-latin",
+ "date": "2026-12-23",
+ "textLayer": "Perseus Digital Library (TEI, CC BY-SA 4.0) (tools/transcription/latin_sources.py).",
+ "table": {
+  "pass": "editions/hutcheson-burnet-letters-1735/passes/cicero-latin.json",
+  "steps": {
+   "S": "Shared wording: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/hoc_reuse.py). For the Fable of the Bees, the pages the footnotes cite are compared whole.",
+   "K": "Verdict by Claude Opus on the printed candidates, keep or drop; the Fable rows kept by rule (a run on a cited page)"
+  },
+  "description": "The motto of the title page, from Cicero. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Cicero)"
+ },
+ "rows": [
+  {
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "5.38",
+   "label": "quotation",
+   "confidence": 0.95,
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:5.38/"
+    ]
+   ],
+   "reason": "25 words of Cicero, De finibus 5.38; the motto names \"Cicero de Fin. Bon. & Mal.\".",
+   "id": 5000,
+   "unit": "Tit",
+   "at": [
+    [
+     "t",
+     249,
+     496
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "Ita fiet, ut Animi Virtus Corporis Virtuti anteponatur; AnimiqueVirtutes non voluntarias vincant Virtutes voluntariæ; quæ quidemproprie Virtutes appellantur, multumque excellunt, propterea quodex Ratione gignuntur, qua nihil est in Homine divinius",
+   "source": "ita fiet, ut animi virtus corporis virtuti anteponatur animique virtutes non voluntarias vincant virtutes voluntariae, quae quidem proprie virtutes appellantur multumque excellunt, propterea quod ex ratione gignuntur, qua nihil est in homine divinius",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read in the screen printout, both passages: the motto of the title page.",
+    "date": "2026-12-23"
+   }
+  },
+  {
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "5.38",
+   "label": "quotation",
+   "confidence": 0.95,
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:5.38/"
+    ]
+   ],
+   "reason": "18 words of Cicero, De finibus 5.38; the motto names \"Cicero de Fin. Bon. & Mal.\".",
+   "id": 5001,
+   "unit": "Tit",
+   "at": [
+    [
+     "t",
+     497,
+     614
+    ]
+   ],
+   "page": "",
+   "inNote": false,
+   "status": "match",
+   "step": "S",
+   "passage": "In Homine autem summa omnis Animi est; &, in Animo Rationis;ex qua Virtus est, quæ Rationis Absolutio definitur; quam",
+   "source": "in homine autem summa omnis animi est et in animo rationis, ex qua virtus est, quae rationis absolutio definitur, quam",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read in the screen printout, both passages: the motto of the title page.",
+    "date": "2026-12-23"
+   }
+  }
+ ]
+}

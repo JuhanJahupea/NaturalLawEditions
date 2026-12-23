@@ -1,0 +1,149 @@
+{
+ "format": "nle-edition/1",
+ "id": "hutcheson-burnet-letters-1735",
+ "version": "1.0",
+ "changed": "2026-12-23",
+ "author": "Francis Hutcheson and Gilbert Burnet",
+ "title": "Letters between the Late Mr. Gilbert Burnet, and Mr. Hutchinson, concerning the True Foundation of Virtue or Moral Goodness. Formerly published in the London Journal. To which is added, a Preface and a Postscript, wrote by Mr. Burnet some time before his Death",
+ "short": "Letters between Burnet and Hutcheson · 1735",
+ "imprint": "London: printed by Wilkins in Lombard-Street, 1735",
+ "date": "1735",
+ "lang": "en",
+ "witness": {
+  "copy": "Eighteenth Century Collections Online film, archive.org bim_eighteenth-century_letters-between-the-late_burnet-gilbert_1735 (page links). The film loses letters in the gutter of pp. 59, 60, 66 and 68; they are supplied from the Glasgow print of 1772 (Letters concerning the True Foundation of Virtue or Moral Goodness, bim_eighteenth-century_letters-concerning-the-t_burnet-gilbert_1772), against which the text was also checked. The printer's first name on the title page is lost in the film.",
+  "contents": "The whole print: the title page; Burnet's preface (pp. iii–viii); the eight letters to Britannicus of the London Journal, 1725 (pp. 1–72): letter 1 signed Philopatris, letters 2, 4, 5, 7 and 8 by Burnet (signed Philaretus), letters 3 and 6 by Hutcheson (signed Philanthropus); Burnet's postscript on the words good and evil (pp. 73–85). The title of each letter names its writer.",
+  "note": "Liberty Fund's volume (Hutcheson, Correspondence and Occasional Writings, ed. M. A. Stewart and James Moore (Liberty Fund 2022)) was not open: its contents and copy texts are not known, and this edition was not compared with it. Burnet's preface says the papers signed Philaretus are his; the title page names \"Mr. Hutchinson\" as his correspondent. The first letter, which praises Hutcheson's Inquiry and opens the exchange, names no writer. Burnet's preface, letters and postscript are kept with Hutcheson's two letters, because the letters answer one another. Left out: Liberty Fund's introduction, notes and translations (not open), and the rest of the volume (the private letters, the other London Journal letters, two letters in French): editions/hutcheson-laughter-1729/provenance/PLAN.md."
+ },
+ "transcription": "New transcription of the page images (work/hutcheson_occasional/tr/HBL35): Claude Sonnet read each page, Claude Opus read it again against the image (tools/transcription/TRANSCRIBE_PROMPT_HOC.md, CHECK_PROMPT_HOC.md). Reading text (tools/transcription/hoc_data.py): long s as s, line-end hyphens joined, the quotation marks the print repeats at the line starts of a quotation dropped, and the space the print sets before ; : ? ! removed; spelling, capitals, italics, other punctuation and misprints as printed. Small capitals as capitals. A word divided at a page break is joined, and the break follows it. A paragraph under 300 characters joins the next. Footnotes stand with the paragraph that holds their call, and the call stays in the text. Checked word by word against archive.org's OCR of the same film and of the Glasgow print of 1772 (tools/transcription/hoc_collate.py).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Pref",
+   "label": "Preface",
+   "chapterTitle": "Preface (Burnet)",
+   "unitLabel": "Pref. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "L",
+   "label": "Letters",
+   "chapters": true,
+   "chapterNumbers": false,
+   "unitLabel": "Letter {chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, letter {chap}, ¶ {n}{page}.",
+   "introWord": "",
+   "introLabel": "L.0 ¶ {n}",
+   "citeIntro": "{prefix}, letter {chap}, ¶ {n}{page}."
+  },
+  {
+   "key": "PS",
+   "label": "Postscript",
+   "chapterTitle": "Postscript concerning the Meaning, and different Acceptations of the Words Good and Evil (Burnet)",
+   "unitLabel": "PS ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, postscript, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin in the text. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "viewer": {
+  "brand": "Hutcheson and Burnet, Letters between Burnet and Hutcheson · 1735",
+  "start": "L.1.1",
+  "searchPlaceholder": "Search, or go to letter 3, 6.2, pref 4, ps 10",
+  "unitsWord": "paragraphs",
+  "chapterWord": "letter",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the text (a short one joined to the next). The number counts the units of the letter or division.",
+  "citeUnnumbered": "",
+  "citePrefix": "Letters between the Late Mr. Gilbert Burnet, and Mr. Hutchinson (London 1735)",
+  "citePage": ", p. {printed}",
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "goto": [
+   {
+    "re": "^(?:l(?:etter)?\\.?\\s*)?([1-8])[\\s.,¶]+(\\d+)$",
+    "id": "L.{1}.{2}"
+   },
+   {
+    "re": "^l(?:etter)?\\.?\\s*([1-8])$",
+    "id": "L.{1}.1"
+   },
+   {
+    "re": "^pref(?:ace)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Pref.{1}"
+   },
+   {
+    "re": "^p(?:ost)?s(?:cript)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "PS.{1}"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   }
+  ],
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_letters-between-the-late_burnet-gilbert_1735/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "volumes": {
+   "HBL35": {
+    "label": "",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_letters-between-the-late_burnet-gilbert_1735/page/n{leaf}/mode/1up"
+   }
+  }
+ },
+ "reuse": {
+  "baseTag": "Letters",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "H",
+    "label": "Hutcheson",
+    "color": "#7a5c1e",
+    "dark": "#d9b871",
+    "sourceLabel": "source (Hutcheson)"
+   },
+   {
+    "key": "G",
+    "label": "Burnet",
+    "color": "#2e6b5e",
+    "dark": "#86cbbb",
+    "sourceLabel": "source (Burnet)"
+   },
+   {
+    "key": "P",
+    "label": "Philopatris",
+    "color": "#8a5a7a",
+    "dark": "#d8a6c8",
+    "sourceLabel": "source (Philopatris)"
+   }
+  ]
+ }
+}

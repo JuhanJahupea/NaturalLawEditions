@@ -1,0 +1,115 @@
+{
+ "format": "nle-edition/1",
+ "id": "hutcheson-fable-1729",
+ "version": "1.0",
+ "changed": "2026-12-23",
+ "author": "Francis Hutcheson",
+ "title": "Three letters on the Fable of the Bees (The Dublin Weekly Journal, Nos 45–47, 4, 12 and 19 February 1725/6), in A Collection of Letters and Essays on Several Subjects, Lately Publish'd in the Dublin Journal. In Two Volumes, vol. I, pp. 370–407",
+ "short": "Letters on the Fable of the Bees · 1729",
+ "imprint": "London: printed by J. Darby and T. Browne in Bartholomew-Close; and sold by J. Osborn and T. Longman in Pater-Noster-Row, and J. Gray in the Poultry: also by Messieurs Smith and Bruce on the Blind Key, G. Grierson in Essex-street, G. Ewin and W. Smith in Dames-street, booksellers in Dublin, 1729",
+ "date": "1729",
+ "lang": "en",
+ "witness": {
+  "copy": "Eighteenth Century Collections Online film of vol. I, archive.org bim_eighteenth-century_a-collection-of-letters-_arbuckle-james_1729_1 (page links). Checked against the film of the 1734 reissue, the Oxford copy of 1729 (acollectionlett00arbugoog) and the Glasgow prints of 1750 and 1772.",
+  "contents": "The title page of vol. I, and Nos 45, 46 and 47 (pp. 370–407): three letters on the Fable of the Bees, addressed to Hibernicus and signed P. M., with Hutcheson's footnotes (the pages of the Fable he quotes).",
+  "note": "Liberty Fund's volume (Hutcheson, Correspondence and Occasional Writings, ed. M. A. Stewart and James Moore (Liberty Fund 2022)) was not open: its contents and copy texts are not known, and this edition was not compared with it. The letters first appeared in the Dublin Weekly Journal, Nos XLV–XLVII, 4, 12 and 19 February 1725/6. Arbuckle names the author of the Inquiry as the writer of \"the forty fifth, forty sixth, and forty seventh Papers\" (Collection, vol. II, p. 429). The journal's readings are in the layer \"Dublin Weekly Journal\". Left out: Liberty Fund's introduction, notes and translations (not open), and the rest of the volume (the private letters, the other London Journal letters, two letters in French): editions/hutcheson-laughter-1729/provenance/PLAN.md."
+ },
+ "transcription": "New transcription of the page images (work/hutcheson_occasional/tr/HLC29): Claude Sonnet read each page, Claude Opus read it again against the image (tools/transcription/TRANSCRIBE_PROMPT_HOC.md, CHECK_PROMPT_HOC.md). Reading text (tools/transcription/hoc_data.py): long s as s, line-end hyphens joined, the quotation marks the print repeats at the line starts of a quotation dropped, and the space the print sets before ; : ? ! removed; spelling, capitals, italics, other punctuation and misprints as printed. Small capitals as capitals. A word divided at a page break is joined, and the break follows it. A paragraph under 300 characters joins the next. Footnotes stand with the paragraph that holds their call, and the call stays in the text. Checked word by word against archive.org's OCR of the same film, of the 1734 reissue (the same sheets), of the Oxford copy of 1729 (Google) and of the Glasgow prints of 1750 and 1772 (tools/transcription/hoc_collate.py); every place where two of them agree against the transcription was read on the image.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "N",
+   "label": "The letters",
+   "chapters": true,
+   "chapterNumbers": false,
+   "unitLabel": "No {chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, No {chap}, ¶ {n}{page}.",
+   "introWord": "",
+   "introLabel": "N.0 ¶ {n}",
+   "citeIntro": "{prefix}, No {chap}, ¶ {n}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "journal",
+   "file": "layers/journal.json",
+   "kind": "variants",
+   "label": "Dublin Weekly Journal",
+   "default": false,
+   "tooltip": "Readings of the first print, the Dublin Weekly Journal (1725–26), where its words differ from the Collection of 1729: words, spelling and word division; capitals, stops and italics are not compared. Words lost in the journal's copy are not reported.",
+   "tag": "1729",
+   "otherTag": "Journal",
+   "otherLinkLabel": "scan",
+   "otherTitle": "Dublin Weekly Journal reading"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin in the text. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "viewer": {
+  "brand": "Hutcheson, Letters on the Fable of the Bees · 1729",
+  "start": "N.45.1",
+  "searchPlaceholder": "Search, or go to 46.3, no 47",
+  "unitsWord": "paragraphs",
+  "chapterWord": "No",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the text (a short one joined to the next). The number counts the units of the paper.",
+  "citeUnnumbered": "",
+  "citePrefix": "Hutcheson, letters on the Fable of the Bees, in A Collection of Letters and Essays (London 1729), vol. I",
+  "citePage": ", p. {printed}",
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "goto": [
+   {
+    "re": "^(?:n(?:o|um(?:b)?)?\\.?\\s*)?(45|46|47)[\\s.,¶]+(\\d+)$",
+    "id": "N.{1}.{2}"
+   },
+   {
+    "re": "^(?:n(?:o|um(?:b)?)?\\.?\\s*)?(45|46|47)$",
+    "id": "N.{1}.1"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   }
+  ],
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_a-collection-of-letters-_arbuckle-james_1729_1/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "volumes": {
+   "HLC29": {
+    "label": "",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_a-collection-of-letters-_arbuckle-james_1729_1/page/n{leaf}/mode/1up"
+   }
+  }
+ },
+ "reuse": {
+  "baseTag": "Hutcheson",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "M",
+    "label": "Mandeville",
+    "color": "#5b4a8a",
+    "dark": "#b9a8e8",
+    "sourceLabel": "source (Mandeville)"
+   }
+  ]
+ }
+}

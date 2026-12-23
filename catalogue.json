@@ -822,6 +822,61 @@
       "lang": "en",
       "status": "working edition",
       "menu": "Mackintosh, On the State of France 1815"
+    },
+    {
+      "id": "hutcheson-laughter-1729",
+      "path": "editions/hutcheson-laughter-1729/",
+      "author": "Francis Hutcheson",
+      "authorShort": "Hutcheson",
+      "title": "Three letters on laughter (The Dublin Weekly Journal, Nos 10–12, 5, 12 and 19 June 1725), in A Collection of Letters and Essays on Several Subjects, Lately Publish'd in the Dublin Journal. In Two Volumes, vol. I, pp. 77–107",
+      "short": "Letters on Laughter · 1729",
+      "imprint": "London: printed by J. Darby and T. Browne in Bartholomew-Close; and sold by J. Osborn and T. Longman in Pater-Noster-Row, and J. Gray in the Poultry: also by Messieurs Smith and Bruce on the Blind Key, G. Grierson in Essex-street, G. Ewin and W. Smith in Dames-street, booksellers in Dublin, 1729",
+      "date": "1729",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "Hutcheson, Letters on Laughter 1729",
+      "first": "1725"
+    },
+    {
+      "id": "hutcheson-fable-1729",
+      "path": "editions/hutcheson-fable-1729/",
+      "author": "Francis Hutcheson",
+      "authorShort": "Hutcheson",
+      "title": "Three letters on the Fable of the Bees (The Dublin Weekly Journal, Nos 45–47, 4, 12 and 19 February 1725/6), in A Collection of Letters and Essays on Several Subjects, Lately Publish'd in the Dublin Journal. In Two Volumes, vol. I, pp. 370–407",
+      "short": "Letters on the Fable of the Bees · 1729",
+      "imprint": "London: printed by J. Darby and T. Browne in Bartholomew-Close; and sold by J. Osborn and T. Longman in Pater-Noster-Row, and J. Gray in the Poultry: also by Messieurs Smith and Bruce on the Blind Key, G. Grierson in Essex-street, G. Ewin and W. Smith in Dames-street, booksellers in Dublin, 1729",
+      "date": "1729",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "Hutcheson, Letters on the Fable of the Bees 1729",
+      "first": "1726"
+    },
+    {
+      "id": "hutcheson-burnet-letters-1735",
+      "path": "editions/hutcheson-burnet-letters-1735/",
+      "author": "Francis Hutcheson and Gilbert Burnet",
+      "authorShort": "Hutcheson and Burnet",
+      "title": "Letters between the Late Mr. Gilbert Burnet, and Mr. Hutchinson, concerning the True Foundation of Virtue or Moral Goodness. Formerly published in the London Journal. To which is added, a Preface and a Postscript, wrote by Mr. Burnet some time before his Death",
+      "short": "Letters between Burnet and Hutcheson · 1735",
+      "imprint": "London: printed by Wilkins in Lombard-Street, 1735",
+      "date": "1735",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "Hutcheson and Burnet, Letters on the Foundation of Virtue 1735",
+      "first": "1725"
+    },
+    {
+      "id": "hutcheson-patronages-1735",
+      "path": "editions/hutcheson-patronages-1735/",
+      "author": "Francis Hutcheson",
+      "authorShort": "Hutcheson",
+      "title": "Considerations on Patronages. Addressed to the Gentlemen of Scotland",
+      "short": "Considerations on Patronages · 1735",
+      "imprint": "London: printed for J. Roberts, near the Oxford-Arms in Warwick-Lane, 1735",
+      "date": "1735",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "Hutcheson, Considerations on Patronages 1735"
     }
   ],
   "texts": [
@@ -1395,6 +1450,32 @@
       "date": "1690",
       "lang": "en",
       "layer": "EEBO-TCP A48901: the keyed text of London: Awnsham Churchill, 1690 (CC0), cut by printed page by tools/transcription/mvg_reuse.py; saved in work/mackintosh/tcp/, not kept in the repository."
+    },
+    {
+      "id": "hobbes-humane-nature-1684",
+      "sigla": [
+        "HOB84"
+      ],
+      "author": "Thomas Hobbes",
+      "title": "Humane Nature, or, The Fundamental Elements of Policy",
+      "imprint": "London 1684",
+      "date": "1684",
+      "lang": "en",
+      "layer": "EEBO-TCP A43995: the keyed text of London 1684 (CC0), one record a paragraph (tools/transcription/hoc_sources.py); kept in work/hutcheson_occasional/tcp/, not in the repository.",
+      "first": "1650"
+    },
+    {
+      "id": "mandeville-fable-1725",
+      "sigla": [
+        "MAN25"
+      ],
+      "author": "Bernard Mandeville",
+      "title": "The Fable of the Bees: or, Private Vices, Publick Benefits. The fourth edition",
+      "imprint": "London: J. Tonson, 1725",
+      "date": "1725",
+      "lang": "en",
+      "layer": "archive.org OCR of the 1725 print (bim_eighteenth-century_the-fable-of-the-bees-o_mandeville-bernard_1725), uncorrected, one record a leaf (tools/transcription/hoc_sources.py); kept in work/hutcheson_occasional/, not in the repository.",
+      "first": "1714"
     }
   ],
   "reuse": [
@@ -2213,6 +2294,13 @@
       "rows": 5
     },
     {
+      "path": "reuse/hutcheson-passions-1728__hutcheson-burnet-letters-1735.json",
+      "from": "hutcheson-passions-1728",
+      "to": "hutcheson-burnet-letters-1735",
+      "rows": 12,
+      "toLayer": "The hutcheson-burnet-letters-1735 edition's transcription (editions/hutcheson-burnet-letters-1735/text.json)."
+    },
+    {
       "path": "reuse/hutcheson-logicae-compendium-1778__cicero-latin.json",
       "from": "hutcheson-logicae-compendium-1778",
       "to": "cicero-latin",
@@ -2710,6 +2798,38 @@
       "from": "mackintosh-discourse-1799",
       "to": "burke-reflections-1790",
       "rows": 2
+    },
+    {
+      "path": "reuse/hutcheson-laughter-1729__hobbes-humane-nature-1684.json",
+      "from": "hutcheson-laughter-1729",
+      "to": "hobbes-humane-nature-1684",
+      "rows": 1
+    },
+    {
+      "path": "reuse/hutcheson-fable-1729__mandeville-fable-1725.json",
+      "from": "hutcheson-fable-1729",
+      "to": "mandeville-fable-1725",
+      "rows": 15
+    },
+    {
+      "path": "reuse/hutcheson-burnet-letters-1735__cicero-latin.json",
+      "from": "hutcheson-burnet-letters-1735",
+      "to": "cicero-latin",
+      "rows": 2
+    },
+    {
+      "path": "reuse/hutcheson-burnet-letters-1735__hutcheson-inquiry-1726.json",
+      "from": "hutcheson-burnet-letters-1735",
+      "to": "hutcheson-inquiry-1726",
+      "rows": 19,
+      "toLayer": "The hutcheson-inquiry-1726 edition's transcription (editions/hutcheson-inquiry-1726/text.json)."
+    },
+    {
+      "path": "reuse/hutcheson-burnet-letters-1735__hutcheson-burnet-letters-1735.json",
+      "from": "hutcheson-burnet-letters-1735",
+      "to": "hutcheson-burnet-letters-1735",
+      "rows": 23,
+      "toLayer": "The hutcheson-burnet-letters-1735 edition's transcription (editions/hutcheson-burnet-letters-1735/text.json)."
     }
   ],
   "skeletons": [

@@ -1,0 +1,83 @@
+{
+ "format": "nle-edition/1",
+ "id": "hutcheson-patronages-1735",
+ "version": "1.0",
+ "changed": "2026-12-23",
+ "author": "Francis Hutcheson",
+ "title": "Considerations on Patronages. Addressed to the Gentlemen of Scotland",
+ "short": "Considerations on Patronages · 1735",
+ "imprint": "London: printed for J. Roberts, near the Oxford-Arms in Warwick-Lane, 1735",
+ "date": "1735",
+ "lang": "en",
+ "witness": {
+  "copy": "Eighteenth Century Collections Online film, archive.org bim_eighteenth-century_considerations-on-patron_hutcheson-francis_1735 (page links). Checked against the print of 1774 (bim_eighteenth-century_considerations-on-patron_hutcheson-francis_1774), which adds \"A State of the Secession in Scotland in the Year 1773\", not Hutcheson's and left out.",
+  "contents": "The title page and the essay (pp. 3–24).",
+  "note": "Liberty Fund's volume (Hutcheson, Correspondence and Occasional Writings, ed. M. A. Stewart and James Moore (Liberty Fund 2022)) was not open: its contents and copy texts are not known, and this edition was not compared with it. London 1735 is the only print of Hutcheson's lifetime. Misprints are kept as printed (\"Sco land\", \"Tiends\"). Left out: Liberty Fund's introduction, notes and translations (not open), and the rest of the volume (the private letters, the other London Journal letters, two letters in French): editions/hutcheson-laughter-1729/provenance/PLAN.md."
+ },
+ "transcription": "New transcription of the page images (work/hutcheson_occasional/tr/HCP35): Claude Sonnet read each page, Claude Opus read it again against the image (tools/transcription/TRANSCRIBE_PROMPT_HOC.md, CHECK_PROMPT_HOC.md). Reading text (tools/transcription/hoc_data.py): long s as s, line-end hyphens joined, the quotation marks the print repeats at the line starts of a quotation dropped, and the space the print sets before ; : ? ! removed; spelling, capitals, italics, other punctuation and misprints as printed. Small capitals as capitals. A word divided at a page break is joined, and the break follows it. A paragraph under 300 characters joins the next. Footnotes stand with the paragraph that holds their call, and the call stays in the text. Checked word by word against archive.org's OCR of the same film and of the print of 1774 (tools/transcription/hoc_collate.py).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "E",
+   "label": "Considerations on Patronages",
+   "chapterTitle": "Considerations on Patronages, &c.",
+   "unitLabel": "E ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin in the text. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "viewer": {
+  "brand": "Hutcheson, Considerations on Patronages · 1735",
+  "start": "E.1",
+  "searchPlaceholder": "Search, or go to 12",
+  "unitsWord": "paragraphs",
+  "chapterWord": "No",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the text (a short one joined to the next). The number counts the units of the essay.",
+  "citeUnnumbered": "",
+  "citePrefix": "Hutcheson, Considerations on Patronages (London 1735)",
+  "citePage": ", p. {printed}",
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "goto": [
+   {
+    "re": "^(?:¶\\s*)?(\\d+)$",
+    "id": "E.{1}"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   }
+  ],
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_considerations-on-patron_hutcheson-francis_1735/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "volumes": {
+   "HCP35": {
+    "label": "",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_considerations-on-patron_hutcheson-francis_1735/page/n{leaf}/mode/1up"
+   }
+  }
+ }
+}
