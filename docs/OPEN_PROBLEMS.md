@@ -2,6 +2,23 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Collection (2026-12-23)
+
+- Four editions built from the OLL XML keep two spaces at most page breaks, one on each side of the marker, against the rule in `docs/FORMAT.md` (one space, before the offset): Hutcheson's *Inquiry* (207), *Passions* (279), Turnbull's *Principles* (868) and Fordyce (292). The viewer shows one space. A fix shifts every offset after each break, in the text, the layers and the reuse rows.
+- `work/latlib/segments.json`: the Latin Library's segments of Cicero's *De legibus* give a piece counter as their locus ("§ 65"), not Cicero's section, which stands in the segment's text ("[31]"). De Lolme's and Turnbull's reuse scripts read the section from the text; any other script that cites *De legibus* from these segments gives a wrong locus.
+
+## De Lolme, *The Constitution of England* 1784 (version 1.0, 2026-12-22)
+
+- The base is London 1784, De Lolme's own English in its last revision (Liberty Fund's copy text), not the French of Amsterdam 1771 as the plan's row had it. The French original is a shorter and different book. It is not in the collection; one Google scan of it was found (archive.org `constitutiondel02lolmgoog`).
+- The text is Lieberman's (OLL XML), checked against the OCR of three copies of 1784. Read: the places where two or three copies agree against the text (131) and the 38 proposals of two slips readings, on the images where the OCR was doubtful. A slip that the three OCRs share stays. So does one in the 10 short notes the OCR did not align with, unless a reader caught it.
+- 1784's misprints that Lieberman keeps stay where the print has them ("resolulution", "beomes", "exorbibitant", "a Gentlemen", "by a act", "The principle articles"). His silent corrections of other misprints are kept ("Statutes", "Plaintiffs" and four more). The line between the two is his, and a judgement.
+- "sailed" for the XML's "failed" (B2.20.19, note) rests on the shape of one letter on the scan (long s against f).
+- Where a note mark of the print stands between two stops ("contests. (a).", "&c. (b)."), the edition drops the mark and keeps both stops ("contests..", "&c..").
+- The French in the notes (the Rolls of Parliament, Mezeray, Mme de Sévigné) is not glossed; De Lolme translates most of it. The merge dropped 26 gloss source labels, where De Lolme names the author in short ("Tit. Liv.", "Cic.") or not at all. One label ("Livy" on "imperium in imperio") was removed by hand.
+- Montesquieu, Blackstone, Rousseau, Hume and Livy, whom De Lolme uses most, are not in the collection.
+- `work/latlib/segments.json`: the 351 De legibus segments of The Latin Library give a piece counter as their locus ("§ 65"), not Cicero's section, which stands in the segment's text ("[31]"). `dlc_reuse.py` reads the section from the text (2.31). Any other reuse script that cites De legibus from these segments gives a wrong locus. The shared file was not edited.
+- `tools/link_editions.py` was not run.
+
 ## Marcus Aurelius, *The Meditations*, tr. Hutcheson and Moor 1742 (version 1.0, 2026-12-22)
 
 - The text is Moore and Silverthorne's (OLL XML), checked against the OCR of the films of 1742, 1749 and 1752. Places where the 1742 film reads otherwise were read on the images when picked: the agreements of two films and 93 of 447 places where the 1742 film alone differs. A slip that the 1742 OCR shares stays.

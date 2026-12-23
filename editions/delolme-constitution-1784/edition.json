@@ -1,0 +1,183 @@
+{
+ "format": "nle-edition/1",
+ "id": "delolme-constitution-1784",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "Jean Louis De Lolme",
+ "title": "The Constitution of England, or an Account of the English Government; in which it is compared, both with the Republican Form of Government, and the other Monarchies in Europe. The fourth edition, corrected and enlarged",
+ "short": "The Constitution of England · 1784",
+ "imprint": "London: G. Robinson and J. Murray, 1784",
+ "date": "1784",
+ "lang": "en",
+ "witness": {
+  "copy": "The New York Public Library copy of 1784, scanned by Google, archive.org constitutioneng06lolmgoog (page links). Checked against two more copies of 1784: the Bodleian copy (constitutioneng05lolmgoog) and the Eighteenth Century Collections Online film (bim_eighteenth-century_the-constitution-of-engl_de-lolme-jean-louis_1784).",
+  "contents": "The title page; the dedication to the King; the contents; the advertisement (pp. i–xii) and its postscript (pp. xii–xvi); the introduction (pp. 1–5); Book I, chapters I–XIV (pp. 6–194); Book II, chapters I–XXI (pp. 195–540).",
+  "note": "The text is David Lieberman's (Liberty Fund, 2007): De Lolme's own English version, first published in 1775, in the fourth edition of 1784, which the later editions follow. Lieberman corrected manifest misprints silently and kept the spelling. De Lolme's notes are lettered as in the print, anew on each page. The French original (Amsterdam 1771) is not in the collection (provenance/PLAN.md). Left out: Lieberman's introduction, note on the text, numbered notes, his additions in double square brackets to De Lolme's notes, the guide to further reading and the index; catchwords, signatures and running heads."
+ },
+ "transcription": "Lieberman's text in the Online Library of Liberty XML (title 2089), with the 1784 page breaks he marks. Small capitals as capitals. Checked word by word against the OCR of three copies of 1784 (tools/transcription/dlc_qc.py) and read for slips of the XML by two readers (tools/transcription/SLIPS_PROMPT_DLC.md); 15 slips of the XML corrected from the print.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Ded",
+   "label": "Dedication",
+   "chapterTitle": "Dedication to the King",
+   "unitLabel": "Dedication",
+   "unitMark": "",
+   "cite": "{prefix}, dedication to the King{page}."
+  },
+  {
+   "key": "Cn",
+   "label": "Contents",
+   "chapterTitle": "Contents",
+   "unitLabel": "Contents",
+   "unitMark": "",
+   "cite": "{prefix}, contents{page}."
+  },
+  {
+   "key": "Adv",
+   "label": "Advertisement",
+   "chapterTitle": "Advertisement",
+   "unitLabel": "Adv. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, advertisement, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "PS",
+   "label": "Postscript",
+   "chapterTitle": "Postscript",
+   "unitLabel": "P.S. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, postscript to the advertisement, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Int",
+   "label": "Introduction",
+   "chapterTitle": "Introduction",
+   "unitLabel": "Intr. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, introduction, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "B1",
+   "label": "Book I",
+   "chapters": true,
+   "unitLabel": "I.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book I, chap. {chap}, ¶ {n}{page}.",
+   "introWord": "",
+   "introLabel": "I.0 ¶ {n}",
+   "citeIntro": "{prefix}, book I, ¶ {n}{page}."
+  },
+  {
+   "key": "B2",
+   "label": "Book II",
+   "chapters": true,
+   "unitLabel": "II.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, chap. {chap}, ¶ {n}{page}.",
+   "introWord": "",
+   "introLabel": "II.0 ¶ {n}",
+   "citeIntro": "{prefix}, book II, ¶ {n}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "De Lolme",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "De Lolme, The Constitution of England · 1784",
+  "start": "Int.1",
+  "searchPlaceholder": "Search, or go to I.4 ¶ 3, II.17, adv 2, int 1",
+  "unitsWord": "paragraphs",
+  "chapterWord": "chap.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the print (a short one joined to the next). The number counts the units of the chapter.",
+  "citeUnnumbered": "",
+  "citePrefix": "De Lolme, The Constitution of England (4th ed., London 1784), ed. Lieberman (Liberty Fund 2007)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/constitutioneng06lolmgoog/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "DLC84": {
+    "label": "1784",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/constitutioneng06lolmgoog/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:b(?:ook|k)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:c(?:hap)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "B1.{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook|k)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:c(?:hap)?\\.?\\s*)?(\\d+)$",
+    "id": "B1.{1}.1"
+   },
+   {
+    "re": "^(?:b(?:ook|k)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:c(?:hap)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "B2.{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook|k)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:c(?:hap)?\\.?\\s*)?(\\d+)$",
+    "id": "B2.{1}.1"
+   },
+   {
+    "re": "^adv(?:ertisement)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Adv.{1}"
+   },
+   {
+    "re": "^(?:p\\.?\\s*s|postscript)\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "PS.{1}"
+   },
+   {
+    "re": "^int(?:r(?:o(?:duction)?)?)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Int.{1}"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   },
+   {
+    "re": "^ded(?:ication)?$",
+    "id": "Ded"
+   },
+   {
+    "re": "^cont(?:ents)?$",
+    "id": "Cn"
+   }
+  ]
+ }
+}

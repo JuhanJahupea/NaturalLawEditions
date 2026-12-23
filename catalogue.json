@@ -534,6 +534,19 @@
       "lang": "en",
       "status": "working edition",
       "menu": "Marcus Aurelius, Meditations, tr. Hutcheson and Moor 1742"
+    },
+    {
+      "id": "delolme-constitution-1784",
+      "path": "editions/delolme-constitution-1784/",
+      "author": "Jean Louis De Lolme",
+      "authorShort": "De Lolme",
+      "title": "The Constitution of England, or an Account of the English Government; in which it is compared, both with the Republican Form of Government, and the other Monarchies in Europe. The fourth edition, corrected and enlarged",
+      "short": "The Constitution of England · 1784",
+      "imprint": "London: G. Robinson and J. Murray, 1784",
+      "date": "1784",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "De Lolme, Constitution of England 1784"
     }
   ],
   "texts": [
@@ -2056,6 +2069,12 @@
       "from": "aurelius-meditations-1742",
       "to": "cicero-latin",
       "rows": 1
+    },
+    {
+      "path": "reuse/delolme-constitution-1784__cicero-latin.json",
+      "from": "delolme-constitution-1784",
+      "to": "cicero-latin",
+      "rows": 10
     }
   ],
   "skeletons": [
