@@ -1,0 +1,130 @@
+# Convert Kames's Principles of Equity (Edinburgh 1778, the third edition) into the collection format (docs/FORMAT.md).
+# Usage: python tools/convert_kames_equity.py <data.json> <variants.json>
+# data.json is built from Michael Lobban's text in the Liberty Fund XML by tools/transcription/keq_data.py; variants.json, his notes
+# on the first and second editions and the extracts of his appendix, by tools/transcription/keq_variants.py; edition.json by
+# tools/transcription/keq_edition.py. Reuse tables come from passes (editions/<id>/passes/).
+import collections, html, json, os, re, sys
+from nle import ROOT, Split, dump, load, load_pass, provenance, update_catalogue, write_tables, write_text
+
+DATA, VARS = sys.argv[1], sys.argv[2]
+ED = 'kames-equity-1778'
+OUT = os.path.join(ROOT, 'editions', ED)
+MAN = load(os.path.join(OUT, 'edition.json'))
+D = load(DATA)
+TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the texts the reuse passes found (tools/transcription/keq_reuse.py)
+    ('DIG', 'digest-latin', 'Justinian', 'Digesta', 'The Latin Library', '533', 'la',
+     'The Latin Library (thelatinlibrary.com/justinian.html): the Digest, cut by lex by tools/transcription/justinian_sources.py; not kept in the repository.'),
+    ('COD', 'codex-latin', 'Justinian', 'Codex', 'The Latin Library', '534', 'la',
+     'The Latin Library (thelatinlibrary.com/justinian.html): the Codex, cut by lex by tools/transcription/justinian_sources.py; not kept in the repository.'),
+    ('INST', 'institutes-latin', 'Justinian', 'Institutiones', 'The Latin Library', '533', 'la',
+     'The Latin Library (thelatinlibrary.com/justinian.html): the Institutes, cut by paragraph by tools/transcription/justinian_sources.py; not kept in the repository.'),
+    ('KS', 'kames-sketches-1788', 'Henry Home, Lord Kames', 'Sketches of the History of Man', 'Edinburgh: printed for A. Strahan and T. Cadell, London; and for William Creech, Edinburgh, 1788', '1788', 'en',
+     'The kames-sketches-1788 edition of this collection.'),
+    ('KE', 'kames-essays-1779', 'Henry Home, Lord Kames', 'Essays on the Principles of Morality and Natural Religion', 'Edinburgh: John Bell; London: John Murray, 1779', '1779', 'en',
+     'The kames-essays-1779 edition of this collection.'),
+    ('KC', 'kames-criticism-1785', 'Henry Home, Lord Kames', 'Elements of Criticism', 'Edinburgh: John Bell and William Creech; London: T. Cadell and G. Robinson, 1785', '1785', 'en',
+     'The kames-criticism-1785 edition of this collection.'),
+    ('KL', 'kames-law-tracts-1792', 'Henry Home, Lord Kames', 'Historical Law-Tracts', 'Edinburgh: T. Cadell; Bell & Bradfute; W. Creech, 1792', '1792', 'en',
+     'The kames-law-tracts-1792 edition of this collection.'),
+]
+FAMILIES = [   # the reuse families of the texts in TEXTS (keq_reuse.py); colours as in the Sketches edition
+    {'key': 'S', 'label': 'Kames, Sketches of the History of Man', 'color': '#7a3f62', 'dark': '#e0a3c6', 'sourceLabel': 'Sketches'},
+    {'key': 'E', 'label': 'Kames, Essays', 'color': '#2f5d7a', 'dark': '#8cc0e3', 'sourceLabel': 'Essays'},
+    {'key': 'K', 'label': 'Kames, Elements of Criticism', 'color': '#5b3f8a', 'dark': '#bba3e6', 'sourceLabel': 'Elements of Criticism'},
+    {'key': 'L', 'label': 'Kames, Law-Tracts', 'color': '#3f6b3a', 'dark': '#9fd197', 'sourceLabel': 'Law-Tracts'},
+    {'key': 'R', 'label': 'Roman law', 'color': '#7a5c1e', 'dark': '#d9b872', 'sourceLabel': 'source (Justinian)'}]
+EXTRA = {t[1]: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t[1], t[1])} for t in TEXTS if os.path.isdir(os.path.join(ROOT, 'editions', t[1]))}
+
+
+def title(v):
+    v = re.sub(r'-\n', '', v); v = re.sub(r'\s*\n\s*', ' ', v)
+    return html.unescape(re.sub(r'<[^>]+>', '', v)).strip()
+titles = {k: title(v) for k, v in D['titles'].items()}
+
+
+def unit_head(s):
+    rec = {'id': s['id'], 'div': s['book'], 'chap': s['chap'], 'n': s['para'], 'kind': s['kind']}
+    rec['pages'] = [{k: p[k] for k in ('vol', 'scan', 'printed', 'leaf') if k in p} for p in s['pages']]
+    return rec
+
+X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'])
+write_text(ED, titles, X.units)
+U = {u['id']: u for u in X.units}
+
+# ---------- variants: Lobban's notes on 1760 and 1767, and the extracts of his appendix ----------
+V = load(VARS); EXT = {e['id']: e for e in V['extracts']}
+F67 = 'bim_eighteenth-century_principles-of-equity_kames-henry-home-lord_1767'
+
+
+def kind(st):
+    a = re.search(r'\b(first|1760)\b', st); b = re.search(r'\b(second|1767)\b', st)
+    return '1760 and 1767' if a and b else '1760' if a else '1767' if b else 'earlier editions'
+
+
+def part_text(u, part):
+    return U[u]['text'] if part == 't' else U[u]['notes'][int(part[1:])]['text']
+
+
+items = []
+for v in V['items']:
+    st = v['statement']
+    if v['label']: st += ' (Lobban, note %s, p. %s of his edition.)' % (v['label'], v['lfPage'])
+    it = {'id': v['id'], 'unit': v['unit'], 'type': kind(v['statement']), 'content': st}
+    at = X.var_at.get(v['id'], [])
+    if at:
+        it['placed'] = True; it['at'] = at
+        it['passage'] = ' … '.join(part_text(v['unit'], p)[a:b] for p, a, b in at)
+    else:
+        it['placed'] = False
+    ex = [EXT[e] for e in v['extracts']]
+    if ex:
+        if len(ex) == 1 and v['id'] == ex[0]['id']: it['otherPassage'] = ex[0]['quoted']
+        else: it['otherPassage'] = '\n\n'.join('%s%s:\n\n%s' % (e['label'], (', ' + e['desc']) if e['desc'] else '', e['quoted']) for e in ex)
+        it['otherPages'] = '; '.join('%s, p%s %s' % (e['edition'], 'p.' if re.search(r'[–-]', e['pages']) else '.', e['pages']) for e in ex)
+        e67 = [e for e in ex if e['edition'] == '1767' and e.get('leaf') is not None]
+        if e67: it['otherLink'] = 'https://archive.org/details/%s/page/n%d/mode/1up' % (F67, e67[0]['leaf'])
+        if v['id'] == ex[0]['id']: it['type'] = ex[0]['edition']
+    items.append(it)
+assert set(X.var_at) <= {i['id'] for i in items}, set(X.var_at) - {i['id'] for i in items}
+LAYER = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'editions', 'kind': 'variants',
+         'base': 'Edinburgh 1778, the third edition (Lobban 2014)', 'other': 'Edinburgh 1760 and 1767, as Lobban reports them',
+         'description': "The readings of the first two editions (Edinburgh 1760, 1767) that Michael Lobban reports in his notes "
+                        "(Liberty Fund 2014) and the passages of his appendix, Extracts from the First and Second Editions. An item "
+                        "of a note stands on the sentence its note is called from (at); a note on a heading is not placed (placed: "
+                        "false) and shows under the first paragraph. An extract is given with the note that sends the reader to it "
+                        "(otherPassage); an extract only his essay names stands under the paragraph that shares most words with it, "
+                        "or under the first paragraph of the chapter of 1778 that answers to the one he names. Lobban's page "
+                        "references are to his edition. Extracts of 1767 link to the page of the 1767 film (ECCO, archive.org). Lobban "
+                        "does not record every change (tools/transcription/keq_variants.py)."}
+LAYER['items'] = items
+dump(LAYER, os.path.join(OUT, 'layers', 'editions.json'))
+
+# ---------- reuse tables, provenance, catalogue ----------
+TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
+cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
+import source_dating   # the dating header of this edition's own tables (tools/link_editions.py is not run: docs/OPEN_PROBLEMS.md)
+for c in cat_reuse:
+    f = os.path.join(ROOT, c['path']); T = load(f)
+    if source_dating.apply(T): dump(T, f)
+provenance(ED, 'work/kames_equity/oll/Kames_1635.xml (OLL title 2644) via tools/transcription/keq_data.py and keq_variants.py',
+           [('data.json', DATA), ('variants.json', VARS)], script='convert_kames_equity')
+entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'authorShort': 'Kames', 'title': MAN['title'], 'short': MAN['short'],
+         'imprint': MAN['imprint'], 'date': MAN['date'], 'lang': MAN['lang'], 'status': 'working edition',
+         'menu': 'Kames, Principles of Equity 1778'}
+used = {c['to'] for c in cat_reuse}
+update_catalogue(entry, [t for t in TX if t['id'] in used], cat_reuse)
+p = os.path.join(OUT, 'edition.json'); MAN = load(p)
+MAN['reuse'] = {'baseTag': 'Kames', 'sourceLabel': 'source', 'families': FAMILIES}
+lay = [l for l in MAN.get('layers', []) if l['id'] != 'editions']
+lay.insert(0, {'id': 'editions', 'file': 'layers/editions.json', 'kind': 'variants', 'label': '1760 and 1767 editions', 'default': False,
+               'tooltip': "Readings of the first two editions (1760, 1767), from Lobban's notes and the extracts of his appendix. Green: "
+                          "the 1778 sentence a note speaks of. Lobban does not record every change.",
+               'tag': '1778', 'otherTag': '1760 / 1767', 'otherLinkLabel': 'scan of 1767', 'otherTitle': 'reading of 1760 or 1767'})
+if os.path.exists(os.path.join(OUT, 'layers', 'glosses.json')) and not any(l['id'] == 'glosses' for l in lay):
+    lay.append({'id': 'glosses', 'file': 'layers/glosses.json', 'kind': 'glosses', 'label': 'Translations', 'default': True,
+                'tooltip': 'English translations of the Latin in the text and the notes. Dotted underline in the text: hover to read; the list follows each section.'})
+MAN['layers'] = lay
+with open(p, 'w', encoding='utf-8') as f: json.dump(MAN, f, ensure_ascii=False, indent=1); f.write('\n')
+print('units', len(X.units), dict(collections.Counter(u['div'] for u in X.units)), 'notes', sum(len(u.get('notes', [])) for u in X.units))
+print('variants', len(items), 'placed', sum(1 for i in items if i['placed']), collections.Counter(i['type'] for i in items))
+print('tables', [(c['to'], c['rows']) for c in cat_reuse])

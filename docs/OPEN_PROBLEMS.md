@@ -2,6 +2,18 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Kames, *Principles of Equity* 1778 (version 1.0, 2026-12-23)
+
+- The base is 1778 (Liberty Fund's copy text, Kames's last revision), not 1760 as the plan's row had it. No copy of 1760 was found. 1760 is present only as Lobban's notes and appendix report it. The contents of 1760 have no witness.
+- Lobban's text follows a later printing in many small places. The XML was checked against two OCRs of the 1778 films: 129 readings and 46 spellings of the print restored. 480 places where archive.org's OCR alone differs from the text were sampled, not all read. A slip that both OCRs miss stays.
+- Kames's Latin is kept as printed where the Digest reads otherwise ("quemadmodem", "adnumerandum", "oblatum", "prestare"), and "Harcase" for "Harcarse". Misprints of the print that Lobban corrected are kept as he has them ("payable to to himself"). The line between the two is a judgement.
+- Four of Lobban's variant notes sit on a heading and show under the first paragraph. Five extracts of his appendix are placed by his description, three by shared wording. Five references to his essay notes are not resolved. His variant statements give pages of his own edition.
+- Four pages are placed between their neighbours for a weak OCR match: vol. I pp. 104, 108, 256; vol. II p. 1.
+- The Sketches table shows the Sketches of 1788 as the source of the Discourse of 1767. The Discourse is the earlier text; Kames put it into the Sketches of 1774. The table's `dating` header says so. The Essays, Elements and Law-Tracts tables carry the same kind of header: the collection holds later editions of those books, and wording added after 1778 cannot be told apart in the rows.
+- The 410 glosses were not checked by hand. Five source labels were dropped by the merge.
+- The writers Kames cites most (Stair, Dirleton, Fountainhall, Voet, Bacon, the English reports) are not in the collection.
+- `tools/link_editions.py` was not run.
+
 ## Kames, *Sketches of the History of Man* 1788 (version 1.0, 2026-12-23)
 
 - The base is 1788 (Liberty Fund's copy text, the edition with Kames's last additions, published after his death), not 1774 as the plan's row had it. 1774 and 1778 are present only as Harris's notes report them, and Harris does not record every change.
