@@ -1,0 +1,136 @@
+{
+ "format": "nle-edition/1",
+ "id": "mackintosh-letter-pitt-1792",
+ "version": "1.0",
+ "changed": "2026-12-23",
+ "author": "James Mackintosh",
+ "title": "A Letter to the Right Honourable William Pitt, on his Apostacy from the Cause of Parliamentary Reform. To which is subjoined an Appendix, containing important Documents on that Subject",
+ "short": "Letter to William Pitt · 1792",
+ "imprint": "London: printed by T. Gillet, (19) Bartholomew-Close, and sold by H. D. Symonds, Paternoster-Row, 1792",
+ "date": "1792",
+ "lang": "en",
+ "witness": {
+  "copy": "Eighteenth Century Collections Online film, archive.org bim_eighteenth-century_a-letter-to-the-right-ho_mackintosh-james-sir_1792 (page links). No other copy was found.",
+  "contents": "The title page; the advertisement (pp. iii–iv); the letter (pp. 1–50); the appendix, Nos. I–IX and the extracts from Pitt's speech of 30 April 1792 (pp. 1–18).",
+  "note": "The text is Donald Winch's (Liberty Fund, 2006): the pamphlet of 1792, with its page numbers. Winch marks the breaks between the extracts of the appendix with “[…]”; the print sets a space or a rule there, and the edition a new paragraph. The two columns of appendix No. IX are printed one after the other. 8 slips of the XML are corrected (provenance/PLAN.md). Left out: Winch's introduction, note on the texts, acknowledgments, chronologies, notes (arabic numbers), his additions in square brackets and the index."
+ },
+ "transcription": "Donald Winch's text (Liberty Fund, 2006) in the Online Library of Liberty XML (title 1665), with Winch's page breaks of 1792, placed on the leaves of the film. Small capitals as capitals. Checked word by word against the OCR of the film (tools/transcription/mvg_qc.py).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Adv",
+   "label": "Advertisement",
+   "chapterTitle": "Advertisement",
+   "unitLabel": "Adv. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, advertisement, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "L",
+   "label": "The Letter",
+   "chapterTitle": "A Letter to the Right Honourable William Pitt, &c. &c.",
+   "unitLabel": "Letter ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "App",
+   "label": "Appendix",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitLabel": "App. {chap} ¶ {n}",
+   "unitMark": "¶",
+   "introLabel": "App. 0 ¶ {n}",
+   "cite": "{prefix}, appendix, App. {chap} ¶ {n}{page}.",
+   "citeIntro": "{prefix}, appendix{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "Mackintosh",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "L",
+    "label": "Locke",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea",
+    "sourceLabel": "source (Locke)"
+   },
+   {
+    "key": "K",
+    "label": "Mackintosh",
+    "color": "#6a4c93",
+    "dark": "#c2a8e8",
+    "sourceLabel": "Mackintosh"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Mackintosh, A Letter to William Pitt · 1792",
+  "start": "L.1",
+  "searchPlaceholder": "Search, or go to letter 12, app 3, app 8.2, adv 1",
+  "unitsWord": "paragraphs",
+  "chapterWord": "no.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the print (a short one joined to the next). The number counts the units of the division.",
+  "citeUnnumbered": "",
+  "citePrefix": "Mackintosh, A Letter to the Right Honourable William Pitt (London 1792)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_a-letter-to-the-right-ho_mackintosh-james-sir_1792/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "LP92": {
+    "label": "1792",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_a-letter-to-the-right-ho_mackintosh-james-sir_1792/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:l(?:etter)?\\.?\\s*)?(?:¶\\s*)?(\\d+)$",
+    "id": "L.{1}"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(?:no\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "App.{1}.{2}"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(?:no\\.?\\s*)?(\\d+)$",
+    "id": "App.{1}.1"
+   },
+   {
+    "re": "^adv(?:ertisement)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Adv.{1}"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   }
+  ]
+ }
+}

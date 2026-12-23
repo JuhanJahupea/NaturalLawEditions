@@ -1,0 +1,62 @@
+{
+ "format": "nle-edition/1",
+ "id": "mackintosh-state-of-france-1815",
+ "version": "1.0",
+ "changed": "2026-12-23",
+ "author": "James Mackintosh",
+ "title": "On the State of France in 1815",
+ "short": "On the State of France · 1815",
+ "imprint": "The Edinburgh Review, or Critical Journal, vol. XXIV, no. XLVIII (February 1815), art. XIV, pp. 518–37. Edinburgh: printed by David Willison, for Archibald Constable and Company, Edinburgh; and Longman, Hurst, Rees, Orme and Brown, London, 1815",
+ "date": "1815",
+ "lang": "en",
+ "witness": {
+  "copy": "The University of Toronto copy of the Edinburgh Review vol. 24, archive.org edinburghreviewo24londuoft (page links), checked against a second copy of no. 48 (sim_edinburgh-review-critical-journal_1815-02_24_48).",
+  "contents": "Art. XIV of the number, a review of tracts by Benjamin Constant, John Scott's A Visit to Paris in 1814 and Birkbeck's Notes on a Journey through France, unsigned. The text runs from p. 518 (“To appreciate the effects of the French Revolution”) to the end of the article on p. 537. The opening of the article (pp. 505–17) is not in Winch and is left out.",
+  "note": "Winch prints the text of the Miscellaneous Works (1846), which the son cut and restyled, and the end of the article from the Review. The text here is the Review: the Works' text corrected where the two copies of the Review agree against it and on the page images; the passages the Works leave out (the quotations from Birkbeck and Scott with two notes, pp. 519–22, and four clauses) are put back from the Review (provenance/PLAN.md). Left out: Winch's introduction, note on the texts, acknowledgments, chronologies, notes (arabic numbers), his additions in square brackets and the index."
+ },
+ "transcription": "Donald Winch's text (Liberty Fund, 2006) in the Online Library of Liberty XML (title 1665), corrected to the Review. Each leaf of the Toronto copy placed in the text by its first words. Collated word by word with the OCR of the two copies (tools/transcription/mvg_qc.py, mvg_collate.py).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "F",
+   "label": "On the State of France in 1815",
+   "chapterTitle": "On the State of France in 1815",
+   "unitLabel": "F ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [],
+ "viewer": {
+  "brand": "Mackintosh, On the State of France · 1815",
+  "start": "F.1",
+  "searchPlaceholder": "Search, or go to F 12, 20",
+  "unitsWord": "paragraphs",
+  "chapterWord": "no.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the print (a short one joined to the next). The number counts the units of the division.",
+  "citeUnnumbered": "",
+  "citePrefix": "Mackintosh, [On the State of France in 1815], Edinburgh Review 24, no. 48 (February 1815)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/edinburghreviewo24londuoft/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "ER15": {
+    "label": "ER 24",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/edinburghreviewo24londuoft/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:f\\.?\\s*)?(?:¶\\s*)?(\\d+)$",
+    "id": "F.{1}"
+   }
+  ]
+ }
+}

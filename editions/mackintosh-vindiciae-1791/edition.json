@@ -1,0 +1,238 @@
+{
+ "format": "nle-edition/1",
+ "id": "mackintosh-vindiciae-1791",
+ "version": "1.0",
+ "changed": "2026-12-23",
+ "author": "James Mackintosh",
+ "title": "Vindiciae Gallicae. Defence of the French Revolution and its English Admirers, against the Accusations of the Right Hon. Edmund Burke; including some Strictures on the late Production of Mons. de Calonne",
+ "short": "Vindiciae Gallicae · 1791",
+ "imprint": "London: printed for G. G. J. and J. Robinson, Paternoster-Row, 1791. The third edition, with additions",
+ "date": "1791",
+ "lang": "en",
+ "witness": {
+  "copy": "Eighteenth Century Collections Online film of the third edition, archive.org bim_eighteenth-century_vindici-gallic-defenc_mackintosh-james-sir_1791_0 (page links). Checked against the Osmania University copy of the third edition (Digital Library of India, in.ernet.dli.2015.81047).",
+  "contents": "The title page; the advertisement (April 1791); the advertisement to the third edition; the introduction (pp. i–xiii); Sections I–VI (pp. 1–377), Section VI new in the third edition. The third edition inserts pp. *203–*205 after p. 202.",
+  "note": "The text is Donald Winch's (Liberty Fund, 2006): the third edition (August 1791), with the page numbers of that edition. Winch turns Mackintosh's page references to Burke's Reflections into references to the Liberty Fund Burke; the references of 1791 are restored (30). 14 slips of the XML are corrected (provenance/PLAN.md). Left out: Winch's introduction, note on the texts, acknowledgments, chronologies, notes (arabic numbers), his additions in square brackets and the index."
+ },
+ "transcription": "Donald Winch's text (Liberty Fund, 2006) in the Online Library of Liberty XML (title 1665), with Winch's page breaks of the third edition, placed on the leaves of the film. Small capitals as capitals. Checked word by word against the OCR of the two copies (tools/transcription/mvg_qc.py).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Adv",
+   "label": "Advertisement",
+   "chapterTitle": "Advertisement",
+   "unitLabel": "Adv. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, advertisement, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Adv3",
+   "label": "Advertisement to the Third Edition",
+   "chapterTitle": "Advertisement to the Third Edition",
+   "unitLabel": "Adv. 3 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, advertisement to the third edition, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Intr",
+   "label": "Introduction",
+   "chapterTitle": "Introduction",
+   "unitLabel": "Intr. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, introduction, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "S1",
+   "label": "Section I",
+   "chapterTitle": "Section I. The General Expediency and Necessity of a Revolution in France",
+   "unitLabel": "Sect. I ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, sect. I, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "S2",
+   "label": "Section II",
+   "chapterTitle": "Section II. Of the Composition and Character of the National Assembly",
+   "unitLabel": "Sect. II ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, sect. II, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "S3",
+   "label": "Section III",
+   "chapterTitle": "Section III. Popular Excesses which attended the Revolution",
+   "unitLabel": "Sect. III ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, sect. III, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "S4",
+   "label": "Section IV",
+   "chapterTitle": "Section IV. New Constitution of France",
+   "unitLabel": "Sect. IV ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, sect. IV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "S5",
+   "label": "Section V",
+   "chapterTitle": "Section V. English Admirers vindicated",
+   "unitLabel": "Sect. V ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, sect. V, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "S6",
+   "label": "Section VI",
+   "chapterTitle": "Section VI. Speculations on the probable Consequences of the French Revolution in Europe",
+   "unitLabel": "Sect. VI ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, sect. VI, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin and French in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "Mackintosh",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "B",
+    "label": "Burke",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c",
+    "sourceLabel": "source (Burke)"
+   },
+   {
+    "key": "P",
+    "label": "Price",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0",
+    "sourceLabel": "source (Price)"
+   },
+   {
+    "key": "K",
+    "label": "Mackintosh",
+    "color": "#6a4c93",
+    "dark": "#c2a8e8",
+    "sourceLabel": "Mackintosh"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Mackintosh, Vindiciae Gallicae · 1791",
+  "start": "Intr.1",
+  "searchPlaceholder": "Search, or go to I.12, sect. 4 ¶ 3, intr 2, adv 1",
+  "unitsWord": "paragraphs",
+  "chapterWord": "no.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the print (a short one joined to the next). The number counts the units of the division.",
+  "citeUnnumbered": "",
+  "citePrefix": "Mackintosh, Vindiciae Gallicae (3rd ed., London 1791)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_vindici-gallic-defenc_mackintosh-james-sir_1791_0/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "VG91": {
+    "label": "3rd ed.",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_vindici-gallic-defenc_mackintosh-james-sir_1791_0/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:s(?:ect(?:ion)?)?\\.?\\s*)?(?:1|I)[\\s.,¶]+(\\d+)$",
+    "id": "S1.{1}"
+   },
+   {
+    "re": "^s(?:ect(?:ion)?)?\\.?\\s*(?:1|I)$",
+    "id": "S1.1"
+   },
+   {
+    "re": "^(?:s(?:ect(?:ion)?)?\\.?\\s*)?(?:2|II)[\\s.,¶]+(\\d+)$",
+    "id": "S2.{1}"
+   },
+   {
+    "re": "^s(?:ect(?:ion)?)?\\.?\\s*(?:2|II)$",
+    "id": "S2.1"
+   },
+   {
+    "re": "^(?:s(?:ect(?:ion)?)?\\.?\\s*)?(?:3|III)[\\s.,¶]+(\\d+)$",
+    "id": "S3.{1}"
+   },
+   {
+    "re": "^s(?:ect(?:ion)?)?\\.?\\s*(?:3|III)$",
+    "id": "S3.1"
+   },
+   {
+    "re": "^(?:s(?:ect(?:ion)?)?\\.?\\s*)?(?:4|IV)[\\s.,¶]+(\\d+)$",
+    "id": "S4.{1}"
+   },
+   {
+    "re": "^s(?:ect(?:ion)?)?\\.?\\s*(?:4|IV)$",
+    "id": "S4.1"
+   },
+   {
+    "re": "^(?:s(?:ect(?:ion)?)?\\.?\\s*)?(?:5|V)[\\s.,¶]+(\\d+)$",
+    "id": "S5.{1}"
+   },
+   {
+    "re": "^s(?:ect(?:ion)?)?\\.?\\s*(?:5|V)$",
+    "id": "S5.1"
+   },
+   {
+    "re": "^(?:s(?:ect(?:ion)?)?\\.?\\s*)?(?:6|VI)[\\s.,¶]+(\\d+)$",
+    "id": "S6.{1}"
+   },
+   {
+    "re": "^s(?:ect(?:ion)?)?\\.?\\s*(?:6|VI)$",
+    "id": "S6.1"
+   },
+   {
+    "re": "^intr(?:o(?:duction)?)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Intr.{1}"
+   },
+   {
+    "re": "^adv(?:ertisement)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Adv.{1}"
+   },
+   {
+    "re": "^adv(?:ertisement)?\\.?\\s*(?:3|iii|third)\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Adv3.{1}"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   }
+  ]
+ }
+}

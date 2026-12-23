@@ -2,6 +2,19 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Mackintosh, *Vindiciae Gallicae* 1791, *Letter to Pitt* 1792, *Discourse* 1799, *State of France* 1815 (version 1.0, 2026-12-23)
+
+- One Liberty Fund volume is four editions, one per writing (reasons in `editions/mackintosh-vindiciae-1791/provenance/PLAN.md`). Winch's introduction and chronologies, which tie the four together, are not in the collection.
+- The Discourse is the second edition (1799), not the text Liberty Fund prints: that is the *Miscellaneous Works* (1846), revised by Mackintosh's son. The third edition (1800) rewords many sentences, and that rewording is not recorded. The layer "1800 edition" gives only the additions Winch quotes, in his wording. Notes 4 and 12 match the poor OCR of the 1800 film at 0.40 only. The Greek of note 23 is Winch's, with one breathing missing ("άπαιτητέον").
+- The Discourse text is the keyed reprint of 1828, corrected to 1799 where both copies agree against it. A difference that both OCRs miss stays. "id que" (D.4 note) is kept as two words: the print breaks the line between them with no hyphen.
+- The Letter has one copy (the ECCO film). Where its OCR fails, Winch's reading stands unchecked. Winch's seven "[…]" are left out: the print has a space or a rule between the extracts, or runs on.
+- The Vindiciae keeps the print's misprints ("Tune" for "Tunc", "accibior", "adiisque", "loftly", "specula-lation") and its page reference "Id. p. 295" for Burke's p. 195 (S4.31 note); the reuse row has p. 195. The French of the Vindiciae has Winch's accents and was not read letter by letter on the images. The line between a misprint of the print and a slip of the XML is a judgement.
+- The State of France takes the title the Works give it. The passage of pp. 519–522 that the Works leave out was set from the page images, with no keyed text to check it against. "pains-taking" keeps the hyphen of a word divided at the end of a page.
+- The Montesquieu rows cite book and chapter only: the OCR (Geneva 1749, standing in for 1748) has no page marks. The Price rows come from the Boston reprint of 1790, standing in for London 1789.
+- The 85 glosses were not checked by hand. 11 source labels were dropped by the merge (Vindiciae 4, Discourse 7).
+- Writers Mackintosh quotes who are not in the collection: Calonne, Lally-Tolendal, Mounier, Mirabeau, Rousseau's *Contrat social*, Helvétius, Paine, Milton's *Defensio*, Bacon, Lucan. Paine and Burke's *Letter to a Member of the National Assembly* were screened from ECCO-TCP, and no rows were kept.
+- `tools/link_editions.py` was not run.
+
 ## Kames, *Principles of Equity* 1778 (version 1.0, 2026-12-23)
 
 - The base is 1778 (Liberty Fund's copy text, Kames's last revision), not 1760 as the plan's row had it. No copy of 1760 was found. 1760 is present only as Lobban's notes and appendix report it. The contents of 1760 have no witness.
@@ -41,7 +54,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - A slip of the XML that the two 1785 OCRs, 1762 (where Kames did not revise), the screens and both readers all missed stays. The BSB OCR is weak (mean match 0.85).
 - Compounds are hyphenated or joined as the XML has them where the print divides them at a line end ("fellow-creatures", "water-nymph", "coach-house", "kitchen-garden", "Whit-sun-week").
 - The glosses were translated on the text before the last corrections and moved by script (`kec_gloss_shift.py`). They are not checked by hand.
-  - The merge kept 110 of the 233 sources the translator named. The rest fail the merge's test of the first word against the context, because Kames names the work ("Aeneid. iv. 158") or shortens the author ("Virg.", "Horat.").
+  - The merge keeps 206 of the 233 sources the translator named. It looks for the first word, or any capitalized word cut to four letters, in the context ("Aeneid.", "Horat."). The 27 others are not named near the passage.
   - The Quintilian passage in C20.s6.12 is glossed only in part.
 - The index is one unit per letter. Its page references are not linked.
 - Kames's later books repeat passages of this one. Those passages are tables of `kames-sketches-1788` and `kames-equity-1778`, not of this edition.
