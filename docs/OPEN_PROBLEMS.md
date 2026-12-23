@@ -41,7 +41,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - A slip of the XML that the two 1785 OCRs, 1762 (where Kames did not revise), the screens and both readers all missed stays. The BSB OCR is weak (mean match 0.85).
 - Compounds are hyphenated or joined as the XML has them where the print divides them at a line end ("fellow-creatures", "water-nymph", "coach-house", "kitchen-garden", "Whit-sun-week").
 - The glosses were translated on the text before the last corrections and moved by script (`kec_gloss_shift.py`). They are not checked by hand.
-  - The merge kept 110 of the 233 sources the translator named. The rest fail the merge's test of the first word against the context, because Kames names the work ("Aeneid. iv. 158") or shortens the author ("Virg.", "Horat.").
+  - The merge keeps 206 of the 233 sources the translator named. It looks for the first word, or any capitalized word cut to four letters, in the context ("Aeneid.", "Horat."). The 27 others are not named near the passage.
   - The Quintilian passage in C20.s6.12 is glossed only in part.
 - The index is one unit per letter. Its page references are not linked.
 - Kames's later books repeat passages of this one. Those passages are tables of `kames-sketches-1788` and `kames-equity-1778`, not of this edition.
