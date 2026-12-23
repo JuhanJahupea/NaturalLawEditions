@@ -877,6 +877,19 @@
       "lang": "en",
       "status": "working edition",
       "menu": "Hutcheson, Considerations on Patronages 1735"
+    },
+    {
+      "id": "pufendorf-de-jure-naturae-1688",
+      "path": "editions/pufendorf-de-jure-naturae-1688/",
+      "author": "Samuel Pufendorf",
+      "authorShort": "Pufendorf",
+      "title": "De jure naturae et gentium libri octo. Editio ultima, auctior multo, et emendatior",
+      "short": "De jure naturae et gentium · 1688",
+      "imprint": "Amstelodami: apud Andream ab Hoogenhuysen, 1688",
+      "date": "1688",
+      "lang": "la",
+      "status": "working edition",
+      "menu": "Pufendorf, De jure naturae et gentium 1688"
     }
   ],
   "texts": [
@@ -2830,6 +2843,63 @@
       "to": "hutcheson-burnet-letters-1735",
       "rows": 23,
       "toLayer": "The hutcheson-burnet-letters-1735 edition's transcription (editions/hutcheson-burnet-letters-1735/text.json)."
+    },
+    {
+      "path": "reuse/pufendorf-de-jure-naturae-1688__grotius-de-jure-belli-1646.json",
+      "from": "pufendorf-de-jure-naturae-1688",
+      "to": "grotius-de-jure-belli-1646",
+      "rows": 568,
+      "toLayer": "The grotius-de-jure-belli-1646 edition's transcription (editions/grotius-de-jure-belli-1646/text.json)."
+    },
+    {
+      "path": "reuse/pufendorf-de-jure-naturae-1688__cumberland-de-legibus-1672.json",
+      "from": "pufendorf-de-jure-naturae-1688",
+      "to": "cumberland-de-legibus-1672",
+      "rows": 74,
+      "toLayer": "The cumberland-de-legibus-1672 edition's transcription (editions/cumberland-de-legibus-1672/text.json)."
+    },
+    {
+      "path": "reuse/pufendorf-de-jure-naturae-1688__pufendorf-elementorum-1672.json",
+      "from": "pufendorf-de-jure-naturae-1688",
+      "to": "pufendorf-elementorum-1672",
+      "rows": 838,
+      "toLayer": "The pufendorf-elementorum-1672 edition's transcription (editions/pufendorf-elementorum-1672/text.json)."
+    },
+    {
+      "path": "reuse/pufendorf-de-jure-naturae-1688__cicero-latin.json",
+      "from": "pufendorf-de-jure-naturae-1688",
+      "to": "cicero-latin",
+      "rows": 246
+    },
+    {
+      "path": "reuse/pufendorf-de-jure-naturae-1688__seneca-latin.json",
+      "from": "pufendorf-de-jure-naturae-1688",
+      "to": "seneca-latin",
+      "rows": 139
+    },
+    {
+      "path": "reuse/pufendorf-de-jure-naturae-1688__digest-latin.json",
+      "from": "pufendorf-de-jure-naturae-1688",
+      "to": "digest-latin",
+      "rows": 73
+    },
+    {
+      "path": "reuse/pufendorf-de-jure-naturae-1688__institutes-latin.json",
+      "from": "pufendorf-de-jure-naturae-1688",
+      "to": "institutes-latin",
+      "rows": 13
+    },
+    {
+      "path": "reuse/pufendorf-de-jure-naturae-1688__codex-latin.json",
+      "from": "pufendorf-de-jure-naturae-1688",
+      "to": "codex-latin",
+      "rows": 1
+    },
+    {
+      "path": "reuse/pufendorf-de-jure-naturae-1688__aquinas-summa-latin.json",
+      "from": "pufendorf-de-jure-naturae-1688",
+      "to": "aquinas-summa-latin",
+      "rows": 1
     }
   ],
   "skeletons": [

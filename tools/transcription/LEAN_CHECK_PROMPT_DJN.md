@@ -1,0 +1,18 @@
+# Check of reuse rows in Pufendorf's *De jure naturae et gentium* (Amsterdam 1688)
+
+Pufendorf's *De jure naturae et gentium libri octo* (Lund 1672; the enlarged text of Frankfurt 1684, printed at Amsterdam 1688) is a large treatise in eight books, divided into chapters and numbered §§. He names his sources often but quotes them freely. He draws on Grotius (*De iure belli ac pacis*), Hobbes, Cumberland (*De legibus naturae*, 1672), Roman law, Cicero, Seneca and many others, and he takes over passages of his own earlier *Elementorum jurisprudentiae universalis* (1660). Rows were found by machine, Latin against Latin: a run of words shared with a section of the source. Sources: Grotius, the collection's transcription of Amsterdam 1646, text and notes; Cumberland, the collection's transcription of London 1672; the *Elementorum*, the collection's transcription of the printing of 1672; Cicero and Seneca, modern editions (Perseus, The Latin Library); Justinian's Digest, Code and Institutes (The Latin Library); Aquinas's *Summa theologiae* (Corpus Thomisticum). The spellings differ (æ, j, v, "quum", "quoq;"); quotations often change a word, drop a clause or change the word order. You read the rows again.
+
+Input (one text file, path given): ITEMS, each with its key, the *De jure naturae* unit (book.chapter.§), label, the number of matched words; Pufendorf's passage in [[ ]] with its context; a window of the source segment round the matched words; the source passage the machine matched.
+
+For each item decide:
+- `keep`: the passage quotes or closely paraphrases this passage of the source, or (for the *Elementorum*) repeats Pufendorf's own earlier wording. Give `label` (verbatim for a quotation, even with small changes; close paraphrase; loose paraphrase) and `confidence` (0.5-1).
+- `weak`: the words are shared, but the link is uncertain: a phrase several Latin authors use, a legal maxim, or a line of a third author (a poet, a historian, a Roman law, a Father, Scripture) that both Pufendorf and the source quote, so that Pufendorf may have it from either or from the original. Give `label` (commonplace for those, else the nearest) and `confidence` (0.3-0.45).
+- `drop`: no reuse: stock words ("quantum fieri potest", "ex ipsa rerum natura", "jus naturae et gentium", "in statu naturali"), a definition formula every textbook gives, the same legal or book citation, a different point, or a passage that only shares a few words.
+
+A quotation of a third author is `keep` with the source only where the source is plainly the place Pufendorf took it from: for instance he quotes the same lines with the same cut, or names the source in the context. Where he cites the original author (Tacitus, Livy, Plutarch, Euripides) and the source quotes the same lines, choose `weak` and label commonplace, unless the context names the source. A Digest or Code row is `keep` where Pufendorf quotes or closely paraphrases the law, or cites it ("l. 3. D. de just. & jure") beside the words.
+
+## How to work
+
+Your message lists the batches: for each, an input file `<dir>/kNNN.txt` and an output file `<dir>/out/kNNN.json`. For each batch: read the input file with the Read tool (in parts with offset and limit if it is long), decide, and write the output file once with the Write tool, as JSON. Do not run scripts or shell commands, do not open any other file, do not re-read what you wrote.
+
+Output per batch: `{"verdicts": [{"key", "verdict", "label", "confidence", "reason"}]}`, one per item, `key` copied exactly. `reason`: one short sentence. When all batches are done, reply with one line per batch: items, keep / weak / drop.

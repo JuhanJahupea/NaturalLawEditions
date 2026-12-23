@@ -1,0 +1,47 @@
+{
+ "format": "nle-pass/1",
+ "edition": "pufendorf-de-jure-naturae-1688",
+ "text": "aquinas-summa-latin",
+ "date": "2026-12-23",
+ "textLayer": "Corpus Thomisticum (corpusthomisticum.org): the Leonine text (Rome 1891-1892), keyed by Roberto Busa SJ, revised by Enrique Alarcón; I-II qq. 90-97, II-II qq. 1-16, 34-43, 57-60, cut by article part by tools/transcription/aquinas_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/pufendorf-de-jure-naturae-1688/passes/aquinas-summa-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more; a Grotius, Cumberland or Elementorum row gives way to a classical or legal row on the same words (tools/transcription/djn_shared.py). Rows no reader read take the machine's rule by length and by a mention of the source near (tools/transcription/djn_merge.py)",
+   "K": "Read again by a second reader (every row of fewer than eight matched words, every Grotius or Cumberland row of fewer than twelve, a sample of the others): keep, weak (possible) or drop"
+  },
+  "description": "Pufendorf's quotations and paraphrases of Aquinas in De jure naturae et gentium (1672; the text of 1684 as printed in 1688). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Aquinas)"
+ },
+ "rows": [
+  {
+   "id": 6000,
+   "unit": "I.2.5",
+   "at": [
+    [
+     "t",
+     2314,
+     2494
+    ]
+   ],
+   "family": "T",
+   "work": "Aquinas, Summa theologiae I-II",
+   "locus": "ST I-II q. 96 a. 1 s. c.",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "Jura constitui oportet, ut dixit Theophrastus in his, quæ ἐπὶ τὸ πλεῖστον accidunt, non quæ ἐκ παραλόγου. Ex his, quæ forte uno aliquo casu accidere possunt, jura non constituuntur",
+   "source": "iura constitui oportet in his quae saepius accidunt, ex his autem quae forte uno casu accidere possunt, iura non constituuntur",
+   "reason": "17 words shared in a run (coverage 0.71).",
+   "links": [
+    [
+     "Corpus Thomisticum",
+     "https://www.corpusthomisticum.org/sth2095.html#37666"
+    ]
+   ]
+  }
+ ]
+}

@@ -2,6 +2,19 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Pufendorf, *De jure naturae et gentium* (rank 42, version 1.0, 2026-12-23)
+
+- The English layer's Latin spans were cut on the text before the slips and carried over the slips by script in 70 units (`tools/transcription/djn_fr_remap.py`). In I.3.11, IV.8.11 and V.4.7 a fresh sentence split would differ. The flags of these units quote the Latin before the slips.
+- Frankfurt 1694 is not checked. Simons calls it revised by the author. No scan is reachable here.
+- The 1684 additions are not marked. A collation of 1688 with Lund 1672 can supply them as a variants layer.
+- 17 marks of doubt remain: I.4.2, II.3.3 (two), II.3.7, II.5.17, II.5.18, III.1.7, III.5.8, III.6.11, III.7.3, IV.2.5 (two), IV.8.11, IV.9.7, V.7.9, VI.1.30, VIII.10.8. Most are figures in citations.
+- Readings applied with a doubt in the reader's note: I.2.4 "ταῖς" (small scale), I.6.10 "extrinsecæ" (blotted), II.4.18 "28" and II.4.19 "15" (faint figures), IV.1.13 "πλεονεξίας" (perhaps a stray comma), IV.6.13 "l. 2." (a 7 not excluded), V.13.9 "1585" (a 6 not excluded), V.13.9 "fidæ", VIII.3.16 "l." (a figure that did not ink not excluded), VIII.5.1 "transmittere" (grave or speck), VIII.11.7 "subterfugerè" (grave or speck).
+- The 14 στ ligatures were looked at once by the builder on crops at 300 ppi. VI.1.35 "ἀθεμιστίαν", VII.5.11 "ἕκαστοι" and "ἔστω" are the least clear. VIII.9.3 "προσάγματα" and IV.2.2 "προσάπτετε" take σ, as the image reader saw.
+- The reuse tables of other editions that point to Barbeyrac's French (`texts/pufendorf-barbeyrac-1734`) still point there. A map of Barbeyrac's §§ to the Latin units exists (`work/djng/puf34_map.json`, 3,446 rows, not in the repository).
+- The viewer does not show heading units: Kennett's chapter titles and CONTENTS are in the layer but not on screen (the Kennett builder's note).
+- 2,069 translation flags from one reading (Claude Sonnet). Two have severity 0.
+- Kennett's footnote calls and notes are paired per page: 5 notes found no call and stand with the unit of the page's first call; 12 calls have no note (`provenance/english_kennett.json`).
+
 ## Hutcheson, *Correspondence and Occasional Writings* (rank 41; four editions, version 1.0, 2026-12-23)
 
 - Liberty Fund's table of contents and its copy texts are unknown. Its text is not on the Online Library of Liberty, and its book page and catalogue PDFs did not give the contents. The four editions are built from the 18th-century prints without reference to Liberty Fund's text. The volume's private letters, its other *London Journal* letters and its two French letters have no edition here.
