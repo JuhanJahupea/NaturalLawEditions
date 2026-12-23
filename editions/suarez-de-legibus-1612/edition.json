@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "suarez-de-legibus-1612",
- "version": "1.1",
- "changed": "2026-12-19",
+ "version": "1.2",
+ "changed": "2026-12-23",
  "author": "Francisco Suárez",
  "title": "Tractatus de legibus ac Deo legislatore in decem libros distributus (selections)",
  "short": "De legibus · 1612",
@@ -12,7 +12,7 @@
  "witness": {
   "copy": "Boston College, Burns Library, archive.org tractatusdelegib00suar",
   "contents": "The title page (scan 6), the dedication to Afonso Furtado de Mendoça, bishop of Egitania (10–12), the Prooemium (pp. 1–5), and the chapters Liberty Fund prints: Book I, the introduction and chapters 1–7, 9, 12, 18; Book II entire; Book III, the introduction and chapters 1–4, 32, 33; Book VI, chapter 9; Book VII entire (pp. 7–865). Liberty Fund prints these parts in Selections from Three Works, ed. Thomas Pink (2015), the Carnegie translation (1944) by Gwladys L. Williams, Ammi Brown and John Waldron, revised by Henry Davis.",
-  "note": "The first edition (colophon 1611), the text the Carnegie translation follows. Pages 779, 786 and 806 are misprinted 77, 86 and 804. The §§ of a chapter are numbered in order, as Carnegie numbers them; where the print's number differs, or the print leaves a paragraph unnumbered, the unit's margin opens with it ([printed § 34]). Left out: the licences and censurae, the indexes, the omitted chapters (where a kept chapter begins or ends on a page, the rest of the page), \"FINIS LIBRI\"."
+  "note": "The first edition (colophon 1611), the text the Carnegie translation follows. Pages 779, 786 and 806 are misprinted 77, 86 and 804. The §§ of a chapter are numbered in order, as Carnegie numbers them, except in two runs. In II.6.19–24 Carnegie divides § 19 in two (its §§ 19 and 20), so that II.6.20–22 are its §§ 21–23, and it joins §§ 23 and 24 as its § 24. In II.14 Carnegie's § 19 begins inside § 18, at the side note \"Solutio\". Where the print's number differs, or the print leaves a paragraph unnumbered, the unit's margin opens with it ([printed § 34]). Left out: the licences and censurae, the indexes, the omitted chapters (where a kept chapter begins or ends on a page, the rest of the page), \"FINIS LIBRI\"."
  },
  "transcription": "Vision transcription of the page images, one diplomatic file per scan (texts/suarez-de-legibus-1612/LEG12.json), 45 pages read a second time. Reading text with long s as s, line-end hyphens joined, and words the print breaks at a line end without a hyphen joined; spelling, tildes, accents, ligatures, e caudata and punctuation as printed. Running heads, column letters, signatures and catchwords are left out. Side notes stand as the unit's margin text; the paragraph numbers are the unit numbers.",
  "text": "text.json",
@@ -121,6 +121,14 @@
    "label": "Translations",
    "default": true,
    "tooltip": "English translations of the Greek in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "Selections from Three Works, translated by Gwladys L. Williams, Ammi Brown and John Waldron, with certain revisions by Henry Davis, S.J. (Carnegie Endowment for International Peace, 1944), the text Liberty Fund prints (ed. Thomas Pink, 2015), p. {page}. A modern translation, used under the collection's academic and fair-use terms. John Waldron translated Book VII; Gwladys L. Williams gave the rest its final form, from Ammi Brown's drafts of many chapters. Left out: Pink's introduction and notes, the translators' notes, and their bracketed references; the words they supply for the sense stand in square brackets. Notes: the translators' renderings of Suárez's side notes. Sentence alignment by machine.",
+   "toggle": false
   }
  ],
  "reuse": {

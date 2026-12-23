@@ -2,6 +2,12 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.3 (2026-12-23)
+
+- English layer (`layers/english.json`, new): the Carnegie translation (1944) as Liberty Fund prints it, ed. Thomas Pink (2015); source and method as in the *De legibus* changelog (1.2). 70 units, all with English; 400 groups (248 one to one); 60 subheadings and Suárez's own 3 notes (marked "*") as the units' notes. Left out: 80 notes of the translators and of Pink, 91 bracketed references and 43 gap marks. Kept, in their brackets: 157 words the translators supply.
+- Translation flags: 21 in 18 units (mistranslation 16, shift 2, terminology 1, addition 1, false friend 1; severity 1: 5, 2: 12, 3: 4; severity 1: worth knowing; 2: changes the sense of the sentence; 3: changes the doctrine or an argument). One is the dateline of the dedication (Ded.2): the Latin has 1612, the English 1613. Readers and method as in the *De legibus* changelog. Machine judgements, not checked by hand.
+- The text, the units and the reuse tables do not change.
+
 ## 1.2 (2026-12-22)
 
 - Reuse tables against Bellarmine (`tools/transcription/suarez_shared.py dfib`, every candidate read by Claude Sonnet in `suarez_merge.py`; 13 candidates, 11 kept): the *Tractatus de potestate summi pontificis* (1610) 10 rows (7 match, 3 possible); *De laicis* 1 (possible). The *De laicis* table names the dates: the collection holds the Paris print of 1620, later than the *Defensio*. Each row links to the unit of the Bellarmine edition it comes from.

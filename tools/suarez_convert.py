@@ -1,8 +1,11 @@
 # Shared conversion of the three Suárez editions (tools/convert_suarez_*.py) into the collection format (docs/FORMAT.md).
 # data.json is built from the page transcriptions by tools/transcription/suarez_data.py <VOL> <data.json>.
 # Reuse tables and divergences come from passes (editions/<id>/passes/).
-import collections, html, os, re
+# The English layer (layers/english.json) is aligned from provenance/english_carnegie.json by tools/transcription/suarez_en_align.py.
+import collections, html, os, re, sys
 from nle import ROOT, Split, dump, load, load_pass, provenance, update_catalogue, write_tables, write_text
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'transcription'))
+from suarez_en_align import build as english_units, C as EN_C
 
 TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse and divergence passes
     ('STH', 'aquinas-summa-latin', 'Thomas Aquinas', 'Summa theologiae (I-II qq. 90-97; II-II qq. 1-16, 34-43, 57-60)', 'Corpus Thomisticum: the Leonine text, Rome 1891-1892', '1265-1274', 'la',
@@ -40,6 +43,37 @@ def unit_head(s):
     if s.get('margin'): rec['margin'] = s['margin']
     return rec
 
+EN_SOURCE = ("Francisco Suárez, Selections from Three Works, translated by Gwladys L. Williams, Ammi Brown and John Waldron, with "
+             "certain revisions by Henry Davis, S.J. (Carnegie Endowment for International Peace, The Classics of International Law, "
+             "1944), the text Liberty Fund prints: ed. Thomas Pink (Indianapolis: Liberty Fund, 2015), Online Library of Liberty XML "
+             "(title 2740), where Pink checked the translation against the Corpus Hispanorum de Pace texts and Deuringer's De fide and "
+             "made \"some silent corrections\". A modern translation, used under the collection's academic and fair-use terms. Left out: "
+             "Pink's introduction and notes, the translators' notes, Liberty Fund's page breaks, and the translators' bracketed "
+             "references and corrections of references; the words the translators supply for the sense stay, in their square "
+             "brackets (provenance/PLAN.md). Suárez's references in parentheses stay. page: the Liberty Fund page where the English "
+             "of the unit begins. notes: the translators' renderings of Suárez's side notes (their italic subheadings) and Suárez's "
+             "own notes (*).")
+EN_DESC = ('page: Liberty Fund page where the English of the unit begins. sents: English sentences. notes: subheadings and Suárez\'s notes. '
+           'fr: spans of the Latin sentences in the unit text. align: groups [[Latin sentence indices], [English sentence indices]], '
+           'by sentence length (C = %.4f English characters per Latin character), names and numbers. flags: translation problems.' % EN_C)
+
+def english(ED, OUT, DATA):
+    """layers/english.json from provenance/english_carnegie.json; the unit texts are checked against data.json first"""
+    src = os.path.join(OUT, 'provenance', 'english_carnegie.json')
+    if not os.path.exists(src): return None
+    D = load(DATA); T = {u['id']: u['text'] for u in load(os.path.join(OUT, 'text.json'))['units']}
+    for s in D['sections']:      # the Latin spans index the text the viewer shows (plainOf: the html less .old and .pb)
+        h = re.sub(r'<span class="(?:old|pb)"[^>]*>[^<]*</span>', '', s['html'])
+        assert html.unescape(re.sub(r'<[^>]+>', '', h)) == T[s['id']], 'plain text differs: ' + s['id']
+    p = os.path.join(OUT, 'layers', 'english.json')
+    old = load(p)['units'] if os.path.exists(p) else None
+    units, st, rep, missing, EC = english_units(ED, old)
+    dump({'format': 'nle-layer/1', 'edition': ED, 'layer': 'english', 'kind': 'translation', 'source': EN_SOURCE,
+          'description': EN_DESC, 'units': units}, p)
+    print('english', dict(st)); print('  without English:', missing)
+    for r in rep: print('  ' + r)
+    return src, EC
+
 def convert(ED, VOL, DATA, SIGLA, author_short, menu, base_tag):
     TX0 = [t for t in TEXTS if t[0] in SIGLA]
     OUT = os.path.join(ROOT, 'editions', ED)
@@ -62,7 +96,20 @@ def convert(ED, VOL, DATA, SIGLA, author_short, menu, base_tag):
               'items': div}, os.path.join(OUT, 'layers', 'divergences.json'))
     TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TX0]
     cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
-    provenance(ED, 'texts/%s/%s.json via tools/transcription/suarez_data.py %s' % (ED, VOL, VOL), [('data.json', DATA)])
+    # the `dating` header of a table whose source is a later print (tools/source_dating.py; tools/link_editions.py sets it too)
+    import source_dating
+    for c in cat_reuse:
+        p = os.path.join(ROOT, c['path']); tb = load(p)
+        if source_dating.apply(tb): dump(tb, p)
+    en = english(ED, OUT, DATA)
+    inputs = [('data.json', DATA)]; note = ''
+    if en:
+        inputs.append(('english_carnegie.json', en[0])); x = en[1]['xml']
+        note = ('`english_carnegie.json`: the Carnegie English (*Selections from Three Works*, 1944) as Liberty Fund prints it (ed. Thomas Pink, '
+                '2015), written by `tools/transcription/suarez_en_extract.py` from the Online Library of Liberty XML (%s, %d bytes, SHA-256 `%s`); '
+                'the input of `tools/transcription/suarez_en_align.py`, which the converter runs for `layers/english.json`. '
+                '`PLAN.md`: the choice of base and witnesses, and what the English layer leaves out.' % (x['url'], x['bytes'], x['sha256']))
+    provenance(ED, 'texts/%s/%s.json via tools/transcription/suarez_data.py %s' % (ED, VOL, VOL), inputs, note)
     entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'authorShort': author_short, 'title': MAN['title'], 'short': MAN['short'],
              'imprint': MAN['imprint'], 'date': MAN['date'], 'lang': MAN['lang'], 'status': 'working edition', 'menu': menu}
     used = {c['to'] for c in cat_reuse} | {d['text'] for d in div}
