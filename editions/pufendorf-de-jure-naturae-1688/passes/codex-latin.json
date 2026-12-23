@@ -1,0 +1,54 @@
+{
+ "format": "nle-pass/1",
+ "edition": "pufendorf-de-jure-naturae-1688",
+ "text": "codex-latin",
+ "date": "2026-12-23",
+ "textLayer": "The Latin Library (thelatinlibrary.com/justinian.html): the Codex, cut by lex by tools/transcription/justinian_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/pufendorf-de-jure-naturae-1688/passes/codex-latin.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more; a Grotius, Cumberland or Elementorum row gives way to a classical or legal row on the same words (tools/transcription/djn_shared.py). Rows no reader read take the machine's rule by length and by a mention of the source near (tools/transcription/djn_merge.py)",
+   "K": "Read again by a second reader (every row of fewer than eight matched words, every Grotius or Cumberland row of fewer than twelve, a sample of the others): keep, weak (possible) or drop"
+  },
+  "description": "Pufendorf's quotations and paraphrases of Justinian in De jure naturae et gentium (1672; the text of 1684 as printed in 1688). status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Justinian)"
+ },
+ "rows": [
+  {
+   "id": 4500,
+   "unit": "II.5.8",
+   "at": [
+    [
+     "t",
+     1486,
+     1565
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 3.27.1",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "enim est, in tempore occurrere, quod melius habetur, quam post exitum vindicare",
+   "source": "enim est occurrere in tempore, quam post exitum vindicare",
+   "reason": "8 words shared in a run (coverage 0.67).",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/codex3.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Close paraphrase of the Code law, with l. 1 C. quando liceat unicuique cited.",
+    "date": "2026-12-23"
+   }
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+# Second reading of the transcription of Pufendorf, *De jure naturae et gentium libri octo* (Amsterdam 1688; siglum DJN88)
+
+A first reader transcribed each page into `/home/user/NaturalLawEditions/work/djng/tr/DJN88/s<NNNN>.json`. The rules are in `/home/user/NaturalLawEditions/tools/transcription/TRANSCRIBE_PROMPT_DJN.md`: read them first. You check the pages of your list against their images (`/home/user/NaturalLawEditions/work/djng/img/p<NNNN>a.jpg`, the upper half, and `p<NNNN>b.jpg`, the lower half). You do not edit the page files: you list the corrections in one log file.
+
+The first readers were fast, and the scan is black and white, of a photograph of the print: letters are broken or filled in, and specks lie between the lines. Their known faults on books of this kind: round s for a printed long s and the reverse, and ſ read as f or f as ſ (f has a crossbar through the stem, ſ a nub on the left only); "q;" or a tilde missed or added; words modernized, normalized or completed from the sense instead of copied (a misprint stays as printed); "heic", "ii" and "j" normalized; letters under a blot or a break guessed without a mark; a speck taken for a comma or a full stop; the catchword copied into the body as a last line; a line left out or written twice at the cut between the two halves; the two columns of a summary or of the Index taken line by line across the rule instead of column by column; italics misread, above all in citations (author and title in italics, "lib.", "c.", "§." and the figures often in roman); accents (quàm, à, planè) missed or added; Greek accents, breathings and letters misread, or Greek completed from memory.
+
+Markers: `<<PRAEFATIO 1684>>` (scan 76), `<<PRAEFATIO 1672>>` (scan 78), `<<P>>` before each paragraph of the prefaces, `<<LIBER n>>` before each book heading, `<<CAPUT n>>` before each "CAPUT" heading, `<<SUMMARIUM>>` before each chapter summary, `<<§ n>>` before the line where § n begins (§ 1 has no printed number; its first line is the one with the decorated initial), `<<INDEX>>` (scan 1010).
+
+For each scan in your list:
+1. Read both half images, then the file.
+2. Compare the file with the image line by line: head, page, every line of body (words, letters, long s ſ against round s and f, æ/œ, accents, "q;", tildes, punctuation, line-end hyphens, italics <i>…</i>, capitals, Greek, the <<…>> markers), catch, sig.
+3. Write what the print has, misprints included. Do not complete from the sense or from memory of the text. Where the print is unreadable, write [?] / [...] / [word?].
+
+Write ONE file with the Write tool, `/home/user/NaturalLawEditions/work/djng/tr/DJN88_check/<batch>.json`:
+{"batch": "<batch>", "pages": [{"scan": 100, "words": 560, "changes": [{"zone": "body", "line": 7, "old": "<the whole line as it stands in the file>", "new": "<the whole corrected line>", "kind": "word"}], "remark": ""}]}
+- changes: zone head, page, body, catch, sig, kind. line: for body, the 1-based line number (count the "\n"-separated lines of the file's body, marker lines included); 0 for the other zones. old: copy the line exactly from the file; new: the line as the print has it. A line the reader left out: old "", with line = the number of the line it should follow (0 for the first). A line to delete: new "". Give the changes against the file as it stands (the line numbers of the file, not of your corrected text).
+- kind: "word" (a wrong, missing or extra word or letters), "longs" (ſ/s/f), "tilde" (a tilde or "q;"), "accent", "punct", "italic", "hyphen" (line-end hyphen or line break), "greek", "marker", "other".
+- words: the number of words on the page (an estimate). remark: anything the editor should know, or "".
+- A page with no change: "changes": []. Skip scan 75 (blank, written by the builder).
+Work through every scan of your list; write the log once, at the end. Reply with ONE line: "<batch>: <n> pages, <n> changes (word <n>, longs <n>, tilde <n>, accent <n>, punct <n>, italic <n>, hyphen <n>, greek <n>, marker <n>, other <n>)".

@@ -1,0 +1,292 @@
+{
+ "format": "nle-edition/1",
+ "id": "pufendorf-de-jure-naturae-1688",
+ "version": "1.0",
+ "changed": "2026-12-23",
+ "author": "Samuel Pufendorf",
+ "title": "De jure naturae et gentium libri octo. Editio ultima, auctior multo, et emendatior",
+ "short": "De jure naturae et gentium · 1688",
+ "imprint": "Amstelodami: apud Andream ab Hoogenhuysen, 1688",
+ "date": "1688",
+ "lang": "la",
+ "witness": {
+  "copy": "The photographic facsimile of the edition of 1688 in the Classics of International Law (Carnegie Institution; Oxford: Clarendon Press, 1934), vol. I; Kansas City Public Library copy, scanned by the Digital Library of India (archive.org in.ernet.dli.2015.88506, 600 ppi)",
+  "contents": "The title (leaf 74), the preface of 1684 (76-77), the preface of 1672 (78-81), Books I-VIII (pp. 1-928, leaves 82-1009) and the Index capitum (pp. 929-930, leaves 1010-1011). Not transcribed: the Index rerum (pp. 930-936) and the Carnegie matter.",
+  "note": "The 1688 edition reprints the text of the second edition (Frankfurt 1684), which Pufendorf enlarged by more than a quarter and declared final (preface of 1684), with both prefaces. Barbeyrac translated from it; the Carnegie translators translated from it. It does not mark the additions of 1684. Its misprints are kept; the Carnegie list of errata (vol. I, pp. 937-954) served as a check aid only. The Frankfurt 1694 edition, which Simons calls revised by the author, was not reachable and is not checked."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per image (texts/pufendorf-de-jure-naturae-1688/DJN88.json), every page read twice. Reading text with long s as s, line-end hyphens joined, a space after a comma, semicolon or colon, no space before a comma, full stop, colon, semicolon, question or exclamation mark (the print often sets one); spelling, accents, e caudata, tildes, \"q;\", \"ij\" and italics as printed; the italic ss ligature as ss; the Greek ου and στ ligatures and the abbreviation of τῶν written out; misprints kept. Running heads, signatures and catchwords are left out. The items of each chapter summary stand as side titles of their §§. Where the print misnumbers a §, the id takes the number due and the text keeps the printed one (IV.3.6, V.3.6, VII.1.11, VIII.3.23). 103 of the 145 marks of doubt the readers left were settled on the images (tools/transcription/djn_data.py, SETTLE). Two further readings looked for slips (Claude Sonnet, Claude Opus); their 2,825 proposals were settled against the OCR of the scan, the Carnegie errata and the page images (Claude Opus; tools/transcription/djn_slipcheck.py): 103 transcription errors corrected (djn_data.py, SLIPS), 2,710 readings kept as printed (provenance/kept_as_printed.json). 17 marks of doubt remain, most of them figures in citations.",
+ "text": "text.json",
+ "aliases": {},
+ "reuse": {
+  "baseTag": "Pufendorf",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   },
+   {
+    "key": "Cu",
+    "label": "Cumberland",
+    "color": "#5a6b12",
+    "dark": "#bccf5f"
+   },
+   {
+    "key": "P",
+    "label": "Pufendorf (Elementorum)",
+    "color": "#6a4c93",
+    "dark": "#b9a1e0"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "S",
+    "label": "Seneca",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea"
+   },
+   {
+    "key": "R",
+    "label": "Roman law",
+    "color": "#7a5c1e",
+    "dark": "#d9b872"
+   },
+   {
+    "key": "T",
+    "label": "Aquinas",
+    "color": "#8a5a7a",
+    "dark": "#e0a8cc"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Pufendorf, De jure naturae et gentium · 1688",
+  "start": "I.1.1",
+  "searchPlaceholder": "Search, or go to II.3 § 4, praef, index",
+  "unitsWord": "§§",
+  "chapterWord": "Caput",
+  "citePrefix": "Pufendorf, De jure naturae et gentium (Amsterdam 1688)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/in.ernet.dli.2015.88506/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (Carnegie facsimile, p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "DJN88": {
+    "label": "Carnegie facsimile",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^tit(?:ulus)?$",
+    "id": "Tit"
+   },
+   {
+    "re": "^praef(?:atio)?\\.?\\s*(?:2|II|1684)?$",
+    "id": "Praef2"
+   },
+   {
+    "re": "^praef(?:atio)?\\.?\\s*(?:1|I|1672)$",
+    "id": "Praef1"
+   },
+   {
+    "re": "^ind(?:ex)?$",
+    "id": "Index"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "I.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)$",
+    "id": "I.{1}.1"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "II.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)$",
+    "id": "II.{1}.1"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "III.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)$",
+    "id": "III.{1}.1"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:4|IV)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "IV.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:4|IV)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)$",
+    "id": "IV.{1}.1"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:5|V)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "V.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:5|V)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)$",
+    "id": "V.{1}.1"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:6|VI)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "VI.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:6|VI)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)$",
+    "id": "VI.{1}.1"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:7|VII)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "VII.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:7|VII)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)$",
+    "id": "VII.{1}.1"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:8|VIII)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)[\\s.,§]+(\\d+)$",
+    "id": "VIII.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:ib)?\\.?\\s*)?(?:8|VIII)[\\s.,]+(?:c(?:ap)?\\.?\\s*)?(\\d+)$",
+    "id": "VIII.{1}.1"
+   }
+  ]
+ },
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Titulus",
+   "chapterTitle": "Titulus",
+   "unitLabel": "Titulus",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Praef2",
+   "label": "Praefatio 1684",
+   "chapterTitle": "Praefatio alteri editioni praemissa (1684)",
+   "unitLabel": "Praefatio 1684",
+   "unitMark": "",
+   "cite": "{prefix}, preface of 1684{page}."
+  },
+  {
+   "key": "Praef1",
+   "label": "Praefatio 1672",
+   "chapterTitle": "Lectori benevolo S. P. (preface of 1672)",
+   "unitLabel": "Praefatio 1672",
+   "unitMark": "",
+   "cite": "{prefix}, preface of 1672{page}."
+  },
+  {
+   "key": "I",
+   "label": "Liber I",
+   "chapters": true,
+   "unitLabel": "I.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. I, cap. {chap}, § {n}{page}."
+  },
+  {
+   "key": "II",
+   "label": "Liber II",
+   "chapters": true,
+   "unitLabel": "II.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. II, cap. {chap}, § {n}{page}."
+  },
+  {
+   "key": "III",
+   "label": "Liber III",
+   "chapters": true,
+   "unitLabel": "III.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. III, cap. {chap}, § {n}{page}."
+  },
+  {
+   "key": "IV",
+   "label": "Liber IV",
+   "chapters": true,
+   "unitLabel": "IV.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. IV, cap. {chap}, § {n}{page}."
+  },
+  {
+   "key": "V",
+   "label": "Liber V",
+   "chapters": true,
+   "unitLabel": "V.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. V, cap. {chap}, § {n}{page}."
+  },
+  {
+   "key": "VI",
+   "label": "Liber VI",
+   "chapters": true,
+   "unitLabel": "VI.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. VI, cap. {chap}, § {n}{page}."
+  },
+  {
+   "key": "VII",
+   "label": "Liber VII",
+   "chapters": true,
+   "unitLabel": "VII.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. VII, cap. {chap}, § {n}{page}."
+  },
+  {
+   "key": "VIII",
+   "label": "Liber VIII",
+   "chapters": true,
+   "unitLabel": "VIII.{chap} § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, lib. VIII, cap. {chap}, § {n}{page}."
+  },
+  {
+   "key": "Index",
+   "label": "Index capitum",
+   "chapterTitle": "Index capitum",
+   "unitLabel": "Index",
+   "unitMark": "",
+   "cite": "{prefix}, Index capitum{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "The Law of Nature and Nations, Basil Kennett's translation (Books V and VIII by Percivale and Itchiner), with Barbeyrac's notes, fifth edition (London 1749), the text Liberty Fund announced; p. {page} of the 1749 print. Transcribed from the ECCO film, every page read twice. Notes: [a] the author's references (marked Pufendorf), [1] Barbeyrac's notes. Each chapter heading carries Kennett's CONTENTS. The print has no § VIII in IV.12; the English of § 8 is cut from its § VII. Pufendorf's prefaces have no English; Kennett's preface, the dedication and Barbeyrac's prefatory discourse are left out. Sentence alignment by machine.",
+   "toggle": false
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "tooltip": "Places where Grotius answers the question of a § and Pufendorf answers it differently"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Glosses",
+   "tooltip": "English glosses of the Greek"
+  }
+ ]
+}
