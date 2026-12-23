@@ -103,7 +103,7 @@ Order proposed 2026-12-19, when group A was done, by the criteria above. Pufendo
 | 33 | 40 | Kames, *Historical Law-Tracts* (1758) | Edinburgh 1758 | Nothing. |
 | 34 | 21 | Millar, *Origin of the Distinction of Ranks* (1771) | London 1771 or 1779 | Nothing. |
 | 35 | 22 | Millar, *Historical View of the English Government* (1787) | London 1787 | Nothing. |
-| 36 | 26 | De Lolme, *Constitution de l'Angleterre* (1771) | Amsterdam 1771 | Nothing. |
+| 36 | 26 | De Lolme, *The Constitution of England* (1784) | London 1784 | Working edition 1.0, 2026-12-22 (`editions/delolme-constitution-1784/`): Lieberman's text of the fourth edition, De Lolme's own English (OLL XML), checked against the OCR of three copies of 1784; 15 slips of the XML corrected. 1784 page breaks, each linked to the New York copy on archive.org. 761 units, 263 notes. Reuse: Cicero 10. Glosses 119. The French original (Amsterdam 1771) is not in the collection. |
 | 37 | 13 | Kames, *Elements of Criticism* (1762) | Edinburgh 1762 | Nothing. |
 | 38 | 25 | Kames, *Sketches of the History of Man* (1774) | Edinburgh 1774 | Nothing. |
 | 39 | 19 | Mackintosh, *Vindiciae Gallicae* (1791) | London 1791 | Nothing. |
@@ -210,6 +210,7 @@ Pilot of 2026-12-07 (`tools/transcription/pilot_score.py`, inputs in `work/pilot
 | 26 | Fordyce, *Elements* (English from the OLL XML) | 296 units (measured) | measured $0.08, 1 agent (no transcription; glosses $0.08; QC, epigraph and reuse read by the main session) |
 | 27 | Kames, *Essays* (English from the OLL XML) | 394 units (measured) | measured $19.10, 25 agents (no transcription; slips 1st reading $1.78 Sonnet, 2nd reading $17.27 Opus; glosses $0.06; QC and reuse read by the main session) |
 | 40 | Marcus Aurelius, *Meditations* (English from the OLL XML) | 552 units (measured) | measured $28.02, 20 agents (no transcription; builder agent $24.01 Opus; slips 1st reading $0.70 Sonnet, 2nd reading $3.27 Opus; glosses $0.04) |
+| 36 | De Lolme, *The Constitution of England* (English from the OLL XML) | 761 units (measured) | measured $30.29, 39 agents (no transcription; builder agent $24.36 Opus; slips 1st reading $1.20 Sonnet, 2nd reading $4.54 Opus; glosses $0.19) |
 
 ## Per book
 

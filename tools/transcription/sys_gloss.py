@@ -74,9 +74,15 @@ if mode == 'batches':
     for r in R:
         if len(B[-1]) >= 100 or size > 45000: B.append([]); size = 0
         B[-1].append(r); size += len(r['text']) + 450
+    U = {u['id']: u for u in T['units']}
+    def slash(r, t, off):
+        # a paragraph, verse-line or letter break joins two words with no space in `text`: show it as " / " in the batch
+        u = U[r['unit']]; pp = u.get('para') if r['part'] == 't' else u['notes'][int(r['part'][1:])].get('para')
+        for p in sorted((p for p in pp or [] if off < p < off + len(t)), reverse=True): t = t[:p - off] + ' / ' + t[p - off:]
+        return t
     for k, part in enumerate(B):
         txt = ['RUN %s | %s %s | %s\nBEFORE: ...%s\n%s: %s\nAFTER: %s...\n' % (r['id'], r['unit'], 'text' if r['part'] == 't' else 'note', 'Latin' if r['lang'] == 'la' else 'Greek',
-               r['before'], 'LATIN' if r['lang'] == 'la' else 'GREEK', r['text'], r['after']) for r in part]
+               slash(r, r['before'], r['at'][0] - len(r['before'])), 'LATIN' if r['lang'] == 'la' else 'GREEK', slash(r, r['text'], r['at'][0]), slash(r, r['after'], r['at'][1])) for r in part]
         open('%s/in/g%03d.txt' % (D, k), 'w').write('\n'.join(txt)); json.dump(part, open('%s/in/g%03d.json' % (D, k), 'w'), ensure_ascii=False)
     print(len(R), 'runs', dict(collections.Counter(r['lang'] for r in R)), len(B), 'batches')
 else:
