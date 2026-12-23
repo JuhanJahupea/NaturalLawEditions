@@ -2,6 +2,31 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Turnbull, *Observations upon Liberal Education* 1742 (version 1.0, 2026-12-23)
+
+- Quotation marks. Moore supplies the marks Turnbull left open, and the XML does not mark them. A sample read on the film found 8 of 29 marks to be Moore's: opening marks at P1.65, P1.66, P3.1.29 and P3.3.18; closing marks at P1.33, P1.43, P3.5.26 and in the note of P3.4.23. They stay and are not told apart. A full pass on the images is open.
+- One copy of 1742 was found online, the ECCO film. Faint places were read on it alone.
+- "found" (P1.98, "must not the instruments and utensils be found and in good condition") stays: 1742 prints an f with its crossbar, though the sense wants "sound".
+- Quotations stay as Turnbull prints them, where they differ from their sources: Pope's "Verse and sculpture bore" has no "The" in 1742, and 1742 prints "on art" where Pope has "to art".
+- The reuse screen takes four passages of the *Principles* (M1.5.4, M2.3.18) and of *Ancient Painting* (C7.36, C7.38) for Shaftesbury from their wording. Turnbull does not name him there. They are dropped as a common source. The epistle dedicatory of *Ancient Painting* (Ep.7 to Ep.17) is taken as Turnbull's own prose.
+- The 15 rows of the *Ancient Painting* table point at unit ids of `turnbull-ancient-painting-1740` (Ep.7, Ep.8, Ep.9, Ep.10, Ep.11, Ep.12, Ep.15, Ep.17). The 6 rows of the *Principles* table point at C4.6.4 of `turnbull-principles-1740`. They break if those editions renumber.
+- The edition keeps two spaces at 444 of its page breaks, one on each side of the marker, like the four editions in the Collection entry below.
+- The glosses were not checked by hand. The Greek has no accents, as in the print and the XML.
+- `tools/link_editions.py` was not run.
+
+## Turnbull, *Education for Life* 1718–1746 (eight editions, version 1.0, 2026-12-22)
+
+- Turnbull's graduation theses (Aberdeen 1723, 1726) are left out. Liberty Fund prints only Silverthorne's English. They wait for a scan of the Latin; Silverthorne's English would be their English layer.
+- The letters and "The Religion of the State" have no witness beyond the editors' text: no scan of the manuscripts is open. A slip of the XML that both readers missed stays.
+- The six prints were checked against the OCR of one or two copies and by two readings. Christianity's OCR is poor (0.635 of the words match), so a slip there that the readers missed is more likely to stay.
+- The print's own misprints stay where the editors keep them ("sufficent", "forciby", "wordly", "seting"); the editors' silent corrections of misprints are kept too ("morse" for "more"). The line is a judgement.
+- The *Miracles* is the third edition (1739); 1731 and 1732 served only as second copies for the QC. Their variants are not recorded.
+- Only Turnbull's parts of the *Three Dissertations*, the Justin and the *Treatise on Ancient Painting* are in the collection: the translations and the rest of the *Treatise* are not.
+- The *Impartial Enquiry* and the *Principles* both appeared in 1740. The row between them (E.29, C3.6.35) is filed under the *Impartial Enquiry*; which came first is not known.
+- The merge's source check dropped 35 gloss sources where Turnbull abbreviates the author. The converter puts them back by its own rule.
+- The *Principles* (rank 25, already published) could take 12 rows against these editions, suggested in the working files (`principles_suggested.json`). They are not added: the *Principles* edition was not changed.
+- `tools/link_editions.py` was not run.
+
 ## Millar, *An Historical View of the English Government* 1803 (version 1.0, 2026-12-22)
 
 - The base is 1803 (Liberty Fund's copy text), not 1787 as the plan's row had it. Books I and II stand in the form of 1803. The readings of 1787 and 1790 are not recorded; a layer of them could be made from the ECCO film.

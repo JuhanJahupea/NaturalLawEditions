@@ -1,0 +1,208 @@
+{
+ "format": "nle-edition/1",
+ "id": "turnbull-observations-1742",
+ "version": "1.0",
+ "changed": "2026-12-23",
+ "author": "George Turnbull",
+ "title": "Observations upon Liberal Education, in All Its Branches: Containing the Substance of what hath been said upon that important Subject by the best Writers Ancient or Modern; with many new Remarks interspersed",
+ "short": "Observations upon Liberal Education · 1742",
+ "imprint": "London: printed for A. Millar, 1742",
+ "date": "1742",
+ "lang": "en",
+ "witness": {
+  "copy": "Eighteenth Century Collections Online film, archive.org bim_eighteenth-century_observations-upon-libera_turnbull-george_1742 (page links and QC).",
+  "contents": "The title, the dedication to Thomas Rundle, Bishop of Derry (pp. [iii]–vi), the contents (pp. [vii]–xxv), the errata; Part I, the Introduction (pp. 1–10) and the letter of Plutarchus Plasmatias to Fundanus concerning education (pp. 11–80); Part II, his letter concerning liberal education (pp. 81–171); Part III, An Essay on Liberal Education, chapters I–V (pp. 175–460), and the Conclusion, concerning travelling (pp. 461–464).",
+  "note": "The text is Terrence O. Moore's (Liberty Fund, 2003): London 1742 with the errata taken in. Moore supplies quotation marks that Turnbull left open; the XML does not mark them, and they stand. The 1742 page breaks are placed from the OCR of the film, the page numbers of the contents read from the film. Turnbull's notes carry the marks of the print (*, †, ‡ …, anew on each page). Left out: Moore's introduction, editorial note, notes and bracketed additions, his bibliography and index; the errata list, catchwords, signatures and running heads."
+ },
+ "transcription": "Terrence O. Moore's text in the Online Library of Liberty XML (title 892). Small capitals as capitals. Checked word by word against the OCR of the film (tools/transcription/tob_qc.py); the title page, the half-titles, the contents and two readings of the text restored from the print.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Ded",
+   "label": "Dedication",
+   "chapterTitle": "Dedication to Thomas, Bishop of Derry",
+   "unitLabel": "Ded. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, dedication, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Cn",
+   "label": "Contents",
+   "chapterTitle": "The Contents",
+   "unitLabel": "Contents {n}",
+   "unitMark": "",
+   "cite": "{prefix}, contents{page}."
+  },
+  {
+   "key": "HT1",
+   "label": "Part I, half-title",
+   "chapterTitle": "Part I, half-title",
+   "unitLabel": "Part I, half-title",
+   "unitMark": "",
+   "cite": "{prefix}, part I, half-title{page}."
+  },
+  {
+   "key": "Int",
+   "label": "Introduction",
+   "chapterTitle": "Introduction",
+   "unitLabel": "Intr. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, introduction, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "P1",
+   "label": "Part I",
+   "chapterTitle": "Part I. Plutarchus Plasmatias to his friend Fundanus, concerning Education",
+   "unitLabel": "I ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part I, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "HT2",
+   "label": "Part II, half-title",
+   "chapterTitle": "Part II, half-title",
+   "unitLabel": "Part II, half-title",
+   "unitMark": "",
+   "cite": "{prefix}, part II, half-title{page}."
+  },
+  {
+   "key": "P2",
+   "label": "Part II",
+   "chapterTitle": "Part II. Plutarchus Plasmatias to his friend Fundanus, concerning Liberal Education",
+   "unitLabel": "II ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part II, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "HT3",
+   "label": "Part III, half-title",
+   "chapterTitle": "Part III, half-title",
+   "unitLabel": "Part III, half-title",
+   "unitMark": "",
+   "cite": "{prefix}, part III, half-title{page}."
+  },
+  {
+   "key": "P3",
+   "label": "Part III",
+   "chapters": true,
+   "unitLabel": "III.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part III, chap. {chap}, ¶ {n}{page}."
+  },
+  {
+   "key": "Concl",
+   "label": "Conclusion",
+   "chapterTitle": "Conclusion. Concerning Travelling",
+   "unitLabel": "Concl. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, conclusion, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "Turnbull",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "T",
+    "label": "Turnbull",
+    "color": "#5b4a8a",
+    "dark": "#b9a8e8",
+    "sourceLabel": "source (Turnbull)"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "S",
+    "label": "Seneca",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Turnbull, Observations upon Liberal Education · 1742",
+  "start": "Int.1",
+  "searchPlaceholder": "Search, or go to I 12, II 40, III.2 ¶ 5, intr 3, concl 2",
+  "unitsWord": "paragraphs",
+  "chapterWord": "chap.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the print (a short one joined to the next). The number counts the units of the part or chapter.",
+  "citeUnnumbered": "",
+  "citePrefix": "Turnbull, Observations upon Liberal Education (1742)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_observations-upon-libera_turnbull-george_1742/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "TOB42": {
+    "label": "1742",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_observations-upon-libera_turnbull-george_1742/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:c(?:hap)?\\.?\\s*)?([1-5])[\\s.,¶]+(\\d+)$",
+    "id": "P3.{1}.{2}"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:c(?:hap)?\\.?\\s*)?([1-5])$",
+    "id": "P3.{1}.1"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:1|I)[\\s.,¶]+(\\d+)$",
+    "id": "P1.{1}"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:2|II)[\\s.,¶]+(\\d+)$",
+    "id": "P2.{1}"
+   },
+   {
+    "re": "^intr(?:o(?:duction)?)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Int.{1}"
+   },
+   {
+    "re": "^concl(?:usion)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Concl.{1}"
+   },
+   {
+    "re": "^ded(?:ication)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Ded.{1}"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   }
+  ]
+ }
+}

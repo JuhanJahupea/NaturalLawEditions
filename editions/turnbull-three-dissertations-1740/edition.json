@@ -1,0 +1,115 @@
+{
+ "format": "nle-edition/1",
+ "id": "turnbull-three-dissertations-1740",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "George Turnbull",
+ "title": "Three Dissertations; one On the Characters of Augustus, Horace and Agrippa, by the Abbe de Vertot; another On the Gallery of Verres, by the Abbe Fraguier; a third On the Nature, Origin and Use of Masks, by Mr. Boindin: the dedication to Richard Mead and the preface to the reader",
+ "short": "Three Dissertations: dedication and preface · 1740",
+ "imprint": "London: printed for R. Dodsley, at Tully's Head, in Pall-Mall, 1740",
+ "date": "1740",
+ "lang": "en",
+ "witness": {
+  "copy": "Eighteenth Century Collections Online film, archive.org bim_eighteenth-century_three-dissertations-one_turnbull-george_1740 (page links). Checked against the University of Michigan copy (threedissertati00turngoog).",
+  "contents": "Turnbull's parts of the book: the title, the dedication to Richard Mead (pp. iii–xi), the preface to the reader (pp. xiii–xxiii). The three French dissertations he translated, the reflections of Shaftesbury and the plates are not in Liberty Fund's volume.",
+  "note": "The text is Stewart and Wood's (Liberty Fund, 2014): London 1740, the only edition. Left out: the editors' introduction, notes and additions in square brackets to Turnbull's notes, and the other pieces of the volume (editions/turnbull-correspondence-1718/provenance/PLAN.md)."
+ },
+ "transcription": "Stewart and Wood's text in the Online Library of Liberty XML (title 2830, Turnbull_1640.xml), with the original page breaks they mark. Small capitals as capitals. A word divided at a page break is joined, and the break follows it. Checked word by word against the OCR of the scan (tools/transcription/tel_qc.py); slips of the XML corrected (tel_data.py, FIX).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Ded",
+   "label": "Dedication to Richard Mead",
+   "chapterTitle": "To Richard Mead, M.D. Physician to his Majesty",
+   "unitLabel": "Ded. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, dedication, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Pref",
+   "label": "Preface to the Reader",
+   "chapterTitle": "Preface to the Reader",
+   "unitLabel": "Pref. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface to the reader, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "viewer": {
+  "brand": "Turnbull, Three Dissertations: dedication and preface · 1740",
+  "start": "Ded.1",
+  "searchPlaceholder": "Search, or go to ded 3, pref 5",
+  "unitsWord": "paragraphs",
+  "chapterWord": "sect.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the text (a short one joined to the next). The number counts the units of the division.",
+  "citeUnnumbered": "",
+  "citePrefix": "Turnbull, Three Dissertations (London 1740)",
+  "citePage": ", p. {printed}",
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "goto": [
+   {
+    "re": "^ded(?:ication)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Ded.{1}"
+   },
+   {
+    "re": "^(?:pref(?:ace)?\\.?\\s*)?(?:¶\\s*)?(\\d+)$",
+    "id": "Pref.{1}"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   }
+  ],
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_three-dissertations-one_turnbull-george_1740/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "volumes": {
+   "TD40": {
+    "label": "",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_three-dissertations-one_turnbull-george_1740/page/n{leaf}/mode/1up"
+   }
+  }
+ },
+ "reuse": {
+  "baseTag": "Turnbull",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "T",
+    "label": "Turnbull",
+    "color": "#5b4a8a",
+    "dark": "#b9a8e8",
+    "sourceLabel": "source (Turnbull)"
+   }
+  ]
+ }
+}

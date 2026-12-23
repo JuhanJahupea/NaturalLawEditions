@@ -1,0 +1,210 @@
+{
+ "format": "nle-pass/1",
+ "edition": "turnbull-observations-1742",
+ "text": "turnbull-principles-1740",
+ "date": "2026-12-22",
+ "textLayer": "The collection's edition turnbull-principles-1740 (editions/turnbull-principles-1740/text.json).",
+ "table": {
+  "pass": "editions/turnbull-observations-1742/passes/turnbull-principles-1740.json",
+  "steps": {
+   "S": "Shared wording, English and Latin: content-word 5-grams, then word alignment; runs of five words or more (tools/transcription/tob_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop"
+  },
+  "description": "Wording Turnbull's text shares with his Christian Philosophy (The Principles of Moral and Christian Philosophy, vol. II). status match: confidence >= 0.5.",
+  "sourceLabel": "source (Turnbull)"
+ },
+ "rows": [
+  {
+   "id": 7000,
+   "unit": "P2.5",
+   "at": [
+    [
+     "t",
+     3222,
+     3291
+    ]
+   ],
+   "family": "T",
+   "work": "Turnbull, The Principles of Moral and Christian Philosophy (1740)",
+   "locus": "C4.6.4",
+   "page": "",
+   "inNote": false,
+   "label": "borrowing",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "because that from which they arise is no  ground of objection against",
+   "source": "because that from which they arise is no ground of objection against",
+   "reason": "12 words of Turnbull's Christian Philosophy C4.6.4 in runs of five or more.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Turnbull gives again his own words of 1740.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "C4.6.4"
+  },
+  {
+   "id": 7001,
+   "unit": "P2.5",
+   "at": [
+    [
+     "t",
+     3516,
+     3935
+    ]
+   ],
+   "family": "T",
+   "work": "Turnbull, The Principles of Moral and Christian Philosophy (1740)",
+   "locus": "C4.6.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "which are resolvable into the instrumentality of men, i.e. into our mutual dependence upon one another, in respect of happiness and misery, can be no objection against the present course of providence, unless it be a relevant ground of objection against it, that we men are dependent one upon another; we men, who are made to attain to comprehensive views and virtuous habits by observation and exercise, or in one word",
+   "source": "which are resolvable into the instrumentality of men, i.e. into our mutual dependence upon one another in respect of happiness and misery, can be no objection against the present course of nature, unless it be a reasonable ground of objection against the course of nature, that we men are dependent one on another; we men, who are made to attain to comprehensive views and virtuous habits by observation and exercise, or, in one word",
+   "reason": "60 words of Turnbull's Christian Philosophy C4.6.4 in runs of five or more.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull gives again his own words of 1740.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "C4.6.4"
+  },
+  {
+   "id": 7002,
+   "unit": "P2.5",
+   "at": [
+    [
+     "t",
+     4027,
+     4270
+    ]
+   ],
+   "family": "T",
+   "work": "Turnbull, The Principles of Moral and Christian Philosophy (1740)",
+   "locus": "C4.6.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "must depend upon the instrumentality of men, as far as the mutual dependence of men, one upon another, in respect of happiness and misery reaches. As far therefore as the imperfection of men reaches, must there be deficiencies or imperfections",
+   "source": "must depend upon the instrumentality of men, as far as the mutual dependence of men upon one another in respect of happiness and misery reaches. As far therefore as the imperfection of men reaches, must there be deficiencies or imperfections",
+   "reason": "38 words of Turnbull's Christian Philosophy C4.6.4 in runs of five or more.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull gives again his own words of 1740.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "C4.6.4"
+  },
+  {
+   "id": 7003,
+   "unit": "P2.5",
+   "at": [
+    [
+     "t",
+     4352,
+     4830
+    ]
+   ],
+   "family": "T",
+   "work": "Turnbull, The Principles of Moral and Christian Philosophy (1740)",
+   "locus": "C4.6.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "amend as men amend, i.e. as men become wiser and better. And therefore, ultimately all such deficiencies or irregularities are accountable in the way that the present imperfection of men is accountable: They do not make a separate objection, tho’ they be often stated as if they did; but being a necessary consequence from the imperfection of men, they stand or fall with the general objection taken from it. But when we consider the natural furniture of mankind for advancement",
+   "source": "amend as men amend, i.e. as men become wiser and better. And therefore ultimately, all deficiencies in distributive justice resolvable into the imperfections of men, are accountable in the way that the imperfection of men is accountable: they do not make a separate objection, though they be often stated as if they did; but being a necessary consequence from the imperfection of men, they stand or fall with it. But as it hath been often said in this discourse, when we consider the natural furniture of mankind for advancement",
+   "reason": "68 words of Turnbull's Christian Philosophy C4.6.4 in runs of five or more.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull gives again his own words of 1740.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "C4.6.4"
+  },
+  {
+   "id": 7004,
+   "unit": "P2.5",
+   "at": [
+    [
+     "t",
+     4934,
+     5219
+    ]
+   ],
+   "family": "T",
+   "work": "Turnbull, The Principles of Moral and Christian Philosophy (1740)",
+   "locus": "C4.6.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "to bring an objection from the present imperfection of men against the wisdom and goodness of providence, is to impeach providence for having made a species of beings in order to make nature full and coherent, that hath in its power to attain to a very great degree of moral perfection",
+   "source": "to bring an objection from the imperfection of men against the wisdom of providence,  is to accuse providence for having made a species of beings which has in its power to attain to a very great degree of moral perfection",
+   "reason": "33 words of Turnbull's Christian Philosophy C4.6.4 in runs of five or more.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull gives again his own words of 1740.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "C4.6.4"
+  },
+  {
+   "id": 7005,
+   "unit": "P2.5",
+   "at": [
+    [
+     "t",
+     5359,
+     5454
+    ]
+   ],
+   "family": "T",
+   "work": "Turnbull, The Principles of Moral and Christian Philosophy (1740)",
+   "locus": "C4.6.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "with powers and means of improving towards it, is to require something that cannot be specified",
+   "source": "with powers and means of improving, is all that can be done to produce virtuous creatures, or beings capable of merit. To demand more is to demand something that cannot be specified",
+   "reason": "11 words of Turnbull's Christian Philosophy C4.6.4 in runs of five or more.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Turnbull gives again his own words of 1740.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "C4.6.4"
+  }
+ ]
+}

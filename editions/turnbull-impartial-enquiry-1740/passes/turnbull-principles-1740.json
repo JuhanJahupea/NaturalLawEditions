@@ -1,0 +1,50 @@
+{
+ "format": "nle-pass/1",
+ "edition": "turnbull-impartial-enquiry-1740",
+ "text": "turnbull-principles-1740",
+ "date": "2026-12-22",
+ "textLayer": "The collection's edition turnbull-principles-1740 (editions/turnbull-principles-1740/text.json).",
+ "table": {
+  "pass": "editions/turnbull-impartial-enquiry-1740/passes/turnbull-principles-1740.json",
+  "steps": {
+   "S": "Shared wording, English and Latin: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/tel_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop"
+  },
+  "description": "Wording Turnbull's text shares with his Principles of Moral and Christian Philosophy. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Turnbull)"
+ },
+ "rows": [
+  {
+   "id": 9100,
+   "unit": "E.29",
+   "at": [
+    [
+     "t",
+     1633,
+     1927
+    ]
+   ],
+   "family": "T",
+   "work": "Turnbull, The Principles of Moral and Christian Philosophy (1740)",
+   "locus": "C3.6.35",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "This is no more than what the worst of men think themselves bound to do in common gratitude. Let therefore your charity and well-doing rise far above this common pitch. Let it extend itself universally, in imitation of the divine goodness, which is the greatest excellency and perfection of God",
+   "source": "This is no more than what the worst of men think themselves bound to do in common gratitude. Be ye therefore perfect, even as your father which is in heaven is perfect: be ye merciful even as your father which is in heaven is merciful: let your charity and well-doing extend itself universally, in imitation of the divine goodness, which is the greatest excellence and perfection of God",
+   "reason": "40 words shared with Turnbull, The Principles of Moral and Christian Philosophy C3.6.35 in runs of four or more. Turnbull's own paraphrase of Matthew 5.46-48 in both. Both appeared in 1740; which came first is not known.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Read with both passages: Turnbull's own paraphrase of Matthew 5.46-48 in both. Both appeared in 1740; which came first is not known.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "C3.6.35"
+  }
+ ]
+}

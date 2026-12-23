@@ -1,0 +1,95 @@
+{
+ "format": "nle-edition/1",
+ "id": "turnbull-justin-1746",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "George Turnbull",
+ "title": "The History of the World Translated from the Latin of Justin: with some necessary Remarks by way of Notes; and a Prefatory Discourse, concerning the Advantages that ought chiefly to be had in view, in reading this or any ancient Historian. The Second Edition: the Prefatory Discourse",
+ "short": "Justin, History of the World: the Prefatory Discourse · 1746",
+ "imprint": "London: printed for S. Birt, and B. Dod, both in Ave-Mary Lane, 1746",
+ "date": "1746",
+ "lang": "en",
+ "witness": {
+  "copy": "Eighteenth Century Collections Online film, archive.org bim_eighteenth-century_the-history-of-the-world_justinus-marcus-junianu_1746 (page links). Checked against the film of the first edition (London: T. Harris, 1742, bim_eighteenth-century_justins-history-of-the-_justinus-marcus-junianu_1742), whose discourse is the same setting: each page begins and ends with the same words.",
+  "contents": "Turnbull's part of the book: the title and the Prefatory Discourse (pp. iii–xxiv). The translation of Justin, its notes and the chronological table are not in Liberty Fund's volume.",
+  "note": "The text is Stewart and Wood's (Liberty Fund, 2014): London 1746, the second edition. Left out: the editors' introduction, notes and additions in square brackets to Turnbull's notes, and the other pieces of the volume (editions/turnbull-correspondence-1718/provenance/PLAN.md)."
+ },
+ "transcription": "Stewart and Wood's text in the Online Library of Liberty XML (title 2830, Turnbull_1640.xml), with the original page breaks they mark. Small capitals as capitals. A word divided at a page break is joined, and the break follows it. Checked word by word against the OCR of the scan (tools/transcription/tel_qc.py); slips of the XML corrected (tel_data.py, FIX).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Disc",
+   "label": "A Prefatory Discourse",
+   "chapterTitle": "A Prefatory Discourse, concerning the Advantages Masters ought chiefly to have in view, in reading any ancient Historian, Justin in particular, with young Scholars",
+   "unitLabel": "Disc. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, prefatory discourse, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin in the text. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "viewer": {
+  "brand": "Turnbull, Justin, History of the World: the Prefatory Discourse · 1746",
+  "start": "Disc.1",
+  "searchPlaceholder": "Search, or go to 11",
+  "unitsWord": "paragraphs",
+  "chapterWord": "sect.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the text (a short one joined to the next). The number counts the units of the division.",
+  "citeUnnumbered": "",
+  "citePrefix": "Turnbull, The History of the World Translated from the Latin of Justin (2nd ed., London 1746)",
+  "citePage": ", p. {printed}",
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "goto": [
+   {
+    "re": "^(?:disc(?:ourse)?\\.?\\s*)?(?:¶\\s*)?(\\d+)$",
+    "id": "Disc.{1}"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   }
+  ],
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_the-history-of-the-world_justinus-marcus-junianu_1746/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "volumes": {
+   "JUS46": {
+    "label": "",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_the-history-of-the-world_justinus-marcus-junianu_1746/page/n{leaf}/mode/1up"
+   }
+  }
+ },
+ "reuse": {
+  "baseTag": "Turnbull",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   }
+  ]
+ }
+}

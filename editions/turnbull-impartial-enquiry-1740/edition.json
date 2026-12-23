@@ -1,0 +1,100 @@
+{
+ "format": "nle-edition/1",
+ "id": "turnbull-impartial-enquiry-1740",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "George Turnbull",
+ "title": "An Impartial Enquiry into the Moral Character of Jesus Christ: wherein he is considered as a Philosopher. In a Letter to a Friend",
+ "short": "Impartial Enquiry into the Moral Character of Jesus Christ · 1740",
+ "imprint": "London: printed for J. Roberts, near the Oxford-Arms in Warwick-Lane. Sold by A. Dodd without Temple-Bar, and E. Nutt at the Royal Exchange, 1740",
+ "date": "1740",
+ "lang": "en",
+ "witness": {
+  "copy": "Eighteenth Century Collections Online film, archive.org bim_eighteenth-century_an-impartial-enquiry-int_turnbull-george_1740 (page links). No second copy was found.",
+  "contents": "The title and the letter (pp. 1–64), signed Philalethes.",
+  "note": "The text is Stewart and Wood's (Liberty Fund, 2014): London 1740. Left out: the editors' introduction, notes and additions in square brackets to Turnbull's notes, and the other pieces of the volume (editions/turnbull-correspondence-1718/provenance/PLAN.md)."
+ },
+ "transcription": "Stewart and Wood's text in the Online Library of Liberty XML (title 2830, Turnbull_1640.xml), with the original page breaks they mark. Small capitals as capitals. A word divided at a page break is joined, and the break follows it. Checked word by word against the OCR of the scan (tools/transcription/tel_qc.py); slips of the XML corrected (tel_data.py, FIX).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "E",
+   "label": "The Letter",
+   "chapterTitle": "An Impartial Enquiry, &c.",
+   "unitLabel": "E ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "viewer": {
+  "brand": "Turnbull, Impartial Enquiry into the Moral Character of Jesus Christ · 1740",
+  "start": "E.1",
+  "searchPlaceholder": "Search, or go to 12",
+  "unitsWord": "paragraphs",
+  "chapterWord": "sect.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the text (a short one joined to the next). The number counts the units of the division.",
+  "citeUnnumbered": "",
+  "citePrefix": "Turnbull, An Impartial Enquiry into the Moral Character of Jesus Christ (London 1740)",
+  "citePage": ", p. {printed}",
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "goto": [
+   {
+    "re": "^(?:¶\\s*)?(\\d+)$",
+    "id": "E.{1}"
+   },
+   {
+    "re": "^pref(?:ace)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Pref.{1}"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   }
+  ],
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_an-impartial-enquiry-int_turnbull-george_1740/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "volumes": {
+   "IMP40": {
+    "label": "",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_an-impartial-enquiry-int_turnbull-george_1740/page/n{leaf}/mode/1up"
+   }
+  }
+ },
+ "reuse": {
+  "baseTag": "Turnbull",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "T",
+    "label": "Turnbull",
+    "color": "#5b4a8a",
+    "dark": "#b9a8e8",
+    "sourceLabel": "source (Turnbull)"
+   }
+  ]
+ }
+}

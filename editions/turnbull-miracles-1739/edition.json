@@ -1,0 +1,210 @@
+{
+ "format": "nle-edition/1",
+ "id": "turnbull-miracles-1739",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "George Turnbull",
+ "title": "A Philosophical Enquiry concerning the Connexion between the Miracles and Doctrines of Jesus Christ. In which Miracles are considered in a new Light; and it is proved that the Works Jesus Christ performed to evince the Truth of his Doctrines, are a natural, proper, and full Proof of them, in the strictest and most philosophical Sense of Proof or Evidence. The Third Edition. To which is added, An Appendix",
+ "short": "Philosophical Enquiry concerning Miracles · 1739",
+ "imprint": "London: printed for R. Willock, at Sir Isaac Newton's-Head in Cornhill, 1739",
+ "date": "1739",
+ "lang": "en",
+ "witness": {
+  "copy": "Eighteenth Century Collections Online film, archive.org bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1739 (page links). Checked against the films of the second edition (1732, _1732), whose text of pp. 1–86 the third repeats, and of the first (1731, _1731).",
+  "contents": "The title, the advertisement, the preface, the advertisement to this edition (pp. ii–iv), the Enquiry: introduction and sections I–IV, part II (sections I–X), part III (sections I–IX), the eight queries (pp. 1–89), the appendix (pp. 89–98).",
+  "note": "The text is Stewart and Wood's (Liberty Fund, 2014): London 1739, the spelling kept, misprints corrected silently. The 1739 print heads p. 11 \"PART II.\" and p. 39 \"PART II.\" again; some section numbers are out of sequence. The parts and sections are numbered as Liberty Fund numbers them. Left out: the editors' introduction, notes and additions in square brackets to Turnbull's notes, and the other pieces of the volume (editions/turnbull-correspondence-1718/provenance/PLAN.md)."
+ },
+ "transcription": "Stewart and Wood's text in the Online Library of Liberty XML (title 2830, Turnbull_1640.xml), with the original page breaks they mark. Small capitals as capitals. A word divided at a page break is joined, and the break follows it. Checked word by word against the OCR of the scan (tools/transcription/tel_qc.py); slips of the XML corrected (tel_data.py, FIX).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Adv",
+   "label": "Advertisement",
+   "chapterTitle": "Advertisement",
+   "unitLabel": "Adv. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, advertisement{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Pref",
+   "label": "The Preface",
+   "chapterTitle": "The Preface",
+   "unitLabel": "Pref. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Adv3",
+   "label": "Advertisement to this Edition",
+   "chapterTitle": "Advertisement to this Edition",
+   "unitLabel": "Adv. 3 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, advertisement to this edition, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "P1",
+   "label": "An Enquiry, &c.",
+   "chapters": true,
+   "chapterNumbers": false,
+   "unitLabel": "I.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, section {chap}, ¶ {n}{page}.",
+   "introWord": "",
+   "introLabel": "P1.0 ¶ {n}",
+   "citeIntro": "{prefix}, introduction, ¶ {n}{page}."
+  },
+  {
+   "key": "P2",
+   "label": "Part II",
+   "chapters": true,
+   "chapterNumbers": false,
+   "unitLabel": "II.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part II, section {chap}, ¶ {n}{page}.",
+   "introWord": "",
+   "introLabel": "P2.0 ¶ {n}",
+   "citeIntro": "{prefix}, part II, section {chap}, ¶ {n}{page}."
+  },
+  {
+   "key": "P3",
+   "label": "Part III",
+   "chapters": true,
+   "chapterNumbers": false,
+   "unitLabel": "III.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, part III, section {chap}, ¶ {n}{page}.",
+   "introWord": "",
+   "introLabel": "P3.0 ¶ {n}",
+   "citeIntro": "{prefix}, part III, section {chap}, ¶ {n}{page}."
+  },
+  {
+   "key": "Q",
+   "label": "Queries",
+   "chapters": true,
+   "chapterNumbers": false,
+   "unitLabel": "Q.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, query {chap}, ¶ {n}{page}.",
+   "introWord": "",
+   "introLabel": "Q.0 ¶ {n}",
+   "citeIntro": "{prefix}, query {chap}, ¶ {n}{page}."
+  },
+  {
+   "key": "App",
+   "label": "Appendix",
+   "chapterTitle": "Appendix",
+   "unitLabel": "App. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, appendix, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "viewer": {
+  "brand": "Turnbull, Philosophical Enquiry concerning Miracles · 1739",
+  "start": "P1.0.1",
+  "searchPlaceholder": "Search, or go to II.3, III.4.2, q 5, app 3, intr 2",
+  "unitsWord": "paragraphs",
+  "chapterWord": "sect.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the text (a short one joined to the next). The number counts the units of the division or section.",
+  "citeUnnumbered": "",
+  "citePrefix": "Turnbull, A Philosophical Enquiry concerning the Connexion between the Miracles and Doctrines of Jesus Christ (3rd ed., London 1739)",
+  "citePage": ", p. {printed}",
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "goto": [
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:1|i)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "P1.{1}.{2}"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:1|i)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)$",
+    "id": "P1.{1}.1"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:2|ii)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "P2.{1}.{2}"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:2|ii)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)$",
+    "id": "P2.{1}.1"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:3|iii)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "P3.{1}.{2}"
+   },
+   {
+    "re": "^(?:p(?:art)?\\.?\\s*)?(?:3|iii)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)$",
+    "id": "P3.{1}.1"
+   },
+   {
+    "re": "^intr(?:o(?:duction)?)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "P1.0.{1}"
+   },
+   {
+    "re": "^q(?:uery)?\\.?\\s*(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "Q.{1}.{2}"
+   },
+   {
+    "re": "^q(?:uery)?\\.?\\s*(\\d+)$",
+    "id": "Q.{1}.1"
+   },
+   {
+    "re": "^app(?:endix)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "App.{1}"
+   },
+   {
+    "re": "^pref(?:ace)?\\.?$",
+    "id": "Pref.1"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   }
+  ],
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1739/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "volumes": {
+   "MIR39": {
+    "label": "",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1739/page/n{leaf}/mode/1up"
+   }
+  }
+ },
+ "reuse": {
+  "baseTag": "Turnbull",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   }
+  ]
+ }
+}

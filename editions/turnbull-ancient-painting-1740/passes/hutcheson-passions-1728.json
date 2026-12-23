@@ -1,0 +1,50 @@
+{
+ "format": "nle-pass/1",
+ "edition": "turnbull-ancient-painting-1740",
+ "text": "hutcheson-passions-1728",
+ "date": "2026-12-22",
+ "textLayer": "The collection's edition hutcheson-passions-1728 (editions/hutcheson-passions-1728/text.json).",
+ "table": {
+  "pass": "editions/turnbull-ancient-painting-1740/passes/hutcheson-passions-1728.json",
+  "steps": {
+   "S": "Shared wording, English and Latin: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/tel_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop"
+  },
+  "description": "Turnbull's borrowings from Hutcheson's Essay on the Nature and Conduct of the Passions and Affections. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Hutcheson)"
+ },
+ "rows": [
+  {
+   "id": 8000,
+   "unit": "Ep.15",
+   "at": [
+    [
+     "t",
+     2591,
+     2656
+    ]
+   ],
+   "family": "H",
+   "work": "Hutcheson, An Essay on the Nature and Conduct of the Passions and Affections (1728)",
+   "locus": "Pref.8",
+   "page": "",
+   "inNote": false,
+   "label": "borrowing",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "the various natural Principles or natural Dispositions of Mankind",
+   "source": "the various natural Principles or natural Dispositions of Mankind",
+   "reason": "9 words shared with Hutcheson, An Essay on the Nature and Conduct of the Passions and Affections Pref.8 in runs of four or more. Hutcheson's phrase for the review of human nature that moral philosophy needs, from the preface of the Passions.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Hutcheson's phrase for the review of human nature that moral philosophy needs, from the preface of the Passions.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "Pref.8"
+  }
+ ]
+}

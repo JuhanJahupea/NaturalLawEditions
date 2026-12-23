@@ -88,10 +88,10 @@ function build(T,data,tables,incoming){
   // glosses: translations of foreign-language passages; left out of ?asbuilt=1, which rebuilds the working edition's HTML
   if(l.kind==='glosses'&&!QS.get('asbuilt'))L.items.forEach(g=>{GL[g.id]=g;(g.at||[]).forEach(([p,a,b])=>mk(g.unit,'gloss',p).push([a,b,g.id]));ex(g.unit).gl.push(g)});
   if(l.kind==='translation')Object.assign(EN,L.units)});
- // translation divergences (the flags of the translation layer): a layer of their own, marked in the original and in the translation
+ // translation divergences (the flags of the translation layer): a layer of their own, marked in the original and in the translation; not marked in the original under ?asbuilt=1
  let nf=0;T.units.forEach(u=>{const en=EN[u.id];if(!en)return;(en.flags||[]).forEach(f=>{nf++;f.id=TF.push(f);if(!f.fr||!u.text)return;const g=(en.align||[])[f.k]||[[],[]],fr=en.fr||[];
   const lo=g[0].length?Math.min(...g[0].map(i=>(fr[i]||[0])[0])):0,hi=g[0].length?Math.max(...g[0].map(i=>(fr[i]||[0,u.text.length])[1])):u.text.length;
-  let i=u.text.slice(lo,hi).indexOf(f.fr),a=i>=0?lo+i:u.text.indexOf(f.fr);if(a>=0)mk(u.id,'flag','t').push([a,a+f.fr.length,f.id])})});
+  let i=u.text.slice(lo,hi).indexOf(f.fr),a=i>=0?lo+i:u.text.indexOf(f.fr);if(a>=0&&!QS.get('asbuilt'))mk(u.id,'flag','t').push([a,a+f.fr.length,f.id])})});
  if(LAY.translation&&nf){const l={id:'tflags',kind:'tflags',label:LAY.translation.flagsLabel||'Translation divergences',default:true,
   tooltip:`Where the ${LAY.translation.label||'English'} translation departs from the original: mistranslations, shifts, omissions, additions, terms. Marked in both texts and listed under each section. Click one to compare the passage.`};LAYS.push(l);LAY.tflags=l}
  // books: the work labels of the rows, by family; a divergence note's book is the book of the rows into its text

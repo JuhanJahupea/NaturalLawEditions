@@ -1,0 +1,140 @@
+{
+ "format": "nle-edition/1",
+ "id": "turnbull-ancient-painting-1740",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "George Turnbull",
+ "title": "A Treatise on Ancient Painting, containing Observations on the Rise, Progress, and Decline of that Art amongst the Greeks and Romans: the dedication, the epistle to Lord Lonsdale, the preface and chapter VII",
+ "short": "Treatise on Ancient Painting: epistle, preface, chap. VII · 1740",
+ "imprint": "London: printed for the Author, and sold by A. Millar, 1740",
+ "date": "1740",
+ "lang": "en",
+ "witness": {
+  "copy": "Getty Research Institute copy, archive.org gri_33125008696383 (page links). No second copy was used.",
+  "contents": "Turnbull's introductory pieces and the last chapter: the title, the dedication to Lord Lonsdale, the epistle to him (pp. v–xv), the preface (pp. xv–xxvi) and chapter VII (pp. 129–152), with Turnbull's notes and his marginal summaries. Chapters I–VI, the plates and their descriptions are not in Liberty Fund's volume.",
+  "note": "The text is Stewart and Wood's (Liberty Fund, 2014): London 1740, the only edition. The marginal summaries of chapter VII stand in the margin of their paragraph. Left out: the editors' introduction, notes and additions in square brackets to Turnbull's notes, and the other pieces of the volume (editions/turnbull-correspondence-1718/provenance/PLAN.md)."
+ },
+ "transcription": "Stewart and Wood's text in the Online Library of Liberty XML (title 2830, Turnbull_1640.xml), with the original page breaks they mark. Small capitals as capitals. A word divided at a page break is joined, and the break follows it. Checked word by word against the OCR of the scan (tools/transcription/tel_qc.py); slips of the XML corrected (tel_data.py, FIX).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Ded",
+   "label": "Dedication",
+   "chapterTitle": "Dedication to Lord Viscount Lonsdale",
+   "unitLabel": "Dedication",
+   "unitMark": "",
+   "cite": "{prefix}, dedication{page}."
+  },
+  {
+   "key": "Ep",
+   "label": "An Epistle to Lord Lonsdale",
+   "chapterTitle": "An Epistle to the Right Honourable the Lord Viscount Lonsdale, Upon Education, and the Design of this Essay on Painting, &c.",
+   "unitLabel": "Ep. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, epistle, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Pref",
+   "label": "A Preface",
+   "chapterTitle": "A Preface, concerning Education, Travelling, and the Fine Arts",
+   "unitLabel": "Pref. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C7",
+   "label": "Chapter VII",
+   "chapterTitle": "Chapter VII. Observations on the Sameness of good Taste in all the Arts, and in Life and Manners; on the Sources and Foundations of rational Pleasures in our Natures, and the Usefulness of the fine Arts in a liberal Education",
+   "unitLabel": "VII ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, chap. VII, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "viewer": {
+  "brand": "Turnbull, Treatise on Ancient Painting: epistle, preface, chap. VII · 1740",
+  "start": "Ep.1",
+  "searchPlaceholder": "Search, or go to ep 4, pref 10, VII 25",
+  "unitsWord": "paragraphs",
+  "chapterWord": "sect.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the text (a short one joined to the next). The number counts the units of the division.",
+  "citeUnnumbered": "",
+  "citePrefix": "Turnbull, A Treatise on Ancient Painting (London 1740)",
+  "citePage": ", p. {printed}",
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "goto": [
+   {
+    "re": "^ep(?:istle)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Ep.{1}"
+   },
+   {
+    "re": "^pref(?:ace)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Pref.{1}"
+   },
+   {
+    "re": "^(?:c(?:hap)?\\.?\\s*(?:7|vii)[\\s.,¶]+)?(\\d+)$",
+    "id": "C7.{1}"
+   },
+   {
+    "re": "^ded(?:ication)?$",
+    "id": "Ded"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   }
+  ],
+  "pageLink": {
+   "url": "https://archive.org/details/gri_33125008696383/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "volumes": {
+   "PAI40": {
+    "label": "",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/gri_33125008696383/page/n{leaf}/mode/1up"
+   }
+  }
+ },
+ "reuse": {
+  "baseTag": "Turnbull",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "H",
+    "label": "Hutcheson",
+    "color": "#7a5c1e",
+    "dark": "#d9b871",
+    "sourceLabel": "source (Hutcheson)"
+   }
+  ]
+ }
+}
