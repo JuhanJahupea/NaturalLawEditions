@@ -731,6 +731,19 @@
       "lang": "en",
       "status": "working edition",
       "menu": "Kames, Historical Law-Tracts 1792"
+    },
+    {
+      "id": "kames-criticism-1785",
+      "path": "editions/kames-criticism-1785/",
+      "author": "Henry Home, Lord Kames",
+      "authorShort": "Kames",
+      "title": "Elements of Criticism. The sixth edition. With the author’s last corrections and additions",
+      "short": "Elements of Criticism · 1785",
+      "imprint": "Edinburgh: John Bell and William Creech; London: T. Cadell and G. Robinson, 1785. 2 vols.",
+      "date": "1785",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "Kames, Elements of Criticism 1785"
     }
   ],
   "texts": [
@@ -2424,6 +2437,12 @@
       "from": "kames-law-tracts-1792",
       "to": "cicero-latin",
       "rows": 1
+    },
+    {
+      "path": "reuse/kames-criticism-1785__cicero-latin.json",
+      "from": "kames-criticism-1785",
+      "to": "cicero-latin",
+      "rows": 11
     }
   ],
   "skeletons": [

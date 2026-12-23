@@ -94,7 +94,11 @@ else:
             if not r or not (x.get('translation') or '').strip() or x.get('skip'): st['dropped'] += 1; continue
             g = {'unit': r['unit'], 'at': [[r['part'], r['at'][0], r['at'][1]]], 'lang': r['lang'], 'text': r['text'], 'translation': x['translation'].strip()}
             src = (x.get('source') or '').strip()
-            if src and re.sub(r'[^a-z]', '', src.split()[0].lower())[:5] in (r['before'] + r['after']).lower(): g['source'] = src
+            ctx = (r['before'] + r['after']).lower()
+            # kept when the context names it: the first word cut to five letters, or any capitalized word cut to four
+            # ("Virg.", "Horat.", "Aeneid. iv. 158" are how the authors cite)
+            keys = [re.sub(r'[^a-z]', '', src.split()[0].lower())[:5]] + [w.lower()[:4] for w in re.findall(r'[A-Z][a-z]{3,}', src) if w not in ('Book', 'Books', 'Chapter', 'Line', 'Lines', 'Letter', 'Epistle', 'Part')] if src else []
+            if src and any(k and k in ctx for k in keys): g['source'] = src
             elif src: st['source not in context'] += 1
             if x.get('note'): g['note'] = x['note']
             items.append(g); st['kept ' + r['lang']] += 1
@@ -109,5 +113,6 @@ else:
          'description': 'English translations of the %s in the text and the notes. ' % langs(items) +
                         'at: the passage in the unit (part, start, end); lang: ISO 639 code; text: the passage; translation: English; source: the author and work, '
                         'where %s names them; note: a doubtful reading. Found by script (tools/transcription/sys_gloss.py); translated by Claude Sonnet; not checked by hand.' % {'turnbull': 'Turnbull', 'fordyce': 'Fordyce', 'kames': 'Kames', 'millar': 'Millar', 'delolme': 'De Lolme', 'mackintosh': 'Mackintosh', 'aurelius': 'the translators', 'pufendorf': 'Pufendorf'}.get(ED.split('-')[0], 'Hutcheson'), 'items': items}
+    os.makedirs(os.path.join(ROOT, 'editions', ED, 'layers'), exist_ok=True)
     json.dump(L, open(os.path.join(ROOT, 'editions', ED, 'layers', 'glosses.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
     print(dict(st), 'missing', len(set(R) - {x.get('id') for f in glob.glob(D + '/out/g*.json') for x in json.load(open(f)).get('glosses', [])}))

@@ -1,0 +1,414 @@
+{
+ "format": "nle-pass/1",
+ "edition": "kames-criticism-1785",
+ "text": "cicero-latin",
+ "date": "2026-12-22",
+ "textLayer": "Perseus Digital Library (TEI, CC BY-SA 4.0); The Latin Library for De legibus (tools/transcription/latin_sources.py).",
+ "table": {
+  "pass": "editions/kames-criticism-1785/passes/cicero-latin.json",
+  "steps": {
+   "S": "Shared wording, English and Latin: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/kec_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop"
+  },
+  "description": "Kames's quotations of Cicero (De oratore, Divinatio in Caecilium, De finibus, Tusculanae disputationes, De officiis), read against the Latin text. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Cicero)"
+ },
+ "rows": [
+  {
+   "id": 5000,
+   "unit": "C4.24",
+   "at": [
+    [
+     "n0",
+     32,
+     311
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "5.61",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "indicant pueri, in quibus, ut in speculis, natura cernitur. Quanta studia decertantium sunt! Quanta ipsa certamina! Ut illi efferuntur laetitia, cum vicerunt! Ut pudet victos! Ut se accusari nolunt! Ut cupiunt laudari! Quos illi labores non perferunt, ut aequalium principes sint",
+   "source": "indicant pueri, in quibus ut in speculis natura cernitur. quanta studia decertantium sunt! quanta ipsa certamina! ut illi efferuntur laetitia, cum vicerunt! ut pudet victos! ut se accusari nolunt! quam cupiunt laudari! quos illi labores non perferunt, ut aequalium principes sint",
+   "reason": "40 words of Cicero, De finibus 5.61, which Kames names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:5.61/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5001,
+   "unit": "C10.1",
+   "at": [
+    [
+     "n0",
+     0,
+     635
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.14",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Nec vero illa parva vis naturae est rationisque, quod unum hoc animal sentit quid sit ordo, quid sit quod deceat in factis dictisque, qui modus. Itaque eorum ipsorum, quae aspectu sentiuntur, nullum aliud animal, pulchritudinem, venustatem, convenientiam partium sentit. Quam similitudinem natura ratioque ab oculis ad animum transferens, multo etiam magis pulchritudinem, constantiam, ordinem, in consiliis factisque conservandum putat, cavetque ne quid indecorè effeminatève faciat; tum in omnibus et opinionibus et factis ne quid libidinosè aut faciat aut cogitet. Quibus ex rebus conflatur et efficitur id, quod quaerimus, honestum",
+   "source": "Nec vero illa parva vis naturae est rationisque. quod unum hoc animal sentit, quid sit ordo, quid sit, quod deceat, in factis dictisque qui modus. Itaque eorum ipsorum, quae aspectu sentiuntur, nullum aliud animal pulchritudinem, venustatem, convenientiam partium sentit; quam similitudinem natura ratioque ab oculis ad animum transferens multo etiam magis pulchritudinem, constantiam, ordinem in consiliis factisque conservandam putat cavetque, ne quid indecore effeminateve faciat, tum in omnibus et opinionibus et factis ne quid libidinose aut faciat aut cogitet. Quibus ex rebus conflatur et efficitur id, quod quaerimus, honestum",
+   "reason": "88 words of Cicero, De officiis 1.14, which Kames names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.14/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5002,
+   "unit": "C11.13",
+   "at": [
+    [
+     "n0",
+     0,
+     266
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.103",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Neque enim ita generati à natura sumus, ut ad ludum et jocum facti esse videamur, sed ad severitatem potius et ad quaedam studia graviora atque majora. Ludo autem et joco, uti illis quidem licet sed sicut somno et quietibus caeteris, tum cum gravibus seriisque rebus",
+   "source": "Neque enim ita generati a natura sumus, ut ad ludum et iocum facti esse videamur, ad severitatem potius et ad quaedam studia graviora atque maiora. Ludo autem et ioco uti illo quidem licet, sed sicut somno et quietibus ceteris tum, cum gravibus seriisque rebus",
+   "reason": "42 words of Cicero, De officiis 1.103, which Kames names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.103/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5003,
+   "unit": "C13.8",
+   "at": [
+    [
+     "t",
+     365,
+     488
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De oratore",
+   "locus": "2.255",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Sed scitis esse notissimum ridiculi genus, cum aliud expectamus, aliud dicitur: hic nobismet ipsis noster error risum movet",
+   "source": "Sed scitis esse notissimum ridiculi genus, cum aliud exspectamus, aliud dicitur: hic nobismet ipsis noster error risum movet",
+   "reason": "17 words of Cicero, De oratore 2.255, which Kames names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi037.perseus-lat2:2.255/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5004,
+   "unit": "C15.1",
+   "at": [
+    [
+     "n0",
+     0,
+     77
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De oratore",
+   "locus": "3.216",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Omnis enim motus animi, suum quemdam a natura habet vultum et sonum et gestum",
+   "source": "Omnis enim motus animi suum quendam a natura habet vultum et sonum et gestum",
+   "reason": "13 words of Cicero, De oratore 3.216, which Kames names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi037.perseus-lat2:3.216/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5005,
+   "unit": "C18.s1.10",
+   "at": [
+    [
+     "t",
+     663,
+     764
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Divinatio in Caecilium",
+   "locus": "65",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quaestor fueram,Quicum me sors consuetudoque majorum,Quicum me deorum hominumque judicium conjunxerat",
+   "source": "quaestor fueram, quicum me sors consuetudoque maiorum, quicum me deorum hominumque iudicium coniunxerat",
+   "reason": "13 words of Cicero, Divinatio in Caecilium 65, which Kames names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi004.perseus-lat2:65/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5006,
+   "unit": "C18.s1.10",
+   "at": [
+    [
+     "t",
+     771,
+     906
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Divinatio in Caecilium",
+   "locus": "72",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Habet honorem quem petimus,Habet spem quam praepositam nobis habemus,Habet existimationem, multo sudore, labore, vigiliisque, collectam",
+   "source": "habet honorem quem petimus, habet spem quam propositam nobis habemus, habet existimationem multo sudore labore vigiliisque collectam",
+   "reason": "16 words of Cicero, Divinatio in Caecilium 72, which Kames names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi004.perseus-lat2:72/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5007,
+   "unit": "C18.s1.10",
+   "at": [
+    [
+     "t",
+     913,
+     1019
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De oratore",
+   "locus": "1.225",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Eripite nos ex miseriis,Eripite nos ex faucibus eorum,Quorum crudelitas nostro sanguine non potest expleri",
+   "source": "Eripite nos ex miseriis, eripite ex faucibus eorum, quorum crudelitas nisi nostro sanguine non potest expleri",
+   "reason": "15 words of Cicero, De oratore 1.225, which Kames names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi037.perseus-lat2:1.225/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5008,
+   "unit": "C18.s2.23",
+   "at": [
+    [
+     "t",
+     378,
+     484
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Tusculanae disputationes",
+   "locus": "1.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Honos alit artes, omnesque incenduntur ad studia gloriâ; jacentque ea semper quae apud quosque improbantur",
+   "source": "honos alit artes, omnesque incenduntur ad studia gloria, iacentque ea semper, quae apud quosque improbantur",
+   "reason": "15 words of Cicero, Tusculanae disputationes 1.4, which Kames names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi049.perseus-lat2:1.4/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5009,
+   "unit": "C18.s4.2",
+   "at": [
+    [
+     "t",
+     1032,
+     1059
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De oratore",
+   "locus": "3.186",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "in continuatione nullus est",
+   "source": "in continuatione nullus est",
+   "reason": "4 words of Cicero, De oratore 3.186, which Kames names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi037.perseus-lat2:3.186/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5010,
+   "unit": "C18.s4.2",
+   "at": [
+    [
+     "t",
+     1185,
+     1317
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De oratore",
+   "locus": "3.186",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "saepe variorum intervallorum percussio, numerum conficit; quem in cadentibus guttis, quod intervallis distinguuntur, notare possumus",
+   "source": "saepe variorum intervallorum percussio numerum conficit, quem in cadentibus guttis, quod intervallis distinguuntur, notare possumus",
+   "reason": "15 words of Cicero, De oratore 3.186, which Kames names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi037.perseus-lat2:3.186/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author.",
+    "date": "2026-12-22"
+   }
+  }
+ ]
+}
