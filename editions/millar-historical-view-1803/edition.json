@@ -1,0 +1,504 @@
+{
+ "format": "nle-edition/1",
+ "id": "millar-historical-view-1803",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "John Millar",
+ "title": "An Historical View of the English Government, from the Settlement of the Saxons in Britain to the Revolution in 1688. To which are subjoined, some Dissertations connected with the History of the Government, from the Revolution to the Present Time. In four volumes",
+ "short": "Historical View of the English Government · 1803",
+ "imprint": "London: printed for J. Mawman, 1803",
+ "date": "1803",
+ "lang": "en",
+ "witness": {
+  "copy": "Bayerische Staatsbibliothek copy of the four volumes, archive.org 10280980bsb, 10280981bsb, 10280982bsb and 10280983bsb (page links). Vol. I, pp. 96–97 (a leaf wanting in that copy) link to the copy of the Digital Library of India, in.ernet.dli.2015.41277. Checked against the OCR of a second copy of each volume (in.ernet.dli.2015.41277, historicalviewof02milluoft, in.ernet.dli.2015.41275, anhistoricalvie03millgoog), and Books I and II against the first edition (London 1787, ECCO film, bim_eighteenth-century_an-historical-view-of-th_millar-john_1787) and the second (London 1790, historicalviewof00milluoft).",
+  "contents": "Vol. I: the title, the advertisement of 1803, the dedication to Charles James Fox (1786), the contents, the introduction, Book I (chapters I–XIV and the conclusion of the Saxon period). Vol. II: the title, the contents, Book II (chapters I–XI and the conclusion of the period from the Norman conquest). Vol. III: the title, the contents, the introduction to the history from the accession of the House of Stuart, Book I (chapters I–VII, to the Revolution). Vol. IV: the title, the contents, Book II (chapters I–VIII, the dissertations from the reign of William III to the present time).",
+  "note": "The text is Mark Salber Phillips and Dale R. Smith's (Liberty Fund, 2006): the posthumous edition of 1803 that John Craig prepared from the first edition (London 1787, Books I and II) and Millar's papers (vols. III and IV). Millar's notes are kept with his own square brackets. Left out: the editors' introduction, note on the text, numbered notes, their additions in double square brackets, the appendices and the index; the printer's \"END OF VOL. I.\" lines, catchwords, signatures and running heads."
+ },
+ "transcription": "Phillips and Smith's text in the Online Library of Liberty XML (title 1886, Millar_1365.xml), with the 1803 page breaks they mark. Small capitals as capitals. A line-end hyphen at a page break is dropped. Checked word by word against the OCR of two copies of each volume and, for Books I and II, of the editions of 1787 and 1790 (tools/transcription/mhv_qc.py).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit1",
+   "label": "Title page, vol. I",
+   "chapterTitle": "Title page, vol. I",
+   "unitLabel": "Title page, vol. I",
+   "unitMark": "",
+   "cite": "{prefix}, vol. I, title page{page}."
+  },
+  {
+   "key": "Adv",
+   "label": "Advertisement (1803)",
+   "chapterTitle": "Advertisement (1803)",
+   "unitLabel": "Adv. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. I, advertisement, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Ded",
+   "label": "Dedication",
+   "chapterTitle": "Dedication to Charles James Fox",
+   "unitLabel": "Ded. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. I, dedication, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Cn1",
+   "label": "Contents, vol. I",
+   "chapterTitle": "Contents, vol. I",
+   "unitLabel": "Contents, vol. I",
+   "unitMark": "",
+   "cite": "{prefix}, vol. I, contents{page}."
+  },
+  {
+   "key": "Int",
+   "label": "Introduction",
+   "chapterTitle": "Introduction",
+   "unitLabel": "I.intr. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. I, introduction, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I",
+   "label": "Vol. I, Book I",
+   "chapters": true,
+   "chapterNumbers": false,
+   "unitLabel": "I.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. I, book I, chap. {chap}, ¶ {n}{page}."
+  },
+  {
+   "key": "Ic5",
+   "label": "Vol. I, Book I",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "I.5.{chap} ¶ {n}",
+   "introLabel": "I.5 ¶ {n}",
+   "cite": "{prefix}, vol. I, book I, chap. 5, sect. {chap}, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, vol. I, book I, chap. 5, ¶ {n}{page}."
+  },
+  {
+   "key": "Ic14",
+   "label": "Vol. I, Book I",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "I.concl. ¶ {n}",
+   "introLabel": "I.14 ¶ {n}",
+   "cite": "{prefix}, vol. I, book I, conclusion of the Saxon period, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, vol. I, book I, chap. 14, ¶ {n}{page}."
+  },
+  {
+   "key": "Tit2",
+   "label": "Title page, vol. II",
+   "chapterTitle": "Title page, vol. II",
+   "unitLabel": "Title page, vol. II",
+   "unitMark": "",
+   "cite": "{prefix}, vol. II, title page{page}."
+  },
+  {
+   "key": "Cn2",
+   "label": "Contents, vol. II",
+   "chapterTitle": "Contents, vol. II",
+   "unitLabel": "Contents, vol. II",
+   "unitMark": "",
+   "cite": "{prefix}, vol. II, contents{page}."
+  },
+  {
+   "key": "II",
+   "label": "Vol. II, Book II",
+   "chapters": true,
+   "chapterNumbers": false,
+   "unitLabel": "II.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. II, book II, chap. {chap}, ¶ {n}{page}."
+  },
+  {
+   "key": "IIc6",
+   "label": "Vol. II, Book II",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "II.6.{chap} ¶ {n}",
+   "introLabel": "II.6 ¶ {n}",
+   "cite": "{prefix}, vol. II, book II, chap. 6, sect. {chap}, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, vol. II, book II, chap. 6, ¶ {n}{page}."
+  },
+  {
+   "key": "IIc7",
+   "label": "Vol. II, Book II",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "II.7.{chap} ¶ {n}",
+   "introLabel": "II.7 ¶ {n}",
+   "cite": "{prefix}, vol. II, book II, chap. 7, sect. {chap}, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, vol. II, book II, chap. 7, ¶ {n}{page}."
+  },
+  {
+   "key": "IIc11",
+   "label": "Vol. II, Book II",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "II.concl. ¶ {n}",
+   "introLabel": "II.11 ¶ {n}",
+   "cite": "{prefix}, vol. II, book II, conclusion of the period from the Norman conquest, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, vol. II, book II, chap. 11, ¶ {n}{page}."
+  },
+  {
+   "key": "Tit3",
+   "label": "Title page, vol. III",
+   "chapterTitle": "Title page, vol. III",
+   "unitLabel": "Title page, vol. III",
+   "unitMark": "",
+   "cite": "{prefix}, vol. III, title page{page}."
+  },
+  {
+   "key": "Cn3",
+   "label": "Contents, vol. III",
+   "chapterTitle": "Contents, vol. III",
+   "unitLabel": "Contents, vol. III",
+   "unitMark": "",
+   "cite": "{prefix}, vol. III, contents{page}."
+  },
+  {
+   "key": "Int3",
+   "label": "Vol. III, Introduction",
+   "chapterTitle": "Introduction to the history from the accession of the House of Stuart",
+   "unitLabel": "III.intr. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. III, introduction, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "III",
+   "label": "Vol. III, Book I",
+   "chapters": true,
+   "chapterNumbers": false,
+   "unitLabel": "III.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. III, book I, chap. {chap}, ¶ {n}{page}."
+  },
+  {
+   "key": "IIIc1",
+   "label": "Vol. III, Book I",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "III.1.{chap} ¶ {n}",
+   "introLabel": "III.1 ¶ {n}",
+   "cite": "{prefix}, vol. III, book I, chap. 1, sect. {chap}, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, vol. III, book I, chap. 1, ¶ {n}{page}."
+  },
+  {
+   "key": "IIIc4",
+   "label": "Vol. III, Book I",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "III.4.{chap} ¶ {n}",
+   "introLabel": "III.4 ¶ {n}",
+   "cite": "{prefix}, vol. III, book I, chap. 4, sect. {chap}, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, vol. III, book I, chap. 4, ¶ {n}{page}."
+  },
+  {
+   "key": "Tit4",
+   "label": "Title page, vol. IV",
+   "chapterTitle": "Title page, vol. IV",
+   "unitLabel": "Title page, vol. IV",
+   "unitMark": "",
+   "cite": "{prefix}, vol. IV, title page{page}."
+  },
+  {
+   "key": "Cn4",
+   "label": "Contents, vol. IV",
+   "chapterTitle": "Contents, vol. IV",
+   "unitLabel": "Contents, vol. IV",
+   "unitMark": "",
+   "cite": "{prefix}, vol. IV, contents{page}."
+  },
+  {
+   "key": "IV",
+   "label": "Vol. IV, Book II",
+   "chapters": true,
+   "chapterNumbers": false,
+   "unitLabel": "IV.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, vol. IV, book II, chap. {chap}, ¶ {n}{page}."
+  },
+  {
+   "key": "IVc6",
+   "label": "Vol. IV, Book II",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "IV.6.{chap} ¶ {n}",
+   "introLabel": "IV.6 ¶ {n}",
+   "cite": "{prefix}, vol. IV, book II, chap. 6, sect. {chap}, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, vol. IV, book II, chap. 6, ¶ {n}{page}."
+  },
+  {
+   "key": "IVc8",
+   "label": "Vol. IV, Book II",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "IV.8.{chap} ¶ {n}",
+   "introLabel": "IV.8 ¶ {n}",
+   "cite": "{prefix}, vol. IV, book II, chap. 8, sect. {chap}, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, vol. IV, book II, chap. 8, ¶ {n}{page}."
+  },
+  {
+   "key": "IVc8s1",
+   "label": "Vol. IV, Book II",
+   "chapters": true,
+   "chapterNumbers": false,
+   "unitMark": "¶",
+   "unitLabel": "IV.8.1.{chap} ¶ {n}",
+   "cite": "{prefix}, vol. IV, book II, chap. 8, sect. 1, part {chap}, ¶ {n}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "viewer": {
+  "brand": "Millar, An Historical View of the English Government · 1803",
+  "start": "Int.1",
+  "searchPlaceholder": "Search, or go to I.3.12, II.7.2.4, III.4.1.20, IV.8.1.2.3, intro 2",
+  "unitsWord": "paragraphs",
+  "chapterWord": "chap.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the print (a short one joined to the next). The number counts the units of the chapter or section.",
+  "citeUnnumbered": "",
+  "citePrefix": "Millar, An Historical View of the English Government (London 1803), ed. Phillips and Smith (Liberty Fund 2006)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/{item}/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> {vol} p. {printed} </span>",
+  "volumes": {
+   "I": {
+    "label": "vol. I",
+    "pageMark": "I",
+    "item": "10280980bsb",
+    "pageLink": "https://archive.org/details/{item}/page/n{leaf}/mode/1up"
+   },
+   "II": {
+    "label": "vol. II",
+    "pageMark": "II",
+    "item": "10280981bsb",
+    "pageLink": "https://archive.org/details/{item}/page/n{leaf}/mode/1up"
+   },
+   "III": {
+    "label": "vol. III",
+    "pageMark": "III",
+    "item": "10280982bsb",
+    "pageLink": "https://archive.org/details/{item}/page/n{leaf}/mode/1up"
+   },
+   "IV": {
+    "label": "vol. IV",
+    "pageMark": "IV",
+    "item": "10280983bsb",
+    "pageLink": "https://archive.org/details/{item}/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(IV)[\\s.,]+8[\\s.,]+1[\\s.,]+(?:p(?:art)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "IVc8s1.{2}.{3}",
+    "upper": true
+   },
+   {
+    "re": "^I[\\s.,]+(?:c(?:hap)?\\.?\\s*)?5[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "Ic5.{1}.{2}"
+   },
+   {
+    "re": "^I[\\s.,]+(?:c(?:hap)?\\.?\\s*)?5[\\s.,¶]+(\\d+)$",
+    "id": "Ic5.0.{1}"
+   },
+   {
+    "re": "^I[\\s.,]+(?:c(?:hap)?\\.?\\s*)?5$",
+    "id": "Ic5.0.1"
+   },
+   {
+    "re": "^I[\\s.,]+(?:c(?:hap)?\\.?\\s*)?14[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "Ic14.{1}.{2}"
+   },
+   {
+    "re": "^I[\\s.,]+(?:c(?:hap)?\\.?\\s*)?14[\\s.,¶]+(\\d+)$",
+    "id": "Ic14.0.{1}"
+   },
+   {
+    "re": "^I[\\s.,]+(?:c(?:hap)?\\.?\\s*)?14$",
+    "id": "Ic14.0.1"
+   },
+   {
+    "re": "^II[\\s.,]+(?:c(?:hap)?\\.?\\s*)?6[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "IIc6.{1}.{2}"
+   },
+   {
+    "re": "^II[\\s.,]+(?:c(?:hap)?\\.?\\s*)?6[\\s.,¶]+(\\d+)$",
+    "id": "IIc6.0.{1}"
+   },
+   {
+    "re": "^II[\\s.,]+(?:c(?:hap)?\\.?\\s*)?6$",
+    "id": "IIc6.0.1"
+   },
+   {
+    "re": "^II[\\s.,]+(?:c(?:hap)?\\.?\\s*)?7[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "IIc7.{1}.{2}"
+   },
+   {
+    "re": "^II[\\s.,]+(?:c(?:hap)?\\.?\\s*)?7[\\s.,¶]+(\\d+)$",
+    "id": "IIc7.0.{1}"
+   },
+   {
+    "re": "^II[\\s.,]+(?:c(?:hap)?\\.?\\s*)?7$",
+    "id": "IIc7.0.1"
+   },
+   {
+    "re": "^II[\\s.,]+(?:c(?:hap)?\\.?\\s*)?11[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "IIc11.{1}.{2}"
+   },
+   {
+    "re": "^II[\\s.,]+(?:c(?:hap)?\\.?\\s*)?11[\\s.,¶]+(\\d+)$",
+    "id": "IIc11.0.{1}"
+   },
+   {
+    "re": "^II[\\s.,]+(?:c(?:hap)?\\.?\\s*)?11$",
+    "id": "IIc11.0.1"
+   },
+   {
+    "re": "^III[\\s.,]+(?:c(?:hap)?\\.?\\s*)?1[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "IIIc1.{1}.{2}"
+   },
+   {
+    "re": "^III[\\s.,]+(?:c(?:hap)?\\.?\\s*)?1[\\s.,¶]+(\\d+)$",
+    "id": "IIIc1.0.{1}"
+   },
+   {
+    "re": "^III[\\s.,]+(?:c(?:hap)?\\.?\\s*)?1$",
+    "id": "IIIc1.0.1"
+   },
+   {
+    "re": "^III[\\s.,]+(?:c(?:hap)?\\.?\\s*)?4[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "IIIc4.{1}.{2}"
+   },
+   {
+    "re": "^III[\\s.,]+(?:c(?:hap)?\\.?\\s*)?4[\\s.,¶]+(\\d+)$",
+    "id": "IIIc4.0.{1}"
+   },
+   {
+    "re": "^III[\\s.,]+(?:c(?:hap)?\\.?\\s*)?4$",
+    "id": "IIIc4.0.1"
+   },
+   {
+    "re": "^IV[\\s.,]+(?:c(?:hap)?\\.?\\s*)?6[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "IVc6.{1}.{2}"
+   },
+   {
+    "re": "^IV[\\s.,]+(?:c(?:hap)?\\.?\\s*)?6[\\s.,¶]+(\\d+)$",
+    "id": "IVc6.0.{1}"
+   },
+   {
+    "re": "^IV[\\s.,]+(?:c(?:hap)?\\.?\\s*)?6$",
+    "id": "IVc6.0.1"
+   },
+   {
+    "re": "^IV[\\s.,]+(?:c(?:hap)?\\.?\\s*)?8[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "IVc8.{1}.{2}"
+   },
+   {
+    "re": "^IV[\\s.,]+(?:c(?:hap)?\\.?\\s*)?8[\\s.,¶]+(\\d+)$",
+    "id": "IVc8.0.{1}"
+   },
+   {
+    "re": "^IV[\\s.,]+(?:c(?:hap)?\\.?\\s*)?8$",
+    "id": "IVc8.0.1"
+   },
+   {
+    "re": "^I[\\s.,]+concl(?:usion)?\\.?[\\s.,¶]*(\\d+)$",
+    "id": "Ic14.1.{1}"
+   },
+   {
+    "re": "^II[\\s.,]+concl(?:usion)?\\.?[\\s.,¶]*(\\d+)$",
+    "id": "IIc11.1.{1}"
+   },
+   {
+    "re": "^(I|II|III|IV)[\\s.,]+(?:c(?:hap)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "{1}.{2}.{3}",
+    "upper": true
+   },
+   {
+    "re": "^(I|II|III|IV)[\\s.,]+(?:c(?:hap)?\\.?\\s*)?(\\d+)$",
+    "id": "{1}.{2}.1",
+    "upper": true
+   },
+   {
+    "re": "^(?:I[\\s.,]+)?intr(?:o(?:duction)?)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Int.{1}"
+   },
+   {
+    "re": "^III[\\s.,]+intr(?:o(?:duction)?)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Int3.{1}"
+   },
+   {
+    "re": "^adv(?:ertisement)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Adv.{1}"
+   },
+   {
+    "re": "^ded(?:ication)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Ded.{1}"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit1"
+   },
+   {
+    "re": "^cont(?:ents)?$",
+    "id": "Cn1"
+   }
+  ]
+ },
+ "reuse": {
+  "baseTag": "Millar",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "M",
+    "label": "Millar, Ranks",
+    "color": "#2f5d7c",
+    "dark": "#8fc1e3",
+    "sourceLabel": "source (Ranks)"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   }
+  ]
+ }
+}
