@@ -1,0 +1,946 @@
+{
+ "format": "nle-pass/1",
+ "edition": "kames-sketches-1788",
+ "text": "kames-essays-1779",
+ "date": "2026-12-22",
+ "textLayer": "The collection's edition kames-essays-1779 (editions/kames-essays-1779/text.json).",
+ "table": {
+  "pass": "editions/kames-sketches-1788/passes/kames-essays-1779.json",
+  "steps": {
+   "S": "Shared wording, English and Latin: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/ksk_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop"
+  },
+  "description": "Passages of the Sketches that repeat Kames's Essays on the Principles of Morality and Natural Religion (1751; 3rd ed. 1779), mostly in Book III, Sketch II and its appendix. Each reason gives the share of the passage in the Essays of 1751 and in the Sketches of 1774. status match: confidence >= 0.5.",
+  "sourceLabel": "Essays"
+ },
+ "rows": [
+  {
+   "id": 8000,
+   "unit": "III2.1.5",
+   "at": [
+    [
+     "t",
+     133,
+     278
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "II4.7",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "in playing on a musical instrument, an act of will is only necessary at the commencement: the train proceeds by habit without any new act of will",
+   "source": "in playing on a violin or harpsicord, is in a learner preceded by an act of will: but an artist moves his fingers with no less accuracy than celerity, without affording time for the will to interpose. An act of will is necessary at the commencement only: the train proceeds by habit without any new act of will",
+   "reason": "24 words of Kames's Essays II4.7 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 0%; Sketches 1774, 4%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "II4.7"
+  },
+  {
+   "id": 8001,
+   "unit": "III2.1.5",
+   "at": [
+    [
+     "t",
+     942,
+     1051
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "II4.7",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "to knit a stocking: every motion of the needle demands the strictest attention; and yet a girl of nine or ten",
+   "source": "to knit a stocking, every motion of the needle requires strict attention; but by practice a girl of nine or ten",
+   "reason": "15 words of Kames's Essays II4.7 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 0%; Sketches 1774, 11%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "II4.7"
+  },
+  {
+   "id": 8002,
+   "unit": "III2.2.17",
+   "at": [
+    [
+     "t",
+     0,
+     109
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I4.11",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "We have an innate sense of a common nature, not only in our own species, but in every species of animals. And",
+   "source": "We have an innate sense of a common nature, not only in our own species, but in every species of animals. And",
+   "reason": "22 words of Kames's Essays I4.11 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 5%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I4.11"
+  },
+  {
+   "id": 8003,
+   "unit": "III2.2.17",
+   "at": [
+    [
+     "t",
+     195,
+     319
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I4.11",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "a remarkable uniformity in creatures of the same kind, and a difformity, no less remarkable, in creatures of different kinds",
+   "source": "a remarkable uniformity in creatures of the same kind, and a disformity no less remarkable in creatures of different kinds",
+   "reason": "19 words of Kames's Essays I4.11 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 6%; Sketches 1774, 88%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I4.11"
+  },
+  {
+   "id": 8004,
+   "unit": "III2.3.10",
+   "at": [
+    [
+     "t",
+     88,
+     163
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I2.7.6",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "the measure of performance, and the kind, are left mostly to our own choice",
+   "source": "the measure of performance, and the kind, are left pretty much to our own choice",
+   "reason": "13 words of Kames's Essays I2.7.6 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 9%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I2.7.6"
+  },
+  {
+   "id": 8005,
+   "unit": "III2.5.5",
+   "at": [
+    [
+     "t",
+     525,
+     1016
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I2.3.11",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "his crime stares him in the face, and every accidental misfortune is in his disturbed imagination interpreted to be a punishment: “And they said one to another, We are verily guilty concerning our brother, in that we saw the anguish of his soul, when he besought us; and we would not hear: therefore is this distress come upon us. And Reuben answered them, saying, Spake I not unto you, saying, Do not sin against the child; and ye would not hear? therefore behold also his blood is required",
+   "source": "his crime stares him in the face; and every accidental misfortune is converted into a real punishment. “And they said one to another, We are verily guilty concerning our brother, in that we saw the anguish of his soul, when he besought us; and we would not hear: therefore is this distress come upon us. And Reuben answered them, saying, Spake I not unto you, saying, Do not sin against the child; and ye would not hear? therefore behold also, his blood is required",
+   "reason": "80 words of Kames's Essays I2.3.11 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 82%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I2.3.11"
+  },
+  {
+   "id": 8006,
+   "unit": "III2.5.11",
+   "at": [
+    [
+     "t",
+     35,
+     164
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I2.4.2",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "is attended with severe and never-failing punishment, more efficacious than any that have been invented to enforce municipal laws",
+   "source": "is attended with severe and never-failing punishment. In a word, there is not a characteristic of positive law which is not applicable, in the strictest sense, to these laws of our nature; with this material difference, that the sanctions of these laws are greatly more efficacious than any that have been invented to enforce municipal laws",
+   "reason": "20 words of Kames's Essays I2.4.2 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 47%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I2.4.2"
+  },
+  {
+   "id": 8007,
+   "unit": "III2.5.11",
+   "at": [
+    [
+     "t",
+     423,
+     513
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I2.4.2",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Offices of undeserved kindness, returns of good for ill, generous toils and sufferings for",
+   "source": "Offices of undeserved kindness, requital of good for evil, generous toils and sufferings for",
+   "reason": "9 words of Kames's Essays I2.4.2 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 27%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I2.4.2"
+  },
+  {
+   "id": 8008,
+   "unit": "III2.5.12",
+   "at": [
+    [
+     "t",
+     57,
+     148
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I2.4.4",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "The pain of transgressing justice, fidelity, or any duty, is much greater than the pleasure",
+   "source": "the pain of transgressing our duty is much greater than the pleasure",
+   "reason": "11 words of Kames's Essays I2.4.4 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 33%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I2.4.4"
+  },
+  {
+   "id": 8009,
+   "unit": "III2.5.12",
+   "at": [
+    [
+     "t",
+     291,
+     430
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I2.4.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Among the vices opposite to the primary virtues, the most striking moral deformity is found; among the secondary virtues, the most striking",
+   "source": "Among the vices opposite to the primary virtues, the most striking appearances of moral deformity are found; among the secondary virtues, the most striking",
+   "reason": "19 words of Kames's Essays I2.4.4 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 68%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I2.4.4"
+  },
+  {
+   "id": 8010,
+   "unit": "III2.7.5",
+   "at": [
+    [
+     "t",
+     1125,
+     1209
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I2.9.38",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "the opinions of men about right and wrong, would be as various as their faces; which",
+   "source": "the opinions of men would be as various as their faces, which",
+   "reason": "12 words of Kames's Essays I2.9.38 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 8%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I2.9.38"
+  },
+  {
+   "id": 8011,
+   "unit": "III2.7.7",
+   "at": [
+    [
+     "t",
+     1123,
+     1220
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I2.5.9",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "every man has more power, knowledge, and opportunity, to promote his own good than that of others",
+   "source": "every man has more power, knowledge, and opportunity, to promote his own good than that of others",
+   "reason": "17 words of Kames's Essays I2.5.9 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 100%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I2.5.9"
+  },
+  {
+   "id": 8012,
+   "unit": "III2.7.8",
+   "at": [
+    [
+     "t",
+     189,
+     306
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I2.3.13",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "there can be no society among creatures who prey upon each other, it was necessary to provide against mutual injuries",
+   "source": "there can be no society among creatures who prey upon one another, it was necessary, in the first place, to provide against mutual injuries",
+   "reason": "15 words of Kames's Essays I2.3.13 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 53%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I2.3.13"
+  },
+  {
+   "id": 8013,
+   "unit": "III2.7.9",
+   "at": [
+    [
+     "t",
+     91,
+     275
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I2.6.14",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "society. Mutual trust and confidence, without which society would be an uncomfortable state, enter into the character of the human species; to which the duties of veracity and fidelity",
+   "source": "society, mutual trust and confidence, without which there can be no useful society, enter into the character of the human species. Corresponding to these, are the principles of veracity and fidelity",
+   "reason": "19 words of Kames's Essays I2.6.14 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 42%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I2.6.14"
+  },
+  {
+   "id": 8014,
+   "unit": "III2.8.4",
+   "at": [
+    [
+     "t",
+     0,
+     862
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I3.21",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "With respect to instinctive actions, no person, I presume, thinks that there is any freedom: an infant applies to the nipple, and a bird builds a nest, no less necessarily than a stone falls to the ground. With respect to voluntary actions, done in order to produce some effect, the necessity is the same, tho’ less apparent at first view. The external action is determined by the will: the will is determined by desire: and desire by what is agreeable or disagreeable. Here is a chain of causes and effects, not one link of which is arbitrary, or under command of the agent: he cannot will but according to his desire: he cannot desire but according to what is agreeable or disagreeable in the objects perceived: nor do these qualities depend on his inclination or fancy; he has no power to make a beautiful woman appear ugly, nor to make a rotten carcase smell",
+   "source": "With respect to instinctive actions, no man I presume thinks there is any freedom: an infant applies to the nipple, and a bird builds a nest, no less necessarily than a stone falls to the ground. With respect to voluntary actions, the necessity is the same, tho’ less apparent at first view. The external action is determined by the will, the will is determined by desire, and desire by what is agreeable or disagreeable. Here is a chain of causes and effects, not one link of which is arbitrary, or under command of the agent. He cannot act but according to his will: he cannot will but according to his desire: he cannot desire but according to what is agreeable or disagreeable in the objects perceived. Nor do these qualities depend on his inclination or fancy: he has no power to make a beautiful woman appear ugly, nor to make a rotten carcase smell",
+   "reason": "142 words of Kames's Essays I3.21 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 5%; Sketches 1774, 85%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I3.21"
+  },
+  {
+   "id": 8015,
+   "unit": "III2.8.16",
+   "at": [
+    [
+     "t",
+     186,
+     236
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I3.29",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "the motive and the action, so far from diminishing",
+   "source": "the motive and the action, so far from diminishing",
+   "reason": "9 words of Kames's Essays I3.29 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 33%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I3.29"
+  },
+  {
+   "id": 8016,
+   "unit": "III2.8.16",
+   "at": [
+    [
+     "t",
+     328,
+     400
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I3.29",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "the virtue of the actor, and the more warm our praise. On the other hand",
+   "source": "the virtue of the actor, and the more warm our approbation. Do we not even praise one for modesty or sweetness of temper? The Deity is an object of the highest praise, for the very reason that he is necessarily good. On the other hand",
+   "reason": "14 words of Kames's Essays I3.29 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 17%; Sketches 1774, 67%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I3.29"
+  },
+  {
+   "id": 8017,
+   "unit": "III2.8.20",
+   "at": [
+    [
+     "t",
+     128,
+     482
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I3.31",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "a power to act against motives, could vary in any degree these moral sentiments. When a man commits a crime, let it be supposed that he could have resisted the prevailing motive. Why then did he not resist, instead of bringing upon himself shame and misery? The answer must be, for no other can be given, that his disposition is vitious, and that he is a",
+   "source": "a power to act against our own will. Nor can I even conceive, that such a power, supposing it real, could add any spring or force to the moral sense. When a man commits a crime, let us suppose that he could have resisted the prevailing motive. Why then did he not resist? why did he yield to the vitious motive, and bring upon himself shame and misery? The answer must be, for no other can be given, That his disposition was bad, that he is a",
+   "reason": "48 words of Kames's Essays I3.31 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 2%; Sketches 1774, 94%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I3.31"
+  },
+  {
+   "id": 8018,
+   "unit": "III2.8.23",
+   "at": [
+    [
+     "t",
+     720,
+     778
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I3.26",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "be a necessary agent, when he is conscious of the contrary",
+   "source": "be a necessary agent when he is conscious of the contrary",
+   "reason": "11 words of Kames's Essays I3.26 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 12%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I3.26"
+  },
+  {
+   "id": 8019,
+   "unit": "III2.A.1",
+   "at": [
+    [
+     "t",
+     47,
+     166
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I3.39",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "the Deity is the primary cause of all things; that with consummate wisdom he formed the great plan of government, which",
+   "source": "The Deity is the primary cause of all things. In his infinite mind he formed the great plan of government, which",
+   "reason": "17 words of Kames's Essays I3.39 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 11%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I3.39"
+  },
+  {
+   "id": 8020,
+   "unit": "III2.A.1",
+   "at": [
+    [
+     "t",
+     263,
+     431
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I3.39",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "these laws, produce a regular chain of causes and effects in the moral as well as the material world, admitting no events but what are comprehended in the original plan",
+   "source": "These laws produce a regular train of causes and effects in the moral as well as material world, bringing about those events which are comprehended in the original plan",
+   "reason": "21 words of Kames's Essays I3.39 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 30%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I3.39"
+  },
+  {
+   "id": 8021,
+   "unit": "III2.A.2",
+   "at": [
+    [
+     "t",
+     135,
+     2294
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I3.36",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "In our ordinary train of thinking, it is certain that all events appear not to us as necessary. A multitude of events seem to be under our power to cause or to prevent; and we readily make a distinction betwixt events that are necessary, i.e. that must be; and events that are contingent, i.e. that may be, or may not be. This distinction is void of truth: for all things that fall out either in the material or moral world, are, as we have seen, alike necessary, and alike the result of fixed laws. Yet, whatever conviction a philosopher may have of this, the distinction betwixt things necessary and things contingent, possesses his ordinary train of thought, as much as it possesses the most illiterate. We act universally upon that distinction: nay it is in truth the cause of all the labour, care, and industry, of mankind. I illustrate this doctrine by an example. Constant experience hath taught us, that death is a necessary event. The human frame is not made to last for ever in its present condition; and no man thinks of more than a temporary existence upon this globe. But the particular time of our death appears a contingent event. However certain it be, that the time and manner of the death of each individual is determined by a train of preceding causes, and is no less fixed than the hour of the sun’s rising or setting; yet no person is affected by this doctrine. In the care of prolonging life, we are directed by the supposed contingency of the time of death, which, to a certain term of years, we consider as depending in a great measure on ourselves, by caution against accidents, due use of food, exercise, &c. These means are prosecuted with the same diligence as if there were in fact no necessary train of causes to fix the period of life. In short, whoever attends to his own practical ideas, whoever reflects upon the meaning of the following words which occur in all languages, of things possible, contingent, that are in our power to cause or prevent; whoever, I say, reflects upon these words, will clearly see, that they suggest certain perceptions or notions repugnant to the doctrine above established of universal necessity",
+   "source": "In our ordinary train of thinking, it is certain, that all events appear not to us as necessary. A multitude of events seem to be under our power to cause or to prevent; and we readily make a distinction betwixt events that are necessary, i.e. that must be, and events that are contingent, i.e. that may be or may not be. This distinction is void of truth; for all things that fall out either in the material or moral world, are, as we have seen, alike necessary, and alike the result of fixed laws. Yet whatever may be the conviction of a philosopher, the distinction betwixt things necessary and things contingent, possesses his common train of thought, as much as those of the most illiterate. We act universally upon that distinction: nay, it is in truth the cause of all the labour, care, and industry of mankind. I illustrate this doctrine by an example. Constant experience hath taught us, that death is a necessary event. The human frame is not made to last for ever in its present condition; and no man thinks of more than a temporary existence upon this globe. But the particular time of our death appears a contingent event: however certain it be, that the time and manner of a man’s death is determined by a train of preceding causes, and is not less fixed than the hour of the sun’s rising or setting; yet no person is affected by that doctrine. In the care of prolonging life, we are directed by the supposed contingency of the time of death; which, to a certain term of years, we consider as depending in a great measure on ourselves, by caution against accidents, due use of food, exercise, &c. These means are prosecuted with the same diligence, as if there were in fact no necessary train of causes to fix the period of life. In short, whoever attends to his own practical ideas, whoever reflects upon the meaning of the following words, which occur in all languages, of things possible, contingent, that are in our power to cause or prevent; whoever, I say, reflects upon these words, will clearly see, that they suggest certain perceptions or notions, repugnant to the doctrine above established of universal necessity",
+   "reason": "366 words of Kames's Essays I3.36 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 51%; Sketches 1774, 99%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I3.36"
+  },
+  {
+   "id": 8022,
+   "unit": "III2.A.3",
+   "at": [
+    [
+     "t",
+     375,
+     476
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I3.40",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "that we are ignorant of the cause, and that, for ought we see, it might have happened or not happened",
+   "source": "that we are ignorant of the cause, and that for ought we know the event might have happened or not happened",
+   "reason": "18 words of Kames's Essays I3.40 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 12%; Sketches 1774, 76%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I3.40"
+  },
+  {
+   "id": 8023,
+   "unit": "III2.A.3",
+   "at": [
+    [
+     "t",
+     663,
+     772
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I3.40",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "With respect to contingency, future events that are variable and the cause unknown, are said to be contingent",
+   "source": "With respect to contingency, future events are said to be contingent",
+   "reason": "11 words of Kames's Essays I3.40 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 0%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I3.40"
+  },
+  {
+   "id": 8024,
+   "unit": "III2.A.4",
+   "at": [
+    [
+     "t",
+     18,
+     72
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I3.40",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "that there is no such thing in human nature as a sense",
+   "source": "that there is no such thing in nature as a sense",
+   "reason": "11 words of Kames's Essays I3.40 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 44%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I3.40"
+  },
+  {
+   "id": 8025,
+   "unit": "III2.A.4",
+   "at": [
+    [
+     "t",
+     153,
+     340
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I3.40",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "It is indeed true, that our sense of a cause is not always equally distinct: with respect to an event that happens regularly, such as summer, winter, rising or setting of the sun, we have",
+   "source": "It is indeed true, that our conviction of a cause is not always equally entire. With respect to events that happen regularly, such as summer, winter, rising and setting of the sun, we have",
+   "reason": "25 words of Kames's Essays I3.40 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 3%; Sketches 1774, 31%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I3.40"
+  },
+  {
+   "id": 8026,
+   "unit": "III2.A.4",
+   "at": [
+    [
+     "t",
+     495,
+     723
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I3.40",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "with respect to events that seldom happen, and that happen without any known cause. But with respect to no event whatever does our sense of a cause vanish altogether, and give place to a sense of things happening without a cause",
+   "source": "with respect to events that are not only irregular but that seldom fall out, such as a meteor, a water-spout, or an earthquake. But with respect to no event whatever, does our conviction of a cause vanish so entirely, as to give way to a notion of any thing happening without a cause",
+   "reason": "22 words of Kames's Essays I3.40 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 3%; Sketches 1774, 95%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I3.40"
+  },
+  {
+   "id": 8027,
+   "unit": "III2.P2.4",
+   "at": [
+    [
+     "t",
+     162,
+     257
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I2.8.5",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "a stock of simple ideas. Affection, accompanying ideas, is first directed to particular objects",
+   "source": "a stock of simple ideas. Our affections keep pace, being all directed to particular objects",
+   "reason": "9 words of Kames's Essays I2.8.5 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 27%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I2.8.5"
+  },
+  {
+   "id": 8028,
+   "unit": "III2.P2.4",
+   "at": [
+    [
+     "t",
+     1107,
+     1232
+    ]
+   ],
+   "family": "E",
+   "work": "Kames, Essays on the Principles of Morality and Natural Religion (1751; the edition of 1779)",
+   "locus": "I2.8.5",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "We refine upon the pleasures of society: we learn to submit our opinions: we affect to give preference to others; and readily",
+   "source": "We refine upon the pleasures of society, because our happiness consists chiefly in social intercourse. We learn to submit our opinions: we affect to give preference to others, and readily",
+   "reason": "22 words of Kames's Essays I2.8.5 in runs of four or more: Kames repeats his own words. Share of the passage's word 4-grams in the first editions (ECCO-TCP): Essays 1751, 84%; Sketches 1774, 100%.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: the same argument in the same words, in two of Kames's books.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "I2.8.5"
+  }
+ ]
+}

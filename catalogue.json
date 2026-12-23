@@ -744,6 +744,19 @@
       "lang": "en",
       "status": "working edition",
       "menu": "Kames, Elements of Criticism 1785"
+    },
+    {
+      "id": "kames-sketches-1788",
+      "path": "editions/kames-sketches-1788/",
+      "author": "Henry Home, Lord Kames",
+      "authorShort": "Kames",
+      "title": "Sketches of the History of Man. Considerably enlarged by the last additions and corrections of the author. In four volumes",
+      "short": "Sketches of the History of Man · 1788",
+      "imprint": "Edinburgh: printed for A. Strahan and T. Cadell, London; and for William Creech, Edinburgh, 1788",
+      "date": "1788",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "Kames, Sketches of the History of Man 1788"
     }
   ],
   "texts": [
@@ -2443,6 +2456,57 @@
       "from": "kames-criticism-1785",
       "to": "cicero-latin",
       "rows": 11
+    },
+    {
+      "path": "reuse/kames-sketches-1788__cicero-latin.json",
+      "from": "kames-sketches-1788",
+      "to": "cicero-latin",
+      "rows": 6
+    },
+    {
+      "path": "reuse/kames-sketches-1788__digest-latin.json",
+      "from": "kames-sketches-1788",
+      "to": "digest-latin",
+      "rows": 3
+    },
+    {
+      "path": "reuse/kames-sketches-1788__codex-latin.json",
+      "from": "kames-sketches-1788",
+      "to": "codex-latin",
+      "rows": 2
+    },
+    {
+      "path": "reuse/kames-sketches-1788__tacitus-latin.json",
+      "from": "kames-sketches-1788",
+      "to": "tacitus-latin",
+      "rows": 8
+    },
+    {
+      "path": "reuse/kames-sketches-1788__caesar-latin.json",
+      "from": "kames-sketches-1788",
+      "to": "caesar-latin",
+      "rows": 3
+    },
+    {
+      "path": "reuse/kames-sketches-1788__kames-essays-1779.json",
+      "from": "kames-sketches-1788",
+      "to": "kames-essays-1779",
+      "rows": 29,
+      "toLayer": "The kames-essays-1779 edition's transcription (editions/kames-essays-1779/text.json)."
+    },
+    {
+      "path": "reuse/kames-sketches-1788__kames-criticism-1785.json",
+      "from": "kames-sketches-1788",
+      "to": "kames-criticism-1785",
+      "rows": 14,
+      "toLayer": "The kames-criticism-1785 edition's transcription (editions/kames-criticism-1785/text.json)."
+    },
+    {
+      "path": "reuse/kames-sketches-1788__kames-law-tracts-1792.json",
+      "from": "kames-sketches-1788",
+      "to": "kames-law-tracts-1792",
+      "rows": 11,
+      "toLayer": "The kames-law-tracts-1792 edition's transcription (editions/kames-law-tracts-1792/text.json)."
     }
   ],
   "skeletons": [

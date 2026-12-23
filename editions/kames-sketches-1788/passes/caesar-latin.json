@@ -1,0 +1,126 @@
+{
+ "format": "nle-pass/1",
+ "edition": "kames-sketches-1788",
+ "text": "caesar-latin",
+ "date": "2026-12-22",
+ "textLayer": "The Latin Library (thelatinlibrary.com/caesar.html): De bello Gallico VI, cut by chapter by tools/transcription/ksk_reuse.py; saved in work/kames_sketches/latin/, not kept in the repository.",
+ "table": {
+  "pass": "editions/kames-sketches-1788/passes/caesar-latin.json",
+  "steps": {
+   "S": "Shared wording, English and Latin: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/ksk_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop"
+  },
+  "description": "Kames's quotations of Caesar's Gallic War (book VI). status match: confidence >= 0.5.",
+  "sourceLabel": "source (Caesar)"
+ },
+ "rows": [
+  {
+   "id": 7500,
+   "unit": "I6.31",
+   "at": [
+    [
+     "t",
+     1424,
+     1710
+    ]
+   ],
+   "family": "A",
+   "work": "Caesar, De bello Gallico",
+   "locus": "6.19",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Viri quantas pecunias ab uxoribus dotis nomine acceperunt, tantas ex suis bonis, aestimatione facta, cum dotibus communicant. Hujus omnis pecuniae conjunctim ratio habetur, fructusque servantur. Uter eorum vita superarit, ad eum pars utriusque cum fructibus superiorum temporum pervenit",
+   "source": "Viri, quantas pecunias ab uxoribus dotis nomine acceperunt, tantas ex suis bonis aestimatione facta cum dotibus communicant. Huius omnis pecuniae coniunctim ratio habetur fructusque servantur: uter eorum vita superarit, ad eum pars utriusque cum fructibus superiorum temporum pervenit",
+   "reason": "38 words of Caesar, De bello Gallico 6.19 in runs of four or more. Kames names Caesar.",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/caesar/gall6.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author or cites the place.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 7501,
+   "unit": "II1.17",
+   "at": [
+    [
+     "t",
+     1886,
+     1961
+    ]
+   ],
+   "family": "A",
+   "work": "Caesar, De bello Gallico",
+   "locus": "6.23",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Latrocinia nullam habent infamiam quae extra fines cujusque civitatis fiunt",
+   "source": "Latrocinia nullam habent infamiam, quae extra fines cuiusque civitatis fiunt",
+   "reason": "10 words of Caesar, De bello Gallico 6.23 in runs of four or more. Kames names Caesar.",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/caesar/gall6.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author or cites the place.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 7502,
+   "unit": "II1.22",
+   "at": [
+    [
+     "t",
+     1844,
+     1996
+    ]
+   ],
+   "family": "A",
+   "work": "Caesar, De bello Gallico",
+   "locus": "6.23",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "violare, fas non putant: qui, quaqua de causa, ad eos venerunt, ab injuria prohibent, sanctosque habent; iis omnium domus patent, victusque communicatur",
+   "source": "violare fas non putant; qui quacumque de causa ad eos venerunt, ab iniuria prohibent, sanctos habent, hisque omnium domus patent victusque communicatur",
+   "reason": "18 words of Caesar, De bello Gallico 6.23 in runs of four or more. Kames names Caesar.",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/caesar/gall6.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author or cites the place.",
+    "date": "2026-12-22"
+   }
+  }
+ ]
+}

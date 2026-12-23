@@ -1,0 +1,16 @@
+# Changelog: kames-sketches-1788
+
+Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
+
+## 1.0 (2026-12-23)
+
+First version. Built by `tools/transcription/ksk_data.py`, `ksk_edition.py` and `tools/convert_kames_sketches.py`.
+
+- Base: Edinburgh 1788, the third edition, published after Kames's death with his last additions and corrections, in James A. Harris's text as Liberty Fund prints it (2007), from the Online Library of Liberty XML (titles 2032, 2033, 2034). Harris's introduction, notes, double square brackets, bibliography and index are left out. Kames's notes are kept. The single square brackets of 1788 (the editor's translations of the quotations) are kept.
+- Page breaks: 1744, with the pages of 1788 and links to the John Carter Brown Library copy on archive.org. The four title pages are in the text.
+- QC: the text against the OCR of two copies of 1788 (the John Carter Brown Library copy and the ECCO film), word by word (`tools/transcription/ksk_qc.py`). 126 places where both copies agree against the text were read with 1774 (ECCO-TCP). A vocabulary screen (`ksk_slips.py`): 107 candidates read. Two readings of the whole text for slips of the XML (Claude Sonnet, then Claude Opus): 158 proposals, each read in the OCR of both copies of 1788 and, where the OCR is in doubt, in the page images; 35 accepted. 66 slips corrected in all (`provenance/PLAN.md`). Kames's quotations in Latin, French and Italian keep the spelling of 1788. A space before a note reference followed by punctuation is dropped (355).
+- Units: the prefaces, the contents and the introduction; the Preliminary Discourse; Books I-III by sketch; Book I Sketch IV and Book II Sketch VIII by section; Book III by chapter, part and section; Reid's account of Aristotle's logic by chapter and section; the Appendix of three sketches concerning Scotland. A paragraph under 300 characters joins the next. 1421 units; 735 notes.
+- Variants layer `editions`: Harris's notes on the changes between 1774, 1778 and 1788. 289 items: passages added in 1778 (190) and in 1788 (42), readings of 1774 and 1778 dropped or rewritten, titles and order of 1774. A reading of 1774 links to its page in the ECCO film of 1774. Harris's quotations of 1774 agree with the keyed text of the Dublin reprint (ECCO-TCP) in 0.92 to 1.00 of their words.
+- Reuse (`tools/transcription/ksk_reuse.py`): 478 candidates read; 76 rows kept. Latin quotations: Cicero 6, Justinian's Digest 3 and Code 2, Tacitus's Germania 8, Caesar's Gallic War 3. Kames's own books: the Essays 29, the Elements of Criticism 14, the Historical Law-Tracts 11. Rerun on the corrected text and on the final texts of the Elements and the Law-Tracts: 812 candidates, the same 76 rows.
+- Glosses: 159 English translations of the Latin (138), French (20) and Italian (1) in the text and the notes (Claude Sonnet). The passages were found by script (`tools/transcription/ksk_gloss.py`), 15 set by hand, and placed on the corrected text by `ksk_glossfix.py`.
+- No divergences and no English layer: the text is English.

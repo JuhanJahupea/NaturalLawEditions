@@ -95,6 +95,28 @@ DATING = {
         'work': "Turnbull, A Philosophical Enquiry concerning the Connexion between the Miracles and Doctrines of Jesus Christ (1731; the third edition of 1739)",
         'note': "The Enquiry first appeared in 1731, before Christianity neither false nor useless (1732). The collection holds the "
                 "third edition of 1739, later than the edition; wording added in 1739 cannot be told apart in the rows."},
+    ('kames-equity-1778', 'kames-sketches-1788'): {
+        'work': "Kames, Sketches of the History of Man (1774; the edition of 1788), a later work",
+        'note': "The edition prints the Preliminary Discourse of 1767, the first form of Book III, Sketch II of the Sketches (1774). "
+                "The collection holds the Sketches of 1788, later than the edition. The rows show where the Sketches repeat the "
+                "Discourse and the Principles of Equity; the Sketches are not a source of them."},
+    ('kames-equity-1778', 'kames-criticism-1785'): {
+        'work': "Kames, Elements of Criticism (1762; the sixth edition of 1785)",
+        'note': "Elements of Criticism first appeared in 1762, after the first edition of the Principles of Equity (1760) and before "
+                "the third (1778). The collection holds the sixth edition of 1785, later than the edition. The rows show the wording "
+                "the two books share, not which came first."},
+    ('kames-equity-1778', 'kames-essays-1779'): {
+        'work': "Kames, Essays on the Principles of Morality and Natural Religion (1751; the third edition of 1779)",
+        'note': "The Essays first appeared in 1751. The collection holds the third edition of 1779, a year later than the edition; "
+                "wording added in 1779 cannot be told apart in the rows."},
+    ('kames-equity-1778', 'kames-law-tracts-1792'): {
+        'work': "Kames, Historical Law-Tracts (1758; the fourth edition of 1792)",
+        'note': "The Law-Tracts first appeared in 1758. The collection holds the fourth edition of 1792, later than the edition; "
+                "wording added after 1778 cannot be told apart in the rows."},
+    ('kames-sketches-1788', 'kames-law-tracts-1792'): {
+        'work': "Kames, Historical Law-Tracts (1758; the fourth edition of 1792)",
+        'note': "The Law-Tracts first appeared in 1758. The collection holds the fourth edition of 1792, printed after Kames's death "
+                "in 1782 and later than the edition. The rows show the wording the two books share."},
 }
 
 
