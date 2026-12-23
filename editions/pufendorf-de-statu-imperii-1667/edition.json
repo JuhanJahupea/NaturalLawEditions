@@ -1,0 +1,199 @@
+{
+ "format": "nle-edition/1",
+ "id": "pufendorf-de-statu-imperii-1667",
+ "version": "1.0",
+ "changed": "2026-12-23",
+ "author": "Samuel Pufendorf",
+ "title": "Severini de Monzambano Veronensis De statu imperii Germanici ad Laelium fratrem, dominum Trezolani, liber unus",
+ "short": "De statu imperii Germanici · 1667",
+ "imprint": "Veronae [false imprint]: apud Franciscum Giulium, 1667",
+ "date": "1667",
+ "lang": "la",
+ "witness": {
+  "copy": "Staatsbibliothek zu Berlin, PPN575569220 (VD17 1:668379E), digitized 2008, public domain mark",
+  "contents": "The title page (image 7), the letter to Laelius (9–28), the Index capitum (29–30) and the text, eight chapters (pp. 1–234, images 31–264).",
+  "note": "Published under the name of Severinus de Monzambano. The first printing (\"Genevae, apud Petrum Columesium\", The Hague: Adriaan Vlacq, 1667) is not reachable; this is one of the 1667 printings, with a false Verona imprint that the SLUB catalogue places at Berlin. It reads \"feudum\" (III.2) and \"sana consilia\" (VIII.7) with Salomon's first printing. The page printed 168 after p. 161 is p. 162."
+ },
+ "transcription": "Vision transcription of the page images, one diplomatic file per image (texts/pufendorf-de-statu-imperii-1667/PSI67.json), every page read twice. Reading text with long s as s, line-end hyphens joined, a space after a comma, semicolon or colon, no space before a colon, semicolon, question or exclamation mark; spelling, accents, e caudata, tildes, \"ij\" and italics as printed; misprints kept. Running heads, signatures and catchwords are left out. The 15 marks of doubt the readers left were settled on the images (tools/transcription/psi_data.py, SETTLE).",
+ "text": "text.json",
+ "aliases": {},
+ "reuse": {
+  "baseTag": "Pufendorf",
+  "sourceLabel": "source",
+  "families": []
+ },
+ "viewer": {
+  "brand": "Pufendorf, De statu imperii Germanici · 1667",
+  "start": "I.1",
+  "searchPlaceholder": "Search, or go to V 12, ep, index",
+  "unitsWord": "§§",
+  "chapterWord": "Caput",
+  "citePrefix": "Severinus de Monzambano [Pufendorf], De statu imperii Germanici (\"Veronae\" 1667)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://digital.staatsbibliothek-berlin.de/werkansicht/?PPN=PPN575569220&PHYSID=PHYS_{leaf}",
+   "title": "Open the scan of the same page at the Staatsbibliothek zu Berlin (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "PSI67": {
+    "label": "Berlin copy",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^tit(?:ulus)?$",
+    "id": "Tit"
+   },
+   {
+    "re": "^ep(?:ist(?:ola)?)?$",
+    "id": "Ep"
+   },
+   {
+    "re": "^ind(?:ex)?$",
+    "id": "Index"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:1|I)[\\s.,§]+(\\d+)$",
+    "id": "I.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:2|II)[\\s.,§]+(\\d+)$",
+    "id": "II.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:3|III)[\\s.,§]+(\\d+)$",
+    "id": "III.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:4|IV)[\\s.,§]+(\\d+)$",
+    "id": "IV.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:5|V)[\\s.,§]+(\\d+)$",
+    "id": "V.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:6|VI)[\\s.,§]+(\\d+)$",
+    "id": "VI.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:7|VII)[\\s.,§]+(\\d+)$",
+    "id": "VII.{1}"
+   },
+   {
+    "re": "^(?:c(?:ap)?\\.?\\s*)?(?:8|VIII)[\\s.,§]+(\\d+)$",
+    "id": "VIII.{1}"
+   }
+  ]
+ },
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Titulus",
+   "chapterTitle": "Titulus",
+   "unitLabel": "Titulus",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Ep",
+   "label": "Epistola",
+   "chapterTitle": "Epistola ad Laelium",
+   "unitLabel": "Epistola",
+   "unitMark": "",
+   "cite": "{prefix}, letter to Laelius{page}."
+  },
+  {
+   "key": "Index",
+   "label": "Index capitum",
+   "chapterTitle": "Index capitum",
+   "unitLabel": "Index",
+   "unitMark": "",
+   "cite": "{prefix}, Index capitum{page}."
+  },
+  {
+   "key": "I",
+   "label": "Caput I",
+   "chapterTitle": "Caput I. De origine Imperii Germanici.",
+   "unitLabel": "I § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, cap. I, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II",
+   "label": "Caput II",
+   "chapterTitle": "Caput II. De Membris, ex quibus iam Imperium Germanicum componitur.",
+   "unitLabel": "II § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, cap. II, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "III",
+   "label": "Caput III",
+   "chapterTitle": "Caput III. De Origine Statuum Imperij, & quibus gradibus ad istam potentiam ascenderint.",
+   "unitLabel": "III § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, cap. III, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IV",
+   "label": "Caput IV",
+   "chapterTitle": "Caput IV. De Capite Imperii Germanici, Imperatore; ubi de Electione & Electoribus.",
+   "unitLabel": "IV § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, cap. IV, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "V",
+   "label": "Caput V",
+   "chapterTitle": "Caput V. De Potestate Imperatoris, limitata per Capitulationem, Leges atque Consuetudines Imperii, & Iura ordinum.",
+   "unitLabel": "V § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, cap. V, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "VI",
+   "label": "Caput VI",
+   "chapterTitle": "Caput VI. De Forma Imperij Germanici.",
+   "unitLabel": "VI § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, cap. VI, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "VII",
+   "label": "Caput VII",
+   "chapterTitle": "Caput VII. De viribus, & morbis Imperii Germanici.",
+   "unitLabel": "VII § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, cap. VII, § {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "VIII",
+   "label": "Caput VIII",
+   "chapterTitle": "Caput VIII. De Ratione Status Imperii Germanici.",
+   "unitLabel": "VIII § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, cap. VIII, § {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "The Present State of Germany, translated by Edmund Bohun (London, 1696; first issued 1690), the text Liberty Fund prints (ed. Michael J. Seidler, 2007), p. {page} of the 1696 print. Seidler's notes, bracketed additions and his translations of the 1706 changes are left out. Four changes he made without a mark are set back to Bohun's words (EEBO-TCP). Bohun does not translate the letter to Laelius. Sentence alignment by machine.",
+   "toggle": false
+  }
+ ]
+}

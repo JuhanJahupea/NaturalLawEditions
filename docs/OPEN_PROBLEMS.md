@@ -2,6 +2,18 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Pufendorf, *De statu imperii Germanici* "Veronae" 1667 (version 1.0, 2026-12-23)
+
+- The base is not the first printing. "Genevae, apud Petrum Columesium" 1667 (The Hague: Vlacq) was not reachable: archive.org has no copy, and MDZ, HathiTrust, Google Books and the Deutsche Digitale Bibliothek refuse this session. The Berlin printing ("Veronae, apud Franciscum Giulium" 1667) agrees with the first at the two places checked (III.2 "feudum", VIII.7 "sana"). Its place among the 1667 printings is not known.
+- VI.6 (p. 161): the print reads "liberalitate" under a blot (read twice on the image). The 1668 reprint, the German translation of 1667 and Bohun read "libertate". Kept as printed; probably a misprint.
+- I.1: the print has Germany bounded "ad Orientem Danubio, ad Meridiem Rheno". The editio posthuma has the south and the west. Bohun has "to the West by the Rhine". Kept as printed.
+- Seidler's English of the editio posthuma's changes (79 insertions, 108 variants, 69 deletions), of the letter to Laelius and of the 1706 front matter is not a layer. It is a modern editor's work, and the collection does not hold the 1706 Latin. It stays in `work/pufendorf_statu/english.json`, outside the repository. The letter to Laelius has no English.
+- Bohun's English is Liberty Fund's text. Seidler's brackets were decided by his notes and by EEBO-TCP A55717 (the 1690 issue), and four changes he made without a mark were set back to TCP. 133 smaller differences from TCP (single words, word divisions, Seidler's spelling corrections) stay, listed per unit in `provenance/english_bohun.json` (`tcp`). They were not read on a 1696 scan. The 1696 page breaks come from the XML and were not checked against a scan either.
+- The alignment is by sentence length. Bohun renders freely and adds sentences of his own. At VI.7 the alignment is one sentence off (pairs 13–15), and a flag there marks the Latin only. IV.1: Bohun does not translate the last Latin sentence, which has no English.
+- 345 translation flags from one reader (Claude Sonnet), not read again. That is 3.3 a unit, many more than the prompt expected. 44 have no English words.
+- No divergence screen was run.
+- No reuse table. The texts Pufendorf names (Tacitus, Caesar, Conring, Hippolithus a Lapide, the Golden Bull, the Peace of Osnabrück, Leopold I's capitulation) are not in the collection. Carmichael's *Supplementa* (II.8.12) and Thomasius's *Von den Mitteldingen* (H.1.3, H.1.10) name the book without shared wording; their editions have no rows for it.
+
 ## Turnbull, *Observations upon Liberal Education* 1742 (version 1.0, 2026-12-23)
 
 - Quotation marks. Moore supplies the marks Turnbull left open, and the XML does not mark them. A sample read on the film found 8 of 29 marks to be Moore's: opening marks at P1.65, P1.66, P3.1.29 and P3.3.18; closing marks at P1.33, P1.43, P3.5.26 and in the note of P3.4.23. They stay and are not told apart. A full pass on the images is open.
