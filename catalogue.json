@@ -560,6 +560,32 @@
       "lang": "de",
       "status": "working edition",
       "menu": "Pufendorf, Einleitung 1682"
+    },
+    {
+      "id": "millar-ranks-1806",
+      "path": "editions/millar-ranks-1806/",
+      "author": "John Millar",
+      "authorShort": "Millar",
+      "title": "The Origin of the Distinction of Ranks: or, an Inquiry into the Circumstances which give rise to Influence and Authority, in the different Members of Society. The fourth edition, corrected. To which is prefixed, an Account of the Life and Writings of the Author, by John Craig",
+      "short": "Origin of the Distinction of Ranks · 1806",
+      "imprint": "Edinburgh: William Blackwood; London: Longman, Hurst, Rees, & Orme, 1806",
+      "date": "1806",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "Millar, Origin of the Distinction of Ranks 1806"
+    },
+    {
+      "id": "millar-historical-view-1803",
+      "path": "editions/millar-historical-view-1803/",
+      "author": "John Millar",
+      "authorShort": "Millar",
+      "title": "An Historical View of the English Government, from the Settlement of the Saxons in Britain to the Revolution in 1688. To which are subjoined, some Dissertations connected with the History of the Government, from the Revolution to the Present Time. In four volumes",
+      "short": "Historical View of the English Government · 1803",
+      "imprint": "London: printed for J. Mawman, 1803",
+      "date": "1803",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "Millar, Historical View of the English Government 1803"
     }
   ],
   "texts": [
@@ -2088,6 +2114,26 @@
       "from": "delolme-constitution-1784",
       "to": "cicero-latin",
       "rows": 10
+    },
+    {
+      "path": "reuse/millar-ranks-1806__millar-historical-view-1803.json",
+      "from": "millar-ranks-1806",
+      "to": "millar-historical-view-1803",
+      "rows": 19,
+      "toLayer": "The millar-historical-view-1803 edition's transcription (editions/millar-historical-view-1803/text.json)."
+    },
+    {
+      "path": "reuse/millar-historical-view-1803__cicero-latin.json",
+      "from": "millar-historical-view-1803",
+      "to": "cicero-latin",
+      "rows": 2
+    },
+    {
+      "path": "reuse/millar-historical-view-1803__millar-ranks-1806.json",
+      "from": "millar-historical-view-1803",
+      "to": "millar-ranks-1806",
+      "rows": 17,
+      "toLayer": "The millar-ranks-1806 edition's transcription (editions/millar-ranks-1806/text.json)."
     }
   ],
   "skeletons": [

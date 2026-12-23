@@ -2,6 +2,27 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Millar, *An Historical View of the English Government* 1803 (version 1.0, 2026-12-22)
+
+- The base is 1803 (Liberty Fund's copy text), not 1787 as the plan's row had it. Books I and II stand in the form of 1803. The readings of 1787 and 1790 are not recorded; a layer of them could be made from the ECCO film.
+- The text is Phillips and Smith's (OLL XML), checked against the OCR of two copies of 1803. Only the places where both OCRs agree against the text, and the readers' proposals, were read on the images. A slip that the OCR of either copy shares stays.
+- Restore or keep: wording and spellings Liberty Fund changed are restored; its corrections of plain misprints are kept; the misprints of 1803 it prints are kept ("thoses", "herished", "admited"). IV.7.32 keeps its "remains", and IV.7.21 restores the print's "have occurred ... have been". The line is a judgement.
+- 1803 differs from 1787 and 1790 in places that may be misprints of 1803: "that latter district" (1787 "larger"), "public bargains" ("burdens"), "the investure", "those matters" ("latter"), "in this reign, by tending" ("which, by tending"). At Ic5.0.2 the catchword of p. 127 is "and", but p. 128 begins "a landed territory". The edition follows 1803.
+- The Latin misprints of Millar's notes are kept as 1803 prints them ("Mercatura antem, si tennis", "mentcantur", "cupictus", "roceribus", "constitutentis", "potuis"). The glosses translate the sense; their notes name some misprints. The glosses were not checked by hand.
+- Vol. I, pp. 96 and 97 are wanting in the BSB copy; they link to the copy of the Digital Library of India. Vol. II, pp. 263 and 482 were placed between their neighbours, as the OCR did not place them. Page breaks inside the contents are not marked.
+- The 17 rows of the *Ranks* table point at unit ids of `millar-ranks-1806`. They break if that edition renumbers.
+- `tools/link_editions.py` was not run.
+
+## Millar, *The Origin of the Distinction of Ranks* 1806 (version 1.0, 2026-12-22)
+
+- The base is 1806 (Liberty Fund's copy text), not 1771 or 1779 as the plan's row had it. 1779, Millar's last revision, differs from Garrett's text in 310 places, mostly spelling the 1806 printer made modern. They are listed in `work/millar_ranks/qc.json` (`r79`) and are not a layer.
+- 1806's own misprints stay where Garrett keeps them ("usuage", "descripions", "irrationibus" for Tacitus's "irritationibus", "at the same it", "not convenient" for 1779's "not inconvenient", "effect" for "affect"). Garrett's silent corrections of other 1806 misprints are kept ("logded", "beween", "fatres"). The line is a judgement.
+- Punctuation was checked only where both 1806 OCRs agree against the text. A comma or point that differs elsewhere stays (1806 "abhorrence, Mr Millar", Garrett a point).
+- The note marks are set by rule, by the place of each anchor on its 1806 page; 81 of Garrett's 235 changed. Five pages were checked on the images. 11 units hold two notes with the same mark.
+- Line-end hyphens at 1806 page breaks are dropped unless the text prints the word with a hyphen elsewhere. "whereever" (C2.1.16, C5.3.9) keeps Garrett's form: 1806 breaks it at a line end in both places.
+- The Greek (Herodotus, Aristotle, Homer) is printed with few or faulty accents, and is kept as printed.
+- `tools/link_editions.py` was not run.
+
 ## Pufendorf, *Einleitung zu der Historie der vornehmsten Reiche und Staaten* 1682 (version 1.0, 2026-12-22)
 
 - The licence: the TEI header of the DTA text (2025-02-28) gives CC BY-SA 4.0; the DTA's OAI record for the same text gives CC BY-NC 3.0. The edition follows the TEI header and distributes the text and the page transcription under CC BY-SA 4.0. The collection is for non-commercial academic use, which the NC licence also allows. The DTA was not asked.
