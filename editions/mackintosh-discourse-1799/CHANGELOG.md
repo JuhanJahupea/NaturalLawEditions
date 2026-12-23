@@ -1,0 +1,15 @@
+# Changelog: mackintosh-discourse-1799
+
+Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
+
+## 1.0 (2026-12-23)
+
+First version. Built by `tools/transcription/mvg_data.py`, `mvg_variants.py`, `mvg_edition.py` and `tools/convert_mackintosh.py`.
+
+- Base: London 1799, the second edition. Liberty Fund (2006) prints Winch's text of the *Miscellaneous Works* (1846), which the son revised; the third edition (1800) rewords the second. The text here is the keyed reprint of 1828 (Project Gutenberg 29372), which follows 1799, corrected at 112 places where both copies of 1799 agree against it, each read on the page images, and at 2 more found by the slips reading. One of four editions of the volume (`provenance/PLAN.md`).
+- Pages: the second edition's, each leaf of the Queen's University copy (archive.org `cihm_46536`) placed by its first words. The extracts from the lectures: Winch's text of the *Memoirs* (1836), with their pages.
+- QC: the text against the OCR of two copies of 1799 and against Winch, word by word (`tools/transcription/mvg_qc.py`). Two readings of the whole text for slips (Claude Sonnet, then Claude Opus), each proposal checked on the page images.
+- Units: the title page of 1799, the Discourse and the extracts from the lectures, by paragraph. A paragraph under 300 characters joins the next. 60 units; 33 notes.
+- Layer "1800 edition": 15 notes and passages that the third edition adds, as Winch quotes them, each on its place in the text. The rewording of 1800 is not recorded.
+- Reuse (`tools/transcription/mvg_reuse.py`): 61 candidates read; 16 kept. Cicero 9, the Digest 2, Montesquieu's *De l'esprit des loix* 3, Burke's *Reflections* 2.
+- Glosses: 30 English translations of the Latin (22), French (6) and Greek (2) (Claude Sonnet).

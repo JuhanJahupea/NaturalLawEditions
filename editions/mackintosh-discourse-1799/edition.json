@@ -1,0 +1,146 @@
+{
+ "format": "nle-edition/1",
+ "id": "mackintosh-discourse-1799",
+ "version": "1.0",
+ "changed": "2026-12-23",
+ "author": "James Mackintosh",
+ "title": "A Discourse on the Study of the Law of Nature and Nations; introductory to a Course of Lectures on that Science, to be commenced in Lincoln's Inn Hall, on Wednesday, Feb. 13, 1799, in pursuance of an Order of the Honourable Society of Lincoln's Inn. With extracts from the lectures",
+ "short": "Discourse on the Law of Nature and Nations · 1799",
+ "imprint": "London: printed for T. Cadell, jun. and W. Davies, in the Strand; J. Debrett, Piccadilly; and W. Clarke, Portugal Street, Lincoln's Inn, 1799. The second edition. The extracts from the lectures: Memoirs of the Life of the Right Honourable Sir James Mackintosh, edited by his son, Robert James Mackintosh, vol. I (London: Edward Moxon, 1836), pp. 111–22",
+ "date": "1799",
+ "lang": "en",
+ "witness": {
+  "copy": "The second edition: Queen's University (Kingston) copy, CIHM microfiche 46536, archive.org cihm_46536 (page links), checked against the University of Michigan copy (adiscourseonstu01mackgoog). The Memoirs: the University of Toronto copy of vol. I, archive.org memoirsoflifeofr01mackuoft (page links), checked against the New York Public Library copy (memoirslifesirj02mackgoog).",
+  "contents": "The title page; the Discourse (pp. 1–68) with its notes; the extracts from the lectures that the Memoirs print (vol. I, pp. 111–22).",
+  "note": "Winch prints the Discourse of the Miscellaneous Works (1846), which the son revised. The text here is the second edition of 1799: the reprint of 1828 keyed by Project Gutenberg (no. 29372), corrected to 1799 where both copies of 1799 agree against it and on the page images (provenance/PLAN.md). The note marks *, †, ‡ run anew on each page as in 1799. The notes that the third edition (1800) adds, which Winch quotes, are the layer “1800 edition”. The extracts from the lectures are Winch's text of the Memoirs. Left out: Winch's introduction, note on the texts, acknowledgments, chronologies, notes (arabic numbers), his additions in square brackets and the index."
+ },
+ "transcription": "The Discourse: the keyed text of 1828 (Project Gutenberg 29372), corrected on the two copies of 1799; each leaf of the Queen's copy placed in the text by its first words. The extracts: Donald Winch's text (Liberty Fund, 2006) in the Online Library of Liberty XML (title 1665), with Winch's page breaks of the Memoirs. Checked word by word against the OCR of the copies (tools/transcription/mvg_qc.py).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "D",
+   "label": "The Discourse",
+   "chapterTitle": "A Discourse on the Study of the Law of Nature and Nations",
+   "unitLabel": "Disc. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Lec",
+   "label": "Extracts from the lectures",
+   "chapterTitle": "Extracts from the lectures (Memoirs, 1836)",
+   "unitLabel": "Lect. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, extracts from the lectures (Memoirs, vol. I, 1836), ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "edition-1800",
+   "file": "layers/edition-1800.json",
+   "kind": "variants",
+   "label": "1800 edition",
+   "default": false,
+   "tooltip": "The notes and passages the third edition (1800) adds, as Winch quotes them. Green: the words before the addition. The third edition's changes of wording are not recorded.",
+   "tag": "1799",
+   "otherTag": "1800",
+   "otherLinkLabel": "",
+   "otherTitle": "addition of the third edition (1800)"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin, French and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "Mackintosh",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   },
+   {
+    "key": "R",
+    "label": "Roman law",
+    "color": "#7a5c1e",
+    "dark": "#d9b872",
+    "sourceLabel": "source (Justinian)"
+   },
+   {
+    "key": "M",
+    "label": "Montesquieu",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea",
+    "sourceLabel": "source (Montesquieu)"
+   },
+   {
+    "key": "B",
+    "label": "Burke",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0",
+    "sourceLabel": "source (Burke)"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Mackintosh, A Discourse on the Law of Nature and Nations · 1799",
+  "start": "D.1",
+  "searchPlaceholder": "Search, or go to D 12, discourse 30, lec 4",
+  "unitsWord": "paragraphs",
+  "chapterWord": "no.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the print (a short one joined to the next). The number counts the units of the division.",
+  "citeUnnumbered": "",
+  "citePrefix": "Mackintosh, A Discourse on the Study of the Law of Nature and Nations (2nd ed., London 1799)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/cihm_46536/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "DS99": {
+    "label": "1799",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/cihm_46536/page/n{leaf}/mode/1up"
+   },
+   "MEM36": {
+    "label": "Memoirs i",
+    "pageMark": "Memoirs i,",
+    "pageLink": "https://archive.org/details/memoirsoflifeofr01mackuoft/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:d(?:isc(?:ourse)?)?\\.?\\s*)?(?:¶\\s*)?(\\d+)$",
+    "id": "D.{1}"
+   },
+   {
+    "re": "^lec(?:t(?:ures?)?)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Lec.{1}"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   }
+  ]
+ }
+}
