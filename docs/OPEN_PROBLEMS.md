@@ -2,6 +2,16 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Pufendorf, *Einleitung zu der Historie der vornehmsten Reiche und Staaten* 1682 (version 1.0, 2026-12-22)
+
+- The licence: the TEI header of the DTA text (2025-02-28) gives CC BY-SA 4.0; the DTA's OAI record for the same text gives CC BY-NC 3.0. The edition follows the TEI header and distributes the text and the page transcription under CC BY-SA 4.0. The collection is for non-commercial academic use, which the NC licence also allows. The DTA was not asked.
+- The 1684 edition ("zum andern mal gedruckt und verbessert") was not collated. Its OCR (archive.org 11246842bsb) runs page for page with 1682, and a screen of it finds no events of 1683 or 1684. The revision, if any, is not identified. A collation needs the 1684 images.
+- Three §§ are numbered wrong in the print: "§. 1." for II § 12 (C.2.12), "§. 12." for VIII § 17 (C.8.17), "§. 19." for XII § 16 (C.12.16). The ids follow the sequence; the text keeps the print. Six page numbers are misprinted (142 for 242, 282 for 382, 578 for 575, 566 for 596, 790 for 799, 790 for 816); the edition gives "142 [242]".
+- The side notes come from the DTA. The second reading replaced the notes of 137 pages. Elsewhere some notes keep a space where the DTA lost a line-end hyphen ("deß mensch lichen"). The notes stand as the margin text of their §, joined with " | "; their lines are kept only in the page files.
+- The English layer leaves out Crull's dedication and his chapter XIII (Sweden), which have no German counterpart. Seidler's marks were removed by script. The alignment is by machine, and no translation flags were set.
+- The Errata are not applied. The Register keeps the DTA's spacing ("Bauren-Kriegin Teutschland").
+- `tools/link_editions.py` was not run.
+
 ## Collection (2026-12-23)
 
 - Four editions built from the OLL XML keep two spaces at most page breaks, one on each side of the marker, against the rule in `docs/FORMAT.md` (one space, before the offset): Hutcheson's *Inquiry* (207), *Passions* (279), Turnbull's *Principles* (868) and Fordyce (292). The viewer shows one space. A fix shifts every offset after each break, in the text, the layers and the reuse rows.
