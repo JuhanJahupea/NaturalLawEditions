@@ -98,7 +98,7 @@ Order proposed 2026-12-19, when group A was done, by the criteria above. Pufendo
 | 28 | 7 | Turnbull, *Observations upon Liberal Education* (1742) | London 1742 | Nothing. |
 | 29 | 36 | Turnbull, *Education for Life* (correspondence and writings) | to debate | Nothing. |
 | 30 | 27 | Pufendorf, *De statu imperii Germanici* (1667) | Geneva [The Hague] 1667 | Nothing. |
-| 31 | 35 | Pufendorf, *Einleitung zu der Historie* (1682) | Frankfurt 1682 | Nothing. |
+| 31 | 35 | Pufendorf, *Einleitung zu der Historie* (1682) | Frankfurt 1682 | Working edition 1.0, 2026-12-22 (`editions/pufendorf-einleitung-1682/`): the Deutsches Textarchiv's double-keyed text of the SLUB Dresden copy (CC BY-SA 4.0), read again against the images: 226 corrections, the side notes of 137 pages, 1 correction by hand. Pages link to the DTA images. 253 units (248 §§ in 12 chapters), 600 side notes. English: Crull's translation (London 1695) in Seidler's text (OLL), 250 units, with Crull's notes and the 1695 pages; his chapter XIII (Sweden) left out. Reuse: none. Glosses 93. |
 | 32 | 37 | Kames, *Principles of Equity* (1760) | Edinburgh 1760 | Nothing. |
 | 33 | 40 | Kames, *Historical Law-Tracts* (1758) | Edinburgh 1758 | Nothing. |
 | 34 | 21 | Millar, *Origin of the Distinction of Ranks* (1771) | London 1771 or 1779 | Nothing. |
@@ -211,6 +211,7 @@ Pilot of 2026-12-07 (`tools/transcription/pilot_score.py`, inputs in `work/pilot
 | 27 | Kames, *Essays* (English from the OLL XML) | 394 units (measured) | measured $19.10, 25 agents (no transcription; slips 1st reading $1.78 Sonnet, 2nd reading $17.27 Opus; glosses $0.06; QC and reuse read by the main session) |
 | 40 | Marcus Aurelius, *Meditations* (English from the OLL XML) | 552 units (measured) | measured $28.02, 20 agents (no transcription; builder agent $24.01 Opus; slips 1st reading $0.70 Sonnet, 2nd reading $3.27 Opus; glosses $0.04) |
 | 36 | De Lolme, *The Constitution of England* (English from the OLL XML) | 761 units (measured) | measured $30.29, 39 agents (no transcription; builder agent $24.36 Opus; slips 1st reading $1.20 Sonnet, 2nd reading $4.54 Opus; glosses $0.19) |
+| 31 | Pufendorf, *Einleitung* (DTA text checked against the images; English from the OLL XML) | 932 pages, 253 units (measured) | measured $87.13, 136 agents (no transcription; builder agent $25.08 Opus; pilot $1.35; check $26.88 Sonnet, 45 agents; verify $33.64 Opus, 86 agents, those cut off by a usage limit run again; glosses $0.19) |
 
 ## Per book
 
