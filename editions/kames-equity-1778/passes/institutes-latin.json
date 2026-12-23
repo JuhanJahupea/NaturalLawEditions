@@ -1,0 +1,126 @@
+{
+ "format": "nle-pass/1",
+ "edition": "kames-equity-1778",
+ "text": "institutes-latin",
+ "date": "2026-12-22",
+ "textLayer": "The Latin Library (thelatinlibrary.com/justinian.html): the Institutes, cut by lex by tools/transcription/justinian_sources.py; not kept in the repository.",
+ "table": {
+  "pass": "editions/kames-equity-1778/passes/institutes-latin.json",
+  "steps": {
+   "S": "Shared wording, English and Latin: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/keq_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop"
+  },
+  "description": "Kames's quotations of Justinian's Institutes, each cited in his note. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Justinian)"
+ },
+ "rows": [
+  {
+   "id": 6700,
+   "unit": "I1c4.6.2",
+   "at": [
+    [
+     "t",
+     510,
+     964
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Institutes",
+   "locus": "Inst. 2.20.11",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Longe magis legato falsa causa adjecta, non nocet: veluti cum quis ita dixerit, ‘Titio, quia me absente negotia mea curavit, stichum do, lego.’ Vel ita: ‘Titio, quia patrocinio ejus capitali crimine liberatus sum, stichum do, lego.’ Licet enim neque negotia testatoris unquam gesserit Titius, neque patrocinio ejus liberatus sit, legatum tamen valet. Sed si conditionaliter enunciata fuerit causa, aliud juris est: veluti hoc modo, ‘Titio, si negotia mea",
+   "source": "Longe magis legato falsa causa non nocet. veluti cum ita quis dixerit: TITIO, QUIA ABSENTE ME NEGOTIA MEA CURAVIT, STICHUM DO LEGO, vel ita: TITIO, QUIA PATROCINIO EIUS CAPITALI CRIMINE LIBERATUS SUM, STICHUM DO LEGO: licet enim neque negotia testatoris umquam gessit Titius neque patrocinio eius liberatus est, legatum tamen valet. sed si condicionaliter enuntiata fuerit causa, aliud iuris est. veluti hoc modo: TITIO, SI NEGOTIA MEA",
+   "reason": "55 words of Justinian, Institutes Inst. 2.20.11 in runs of four or more. Kames cites the law in his note: “§31. Instit. de legatis.”",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/institutes2.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and cites the place.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6701,
+   "unit": "IIIc1.3",
+   "at": [
+    [
+     "t",
+     462,
+     800
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Institutes",
+   "locus": "Inst. 2.1.12",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Si quis a non domino quem dominum esse crediderit, bona fide fundum emerit, vel ex donatione, aliave qualibet justa causa, aeque bona fide acceperit; naturali rationi placuit, fructus, quos percepit, ejus esse pro cultura et cura. Et ideo, si postea dominus supervenerit, et fundum vindicet, de fructibus ab eo consumptis agere non potest",
+   "source": "Si quis a non domino, quem dominum esse crederet, bona fide fundum emerit vel ex donatione aliave qua iusta causa aeque bona fide acceperit: naturali ratione placuit, fructus quos percepit eius esse pro cultura et cura. et ideo si postea dominus supervenerit et fundum vindicet, de fructibus ab eo consumptis agere non potest",
+   "reason": "50 words of Justinian, Institutes Inst. 2.1.12 in runs of four or more. Kames cites the law in his note: “§35. Instit. De rer. divisione.”",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/institutes2.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and cites the place.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 6702,
+   "unit": "IIIc2.1",
+   "at": [
+    [
+     "t",
+     308,
+     708
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Institutes",
+   "locus": "Inst. 3.15.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Non solum res in stipulatum deduci possunt, sed etiam facta; ut si stipulemur aliquid fieri vel non fieri. Et in hujusmodi stipulationibus optimum erit poenam subjicere, ne quantitas stipulationis in incerto sit, ac necesse sit actori probare quod ejus intersit. Itaque si quis, ut fiat aliquid, stipuletur; ita adjici poena debet, si ita factum non erit, tunc poenae nomine decem aureos dare spondes",
+   "source": "Non solum res in stipulatum deduci possunt, sed etiam facta: ut si stipulemur fieri aliquid vel non fieri. et in huiusmodi stipulationibus optimum erit poenam, subiicere, ne quantitas stipulationis in incerto sit ac necesse sit actori probare, quid eius intersit. itaque si quis ut fiat aliquid, stipuletur, ita adici poena debet? SI ITA FACTUM NON ERIT, TUM POENAE NOMINE DECEM AUREOS DARE SPONDES: sed si quaedam fieri, quaedam non fieri una eademque conceptione stipuletur, clausula erit huiusmodi adicienda: SI ADVERSUS EA FACTUM ERIT, SIVE QUID ITA FACTUM NON ERIT, TUNC POENAE NOMINE DECEM AUREOS DARE SPONDES",
+   "reason": "56 words of Justinian, Institutes Inst. 3.15.5 in runs of four or more. Kames cites the law in his note: “§7. Inst. De verb. oblig.”",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/justinian/institutes3.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and cites the place.",
+    "date": "2026-12-22"
+   }
+  }
+ ]
+}

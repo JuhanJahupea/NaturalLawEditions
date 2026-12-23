@@ -1,0 +1,600 @@
+{
+ "format": "nle-edition/1",
+ "id": "kames-equity-1778",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "Henry Home, Lord Kames",
+ "title": "Principles of Equity. The third edition. In two volumes",
+ "short": "Principles of Equity · 1778",
+ "imprint": "Edinburgh: printed for J. Bell and W. Creech, Edinburgh; and T. Cadell, London, 1778",
+ "date": "1778",
+ "lang": "en",
+ "witness": {
+  "copy": "Eighteenth Century Collections Online films on archive.org (page links): bim_eighteenth-century_principles-of-equity-th_kames-henry-home-lord_1778_1 and _1778_2 (1778, two volumes); bim_eighteenth-century_principles-of-equity_kames-henry-home-lord_1767 (1767, for the Preliminary Discourse, the Notandum Bene and the contents of 1767). Checked against the keyed text of 1767 in ECCO-TCP (K057664.000) and the OCR of the Edinburgh \"new edition\" of 1825 (archive.org principlesequit00kamegoog).",
+  "contents": "From the second edition (1767): the Preliminary Discourse, being an Investigation of the Moral Laws of Society (pp. 1-37 of 1767), and the Notandum Bene (p. 375). From the third edition (1778): vol. I, the title, the letter to Lord Mansfield, the prefaces to the second and the present edition, the contents, the explanation of Scotch law terms (pp. v-xxiv), the introduction (pp. 1-40), Book I, Part I, chapters I-VII (pp. 41-429); vol. II, the title, Book I, Part I, chapters VIII-IX, and Part II (pp. 1-83), Book II (pp. 84-135), Book III (pp. 136-378), the principles founded on in this work. Then the contents of the first (1760) and second (1767) editions.",
+  "note": "The text is Michael Lobban's (Liberty Fund, 2014): the third edition of 1778, with the 1778 pages he marks, preceded by the Preliminary Discourse of 1767, which the third edition left out: Kames had put it, enlarged, into his Sketches of the History of Man (1774), Book III, Sketch II (reuse table kames-sketches-1788). His text follows a later printing in many small places; 129 readings and 46 spellings of the 1778 print are restored where the films and the other witnesses show them (provenance/PLAN.md). The contents of 1778 take the 1778 page numbers. Lobban's notes on the readings of 1760 and 1767 and the extracts of his appendix are the variants layer. Left out: Lobban's introduction, note on the text, notes, bracketed additions, his essay on the editions, glossary, bibliography and index; Kames's index of 1778; the manuscript letter and paper of 1764."
+ },
+ "transcription": "Lobban's text in the Online Library of Liberty XML (title 2644), with the 1778 page breaks he marks, placed on the leaves of the films by their OCR. Small capitals as capitals. Checked word by word against two OCRs of the 1778 films (archive.org's and Tesseract's), the keyed text of 1767 and the OCR of 1825 (tools/transcription/keq_qc.py).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "PD",
+   "label": "Preliminary Discourse (1767)",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "PD.{chap} ¶ {n}",
+   "introLabel": "PD.0 ¶ {n}",
+   "cite": "{prefix}, preliminary discourse (2nd ed., 1767), chap. {chap}, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, preliminary discourse (2nd ed., 1767), ¶ {n}{page}."
+  },
+  {
+   "key": "NB",
+   "label": "Notandum bene (1767)",
+   "chapterTitle": "Notandum Bene (2nd ed., 1767)",
+   "unitLabel": "NB ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, notandum bene (2nd ed., 1767), ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Tit1",
+   "label": "Title page, vol. I",
+   "chapterTitle": "Title page, vol. I",
+   "unitLabel": "Title page, vol. I",
+   "unitMark": "",
+   "cite": "{prefix}, vol. I, title page{page}."
+  },
+  {
+   "key": "Ded",
+   "label": "Letter to Lord Mansfield",
+   "chapterTitle": "Letter to Lord Mansfield",
+   "unitLabel": "Ded. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, letter to Lord Mansfield, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Pref2",
+   "label": "Preface to the second edition",
+   "chapterTitle": "Preface to the second edition",
+   "unitLabel": "Pref. 2 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface to the second edition, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Pref3",
+   "label": "Preface to the present edition",
+   "chapterTitle": "Preface to the present edition",
+   "unitLabel": "Pref. 3 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface to the present edition, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Cn",
+   "label": "Contents",
+   "chapterTitle": "Contents",
+   "unitLabel": "Contents",
+   "unitMark": "",
+   "cite": "{prefix}, contents{page}."
+  },
+  {
+   "key": "Gl",
+   "label": "Scotch law terms",
+   "chapterTitle": "Explanation of some Scotch law terms used in this work",
+   "unitLabel": "Scotch law terms",
+   "unitMark": "",
+   "cite": "{prefix}, explanation of some Scotch law terms{page}."
+  },
+  {
+   "key": "In",
+   "label": "Introduction",
+   "chapterTitle": "Introduction",
+   "unitLabel": "Intr. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, introduction, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I",
+   "label": "Book I",
+   "chapterTitle": "Book I. Powers of a Court of Equity derived from the Principle of Justice.",
+   "unitLabel": "I ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book I, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I1",
+   "label": "Book I, Part I",
+   "chapterTitle": "Part I. Powers of a court of equity to remedy the imperfections of common law with respect to pecuniary interest, by supplying what is defective, and correcting what is wrong.",
+   "unitLabel": "I.1 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book I, part I, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I1c1",
+   "label": "Book I, Part I, Chapter I",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "I.1.1 §{chap} ¶ {n}",
+   "introLabel": "I.1.1 ¶ {n}",
+   "cite": "{prefix}, book I, part I, chap. I, sect. {chap}, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, book I, part I, chap. I, ¶ {n}{page}."
+  },
+  {
+   "key": "I1c2",
+   "label": "Book I, Part I, Chapter II",
+   "chapterTitle": "Chapter II. Powers of a Court of Equity to remedy what is imperfect in common law, with respect to protecting the weak of mind from harming themselves by unequal bargains and irrational deeds.",
+   "unitLabel": "I.1.2 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book I, part I, chap. II, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I1c3",
+   "label": "Book I, Part I, Chapter III",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "I.1.3 §{chap} ¶ {n}",
+   "introLabel": "I.1.3 ¶ {n}",
+   "cite": "{prefix}, book I, part I, chap. III, sect. {chap}, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, book I, part I, chap. III, ¶ {n}{page}."
+  },
+  {
+   "key": "I1c4",
+   "label": "Book I, Part I, Chapter IV",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "I.1.4 §{chap} ¶ {n}",
+   "introLabel": "I.1.4 ¶ {n}",
+   "cite": "{prefix}, book I, part I, chap. IV, sect. {chap}, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, book I, part I, chap. IV, ¶ {n}{page}."
+  },
+  {
+   "key": "I1c5",
+   "label": "Book I, Part I, Chapter V",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "I.1.5 §{chap} ¶ {n}",
+   "introLabel": "I.1.5 ¶ {n}",
+   "cite": "{prefix}, book I, part I, chap. V, sect. {chap}, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, book I, part I, chap. V, ¶ {n}{page}."
+  },
+  {
+   "key": "I1c6",
+   "label": "Book I, Part I, Chapter VI",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "I.1.6 §{chap} ¶ {n}",
+   "introLabel": "I.1.6 ¶ {n}",
+   "cite": "{prefix}, book I, part I, chap. VI, sect. {chap}, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, book I, part I, chap. VI, ¶ {n}{page}."
+  },
+  {
+   "key": "I1c7",
+   "label": "Book I, Part I, Chapter VII",
+   "chapterTitle": "Chapter VII. Powers of a court of equity to remedy what is imperfect in common law with respect to a process.",
+   "unitLabel": "I.1.7 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book I, part I, chap. VII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Tit2",
+   "label": "Title page, vol. II",
+   "chapterTitle": "Title page, vol. II",
+   "unitLabel": "Title page, vol. II",
+   "unitMark": "",
+   "cite": "{prefix}, vol. II, title page{page}."
+  },
+  {
+   "key": "I1c8",
+   "label": "Book I, Part I, Chapter VIII",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "I.1.8 §{chap} ¶ {n}",
+   "introLabel": "I.1.8 ¶ {n}",
+   "cite": "{prefix}, book I, part I, chap. VIII, sect. {chap}, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, book I, part I, chap. VIII, ¶ {n}{page}."
+  },
+  {
+   "key": "I1c9",
+   "label": "Book I, Part I, Chapter IX",
+   "chapterTitle": "Chapter IX. Power of a court of equity to inflict punishment, and to mitigate it.",
+   "unitLabel": "I.1.9 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book I, part I, chap. IX, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I2",
+   "label": "Book I, Part II",
+   "chapterTitle": "Part II. Powers of a court of equity to remedy the imperfection of common law with respect to matters of justice that are not pecuniary.",
+   "unitLabel": "I.2 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book I, part II, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I2c1",
+   "label": "Book I, Part II, Chapter I",
+   "chapterTitle": "Chapter I. How far a covenant or promise in favour of an absent person, is effectual.",
+   "unitLabel": "I.2.1 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book I, part II, chap. I, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I2c2",
+   "label": "Book I, Part II, Chapter II",
+   "chapterTitle": "Chapter II. Powers of a court of equity to repress immoral acts that are not pecuniary.",
+   "unitLabel": "I.2.2 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book I, part II, chap. II, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II",
+   "label": "Book II",
+   "chapterTitle": "Book II. Powers of a Court of Equity founded on the principle of Utility",
+   "unitLabel": "II ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IIc1",
+   "label": "Book II, Chapter I",
+   "chapterTitle": "Chapter I. Acts in themselves lawful reprobated in equity as having a tendency to corrupt morals.",
+   "unitLabel": "II.1 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, chap. I, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IIc2",
+   "label": "Book II, Chapter II",
+   "chapterTitle": "Chapter II. Acts and covenants in themselves innocent, prohibited in equity, because of their tendency to disturb society, and to distress its members.",
+   "unitLabel": "II.2 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, chap. II, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IIc3",
+   "label": "Book II, Chapter III",
+   "chapterTitle": "Chapter III. Regulations of commerce, and of other public concerns, rectified where wrong.",
+   "unitLabel": "II.3 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, chap. III, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IIc4",
+   "label": "Book II, Chapter IV",
+   "chapterTitle": "Chapter IV. Forms of the common law dispensed with in order to abridge law-suits.",
+   "unitLabel": "II.4 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, chap. IV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IIc5",
+   "label": "Book II, Chapter V",
+   "chapterTitle": "Chapter V. Bona fides as far as regulated by utility.",
+   "unitLabel": "II.5 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, chap. V, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IIc6",
+   "label": "Book II, Chapter VI",
+   "chapterTitle": "Chapter VI. Interposition of a court of equity in favour even of a single person to prevent mischief.",
+   "unitLabel": "II.6 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, chap. VI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IIc7",
+   "label": "Book II, Chapter VII",
+   "chapterTitle": "Chapter VII. Statutes preventive of wrong or mischief extended by a court of equity.",
+   "unitLabel": "II.7 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, chap. VII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IIC",
+   "label": "Conclusion of Book II",
+   "chapterTitle": "Conclusion of Book II. Justice and Utility compared.",
+   "unitLabel": "II.concl. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, conclusion, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "III",
+   "label": "Book III",
+   "chapterTitle": "Book III",
+   "unitLabel": "III ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IIIc1",
+   "label": "Book III, Chapter I",
+   "chapterTitle": "Chapter I. What equity rules with respect to rents levied upon an erroneous title of property.",
+   "unitLabel": "III.1 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, chap. I, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IIIc2",
+   "label": "Book III, Chapter II",
+   "chapterTitle": "Chapter II. Powers of a court of equity with respect to a conventional penalty.",
+   "unitLabel": "III.2 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, chap. II, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IIIc3",
+   "label": "Book III, Chapter III",
+   "chapterTitle": "Chapter III. What obligations and legacies transmit to heirs.",
+   "unitLabel": "III.3 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, chap. III, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IIIc4",
+   "label": "Book III, Chapter IV",
+   "chapterTitle": "Chapter IV. Arrestment and process of forthcoming.",
+   "unitLabel": "III.4 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, chap. IV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IIIc5",
+   "label": "Book III, Chapter V",
+   "chapterTitle": "Chapter V. Powers of a court of equity with relation to bankrupts.",
+   "unitLabel": "III.5 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, chap. V, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IIIc6",
+   "label": "Book III, Chapter VI",
+   "chapterTitle": "Chapter VI. Powers and faculties.",
+   "unitLabel": "III.6 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, chap. VI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IIIc7",
+   "label": "Book III, Chapter VII",
+   "chapterTitle": "Chapter VII. Of the power which officers of the law have to act extra territorium.",
+   "unitLabel": "III.7 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, chap. VII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "IIIc8",
+   "label": "Book III, Chapter VIII",
+   "chapters": true,
+   "chapterNumbers": false,
+   "introWord": "",
+   "unitMark": "¶",
+   "unitLabel": "III.8 §{chap} ¶ {n}",
+   "introLabel": "III.8 ¶ {n}",
+   "cite": "{prefix}, book III, chap. VIII, sect. {chap}, ¶ {n}{page}.",
+   "citeIntro": "{prefix}, book III, chap. VIII, ¶ {n}{page}."
+  },
+  {
+   "key": "Pr",
+   "label": "Principles founded on in this work",
+   "chapterTitle": "Principles founded on in this work",
+   "unitLabel": "Princ. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, principles founded on in this work, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Cn60",
+   "label": "Contents of 1760",
+   "chapterTitle": "Contents of the first edition (1760)",
+   "unitLabel": "Contents of 1760",
+   "unitMark": "",
+   "cite": "{prefix}, contents of the first edition (1760)."
+  },
+  {
+   "key": "Cn67",
+   "label": "Contents of 1767",
+   "chapterTitle": "Contents of the second edition (1767)",
+   "unitLabel": "Contents of 1767",
+   "unitMark": "",
+   "cite": "{prefix}, contents of the second edition (1767){page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "editions",
+   "file": "layers/editions.json",
+   "kind": "variants",
+   "label": "1760 and 1767 editions",
+   "default": false,
+   "tooltip": "Readings of the first two editions (1760, 1767), from Lobban's notes and the extracts of his appendix. Green: the 1778 sentence a note speaks of. Lobban does not record every change.",
+   "tag": "1778",
+   "otherTag": "1760 / 1767",
+   "otherLinkLabel": "scan of 1767",
+   "otherTitle": "reading of 1760 or 1767"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "Kames",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "S",
+    "label": "Kames, Sketches of the History of Man",
+    "color": "#7a3f62",
+    "dark": "#e0a3c6",
+    "sourceLabel": "Sketches"
+   },
+   {
+    "key": "E",
+    "label": "Kames, Essays",
+    "color": "#2f5d7a",
+    "dark": "#8cc0e3",
+    "sourceLabel": "Essays"
+   },
+   {
+    "key": "K",
+    "label": "Kames, Elements of Criticism",
+    "color": "#5b3f8a",
+    "dark": "#bba3e6",
+    "sourceLabel": "Elements of Criticism"
+   },
+   {
+    "key": "L",
+    "label": "Kames, Law-Tracts",
+    "color": "#3f6b3a",
+    "dark": "#9fd197",
+    "sourceLabel": "Law-Tracts"
+   },
+   {
+    "key": "R",
+    "label": "Roman law",
+    "color": "#7a5c1e",
+    "dark": "#d9b872",
+    "sourceLabel": "source (Justinian)"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Kames, Principles of Equity · 1778",
+  "start": "In.1",
+  "searchPlaceholder": "Search, or go to I.1.4.6 2, II.5 3, III.8.3 1, intr 4, pd 2 3",
+  "unitsWord": "paragraphs",
+  "chapterWord": "chap.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the print (a short one joined to the next). The number counts the units of the chapter, section or article. In a chapter with sections, §3 is section 3 and §3a1 its article 1; §0 is the chapter before its first section.",
+  "citeUnnumbered": "",
+  "citePrefix": "Kames, Principles of Equity (3rd ed., Edinburgh 1778), ed. Lobban (Liberty Fund 2014)",
+  "citePage": ", {vol}, p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bim_eighteenth-century_principles-of-equity-th_kames-henry-home-lord_1778_1/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "1767": {
+    "label": "2nd ed. 1767",
+    "pageMark": "1767",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_principles-of-equity_kames-henry-home-lord_1767/page/n{leaf}/mode/1up"
+   },
+   "I": {
+    "label": "vol. I",
+    "pageMark": "I",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_principles-of-equity-th_kames-henry-home-lord_1778_1/page/n{leaf}/mode/1up"
+   },
+   "II": {
+    "label": "vol. II",
+    "pageMark": "II",
+    "pageLink": "https://archive.org/details/bim_eighteenth-century_principles-of-equity-th_kames-henry-home-lord_1778_2/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:I|1)[\\s.,]+(?:p(?:art)?\\.?\\s*)?(?:I|1)[\\s.,]+(?:c(?:h(?:ap)?)?\\.?\\s*)?([1-9])[\\s.,]+(?:s(?:ect)?\\.?\\s*|§\\s*)?(\\d|\\da\\d|a)[\\s.,¶]+(\\d+)$",
+    "id": "I1c{1}.{2}.{3}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:I|1)[\\s.,]+(?:p(?:art)?\\.?\\s*)?(?:I|1)[\\s.,]+(?:c(?:h(?:ap)?)?\\.?\\s*)?([1-9])[\\s.,¶]+(\\d+)$",
+    "id": "I1c{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:I|1)[\\s.,]+(?:p(?:art)?\\.?\\s*)?(?:II|2)[\\s.,]+(?:c(?:h(?:ap)?)?\\.?\\s*)?([12])[\\s.,¶]+(\\d+)$",
+    "id": "I2c{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:III|3)[\\s.,]+(?:c(?:h(?:ap)?)?\\.?\\s*)?8[\\s.,]+(?:s(?:ect)?\\.?\\s*|§\\s*)?(\\d)[\\s.,¶]+(\\d+)$",
+    "id": "IIIc8.{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:III|3)[\\s.,]+(?:c(?:h(?:ap)?)?\\.?\\s*)?([1-7])[\\s.,¶]+(\\d+)$",
+    "id": "IIIc{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:II|2)[\\s.,]+(?:c(?:h(?:ap)?)?\\.?\\s*)?([1-7])[\\s.,¶]+(\\d+)$",
+    "id": "IIc{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:II|2)[\\s.,]+concl(?:usion)?\\.?[\\s.,¶]+(\\d+)$",
+    "id": "IIC.{1}"
+   },
+   {
+    "re": "^(?:pd|prelim(?:inary)?(?:\\s+discourse)?)\\.?\\s*(\\d)[\\s.,¶]+(\\d+)$",
+    "id": "PD.{1}.{2}"
+   },
+   {
+    "re": "^intr(?:o(?:duction)?)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "In.{1}"
+   },
+   {
+    "re": "^pref(?:ace)?\\.?\\s*(2|3)[\\s.,¶]+(\\d+)$",
+    "id": "Pref{1}.{2}"
+   },
+   {
+    "re": "^ded(?:ication)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Ded.{1}"
+   },
+   {
+    "re": "^princ(?:iples)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Pr.{1}"
+   },
+   {
+    "re": "^cont(?:ents)?$",
+    "id": "Cn"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit1"
+   }
+  ]
+ }
+}

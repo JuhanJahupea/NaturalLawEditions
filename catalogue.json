@@ -757,6 +757,19 @@
       "lang": "en",
       "status": "working edition",
       "menu": "Kames, Sketches of the History of Man 1788"
+    },
+    {
+      "id": "kames-equity-1778",
+      "path": "editions/kames-equity-1778/",
+      "author": "Henry Home, Lord Kames",
+      "authorShort": "Kames",
+      "title": "Principles of Equity. The third edition. In two volumes",
+      "short": "Principles of Equity · 1778",
+      "imprint": "Edinburgh: printed for J. Bell and W. Creech, Edinburgh; and T. Cadell, London, 1778",
+      "date": "1778",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "Kames, Principles of Equity 1778"
     }
   ],
   "texts": [
@@ -2506,6 +2519,52 @@
       "from": "kames-sketches-1788",
       "to": "kames-law-tracts-1792",
       "rows": 11,
+      "toLayer": "The kames-law-tracts-1792 edition's transcription (editions/kames-law-tracts-1792/text.json)."
+    },
+    {
+      "path": "reuse/kames-equity-1778__digest-latin.json",
+      "from": "kames-equity-1778",
+      "to": "digest-latin",
+      "rows": 37
+    },
+    {
+      "path": "reuse/kames-equity-1778__codex-latin.json",
+      "from": "kames-equity-1778",
+      "to": "codex-latin",
+      "rows": 1
+    },
+    {
+      "path": "reuse/kames-equity-1778__institutes-latin.json",
+      "from": "kames-equity-1778",
+      "to": "institutes-latin",
+      "rows": 3
+    },
+    {
+      "path": "reuse/kames-equity-1778__kames-sketches-1788.json",
+      "from": "kames-equity-1778",
+      "to": "kames-sketches-1788",
+      "rows": 188,
+      "toLayer": "The kames-sketches-1788 edition's transcription (editions/kames-sketches-1788/text.json)."
+    },
+    {
+      "path": "reuse/kames-equity-1778__kames-essays-1779.json",
+      "from": "kames-equity-1778",
+      "to": "kames-essays-1779",
+      "rows": 14,
+      "toLayer": "The kames-essays-1779 edition's transcription (editions/kames-essays-1779/text.json)."
+    },
+    {
+      "path": "reuse/kames-equity-1778__kames-criticism-1785.json",
+      "from": "kames-equity-1778",
+      "to": "kames-criticism-1785",
+      "rows": 12,
+      "toLayer": "The kames-criticism-1785 edition's transcription (editions/kames-criticism-1785/text.json)."
+    },
+    {
+      "path": "reuse/kames-equity-1778__kames-law-tracts-1792.json",
+      "from": "kames-equity-1778",
+      "to": "kames-law-tracts-1792",
+      "rows": 5,
       "toLayer": "The kames-law-tracts-1792 edition's transcription (editions/kames-law-tracts-1792/text.json)."
     }
   ],
