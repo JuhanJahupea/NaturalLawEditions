@@ -2,6 +2,14 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Pufendorf, *Jus feciale divinum* 1695 (version 1.1, 2026-12-23)
+
+- The English layer is Dorrington's translation (1703) as Liberty Fund prints it (OLL XML). No keyed text of Dorrington exists. The XML was checked against a Tesseract OCR of the ECCO film, not against a transcription. 8 slips were set right on the images. About 1,200 single-reading OCR differences (inserts, deletes, near-identical words) were not read, so one-letter and punctuation slips may remain. Liberty Fund's silent changes of Bible references, § labels and capitals stay.
+- The 1703 page breaks are placed from the OCR of the first lines of each page. 82 of 365 were read on the images: 76 exact, 6 one word off. The print misnumbers p. 255 (245), p. 308 (208) and pp. 338–351 (the inner forme of the sheet pp. 337–352, one too low). The English page markers take digits only, so the layer counts the pages in order and the misprints are listed in `provenance/english_dorrington.json`. Leaf 221 (p. 202) may print "203".
+- Lect and Tit have no English. Dorrington's Advertisement is his own address to the reader, not a translation of Lect, and stays outside the layer (in `work/jus_feciale_en/english.json`).
+- The alignment is by machine. Dorrington leaves out clauses and lists of Bible references (S.37, S.41, S.46, S.77, Epitome entries 17, 22, 51, 70); their Latin has no English.
+- 279 translation flags from one reading (Claude Sonnet), not read again. The 38 omission flags and the 27 of severity 3 were checked against the alignment. Three flags of severity 3 mark English that reverses the Latin (S.54, S.77, S.79). The 1703 print has the same words.
+
 ## Mackintosh, *Vindiciae Gallicae* 1791, *Letter to Pitt* 1792, *Discourse* 1799, *State of France* 1815 (version 1.0, 2026-12-23)
 
 - One Liberty Fund volume is four editions, one per writing (reasons in `editions/mackintosh-vindiciae-1791/provenance/PLAN.md`). Winch's introduction and chronologies, which tie the four together, are not in the collection.
