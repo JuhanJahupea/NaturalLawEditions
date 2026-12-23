@@ -1,0 +1,234 @@
+{
+ "format": "nle-pass/1",
+ "edition": "kames-sketches-1788",
+ "text": "cicero-latin",
+ "date": "2026-12-22",
+ "textLayer": "Perseus Digital Library (TEI, CC BY-SA 4.0) (tools/transcription/latin_sources.py).",
+ "table": {
+  "pass": "editions/kames-sketches-1788/passes/cicero-latin.json",
+  "steps": {
+   "S": "Shared wording, English and Latin: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/ksk_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop"
+  },
+  "description": "Kames's quotations of Cicero: De inventione, Pro Archia, De officiis, De fato, the letters to Atticus and to Brutus. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Cicero)"
+ },
+ "rows": [
+  {
+   "id": 5000,
+   "unit": "I4.2.72",
+   "at": [
+    [
+     "t",
+     1980,
+     2068
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Archia",
+   "locus": "23",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Graeca leguntur in omnibus fere gentibus: Latina suis finibus, exiguis sane, continentur",
+   "source": "Graeca leguntur in omnibus fere gentibus, Latina suis finibus exiguis sane continentur",
+   "reason": "12 words of Cicero, Pro Archia 23 in runs of four or more. Kames names Cicero.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi016.perseus-lat2:23/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author or cites the place.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5001,
+   "unit": "I5.51",
+   "at": [
+    [
+     "t",
+     5442,
+     5730
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad Atticum",
+   "locus": "1.16.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Biduo, per unum servum, et eum ex gladiatorio ludo, confecit totum negotium. Accersivit ad se, promisit, intercessit, dedit. Jam vero, O dii boni, rem perditam! etiam noctes certarum mulierum, atque adolescentulorum nobilium, introductiones nonnullis judicibus pro mercedis cumulo fuerunt",
+   "source": "biduo per unum servum et eum ex ludo gladiatorio confecit totum negotium; arcessivit ad se, promisit, intercessit, dedit. iam vero (o di boni, rem perditam!) etiam noctes certarum mulierum atque adulescentulorum nobilium introductiones non nullis iudicibus pro mercedis cumulo fuerunt",
+   "reason": "28 words of Cicero, Epistulae ad Atticum 1.16.5 in runs of four or more. Kames names Cicero.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi057.perseus-lat2:1.16.5/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author or cites the place.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5002,
+   "unit": "I6.6",
+   "at": [
+    [
+     "t",
+     257,
+     518
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De inventione",
+   "locus": "1.2",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Nam fuit quoddam tempus, cum in agris homines passim, bestiarum more, vagabantur, et sibi victu ferino vitam propagabant: nec ratione animi quicquam sed pleraque viribus corporis administrabant. Nondum divinae religionis non humani officii ratio colebatur. Nemo",
+   "source": "nam fuit quoddam tempus, cum in agris homines passim bestiarum modo vagabantur et sibi victu fero vitam propagabant nec ratione animi quicquam, sed pleraque viribus corporis administrabant, nondum divinae religionis, non humani officii ratio colebatur, nemo",
+   "reason": "34 words of Cicero, De inventione 1.2 in runs of four or more. Kames names Cicero.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi036.perseus-lat2:1.2/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author or cites the place.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5003,
+   "unit": "II7.1",
+   "at": [
+    [
+     "t",
+     1005,
+     1155
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.57",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Cari sunt parentes, cari liberi, propinqui, familiares; sed omnes omnium caritates patria una complexa est: pro qua quis bonus dubitet mortem oppetere",
+   "source": "Cari sunt parentes, cari liberi, propinqui, familiars, sed omnes omnium caritates patria una complexa est, pro qua quis bonus dubitet mortem oppetere",
+   "reason": "21 words of Cicero, De officiis 1.57 in runs of four or more. Kames gives the words in quotation marks without naming Cicero.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.57/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Kames quotes the text and names its author or cites the place.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5004,
+   "unit": "III2.A.6",
+   "at": [
+    [
+     "t",
+     347,
+     391
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De fato",
+   "locus": "28",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "cui si pareamus, nihil omnino agamus in vita",
+   "source": "cui si pareamus, nihil omnino agamus in vita",
+   "reason": "8 words of Cicero, De fato 28 in runs of four or more. Kames names the ignava ratio of Chrysippus, which Cicero reports in these words.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi054.perseus-lat2:28/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Kames quotes the text and names its author or cites the place.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5005,
+   "unit": "III2.P2.12",
+   "at": [
+    [
+     "t",
+     1392,
+     1538
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad Brutum",
+   "locus": "1.12.2",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Nec vero me fugit, quam sit acerbum parentum scelera filiorum poenis lui: sed hoc praeclare legibus comparatum est, ut caritas liberorum amiciores",
+   "source": "nec vero me fugit quam sit acerbum parentum scelera filiorum poenis lui; sed hoc praeclare legibus comparatum est, ut caritas liberorum amiciores",
+   "reason": "22 words of Cicero, Epistulae ad Brutum 1.12.2 in runs of four or more. Kames names Cicero.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi059.perseus-lat2:1.12.2/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Kames quotes the text and names its author or cites the place.",
+    "date": "2026-12-22"
+   }
+  }
+ ]
+}

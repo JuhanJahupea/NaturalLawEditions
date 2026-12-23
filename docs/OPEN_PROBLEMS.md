@@ -2,6 +2,20 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Kames, *Sketches of the History of Man* 1788 (version 1.0, 2026-12-23)
+
+- The base is 1788 (Liberty Fund's copy text, the edition with Kames's last additions, published after his death), not 1774 as the plan's row had it. 1774 and 1778 are present only as Harris's notes report them, and Harris does not record every change.
+- The check text of 1774 is the Dublin reprint (ECCO-TCP), not the Edinburgh print. Of 1778 only the title page was read; Harris's readings of 1778 are not checked.
+- The two 1788 copies differ at two places the readers found: I5.38 "then" (John Carter Brown) and "them" (ECCO), I6.61 "on" (John Carter Brown) and "en" (ECCO). The sense reading is taken. Other differences between the copies are not looked for.
+- II6.2 (a note): the word "by" stands only as the catchword of the page ("taken [by] / storm"). It is taken into the text.
+- A slip of the XML that both OCRs and both readers missed stays. The OCR of the John Carter Brown copy reads long s as f; 7 places where the XML confuses f and long s were found ("fit" for "sit", "fait" for "sait", "favour" for "savour"). Others may stand where both readings are words.
+- Kames's quotations keep the spelling of 1788, its misprints among them ("delunt", "établer", "Vaubhan").
+- Three statements in Harris's notes are not read by a pattern; their items show his full words. 12 variant items (titles and order of 1774) are not placed in the text.
+- Vol. II p. 439 and vol. IV p. 446 are placed between their neighbours, not matched.
+- The glosses were translated on the text before the last corrections and moved by script (`ksk_glossfix.py`). They are not checked by hand. French passages are found by a vocabulary screen (`ksk_gloss.py`); a French passage it missed has no gloss.
+- The writers Kames draws on most (Montesquieu, Hume, Robertson, Buffon, Rousseau, Raynal, the travel writers) are not in the collection. His French quotations have no source to link.
+- `tools/link_editions.py` was not run.
+
 ## Kames, *Elements of Criticism* 1785 (version 1.0, 2026-12-23)
 
 - The base is 1785, not 1762 as the plan's row had it. 1785 is Liberty Fund's copy text, the sixth edition, "with the author's last corrections and additions". 1762 serves only as a check text. Kames's revisions between 1762 and 1785 are not recorded. Jones's notes on some readings of 1762 (about 17) are left out with his other notes.

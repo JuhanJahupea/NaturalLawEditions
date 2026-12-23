@@ -1,0 +1,623 @@
+{
+ "format": "nle-edition/1",
+ "id": "kames-sketches-1788",
+ "version": "1.0",
+ "changed": "2026-12-23",
+ "author": "Henry Home, Lord Kames",
+ "title": "Sketches of the History of Man. Considerably enlarged by the last additions and corrections of the author. In four volumes",
+ "short": "Sketches of the History of Man · 1788",
+ "imprint": "Edinburgh: printed for A. Strahan and T. Cadell, London; and for William Creech, Edinburgh, 1788",
+ "date": "1788",
+ "lang": "en",
+ "witness": {
+  "copy": "John Carter Brown Library copy, archive.org sketchesofhistor01kame to sketchesofhistor04kame (page links). Checked against the Eighteenth Century Collections Online films of 1788 (bim_eighteenth-century_sketches-of-the-history-_kames-henry-home-lord_1788_1 to _4) and the keyed text of the Dublin reprint of the first edition (James Williams, 1774-75, 4 vols., ECCO-TCP K059867.001 to .004).",
+  "contents": "Vol. I: the title, the preface (pp. v-vii), the address to the reader (p. viii), the contents of the four volumes (pp. ix-xii), the introduction and the Preliminary Discourse (pp. 1-84), Book I, Sketches I-V (pp. 85-501). Vol. II: the title, Book I, Sketches VI-VII (pp. 1-154), Book II, the preface (p. 155) and Sketches I-VIII (pp. 156-467). Vol. III: the title, Book II, Sketches IX-XII (pp. 1-185), Book III, the preface (pp. 186-189) and Sketch I (pp. 190-308) with Reid's Brief Account of Aristotle's Logic (pp. 309-432). Vol. IV: the title, Book III, Sketches II-III (pp. 1-445), the Appendix of three sketches concerning Scotland (pp. 446-492).",
+  "note": "The text is James A. Harris's (Liberty Fund, 2007): the third edition of 1788, published after Kames's death with his last additions and corrections, and with English translations of the quotations added by the editor of 1788. Harris's notes on the changes between the editions (Edinburgh 1774, 1778, 1788) are the variants layer. Left out: Harris's introduction, note on the text, notes and additions in double square brackets, the contents lists of the Liberty Fund volumes, the list of Latin tags, the bibliography and the index."
+ },
+ "transcription": "Harris's text in the Online Library of Liberty XML (titles 2032, 2033, 2034), with the 1788 page breaks he marks, each placed on its leaf of the John Carter Brown copy by the OCR. Small capitals as capitals. Checked word by word against the OCR of the two 1788 copies and the keyed text of the 1774 reprint (tools/transcription/ksk_qc.py). 66 slips of the XML corrected, found by this check, a vocabulary screen and two readings for slips (Claude Sonnet, Claude Opus), each read in the print (provenance/PLAN.md).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit1",
+   "label": "Title page, vol. I",
+   "chapterTitle": "Title page (vol. I)",
+   "unitLabel": "Title page, vol. I",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Pref",
+   "label": "Preface",
+   "chapterTitle": "Preface",
+   "unitLabel": "Pref. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Read",
+   "label": "To the Reader",
+   "chapterTitle": "To the Reader",
+   "unitLabel": "To the Reader",
+   "unitMark": "",
+   "cite": "{prefix}, to the reader{page}."
+  },
+  {
+   "key": "Cn",
+   "label": "Contents",
+   "chapterTitle": "Contents",
+   "unitLabel": "Contents",
+   "unitMark": "",
+   "cite": "{prefix}, contents{page}."
+  },
+  {
+   "key": "Int",
+   "label": "Introduction",
+   "chapterTitle": "Introduction",
+   "unitLabel": "Intr. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, introduction, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "PD",
+   "label": "Preliminary Discourse",
+   "chapterTitle": "Preliminary Discourse, concerning the Origin of Men and of Languages",
+   "unitLabel": "PD ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preliminary discourse, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I1",
+   "label": "Book I, Sketch I",
+   "chapterTitle": "Progress respecting Food and Population",
+   "unitLabel": "I.1 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book I, sketch I, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I2",
+   "label": "Book I, Sketch II",
+   "chapterTitle": "Progress of Property",
+   "unitLabel": "I.2 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book I, sketch II, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I3",
+   "label": "Book I, Sketch III",
+   "chapterTitle": "Origin and Progress of Commerce",
+   "unitLabel": "I.3 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book I, sketch III, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I4",
+   "label": "Book I, Sketch IV",
+   "chapters": true,
+   "chapterWord": "sect.",
+   "unitLabel": "I.4.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book I, sketch IV, sect. {chap}, ¶ {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "I.4.0 ¶ {n}",
+   "citeIntro": "{prefix}, book I, sketch IV, introduction, ¶ {n}{page}.",
+   "chapterTitle": "Origin and Progress of Arts"
+  },
+  {
+   "key": "I5",
+   "label": "Book I, Sketch V",
+   "chapterTitle": "Manners",
+   "unitLabel": "I.5 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book I, sketch V, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Tit2",
+   "label": "Title page, vol. II",
+   "chapterTitle": "Title page (vol. II)",
+   "unitLabel": "Title page, vol. II",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "I6",
+   "label": "Book I, Sketch VI",
+   "chapterTitle": "Progress of the Female Sex",
+   "unitLabel": "I.6 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book I, sketch VI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I6A",
+   "label": "Book I, Sketch VI, Appendix",
+   "chapterTitle": "Concerning Propagation of Animals, and Care of Progeny",
+   "unitLabel": "I.6.App. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book I, sketch VI, appendix, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I7",
+   "label": "Book I, Sketch VII",
+   "chapterTitle": "Progress and Effects of Luxury",
+   "unitLabel": "I.7 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book I, sketch VII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "PrefII",
+   "label": "Book II, Preface",
+   "chapterTitle": "Book II, Preface",
+   "unitLabel": "II.Pref. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, preface, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II1",
+   "label": "Book II, Sketch I",
+   "chapterTitle": "Appetite for Society. Origin of National Societies",
+   "unitLabel": "II.1 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, sketch I, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II2",
+   "label": "Book II, Sketch II",
+   "chapterTitle": "General View of Government",
+   "unitLabel": "II.2 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, sketch II, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II3",
+   "label": "Book II, Sketch III",
+   "chapterTitle": "Different Forms of Government Compared",
+   "unitLabel": "II.3 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, sketch III, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II4",
+   "label": "Book II, Sketch IV",
+   "chapterTitle": "Progress of States from Small to Great, and from Great to Small",
+   "unitLabel": "II.4 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, sketch IV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II5",
+   "label": "Book II, Sketch V",
+   "chapterTitle": "Great and Small States Compared",
+   "unitLabel": "II.5 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, sketch V, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II6",
+   "label": "Book II, Sketch VI",
+   "chapterTitle": "War and Peace Compared",
+   "unitLabel": "II.6 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, sketch VI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II7",
+   "label": "Book II, Sketch VII",
+   "chapterTitle": "Rise and Fall of Patriotism",
+   "unitLabel": "II.7 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, sketch VII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II8",
+   "label": "Book II, Sketch VIII",
+   "chapters": true,
+   "chapterWord": "sect.",
+   "unitLabel": "II.8.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, sketch VIII, sect. {chap}, ¶ {n}{page}.",
+   "introWord": "pref.",
+   "introLabel": "II.8.0 ¶ {n}",
+   "citeIntro": "{prefix}, book II, sketch VIII, preface, ¶ {n}{page}.",
+   "chapterTitle": "Finances"
+  },
+  {
+   "key": "Tit3",
+   "label": "Title page, vol. III",
+   "chapterTitle": "Title page (vol. III)",
+   "unitLabel": "Title page, vol. III",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "II9",
+   "label": "Book II, Sketch IX",
+   "chapterTitle": "Military Branch of Government",
+   "unitLabel": "II.9 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, sketch IX, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II10",
+   "label": "Book II, Sketch X",
+   "chapterTitle": "Public Police with respect to the Poor",
+   "unitLabel": "II.10 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, sketch X, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II11",
+   "label": "Book II, Sketch XI",
+   "chapterTitle": "A Great City considered in Physical, Moral, and Political Views",
+   "unitLabel": "II.11 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, sketch XI, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II12",
+   "label": "Book II, Sketch XII",
+   "chapterTitle": "Origin and Progress of American Nations",
+   "unitLabel": "II.12 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book II, sketch XII, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "PrefIII",
+   "label": "Book III, Preface",
+   "chapterTitle": "Book III, Preface",
+   "unitLabel": "III.Pref. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, preface, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "III1",
+   "label": "Book III, Sketch I",
+   "chapters": true,
+   "chapterWord": "sect.",
+   "unitLabel": "III.1.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, sketch I, III.1.{chap} ¶ {n}{page}.",
+   "introWord": "",
+   "introLabel": "III.1.0 ¶ {n}",
+   "citeIntro": "{prefix}, book III, sketch I, introduction, ¶ {n}{page}.",
+   "chapterNumbers": false,
+   "chapterTitle": "Principles and Progress of Reason"
+  },
+  {
+   "key": "R1",
+   "label": "Reid, Aristotle's Logic, Chapter I",
+   "chapters": true,
+   "chapterWord": "sect.",
+   "unitLabel": "R1.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, sketch I, Reid's account of Aristotle's logic, chap. I, sect. {chap}, ¶ {n}{page}.",
+   "introWord": "title",
+   "introLabel": "R1.0 ¶ {n}",
+   "citeIntro": "{prefix}, book III, sketch I, Reid's account of Aristotle's logic, chap. I, introduction, ¶ {n}{page}.",
+   "chapterTitle": "Of the First Three Treatises"
+  },
+  {
+   "key": "R2",
+   "label": "Reid, Aristotle's Logic, Chapter II",
+   "chapters": true,
+   "chapterWord": "sect.",
+   "unitLabel": "R2.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, sketch I, Reid's account of Aristotle's logic, chap. II, sect. {chap}, ¶ {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "R2.0 ¶ {n}",
+   "citeIntro": "{prefix}, book III, sketch I, Reid's account of Aristotle's logic, chap. II, introduction, ¶ {n}{page}.",
+   "chapterTitle": "Remarks"
+  },
+  {
+   "key": "R3",
+   "label": "Reid, Aristotle's Logic, Chapter III",
+   "chapters": true,
+   "chapterWord": "sect.",
+   "unitLabel": "R3.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, sketch I, Reid's account of Aristotle's logic, chap. III, sect. {chap}, ¶ {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "R3.0 ¶ {n}",
+   "citeIntro": "{prefix}, book III, sketch I, Reid's account of Aristotle's logic, chap. III, introduction, ¶ {n}{page}.",
+   "chapterTitle": "Account of the First Analytics"
+  },
+  {
+   "key": "R4",
+   "label": "Reid, Aristotle's Logic, Chapter IV",
+   "chapters": true,
+   "chapterWord": "sect.",
+   "unitLabel": "R4.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, sketch I, Reid's account of Aristotle's logic, chap. IV, sect. {chap}, ¶ {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "R4.0 ¶ {n}",
+   "citeIntro": "{prefix}, book III, sketch I, Reid's account of Aristotle's logic, chap. IV, introduction, ¶ {n}{page}.",
+   "chapterTitle": "Remarks"
+  },
+  {
+   "key": "R5",
+   "label": "Reid, Aristotle's Logic, Chapter V",
+   "chapters": true,
+   "chapterWord": "sect.",
+   "unitLabel": "R5.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, sketch I, Reid's account of Aristotle's logic, chap. V, sect. {chap}, ¶ {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "R5.0 ¶ {n}",
+   "citeIntro": "{prefix}, book III, sketch I, Reid's account of Aristotle's logic, chap. V, introduction, ¶ {n}{page}.",
+   "chapterTitle": "Account of the remaining books of the Organon"
+  },
+  {
+   "key": "R6",
+   "label": "Reid, Aristotle's Logic, Chapter VI",
+   "chapters": true,
+   "chapterWord": "sect.",
+   "unitLabel": "R6.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, sketch I, Reid's account of Aristotle's logic, chap. VI, sect. {chap}, ¶ {n}{page}.",
+   "introWord": "intr.",
+   "introLabel": "R6.0 ¶ {n}",
+   "citeIntro": "{prefix}, book III, sketch I, Reid's account of Aristotle's logic, chap. VI, introduction, ¶ {n}{page}.",
+   "chapterTitle": "Reflections on the Utility of Logic, and the Means of its improvement"
+  },
+  {
+   "key": "Tit4",
+   "label": "Title page, vol. IV",
+   "chapterTitle": "Title page (vol. IV)",
+   "unitLabel": "Title page, vol. IV",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "III2",
+   "label": "Book III, Sketch II",
+   "chapters": true,
+   "chapterWord": "part I, sect.",
+   "unitLabel": "III.2.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, sketch II, III.2.{chap} ¶ {n}{page}.",
+   "introWord": "",
+   "introLabel": "III.2.0 ¶ {n}",
+   "citeIntro": "{prefix}, book III, sketch II, introduction, ¶ {n}{page}.",
+   "chapterNumbers": false,
+   "chapterTitle": "Principles and Progress of Morality"
+  },
+  {
+   "key": "III3",
+   "label": "Book III, Sketch III",
+   "chapters": true,
+   "chapterWord": "chap.",
+   "unitLabel": "III.3.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, book III, sketch III, III.3.{chap} ¶ {n}{page}.",
+   "introWord": "",
+   "introLabel": "III.3.0 ¶ {n}",
+   "citeIntro": "{prefix}, book III, sketch III, introduction, ¶ {n}{page}.",
+   "chapterNumbers": false,
+   "chapterTitle": "Principles and Progress of Theology"
+  },
+  {
+   "key": "S1",
+   "label": "Appendix, Sketch I",
+   "chapterTitle": "Scotch Entails considered in Moral and Political Views",
+   "unitLabel": "App.1 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, appendix, sketch I, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "S2",
+   "label": "Appendix, Sketch II",
+   "chapterTitle": "Government of Royal Boroughs in Scotland",
+   "unitLabel": "App.2 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, appendix, sketch II, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "S3",
+   "label": "Appendix, Sketch III",
+   "chapterTitle": "Plan for improving and preserving in order the Highways in Scotland",
+   "unitLabel": "App.3 ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, appendix, sketch III, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "editions",
+   "file": "layers/editions.json",
+   "kind": "variants",
+   "label": "1774 and 1778 editions",
+   "default": false,
+   "tooltip": "Changes between the editions of 1774, 1778 and 1788, from Harris's notes. Green: a passage added in 1778 or 1788, or rewritten. Struck through: a reading of 1774 or 1778 that 1788 drops. Harris does not record every change.",
+   "tag": "1788",
+   "otherTag": "1774 / 1778",
+   "otherLinkLabel": "1774 page",
+   "otherTitle": "reading of 1774 (or of 1774 and 1778) that the later text drops"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin, French and Italian in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "Kames",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "E",
+    "label": "Kames, Essays",
+    "color": "#2f5d7a",
+    "dark": "#8cc0e3",
+    "sourceLabel": "Essays"
+   },
+   {
+    "key": "K",
+    "label": "Kames, Elements of Criticism",
+    "color": "#5b3f8a",
+    "dark": "#bba3e6",
+    "sourceLabel": "Elements of Criticism"
+   },
+   {
+    "key": "L",
+    "label": "Kames, Law-Tracts",
+    "color": "#3f6b3a",
+    "dark": "#9fd197",
+    "sourceLabel": "Law-Tracts"
+   },
+   {
+    "key": "R",
+    "label": "Roman law",
+    "color": "#7a5c1e",
+    "dark": "#d9b872",
+    "sourceLabel": "source (Justinian)"
+   },
+   {
+    "key": "A",
+    "label": "Tacitus and Caesar",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Kames, Sketches of the History of Man · 1788",
+  "start": "Int.1",
+  "searchPlaceholder": "Search, or go to I.4.2.10, II.8.3.2, III.2.P2.5, PD 12, pref 2",
+  "unitsWord": "paragraphs",
+  "chapterWord": "sect.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the print (a short one joined to the next). The number counts the units of the sketch or section.",
+  "citeUnnumbered": "",
+  "citePrefix": "Kames, Sketches of the History of Man (3rd ed., Edinburgh 1788)",
+  "citePage": ", {vol}, p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/sketchesofhistor01kame/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "V1": {
+    "label": "vol. I",
+    "pageMark": "vol. I",
+    "pageLink": "https://archive.org/details/sketchesofhistor01kame/page/n{leaf}/mode/1up"
+   },
+   "V2": {
+    "label": "vol. II",
+    "pageMark": "vol. II",
+    "pageLink": "https://archive.org/details/sketchesofhistor02kame/page/n{leaf}/mode/1up"
+   },
+   "V3": {
+    "label": "vol. III",
+    "pageMark": "vol. III",
+    "pageLink": "https://archive.org/details/sketchesofhistor03kame/page/n{leaf}/mode/1up"
+   },
+   "V4": {
+    "label": "vol. IV",
+    "pageMark": "vol. IV",
+    "pageLink": "https://archive.org/details/sketchesofhistor04kame/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:s(?:k(?:etch)?)?\\.?\\s*)?4[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "I4.{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:s(?:k(?:etch)?)?\\.?\\s*)?4[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)$",
+    "id": "I4.{1}.1"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:s(?:k(?:etch)?)?\\.?\\s*)?8[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "II8.{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:s(?:k(?:etch)?)?\\.?\\s*)?8[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)$",
+    "id": "II8.{1}.1"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:s(?:k(?:etch)?)?\\.?\\s*)?1[\\s.,]+([0-9A-Za-z]+)[\\s.,¶]+(\\d+)$",
+    "id": "III1.{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:s(?:k(?:etch)?)?\\.?\\s*)?2[\\s.,]+([0-9A-Za-z]+)[\\s.,¶]+(\\d+)$",
+    "id": "III2.{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:s(?:k(?:etch)?)?\\.?\\s*)?3[\\s.,]+([0-9A-Za-z]+)[\\s.,¶]+(\\d+)$",
+    "id": "III3.{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:1|I)[\\s.,]+(?:s(?:k(?:etch)?)?\\.?\\s*)?([1-7])[\\s.,¶]+(\\d+)$",
+    "id": "I{1}.{2}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:2|II)[\\s.,]+(?:s(?:k(?:etch)?)?\\.?\\s*)?([1-9]|1[0-2])[\\s.,¶]+(\\d+)$",
+    "id": "II{1}.{2}"
+   },
+   {
+    "re": "^R([1-6])[\\s.,]+(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "R{1}.{2}.{3}"
+   },
+   {
+    "re": "^(?:app(?:endix)?\\.?\\s*)?S([1-3])[\\s.,¶]+(\\d+)$",
+    "id": "S{1}.{2}"
+   },
+   {
+    "re": "^pd\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "PD.{1}"
+   },
+   {
+    "re": "^intr(?:o(?:duction)?)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Int.{1}"
+   },
+   {
+    "re": "^pref(?:ace)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Pref.{1}"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit1"
+   },
+   {
+    "re": "^cont(?:ents)?$",
+    "id": "Cn"
+   }
+  ]
+ }
+}
