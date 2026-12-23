@@ -7,6 +7,7 @@
 #    "Benevolo lectori"): the paragraphs of the front matter. <book>.<chapter>.<§> for the numbered paragraphs: I.2.7 = Book I,
 #    chapter 2, § 7; in TRV21 XVIII.1.3 = De fide, disputation XVIII, section 1, § 3 (De charitate, disputation XIII, "Sectio
 #    ultima" = section 9, as Carnegie numbers it). <book>.0.n: the paragraphs of a book's or a disputation's introduction.
+#    <book>.<chapter>.0: the text a chapter or section prints before its § 1 (TRV21 XIII.4, XIII.6), unnumbered.
 #    An unnumbered paragraph inside a § stays in that unit.
 #  - Kept: the chapters Liberty Fund prints (KEEP). The leaves where a kept chapter begins or ends carry text of omitted
 #    chapters: that text is left out. A gap in the scans also ends the current unit.
@@ -89,12 +90,13 @@ def join_breaks(lines):
     return out
 # ---------- structure ----------
 BODY = re.compile(r'^(?:<i>)?[A-ZÆŒ]{2,}[a-zſæœ]*[,.;:]?\s+(?:<i>)?[a-zſæœęàèìòùáéíóúãẽĩõũ&]')
-# The units number the §§ of a chapter in order, as Carnegie does ("The Latin text incorrectly has '34'"); the printed number,
+# The units number the §§ of a chapter in order, as Carnegie does ("The Latin text incorrectly has '34'"; LEG12 II.6.19-24 and
+# II.14.18-19 excepted, where Carnegie divides and joins §§: editions/suarez-de-legibus-1612/provenance/PLAN.md); the printed number,
 # where it differs, opens the unit's margin. Paragraphs the print leaves unnumbered where a number is missing get one (PROMOTE:
 # scan, body line of the <<P>> marker, counted from 0): LEG12 II.5 § 6, VII.3 § 4, VII.8 §§ 2-3; DFI13 III.5 § 13 (Carnegie's
 # § 14 "The same point is proved in connexion with divine law" is the print's 13; its 13 begins at "Quę omnia rectê confirmant").
 PROMOTE = {'LEG12': {(129, 109), (791, 44), (815, 36), (815, 96)}, 'DFI13': {(260, 63)}}
-PRINTED = {}; NPROM = [0]
+PRINTED = {}; NPROM = [0]; NPRE = []
 blocks = collections.OrderedDict(); NUMBERED = set(); titles = {}; problems = []; MARG = []; MBASE = 0xF8000
 def put(k, text, s, printed):
     x = blocks.setdefault(k, {'raw': [], 'pages': []})
@@ -159,6 +161,8 @@ for p in load(VOL, TID):
             else: problems.append('scan %d: marker %s' % (s, st))
             continue
         if not st: continue
+        if cur is None and mode == 'TEXT' and chap and para == 0 and kept(book, chap):   # text before § 1: unit <chapter>.0
+            cur = '%s.%d.0' % (book, chap); NPRE.append(cur)
         if cur is None and mode != 'H': pend = []; continue
         if mode == 'H':
             if BODY.match(st) and titles[tkey]: mode = 'TEXT'
@@ -167,8 +171,10 @@ for p in load(VOL, TID):
                 if titles[tkey].count('\n') > 8: problems.append('scan %d: heading %s runs long' % (s, tkey))
                 continue
         if mode == 'TEXT' and cur is None:
-            if chap is not None and kept(book, chap): problems.append('scan %d: text before § 1 of %s.%s: %s' % (s, book, chap, st[:40]))
-            pend = []; continue
+            if chap and para == 0 and kept(book, chap): cur = '%s.%d.0' % (book, chap); NPRE.append(cur)
+            else:
+                if chap is not None and kept(book, chap): problems.append('scan %d: text before § 1 of %s.%s: %s' % (s, book, chap, st[:40]))
+                pend = []; continue
         if cur == 'Tit': put(cur, ln, s, printed); continue
         if pend:
             ids = ''.join(chr(MBASE + len(MARG) + q) for q in range(len(pend)))
@@ -229,7 +235,7 @@ for k, x in blocks.items():
 # ---------- checks ----------
 seq = collections.defaultdict(list)
 for x in secs:
-    if x['kind'] == 'section' and x['chap'] != '0': seq[x['book'] + '.' + x['chap']].append(int(x['para']))
+    if x['kind'] == 'section' and x['chap'] != '0' and x['para'] != '0': seq[x['book'] + '.' + x['chap']].append(int(x['para']))
 for ch, ns in seq.items():
     if ns != list(range(1, len(ns) + 1)): problems.append('%s: § %s' % (ch, ns))
 for x in secs:
@@ -238,6 +244,6 @@ ids = [x['id'] for x in secs]; dup = sorted({i for i in ids if ids.count(i) > 1}
 json.dump({'sections': secs, 'rows': [], 'titles': titles, 'problems': problems}, open(OUT, 'w'), ensure_ascii=False, indent=1)
 print(VOL, len(secs), 'units', dict(collections.Counter(x['book'] for x in secs)), 'duplicates', dup)
 print('chapters', sorted(seq, key=lambda c: (c.split('.')[0], int(c.split('.')[1]))))
-print('side notes', len(MARG), 'joined breaks', NJOIN[0], 'titles', len(titles), 'promoted', NPROM[0], 'renumbered', len(PRINTED))
+print('side notes', len(MARG), 'joined breaks', NJOIN[0], 'titles', len(titles), 'promoted', NPROM[0], 'renumbered', len(PRINTED), 'before § 1', NPRE)
 L = sorted(len(re.sub(r'<[^>]+>', '', x['html'])) for x in secs); print('length min/median/max', L[0], L[len(L) // 2], L[-1])
 print('problems:', len(problems)); [print(' ', m) for m in problems]

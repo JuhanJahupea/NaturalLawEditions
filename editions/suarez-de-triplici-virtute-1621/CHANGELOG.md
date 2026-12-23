@@ -2,6 +2,13 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.3 (2026-12-23)
+
+- New units XIII.4.0 and XIII.6.0: the paragraphs that sections XIII.4 and XIII.6 print before § 1 ("Fuit error Gentilium", with its side note citing Molina; "Distinguenda sunt tria genera personarum"). `tools/transcription/suarez_data.py` left out text before the first § of a section. It now makes it the unit `<section>.0`, unnumbered. No other section of the three editions has such text. 166 units. No unit id changes, and the other units' text does not change: every reuse row, divergence and gloss still matches its passage.
+- English layer (`layers/english.json`, new): the Carnegie translation (1944) as Liberty Fund prints it, ed. Thomas Pink (2015); source and method as in the *De legibus* changelog (1.2). 165 of 166 units with English: Lect.3 has none, since the translation leaves out the last paragraph of Álvarez's address. 907 groups (523 one to one); 315 subheadings and Suárez's own 15 notes (marked "*") as the units' notes. Left out: 123 notes of the translators and of Pink, 243 bracketed references and 13 gap marks. Kept, in their brackets: 354 words the translators supply.
+- Translation flags: 46 in 39 units (mistranslation 30, shift 12, terminology 3, omission 1; severity 1: 15, 2: 29, 3: 2; severity 1: worth knowing; 2: changes the sense of the sentence; 3: changes the doctrine or an argument). Readers and method as in the *De legibus* changelog. XIII.4.0 and XIII.6.0 came after the batches; Claude Opus read them with the same prompt and found nothing to flag. Machine judgements, not checked by hand.
+- The reuse tables do not change.
+
 ## 1.2 (2026-12-22)
 
 - Reuse tables against Bellarmine (`tools/transcription/suarez_shared.py trvb`, every candidate read by Claude Sonnet in `suarez_merge.py`; 10 candidates, 9 kept): *De laicis* (Paris 1620) 5 rows (4 match, 1 possible); the *Tractatus de potestate summi pontificis* (1610) 4 (possible). Each row links to the unit of the Bellarmine edition it comes from.

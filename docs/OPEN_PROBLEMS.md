@@ -2,6 +2,15 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
+## Suárez, *De legibus* 1612, *Defensio fidei* 1613, *De triplici virtute* 1621 (versions 1.2, 1.3, 1.3, 2026-12-23)
+
+- The English layer is the Carnegie translation (1944) as Liberty Fund prints it (OLL XML, ed. Pink 2015, with his silent corrections). The Lyon print of *De triplici virtute* is the Latin base; Carnegie translated the Coimbra print of the same year. A difference between the two prints can show as a translation flag.
+- The alignment is by machine. 30 groups drawn at random were right. *De legibus* II.6.19–24 and II.14.18–19, where Carnegie divides and joins §§, are aligned across each run. Lect.3 of *De triplici virtute* has no English: the translation leaves it out.
+- 306 translation flags from one reading (Claude Sonnet), not read again. The 15 of severity 3 were checked against the alignment. They include English that reverses the Latin: *De legibus* VII.4.7 (the negation lost), VII.18.18 ("when the prince has no knowledge" for "quando scientia principis interuenit"), *Defensio fidei* III.23.9 (the Pope deprived, not the king). The dateline of the *Defensio* dedication (Ded.2: Latin 1612, English 1613) is flagged and left as printed.
+- The words the translators supply stay in their square brackets (1,502 + 157 + 354). Their references, corrections of references and notes are left out.
+- Units with n "0" in a section (XIII.4.0, XIII.6.0) are cited "sect. 4, § 0" and labelled "XIII.4 § 0": the division's `unitLabel` and `cite` have no form for text before § 1.
+- Transcription: the flags quote two word breaks left in the Latin, "consuetu dini" (*De legibus* VII.4.7) and "RegioDo minio" (*Defensio fidei* III.23.9). Others of the kind may remain.
+
 ## Pufendorf, *Jus feciale divinum* 1695 (version 1.1, 2026-12-23)
 
 - The English layer is Dorrington's translation (1703) as Liberty Fund prints it (OLL XML). No keyed text of Dorrington exists. The XML was checked against a Tesseract OCR of the ECCO film, not against a transcription. 8 slips were set right on the images. About 1,200 single-reading OCR differences (inserts, deletes, near-identical words) were not read, so one-letter and punctuation slips may remain. Liberty Fund's silent changes of Bible references, § labels and capitals stay.

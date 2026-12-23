@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "suarez-de-triplici-virtute-1621",
- "version": "1.2",
- "changed": "2026-12-22",
+ "version": "1.3",
+ "changed": "2026-12-23",
  "author": "Francisco Suárez",
  "title": "Opus de triplici virtute theologica, fide, spe, et charitate (selections)",
  "short": "De triplici virtute · 1621",
@@ -99,6 +99,14 @@
    "label": "Translations",
    "default": true,
    "tooltip": "English translations of the Greek in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "english",
+   "file": "layers/english.json",
+   "kind": "translation",
+   "label": "English",
+   "panelNote": "Selections from Three Works, translated by Gwladys L. Williams, Ammi Brown and John Waldron, with certain revisions by Henry Davis, S.J. (Carnegie Endowment for International Peace, 1944), the text Liberty Fund prints (ed. Thomas Pink, 2015), p. {page}. A modern translation, used under the collection's academic and fair-use terms. The translation leaves out the last paragraph of Álvarez's address to the readers (Lect.3). Left out: Pink's introduction and notes, the translators' notes, and their bracketed references; the words they supply for the sense stand in square brackets. Notes: the translators' renderings of Suárez's side notes, and Suárez's own notes (*). Sentence alignment by machine.",
+   "toggle": false
   }
  ],
  "reuse": {
@@ -144,7 +152,7 @@
   "unitsWord": "§§",
   "chapterWord": "Sectio",
   "unnumberedLabel": "no number in the print",
-  "unnumberedTitle": "The print numbers the §§ of a chapter in the margin. The front matter and most introductions have no numbers: the unit number counts their paragraphs.",
+  "unnumberedTitle": "The print numbers the §§ of a chapter in the margin. The front matter and most introductions have no numbers: the unit number counts their paragraphs. § 0 is the text a section prints before its § 1 (XIII.4, XIII.6).",
   "citeUnnumbered": "",
   "citePrefix": "Suárez, De triplici virtute (Lyon 1621)",
   "citePage": ", p. {printed}",
