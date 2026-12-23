@@ -1,0 +1,68 @@
+{
+ "format": "nle-edition/1",
+ "id": "turnbull-correspondence-1718",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "George Turnbull",
+ "title": "Correspondence, 1718–1741",
+ "short": "Correspondence, 1718–1741",
+ "imprint": "Manuscripts: British Library, Edinburgh University Library, National Library of Ireland (microfilm); first printed by Stewart and Wood, 2014",
+ "date": "1718–1741",
+ "lang": "en",
+ "witness": {
+  "copy": "No scan: the letters are in the British Library (Add. MS 4465, 6190, 4319), Edinburgh University Library (La. II. 91) and the National Library of Ireland (microfilm n. 4082). The source of each letter is in its title.",
+  "contents": "Twenty letters of Turnbull, 1718–1741: to John Toland (1), Viscount Molesworth (2–4), Charles Mackie (5–13), Alexander Gordon (14) and Thomas Birch (15–20), with Andrew Millar's postscript to letter 15 (Education for Life, pp. 3–41).",
+  "note": "The text is Stewart and Wood's transcription (Liberty Fund, 2014), its first printing. They keep Turnbull's spelling and punctuation, expand contractions, print superscripts on the line, and put their supplements of letters, words and punctuation in angle brackets; these are kept as printed. The address, the place and date (the date in the editors' standard form) and the salutation stand as the editors print them at the head of each letter. Left out: the editors' introduction, notes and additions in square brackets to Turnbull's notes, and the other pieces of the volume (editions/turnbull-correspondence-1718/provenance/PLAN.md). The editors' conjectures in square brackets (an addressee, a place) are left out of the text and kept in the letter's title."
+ },
+ "transcription": "Stewart and Wood's text in the Online Library of Liberty XML (title 2830, Turnbull_1640.xml). No scan to check it against; read for slips (tools/transcription/SLIPS_PROMPT_TEL.md).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "L",
+   "label": "Letters",
+   "chapters": true,
+   "chapterNumbers": false,
+   "unitLabel": "L.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, letter {chap}, ¶ {n}.",
+   "introWord": "",
+   "introLabel": "L.0 ¶ {n}",
+   "citeIntro": "{prefix}, letter {chap}, ¶ {n}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin in the text. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "viewer": {
+  "brand": "Turnbull, Correspondence, 1718–1741",
+  "start": "L.1.1",
+  "searchPlaceholder": "Search, or go to letter 5, 15.2",
+  "unitsWord": "paragraphs",
+  "chapterWord": "letter",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the text (a short one joined to the next). The number counts the units of the division or letter.",
+  "citeUnnumbered": "",
+  "citePrefix": "Turnbull, Correspondence 1718–1741, ed. M. A. Stewart and Paul Wood, Education for Life (Liberty Fund 2014)",
+  "citePage": "",
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "goto": [
+   {
+    "re": "^(?:l(?:etter)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "L.{1}.{2}"
+   },
+   {
+    "re": "^(?:l(?:etter)?\\.?\\s*)?(\\d+)$",
+    "id": "L.{1}.1"
+   }
+  ],
+  "volumes": {}
+ }
+}

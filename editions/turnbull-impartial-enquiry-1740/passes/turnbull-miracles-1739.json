@@ -1,0 +1,82 @@
+{
+ "format": "nle-pass/1",
+ "edition": "turnbull-impartial-enquiry-1740",
+ "text": "turnbull-miracles-1739",
+ "date": "2026-12-22",
+ "textLayer": "The collection's edition turnbull-miracles-1739 (editions/turnbull-miracles-1739/text.json).",
+ "table": {
+  "pass": "editions/turnbull-impartial-enquiry-1740/passes/turnbull-miracles-1739.json",
+  "steps": {
+   "S": "Shared wording, English and Latin: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/tel_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop"
+  },
+  "description": "Turnbull's reuse of his Philosophical Enquiry concerning the Connexion betwixt the Doctrines and Miracles of Jesus Christ. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Turnbull)"
+ },
+ "rows": [
+  {
+   "id": 9000,
+   "unit": "E.42",
+   "at": [
+    [
+     "t",
+     155,
+     206
+    ]
+   ],
+   "family": "T",
+   "work": "Turnbull, A Philosophical Enquiry concerning the Connexion betwixt the Doctrines and Miracles of Jesus Christ (1731; the 3rd ed. of 1739)",
+   "locus": "P2.7.2",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "the fig-tree, and sending the devils into the swine",
+   "source": "the fig-tree, and sending the Devils into the swine",
+   "reason": "10 words shared with Turnbull, A Philosophical Enquiry concerning the Connexion betwixt the Doctrines and Miracles of Jesus Christ P2.7.2 in runs of four or more. Turnbull repeats his answer of the Philosophical Enquiry on the two hurtful miracles, the fig-tree and the swine.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Read with both passages: Turnbull repeats his answer of the Philosophical Enquiry on the two hurtful miracles, the fig-tree and the swine.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "P2.7.2"
+  },
+  {
+   "id": 9001,
+   "unit": "E.42",
+   "at": [
+    [
+     "t",
+     415,
+     456
+    ]
+   ],
+   "family": "T",
+   "work": "Turnbull, A Philosophical Enquiry concerning the Connexion betwixt the Doctrines and Miracles of Jesus Christ (1731; the 3rd ed. of 1739)",
+   "locus": "P2.7.2",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "of his power to curse as well as to bless",
+   "source": "of his power to curse as well as to bless",
+   "reason": "10 words shared with Turnbull, A Philosophical Enquiry concerning the Connexion betwixt the Doctrines and Miracles of Jesus Christ P2.7.2 in runs of four or more. Turnbull repeats his answer of the Philosophical Enquiry on the two hurtful miracles, the fig-tree and the swine.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Read with both passages: Turnbull repeats his answer of the Philosophical Enquiry on the two hurtful miracles, the fig-tree and the swine.",
+    "date": "2026-12-22"
+   },
+   "toUnit": "P2.7.2"
+  }
+ ]
+}

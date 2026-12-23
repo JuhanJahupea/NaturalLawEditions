@@ -1,0 +1,54 @@
+{
+ "format": "nle-pass/1",
+ "edition": "turnbull-christianity-1732",
+ "text": "cicero-latin",
+ "date": "2026-12-22",
+ "textLayer": "Perseus Digital Library (TEI, CC BY-SA 4.0); The Latin Library for De legibus (tools/transcription/latin_sources.py).",
+ "table": {
+  "pass": "editions/turnbull-christianity-1732/passes/cicero-latin.json",
+  "steps": {
+   "S": "Shared wording, English and Latin: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/tel_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop"
+  },
+  "description": "Turnbull's quotations of Cicero, read against the Latin text. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Cicero)"
+ },
+ "rows": [
+  {
+   "id": 5000,
+   "unit": "E.28",
+   "at": [
+    [
+     "t",
+     392,
+     443
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Tusculanae disputationes",
+   "locus": "3.2",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "sic restinguimus ut nusquam naturae, lumen appareat",
+   "source": "sic restinguimus, ut nusquam naturae lumen appareat",
+   "reason": "7 words of Cicero, Tusculanae disputationes 3.2, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi049.perseus-lat2:3.2/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1782 @@
+{
+ "format": "nle-pass/1",
+ "edition": "turnbull-ancient-painting-1740",
+ "text": "cicero-latin",
+ "date": "2026-12-22",
+ "textLayer": "Perseus Digital Library (TEI, CC BY-SA 4.0); The Latin Library for De legibus (tools/transcription/latin_sources.py).",
+ "table": {
+  "pass": "editions/turnbull-ancient-painting-1740/passes/cicero-latin.json",
+  "steps": {
+   "S": "Shared wording, English and Latin: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/tel_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop"
+  },
+  "description": "Turnbull's quotations of Cicero, read against the Latin text. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Cicero)"
+ },
+ "rows": [
+  {
+   "id": 5000,
+   "unit": "C7.2",
+   "at": [
+    [
+     "n0",
+     66,
+     150
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "2.107",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Quod vero a te disputatum est majores esse voluptates, & dolores animi quam corporis",
+   "source": "Quod vero a te disputatum est maiores esse voluptates et dolores animi quam corporis",
+   "reason": "13 words of Cicero, De finibus 2.107, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:2.107/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5001,
+   "unit": "C7.2",
+   "at": [
+    [
+     "n0",
+     192,
+     699
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "2.113",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "nati sumus: Nec id ex animi solum partibus, in quibus inest memoria rerum innumerabilium, inest conjectura consequentium, non multum a divinatione differens, inest moderator cupiditatis pudor, inest ad humanam societatem justitiae fida custodia: Inest in perpetiendis laboribus, adeundisque periculis, firma & stabilis doloris mortisque contemptio. Ergo haec in animis: Tu autem membra ipsa sensusque considera: Qui tibi ut reliquae corporis partes, non comites solum virtutum, sed ministri etiam videbuntur",
+   "source": "nati sumus, nec id ex animi solum partibus, in quibus inest memoria rerum innumerabilium, in te quidem infinita, inest coniectura consequentium non multum a divinatione differens, inest moderator cupiditatis pudor, inest ad humanam societatem iustitiae fida custodia, inest in perpetiendis laboribus adeundisque periculis firma et stabilis doloris mortisque contemptio—ergo haec in animis, tu autem etiam membra ipsa sensusque considera, qui tibi, ut reliquae corporis partes, non comites solum virtutum, sed ministri etiam videbuntur",
+   "reason": "68 words of Cicero, De finibus 2.113, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:2.113/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5002,
+   "unit": "C7.2",
+   "at": [
+    [
+     "n0",
+     781,
+     1136
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "2.145",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "sensibus bestiarum. Primum enim oculi in iis artibus quarum judicium est oculorum, in pictis, fictis, caelatisque formis, in corporum etiam motione atque gestu multa cernunt subtilius. Colorum etiam & figurarum venustatem atque ordinem, & ut ita dicam decentiam oculi judicant: atque etiam alia majora, nam & virtutis & vitia cognoscunt: Iratum, propitium",
+   "source": "sensibus bestiarum. Primum enim oculi in his artibus, quarum iudicium est oculorum, in pictis fictis caelatisque formis, in corporum etiam motione atque gestu multa cernunt subtilius, colorum etiam et figurarum †tum venustatem atque ordinem et ut ita dicam decentiam oculi iudicant, atque etiam alia maiora: nam et virtutes et vitia cognoscunt, iratum propitium",
+   "reason": "42 words of Cicero, De natura deorum 2.145, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:2.145/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5003,
+   "unit": "C7.2",
+   "at": [
+    [
+     "n1",
+     232,
+     488
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De oratore",
+   "locus": "3.20",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Ac mihi quidem veteres illi majus quiddam animo complexi, multo plus etiam vidisse videntur quam quantum nostrorum ingeniorum acies intueri potest: Qui omnia haec quae supra & subter unum esse & una vi atque una consensione naturae constricta esse dixerunt",
+   "source": "Ac mihi quidem veteres illi maius quiddam animo complexi plus multo etiam vidisse videntur, quam quantum nostrorum ingeniorum acies intueri potest, qui omnia haec, quae supra et subter, unum esse et una vi atque consensione naturae constricta esse dixerunt",
+   "reason": "29 words of Cicero, De oratore 3.20, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi037.perseus-lat2:3.20/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5004,
+   "unit": "C7.2",
+   "at": [
+    [
+     "n1",
+     494,
+     556
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De oratore",
+   "locus": "3.21",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Est etiam illa Platonis vera, omnem doctrinam harum ingenuarum",
+   "source": "est etiam illa Platonis vera et tibi, Catule, certe non inaudita vox, omnem doctrinam harum ingenuarum",
+   "reason": "9 words of Cicero, De oratore 3.21, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi037.perseus-lat2:3.21/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5005,
+   "unit": "C7.2",
+   "at": [
+    [
+     "n1",
+     593,
+     911
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "3.73",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Physicae quoque non sine causa tributus idem est honos; propterea quod qui convenienter naturae victurus sit, ei & proficiscendum est ab omni mundo & ab ejus procuratione. Neque vero potest quisquam de bonis aut malis vere judicare nisi omni cognita ratione naturae, & utrum conveniat necne natura hominis cum universa",
+   "source": "physicae quoque non sine causa tributus idem est honos, propterea quod, qui convenienter naturae victurus sit, ei proficiscendum est ab omni mundo atque ab eius procuratione. nec vero potest quisquam de bonis et malis vere iudicare nisi omni cognita ratione naturae et vitae etiam deorum, et utrum conveniat necne natura hominis cum universa",
+   "reason": "42 words of Cicero, De finibus 3.73, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:3.73/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5006,
+   "unit": "C7.3",
+   "at": [
+    [
+     "n0",
+     51,
+     290
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De senectute",
+   "locus": "77",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "sparsisse animos in corpora humana ut essent qui terras tuerentur, quique coelestium ordinem contemplantes imitarentur eum vitae modo, atque constantia. Nec me solum ratio impulit ut ita crederem, sed nobilitas etiam summorum philosophorum",
+   "source": "sparsisse animos in corpora humana, ut essent qui terras tuerentur quique caelestium ordinem contemplantes imitarentur eum vitae modo atque constantia. nec me solum ratio ac disputatio impulit ut ita crederem, sed nobilitas etiam summorum philosophorum",
+   "reason": "32 words of Cicero, De senectute 77, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi051.perseus-lat2:77/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5007,
+   "unit": "C7.3",
+   "at": [
+    [
+     "n0",
+     336,
+     623
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "2.140",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Qui primum eos humo excitatos celsos & erectos constituit ut Deorum cognitionem coelum intuentes capere possent. Sunt enim e terra homines non ut incolae atque habitatores sed quasi spectatores superarum rerum atque coelestium quarum spectaculum ad nullum aliud genus animantium pertinet",
+   "source": "Qui primum eos humo excitatos celsos et erectos constituit, ut deorum cognitionem caelum intuentes capere possent. sunt enim ex terra homines non ut incolae atque habitatores sed quasi spectatores superarum rerum atque caelestium, quarum spectaculum ad nullum aliud genus animantium pertinet",
+   "reason": "37 words of Cicero, De natura deorum 2.140, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:2.140/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5008,
+   "unit": "C7.3",
+   "at": [
+    [
+     "n0",
+     662,
+     700
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "2.37",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "homo ortus est ad mundum contemplandum",
+   "source": "homo ortus est ad mundum contemplandum",
+   "reason": "6 words of Cicero, De natura deorum 2.37, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:2.37/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5009,
+   "unit": "C7.3",
+   "at": [
+    [
+     "n1",
+     36,
+     158
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "2.35",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Neque enim dici potest in ulla rerum institutione non esse aliquid extremum atque perfectum. Ut enim in vite, ut in pecude",
+   "source": "Neque enim dici potest in ulla rerum institutione non esse aliquid extremum atque perfectum. ut enim in vite ut in pecude",
+   "reason": "21 words of Cicero, De natura deorum 2.35, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:2.35/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5010,
+   "unit": "C7.3",
+   "at": [
+    [
+     "n1",
+     186,
+     337
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De legibus",
+   "locus": "1.22",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Animal hoc providum, sagax, multiplex, memor, plenum rationis & consilii, quem vocamus hominem praeclara quadam conditione generatum esse a supremo Deo",
+   "source": "animal hoc prouidum, sagax, multiplex, acutum, memor, plenum rationis et consilii, quem uocamus hominem, praeclara quadam condicione generatum esse a supremo deo",
+   "reason": "16 words of Cicero, De legibus 1.22, which Turnbull names. (The Latin Library, De legibus 1 § 56.)",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/cicero/leg1.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5011,
+   "unit": "C7.3",
+   "at": [
+    [
+     "n1",
+     364,
+     578
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Lucullus",
+   "locus": "127",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Est enim animorum ingeniorumque naturale quoddam quasi pabulum consideratio, contemplatioque naturae: Erigimur, elatiores fieri videmur, humana despicimus: Cogitantesque supera atque coelestia haec nostra ut exigua",
+   "source": "est enim animorum ingeniorumque naturale quoddam quasi pabulum consideratio contemplatioque naturae: erigimur, altiores fieri videmur, humana despicimus cogitantesque supera atque caelestia haec nostra ut exigua",
+   "reason": "23 words of Cicero, Lucullus 127, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi046.perseus-lat2:127/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5012,
+   "unit": "C7.14",
+   "at": [
+    [
+     "n0",
+     1701,
+     1784
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Orator",
+   "locus": "147",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Est id omnino verum, nam omnium magnarum artium sicut arborum altitudo nos delectat",
+   "source": "Est id omnino verum, at proprie in hoc dicitur. Nam omnium magnarum artium sicut arborum altitudo nos delectat",
+   "reason": "13 words of Cicero, Orator 147, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi040.perseus-lat2:147/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5013,
+   "unit": "C7.23",
+   "at": [
+    [
+     "n0",
+     861,
+     1163
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.11",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Homo autem quod rationis est particeps, per quam consequentia cernit, causas rerum videt, earumque progressus & quasi antecessiones non ignorat, similitudines comparat, & rebus praesentibus adjungit, atque annectit futuras: Facile totius vitae cursum videt, ad eamque degendam praeparat res necessarias",
+   "source": "homo autem, quod rationis est particeps, per quam consequentia cernit, causas rerum videt earumque praegressus et quasi antecessiones non ignorat, similitudines comparat rebusque praesentibus adiungit atque annectit futuras, facile totius vitae cursum videt ad eamque degendam praeparat res necessarias",
+   "reason": "36 words of Cicero, De officiis 1.11, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.11/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5014,
+   "unit": "C7.23",
+   "at": [
+    [
+     "n0",
+     1165,
+     1218
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.12",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Eademque natura, vi rationis hominem conciliat homini",
+   "source": "Eademque natura vi rationis hominem conciliat homini",
+   "reason": "7 words of Cicero, De officiis 1.12, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.12/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5015,
+   "unit": "C7.23",
+   "at": [
+    [
+     "n0",
+     1260,
+     1745
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.13",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "In primisque hominis est propria veri inquisitio atque investigatio. Itaque ——— cognitionemque rerum aut occultarum aut admirabilium, ad beate vivendum necessariam ducimus. Ex quo intelligitur, quod verum, simplex, sincerumque sit, id esse naturae hominis aptissimum. Huic veri videndi cupiditati adjuncta est appetitio quaedam principatus, ut nemini parere animus bene a natura informatus velit, nisi praecipienti, aut docenti, aut utilitatis causa, juste & legitime imperanti: Ex quo",
+   "source": "In primisque hominis est propria veri inquisitio atque investigatio. Itaque cum sumus necessariis negotiis curisque vacui, tum avemus aliquid videre, audire, addiscere cognitionemque rerum aut occultarum aut admirabilium ad beate vivendum necessariam ducimus. Ex quo intellegitur, quod verum, simplex sincerumque sit, id esse naturae hominis aptissimum. Huic veri videndi cupiditati adiuncta est appetitio quaedam principatus, ut nemini parere animus bene informatus a natura velit nisi praecipienti aut docenti aut utilitatis causa iuste et legitime imperanti; ex quo",
+   "reason": "60 words of Cicero, De officiis 1.13.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.13/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5016,
+   "unit": "C7.23",
+   "at": [
+    [
+     "n0",
+     1801,
+     2218
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.14",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Nec vero illa parva vis naturae est, rationisque quod unum hoc animal sentit quid sit ordo, quid sit quod deceat, in factis dictisque qui modus. Itaque eorum ipsorum, quae adspectu sentiuntur, nullum aliud animal pulchritudinem, venustatem, convenientiam partium sentit, quam similitudinem natura, ratioque ab oculis ad animum transferens, multo etiam magis pulchritudinem, constantiam, ordinem in consiliis factisque",
+   "source": "Nec vero illa parva vis naturae est rationisque. quod unum hoc animal sentit, quid sit ordo, quid sit, quod deceat, in factis dictisque qui modus. Itaque eorum ipsorum, quae aspectu sentiuntur, nullum aliud animal pulchritudinem, venustatem, convenientiam partium sentit; quam similitudinem natura ratioque ab oculis ad animum transferens multo etiam magis pulchritudinem, constantiam, ordinem in consiliis factisque",
+   "reason": "56 words of Cicero, De officiis 1.14.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.14/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5017,
+   "unit": "C7.23",
+   "at": [
+    [
+     "n0",
+     2278,
+     2712
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.15",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "partium oritur ex aliqua. Aut enim in perspicientia veri, solertiaque versatur: aut in hominum societate tuenda, tribuendoque suum cuique & rerum contractarum fide, aut in animi excelsi, atque invicti magnitudine ac robore; aut in omnium quae fiunt, quaeque dicuntur, ordine & modo, in quo inest modestia & temperantia. Quae quatuor quanquam inter se colligata atque implicita sunt, tamen ex singulis certa officiorum genera nascuntur",
+   "source": "partium oritur ex aliqua: aut enim in perspicientia veri sollertiaque versatur aut in hominum societate tuenda tribuendoque suum cuique et rerum contractarum fide aut in animi excelsi atque invicti magnitudine ac robore aut in omnium, quae fiunt quaeque dicuntur, ordine et modo, in quo inest modestia et temperantia. Quae quattuor quamquam inter se colligata atque implicata sunt, tamen ex singulis certa officiorum genera nascuntur",
+   "reason": "55 words of Cicero, De officiis 1.15, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.15/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5018,
+   "unit": "C7.23",
+   "at": [
+    [
+     "n0",
+     2800,
+     3096
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Partitiones oratoriae",
+   "locus": "76",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Est igitur vis virtutis duplex, aut enim scientia cernitur virtus aut actione. Nam quae prudentia quaeque gravissimo nomine sapientia appellatur, haec scientia pollet una. Quae vero moderandis cupiditatibus, regendisque animi motibus laudatur, ejus est munus in agendo, cui temperantiae nomen est",
+   "source": "est igitur vis virtutis duplex: aut enim scientia cernitur virtus aut actione. Nam quae prudentia, quae calliditas quaeque gravissimo nomine sapientia appellatur, haec scientia pollet una. Quae vero moderandis cupiditatibus regendisque animi motibus laudatur, eius est munus in agendo; cui temperantiae nomen est",
+   "reason": "41 words of Cicero, Partitiones oratoriae 76, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi038.perseus-lat2:76/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5019,
+   "unit": "C7.23",
+   "at": [
+    [
+     "n0",
+     3102,
+     3253
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Partitiones oratoriae",
+   "locus": "77",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Quae autem haec uno genere complectitur magnitudo animi dicitur: Cujus est liberalitas in usu pecuniae: simulque altitudo animi in capiendis incommodis",
+   "source": "Quae autem haec uno genere complectitur, magnitude animi dicitur; cuius est liberalitas in usu pecuniae simulque altitudo animi in capiendis incommodis",
+   "reason": "20 words of Cicero, Partitiones oratoriae 77, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi038.perseus-lat2:77/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5020,
+   "unit": "C7.23",
+   "at": [
+    [
+     "n0",
+     3277,
+     3304
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Partitiones oratoriae",
+   "locus": "79",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Custos vero virtutum omnium",
+   "source": "Custos vero virtutum omnium",
+   "reason": "4 words of Cicero, Partitiones oratoriae 79, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi038.perseus-lat2:79/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5021,
+   "unit": "C7.23",
+   "at": [
+    [
+     "n0",
+     3392,
+     3452
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "2.45",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "quod tale est ut detracta omni utilitate sine ullis praemiis",
+   "source": "quod tale est, ut detracta omni utilitate sine ullis praemiis",
+   "reason": "10 words of Cicero, De finibus 2.45, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:2.45/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5022,
+   "unit": "C7.23",
+   "at": [
+    [
+     "n0",
+     3504,
+     3895
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "2.45",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Homines enim etsi aliis multis tamen hoc uno a bestiis plurimum differunt, quod rationem habeant a natura datam mentemque, & acrem & vigentem quae causas rerum, &c. ——— Eademque ratio fecit hominem hominum appetentem, cumque his natura & sermone, & usu congruentem, ut profectus a caritate domesticorum ac suorum, serpat longius, & se implicet primum civium deinde omnium mortalium societate",
+   "source": "homines enim, etsi aliis multis, tamen hoc uno plurimum a bestiis differunt, quod rationem habent a natura datam mentemque acrem et vigentem celerrimeque multa simul agitantem et, ut ita dicam, sagacem, quae et causas rerum et consecutiones videat et similitudines transferat et disiuncta coniungat et cum praesentibus futura copulet omnemque complectatur vitae consequentis statum. eademque ratio fecit hominem hominum adpetentem cumque iis natura et sermone et usu congruentem, ut profectus a caritate domesticorum ac suorum serpat longius et se implicet primum civium, deinde omnium mortalium societate",
+   "reason": "37 words of Cicero, De finibus 2.45, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:2.45/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5023,
+   "unit": "C7.23",
+   "at": [
+    [
+     "n0",
+     3901,
+     4297
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "2.46",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Et quoniam eadem natura cupiditatem ingenuit homini veri inveniendi, &c. His initiis inducti omnia vera diligimus, id est fidelia, simplicia, constantia, &c. Eadem ratio habet in se quiddam amplum, atque magnificum ad imperandum magis, quam ad parendum accomodatum: Omnia humana non tolerabilia solum, sed etiam levia ducens: Altum quiddam & excelsum, nihil timens, nemini cedens, semper invictum",
+   "source": "et quoniam eadem natura cupiditatem ingenuit homini veri videndi, quod facillime apparet, cum vacui curis etiam quid in caelo fiat scire avemus, his initiis inducti omnia vera diligimus, id est fidelia, simplicia, constantia, tum vana, falsa, fallentia odimus, ut fraudem, periurium, malitiam, iniuriam. eadem ratio habet in se quiddam amplum atque magnificum, ad imperandum magis quam ad parendum accommodatum, omnia humana non tolerabilia solum, sed etiam levia ducens, altum quiddam et excelsum, nihil timens, nemini cedens, semper invictum",
+   "reason": "52 words of Cicero, De finibus 2.46.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:2.46/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5024,
+   "unit": "C7.23",
+   "at": [
+    [
+     "n0",
+     4299,
+     4547
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "2.47",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Atque his tribus generibus notatis, quartum sequitur, & in eadem pulchritudine, & aptum ex illis tribus; in quo inest ordo & moderatio. Cujus similitudine perspecta in formarum specie; a dignitate transitum est ad honestatem dictorum atque factorum",
+   "source": "atque his tribus generibus honestorum notatis quartum sequitur et in eadem pulchritudine et aptum ex illis tribus, in quo inest ordo et moderatio. cuius similitudine perspecta in formarum specie ac dignitate transitum est ad honestatem dictorum atque factorum",
+   "reason": "27 words of Cicero, De finibus 2.47, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:2.47/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5025,
+   "unit": "C7.35",
+   "at": [
+    [
+     "n0",
+     73,
+     173
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Tusculanae disputationes",
+   "locus": "5.5",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "indagatrix, expultrixque vitiorum? Quid modo non nos, sed omnino vita hominum sine te esse potuisset",
+   "source": "indagatrix expultrixque vitiorum! quid non modo nos, sed omnino vita hominum sine te esse potuisset",
+   "reason": "13 words of Cicero, Tusculanae disputationes 5.5, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi049.perseus-lat2:5.5/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5026,
+   "unit": "C7.38",
+   "at": [
+    [
+     "n0",
+     0,
+     396
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Tusculanae disputationes",
+   "locus": "4.31",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Et ut corporis est quaedam apta figura membrorum cum coloris quaedam suavitate: Eaque dicitur pulchritudo, sic in animo, opinionum, judiciorumque aequabilitas, & constantia, cum firmitate quadam & stabilitate virtutem subsequens, aut virtutis vim ipsam continens, pulchritudo vocatur. Itemque viribus corporis, & nervis, & efficacitati similes, similibus verbis, animi vires nominantur. Velocitas",
+   "source": "et ut corporis est quaedam apta figura membrorum cum coloris quadam suavitate eaque dicitur pulchritudo, sic in animo opinionum iudiciorumque aequabilitas et constantia cum firmitate quadam et stabilitate virtutem subsequens aut virtutis vim ipsam continens pulchritudo vocatur. itemque viribus corporis et nervis et efficacitati similes similibus quoque verbis animi vires nominantur. velocitas",
+   "reason": "42 words of Cicero, Tusculanae disputationes 4.31, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi049.perseus-lat2:4.31/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5027,
+   "unit": "C7.38",
+   "at": [
+    [
+     "n1",
+     31,
+     335
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De oratore",
+   "locus": "3.178",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Sed ut in plerisque rebus incredibiliter hoc natura est ipsa fabricata: Sic in oratione, ut ea, quae maximam utilitatem in se continerent, eadem haberent plurimum vel dignitatis, vel saepe etiam venustatis. Incolumitatis, ac salutis omnium causa, videmus hunc statum esse hujus totius mundi atque naturae",
+   "source": "Sed ut in plerisque rebus incredibiliter hoc natura est ipsa fabricata, sic in oratione, ut ea, quae maximam utilitatem in se continerent, plurimum eadem haberent vel dignitatis vel saepe etiam venustatis. Incolumitatis ac salutis omnium causa videmus hunc statum esse huius totius mundi atque naturae",
+   "reason": "42 words of Cicero, De oratore 3.178, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi037.perseus-lat2:3.178/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5028,
+   "unit": "C7.38",
+   "at": [
+    [
+     "n1",
+     340,
+     846
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De oratore",
+   "locus": "3.179",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Haec tantam habent vim ut paulum immutata cohaerere non possint: Tantam pulchritudinem, ut nulla species ne excogitari quidem possit ornatior. Referte nunc animum ad hominum, vel etiam ceterarum animantium formam, & figuram. Nullam partem corporis sine aliqua necessitate affictam, totamque formam quasi perfectam reperietis arte non casu. Quid in arboribus, in quibus non truncus, non rami, non folia sunt denique, nisi ad suam retinendam, conservandamque naturam? Nusquam tamen est ulla pars nisi venusta",
+   "source": "Haec tantam habent vim, paulum ut immutata cohaerere non possint, tantam pulchritudinem, ut nulla species ne cogitari quidem possit ornatior. Referte nunc animum ad hominum vel etiam ceterarum animantium formam et figuram. Nullam partem corporis sine aliqua necessitate adfictam totamque formam quasi perfectam reperietis arte, non casu. Quid in eis arboribus? in quibus non truncus, non rami, non folia sunt denique nisi ad suam retinendam conservandamque naturam, nusquam tamen est ulla pars nisi venusta",
+   "reason": "68 words of Cicero, De oratore 3.179, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi037.perseus-lat2:3.179/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5029,
+   "unit": "C7.38",
+   "at": [
+    [
+     "n1",
+     877,
+     1562
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De oratore",
+   "locus": "3.180",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "videamus. Quid tam in navigio necessarium quam latera, quam carinae, quam mali, quam vela, quam prora, quam puppis, quam antennae? Quae tamen hanc habent in specie venustatem; ut non solum salutis sed etiam voluptatis causa inventa esse videantur. Columnae, & templa, & porticus sustinent. Tamen habent non plus utilitatis quam dignitatis. Capitolii fastigium illud, & ceterarum aedium, non venustas sed necessitas ipsa fabricata est. Nam cum esset habita ratio, quemadmodum ex utraque tecti parte aqua delaberetur: Utilitatem templi, fastigii dignitas consecuta est: Ut etiam si in coelo statueretur, ubi imber esse non posset nullam sine fastigio dignitatem habiturum fuisse videatur",
+   "source": "videamus. Quid tam in navigio necessarium quam latera, quam cavernae, quam prora, quam puppis, quam antennae, quam vela, quam mali? quae tamen hanc habent in specie venustatem, ut non solum salutis, sed etiam voluptatis causa inventa esse videantur. Columnae templa et porticus sustinent; tamen habent non plus utilitatis quam dignitatis: Capitoli fastigium illud et ceterarum aedium non venustas, sed necessitas ipsa fabricata est; nam, cum esset habita ratio, quem ad modum ex utraque tecti parte aqua delaberetur, utilitatem templi fastigi dignitas consecuta est; ut, etiam si in caelo Capitolium statueretur, ubi imber esse non posset, nullam sine fastigio dignitatem habiturum fuisse videatur",
+   "reason": "86 words of Cicero, De oratore 3.180.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi037.perseus-lat2:3.180/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5030,
+   "unit": "C7.38",
+   "at": [
+    [
+     "n1",
+     1564,
+     1663
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De oratore",
+   "locus": "3.181",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Hoc in omnibus item partibus orationis evenit ut utilitatem, ac prope necessitatem suavitas quaedam",
+   "source": "Hoc in omnibus item partibus orationis evenit, ut utilitatem ac prope necessitatem suavitas quaedam",
+   "reason": "14 words of Cicero, De oratore 3.181.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi037.perseus-lat2:3.181/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5031,
+   "unit": "C7.38",
+   "at": [
+    [
+     "n1",
+     1958,
+     1989
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Orator",
+   "locus": "83",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Nam sic ut in epularum apparatu",
+   "source": "nam sic ut in epularum apparatu",
+   "reason": "6 words of Cicero, Orator 83, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi040.perseus-lat2:83/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5032,
+   "unit": "C7.50",
+   "at": [
+    [
+     "n1",
+     94,
+     398
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "2.16",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "est aliquid in rerum natura quod hominis mens, quod ratio, quod vis, quod potestas humana efficere non possit; est certe id quod illud efficit, homine melius. Atque res coelestes, omnesque eae, quarum est ordo sempiternus, ab homine confici non possunt. Est igitur id quo illa conficiuntur, homine melius",
+   "source": "est aliquid in rerum natura quod hominis mens quod ratio quod vis quod potestas humana efficere non possit, est certe id quod illud efficit homine melius; atqui res caelestes omnesque eae quarum est ordo sempiternus ab homine confici non possunt; est igitur id quo illa conficiuntur homine melius",
+   "reason": "45 words of Cicero, De natura deorum 2.16, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:2.16/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5033,
+   "unit": "C7.50",
+   "at": [
+    [
+     "n1",
+     404,
+     576
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "2.18",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Et tamen ex ipsa hominum solertia esse aliquam mentem, et eam quidem acriorem, et divinam existimare debemus. Unde enim hanc homo arripuit? ut ait apud Xenophontem Socrates",
+   "source": "Et tamen ex ipsa hominum sollertia esse aliquam mentem et eam quidem acriorem et divinam existimare debemus. unde enim hanc homo arripuit, ut ait apud Xenophontem Socrates",
+   "reason": "26 words of Cicero, De natura deorum 2.18, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:2.18/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5034,
+   "unit": "C7.50",
+   "at": [
+    [
+     "n1",
+     591,
+     666
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "2.18",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "mentem, consilium, cogitationem, prudentiam, ubi invenimus? unde sustulimus",
+   "source": "mentem consilium cogitationem prudentiam, ubi invenimus unde sustulimus",
+   "reason": "8 words of Cicero, De natura deorum 2.18.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:2.18/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5035,
+   "unit": "C7.50",
+   "at": [
+    [
+     "n1",
+     672,
+     758
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "2.19",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Quid vero? tanta rerum consentiens, conspirans, continuata cognatio, quem non coget ea",
+   "source": "Quid vero tanta rerum consentiens conspirans, continuata cognatio quem non coget ea",
+   "reason": "12 words of Cicero, De natura deorum 2.19.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:2.19/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5036,
+   "unit": "C7.50",
+   "at": [
+    [
+     "n1",
+     775,
+     862
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "2.19",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Haec ita fieri omnibus inter se concinentibus mundi partibus profecto non possent, nisi",
+   "source": "haec ita fieri omnibus inter se concinentibus mundi partibus profecto non possent, nisi",
+   "reason": "13 words of Cicero, De natura deorum 2.19.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:2.19/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5037,
+   "unit": "C7.50",
+   "at": [
+    [
+     "n1",
+     922,
+     1191
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "2.29",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Natura est igitur, quae contineat mundum omnem, eumque tueatur, & ea quidem non sine sensu atque ratione. Omnem enim naturam necesse est, quae non solitaria sit, neque simplex, sed cum alio juncta atque connexa, habere aliquem in se principatum, ut in homine mentem, in",
+   "source": "Natura est igitur quae contineat mundum omnem eumque tueatur, et ea quidem non sine sensu atque ratione. Omnem enim naturam necesse est, quae non solitaria sit neque simplex sed cum alio iuncta atque conexa, habere aliquem in se principatum, ut in homine mentem, in",
+   "reason": "42 words of Cicero, De natura deorum 2.29.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:2.29/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5038,
+   "unit": "C7.50",
+   "at": [
+    [
+     "n1",
+     1229,
+     1363
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "2.29",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "necesse est illud etiam, in quo sit naturae totius principatus, esse omnium optimum, omniumque rerum potestate dominatuque dignissimum",
+   "source": "necesse est illud etiam in quo sit totius naturae principatus esse omnium optumum omniumque rerum potestate dominatuque dignissimum",
+   "reason": "12 words of Cicero, De natura deorum 2.29.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:2.29/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5039,
+   "unit": "C7.50",
+   "at": [
+    [
+     "n1",
+     1377,
+     1659
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "2.88",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Hi autem dubitant de mundo, casune ipse sit effectus, aut necessitate aliqua, an ratione ac mente divina: Et Archimedem arbitrantur plus valuisse in imitandis sphaerae conversionibus, quam naturam in efficiendis, praesertim cum multis partibus sint illa perfecta, quam haec simulata",
+   "source": "hi autem dubitant de mundo, ex quo et oriuntur et fiunt omnia, casune ipse sit effectus aut necessitate aliqua an ratione ac mente divina, et Archimedem arbitrantur plus valuisse in imitandis sphaerae conversionibus quam naturam in efficiendis; praesertim cum multis partibus sint illa perfecta quam haec simulata",
+   "reason": "40 words of Cicero, De natura deorum 2.88.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:2.88/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5040,
+   "unit": "C7.50",
+   "at": [
+    [
+     "n1",
+     1720,
+     1752
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "2.89",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "ante vidisset, ut procul divinum",
+   "source": "ante vidisset, ut procul divinum",
+   "reason": "5 words of Cicero, De natura deorum 2.89.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:2.89/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5041,
+   "unit": "C7.50",
+   "at": [
+    [
+     "n1",
+     1876,
+     2003
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De natura deorum",
+   "locus": "2.87",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "aliquis potuisse melius. Sed nemo unquam docebit: Et siquis corrigere aliquid volet, aut deterius faciet, aut id quod fieri non",
+   "source": "aliquis potuisse melius; sed nemo umquam docebit, et si quis corrigere aliquid volet aut deterius faciet aut id quod fieri non",
+   "reason": "16 words of Cicero, De natura deorum 2.87.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi050.perseus-lat2:2.87/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5042,
+   "unit": "C7.51",
+   "at": [
+    [
+     "n0",
+     185,
+     447
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "4.34",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Ut Phidias potest a principio instituere signum, idque perficere: Potest ab alio inchoatum accipere ac absolvere: Huic est sapientia similis. Non enim ipsa genuit hominem, sed accepit a natura inchoatum. Hanc intuens debet institutum illud quasi signum absolvere",
+   "source": "ut Phidias potest a primo instituere signum idque perficere, potest ab alio inchoatum accipere et absolvere, huic est sapientia similis; non enim ipsa genuit hominem, sed accepit a natura inchoatum. hanc ergo intuens debet institutum illud quasi signum absolvere",
+   "reason": "36 words of Cicero, De finibus 4.34, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:4.34/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5043,
+   "unit": "C7.51",
+   "at": [
+    [
+     "n0",
+     478,
+     768
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "4.35",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "inchoavit? Et quod est munus, quod opus sapientiae? Quid est, quod ab ea absolvi ac perfici debeat, si nihil in eo quidem perficiendum est, praeter rationem? Necesse est, huic ultimum esse, ex virtute vitam fingere. Rationis enim perfectio est virtus. Si nihil nisi corpus: summa erunt illa",
+   "source": "inchoavit? et quod est munus, quod opus sapientiae? quid est, quod ab ea absolvi et perfici debeat? si est nihil in eo, quod perficiendum est, praeter motum ingenii quendam, id est rationem, necesse est huic ultimum esse ex virtute agere; rationis enim perfectio est virtus; si est nihil nisi corpus, summa erunt illa",
+   "reason": "34 words of Cicero, De finibus 4.35, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:4.35/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5044,
+   "unit": "C7.51",
+   "at": [
+    [
+     "n0",
+     815,
+     919
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "4.36",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Nunc de hominis summo bono quaeritur. Quid ergo dubitamus in tota ejus natura quaerere quid sit effectum",
+   "source": "nunc de hominis summo bono quaeritur; quid igitur dubitamus in tota eius natura quaerere quid sit effectum",
+   "reason": "16 words of Cicero, De finibus 4.36, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:4.36/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5045,
+   "unit": "C7.51",
+   "at": [
+    [
+     "n0",
+     1007,
+     1078
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "2.106",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "igitur voluptas corporis, et prima quaeque avolat, saepiusque relinquit",
+   "source": "igitur voluptas corporis et prima quaeque avolat saepiusque relinquit",
+   "reason": "9 words of Cicero, De finibus 2.106, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:2.106/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5046,
+   "unit": "C7.51",
+   "at": [
+    [
+     "n0",
+     1119,
+     1168
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "2.113",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Ad altiora quaedam et magnificentiora, mihi crede",
+   "source": "ad altiora quaedam et magnificentiora, mihi crede",
+   "reason": "7 words of Cicero, De finibus 2.113, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi048.perseus-lat2:2.113/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5047,
+   "unit": "C7.76",
+   "at": [
+    [
+     "n0",
+     31,
+     423
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De legibus",
+   "locus": "2.2",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Equidem, qui nunc potissimum huc venerim, satiari non queo: Magnificasque villas, & pavimenta marmorea, & laqueata tecta contemno. Ductus vero aquarum, quos isti tubos & Euripos vocant, quis non, cum haec viderit, irriserit? Itaque, ut tu paulo ante de lege & jure disserens, ad naturam referebas omnia; sic in his rebus, quae ad requietem animi, delectationemque quaeruntur; natura dominatur",
+   "source": "Equidem, qui nunc potissimum huc venerim, satiari non queo, magnificasque villas et pavimenta marmorea et laqueata tecta contemno. Ductus vero aquarum, quos isti Nilos et Euripos vocant, quis non cum haec videat inriserit? Itaque ut tu paulo ante de lege et de iure disserens ad naturam referebas omnia, sic in his ipsis rebus, quae ad requietem animi delectationemque quaeruntur, natura dominatur",
+   "reason": "50 words of Cicero, De legibus 2.2. (The Latin Library, De legibus 2 § 5.)",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/cicero/leg2.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  },
+  {
+   "id": 5048,
+   "unit": "C7.76",
+   "at": [
+    [
+     "n0",
+     429,
+     953
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De legibus",
+   "locus": "2.4",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Quin ipse vere dicam, sum illi villae amicior modo factus, atque huic omni solo, in quo tu ortus, & procreatus es. Movemur enim nescio quo pacto locis ipsis, in quibus eorum quos diligimus, aut admiramur, adsunt vestigia. Me quidem illae nostrae Athenae non tam operibus magnificis, exquisitisque antiquorum artibus delectant, quam recordatione summorum virorum, ubi quisque habitare, ubi sedere, ubi disputare sit solitus: Studioseque etiam eorum Sepulchra contemplor. Quare istum, ubi tu es natus, plus amabo posthac locum",
+   "source": "Quin ipse, vere dicam, sum illi villae amicior modo factus atque huic omni solo, in quo tu ortus et procreatus es. Movemur enim nescio quo pacto locis ipsis, in quibus eorum quos diligimus aut admiramur adsunt vestigia. Me quidem ipsae illae nostrae Athenae non tam operibus magnificis exquisitisque antiquorum artibus delectant, quam recordatione summorum virorum, ubi quisque habitare, ubi sedere, ubi disputare sit solitus, studioseque eorum etiam sepulcra contemplor. Quare istum ubi tu es natus plus amabo posthac locum",
+   "reason": "74 words of Cicero, De legibus 2.4. (The Latin Library, De legibus 2 § 8.)",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/cicero/leg2.shtml"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  }
+ ]
+}

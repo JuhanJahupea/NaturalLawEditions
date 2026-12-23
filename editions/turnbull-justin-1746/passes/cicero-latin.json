@@ -1,0 +1,54 @@
+{
+ "format": "nle-pass/1",
+ "edition": "turnbull-justin-1746",
+ "text": "cicero-latin",
+ "date": "2026-12-22",
+ "textLayer": "Perseus Digital Library (TEI, CC BY-SA 4.0); The Latin Library for De legibus (tools/transcription/latin_sources.py).",
+ "table": {
+  "pass": "editions/turnbull-justin-1746/passes/cicero-latin.json",
+  "steps": {
+   "S": "Shared wording, English and Latin: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/tel_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop"
+  },
+  "description": "Turnbull's quotations of Cicero, read against the Latin text. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Cicero)"
+ },
+ "rows": [
+  {
+   "id": 5000,
+   "unit": "Disc.14",
+   "at": [
+    [
+     "t",
+     7554,
+     7594
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.62",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "honestum esse potest quod justitia vacat",
+   "source": "honestum esse potest, quod iustitia vacat",
+   "reason": "6 words of Cicero, De officiis 1.62.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi055.perseus-lat2:1.62/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  }
+ ]
+}

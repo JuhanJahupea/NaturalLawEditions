@@ -1,0 +1,54 @@
+{
+ "format": "nle-pass/1",
+ "edition": "turnbull-miracles-1739",
+ "text": "cicero-latin",
+ "date": "2026-12-22",
+ "textLayer": "Perseus Digital Library (TEI, CC BY-SA 4.0); The Latin Library for De legibus (tools/transcription/latin_sources.py).",
+ "table": {
+  "pass": "editions/turnbull-miracles-1739/passes/cicero-latin.json",
+  "steps": {
+   "S": "Shared wording, English and Latin: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/tel_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop"
+  },
+  "description": "Turnbull's quotations of Cicero, read against the Latin text. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Cicero)"
+ },
+ "rows": [
+  {
+   "id": 5000,
+   "unit": "P1.0.4",
+   "at": [
+    [
+     "n0",
+     0,
+     219
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De senectute",
+   "locus": "85",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Quod si in hoc erro, quod animos hominum immortaleis esse credam, lubenter erro: nec mihi hunc errorem, quo delector, dum vivo, extorqueri volo: sin mortuus (ut minuti philosophi censent) non vereor ne hunc errorem meum",
+   "source": "quod si in hoc erro, qui animos hominum immortalis esse credam, libenter erro nec mihi hunc errorem, quo delector, dum vivo, extorqueri volo; sin mortuus, ut quidam minuti philosophi censent, nihil sentiam, non vereor ne hunc errorem meum",
+   "reason": "25 words of Cicero, De senectute 85, which Turnbull names.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi051.perseus-lat2:85/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Turnbull quotes the text.",
+    "date": "2026-12-22"
+   }
+  }
+ ]
+}

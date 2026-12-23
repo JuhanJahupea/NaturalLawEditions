@@ -1,0 +1,80 @@
+{
+ "format": "nle-edition/1",
+ "id": "turnbull-religion-of-the-state-1723",
+ "version": "1.0",
+ "changed": "2026-12-22",
+ "author": "George Turnbull",
+ "title": "The Religion of the State",
+ "short": "The Religion of the State · c. 1723",
+ "imprint": "Manuscript: Aberdeen University Library, MS 3107/6/14; first printed by Stewart and Wood, 2014",
+ "date": "c. 1723",
+ "lang": "en",
+ "witness": {
+  "copy": "No scan: Aberdeen University Library, MS 3107/6/14. The first leaf (pp. 1–2) is lost.",
+  "contents": "\"The Religion of the State\" (pp. 3–17 of the manuscript) and the Postscript (pp. 17–19). The title is the editors'.",
+  "note": "The text is Stewart and Wood's transcription (Liberty Fund, 2014), its first printing, with the manuscript's pagination they mark. Their supplements in angle brackets are kept as printed. Left out: the editors' introduction, notes and additions in square brackets to Turnbull's notes, and the other pieces of the volume (editions/turnbull-correspondence-1718/provenance/PLAN.md)."
+ },
+ "transcription": "Stewart and Wood's text in the Online Library of Liberty XML (title 2830, Turnbull_1640.xml), with the manuscript's page breaks they mark. No scan to check it against; read for slips (tools/transcription/SLIPS_PROMPT_TEL.md).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "RS",
+   "label": "The Religion of the State",
+   "chapterTitle": "The Religion of the State",
+   "unitLabel": "RS ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "PS",
+   "label": "Postscript",
+   "chapterTitle": "Postscript",
+   "unitLabel": "PS ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, postscript, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin in the text. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "viewer": {
+  "brand": "Turnbull, The Religion of the State · c. 1723",
+  "start": "RS.1",
+  "searchPlaceholder": "Search, or go to 5, ps 2",
+  "unitsWord": "paragraphs",
+  "chapterWord": "sect.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the text (a short one joined to the next). The number counts the units of the division.",
+  "citeUnnumbered": "",
+  "citePrefix": "Turnbull, The Religion of the State (MS, c. 1723), ed. M. A. Stewart and Paul Wood, Education for Life (Liberty Fund 2014)",
+  "citePage": ", MS p. {printed}",
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "goto": [
+   {
+    "re": "^(?:rs\\.?\\s*)?(?:¶\\s*)?(\\d+)$",
+    "id": "RS.{1}"
+   },
+   {
+    "re": "^p(?:ost)?s(?:cript)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "PS.{1}"
+   }
+  ],
+  "volumes": {
+   "MS": {
+    "label": "manuscript",
+    "pageMark": "MS",
+    "pageLink": ""
+   }
+  }
+ }
+}
