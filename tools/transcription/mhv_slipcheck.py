@@ -9,6 +9,8 @@
 # before those corrections: after them, the "old" of an accepted proposal no longer occurs.
 # Verdicts (2026-12-22; provenance/PLAN.md, step 5): of 104 proposals, 17 "=" signs (dropped with the other 7 in mhv_data.py),
 # 12 slips and "profiteantur" (from the gloss reading) accepted; the rest rejected, the 1803 print reading the text.
+# 2026-12-24: the lines the OCR marks <LINE x-struct="caption"> (most notes of 1787) are now read too; the verdicts above were read
+# on the page images and stand.
 import collections, difflib, glob, html, json, os, re, sys
 
 D = sys.argv[1]
@@ -35,7 +37,7 @@ def leaves(fn):
     x = open(os.path.join(D, 'ia', fn + '_djvu.xml'), encoding='utf-8', errors='replace').read()
     out = []
     for obj in re.findall(r'<OBJECT.*?</OBJECT>', x, re.S):
-        lines = [' '.join(html.unescape(w) for w in re.findall(r'<WORD[^>]*>([^<]*)</WORD>', ln)) for ln in re.findall(r'<LINE>.*?</LINE>', obj, re.S)]
+        lines = [' '.join(html.unescape(w) for w in re.findall(r'<WORD[^>]*>([^<]*)</WORD>', ln)) for ln in re.findall(r'<LINE[^>]*>.*?</LINE>', obj, re.S)]
         s = ' | '.join(lines)
         out.append((s, toks(s)))
     return out

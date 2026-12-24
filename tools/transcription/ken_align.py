@@ -11,6 +11,12 @@
 #  - Sentences aligned by length within each unit (praedae_align.align, Gale-Church costs), with anchors as in jfd_en_align.py:
 #    a group gains for each number (Roman figures read as numbers) and each word stem (first five letters of a word of six or
 #    more) that its Latin and English share. C, the English characters per Latin character, is fixed (all §§, first run).
+#  - VI.2: the 1749 print follows Barbeyrac's order; ken_data.py puts its §§ X, XI, XII with the Latin §§ 11, 12, 10.
+#  - Flags: a unit whose English, Latin spans and groups are unchanged keeps its flags. A unit whose English is unchanged but
+#    whose spans or groups changed (a fresh split of a Latin text the slips corrected) keeps each flag whose Latin phrase stands
+#    in one group and whose English phrase stands in that group or the group before or after it, with the index of that group
+#    (carry). A unit whose English changed loses its flags (they are read again). The description keeps what the old layer's
+#    description says after "flags: translation problems." (the readings of the flags).
 #  - sents: the English sentences; note calls stay as printed, [a] (the author's references) and [1] (Barbeyrac's notes);
 #    <N> is a page break of the 1749 print. notes: the notes of the unit in the order of their calls, each "[mark] Pufendorf: ..."
 #    or "[mark] Barbeyrac: ..." (a § label of Barbeyrac's in brackets after his name).
@@ -33,7 +39,9 @@ DESCRIPTION = ("page: page of the 1749 print where the English unit starts (the 
                "references and quotations above the rule, which the print calls the author's) or Barbeyrac (below the rule). In a "
                "chapter heading the chapter's CONTENTS follow the title, with no Latin. fr: spans of the Latin sentences in the unit "
                "text. align: groups [[Latin sentence indices], [English sentence indices]], by sentence length with shared numbers "
-               "and word stems as anchors. flags: translation problems.")
+               "and word stems as anchors. In VI.2 the 1749 print follows Barbeyrac's order: its §§ X, XI and XII stand with the Latin "
+               "§§ 11, 12 and 10 they translate. flags: translation problems.")
+TAIL = 'flags: translation problems.'
 
 ROMAN = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100}
 ROMAN_RX = re.compile(r'(?:C{0,3})(?:XC|XL|L?X{0,3})(?:IX|IV|V?I{0,3})')
@@ -78,7 +86,22 @@ def ensents(text):
         assert re.sub(r'\s', '', ''.join(para[x:y] for x, y in sp)) == re.sub(r'\s', '', para), para[:80]
     return S
 
-def build_layer(T, EN, old=None, stats=None):
+def carry(o, rec, text, st, log):
+    """the flags of the old unit o placed on the groups of the new unit rec: the group whose Latin holds the flag's Latin phrase,
+    with its English phrase in that group or the group before or after; flags that find none are dropped (listed in log)"""
+    la = [' '.join(text[a:b] for a, b in (rec['fr'][i] for i in g[0])) for g in rec['align']]
+    en = [' '.join(rec['sents'][j] for j in g[1]) for g in rec['align']]
+    out = []
+    for f in o['flags']:
+        fr, e = (f.get('fr') or '').strip(), (f.get('en') or '').strip()
+        ks = [k for k in range(len(la)) if (fr and fr in la[k]) or (not fr and e and e in en[k])]
+        ks = [k for k in ks if not e or any(e in en[x] for x in (k - 1, k, k + 1) if 0 <= x < len(en))]
+        if not ks: log.append((f, 'no group holds its phrases')); st['flags dropped (phrases not found)'] += 1; continue
+        k = min(ks, key=lambda x: (not (e and e in en[x]), abs(x - f['k'])))
+        g = dict(f); g['k'] = k; out.append(g); st['flags carried to the new groups'] += 1
+    return out
+
+def build_layer(T, EN, old=None, stats=None, log=None):
     st = stats if stats is not None else collections.Counter()
     E = {u['id']: u for u in EN['units']}
     layer = collections.OrderedDict()
@@ -98,7 +121,9 @@ def build_layer(T, EN, old=None, stats=None):
         o = (old or {}).get(uid)
         if o and o.get('flags') and o['sents'] == rec['sents'] and o['fr'] == rec['fr'] and o['align'] == rec['align']:
             rec['flags'] = o['flags']; st['flags kept'] += len(o['flags'])
-        elif o and o.get('flags'): st['flags dropped (unit changed)'] += len(o['flags'])
+        elif o and o.get('flags') and o['sents'] == rec['sents']:
+            rec['flags'] = carry(o, rec, tu['text'], st, log if log is not None else []); st['units realigned'] += 1
+        elif o and o.get('flags'): st['flags dropped (English changed)'] += len(o['flags'])
         layer[uid] = rec
         st['units'] += 1; st['groups'] += len(g); st['1-1'] += sum(1 for a, b in g if len(a) == 1 and len(b) == 1)
         st['la sents'] += len(F); st['en sents'] += len(S); st['notes'] += len(rec['notes'])
@@ -119,7 +144,10 @@ if __name__ == '__main__':
     if '--ratio' in sys.argv: print('C = %.4f' % ratio(T, EN)); sys.exit()
     fn = os.path.join(EDDIR, 'layers', 'english.json')
     old = json.load(open(fn))['units'] if os.path.exists(fn) else None
-    st = collections.Counter(); L = build_layer(T, EN, old, st)
+    st = collections.Counter(); log = []; L = build_layer(T, EN, old, st, log)
+    od = json.load(open(fn)).get('description', '') if os.path.exists(fn) else ''
+    if TAIL in od: L['description'] = DESCRIPTION + od.split(TAIL, 1)[1]
+    for f, why in log: print('flag dropped:', why, json.dumps(f, ensure_ascii=False)[:200])
     os.makedirs(os.path.dirname(fn), exist_ok=True)
     with open(fn, 'w', encoding='utf-8') as f: json.dump(L, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
     print(dict(st))

@@ -567,6 +567,12 @@ for u in units:
         nh = re.sub(r'\s+([.,;:])', r'\1', nh) if False else nh
         nrecs.append({'mark': n['mark'], 'html': nh})
         if '[' in nh: report['bracket left in a note'].append((u['id'], nh[:120]))
+    # where each note is anchored (for the reading of the 1806 note marks, tools/transcription/mro_marks.py)
+    for m in re.finditer(r'\x00N(\d+)\x00', h):
+        k = int(m.group(1)); bef = re.sub(r'\x00PB[^\x00]*\x00|\x00P\x00', ' ', h[:m.start()])
+        bef = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', bef)))
+        report['note anchors'].append({'unit': u['id'], 'note': k, 'page': notes[k]['page'][1], 'mark': nrecs[k]['mark'], 'before': bef[-90:],
+                                       'start': re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', nrecs[k]['html'])))[:90]})
     h = re.sub(r'\x00N\d+\x00', '', h)
     pages = []
     first = u['paras'][0].start if u['paras'] else None

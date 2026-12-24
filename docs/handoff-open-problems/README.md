@@ -1,0 +1,53 @@
+# Open problems: state on 2026-12-24
+
+The work on `docs/OPEN_PROBLEMS.md` stopped here at the user's request. This folder keeps what the next session needs. The working files of the jobs were in `work/`, which git ignores. A new container does not have them. Each resume note gives the commands that rebuild them from the tools and from archive.org.
+
+- `TRIAGE.md`: the 274 items of OPEN_PROBLEMS (2026-12-23) in classes A–E, and the 35 jobs (J01–J35) with their plans and estimated costs. Item numbers are section.item in the order of the file of 2026-12-23.
+- `DECISIONS.md`: the decisions on the class C items, by the user's standing rules.
+- `briefs/`: the briefs the builder agents were given. `BRIEF_TEMPLATE.md` has the common part, and `{JOBS}` stands for the job list.
+- `RESUME_*.md`: each stopped job's own note, with what is done, what is next, the commands and the reader jobs.
+
+## Done and merged
+
+| Job | Edition | Version | PR |
+|---|---|---|---|
+| Flags | Second reading of single-reading translation flags, 23 editions | various | #108 |
+| Links | Barbeyrac-French tables linked to the Latin DJNG | various | #107 |
+| Viewer | Heading units shown | — | #106 |
+| J06 | Hutcheson, Fable and Burnet letters | 1.1 | #107 |
+| 10.4 | Pufendorf, De statu: the 1706 editio posthuma as a layer, Seidler's English | 1.2 | #109 |
+| J11 | Kames, Principles of Equity: 480 places and 423 stops read on the films | 1.1 | this PR |
+| J03, J10, J29 (scripts) | Kames, Criticism, Law-Tracts, Essays, Sketches: collations of the first editions | 1.1 | this PR |
+| J17 (scripts) | Cumberland 1.3, Burlamaqui 1747 1.18 | 1.3, 1.18 | this PR |
+| J16 (scripts) | Heineccius: cross-references linked | 1.3 | this PR |
+| 27.1 (step 1) | Hutcheson, System: the 1755 print transcribed and checked (`texts/hutcheson-system-1755/`) | edition unchanged | this PR |
+
+## Stopped, with reader rounds prepared
+
+The reader jobs below were written to files in `work/`. In a new container, rebuild them with the commands in the resume note.
+
+| Job | Resume note | Next round |
+|---|---|---|
+| J03, J10, J29 Kames | `RESUME_kames.md` | 23 agents (19 Opus, 4 Sonnet): third readings, samples, Harris items, long s, copies, misc. The code that applies them is not written. |
+| J05 DJNG | `RESUME_J05.md` | 4 agents: 2 Opus on addition boundaries, 1 Opus on Kennett's notes, 1 Sonnet on the VI.2 flags. Then the doubts and ligatures batch (2 Opus, not built), the `layer` mode of `djn_1672.py`, and DJNG 1.3 (`djn_edition.py` hardcodes version '1.1'). |
+| J07, J22 Millar | `RESUME_millar.md` | Round 2: 12 agents (4 Sonnet, 8 Opus). Then round 3 (Opus on the round-2 reads) and the apply steps. |
+| J15 Grotius DJBP | `RESUME_J15.md` | 18 agents: 9 Opus on the Greek, 4 Sonnet on the doubts, 1 Opus on 1738, 4 Sonnet on citations. Fix `reading()` in `jbp46_data.py` (Greek hyphen with tonos). Do not run `en_align_jbp.py`. |
+| J16 Heineccius | `RESUME_J16.md` | 14 agents (2 Opus, 12 Sonnet), then Opus divergence verifiers. |
+| J17 Cumberland | `RESUME_J17.md` | 1 Sonnet on the 106 realigned pairs, then the Opus second reading. Crops, citation rows and the divergence screen are not prepared. |
+| J19 De veritate | `RESUME_J19J20.md` | 5 Opus on 113 places (crops from the lossless PNGs). |
+| J20 Thomasius | `RESUME_J19J20.md` | 28.2: 1 small Opus. 28.6: about 4 Opus (crops not made). 28.7 not started. Do not rebuild the English with `en_align_tho.py`. |
+| 27.1 System re-base | `texts/hutcheson-system-1755/README.md`, section "Re-base from the 1755 print" | 43 pages lost their outer margin in the first crop: 5 batches (109 pieces) to read again, then the Greek on 8 pages and about 50 suspects. Then the data step reads `texts/`. Hold J14 and J21 until the re-base is done. |
+| J09 Mackintosh | see the J09 entry below | |
+
+## Not started
+
+J01, J02, J04, J08, J12, J13, J14, J18, J21, J23–J28, J30–J36 (see `TRIAGE.md`, "Jobs"). J12 was held until the De statu 1706 work was done; it is done now. J14 and J21 wait for the System re-base. J01, J02, J08 and J35 touch many editions and should run alone. The errata of J26 and J28 become corrections layers (`DECISIONS.md`). J18 takes the 1708 translator's notes (22.8).
+
+## Things to know
+
+- **Note lines in archive.org's djvu OCR** are `<LINE x-struct="caption">`. A regex on `<LINE>` drops every footnote line. Fixed in `kames_collate.py`, `mil_collate.py`, `mhv_slipcheck.py`, `mvg_align.py`, `mvg_fr_crops.py` and `mvg_collate.py`. Not fixed in `tob_data.py`, which uses the OCR only to place page breaks, and `mvg_reuse.py`, whose OCR has no caption lines.
+- **`catalogue.json`** is written by the converters (`nle.update_catalogue`). Run a converter again before committing when a job renames a reuse table.
+- **`tools/link_editions.py`**: run it only with `--to <text>`. On the whole collection it rewrites tables that are not the job's.
+- **`tools/check_edition.js`** does not know a variants layer added after the edition's `data.json` was built. For De statu, `work/pufendorf_statu/psi06/check_edition_without_1706.js` takes the layer's marks out first.
+- **`work/viewer_headings/test_headings.js`** removes the `h1.ctitle` id from the new page only. Six editions therefore report "page differs" although their pages are identical.
+- Agents: `lean-reader` with Claude Sonnet for first readings and Claude Opus for checks.

@@ -20,6 +20,10 @@
 # the work 1-883 with three faults (ken_common.printed); the pages follow the printed order.
 # The print has no numeral VIII in Book IV chapter 12 (§ IX follows § VII): the text of the Latin § 8 is cut from the English § VII
 # at the paragraph that answers it (SPLIT).
+# In VI.2 the print follows Barbeyrac's order (his note on § 10: "Celui-ci est le 11. le suivant, le 12. & le dernier, le 10."):
+# its §§ X, XI, XII are the Latin §§ 11, 12, 10. Each goes with the Latin § it translates (ORDER); its numeral stays as printed.
+# Kennett follows the Latin in the other chapters where Barbeyrac's numbers differ (III.6, where Barbeyrac's §§ 4 and 5 are
+# Latin §§ 5 and 4; VIII.6 and VIII.7, where he leaves out five §§; tools/transcription/djn_map.py): checked on the openings.
 import collections, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ken_common import W, EDDIR, pages, printed, nfc
@@ -27,6 +31,7 @@ from praedae_align import en_sentences
 
 ROM = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII']
 SPLIT = {'IV.12.7': ('Again, many do not scruple to acknowledge', 'IV.12.8')}
+ORDER = {('VI', 2): {10: 11, 11: 12, 12: 10}}   # (book, chapter): {English §: Latin §}
 PB, PE, CB, CE = '\x01', '\x02', '\x03', '\x04'
 st = collections.Counter()
 
@@ -248,7 +253,9 @@ def work(P, hyph, vocab):
         if key == 'SUMMARY':
             return '%s.%d.0#summary' % (ROM[s['book'] - 1], s['chap'])
         if key == '§':
-            return '%s.%d.%d' % (ROM[s['book'] - 1], s['chap'], n)
+            b = ROM[s['book'] - 1]; m = ORDER.get((b, s['chap']), {}).get(n, n)
+            if m != n: st['§ paired by the Latin (%s.%d)' % (b, s['chap'])] += 1
+            return '%s.%d.%d' % (b, s['chap'], m)
         return None
     B = run_part(P, hyph, vocab, unit_of, {'notes': 'Pufendorf', 'bnotes': 'Barbeyrac'})
     U = render(B, None)
