@@ -1,7 +1,7 @@
 {
  "format": "nle-edition/1",
  "id": "pufendorf-de-statu-imperii-1667",
- "version": "1.1",
+ "version": "1.2",
  "changed": "2026-12-24",
  "author": "Samuel Pufendorf",
  "title": "Severini de Monzambano Veronensis De statu imperii Germanici ad Laelium fratrem, dominum Trezolani, liber unus",
@@ -192,8 +192,23 @@
    "file": "layers/english.json",
    "kind": "translation",
    "label": "English",
-   "panelNote": "The Present State of Germany, translated by Edmund Bohun (London, 1696; first issued 1690), the text Liberty Fund prints (ed. Michael J. Seidler, 2007), p. {page} of the 1696 print. Seidler's notes, bracketed additions and his translations of the 1706 changes are left out. Four changes he made without a mark are set back to Bohun's words (EEBO-TCP). Bohun does not translate the letter to Laelius. Sentence alignment by machine.",
+   "panelNote": "The Present State of Germany, translated by Edmund Bohun (London, 1696; first issued 1690), the text Liberty Fund prints (ed. Michael J. Seidler, 2007), p. {page} of the 1696 print. Seidler's notes and bracketed additions are left out. Four changes he made without a mark are set back to Bohun's words (EEBO-TCP). Bohun does not translate the letter to Laelius: its English is Seidler's translation (Liberty Fund 2007, pp. 1-8). Seidler's English of the 1706 changes is in the layer 1706 changes. Sentence alignment by machine.",
    "toggle": false
+  },
+  {
+   "id": "changes-1706",
+   "file": "layers/changes-1706.json",
+   "kind": "variants",
+   "label": "1706 changes",
+   "default": false,
+   "tooltip": "The editio posthuma (Berlin 1706) against this text, from a word collation of the two prints; spelling is not listed. Red: 1667 words that 1706 drops or changes. Underlined: the 1706 words. Cards give Bohun's English of the 1667 words and Seidler's English of the 1706 reading, where he translates it.",
+   "tag": "1706",
+   "otherTag": "1706",
+   "baseTag": "1667",
+   "otherLinkLabel": "1706 page",
+   "otherTitle": "1706 reading",
+   "otherLater": true,
+   "enTag": "1706, English"
   }
  ]
 }

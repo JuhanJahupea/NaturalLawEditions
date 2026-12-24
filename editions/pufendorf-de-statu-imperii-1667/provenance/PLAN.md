@@ -74,6 +74,28 @@ Decisions of the coordinator (2026-12-24), for Part C:
 - Ep: Seidler's English of the letter to Laelius goes into `layers/english.json` as Ep's English, aligned by sentence, and the layer's `panelNote` names Seidler for Ep. Only after the coordinator says the merge of the translation flags is committed: that merge writes the file.
 - The 1706 preface "Lectori benevolo salutem" and Mézeray's letter: `placed: false` items on Tit with Seidler's English, which Liberty Fund prints. Rüdiger's dedication and Gundling's preface stay in `texts/pufendorf-de-statu-imperii-1706/` only.
 
+## The editio posthuma (1706): text, collation, layer (Part C, 2026-12-24)
+
+Version 1.2. Commands, in order (Python that reads downloaded files with `-I`):
+
+1. `python3 -I tools/transcription/psi06_apply_check.py --write`: the 73 changes of the second reading, all applied (punctuation 53, long s 13, italics 4, accent 1, word 1, other 1). The first reading is kept in `work/pufendorf_statu/psi06/tr/PSI06_first/`.
+2. `python3 -I tools/transcription/psi06_qc.py`: pass. 256 files. §§: I 15, II 15, III 10, IV 9, V 28, VI 9, VII 10, VIII 4. Catchwords that differ: scan 16 "Cor" (scan 17 opens "Consiliarius"); scans 6 and 21 have none. One mark of doubt (scan 49). OCR share median 0.87.
+3. `python3 -I tools/transcription/psi06_export.py`: `texts/pufendorf-de-statu-imperii-1706/PSI06.json`.
+4. `python3 -I tools/transcription/psi06_data.py`: `work/pufendorf_statu/psi06/data.json`, 105 units (Tit, Ded, Praef, Lect, Mez, I.1 … VIII.4). SETTLE: p. 30 "tanquam" (Naples copy), p. 92 "Romanorum" (a broken n). Three problems reported, facts of the print: § 1 has no printed number in chapters II, III and V (also in I).
+5. `python3 -I tools/transcription/psi06_collate.py`: `work/pufendorf_statu/psi06/collation.json`. Spelling folded; regions merged when no more than 2 words apart, or 6 when both have 10 words or more; a unit that shares less than 0.4 of its words is one region (Tit, VIII.1, VIII.4). Counts: orthographic 940 and word division or abbreviation 85 (not listed); changed 899, added 153, dropped 108, one letter 81, whole units dropped 8.
+6. `python3 -I tools/transcription/psi06_layer.py`: `layers/changes-1706.json`, 1,251 items, and `work/pufendorf_statu/psi06/seidler_match.json`. Seidler's 256 changes go to the items by the English layer's sentence alignment and a score (place, length, shared stems); 44 placed by hand (MANUAL), each read against the Latin of both prints. 234 items carry `en`. `en.base` is taken from the English layer's own text, so that the viewer finds it; 2 Bohun lines that the layer drops are left out (II.10, IV.1).
+7. `python3 -I tools/transcription/psi06_ep_english.py`: Ep's English in `layers/english.json` (Seidler's letter to Laelius, 62 sentences, the greeting first, aligned to 60 Latin sentences: 55 one to one). Other units and flags unchanged. Run it again after any rebuild by `psi_en_align.py`, which writes the layer without Ep.
+8. `edition.json`: the layer entry (`tag`, `otherTag` and `baseTag` "1706"/"1706"/"1667", `enTag`, `otherLater: true`), version 1.2, the English panel note.
+
+Viewer (`viewer/app.js`) and `docs/FORMAT.md`, by the coordinator's decision: `en` on variant items, `enTag`, `baseTag` and `otherLater` on the layer entry. The style of `otherLater` is set from app.js (a `<style id="otherLaterCss">`), as `viewer/index.html` was not to be edited.
+
+Checks:
+
+- `node work/viewer_headings/test_headings.js http://localhost:8000/`: 68 editions, no console error. 6 report "page differs from the last commit" (vattel-1773, vattel-essai-1747, burlamaqui-droit-politique-1751, pufendorf-de-officio-1673, grotius-de-jure-belli-1646, carmichael-supplementa-1724). The two pages are identical: the test strips the `id` of `h1.ctitle` from the new page only, and the committed viewer now writes that id too. Output: `work/pufendorf_statu/psi06/test_headings_output.txt`.
+- `node tools/check_edition.js pufendorf-de-statu-imperii-1667 work/pufendorf_statu/data.json`: MISMATCH, html of all 109 units, because data.json was built before the 1706 layer and has none of its marks. With those marks taken out (`work/pufendorf_statu/psi06/check_edition_without_1706.js`): OK.
+- `node tools/check_links.js`: OK, 220 tables, 20,096 rows, 8,604 link targets opened.
+- `work/pufendorf_statu/psi06/shot_layer.js`: both focuses, no console error; screenshots in `work/pufendorf_statu/psi06/shots/`.
+
 ## Checklist
 
 - [x] 0. Witness: base text, scans, English text
@@ -86,8 +108,8 @@ Decisions of the coordinator (2026-12-24), for Part C:
 - [x] 7. Build; checks; changelog. No glosses: no Greek, the few German words are explained in the Latin. Translation flags: 345 in 95 units, read by Claude Sonnet (`TRANSLATE_CHECK_PROMPT_PSI.md`), merged by `psi_flags.py`
 - [ ] Cost: the main session has the figures of the reading passes
 - [x] 1706, Part A: scan, images, page map, prompts, batches, prompt test (2026-12-24)
-- [ ] 1706: transcription (Claude Sonnet) and second reading (Claude Opus); QC
-- [ ] 1706: text `texts/pufendorf-de-statu-imperii-1706/`; collation with 1667; variants layer with Seidler's English; version 1.1
+- [x] 1706: transcription (Claude Sonnet) and second reading (Claude Opus); QC
+- [x] 1706: text `texts/pufendorf-de-statu-imperii-1706/`; collation with 1667; variants layer with Seidler's English; Ep's English; version 1.2 (2026-12-24)
 
 ## Second reading of the translation flags (2026-12-24)
 

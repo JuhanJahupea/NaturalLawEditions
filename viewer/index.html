@@ -146,6 +146,11 @@ h2.lh{font:18px var(--display);margin:26px 0 8px}
 .foot a{text-decoration:none}
 .del{background:var(--del);padding:4px 8px;font-size:14px;margin-top:6px}
 #page:not(.chg) .del,#page:not(.chg) .foot .vt{display:none}
+/* otherLater (layer variants): the other printing is the later one. Its readings and the items not placed show as additions, the base passages it drops or changes as deletions. */
+#page.chg.later .var{background:var(--del);box-shadow:inset 2px 0 #b0412e}
+#page.chg.later .old{text-decoration:underline;text-decoration-color:var(--add-line);background:var(--add);color:var(--fg)}
+#page.chg.later .old::before{color:var(--add-line)}
+#page.chg.later .del{background:var(--add)}
 .dvs{margin-top:8px;border-top:1px dotted var(--line);padding-top:4px}
 .dv{font:13px/1.5 var(--ui);color:var(--fg);margin:3px 0}
 .dv summary{cursor:pointer;list-style:none;display:flex;gap:8px;align-items:baseline;color:var(--mut)}
