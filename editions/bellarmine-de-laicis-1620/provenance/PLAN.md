@@ -66,3 +66,8 @@ The Online Library of Liberty XML, title 2788 (`Bellarmine_1607.xml`, from `oll-
 - [x] 5. Divergences
 - [x] 6. Glosses
 - [x] 7. Changelog, catalogue, checks, PR
+
+## Second reading of the translation flags (2026-12-24)
+
+- The flags, set by tools/transcription/en_align_bel.py from the translator's notes, were read by Claude Opus: 4 flags read, 4 kept, 0 revised, 0 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/bellarmine-de-laicis-1620/summary.json`, which git does not track).
+- The second reading stands in `layers/english.json` only. `tools/transcription/en_align_bel.py` rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading, and it sets the addition flags again from the translator's notes. A rebuild would undo the second reading.

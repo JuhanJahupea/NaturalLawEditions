@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-24)
+
+- Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 281 flags read, 192 kept, 53 revised (type 20, severity 26, note only 7), 36 dropped (adequate 36). The layer had 281 flags and has 245.
+
 ## 1.0 (2026-12-15)
 
 First version. Built by `tools/transcription/tho88_data.py` and `tools/convert_thomasius_institutiones_1688.py`.

@@ -11,3 +11,8 @@ Converted by `tools/convert_vattel_1773.py` from `vattel-reuse/edition_data/`:
 | `para_final.json` | 4790 | `df503ffb7a2e9ef83b0f5baed9ebff8a3e75f19d75283b34f43038e22e26580e` |
 
 `para_final.json` lists the paragraph starts inside a § confirmed on the scans: 381 breaks on 290 pages, keyed by `<volume>:<scan>` with transcription line indices. `text.json` carries the breaks as `para` offsets.
+
+## Second reading of the translation flags (2026-12-24)
+
+- The flags were read twice, first by a machine reader the edition does not name, then by Claude Opus: 278 flags read, 124 kept, 36 revised, 118 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/vattel-1773/summary.json`, which git does not track).
+- The second reading stands in `layers/english.json` only. `tools/convert_vattel_1773.py` rebuilds the layer and its description: it takes the flags again from `edition_data/flags.json` of the working edition, outside this repository, and writes its own description. A rebuild would undo the second reading.

@@ -62,3 +62,8 @@ Options:
 | 7. Glosses (Claude Sonnet) | 1 | 0.04M | $0.05 |
 | 1–7. Fixes, units, reuse by script, collation, build | main loop | — | — |
 | Total | 82 | 36.99M | $64.60 |
+
+## Second reading of the translation flags (2026-12-24)
+
+- The flags were read twice, first by Claude Sonnet, then by Claude Opus: 169 flags read, 97 kept, 30 revised, 42 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/carmichael-supplementa-1724/summary.json`, which git does not track).
+- The second reading stands in `layers/english.json` only. `tools/transcription/en_align_car.py` rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading; the flags of Pufendorf's text it takes again from the layer of pufendorf-de-officio-1673. A rebuild would undo the second reading.

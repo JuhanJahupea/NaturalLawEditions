@@ -70,3 +70,8 @@ In `docs/OPEN_PROBLEMS.md`; lists in `open.json`.
 | 7. Glosses (Claude Sonnet) | 1 | 0.07M | $0.11 |
 | 1–7. Units, English layer, reuse by script, scans 331–332, incoming links, build | main loop | — | — |
 | Total | 101 | 33.81M | $59.19 |
+
+## Second reading of the translation flags (2026-12-24)
+
+- The flags were read twice, first by Claude Sonnet, then by Claude Opus: 109 flags read, 54 kept, 11 revised, 44 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/cumberland-de-legibus-1672/summary.json`, which git does not track).
+- The second reading stands in `layers/english.json` only. `tools/transcription/en_align_cum.py` rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.

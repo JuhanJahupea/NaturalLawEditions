@@ -90,3 +90,8 @@ The same method for the three editions; the counts of the other two are in their
 - [x] 6. Incoming links
 - [x] 7. Build; glosses; translation flags; catalogue; checks; changelog (2026-12-19; translation flags 2026-12-23)
 - [x] Cost: agent calls and tokens per step
+
+## Second reading of the translation flags (2026-12-24)
+
+- The flags were read twice, first by Claude Sonnet, then by Claude Opus: 239 flags read, 187 kept, 38 revised, 14 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/suarez-de-legibus-1612/summary.json`, which git does not track).
+- The second reading stands in `layers/english.json` only. `tools/suarez_convert.py`, which builds the edition with `tools/transcription/suarez_en_align.py`, rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.

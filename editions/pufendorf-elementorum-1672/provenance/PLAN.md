@@ -71,3 +71,7 @@ Who wrote the appendix on the moral sphere is not settled here. The preface name
 | 7. Translation flags (24 batches) | 8 | Sonnet | $2.87 |
 | Total | 77 | | $45.93 |
 
+## Second reading of the translation flags (2026-12-24)
+
+- The flags were read twice, first by Claude Sonnet, then by Claude Opus: 110 flags read, 69 kept, 21 revised, 20 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/pufendorf-elementorum-1672/summary.json`, which git does not track).
+- The second reading stands in `layers/english.json` only. `tools/transcription/en_align_ele.py` rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.

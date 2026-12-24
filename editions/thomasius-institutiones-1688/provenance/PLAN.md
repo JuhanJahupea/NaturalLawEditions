@@ -57,3 +57,8 @@ Options:
 | 7. Glosses | 1 | Sonnet | $0.08 |
 | 7. Translation flags (79 batches) | 16 | Sonnet | $4.84 |
 | Total | 203 | | $160.35 |
+
+## Second reading of the translation flags (2026-12-24)
+
+- The flags were read twice, first by Claude Sonnet, then by Claude Opus: 281 flags read, 192 kept, 53 revised, 36 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/thomasius-institutiones-1688/summary.json`, which git does not track).
+- The second reading stands in `layers/english.json` only. `tools/transcription/en_align_tho.py` rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.

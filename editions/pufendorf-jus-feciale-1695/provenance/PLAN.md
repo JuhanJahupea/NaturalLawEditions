@@ -84,3 +84,8 @@ Pufendorf's own *De habitu religionis* (1687), *De officio* (1673), the *Element
 The second reading ran into the usage limit; the 19 batches it stopped were resumed, which read their context again.
 
 Not in the table: the English layer (2026-12-23). The OCR ran locally (Tesseract); the 15 readers of the translation flags (Claude Sonnet) ran outside this session, and their cost is not measured here.
+
+## Second reading of the translation flags (2026-12-24)
+
+- The flags were read twice, first by Claude Sonnet, then by Claude Opus: 279 flags read, 163 kept, 71 revised, 45 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/pufendorf-jus-feciale-1695/summary.json`, which git does not track).
+- The second reading stands in `layers/english.json` only. `tools/convert_pufendorf_jus_feciale_1695.py`, which builds the edition with `tools/transcription/jfd_en_align.py`, rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.

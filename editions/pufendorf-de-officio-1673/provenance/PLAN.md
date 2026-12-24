@@ -76,3 +76,8 @@ About 270 pages to transcribe (about 1.8M tokens). Total for the book about 10M 
 | 7. Translation flags (Claude Sonnet) | 4 | 1.06M | $1.89 |
 | 2, 7. Units, English layer, glosses, marks of doubt, build | main loop | — | — |
 | Total (agents) | 53 | 27.8M | $34.92 |
+
+## Second reading of the translation flags (2026-12-24)
+
+- The flags were read twice, first by Claude Sonnet, then by Claude Opus: 127 flags read, 83 kept, 19 revised, 25 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/pufendorf-de-officio-1673/summary.json`, which git does not track).
+- The second reading stands in `layers/english.json` only. `tools/transcription/en_align_off.py` rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.

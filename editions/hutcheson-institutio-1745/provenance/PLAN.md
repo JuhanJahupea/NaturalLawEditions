@@ -79,3 +79,8 @@ No transcription. `tools/transcription/hut_pdf.py` reads the PDF blocks; `tools/
 | 7. Glosses | 1 | Sonnet | $0.08 |
 | 7. Translation flags (24 batches) | 8 | Sonnet | $2.07 |
 | Total | 21 | | $8.09 |
+
+## Second reading of the translation flags (2026-12-24)
+
+- The flags were read twice, first by Claude Sonnet, then by Claude Opus: 114 flags read, 70 kept, 19 revised, 25 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/hutcheson-institutio-1745/summary.json`, which git does not track).
+- The second reading stands in `layers/english.json` only. `tools/transcription/en_align_hut.py` rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.

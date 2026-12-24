@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-24)
+
+- Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 115 flags read, 77 kept, 21 revised (type 8, severity 9, note only 4), 17 dropped (adequate 17). The layer had 115 flags and has 98.
+
 ## 1.1 (2026-12-09)
 
 - Reuse tables, Latin against Latin: 132 rows (106 match, 26 possible). Grotius, *De iure belli ac pacis* 1646: 47 rows (28 match; 19 possible, where both quote the same third author). Pufendorf, *De officio* 1673: 15 rows. Cicero: 41. Seneca: 29. The Grotius and Pufendorf rows name the unit of that edition. Shared word runs gave 166 candidates; stems near the citations no run covers gave 10 more (`tools/transcription/hei_shared.py`). Claude Sonnet read 148 of them (every short row, every Grotius or Pufendorf row under twelve matched words, 40 others) and dropped 44: stock phrases, bare legal citations, titles (`tools/transcription/hei_merge.py`). 92 of Heineccius's 231 mentions of Grotius, Pufendorf, Cicero or Seneca have a row in the same §. 54 mention Pufendorf; 31 of these cite *De iure naturae et gentium*, which the collection holds only in Barbeyrac's French.

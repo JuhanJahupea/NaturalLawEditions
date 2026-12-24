@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.5 (2026-12-24)
+
+- Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 169 flags read, 97 kept, 30 revised (type 13, severity 11, note only 6), 42 dropped (adequate 40, slip 1, misquote 1). The layer had 169 flags and has 127.
+
 ## 1.4 (2026-12-19)
 
 - Reuse table against Suárez, *De legibus* 1612 (`passes/suarez-de-legibus-1612.json`, `tools/transcription/suarez_incoming.py`): Carmichael's two citations of Suárez in his observations, I.2.9 (God changes the matter of a natural precept as supreme lord and judge, not as legislator: *De legibus* II.15.20; Carmichael prints "Lib. I." for Lib. II) and I.2.10 (no epikeia in natural law: II.16.7). Label citation. The shared-word pass found no reuse of Suárez's own wording: the four candidates are the Institutes, the Gospel and a common thesis.
