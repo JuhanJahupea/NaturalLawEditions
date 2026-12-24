@@ -122,6 +122,9 @@ One item per change between the base printing and another printing.
 - `at`: the changed passage in the base text. `wholeNotes`: notes added entire, by index.
 - `otherReadings`: readings of the other printing that the base text drops, as `[part, offset, text]`. The viewer shows them struck through at that offset.
 - `placed: false` means the change could not be located in the base text. The viewer shows it under the unit while the layer is on.
+- `en` (optional): `{"base": "...", "other": "...", "by": "..."}`. `base`: the words of the edition's translation layer for the base passage (parts joined by " … "). `other`: an English of the other reading. `by`: who translated `other`. The card shows both. In the English view (`?focus=en`) the viewer marks the `base` words, found with any spacing nearest the carried-over place, and puts `other` after them, or at the carried-over place, in place of the original's reading.
+
+The manifest entry of a variants layer names its labels: `tag` (the card's chip), `otherTag` (before each other reading, and in the card), `otherTitle` (the tooltip of an other reading), `otherLinkLabel`, and optionally `baseTag` (the card then shows the base passage under it) and `enTag` (the label of `en.other`). `otherLater: true` says the other printing is the later one: its readings and the items not placed show as additions (underlined, in the colour of an addition), not struck through, and the base passages it changes or drops in the colour of a deletion.
 
 ### `kind: "comments"` (`layers/divergences.json`)
 

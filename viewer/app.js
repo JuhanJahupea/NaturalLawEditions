@@ -80,7 +80,8 @@ function build(T,data,tables,incoming){
  const EN={};
  M.layers.forEach(l=>{const L=data[l.id];LAYS.push(l);if(!LAY[l.kind])LAY[l.kind]=l;
   if(l.kind==='variants')L.items.forEach(v=>{const e=ex(v.unit);
-   e.vars.push({id:v.id,type:v.type,content:v.content,passage:v.passage,otherPassage:v.otherPassage,otherPages:v.otherPages,otherLink:v.otherLink,placed:v.placed});
+   // en: the item's English (base: the translation's words for the base text; other: an English of the other reading; by: its translator)
+   e.vars.push({id:v.id,type:v.type,content:v.content,passage:v.passage,otherPassage:v.otherPassage,otherPages:v.otherPages,otherLink:v.otherLink,placed:v.placed,en:v.en,orT:(v.otherReadings||[]).filter(r=>r[0]==='t').map(r=>r[1])});
    (v.at||[]).forEach(([p,a,b])=>mk(v.unit,'vars',p).push([a,b,v.id]));(v.wholeNotes||[]).forEach(n=>e.added.add(n));
    (v.otherReadings||[]).forEach(([p,pos,txt])=>{const o=mk(v.unit,'old',p);(o[pos]=o[pos]||[]).push(`<span class="old" data-v="${v.id}" title="${Compose.esc(l.otherTitle)}">${Compose.esc(txt)}</span>`)})});
   if(l.kind==='comments')L.items.forEach(d=>{const o={w:d.locus,wid:d.sourceId,rel:d.relation,sev:d.severity,c:d.comment,lat:d.sourcePassage,vp:d.passage,conf:d.confidence,q:d.question,link:d.links||[]};
@@ -240,7 +241,8 @@ function secHTML(s){const vars=s.vars||[];const unplaced=vars.filter(v=>!v.place
  const gls=(s.gl||[]).length?`<div class="gls">${s.gl.map(g=>`<div class="gli" id="gl-${esc(g.id)}"><span class="gll">${esc(LANG[g.lang]||g.lang)}</span> <i lang="${esc(g.lang)}">${esc(glLead(g.text))}</i> → ${esc(g.translation)}${g.source?` <span class="gsrc">(${esc(g.source)})</span>`:''}${g.note?` <small class="gsrc">${esc(g.note)}</small>`:''}</div>`).join('')}</div>`:'';
  const dvs=(s.div||[]).length?`<div class="dvs">${s.div.map((d,i)=>`<details class="dv ${d.rel}" id="dv-${s.id}-${i}" data-di="${i}" data-fam="${esc(dvFam(d))}"${d.fam?` style="--cmt:var(--f${d.fam})"`:''}><summary><span class="wm">${esc(LC.chip)} ${esc(d.src)}</span><span class="q">${esc(d.q||'')}</span><span>${esc(d.w)}${d.rel==='partly'?' · partly':''}</span></summary><div class="dvb">${esc(d.c)}${d.lat?`<div class="q la"><small>${esc(d.src||LC.sourceTag)}</small>${esc(d.lat)}</div>`:''}${d.vp?`<div class="q fr"><small>${esc(LC.baseTag)}</small>${esc(d.vp)}</div>`:''}<div class="lk">${(d.link||[]).map(([t,u])=>`<a href="${u}">${esc(t)}</a>`).join(' ')}${d.conf?` · confidence ${Number(d.conf).toFixed(2)}`:''}</div></div></details>`).join('')}</div>`:'';
  const tfs=s.en&&LAY.tflags&&s.en.f.length?`<div class="tfs">${s.en.f.map(f=>`<details class="dv tfd${f.sev>=3?'':' partly'}" data-tfi="${f.id}"><summary><span class="wm">${esc(tfType(f.type))}${f.sev>=3?' · major':''}</span><span class="q">${esc(f.fr||'')}</span><span>→ ${f.en?esc(f.en):'(not translated)'}</span></summary><div class="dvb">${esc(f.note||'')} <button class="lnk" data-tfk="${f.id}">Compare the passage</button></div></details>`).join('')}</div>`:'';
- const del=unplaced.map(v=>`<div class="del"><b style="font:12px var(--ui)">${esc(v.type)}</b> · ${esc(v.content)}${v.otherPassage?`<br>${esc(LV.otherTag)}: <i>${esc(v.otherPassage)}</i>`:''}${v.otherLink?` · <a href="${v.otherLink}">${esc(LV.otherLinkLabel)}</a>`:''}</div>`).join('');
+ const delLa=v=>v.otherPassage?`<br>${esc(LV.otherTag)}: <i>${esc(v.otherPassage)}</i>`:'',delEn=v=>v.en&&v.en.other?`<br><span lang="en">${esc(LV.enTag||LV.otherTag)}${v.en.by?` (${esc(v.en.by)})`:''}: ${esc(v.en.other).replace(/\n/g,'<br>')}</span>`:'';
+ const del=unplaced.map(v=>`<div class="del"><b style="font:12px var(--ui)">${esc(v.type)}</b> · ${esc(v.content)}${FOC()==='en'?delEn(v)+delLa(v):delLa(v)+delEn(v)}${v.otherLink?` · <a href="${v.otherLink}">${esc(LV.otherLinkLabel)}</a>`:''}</div>`).join('');
  return `<section class="sec" id="${s.id}"><div class="sh">${s.para&&s.para!='0'?`<span class="no">${esc((DIVS[s.book]||{}).unitMark||'')} ${s.para}</span>`:''}${s.unnum?`<span class="unn" title="${esc(V.unnumberedTitle)}">${esc(V.unnumberedLabel)}</span>`:''}${(s.div||[]).length?`<button class="dvc" data-dv="${s.id}" title="${esc(LC.chipTitle)}: ${s.div.length}">${esc(LC.chip)} ${s.div.length}</button>`:''}${tfs?`<button class="tfc" data-tfs="${s.id}" title="${esc(LAY.tflags.label)}: ${s.en.f.length}">Tr ${s.en.f.length}</button>`:''}<button class="dots" data-s="${s.id}" aria-label="Show sources for ${lbl(s.id)}">${famDots(s)}</button>
  ${FOC()==='en'&&!s.en?`<span class="unn" title="The translation has no text here">no ${esc(enLabel())}</span>`:''}<span class="tools">${s.en?`<button data-en="${s.id}">${esc(FOC()==='en'?ORIG():LAY.translation.label)}</button>`:''}<button data-copy="${s.id}">Copy citation</button><button data-link="${s.id}">Link</button></span>${s.margin?`<span class="marg">${esc(s.margin)}</span>`:''}</div>
  <div class="tx"${EF?' lang="en"':''}>${EF?B.html:s.html}</div>${notes}${gls}${dvs}${tfs}${del}<div class="foot">${pages}${EF&&s.en.p?`<span title="${esc(enLabel())}">${esc(enLabel())} p. ${esc(s.en.p)}</span>`:''}${cb}${vt}${ri}<span class="skn" data-skn="${s.id}"></span></div></section>`}
@@ -262,7 +264,7 @@ function hdPanel(s){const E=hdEN(s),o=ORIG(),L=enLabel(),F=s.en?s.en.f:[],N=s.en
   (s.notes.length?`<h3 class="ph">Notes</h3><div class="notes">${s._u.notes.map(n=>`<div class="note"><span class="mk">${esc(n.mark)}</span>${esc(n.text)}</div>`).join('')}</div>`:'')+
   (s.div||[]).filter(visDiv).map(dvCard).join('')+(layerOn('glosses')?(s.gl||[]).map(g=>glCard(g)).join(''):'')}
 function glLead(t){const w=t.split(/\s+/);return w.length>8?w.slice(0,6).join(' ')+' …':t}
-function layerClasses(){const p=$('page');p.classList.toggle('nogl',!layerOn('glosses'));p.classList.toggle('chg',layerOn('variants'));p.classList.toggle('nodiv',!layerOn('comments'));p.classList.toggle('noen',!layerOn('translation'));p.classList.toggle('notf',!layerOn('tflags'))}
+function layerClasses(){const p=$('page');p.classList.toggle('nogl',!layerOn('glosses'));p.classList.toggle('chg',layerOn('variants'));p.classList.toggle('later',!!(LAY.variants&&LAY.variants.otherLater));p.classList.toggle('nodiv',!layerOn('comments'));p.classList.toggle('noen',!layerOn('translation'));p.classList.toggle('notf',!layerOn('tflags'))}
 function show(chKey,target,keep){const c=CH.find(x=>x.key===chKey)||CH[0];st.chap=c.key;save();
  document.querySelectorAll('.rail a').forEach(a=>a.classList.toggle('on',a.dataset.ch===c.key));
  const d=DIVS[c.book]||{};const t=d.pageTitle||ctitle(c);
@@ -301,7 +303,10 @@ function rowHTML(r,hl,fold){const l=r.links.map(([t,u])=>`<a href="${u}">${esc(t
 function dvCard(d){const LC=LAY.comments||{},f=dvFam(d);
  return `<div class="m"${f?` style="--c:var(--f${f})"`:''}><div class="mh"${mhAttr(false)}>${f?`<span class="fam">${esc(f)}</span>`:''}<b>${esc(d.src)}</b>${d.w?`<span>${esc(d.w)}</span>`:''}<span class="lab">${esc(LC.chip||'')} ${esc(d.rel||'')}</span>${d.conf?`<span style="color:var(--mut)">${Number(d.conf).toFixed(2)}</span>`:''}</div>
  ${d.q?`<div class="why" style="color:var(--fg)"><b>${esc(d.q)}</b></div>`:''}<div class="why" style="color:var(--fg)">${esc(d.c)}</div>${d.vp?`<div class="q"><small>${esc(LC.baseTag||RU.baseTag)}</small>${esc(d.vp)}</div>`:''}${d.lat?`<div class="q src"><small>${esc(d.src||LC.sourceTag)}</small>${esc(d.lat)}</div>`:''}<div class="lk">${(d.link||[]).map(([t,u])=>`<a href="${u}">${esc(t)}</a>`).join(' ')}</div></div>`}
-const varCard=v=>{const LV=LAY.variants||{};return `<div class="m" style="--c:var(--add-line)"><div class="mh"${mhAttr(false)}><span class="fam" style="--c:var(--add-line)">${esc(LV.tag)}</span><b>${esc(v.type)}</b>${v.otherLink?`<a href="${v.otherLink}">${esc(LV.otherLinkLabel)}</a>`:''}</div><div class="why" style="color:var(--fg)">${esc(v.content)}</div>${v.otherPassage?`<div class="q src"><small>${esc(LV.otherTag)}</small>${esc(v.otherPassage)}</div>`:''}</div>`};
+// a variant's card: the base passage (where the layer has a baseTag), the other reading, and the item's English: the translation's
+// words for the base passage, and an English of the other reading with its translator
+const vcut=(t,n)=>t.length>n?t.slice(0,n).replace(/\s+\S*$/,'')+' …':t;
+const varCard=v=>{const LV=LAY.variants||{},E=v.en||{};return `<div class="m" style="--c:var(--add-line)"><div class="mh"${mhAttr(false)}><span class="fam" style="--c:var(--add-line)">${esc(LV.tag)}</span><b>${esc(v.type)}</b>${v.otherLink?`<a href="${v.otherLink}">${esc(LV.otherLinkLabel)}</a>`:''}</div><div class="why" style="color:var(--fg)">${esc(v.content)}</div>${LV.baseTag&&v.passage?`<div class="q"><small>${esc(LV.baseTag)}</small>${esc(vcut(v.passage,600))}</div>`:''}${v.otherPassage?`<div class="q src"><small>${esc(LV.otherTag)}</small>${esc(vcut(v.otherPassage,LV.baseTag?600:1e9))}</div>`:''}${E.base?`<div class="q en" lang="en"><small>${esc(enLabel())}</small>${esc(E.base)}</div>`:''}${E.other?`<div class="q en" lang="en"><small>${esc(LV.enTag||LV.otherTag)}${E.by?`, ${esc(E.by)}`:''}</small>${esc(E.other).replace(/\n/g,'<br>')}</div>`:''}</div>`};
 const glCard=(g,hl,fold)=>`<div class="m${hl?' hl':''}${fold?' fold':''}"><div class="mh"${mhAttr(fold)}><b>${esc(LANG[g.lang]||g.lang)}</b>${g.source?`<span>${esc(g.source)}</span>`:''}</div><div class="q"><small>${esc(LANG[g.lang]||g.lang)}</small><i lang="${esc(g.lang)}">${esc(g.text)}</i></div><div class="q src"><small>English</small>${esc(g.translation)}</div>${g.note?`<div class="why">${esc(g.note)}</div>`:''}</div>`;
 // fold or unfold every card in the panel
 const foldBar=n=>n>1?`<div class="pfold"><button class="lnk" data-fold="1">Fold all</button> · <button class="lnk" data-fold="0">Unfold all</button></div>`:'';
@@ -493,7 +498,7 @@ function showEN(sid,idx,extra){const s=byId[sid];if(!s||!s.en)return;const E=s.e
   :`<div class="ent">${gs.map(g=>markPhrase(g.e.map(j=>ES[j]).join(' '),fl(g.k).map(f=>({ph:f.en,sev:f.sev,type:tl(f.type),note:f.note})))).join(' ')}</div>`;const n=gs.reduce((a,g)=>a+fl(g.k).length,0);if(n)body+=`<p class="enhd">${n} translation ${n>1?'problems':'problem'} in this passage. Underlined; see Compare.</p>`}
  else body=gs.map(g=>`<div class="cmp"><div class="fr">${markPhrase(g.f.map(frT).join(' '),fl(g.k).map(f=>({ph:f.fr,sev:f.sev,type:tl(f.type),note:f.note})))}</div><div class="en">${markPhrase(g.e.map(j=>ES[j]).join(' ')||'—',fl(g.k).map(f=>({ph:f.en,sev:f.sev,type:tl(f.type),note:f.note})))}</div>${flagHTML(g.k)}</div>`).join('');
  const all=idx&&gs.length<E.g.length?`<button class="btn" data-enall="${sid}">Whole section</button>`:'';
- panel(`<h2>${lbl(s.id)} · ${esc(OF?ORIG():L.label)}</h2><div class="sub">${esc(fill(L.panelNote,{page:E.p}))}</div>
+ panel(`<h2>${lbl(s.id)} · ${esc(OF?ORIG():L.label)}</h2><div class="sub">${esc(fill(E.p||E.p===0?L.panelNote:String(L.panelNote||'').replace(/,?\s*p\.\s*\{page\}[^.;]*/,''),{page:E.p}))}</div>
  <div class="seg" role="group"><button data-enmode="tr" aria-pressed="${enMode==='tr'}">${OF?esc(ORIG()):'Translation'}</button><button data-enmode="cmp" aria-pressed="${enMode==='cmp'}">Compare</button></div> ${all}${body}${extra||''}`);
  $('panel').dataset.open='true';enState={sid,idx}}
 let enState=null;const plainCache={};
@@ -528,9 +533,25 @@ function enCompose(s){if(enCache[s.id])return enCache[s.id];
   let b=-1;for(let i=text.indexOf(f.en);i>=0;i=q?text.indexOf(f.en,i+1):-1)if(b<0||Math.abs(i-q.e0)<Math.abs(b-q.e0))b=i;
   if(b>=0){flag.push([b,b+L,f.id]);return}
   const k=en.findIndex(x=>x.includes(f.en));if(k>=0){const i=en[k].indexOf(f.en);nflag[k].push([i,i+L,f.id])}});
- // the other readings of a variants layer (struck through in the original), at the carried-over place
- const old={};Object.entries((mk.old||{}).t||{}).forEach(([p,h])=>{const X=snapA(mapX(Number(p),false));(old[X]=old[X]||[]).push(...h)});
- const c=Compose.composeUnit({text,i:[],xr,para,notes:[],pb:pb.map(([at,pg])=>[at,'',0,pg])},{reuse:{t:mapR((mk.reuse||{}).t)},vars:{t:mapR((mk.vars||{}).t)},gloss:{t:mapR((mk.gloss||{}).t)},flag:{t:flag},old:{t:old}},id=>ROWS[id].fam,`<span class="pb pbe" title="Page of the ${esc(enLabel())} edition">p. {printed}</span>`);
+ // variants: an item that gives the translation's words for its base passage (en.base, parts joined by " … ") has those words
+ // marked, found with any spacing nearest the carried-over place; failing that, its marks are carried over like the others
+ const VI={};(s.vars||[]).forEach(v=>{VI[v.id]=v});const vt=(mk.vars||{}).t||[],vM=[],vHit=[],vEnd={},vAt={};
+ vt.forEach(r=>{(vAt[r[2]]=vAt[r[2]]||[]).push(r)});
+ const enFind=(part,near)=>{const tk=part.match(/\w+|[^\w\s]/g);if(!tk)return null;const re=new RegExp(tk.map(t=>t==='-'?'-?':t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('\\s*'),'g');let b=null,m;
+  while((m=re.exec(text))){if(!b||Math.abs(m.index-near)<Math.abs(b[0]-near))b=[m.index,m.index+m[0].length];if(!m[0].length)re.lastIndex++}return b};
+ const vPos=v=>{const r=vAt[v.id];return r?r[0][0]:v.orT.length?v.orT[0]:null};
+ (s.vars||[]).forEach(v=>{const B=v.en&&v.en.base,p=vPos(v);if(!B||p===null)return;const near=mapX(p,false),hits=B.split(' … ').map(x=>enFind(x,near)).filter(Boolean);
+  if(hits.length){hits.forEach(([a,b])=>vHit.push([a,b,v.id]));vEnd[v.id]=Math.max(...hits.map(h=>h[1]))}});
+ vt.forEach(r=>{if(!(r[2] in vEnd))vM.push(...mapR([r]))});vM.push(...vHit);   // the words found last: they win where marks overlap
+ // the other readings (struck through in the original, or shown as additions where they are the later text), at the carried-over
+ // place; an item's English of the other reading (en.other) stands in place of the original's, after the base words when found
+ const old={},hasEn=v=>v&&v.en&&v.en.other&&v.placed!==false;
+ const sp=(X,h)=>/[\w(“‘"']/.test(text[X]||'')?h.replace(/<\/span>$/,' </span>'):h;
+ Object.entries((mk.old||{}).t||{}).forEach(([p,h])=>{const X=snapA(mapX(Number(p),false));h.forEach(x=>{if(!hasEn(VI[(x.match(/data-v="([^"]*)"/)||[])[1]]))(old[X]=old[X]||[]).push(sp(X,x))})});
+ const LV=LAY.variants||{};(s.vars||[]).filter(hasEn).forEach(v=>{const r=vAt[v.id];
+  const X=v.id in vEnd?vEnd[v.id]:v.orT.length?snapA(mapX(v.orT[0],false)):r?snapB(mapX(r[r.length-1][1],true)):null;if(X===null)return;
+  (old[X]=old[X]||[]).push(sp(X,`<span class="old" data-v="${esc(v.id)}" title="${esc((LV.enTag||LV.otherTag||'')+(v.en.by?', '+v.en.by:''))}">${esc(' '+v.en.other)}</span>`))});
+ const c=Compose.composeUnit({text,i:[],xr,para,notes:[],pb:pb.map(([at,pg])=>[at,'',0,pg])},{reuse:{t:mapR((mk.reuse||{}).t)},vars:{t:vM},gloss:{t:mapR((mk.gloss||{}).t)},flag:{t:flag},old:{t:old}},id=>ROWS[id].fam,`<span class="pb pbe" title="Page of the ${esc(enLabel())} edition">p. {printed}</span>`);
  // notes: the English notes, not aligned; the original's notes after them when they carry marks
  // the original's notes, under the English notes, open when a layer that is on marks them (applyFilters)
  const inN=k=>Object.entries(mk[k]||{}).some(([p,v])=>p!=='t'&&Object.keys(v).length),marked=['reuse','vars','gloss','old'].some(inN)||s.notes.some(n=>n.added);
