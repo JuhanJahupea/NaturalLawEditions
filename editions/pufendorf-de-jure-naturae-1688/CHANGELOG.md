@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-24)
+
+- Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 2,069 flags read, 1,298 kept, 440 revised (type 76, severity 345, note only 19), 331 dropped (adequate 309, slip 6, misquote 14; phrase not in its pair 2). The layer had 2,069 flags and has 1,738.
+
 ## 1.1 (2026-12-24)
 
 - Incoming links: 3,388 rows of five editions' tables on Barbeyrac's French (PUF34, 1734) now also name the Latin § that the French translates (`repeats`, route `translation`: `tools/transcription/djn_map.py`, set by `tools/link_editions.py --to pufendorf-barbeyrac-1734`). They reach 690 of the 1,005 §§. The viewer lists them under the § as "Reused in other editions … through Pufendorf 1734", and the row card in the other edition links to the Latin §. Vattel 1773: 1,549 of 2,125 rows. *De officio* 1673: 764 of 775. Burlamaqui, *Principes du droit politique* 1751: 664 of 886. Burlamaqui 1747: 350 of 587. Vattel's *Essai* 1747: 61 of 127. The rows of Bayle's *Commentaire* (2) and Hutcheson's *Passions* (1) stand on Barbeyrac's preface and notes. The French passages and the rows' loci are unchanged.

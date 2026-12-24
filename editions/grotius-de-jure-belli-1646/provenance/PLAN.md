@@ -60,3 +60,8 @@ Archived 2026-12-09 in `docs/OPEN_PROBLEMS.md`; lists in `open.json`.
 | 7. Glosses (Claude Sonnet) | 8 | 3.18M | $4.43 |
 | 2–7. Units, English layer, sources, reuse by script, map, build | main loop | — | — |
 | Total (agents) | 128 | 88.26M | $215.92 |
+
+## Second reading of the translation flags (2026-12-24)
+
+- The flags were read twice, first by Claude Sonnet, then by Claude Opus: 211 flags read, 116 kept, 41 revised, 54 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/grotius-de-jure-belli-1646/summary.json`, which git does not track).
+- The second reading stands in `layers/english.json` only. `tools/transcription/en_align_jbp.py` rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.

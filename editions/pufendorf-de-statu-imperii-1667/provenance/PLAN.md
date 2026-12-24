@@ -51,6 +51,29 @@ What the text names: Tacitus (*Germania*), Caesar, Hermann Conring (*De origine 
 
 Reuse (`tools/transcription/psi_reuse.py`, 2026-12-22): content-word 4-grams against every edition, Cicero, Seneca and the French corpora. 1 candidate (Carmichael II.6.14, "Majestatem sive summam potestatem", a set phrase), dropped. No pass. Carmichael (II.8.12) and Thomasius, *Von den Mitteldingen* (H.1.3, H.1.10) name the book without shared wording.
 
+## The editio posthuma (1706): transcription (Part A, 2026-12-24)
+
+The user's decision of 2026-12-24 replaces the decision of 2026-12-23 under English: the 1706 print is transcribed, so that Seidler's English of its changes can become a layer. Siglum PSI06. Text id `pufendorf-de-statu-imperii-1706` (`texts/pufendorf-de-statu-imperii-1706/`, Part C). Script prefix `psi06_`. Work folder `work/pufendorf_statu/psi06/`.
+
+- Print: *Samuelis L. B. de Pufendorf De statu imperii Germanici liber unus. In usum Regiæ Berolinensis Academiæ cum præfatione in lucem editus cura Jacobi Pauli Gundlingi … Editio posthuma.* Coloniæ ad Spream, sumptibus Johannis Andreæ Rüdigeri, 1706.
+- Copy read: archive.org [bub_gb_AksQ4N0BfhYC](https://archive.org/details/bub_gb_AksQ4N0BfhYC), Biblioteca Nazionale Centrale di Firenze, Google scan, 265 leaves (0–264), public domain mark. The item's JP2 images (about 1460 x 2500 px, nearly black and white), its ABBYY OCR (`_djvu.xml`, `_djvu.txt`) and scandata are in `work/pufendorf_statu/ia/bub_gb_AksQ4N0BfhYC/`.
+- Second copy: archive.org [bub_gb_isCqvsZmPLkC](https://archive.org/details/bub_gb_isCqvsZmPLkC), Biblioteca Nazionale di Napoli, the same printing. Its OCR is in `work/pufendorf_statu/ia/bub_gb_isCqvsZmPLkC/`, with the image of leaf 22 (`n0022.jpg`). It serves the QC and doubtful places.
+- Page map (`tools/transcription/psi06_batches.py`, `work/pufendorf_statu/psi06/pagemap.json`): 0–3 binding and endleaves; 4 title (p. [1]); 5 blank verso; 6–11 the publisher's dedication "Domino Marquardo Ludovico de Prinz", signed Joh. Andreas Rüdiger (gathering ")("); 12–21 Gundling's preface ("Lectori Benevolo S. P."); 22–24 an unsigned preface "Lectori benevolo salutem", pp. [3]–5 (Seidler: "the second preface"); 25–27 Mézeray's letter of 19 August 1666, in French, pp. 6–8; 28–78 the text, pp. 9–59 (page = leaf − 19); 79–80 a second photograph of pp. 58–59; 81–261 the text, pp. 60–240 (page = leaf − 21), ending "FINIS."; 262–264 endleaves and binding.
+- Chapters, from the OCR: I p. 9 (leaf 28), II p. 41 (60), III p. 74 (95), IV p. 97 (118), V p. 114 (135), VI p. 174 (195), VII p. 198 (219), VIII p. 231 (252). Chapter VIII has 10 pages against 35 in 1667: the preface of 1706 says the matter on religion at the end of the book was left out.
+- The 1706 print has no letter to Laelius and no Index capitum. The § numbers in the OCR follow those of 1667 in chapters I–VII.
+- Reading images: `tools/transcription/psi06_crop.py` cuts each leaf to its type area with a 30 px margin, without scaling: `work/pufendorf_statu/psi06/img/p<NNNN>.jpg` (NNNN = leaf), about 1200 x 2060 px; boxes in `img/clips.json`. Leaves 79–80 get no image.
+- Gutter: on leaf 22 the Florence copy loses the first letters of each line. The OCR of the two copies, compared line by line, shows such a loss on no other page. The Naples image of the same page is cut to `p0022n.jpg` and given to the readers as a second image.
+- Prompts: `tools/transcription/TRANSCRIBE_PROMPT_PSI06.md` (Claude Sonnet, `lean-reader`), `tools/transcription/CHECK_PROMPT_PSI06.md` (Claude Opus, `lean-reader`). Batches: `work/pufendorf_statu/psi06/batches.json`, 22 batches, 255 pages; output `work/pufendorf_statu/psi06/tr/PSI06/s<NNNN>.json`, check logs `tr/PSI06_check/<batch>.json`. The blank verso (leaf 5) is written by `psi06_batches.py`.
+- Pilot: batch `psi06_00`, leaves 22–33 (the gutter page, the 1706 preface, Mézeray's French, the title and pp. 9–14). Then `python3 -I tools/transcription/psi06_qc.py` (files, page numbers, markers, § sequence against the 1667 counts, catchwords, the share of each page's 8-letter sequences in the OCR of both copies).
+- Prompt test: the builder (Claude Opus) transcribed leaf 29 (p. 10) by the prompt, in `tr/PSI06_test/`, outside the output folder. `psi06_qc.py --dir PSI06_test --scans 29-29` passes; 0.83 of its sequences stand in the Florence OCR, 0.82 in the Naples OCR. The page shows a 1706 addition that Seidler translates (I.1, "Quod adhuc in provincia Scania superest …"). P. 9 reads "ad meridiem Danubio, ad occasum Rheno" (I.1).
+- Pilot (2026-12-24): `psi06_00`, leaves 22–33, 12 files. QC: page numbers, markers (LECTORI, MEZERAI, TEXTUS, CAPUT 1, §§ 1–4) and catchwords as the map has them; no mark of doubt. OCR share: median 0.82 (Florence) and 0.83 (Naples); lowest on Mézeray's French italic (0.58–0.69). The leaf 22 letters lost in the gutter were taken from the Naples image; the reader found no other difference between the copies. The check (Claude Opus) listed 52 changes, all a space before a comma: the print sets one before most commas. The transcription prompt now forbids that space; the check prompt no longer lists spacing at punctuation, which the data step sets. Open for Part C: the mark after "MONSIEUR" (leaf 25), a comma or a semicolon.
+
+Decisions of the coordinator (2026-12-24), for Part C:
+
+- Format: variant items take an optional `en: {base, other, by}` (`base`: the translation's words for the base passage; `other`: an English rendering of the other printing's reading; `by`: its translator). The layer entry takes `enTag` (the label of `en.other`) and `otherLater: true` (the other printing is later than the base: its readings are shown as additions, not struck through). The builder writes the change into `docs/FORMAT.md` and `viewer/app.js` and tests it with `node work/viewer_headings/test_headings.js http://localhost:8000/` (all editions: no console error, no difference outside this layer), with screenshots of both focuses.
+- Ep: Seidler's English of the letter to Laelius goes into `layers/english.json` as Ep's English, aligned by sentence, and the layer's `panelNote` names Seidler for Ep. Only after the coordinator says the merge of the translation flags is committed: that merge writes the file.
+- The 1706 preface "Lectori benevolo salutem" and Mézeray's letter: `placed: false` items on Tit with Seidler's English, which Liberty Fund prints. Rüdiger's dedication and Gundling's preface stay in `texts/pufendorf-de-statu-imperii-1706/` only.
+
 ## Checklist
 
 - [x] 0. Witness: base text, scans, English text
@@ -62,3 +85,11 @@ Reuse (`tools/transcription/psi_reuse.py`, 2026-12-22): content-word 4-grams aga
 - [x] 6. Incoming links (none)
 - [x] 7. Build; checks; changelog. No glosses: no Greek, the few German words are explained in the Latin. Translation flags: 345 in 95 units, read by Claude Sonnet (`TRANSLATE_CHECK_PROMPT_PSI.md`), merged by `psi_flags.py`
 - [ ] Cost: the main session has the figures of the reading passes
+- [x] 1706, Part A: scan, images, page map, prompts, batches, prompt test (2026-12-24)
+- [ ] 1706: transcription (Claude Sonnet) and second reading (Claude Opus); QC
+- [ ] 1706: text `texts/pufendorf-de-statu-imperii-1706/`; collation with 1667; variants layer with Seidler's English; version 1.1
+
+## Second reading of the translation flags (2026-12-24)
+
+- The flags were read twice, first by Claude Sonnet, then by Claude Opus: 345 flags read, 236 kept, 86 revised, 23 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/pufendorf-de-statu-imperii-1667/summary.json`, which git does not track).
+- The second reading stands in `layers/english.json` only. `tools/transcription/psi_en_align.py` rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.

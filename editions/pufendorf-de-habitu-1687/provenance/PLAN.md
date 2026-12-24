@@ -65,3 +65,8 @@ What the text names: the Bible on almost every page (side notes and text, Matthe
 | 7. Glosses | 1 | Sonnet | $0.04 |
 | 7. Translation flags (11 batches) | 4 | Sonnet | $1.15 |
 | Total | 70 | | $34.87 |
+
+## Second reading of the translation flags (2026-12-24)
+
+- The flags were read twice, first by Claude Sonnet, then by Claude Opus: 64 flags read, 34 kept, 19 revised, 11 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/pufendorf-de-habitu-1687/summary.json`, which git does not track).
+- The second reading stands in `layers/english.json` only. `tools/transcription/en_align_habitu.py` rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.

@@ -63,3 +63,8 @@ In `docs/OPEN_PROBLEMS.md`; lists in `open.json`.
 | 7. Glosses (Claude Sonnet) | 2 | 0.36M | $0.64 |
 | 2–7. Units, English layer, reuse by script, build | main loop | — | — |
 | Total | 116 | 40.25M | $86.09 |
+
+## Second reading of the translation flags (2026-12-24)
+
+- The flags were read twice, first by Claude Sonnet, then by Claude Opus: 115 flags read, 77 kept, 21 revised, 17 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/heineccius-elementa-1738/summary.json`, which git does not track).
+- The second reading stands in `layers/english.json` only. `tools/transcription/en_align_hei.py` rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.

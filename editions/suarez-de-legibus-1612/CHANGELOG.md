@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.3 (2026-12-24)
+
+- Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 239 flags read, 187 kept, 38 revised (type 6, severity 32, note only 0), 14 dropped (adequate 14). The layer had 239 flags and has 225.
+
 ## 1.2 (2026-12-23)
 
 - English layer (`layers/english.json`, new): the Carnegie translation (1944) by Gwladys L. Williams, Ammi Brown and John Waldron, with certain revisions by Henry Davis, S.J., as Liberty Fund prints it in *Selections from Three Works*, ed. Thomas Pink (2015), with Pink's silent corrections. `tools/transcription/suarez_en_extract.py` takes it from the Online Library of Liberty XML (title 2740) into `provenance/english_carnegie.json`; `tools/transcription/suarez_en_align.py`, which the converter runs, aligns it by sentence. 812 units, all with English; 4,860 groups (3,009 one to one); 720 subheadings (the translators' renderings of Suárez's side notes) as the units' notes. The panel gives the Liberty Fund page where the English of a unit begins. Left out: 795 notes of the translators and of Pink, 736 bracketed references and 39 gap marks of the translators. Kept, in their brackets: 1,502 words the translators supply for the sense. A modern translation, used under the collection's academic and fair-use terms.

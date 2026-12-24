@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-24)
+
+- Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 279 flags read, 163 kept, 71 revised (type 12, severity 58, note only 1), 45 dropped (adequate 45). The layer had 279 flags and has 234.
+
 ## 1.1 (2026-12-23)
 
 - English layer: Dorrington's translation, *The Divine Feudal Law* (London 1703), from the Online Library of Liberty XML of Liberty Fund's edition (ed. Simone Zurbuchen, 2002), written to `provenance/english_dorrington.json` by `tools/transcription/jfd_english.py`. It holds Dorrington's text and his 94 side notes. Zurbuchen's 78 notes and Liberty Fund's page numbers are left out. The Epitomy (Epit) is aligned entry by entry. Tit and Lect have no English. Dorrington's own Advertisement to the reader is not a translation of Lect and is left out.

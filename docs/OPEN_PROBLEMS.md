@@ -13,7 +13,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - (2026-12-24, version 1.1) The tables of other editions on Barbeyrac's French now also link 3,388 rows to the Latin § (`tools/transcription/djn_map.py`, `tools/link_editions.py --to pufendorf-barbeyrac-1734`). Rows on Barbeyrac's chapter titles (5) have no link: the locus names no §. Burlamaqui 1747 row 3571 stands on a heading unit (P2.12.0) and has none: `tools/check_links.js` counts heading units as not shown, while the viewer now shows a heading that has content.
 - The English layer follows Kennett, who follows Barbeyrac's order in VI.2 (Barbeyrac's §§ 10, 11, 12 are Latin §§ 11, 12, 10). It pairs Latin VI.2.10 with Kennett's § X (Latin 11), VI.2.11 with XI (Latin 12) and VI.2.12 with XII (Latin 10). Not changed.
 - (2026-12-24) The viewer now shows heading units that have content: Kennett's chapter titles in the English focus, and his CONTENTS in the heading's panel.
-- 2,069 translation flags from one reading (Claude Sonnet). Two have severity 0.
+- 2,069 translation flags, read twice (Claude Sonnet, then Claude Opus, 2026-12-24): 1,298 kept, 440 revised, 331 dropped. 1,738 remain. The two of severity 0 were dropped.
 - Kennett's footnote calls and notes are paired per page: 5 notes found no call and stand with the unit of the page's first call; 12 calls have no note (`provenance/english_kennett.json`).
 
 ## Hutcheson, *Correspondence and Occasional Writings* (rank 41; four editions, version 1.0, 2026-12-23)
@@ -31,7 +31,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 
 - The English layer is the Carnegie translation (1944) as Liberty Fund prints it (OLL XML, ed. Pink 2015, with his silent corrections). The Lyon print of *De triplici virtute* is the Latin base; Carnegie translated the Coimbra print of the same year. A difference between the two prints can show as a translation flag.
 - The alignment is by machine. 30 groups drawn at random were right. *De legibus* II.6.19–24 and II.14.18–19, where Carnegie divides and joins §§, are aligned across each run. Lect.3 of *De triplici virtute* has no English: the translation leaves it out.
-- 306 translation flags from one reading (Claude Sonnet), not read again. The 15 of severity 3 were checked against the alignment. They include English that reverses the Latin: *De legibus* VII.4.7 (the negation lost), VII.18.18 ("when the prince has no knowledge" for "quando scientia principis interuenit"), *Defensio fidei* III.23.9 (the Pope deprived, not the king). The dateline of the *Defensio* dedication (Ded.2: Latin 1612, English 1613) is flagged and left as printed.
+- 306 translation flags, read twice (Claude Sonnet, then Claude Opus, 2026-12-24): 239 kept, 49 revised, 18 dropped. 288 remain, 12 of them of severity 3. The 15 of severity 3 of the first reading were checked against the alignment. They include English that reverses the Latin: *De legibus* VII.4.7 (the negation lost), VII.18.18 ("when the prince has no knowledge" for "quando scientia principis interuenit"), *Defensio fidei* III.23.9 (the Pope deprived, not the king). The dateline of the *Defensio* dedication (Ded.2: Latin 1612, English 1613) is flagged, now at severity 1, and left as printed.
 - The words the translators supply stay in their square brackets (1,502 + 157 + 354). Their references, corrections of references and notes are left out.
 - Units with n "0" in a section (XIII.4.0, XIII.6.0) are cited "sect. 4, § 0" and labelled "XIII.4 § 0": the division's `unitLabel` and `cite` have no form for text before § 1.
 - Transcription: the flags quote two word breaks left in the Latin, "consuetu dini" (*De legibus* VII.4.7) and "RegioDo minio" (*Defensio fidei* III.23.9). Others of the kind may remain.
@@ -42,7 +42,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The 1703 page breaks are placed from the OCR of the first lines of each page. 82 of 365 were read on the images: 76 exact, 6 one word off. The print misnumbers p. 255 (245), p. 308 (208) and pp. 338–351 (the inner forme of the sheet pp. 337–352, one too low). The English page markers take digits only, so the layer counts the pages in order and the misprints are listed in `provenance/english_dorrington.json`. Leaf 221 (p. 202) may print "203".
 - Lect and Tit have no English. Dorrington's Advertisement is his own address to the reader, not a translation of Lect, and stays outside the layer (in `work/jus_feciale_en/english.json`).
 - The alignment is by machine. Dorrington leaves out clauses and lists of Bible references (S.37, S.41, S.46, S.77, Epitome entries 17, 22, 51, 70); their Latin has no English.
-- 279 translation flags from one reading (Claude Sonnet), not read again. The 38 omission flags and the 27 of severity 3 were checked against the alignment. Three flags of severity 3 mark English that reverses the Latin (S.54, S.77, S.79). The 1703 print has the same words.
+- 279 translation flags, read twice (Claude Sonnet, then Claude Opus, 2026-12-24): 163 kept, 71 revised, 45 dropped. 234 remain. The 38 omission flags and the 27 of severity 3 of the first reading were checked against the alignment; 35 omission flags and 16 of severity 3 remain. Three flags of severity 3 mark English that reverses the Latin (S.54, S.77, S.79). The 1703 print has the same words.
 
 ## Mackintosh, *Vindiciae Gallicae* 1791, *Letter to Pitt* 1792, *Discourse* 1799, *State of France* 1815 (version 1.0, 2026-12-23)
 
@@ -122,7 +122,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Seidler's English of the editio posthuma's changes (79 insertions, 108 variants, 69 deletions), of the letter to Laelius and of the 1706 front matter is not a layer. It is a modern editor's work, and the collection does not hold the 1706 Latin. It stays in `work/pufendorf_statu/english.json`, outside the repository. The letter to Laelius has no English.
 - Bohun's English is Liberty Fund's text. Seidler's brackets were decided by his notes and by EEBO-TCP A55717 (the 1690 issue), and four changes he made without a mark were set back to TCP. 133 smaller differences from TCP (single words, word divisions, Seidler's spelling corrections) stay, listed per unit in `provenance/english_bohun.json` (`tcp`). They were not read on a 1696 scan. The 1696 page breaks come from the XML and were not checked against a scan either.
 - The alignment is by sentence length. Bohun renders freely and adds sentences of his own. At VI.7 the alignment is one sentence off (pairs 13–15), and a flag there marks the Latin only. IV.1: Bohun does not translate the last Latin sentence, which has no English.
-- 345 translation flags from one reader (Claude Sonnet), not read again. That is 3.3 a unit, many more than the prompt expected. 44 have no English words.
+- 345 translation flags, read twice (Claude Sonnet, then Claude Opus, 2026-12-24): 236 kept, 86 revised, 23 dropped. 322 remain, 3.0 a unit, many more than the prompt expected. 42 have no English words.
 - No divergence screen was run.
 - No reuse table. The texts Pufendorf names (Tacitus, Caesar, Conring, Hippolithus a Lapide, the Golden Bull, the Peace of Osnabrück, Leopold I's capitulation) are not in the collection. Carmichael's *Supplementa* (II.8.12) and Thomasius's *Von den Mitteldingen* (H.1.3, H.1.10) name the book without shared wording; their editions have no rows for it.
 
@@ -377,7 +377,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 
 - 149 glosses say the Greek is corrupt or cut off. Some are misprints of 1646. Others may be errors of the transcription. The sense was taken from Grotius's Latin. List: `editions/grotius-de-jure-belli-1646/provenance/open.json`, `greek`.
 - 324 marks of doubt on 192 pages are left in the transcription, nearly all in the Greek and Hebrew of the annotations. List: the same file, `doubt`, with scan and context.
-- Two flags mark a negative the English lacks: Prol.42 ("it may be lawful to resist it" for "ne vi resistere liceat") and II.20.20 ("why it ought" for "cur non debeat"). The Liberty Fund print reads so (vol. 1, p. 113; vol. 2, p. 995). The print of 1738 is not checked.
+- One flag marks a negative the English lacks: Prol.42 ("it may be lawful to resist it" for "ne vi resistere liceat"). The Liberty Fund print reads so (vol. 1, p. 113). The print of 1738 is not checked. The second reading (Claude Opus, 2026-12-24) dropped the flag on II.20.20 ("why it ought" for "cur non debeat") as adequate: the reasons that follow argue for impunity.
 - Reuse: 60 of the 205 citations of Cicero or Seneca that name a work have no row, nor 94 of the 312 that name none. The gold set is built by `tools/transcription/jbp_shared.py` (`work/jbp_reuse/gold.json`, not in git).
 - Lists regenerated by `python3 tools/transcription/jbp_open.py`.
 

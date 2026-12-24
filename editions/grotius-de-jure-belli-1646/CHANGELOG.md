@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.4 (2026-12-24)
+
+- Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 211 flags read, 116 kept, 41 revised (type 16, severity 17, note only 8), 54 dropped (adequate 53, misquote 1). The layer had 211 flags and has 157.
+
 ## 1.3 (2026-12-22)
 
 - Reuse tables against Bellarmine (`tools/transcription/suarez_shared.py jbpb`, every candidate read by Claude Sonnet in `suarez_merge.py`; 26 candidates, 22 kept): *De laicis* (Paris 1620) 15 rows (5 match, 10 possible); the *Tractatus de potestate summi pontificis* (1610) 7 (2 match, 5 possible). Most of the possible rows are verses of Scripture both authors quote. Each row links to the unit of the Bellarmine edition it comes from.

@@ -41,3 +41,8 @@ Editions: Leiden 1609; Leiden 1618, with Grotius's name (archive.org [bub_gb_9Au
 - [x] 5. Divergences (none from *De jure praedae*)
 - [x] 6. Incoming links (Grotius 1646)
 - [x] 7. Build; glosses; translation flags; catalogue; checks; changelog
+
+## Second reading of the translation flags (2026-12-24)
+
+- The flags were read twice, first by Claude Sonnet, then by Claude Opus: 45 flags read, 26 kept, 11 revised, 8 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/grotius-mare-liberum-1609/summary.json`, which git does not track).
+- The second reading stands in `layers/english.json` only. `tools/transcription/en_align_mare.py` rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.

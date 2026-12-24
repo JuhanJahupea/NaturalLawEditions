@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.4 (2026-12-24)
+
+- Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 21 flags read, 14 kept, 5 revised (type 1, severity 3, note only 1), 2 dropped (adequate 2). The layer had 21 flags and has 19.
+
 ## 1.3 (2026-12-23)
 
 - English layer (`layers/english.json`, new): the Carnegie translation (1944) as Liberty Fund prints it, ed. Thomas Pink (2015); source and method as in the *De legibus* changelog (1.2). 70 units, all with English; 400 groups (248 one to one); 60 subheadings and Suárez's own 3 notes (marked "*") as the units' notes. Left out: 80 notes of the translators and of Pink, 91 bracketed references and 43 gap marks. Kept, in their brackets: 157 words the translators supply.

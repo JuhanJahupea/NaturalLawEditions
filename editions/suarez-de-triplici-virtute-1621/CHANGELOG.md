@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.4 (2026-12-24)
+
+- Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 46 flags read, 38 kept, 6 revised (type 2, severity 4, note only 0), 2 dropped (adequate 2). The layer had 46 flags and has 44.
+
 ## 1.3 (2026-12-23)
 
 - New units XIII.4.0 and XIII.6.0: the paragraphs that sections XIII.4 and XIII.6 print before § 1 ("Fuit error Gentilium", with its side note citing Molina; "Distinguenda sunt tria genera personarum"). `tools/transcription/suarez_data.py` left out text before the first § of a section. It now makes it the unit `<section>.0`, unnumbered. No other section of the three editions has such text. 166 units. No unit id changes, and the other units' text does not change: every reuse row, divergence and gloss still matches its passage.

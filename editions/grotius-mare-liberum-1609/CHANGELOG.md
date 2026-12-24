@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-24)
+
+- Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 45 flags read, 26 kept, 11 revised (type 2, severity 8, note only 1), 8 dropped (adequate 8). The layer had 45 flags and has 37.
+
 ## 1.1 (2026-12-16)
 
 - Reuse tables: against *De jure praedae* (136 rows; 135 match, 1 possible), Cicero (8), Seneca (7) and Justinian's Digest (14; 12 match, 2 possible). Shared word runs gave 168 rows; Claude Sonnet read every row: 161 kept, 4 weak, 3 dropped (`tools/transcription/praedae_shared.py`, `praedae_merge.py`). The rows against *De jure praedae* cover chapters I–XIII and the dedication; they link to the unit of chapter XII they come from.

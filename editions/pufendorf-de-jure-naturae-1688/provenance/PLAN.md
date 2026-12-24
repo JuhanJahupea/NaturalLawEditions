@@ -206,3 +206,8 @@ From the citations in the 1688 OCR (counts are lower bounds; the italic OCR is p
 - [x] Glosses (2026-12-23)
 - [x] English layer (the Kennett builder, 2026-12-23)
 - [ ] Cost: not recorded here
+
+## Second reading of the translation flags (2026-12-24)
+
+- The flags were read twice, first by Claude Sonnet, then by Claude Opus: 2,069 flags read, 1,298 kept, 440 revised, 331 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/pufendorf-de-jure-naturae-1688/summary.json`, which git does not track).
+- The second reading stands in `layers/english.json` only. `tools/transcription/ken_align.py` rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.

@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.3 (2026-12-24)
+
+- Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 110 flags read, 69 kept, 21 revised (type 6, severity 10, note only 5), 20 dropped (adequate 20). The layer had 110 flags and has 90.
+
 ## 1.2 (2026-12-15)
 
 - English layer: William Abbott Oldfather's translation (1931) of the Cambridge text of 1672, as revised by Thomas Behme (Liberty Fund, 2009), from the text of Liberty Fund's PDF (OLL title 2220). Units by `tools/transcription/en_extract_ele.py`, aligned with the Latin by sentence length (`en_align_ele.py`): 351 units, 3,320 groups, 3,017 of them one sentence to one. The English §§ agree with the Latin in number throughout. The summary items of each statement pair one to one. The English preface is cut at the six Latin page breaks. Left out: Behme's introduction, note on the text and notes, and the few notes of Oldfather's that he keeps.

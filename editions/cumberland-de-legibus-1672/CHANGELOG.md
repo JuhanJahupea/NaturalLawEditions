@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-24)
+
+- Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 109 flags read, 54 kept, 11 revised (type 2, severity 5, note only 4), 44 dropped (adequate 41, slip 2, misquote 1). The layer had 109 flags and has 65.
+
 ## 1.1 (2026-12-10)
 
 - Reuse tables, Latin against Latin: 8 rows (6 match, 2 possible). Grotius, *De iure belli ac pacis* 1646: 2 rows (I.30 quotes II.2.2, the theatre simile; VIII.9 shares a commonplace with Prol. 14). Cicero: 3. Seneca: 3. The Grotius rows name the unit of that edition. Shared word runs gave 24 candidates; stems near the citations no run covers gave 3 more (`tools/transcription/cum_shared.py`). Claude Sonnet read all 27 and dropped 19: four-word stock phrases (`tools/transcription/cum_merge.py`). 6 of Cumberland's 20 mentions of Grotius, Cicero or Seneca have a row in the same §. Most of the Grotius mentions cite a chapter without quoting it.

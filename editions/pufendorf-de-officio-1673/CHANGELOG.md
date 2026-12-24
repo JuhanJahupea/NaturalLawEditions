@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.4 (2026-12-24)
+
+- Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 127 flags read, 83 kept, 19 revised (type 6, severity 6, note only 7), 25 dropped (adequate 24, slip 1). The layer had 127 flags and has 102.
+
 ## 1.3 (2026-12-24)
 
 - 764 of the 775 rows against Barbeyrac's French of *De iure naturae et gentium* (PUF34, 1734) now also name the § of the Latin of 1688 (the collection's edition `pufendorf-de-jure-naturae-1688`) that the source passage translates (`repeats`, route `translation`: `tools/transcription/djn_map.py`, set by `tools/link_editions.py --to pufendorf-barbeyrac-1734`). The row card links to the Latin §, and the Latin edition lists the row under it. The French passage, its quotes and the row's locus stay as they were.

@@ -51,3 +51,8 @@ Method, source and rights as in the *De legibus* plan (English layer).
 - [x] 6. Incoming links
 - [x] 7. Build; glosses; flags; checks; changelog (2026-12-19; translation flags 2026-12-23)
 - [x] Cost
+
+## Second reading of the translation flags (2026-12-24)
+
+- The flags were read twice, first by Claude Sonnet, then by Claude Opus: 21 flags read, 14 kept, 5 revised, 2 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/suarez-defensio-fidei-1613/summary.json`, which git does not track).
+- The second reading stands in `layers/english.json` only. `tools/suarez_convert.py`, which builds the edition with `tools/transcription/suarez_en_align.py`, rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.

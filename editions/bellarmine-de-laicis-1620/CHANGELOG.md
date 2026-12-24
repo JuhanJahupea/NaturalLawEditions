@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-24)
+
+- Translation flags read a second time (`layers/english.json`): no first reading: the flags were set by tools/transcription/en_align_bel.py from the translator's notes; read by Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 4 flags read, 4 kept, 0 revised (type 0, severity 0, note only 0), 0 dropped. The layer had 4 flags and has 4.
+
 ## 1.0 (2026-12-22)
 
 First version. Built by `tools/transcription/bel_data.py`, `tools/transcription/bel_edition.py` and `tools/convert_bellarmine.py`.

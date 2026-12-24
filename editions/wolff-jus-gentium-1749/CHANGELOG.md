@@ -2,6 +2,11 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.5 (2026-12-24)
+
+- Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 461 flags read, 303 kept, 89 revised (type 14, severity 55, note only 20), 69 dropped (adequate 68, misquote 1). The layer had 461 flags and has 392.
+- The layer description no longer says that the layer has no flags.
+
 ## 1.4 (2026-12-14)
 
 - The rows of the table against the *Institutiones* (`passes/wolff-institutiones-1750.json`) had ids 0–343, the ids of the first 344 rows of the Grotius table. The viewer keys the rows of an edition by id, so a row of one table hid the row of the other. The *Institutiones* rows now have ids 2000–2343. Nothing else changed.
