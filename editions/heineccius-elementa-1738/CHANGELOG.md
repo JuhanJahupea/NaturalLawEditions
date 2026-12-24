@@ -2,6 +2,12 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.3 (2026-12-24)
+
+- Cross-references: Heineccius's references to his own §§ are links (`xr` in `text.json`): 1,031 references, 842 in the text and 189 in the notes, 1,030 linked. They cite the § numerals of the print, which run off the place in 241 §§; the units number by place. A numeral resolves by its run (a lone misprint inside a run takes the run's number); where a numeral could mean two §§, the statement number after it decides, if it stands in one of them. 286 links go to a § whose place differs from the numeral cited. One reference stays unlinked: II.203, note, "( §. CCXXXXV.)": no § of Liber II prints or takes the numeral. One goes to the other book: II.13 "(§. CCCLXXXII, 217.)" to I.382. 55 statement numbers do not stand in the target § (`tools/transcription/hei38_data.py`).
+- Each § lists the §§ that cite it ("cited at").
+- The concordance of the printed numerals: `provenance/numerals.json` (648 §§, and the 61 references that are unlinked, ambiguous, in the other book or with a statement number not found). The text is unchanged.
+
 ## 1.2 (2026-12-24)
 
 - Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 115 flags read, 77 kept, 21 revised (type 8, severity 9, note only 4), 17 dropped (adequate 17). The layer had 115 flags and has 98.

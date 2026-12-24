@@ -4,5 +4,5 @@ Converted by `tools/convert_kames_equity.py` from `work/kames_equity/oll/Kames_1
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 1629797 | `99afa820269981d2ca56b5ef7989afed6b996773a463d9153d0d435383e912a6` |
-| `variants.json` | 288375 | `fe1e9c386d0ebd2da54abcf07de07636ceca8805e76a8ed3f980d065eb003e35` |
+| `data.json` | 1633260 | `7663d1d7610a790d5df01dee22639d6c7fe1819cb648ea09678757ca7a80548c` |
+| `variants.json` | 289040 | `dfbd7c797661f6da600da13994067561033447fbc3ea3d0ef08df7ed94919412` |
