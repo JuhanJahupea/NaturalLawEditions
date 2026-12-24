@@ -56,7 +56,7 @@ if os.path.exists(os.path.join(OUT, 'layers', 'glosses.json')):
                                        'tooltip': 'English glosses of the Greek'})
 
 E = {
- 'format': 'nle-edition/1', 'id': ED, 'version': '1.0', 'changed': '2026-12-23',
+ 'format': 'nle-edition/1', 'id': ED, 'version': '1.1', 'changed': '2026-12-24',
  'author': 'Samuel Pufendorf',
  'title': 'De jure naturae et gentium libri octo. Editio ultima, auctior multo, et emendatior',
  'short': 'De jure naturae et gentium · 1688',

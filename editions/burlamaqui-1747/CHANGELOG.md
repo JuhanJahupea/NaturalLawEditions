@@ -2,6 +2,11 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.16 (2026-12-24)
+
+- 350 of the 587 rows on Barbeyrac's French of Pufendorf (PUF34, 1734) now also name the § of Pufendorf's Latin, *De jure naturae et gentium* (Amsterdam 1688; the collection's edition `pufendorf-de-jure-naturae-1688`), that the source passage translates (`repeats`, route `translation`: `tools/transcription/djn_map.py`, set by `tools/link_editions.py --to pufendorf-barbeyrac-1734`). The row card links to the Latin §, and the Latin edition lists the row under it. The French passage, its quotes and the row's locus stay as they were.
+- No link: 228 rows on Barbeyrac's notes, 7 on his preface, 1 on a chapter title (3081) and 1 that stands on Burlamaqui's chapter heading P2.12.0 (3571; `tools/check_links.js` counts heading units as not shown).
+
 ## 1.15 (2026-12-11)
 
 - The tables against Barbeyrac's *Devoirs* (printing of 1756), Pouilly's *Théorie des sentimens agréables* (Dublin 1749), the *Élémens du droit naturel* (1783) and the *Principes du droit politique* (1751) carry a `dating` header (`tools/source_dating.py`). The viewer names each source with its dates and says in each row card which text is later: the *Devoirs* first appeared in 1707; Burlamaqui cites Pouilly's Geneva edition of 1747; the *Élémens* are his lecture course, printed in 1783 after his death; the *Principes du droit politique* is a later text that repeats the edition, not a source of it. The catalogue gives Pouilly's *Théorie* its first date, 1747. The rows are unchanged.

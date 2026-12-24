@@ -10,8 +10,9 @@ Cases left open when an edition was finished. None has been worked on since. New
 - 17 marks of doubt remain: I.4.2, II.3.3 (two), II.3.7, II.5.17, II.5.18, III.1.7, III.5.8, III.6.11, III.7.3, IV.2.5 (two), IV.8.11, IV.9.7, V.7.9, VI.1.30, VIII.10.8. Most are figures in citations.
 - Readings applied with a doubt in the reader's note: I.2.4 "ταῖς" (small scale), I.6.10 "extrinsecæ" (blotted), II.4.18 "28" and II.4.19 "15" (faint figures), IV.1.13 "πλεονεξίας" (perhaps a stray comma), IV.6.13 "l. 2." (a 7 not excluded), V.13.9 "1585" (a 6 not excluded), V.13.9 "fidæ", VIII.3.16 "l." (a figure that did not ink not excluded), VIII.5.1 "transmittere" (grave or speck), VIII.11.7 "subterfugerè" (grave or speck).
 - The 14 στ ligatures were looked at once by the builder on crops at 300 ppi. VI.1.35 "ἀθεμιστίαν", VII.5.11 "ἕκαστοι" and "ἔστω" are the least clear. VIII.9.3 "προσάγματα" and IV.2.2 "προσάπτετε" take σ, as the image reader saw.
-- The reuse tables of other editions that point to Barbeyrac's French (`texts/pufendorf-barbeyrac-1734`) still point there. A map of Barbeyrac's §§ to the Latin units exists (`work/djng/puf34_map.json`, 3,446 rows, not in the repository).
-- The viewer does not show heading units: Kennett's chapter titles and CONTENTS are in the layer but not on screen (the Kennett builder's note).
+- (2026-12-24, version 1.1) The tables of other editions on Barbeyrac's French now also link 3,388 rows to the Latin § (`tools/transcription/djn_map.py`, `tools/link_editions.py --to pufendorf-barbeyrac-1734`). Rows on Barbeyrac's chapter titles (5) have no link: the locus names no §. Burlamaqui 1747 row 3571 stands on a heading unit (P2.12.0) and has none: `tools/check_links.js` counts heading units as not shown, while the viewer now shows a heading that has content.
+- The English layer follows Kennett, who follows Barbeyrac's order in VI.2 (Barbeyrac's §§ 10, 11, 12 are Latin §§ 11, 12, 10). It pairs Latin VI.2.10 with Kennett's § X (Latin 11), VI.2.11 with XI (Latin 12) and VI.2.12 with XII (Latin 10). Not changed.
+- (2026-12-24) The viewer now shows heading units that have content: Kennett's chapter titles in the English focus, and his CONTENTS in the heading's panel.
 - 2,069 translation flags from one reading (Claude Sonnet). Two have severity 0.
 - Kennett's footnote calls and notes are paired per page: 5 notes found no call and stand with the unit of the page's first call; 12 calls have no note (`provenance/english_kennett.json`).
 
@@ -385,6 +386,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 
 - The Elenchus keeps three marks of doubt. It is not in the edition.
 - (2026-12-11, version 1.2) The 775 rows against *De iure naturae et gentium* rest on Barbeyrac's French of the revised Latin of 1688. Passages Pufendorf added in 1688 are later than *De officio*; the rows do not tell them apart. Only the Latin of 1672 would settle it, and the collection does not hold it. The source passages are Barbeyrac's wording, not Pufendorf's.
+- (2026-12-24, version 1.3) 764 of the 775 rows now name the § of the Latin of 1688 (`pufendorf-de-jure-naturae-1688`). That text reprints Frankfurt 1684: the passages later than *De officio* are the additions of 1684, not of 1688. The edition does not mark them, so the rows still do not tell them apart. 11 rows stand on passages Barbeyrac took from *De officio* itself into his French and have no link.
 
 ## Collection
 

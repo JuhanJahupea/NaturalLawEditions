@@ -2,6 +2,12 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-24)
+
+- 664 of the 886 rows on Barbeyrac's French of Pufendorf (PUF34, 1734) now also name the § of Pufendorf's Latin, *De jure naturae et gentium* (Amsterdam 1688; the collection's edition `pufendorf-de-jure-naturae-1688`), that the source passage translates (`repeats`, route `translation`: `tools/transcription/djn_map.py`, set by `tools/link_editions.py --to pufendorf-barbeyrac-1734`). The row card links to the Latin §, and the Latin edition lists the row under it. The French passage, its quotes and the row's locus stay as they were.
+- No link: 215 rows on Barbeyrac's notes, 1 on his preface, 2 on a chapter title (1804, 1807) and 4 on passages Barbeyrac took from *De officio* into the text, as his notes say (VII.9.2: 1330; VIII.6.12: 1688, 1689; VIII.6.13: 1691).
+- Row 1743 carries `repeats.locus`: its locus says VIII.6 § 19, where the transcription's § markers stop; the passage stands in § 20 (Latin § 23).
+
 ## 1.1 (2026-12-11)
 
 - The table against Barbeyrac's *Devoirs de l'homme et du citoyen* carries a `dating` header (`tools/source_dating.py`). The viewer names the source "Pufendorf, Les devoirs de l'homme et du citoyen, trad. Barbeyrac (1707; the printing of 1756)" and says in each row card that the translation first appeared in 1707, that Barbeyrac revised it until his death in 1744, and that the collection holds the printing of 1756. The rows are unchanged.
