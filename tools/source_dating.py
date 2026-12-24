@@ -8,11 +8,12 @@
 DATING = {
     ('pufendorf-de-officio-1673', 'pufendorf-barbeyrac-1734'): {
         'work': "Pufendorf, De iure naturae et gentium (Lund 1672), in Barbeyrac's French",
-        'note': "The source is Pufendorf's De iure naturae et gentium (Lund 1672), which De officio (1673) abridges. The collection holds it "
-                "only in Barbeyrac's French (1706; the printing of 1734), which translates the revised Latin of 1688. Passages added in "
-                "1688 are later than De officio; the rows do not tell them apart. The wording was matched between Barbeyrac's two "
-                "translations, so the source passages are Barbeyrac's French: the rows mark where the two works run parallel, not "
-                "Pufendorf's Latin wording.",
+        'note': "The source is Pufendorf's De iure naturae et gentium (Lund 1672), which De officio (1673) abridges. The rows rest on "
+                "Barbeyrac's French (1706; the printing of 1734), which translates the revised Latin: the text of Frankfurt 1684, "
+                "reprinted at Amsterdam in 1688. Passages added in 1684 are later than De officio; the rows do not tell them apart. "
+                "The wording was matched between Barbeyrac's two translations, so the source passages are Barbeyrac's French: the "
+                "rows mark where the two works run parallel, not Pufendorf's Latin wording. Most rows also name the section of the "
+                "Latin of 1688 that the passage translates.",
         'via': 'original'},
     ('pufendorf-de-officio-1673', 'grotius-barbeyrac-1724'): {
         'work': "Grotius, De iure belli ac pacis (Paris 1625), in Barbeyrac's French",

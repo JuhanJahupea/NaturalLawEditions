@@ -2,6 +2,12 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.25 (2026-12-24)
+
+- 1,549 of the 2,125 rows on Barbeyrac's French of Pufendorf (PUF34, 1734) now also name the § of Pufendorf's Latin, *De jure naturae et gentium* (Amsterdam 1688; the collection's edition `pufendorf-de-jure-naturae-1688`), that the source passage translates (`repeats`, route `translation`: `tools/transcription/djn_map.py`, set by `tools/link_editions.py --to pufendorf-barbeyrac-1734`). The row card links to the Latin §, and the Latin edition lists the row under it. The French passage, its quotes and the row's locus stay as they were.
+- No link: 542 rows on Barbeyrac's notes, 22 on his preface, 2 on chapter titles (6176, 7171) and 10 on passages Barbeyrac took from *De officio* into the text, as his notes say: his § VIII.6.21 (12156, 12159, 12410) and parts of VII.9.2, VIII.6.5, VIII.6.12 and VIII.6.13 (6415, 6418, 6422, 8240, 9268, 9280, 12202).
+- 28 linked rows carry `repeats.locus`. The transcription's § markers stop early in VIII.4 and VIII.6, and a side title can stand on the next §, so these rows' loci name a § the passage does not stand in. `repeats.locus` names the French § where it stands (VIII.4 § 32; VIII.6 §§ 20, 22, 23; VIII.7 §§ 5, 6), and the link goes to the Latin § behind it.
+
 ## 1.24 (2026-12-16)
 
 - The rest of the book read against Burlamaqui, *Principes du droit politique* (1751): every section outside II.12–17 with a row in the Burlamaqui table (279 sections, 327 rows), with the Burlamaqui units the rows name and the § before and after, the Grotius and Pufendorf that Burlamaqui copies, and Vattel's rows in every table (Claude Opus, `tools/reuse_methods/pdp_chain.py rest`; `audit/burlamaqui-intermediary-rest-2026-12-16.json`). 534 shared passages in 276 sections: Vattel's wording is nearest Burlamaqui's in 88 (43 specific, in 33 sections: Book I 19, Book III 10, Book IV 14), nearest Grotius's or Pufendorf's in 107, could come from either in 117, and reaches him through Wolff in 222.

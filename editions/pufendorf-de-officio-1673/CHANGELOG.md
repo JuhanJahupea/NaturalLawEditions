@@ -2,6 +2,13 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.3 (2026-12-24)
+
+- 764 of the 775 rows against Barbeyrac's French of *De iure naturae et gentium* (PUF34, 1734) now also name the § of the Latin of 1688 (the collection's edition `pufendorf-de-jure-naturae-1688`) that the source passage translates (`repeats`, route `translation`: `tools/transcription/djn_map.py`, set by `tools/link_editions.py --to pufendorf-barbeyrac-1734`). The row card links to the Latin §, and the Latin edition lists the row under it. The French passage, its quotes and the row's locus stay as they were.
+- No link: 11 rows stand on passages Barbeyrac took from *De officio* itself into his French, as his notes say: his § VIII.6.21, which is *De officio* II.16.14 (1754), and parts of II.5.1, III.3.16, V.1.10, VII.6.3, VII.9.2, VIII.2.4, VIII.6.5, VIII.6.12, VIII.6.13 and VIII.9.6 (1109, 1196, 1357, 1591, 1627, 1662, 1736, 1747, 1748, 1765).
+- Rows 1209-1212 carry `repeats.locus`: their locus says III.5 § 4, where the transcription's § markers stop; the passages stand in §§ 6 and 7.
+- The `dating` note of that table now says that the Latin of 1688 reprints the second edition (Frankfurt 1684), so the passages later than *De officio* are the additions of 1684, not of 1688.
+
 ## 1.2 (2026-12-11)
 
 - The tables against Barbeyrac's Pufendorf (1734) and Grotius (1724) carry a `dating` header (`tools/source_dating.py`). The viewer names their sources "Pufendorf, De iure naturae et gentium (Lund 1672), in Barbeyrac's French" and "Grotius, De iure belli ac pacis (Paris 1625), in Barbeyrac's French". Each row card says that both translations are later than *De officio*, that the French of Pufendorf translates the revised Latin of 1688, and that the wording was matched between Barbeyrac's two translations: the rows mark where *De officio* runs parallel to the earlier works, not Pufendorf's Latin wording. The heritage graph draws these rows from the originals of 1672 and 1625, not from the translations. The table descriptions say the same (`tools/transcription/off_merge.py`). The rows are unchanged.

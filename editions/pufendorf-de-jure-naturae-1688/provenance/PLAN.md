@@ -71,7 +71,7 @@ From the citations in the 1688 OCR (counts are lower bounds; the italic OCR is p
 
 ## Incoming links
 
-- The reuse tables that point to Barbeyrac's French (`texts/pufendorf-barbeyrac-1734`): Vattel 1773 (2125 rows), Burlamaqui's *Droit politique* (886), *De officio* (775), Burlamaqui 1747 (587), Vattel's *Essai* (127), Bayle (2), Hutcheson's *Passions* (1). Their loci ("Liv. II ch. III § 23") can be matched to the Latin units once a map from Barbeyrac's §§ to the Latin §§ exists.
+- The reuse tables that point to Barbeyrac's French (`texts/pufendorf-barbeyrac-1734`): Vattel 1773 (2125 rows), Burlamaqui's *Droit politique* (886), *De officio* (775), Burlamaqui 1747 (587), Vattel's *Essai* (127), Bayle (2), Hutcheson's *Passions* (1). Their loci ("Liv. II ch. III § 23") are matched to the Latin units by the map of Step 6; the rows carry the link since 1.1 (Step 8).
 - *De officio* (`pufendorf-de-officio-1673`) is Pufendorf's own abridgment of this work.
 
 ## Reading text (step 1, 2026-12-23)
@@ -167,6 +167,19 @@ From the citations in the 1688 OCR (counts are lower bounds; the italic OCR is p
 - edition.json: the layer entry is in REPORT_A2.md section 5.
 
 
+## Step 8: incoming links in the other editions' tables (2026-12-24, version 1.1)
+
+- The map and the row rule are in `tools/transcription/djn_map.py`; `tools/link_editions.py --to pufendorf-barbeyrac-1734` writes `repeats` (route `translation`) into the seven tables on Barbeyrac's French and `repeats` into their catalogue entries. The `--to` mode limits every step of the linker to those tables. A dry run on the whole collection, on a copy, rewrote 70 other tables (`toScore`, some `toUnit` and `repeats`; see `docs/OPEN_PROBLEMS.md`, Hutcheson's Latin editions) and gave three tables on PUF34 links to Bayle (below). Only the five tables with links changed; each changed only by `repeats` on the linked rows and a `repeatsNote` header. `tools/transcription/djn_puf34_map.py` writes the report `work/djng/puf34_map.json`.
+- The map corrects Step 6 in two chapters. Barbeyrac's notes: III.6 § 4 n. 1, "Ce paragraphe & le suivant sont transposez dans ma Traduction" (his §§ 4 and 5 are Latin §§ 5 and 4); VI.2 § 10 n. 1, "Celui-ci est le 11. le suivant, le 12. & le dernier, le 10.". VIII.6 § 15 n. 1 and VIII.7 § 9 n. 1 confirm the hand map of Step 6. With the map, the lengths of the French and Latin §§ go together in every chapter but five where Barbeyrac abridges (V.5, V.6, VI.1, VIII.2, VIII.5; VIII.2 § 3 has 223 letters of French for 3,637 of Latin).
+- Row rule: a row links when its passage is Pufendorf's text (family P, no `sourcePart`) and its locus names a §. Rows on Barbeyrac's notes, his preface and the chapter titles get none.
+- Loci: the row's locus was read from the § markers of the French transcription. The page was checked for the 3,414 rows on Pufendorf's text with a § locus: 3,348 passages stand in the § their locus names, 39 in another §, 27 were not found in the body (side titles and author's references; the locus is kept). The markers stop early in III.5 (after § 4), VIII.4 (after § 27) and VIII.6 (after § 19); two side titles stand on the next § (VIII.7). Of the 39: 33 rows are placed in the § where the passage stands (`repeats.locus`), 4 stand in Barbeyrac's § VIII.6.21 (no link, below), and in 2 the locus is right (a side title of the § it names).
+- Barbeyrac's insertions from *De officio*: his § VIII.6.21 is *De officio* II.16.14 (note 1: the Latin § 24 only refers to Grotius), and his notes name 19 phrases, sentences or ends of §§ taken from *De officio* (one from the *Elementa*). A row gets no link when half or more of its passage stands in one of them: 25 rows (*De officio* 11, Vattel 10, Burlamaqui 1751 4). One more row (Burlamaqui 1747 row 3571) stands on Burlamaqui's chapter heading P2.12.0: `check_links.js` counts heading units as not shown, so it is left unlinked.
+- Counts: linked 3,388 of 4,503 rows (Vattel 1773 1,549 of 2,125; *De officio* 764 of 775; Burlamaqui 1751 664 of 886; Burlamaqui 1747 350 of 587; *Essai* 61 of 127; Bayle 0 of 2; Hutcheson 0 of 1). They reach 690 of the 1,005 §§.
+- The derived step of `link_editions.py` took Bayle's table against PUF34 (direction `derivative`: Barbeyrac's preface quotes Bayle) as a sign that PUF34 repeats Bayle, and matched the rows of every other table on PUF34 against Bayle's text: 11 rows (Burlamaqui 1747 3, Burlamaqui 1751 7, *Essai* 1) would have linked to Bayle, 6 of them on Pufendorf's text, by shared phrases. A translation of an edition (DEV56, GRO24, PUF34) is now left out of that step; the translation step sets its rows.
+- Dating: `tools/source_dating.py`, *De officio* against PUF34: the note now says that the Latin of 1688 reprints Frankfurt 1684, so the passages later than *De officio* are the additions of 1684, and that most rows name the Latin §. Vattel, Burlamaqui and the *Essai* are later than 1688; Bayle's rows stand on Barbeyrac's preface (its dating note stands). Hutcheson's *Passions* (1728) is earlier than the printing of 1734 but later than Barbeyrac's first edition (1706); its one row is on a note and gets no link.
+- Versions: this edition 1.1; Vattel 1773 1.25, Burlamaqui 1747 1.16, Burlamaqui 1751 1.2, *Essai* 1.5, *De officio* 1.3.
+- Checks on http://localhost:8000/ (2026-12-24): `check_links.js` OK (220 tables, 20096 rows, 8604 link targets). `check_edition.js` OK for this edition (`work/djng/data.json`) and for *De officio* (`work/off73_data.json`). Screenshots: `work/djng/links/` (`shot_links.js`): Vattel's Préface p. 6 with row 6006 and its link "translates Pufendorf II.3 § 23"; the Latin § opened from it, its panel listing the Vattel and Burlamaqui rows "through Pufendorf 1734"; VIII.5 § 9 with rows of three editions. No console error.
+
 ## OPEN_PROBLEMS
 
 - The English layer's Latin spans (`fr` in `layers/english.json`) were cut on the text before the slips. In 70 units with English the slips changed the Latin. `tools/transcription/djn_fr_remap.py` carried the spans over the change (only `fr` changed; `sents`, `align` and `flags` stay). In 67 units the result equals a fresh split of the new text. In I.3.11, IV.8.11 and V.4.7 a fresh split would join or cut a sentence; the mapped spans keep the old count. The flags of these 70 units quote the Latin before the slips.
@@ -175,7 +188,8 @@ From the citations in the 1688 OCR (counts are lower bounds; the italic OCR is p
 - 17 marks of doubt remain: I.4.2, II.3.3 (two), II.3.7, II.5.17, II.5.18, III.1.7, III.5.8, III.6.11, III.7.3, IV.2.5 (two), IV.8.11, IV.9.7, V.7.9, VI.1.30, VIII.10.8. Most are figures in citations.
 - Readings applied with a doubt in the reader's note: I.2.4 "ταῖς" (small scale), I.6.10 "extrinsecæ" (blotted), II.4.18 "28" and II.4.19 "15" (faint figures), IV.1.13 "πλεονεξίας" (perhaps a stray comma), IV.6.13 "l. 2." (a 7 not excluded), V.13.9 "1585" (a 6 not excluded), V.13.9 "fidæ", VIII.3.16 "l." (a figure that did not ink not excluded), VIII.5.1 "transmittere" (grave or speck), VIII.11.7 "subterfugerè" (grave or speck).
 - The 14 στ ligatures were looked at once by the builder on crops at 300 ppi. VI.1.35 "ἀθεμιστίαν", VII.5.11 "ἕκαστοι" and "ἔστω" are the least clear. VIII.9.3 "προσάγματα" and IV.2.2 "προσάπτετε" take σ, as the image reader saw.
-- Incoming links from Barbeyrac's French are mapped (Step 6); the tables of the other editions are not changed.
+- The English layer follows Kennett, who follows Barbeyrac's order in VI.2: Barbeyrac's §§ 10, 11, 12 are Latin §§ 11, 12, 10. The layer pairs Latin VI.2.10 with Kennett's § X (Latin 11), VI.2.11 with XI (Latin 12) and VI.2.12 with XII (Latin 10). In III.6, where Barbeyrac also moves two §§, the layer follows the Latin. Not changed: the English layer is the Kennett builder's.
+- Rows on Barbeyrac's chapter titles (5) have no Latin link: the locus names no §. Burlamaqui 1747 row 3571, on Burlamaqui's heading P2.12.0, has none either: `tools/check_links.js` counts heading units as not shown, while the viewer now shows a heading that has content. Once the check follows the viewer, the five rows can link to the Latin chapter headings (I.1.0 and so on) and row 3571 to II.3.21 (drop the heading rule in `djn_map.row`).
 - The viewer does not show heading units: Kennett's chapter titles and CONTENTS are in the layer but not on screen (the Kennett builder's note).
 
 ## Checklist
@@ -186,7 +200,7 @@ From the citations in the 1688 OCR (counts are lower bounds; the italic OCR is p
 - [x] 3. Sources (2026-12-23)
 - [x] 4. Reuse passes: rule and second reading (Claude Opus) (2026-12-23)
 - [x] 5. Divergences: screen (Claude Sonnet), verify (Claude Opus) (2026-12-23)
-- [x] 6. Incoming links (map Barbeyrac's §§ to the Latin, `work/djng/puf34_map.json`) (2026-12-23)
+- [x] 6. Incoming links (map Barbeyrac's §§ to the Latin, `work/djng/puf34_map.json`) (2026-12-23); the other editions' rows linked (Step 8, version 1.1, 2026-12-24)
 - [x] 7. Build (version 1.0, 2026-12-23); `check_links.js` OK; `check_edition.js` open on the English spans
 - [x] Slips: two readings, settled by the OCR, the errata and the images (2026-12-23)
 - [x] Glosses (2026-12-23)

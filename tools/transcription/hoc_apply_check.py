@@ -3,7 +3,8 @@
 # sigla HLC29, HDJ25, HBL35, HCP35), by the rules of psi_apply_check.py: a body line is replaced only where it still reads as
 # the reader's "old" (at its line, also with accents aside, or once elsewhere on the page); an empty "new" deletes the line; an
 # empty "old" inserts a line after the given one; head, page, catch, sig and kind are changed where they still read as "old"
-# (catch always); a "notes" list replaces the footnotes. A page is marked "checked" once done, so a second run changes nothing.
+# (catch always); a "notes" list replaces the footnotes, a "margin" list the side notes (the source pages MAN25, INQ25 of
+# CHECK_PROMPT_HOC_SRC.md). A page is marked "checked" once done, so a second run changes nothing.
 # Without --write it only counts.
 import os, json, glob, sys, collections, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -30,12 +31,13 @@ def apply_lines(L, ch, scan, kinds, miss):
 
 for vol in VOLS:
     kinds = collections.Counter(); words = pages = changed = 0; miss = []
-    byscan = collections.defaultdict(list); notes = {}
+    byscan = collections.defaultdict(list); notes = {}; margins = {}
     for f in sorted(glob.glob(os.path.join(D, vol + '_check', '*.json'))):
         for pg in json.load(open(f, encoding='utf-8'))['pages']:
             pages += 1; words += int(pg.get('words') or 0); byscan[int(pg['scan'])] += pg.get('changes', [])
             if 'notes' in pg: notes[int(pg['scan'])] = pg['notes']
-    for scan in sorted(set(byscan) | set(notes)):
+            if 'margin' in pg: margins[int(pg['scan'])] = pg['margin']
+    for scan in sorted(set(byscan) | set(notes) | set(margins)):
         ch = byscan.get(scan, [])
         fn = os.path.join(D, vol, 's%04d.json' % scan)
         if not os.path.exists(fn): miss.append((scan, 'no page file')); continue
@@ -50,6 +52,7 @@ for vol in VOLS:
                 if (p.get(z) or '') == c.get('old', '') or z == 'catch': p[z] = c.get('new', ''); kinds[c.get('kind', 'other')] += 1; changed += 1
                 else: miss.append((scan, z, c.get('old', '')[:40]))
         if scan in notes: p['notes'] = notes[scan]; kinds['notes'] += 1
+        if scan in margins: p['margin'] = margins[scan]; kinds['margin'] += 1
         p['checked'] = True
         if write: json.dump(p, open(fn, 'w', encoding='utf-8'), ensure_ascii=False)
     print('%s second reading: %d pages, about %d words, %d changes %s; not applied %d %s' % (vol, pages, words, changed, dict(kinds), len(miss), miss[:10]))

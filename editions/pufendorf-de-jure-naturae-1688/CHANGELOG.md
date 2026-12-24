@@ -2,6 +2,13 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-24)
+
+- Incoming links: 3,388 rows of five editions' tables on Barbeyrac's French (PUF34, 1734) now also name the Latin § that the French translates (`repeats`, route `translation`: `tools/transcription/djn_map.py`, set by `tools/link_editions.py --to pufendorf-barbeyrac-1734`). They reach 690 of the 1,005 §§. The viewer lists them under the § as "Reused in other editions … through Pufendorf 1734", and the row card in the other edition links to the Latin §. Vattel 1773: 1,549 of 2,125 rows. *De officio* 1673: 764 of 775. Burlamaqui, *Principes du droit politique* 1751: 664 of 886. Burlamaqui 1747: 350 of 587. Vattel's *Essai* 1747: 61 of 127. The rows of Bayle's *Commentaire* (2) and Hutcheson's *Passions* (1) stand on Barbeyrac's preface and notes. The French passages and the rows' loci are unchanged.
+- The map: Barbeyrac numbers the §§ as the Latin in 70 of the 74 chapters. His notes name the four that differ. III.6: his §§ 4 and 5 are Latin §§ 5 and 4. VI.2: his §§ 10, 11, 12 are Latin §§ 11, 12, 10. VIII.6 and VIII.7: he leaves out Latin §§ VIII.6.15, 17, 19 and VIII.7.9, 13, "simples renvois à GROTIUS"; these five §§ have no French. The map of 1.0 (`work/djng/puf34_map.json`) took III.6 and VI.2 as the same numbers.
+- No link: 1,041 rows on Barbeyrac's notes, 43 on his preface, 5 on chapter titles, 1 on a heading unit of Burlamaqui 1747, and 25 on passages Barbeyrac took from *De officio* into the text, as his notes say (his § VIII.6.21, which is *De officio* II.16.14, and parts of 10 other §§). His notes name 19 such passages besides VIII.6.21, one of them from the *Elementa* (`INSERTED` in `djn_map.py`).
+- 33 rows carry `repeats.locus`, the French § where the passage stands: their loci name another §, because the French transcription's § markers stop early in III.5, VIII.4 and VIII.6, or a side title stands on the next §.
+
 ## 1.0 (2026-12-23)
 
 First version. Built by `tools/transcription/djn_data.py`, `tools/transcription/djn_edition.py` and `tools/convert_pufendorf_de_jure_naturae_1688.py`.
