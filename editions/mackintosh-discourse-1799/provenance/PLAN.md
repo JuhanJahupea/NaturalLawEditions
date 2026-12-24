@@ -14,13 +14,13 @@ Options:
 2. The third edition (1800). Not chosen: one copy only (an ECCO film with poor OCR, `bim_eighteenth-century_a-discourse-on-the-study_mackintosh-james-sir_1800`), no keyed text, and Liberty Fund does not print it.
 3. The second edition (1799), from the keyed reprint of 1828 corrected on two copies of 1799. Chosen. It is the wording Liberty Fund prints (less the son's changes). A keyed text exists (Project Gutenberg 29372, Goode's reprint of 1828) and two scanned copies of 1799 to correct it on.
 
-The cost of the choice: the rewording of 1800 is not recorded. The notes and passages that 1800 adds are given as the layer "1800 edition", from Winch's quotations of them; their wording was checked against the 1800 film's OCR only.
+The cost of the choice: the text is not Mackintosh's last wording. The rewording of 1800 and the notes and passages it adds are given as the layer "1800 edition", read on the page images of the 1800 film (step 7).
 
 ## Witnesses
 
 - Base: the keyed text of Goode's reprint (London 1828), Project Gutenberg no. 29372 (`work/mackintosh/ia/gut29372.txt`), corrected to 1799.
 - The second edition, two copies: Queen's University (Kingston), CIHM microfiche 46536, archive.org `cihm_46536` (page links; every page); the University of Michigan copy, `adiscourseonstu01mackgoog` (lacks pp. 10, 11 and 68). Djvu OCR of both in `work/mackintosh/ia/`.
-- The third edition (1800): the ECCO film `bim_eighteenth-century_a-discourse-on-the-study_mackintosh-james-sir_1800`, used for the layer.
+- The third edition (1800): the ECCO film `bim_eighteenth-century_a-discourse-on-the-study_mackintosh-james-sir_1800`, the one copy found, used for the layer. Page images in `work/mackintosh/dl_ds1800/` (leaf n holds p. n-3); two OCRs of it, archive.org's and Tesseract's (`work/mackintosh/ds1800/tess.json`).
 - Winch's text of 1846 in the Online Library of Liberty XML, title 1665 (`Mackintosh_1301.xml`), used as a third witness in the QC and for his notes on 1800.
 - The extracts from the lectures: Winch's text of the *Memoirs of the Life of Sir James Mackintosh*, vol. I (London 1836), pp. 111 to 122, checked against the University of Toronto copy (`memoirsoflifeofr01mackuoft`, page links) and the New York Public Library copy (`memoirslifesirj02mackgoog`).
 - Other copies seen: `cihm_46040`, `cihm_47271`, `discourseonstud00mack`, the ECCO film `bim_eighteenth-century_a-discourse-on-the-study_mackintosh-james-sir_1799`, `cihm_42640` (1828), `adiscourseonstu02mackgoog` and `adiscourseonstu03mackgoog` (later reprints), the *Miscellaneous Works* (`miscellaneouswor01mackuoft` to `03`).
@@ -72,6 +72,21 @@ The cost of the choice: the rewording of 1800 is not recorded. The notes and pas
 
 - `node tools/check_edition.js mackintosh-discourse-1799 work/mackintosh/ds/data.json`: OK. `node tools/check_links.js`: OK. Screenshots of D.4 (Cicero and Digest rows) and D.27 (glosses), no page errors.
 
+## Step 7: the third edition read on the page images (2026-12-24)
+
+The triage job J09 (`work/open_problems/TRIAGE.md`): the layer "1800 edition" held only the additions Winch quotes, in his wording, and not the rewording of 1800.
+
+- `tools/transcription/mvg_ds1800.py`: each part of the 1799 text aligned with both OCRs of the 1800 film (`mvg_align.py`; Tesseract by `mvg_tess.py`). The places where 1800 seems to differ and the stretches of the film that 1799 does not account for show where to look; the reading is done page by page, 72 pages, each with the 1799 words the OCRs place on it and two crops of the page. Prompts: `tools/transcription/DS1800_READ_PROMPT_MVG.md`, `DS1800_CHECK_PROMPT_MVG.md`.
+- First reading by Claude Sonnet (6 agents, `work/mackintosh/ds1800/out_01.json` to `out_06.json`, gathered in `round1.json`): 193 changes of wording, each located in the 1799 text, and 17 additions with the note inside one of them. Readings the first reader gave as additions that 1799 has (pp. 2, 12, 16, 17, 34) are dropped.
+- Each change is confirmed where both OCRs read the 1800 words of the first reading at its place, with the words around it (112), or else checked by Claude Opus on a crop of its lines (81, `out2_01.json` to `out2_03.json`). All 81 agree with the first reading. Three crops stop inside the change; their last words ("honest to be provoked to violence by injustice. Amidst", "amiable dispositions and spotless purity of life.", "acquitted") are read by both OCRs. One check narrows a change ("legis" to "leges" only, D.39). The checks name wider changes, each found among the other changes ("very", "flowing", "blot" to "stain", "please" to "convince", "gain" to "act through", "from our" to "in which the", "the practical benefits of").
+- Each addition checked by Claude Opus on its pages (`out2_04.json` to `out2_06.json`), against the first reading and Winch. The print's double quotation marks, Mackintosh's references and the tags "(Note to the third edition.)" are kept; Winch leaves them out. The two notes of the passage of Winch's note 13 stand at the foot of p. 37, which the check did not see: their words are the first reading, and agree with Winch and with Tesseract's OCR; their punctuation is not checked. Not sure: a semicolon or a comma after "Shipley's Works" (note 19); in the Greek of note 23, a comma after "ουν", the grave of "τὼν", no breathing on "ετι".
+- Left out: "scarce to to be perceived" (p. 55), a misprint of 1800 that leaves the wording as it was. Kept as printed: "habits aud sentiments" (p. 36).
+- 1799 against Winch: both copies of 1799 print "mangent leur prisonniers" (D.42; read by Claude Opus), and so does 1800. FIX in `mvg_data.py`; corrections now 115. Both print "considerandæ legis" (D.39), as the text.
+- `tools/transcription/mvg_1800.py make` writes `work/mackintosh/ds/changes1800.json`: changes no more than two words apart are one item, and up to six words apart when both have ten words or more. 191 changes in 175 items (131 changed, 18 added, 26 dropped); 17 additions (13 notes, 4 passages). Words that 1800 adds after a mark are placed after it (AFTER). `mvg_data.py ds` marks the items in `data.json` as the viewer composes them; `tools/convert_mackintosh.py ds <data.json> <changes1800.json>` writes `layers/edition-1800.json`. The layer shows 1800 as the later printing (`otherLater`): the 1799 words it drops or changes in red, its words underlined; a note at its mark as "(note: …)".
+- `mvg_variants.py` (Winch's quotations, `work/mackintosh/ds/variants.json`) now only tells the reading where Winch's additions stand.
+- Reuse: the Montesquieu rows give the page of the Geneva text of 1749 and link to it (`mvg_reuse.py`, read by leaf from the djvu.xml); the D.41 row keeps the whole quotation (START in `mvg_reuse.py`). 16 rows.
+- `node tools/check_edition.js mackintosh-discourse-1799 work/mackintosh/ds/data.json`: OK. Screenshot of D.1 with the layer on, no page errors.
+
 ## Checklist
 
 - [x] 0. Witness: base debate (1799, 1800, 1846), two copies of 1799
@@ -82,3 +97,4 @@ The cost of the choice: the rewording of 1800 is not recorded. The notes and pas
 - [x] 5. Slips reading
 - [x] 6. Glosses
 - [x] 7. Changelog, catalogue, checks
+- [x] 8. The third edition read on the page images: the layer "1800 edition" (version 1.1)

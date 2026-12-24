@@ -11,7 +11,7 @@ Options:
 1. The pamphlet of 1792 in Winch's text, checked against the scanned copy. Chosen. It is Liberty Fund's copy text, and Winch's XML has its page breaks.
 2. The pamphlet transcribed from the scan. Not chosen: the one scan is an ECCO film whose OCR is poor in places; Winch's text read against it gives a better text.
 
-The cost of the choice: one copy only. Where the OCR fails, Winch's reading stands unchecked.
+The cost of the choice: one copy only. Where archive.org's OCR fails, a second OCR of the same film and the page images were read (step 7).
 
 ## Witnesses
 
@@ -28,7 +28,7 @@ The cost of the choice: one copy only. Where the OCR fails, Winch's reading stan
 
 - `tools/transcription/mvg_data.py lp` reads the XML; Winch's page breaks of 1792 are placed on the leaves of the film by the OCR (70 pages placed).
 - Winch writes "[…]" at seven places of the appendix: six at the breaks between the extracts of Pitt's speeches (App.8, App.9), where the print sets a space or a rule, and one inside the Duke of Richmond's letter (App.3.1), where the print runs on. Read on the page images: nothing of the print is missing. The marks are left out; the breaks are new paragraphs.
-- The two columns of appendix No. IX (the boroughs and their electors) are printed one after the other.
+- Appendix No. IX and the extracts of Pitt's speech of 1792 stand in two columns on pp. 13 to 17; the text gives the first column, then the second. The page breaks of the second column were added in step 7.
 - A word the print divides at the end of a page is joined, with the page break inside it (6 words).
 - QC (`tools/transcription/mvg_qc.py lp`): each unit and note aligned word by word with the OCR. Lists: 24 places where the film's OCR differs from the text and reads a word, 5 stretches not found, 1 part not aligned (the table of App.7), 2 figures. All were read. They are OCR noise but for the slips below.
 - Corrections (FIX in `mvg_data.py`): 6 (and 2 from the slips reading, step 4). "mediated Reforms" (print: "meditated"), "suspense" (print: "suspence"), "more effectual one" (print: "more equal one"), "decency and confidency" (print: "consistency"), a figure of the table of App.7, and Winch's reference under the motto of the title page ("Lucan Pharsalia, Lib. i. l. 269–71"): the title page prints the three lines of Lucan alone.
@@ -63,6 +63,17 @@ The cost of the choice: one copy only. Where the OCR fails, Winch's reading stan
 
 - `node tools/check_edition.js mackintosh-letter-pitt-1792 work/mackintosh/lp/data.json`: OK. `node tools/check_links.js`: OK. Screenshot of L.42, no page errors.
 
+## Step 7: where the OCR fails (2026-12-24)
+
+- `tools/transcription/mvg_lp_check.py` (the triage job J09 of `work/open_problems/TRIAGE.md`): a second OCR of the film, Tesseract on the page images (`work/mackintosh/dl_lp92/`, `tools/transcription/mvg_tess.py`), aligned with the text beside archive.org's (`mvg_align.py`). Of 12,086 words, 11,382 are read by both OCRs, 593 by one, 111 by neither. The words read by neither, and the words both read where the text has none, make 75 places (less than three words apart is one place), each cut from the page image; 4 more places are the page ends of the second column of No. IX (K1 to K4). Prompts: `tools/transcription/LP_READ_PROMPT_MVG.md`, `LP_CHECK_PROMPT_MVG.md`.
+- First reading by Claude Sonnet (3 agents, `work/mackintosh/lpcheck/out_01.json` to `out_03.json`). Check by Claude Opus (`out2_01.json`) of 9 places: where the first reading differs from the text or its crop showed no print (7, two of them recropped), the Latin of the L.1 note, and K1. Not checked: four remarks of the first reader that raise no doubt (a drop capital, a faint letter). 69 places read as the text.
+- 4 corrections (FIX in `mvg_data.py`): "withold" (Adv.1); "hæc" and "Pelidæ" (L.1 note); "considederation" (App.3.1: "conside-" ends a line and "deration" opens the next, as the Vindiciae's "specula-lation"); no dash after "Newport, Wight" in the table of App.7.2 (the long name fills the cell). Corrections now 12.
+- Kept: "impartial" (L.35) and "ambition" (L.42). The film shows "mpartial" and "mbition": the first letter is lost in a flaw of the copy, not missing in the setting. The date "1792." of the title page and "FINIS." after the appendix are in the print; the first crops cut them off.
+- The table rows of App.7.2 have running quotation marks in the print; the text leaves them out, as elsewhere.
+- Pages: the second column of No. IX (App.10) had page breaks only at pp. 18 and 19. Its breaks at pp. 14 to 17 are placed now (COLUMN_LP in `mvg_data.py`), each at the last words and catchword of its page in the second column, read on the images (K1 to K4).
+- `tools/transcription/mvg_gloss_check.py lp`: the Virgil gloss (L.1 note) moved to "hæc", "Pelidæ"; 6 rows stand on their words.
+- `node tools/check_edition.js mackintosh-letter-pitt-1792 work/mackintosh/lp/data.json`: OK.
+
 ## Checklist
 
 - [x] 0. Witness: base, Liberty Fund's copy text, the one copy found
@@ -73,3 +84,4 @@ The cost of the choice: one copy only. Where the OCR fails, Winch's reading stan
 - [x] 5. Slips reading
 - [x] 6. Glosses
 - [x] 7. Changelog, catalogue, checks
+- [x] 8. Second OCR and page images where the OCR fails; page breaks of the second column (version 1.1)

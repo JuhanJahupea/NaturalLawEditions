@@ -20,6 +20,7 @@ The work on `docs/OPEN_PROBLEMS.md` stopped here at the user's request. This fol
 | J03, J10, J29 (scripts) | Kames, Criticism, Law-Tracts, Essays, Sketches: collations of the first editions | 1.1 | this PR |
 | J17 (scripts) | Cumberland 1.3, Burlamaqui 1747 1.18 | 1.3, 1.18 | this PR |
 | J16 (scripts) | Heineccius: cross-references linked | 1.3 | this PR |
+| J09 | Mackintosh: Vindiciae, Letter, Discourse (the 1800 layer), State of France | 1.1, 1.1, 1.1, 1.0 | #111 |
 | 27.1 (step 1) | Hutcheson, System: the 1755 print transcribed and checked (`texts/hutcheson-system-1755/`) | edition unchanged | this PR |
 
 ## Stopped, with reader rounds prepared
@@ -37,7 +38,7 @@ The reader jobs below were written to files in `work/`. In a new container, rebu
 | J19 De veritate | `RESUME_J19J20.md` | 5 Opus on 113 places (crops from the lossless PNGs). |
 | J20 Thomasius | `RESUME_J19J20.md` | 28.2: 1 small Opus. 28.6: about 4 Opus (crops not made). 28.7 not started. Do not rebuild the English with `en_align_tho.py`. |
 | 27.1 System re-base | `texts/hutcheson-system-1755/README.md`, section "Re-base from the 1755 print" | 43 pages lost their outer margin in the first crop: 5 batches (109 pieces) to read again, then the Greek on 8 pages and about 50 suspects. Then the data step reads `texts/`. Hold J14 and J21 until the re-base is done. |
-| J09 Mackintosh | see the J09 entry below | |
+| J09 Mackintosh | `RESUME_J09.md` | Optional: 1 Opus on the foot of p. 37 of the 1800 film (the punctuation of Winch's note 13), with note 19 and the Greek of note 23. |
 
 ## Not started
 

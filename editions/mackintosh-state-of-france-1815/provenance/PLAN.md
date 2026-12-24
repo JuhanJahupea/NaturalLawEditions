@@ -57,6 +57,15 @@ The cost of the choice: the title is the Works' title, not the Review's (the Rev
 
 - `node tools/check_edition.js mackintosh-state-of-france-1815 work/mackintosh/sf/data.json`: OK. `node tools/check_links.js`: OK.
 
+## Step 7: second reading of the restored passage; the notes collated (2026-12-24)
+
+The triage job J09 (`work/open_problems/TRIAGE.md`). No change to the text; the version stays 1.0.
+
+- `tools/transcription/mvg_sf_read.py`: the passage of pp. 519 to 522 (SF_INSERT in `mvg_data.py`) read again by Claude Opus on the crops of both copies of the Review, the Toronto copy and the microfilm (`sim_edinburgh-review-critical-journal_1815-02_24_48`, leaves 246 to 249, `work/mackintosh/dl_sf/`). Prompt: `tools/transcription/SF_READ_PROMPT_MVG.md`. Output `work/mackintosh/sfread/out.json`. No difference of wording. "KING JOHN." is set in small capitals, given as capitals.
+- Hyphens: "self-willed", "game-laws", "dark-visaged", "over-clouded" and "broken-up" stand inside lines, as the text has them. "pains-taking", "poor-rates", "inasmuch" and "therefore" occur only divided at a line or page end, so the print does not settle them. The text keeps "pains-taking" (KEEPHY) and "poor-rates" with the hyphen, "inasmuch" and "therefore" closed up.
+- The collation (`mvg_collate.py sf`) read the OCR lines with the pattern `<LINE>` and so missed the notes, which the OCR marks `<LINE x-struct="caption">`. With every line read, both notes align with both copies (133 and 135, 50 and 64 shared 4-grams); no place in them where both copies agree against the text. The run proposes 2 places, both in the text and read before: "pains-taking" (the OCR reads "taking" after the page break) and "THE ARMY!" in small capitals.
+- `node tools/check_edition.js mackintosh-state-of-france-1815 work/mackintosh/sf/data.json`: OK.
+
 ## Checklist
 
 - [x] 0. Witness: base debate (Review, Works), two copies of the Review

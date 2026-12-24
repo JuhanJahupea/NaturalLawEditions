@@ -11,7 +11,10 @@ W = os.path.join(ROOT, 'work', 'mackintosh')
 FILM = 'bim_eighteenth-century_a-discourse-on-the-study_mackintosh-james-sir_1800'
 # Winch's note number -> the kind of addition
 KIND = {'2': 'note', '3': 'note', '4': 'note', '7': 'note', '10': 'note', '12': 'note', '13': 'passage', '17': 'note', '18': 'note',
-        '19': 'note', '22': 'sentences', '23': 'note', '26': 'note', '27': 'note', '28': 'sentence in a note'}
+        '19': 'note', '22': 'sentences', '23': 'note', '26': 'note', '27': 'note', '28': 'sentence in a note', '15': 'paragraph'}
+# Winch's note 15 (on Calvus) quotes two paragraphs of 1800 after its translation: "In the third edition an extra paragraph appears at
+# this point that is omitted in the son's edition: "..." Later on the same page after "perpetuate the race" a further additional
+# paragraph appears: "..."". They are items 15a (at Winch's mark) and 15b (after "perpetuate the race").
 # where Winch's words follow the quotation
 TAIL = ['” This carries the following note', '” Presumed to be', '” Mackintosh begins', '” (“In other respects']
 
@@ -42,6 +45,17 @@ for m in re.finditer(r'<note type="footnote"[^>]*>(.*?)</note>', x, re.S):
     t = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', re.sub(r'<label.*?</label>', '', n, flags=re.S)))).strip()
     i = re.search(r'(omitted in (?:the )?son’s edition(?: along with its footnotes)?|son’s edition omits the following sentences):\s*', t)
     lead, body = t[:i.end()].strip().rstrip(':'), t[i.end():]
+    if lab == '15':
+        a, b = re.match(r'“(.*?)” Later on the same page after “perpetuate the race” a further additional paragraph appears: “(.*)”$', body).groups()
+        post = re.sub(r'<note.*?</note>', '', x[m.end():m.end() + 6000], flags=re.S)
+        post = re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', post)))
+        post = post[:post.index('perpetuate the race') + len('perpetuate the race')]
+        lead = lead[lead.index('In the third edition'):]
+        for lab2, q, ctx, ld in (('15a', a, pre, lead), ('15b', b, post, 'a further additional paragraph appears')):
+            qw = fold(q); qp = list(zip(qw, qw[1:]))
+            items.append({'n': lab2, 'kind': KIND[lab], 'context': re.sub(r'\d+$', '', ctx[-160:].strip()), 'lead': ld, 'quoted': clean(q),
+                          'film': round(sum(1 for p in qp if p in fpairs) / len(qp), 2)})
+        continue
     for tl in TAIL:
         if tl in body: body = body[:body.index(tl) + 1]
     if lab == '13':

@@ -38,7 +38,7 @@ def stream(f):
     x = open(os.path.join(W, 'ia', f + '_djvu.xml'), encoding='utf-8', errors='replace').read()
     out = []; pending = None
     for leaf, o in enumerate(re.findall(r'<OBJECT.*?</OBJECT>', x, re.S)):
-        for k, ln in enumerate(re.findall(r'<LINE>.*?</LINE>', o, re.S)):
+        for k, ln in enumerate(re.findall(r'<LINE[^>]*>.*?</LINE>', o, re.S)):   # notes are <LINE x-struct="caption">
             if k == 0: continue
             ws = re.findall(r'<WORD coords="(\d+),(\d+),(\d+),(\d+)[^"]*"[^>]*>([^<]*)</WORD>', ln)
             for j, (c0, c1, c2, c3, w) in enumerate(ws):
