@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "mackintosh-discourse-1799",
- "version": "1.0",
- "changed": "2026-12-23",
+ "version": "1.1",
+ "changed": "2026-12-24",
  "author": "James Mackintosh",
  "title": "A Discourse on the Study of the Law of Nature and Nations; introductory to a Course of Lectures on that Science, to be commenced in Lincoln's Inn Hall, on Wednesday, Feb. 13, 1799, in pursuance of an Order of the Honourable Society of Lincoln's Inn. With extracts from the lectures",
  "short": "Discourse on the Law of Nature and Nations · 1799",
@@ -52,11 +52,13 @@
    "kind": "variants",
    "label": "1800 edition",
    "default": false,
-   "tooltip": "The notes and passages the third edition (1800) adds, as Winch quotes them. Green: the words before the addition. The third edition's changes of wording are not recorded.",
-   "tag": "1799",
+   "tooltip": "The third edition (1800) against this text (1799): its changes of wording, and the notes and passages it adds, read on the page images. Red: 1799 words that 1800 drops or changes. Underlined: the 1800 words.",
+   "tag": "1800",
    "otherTag": "1800",
-   "otherLinkLabel": "",
-   "otherTitle": "addition of the third edition (1800)"
+   "baseTag": "1799",
+   "otherLinkLabel": "1800 page",
+   "otherTitle": "1800 reading",
+   "otherLater": true
   },
   {
    "id": "glosses",

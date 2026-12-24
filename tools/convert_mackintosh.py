@@ -1,10 +1,10 @@
 # Convert the four Mackintosh editions into the collection format (docs/FORMAT.md): Vindiciae Gallicae (3rd ed., London 1791, vg),
 # A Letter to the Right Honourable William Pitt (London 1792, lp), A Discourse on the Study of the Law of Nature and Nations (2nd ed.,
 # London 1799, with the extracts from the lectures in the Memoirs, ds) and On the State of France in 1815 (Edinburgh Review, sf).
-# Usage: python tools/convert_mackintosh.py <key> <data.json> [<variants.json>]
-# data.json is built by tools/transcription/mvg_data.py; edition.json by tools/transcription/mvg_edition.py; for ds, variants.json
-# (the additions of the third edition, 1800, that Winch quotes) by tools/transcription/mvg_variants.py. Reuse tables come from
-# passes (editions/<id>/passes/).
+# Usage: python tools/convert_mackintosh.py <key> <data.json> [<changes1800.json>]
+# data.json is built by tools/transcription/mvg_data.py; edition.json by tools/transcription/mvg_edition.py; for ds, changes1800.json
+# (the third edition, 1800, against the second: its changes of wording and its additions, read on the page images) by
+# tools/transcription/mvg_1800.py, which mvg_data.py marks in data.json. Reuse tables come from passes (editions/<id>/passes/).
 import collections, html, json, os, re, sys, unicodedata
 from nle import ROOT, Split, dump, load, load_pass, provenance, update_catalogue, write_tables, write_text
 import source_dating
@@ -21,10 +21,11 @@ D = load(DATA)
 _BUR = ('BUR90', 'burke-reflections-1790', 'Edmund Burke', 'Reflections on the Revolution in France', 'London: J. Dodsley, 1790', '1790', 'en',
         'ECCO-TCP K043880.000: the keyed text of the British Library copy (CC0), cut by printed page by tools/transcription/mvg_reuse.py; '
         'saved in work/mackintosh/tcp/, not kept in the repository.', 'B')
-_PRI = ('PRI90', 'price-love-of-country-1790', 'Richard Price', 'A Discourse on the Love of our Country',
-        'London, 1789; Boston: Edward E. Powars, 1790', '1790', 'en',
-        'Evans-TCP N17608: the keyed text of the Boston reprint (CC0), cut by printed page by tools/transcription/mvg_reuse.py; '
-        'saved in work/mackintosh/tcp/, not kept in the repository.', 'P')
+_PRI = ('PRI89', 'price-love-of-country-1789', 'Richard Price', 'A Discourse on the Love of our Country',
+        'London: George Stafford for T. Cadell, 1789', '1789', 'en',
+        'The ECCO film of the first edition on archive.org (bim_eighteenth-century_a-discourse-on-the-love-_price-richard-dd_1789): the '
+        'passages of the rows read on the page image. The screen ran on the keyed text of the Boston reprint of 1790 (Evans-TCP N17608, '
+        'CC0), saved in work/mackintosh/tcp/ (tools/transcription/mvg_reuse.py), not kept in the repository.', 'P')
 _LOC = ('LOC90', 'locke-two-treatises-1690', 'John Locke', 'Two Treatises of Government', 'London: Awnsham Churchill, 1690', '1690', 'en',
         'EEBO-TCP A48901: the keyed text (CC0), cut by printed page by tools/transcription/mvg_reuse.py; saved in work/mackintosh/tcp/, '
         'not kept in the repository.', 'L')
@@ -65,49 +66,59 @@ def unit_head(s):
     if s.get('margin'): rec['margin'] = s['margin']
     return rec
 
-X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'])
+C1800 = load(sys.argv[3]) if KEY == 'ds' else None
+X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'], C1800['title'] if C1800 else None)
 write_text(ED, titles, X.units)
 U = {u['id']: u for u in X.units}
 inputs = [('data.json', DATA)]
 
-# ---------- the 1800 edition: the additions Winch quotes ----------
+# ---------- the 1800 edition: its changes of wording and its additions ----------
 lay = [l for l in MAN.get('layers', []) if l['id'] != 'edition-1800']
 if KEY == 'ds':
-    VARS = sys.argv[3]; inputs.append(('variants.json', VARS))
-    V = load(VARS); items = []
-    WHAT = {'note': 'The third edition adds a note.', 'passage': 'The third edition adds a passage with two notes.',
-            'sentences': 'The third edition adds two sentences.', 'sentence in a note': 'The third edition adds a sentence to the note.'}
-    for v in V:
-        vid = 'D1800~%s' % v['n']
-        it = {'id': vid, 'type': '1800 adds', 'content': '%s (Winch, note %s: “%s”.)' % (WHAT[v['kind']], v['n'], v['lead'])}
-        at = X.var_at.get(vid, [])   # the clause before Winch's mark (mvg_data.py marks it)
-        uid = next((s['id'] for s in D['sections'] if 'data-v="%s"' % vid in s['html']), None)
-        if at and uid:
-            it.update({'unit': uid, 'placed': True, 'at': at, 'passage': ' '.join(U[uid]['text'][a:b] for p, a, b in at if p == 't')})
-        else:
-            it.update({'unit': 'D.1', 'placed': False})
-        it['otherPassage'] = v['quoted']
+    inputs.append(('changes1800.json', sys.argv[3])); items = []
+    ids = {it['id'] for it in C1800['items']}
+    assert set(X.var_at) <= ids and set(X.older) <= ids and not X.whole, (set(X.var_at) | set(X.older)) - ids
+    for v in C1800['items']:
+        u = U[v['unit']]; t = u['text'] if v['part'] == 't' else u['notes'][int(v['part'][1:])]['text']
+        at = X.var_at.get(v['id'], []); old = X.older.get(v['id'], [])
+        assert at == ([[v['part']] + v['at']] if v['at'] else []), (v['id'], at)
+        assert old == ([[v['part'], v['pos'], v['reading']]] if v['reading'] is not None else []), (v['id'], old)
+        it = {'id': v['id'], 'unit': v['unit'], 'type': v['type'], 'content': v['content'], 'placed': True,
+              'passage': ' '.join(t[a:b] for p, a, b in at)}
+        if at: it['at'] = at
+        if v['otherPassage']: it['otherPassage'] = v['otherPassage']
+        if old: it['otherReadings'] = old
+        it.update({'otherPages': v['otherPages'], 'otherLink': v['otherLink']})
         items.append(it)
-    order = {u['id']: i for i, u in enumerate(X.units)}
-    items.sort(key=lambda i: (order[i['unit']], i['at'][0][1] if i['placed'] else 0))
-    sims = ', '.join('%s %.2f' % (v['n'], v['film']) for v in V)
+    n = C1800['counts']; ty = collections.Counter(i['type'] for i in items)
     dump({'format': 'nle-layer/1', 'edition': ED, 'layer': 'edition-1800', 'kind': 'variants',
-          'base': 'London 1799, the second edition', 'other': 'London 1800, the third edition, corrected and enlarged',
-          'description': "The notes and passages that the third edition (1800) adds, as Donald Winch quotes them in his notes to the "
-                         "Discourse (Liberty Fund 2006), where they stand as \u201comitted in the son\u2019s edition\u201d (the "
-                         "Miscellaneous Works, 1846, which follow the second edition). Winch's additions in square brackets, his "
-                         "translations and his references are left out; Mackintosh's own short references in these notes are not "
-                         "quoted by Winch and are missing. An item stands at the words before Winch's mark. The third edition also "
-                         "changes the wording of the second in many places; those changes are not recorded here. Share of the word "
-                         "pairs of each quotation found in the OCR of the 1800 film (archive.org "
-                         "bim_eighteenth-century_a-discourse-on-the-study_mackintosh-james-sir_1800), by Winch's note number: " + sims + ". "
-                         "The Greek of note 23 is Winch's, with his font's letters made regular (tools/transcription/mvg_variants.py).",
+          'base': 'London 1799, the second edition',
+          'other': 'London 1800, the third edition, corrected and enlarged (the ECCO film, archive.org %s)' % C1800['film'],
+          'description': "The third edition (London 1800, “corrected and enlarged”) against this text, the second (1799): its changes "
+                         "of wording, and the notes and passages it adds, read on the page images of the ECCO film (archive.org %s). "
+                         "Liberty Fund prints the text of the Miscellaneous Works (1846), which follows the second edition; Donald "
+                         "Winch's notes quote the additions of 1800 as omitted there. Every page of 1800 was read against the 1799 text "
+                         "by Claude Sonnet. Each change was then confirmed where both OCRs of the film (archive.org's and Tesseract's) "
+                         "read the 1800 words at its place (%d), or else checked by Claude Opus on a crop of its lines (%d); each "
+                         "addition was checked by Claude Opus on its pages. at: the 1799 words; otherReadings: the 1800 words, after "
+                         "the 1799 words they replace or at the place of an addition; a note at its mark, as “(note: …)”, and "
+                         "Mackintosh's notes inside an addition at their marks. Changes no more than two words apart are one item, "
+                         "and changes up to six words apart when both have ten words or more: %d changes in %d items (%d changed, %d "
+                         "added, %d dropped), and %d additions (%d notes, %d passages). Not listed: spelling, punctuation, capitals, "
+                         "italics and paragraphs, and a misprint of 1800 that leaves the wording as it was (“scarce to to be "
+                         "perceived”, p. 55). The 1800 words are given as printed, misprints included (“habits aud sentiments”, p. 36), "
+                         "and the Greek of the note on Aristotle (p. 59) with the print's accents and breathings. "
+                         "tools/transcription/mvg_ds1800.py, mvg_1800.py." % (
+                             C1800['film'], n['confirmed by both OCRs'], n['checked by Claude Opus'], n['changes kept'],
+                             sum(ty[k] for k in ('changed in 1800', 'added in 1800', 'dropped in 1800')), ty['changed in 1800'],
+                             ty['added in 1800'], ty['dropped in 1800'], n['additions'], ty['note added in 1800'], ty['passage added in 1800']),
           'items': items}, os.path.join(OUT, 'layers', 'edition-1800.json'))
     lay.insert(0, {'id': 'edition-1800', 'file': 'layers/edition-1800.json', 'kind': 'variants', 'label': '1800 edition', 'default': False,
-                   'tooltip': "The notes and passages the third edition (1800) adds, as Winch quotes them. Green: the words before the "
-                              "addition. The third edition's changes of wording are not recorded.",
-                   'tag': '1799', 'otherTag': '1800', 'otherLinkLabel': '', 'otherTitle': 'addition of the third edition (1800)'})
-    print('1800 items', len(items), 'placed', sum(1 for i in items if i['placed']), [(i['id'], i['unit']) for i in items])
+                   'tooltip': "The third edition (1800) against this text (1799): its changes of wording, and the notes and passages it "
+                              "adds, read on the page images. Red: 1799 words that 1800 drops or changes. Underlined: the 1800 words.",
+                   'tag': '1800', 'otherTag': '1800', 'baseTag': '1799', 'otherLinkLabel': '1800 page', 'otherTitle': C1800['title'],
+                   'otherLater': True})
+    print('1800 items', len(items), dict(ty))
 
 # ---------- reuse tables, provenance, catalogue ----------
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]

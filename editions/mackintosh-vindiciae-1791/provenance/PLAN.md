@@ -33,7 +33,7 @@ Options:
 2. The third edition in Winch's text, checked against two scanned copies of the third. Chosen. It is Liberty Fund's copy text and Mackintosh's last revision of 1791. Winch's XML has the page breaks of the third edition.
 3. The fourth edition (1792). Not chosen: Winch says it repeats the third; its pages differ, and Liberty Fund cites the third.
 
-The cost of the choice: the text is Winch's keying. Where he departs from the print and the two copies agree, the print is restored. His regular spelling of a name is undone (Necker to Neckar, 10 places). His accents in the French quotations were not read against the images.
+The cost of the choice: the text is Winch's keying. Where he departs from the print and the two copies agree, the print is restored. His regular spelling of a name is undone (Necker to Neckar, 10 places). His accents in the French quotations were read against the images of both copies in step 7.
 
 ## Witnesses
 
@@ -91,6 +91,17 @@ The cost of the choice: the text is Winch's keying. Where he departs from the pr
 
 - `node tools/check_edition.js mackintosh-vindiciae-1791 work/mackintosh/vg/data.json`: OK. `node tools/check_links.js`: OK. Screenshots of S4.2 (two Burke rows) and S4.48 (the Lucan gloss), no page errors.
 
+## Step 7: the French, and Price on the first edition (2026-12-24)
+
+- `tools/transcription/mvg_fr_crops.py` (the triage job J09 of `work/open_problems/TRIAGE.md`): 41 places of French (the French runs of the gloss layer, and the French titles, references and words of the text and the notes; runs less than a line apart are one place). Each is found in the djvu OCR of both copies, and the lines that hold it are cut from the page images (`work/mackintosh/vgfr/crops/`). Prompts: `tools/transcription/FRENCH_READ_PROMPT_MVG.md`, `FRENCH_CHECK_PROMPT_MVG.md`.
+- The `<LINE>` pattern of the djvu reading missed the notes, which the OCR marks `<LINE x-struct="caption">`; `mvg_align.py`, `mvg_fr_crops.py` and `mvg_collate.py` now read every line.
+- First reading, letter by letter, by Claude Sonnet (2 agents, `out_01.json`, `out_02.json`). Check by Claude Opus (`out2_01.json`) of 11 places: where the first reading differs from the text, and four where it read one copy only (F12, F18, F22, F25). The four read as the text on both copies.
+- 6 corrections (FIX in `mvg_data.py`): "cœurs" and "Assemblée Nationale, 31 Aout" (S1.22 note), "salaries" without an accent (S1.45 note), no closing quotation mark after "ERREURS!" (S3.4 note; the print opens the quotation and does not close it), "M. M. d’Orleans" (S3.16), "ex parte, See" (S3.17). Corrections now 50.
+- Kept as printed: "tous le sentiments", "Pieces Justificatifs", "pours", "elévées", "a craindre". Not shown: the note call after "Mirabeau" (S3.20), since the edition does not mark note calls in the text; the new paragraph at "Il en est d’autres" in the third note to S6.8, since a note is one paragraph in the format (`docs/FORMAT.md`). Not read: "M.M. d’Epresmenil" (S1.14), English.
+- Price: the two rows of the *Discourse on the Love of our Country* are set on the first edition (London: George Stafford for T. Cadell, 1789), the ECCO film `bim_eighteenth-century_a-discourse-on-the-love-_price-richard-dd_1789`, p. 34 (leaf 35). The words read on the page image by Claude Opus (`work/mackintosh/sfread/out.json`, part B): "The right to chuse our own governors; to cashier them for misconduct; and to frame a government for ourselves" (`READ_PRICE89` in `mvg_reuse.py`). The screen still runs on the Boston reprint; the table id is `price-love-of-country-1789`.
+- `tools/transcription/mvg_gloss_check.py vg`: two glosses (S1.22, S1.45) moved to the corrected words; the check now follows a correction whose string runs past the gloss. All 37 rows stand on their words.
+- `node tools/check_edition.js mackintosh-vindiciae-1791 work/mackintosh/vg/data.json`: OK.
+
 ## Checklist
 
 - [x] 0. Witness: base, Liberty Fund's copy text, two copies of the third edition
@@ -101,3 +112,4 @@ The cost of the choice: the text is Winch's keying. Where he departs from the pr
 - [x] 5. Slips reading
 - [x] 6. Glosses
 - [x] 7. Changelog, catalogue, checks
+- [x] 8. The French read on both copies; Price on the first edition (version 1.1)

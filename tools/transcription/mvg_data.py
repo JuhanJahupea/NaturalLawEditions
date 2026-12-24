@@ -144,6 +144,14 @@ FIX_VG = [
     ('S1.5', 'erect and manly part, which', 'erect and manly port, which'),
     ('S1.20', 'Generaux & regement pour', 'Generaux & reglement pour'),
     ('S4.48', 'Tume genus humanum', 'Tune genus humanum'),   # the print's misprint for "Tunc" (both copies)
+    # the French, read letter by letter on both copies (2026-12-24: Claude Sonnet, then Claude Opus where the readings differ;
+    # tools/transcription/mvg_fr_crops.py, work/mackintosh/vgfr/)
+    ('S1.22', 'de tous les coeurs.”—Discours', 'de tous les cœurs.”—Discours'),
+    ('S1.22', 'l’Assemblée Nationale. 31 Aout', 'l’Assemblée Nationale, 31 Aout'),
+    ('S1.45', '“Ils sont ou salariés, ou', '“Ils sont ou salaries, ou'),
+    ('S3.4', 'les ERREURS!”—Addresse', 'les ERREURS!—Addresse'),   # the print opens the quotation and does not close it
+    ('S3.16', 'pamphlets of M.M. d’Orleans', 'pamphlets of M. M. d’Orleans'),
+    ('S3.17', 'were ex parte. See Procedure', 'were ex parte, See Procedure'),
 ]
 FIX_LP = [
     ('Tit', 'LUCAN PHARSALIA, Lib. i. l. 269–71.', ''),   # Winch's line; the title page prints the three lines of Lucan alone
@@ -155,6 +163,12 @@ FIX_LP = [
     # the slips reading (2026-12-23), read on the page images
     ('L.39', 'religious perfection, and', 'religious persecution, and'),
     ('L.42', 'the nomeaning of lofty', 'the <i>no-meaning</i> of lofty'),   # divided at the line end, "no-" and "meaning", italic
+    # where neither OCR of the film reads the text (tools/transcription/mvg_lp_check.py, 2026-12-24: Claude Sonnet, then Claude
+    # Opus): the print's readings. "mpartial" (L.35) and "mbition" (L.42) are damage to the film's copy, not the setting: kept.
+    ('Adv.1', 'prudent to withhold their', 'prudent to withold their'),
+    ('L.1', 'referens haec nuncius ibit Pelidae', 'referens hæc nuncius ibit Pelidæ'),
+    ('App.3.1', 'from every consideration which', 'from every considederation which'),   # "conside-" / "deration": the print's slip
+    ('App.7.2', 'Newport, Wight  —  2', 'Newport, Wight  2'),   # the long name fills the cell: no dash
 ]
 # The Discourse: the keyed text of 1828 where it departs from the second edition (1799), read on the page images of the Queen's
 # copy (cihm_46536). The reprint repunctuates, accents Latin and French, and was keyed with slips of its own.
@@ -268,6 +282,7 @@ FIX_DS = [
     ('D.41', 'leurs véritables intérêts', 'leurs veritables intérêts'),
     ('D.41', 'De ce principe et du précédent, doivent dériver', 'De ce principe & du precedent, doivent deriver'),
     ('D.42', 'Ils envoient et reçoivent', 'Ils envoient & reçoivent'),
+    ('D.42', 'mangent leurs prisonniers', 'mangent leur prisonniers'),   # both copies of 1799, read by Claude Opus (2026-12-24); 1800 the same
     ('D.42', 'vrais principes.” De l’Esprit', 'vrais principes.”—De l’Esprit'),
     ('D.44', 'judices, cùm in omni', 'judices, cum in omni'),
     ('D.44', 'non facilè discuntur', 'non facile discuntur'),
@@ -1086,6 +1101,47 @@ if KEY == 'ds':
     paras[i0:i0] = gut_paras(tgt)
 if KEY == 'sf': sf_insert(paras)
 apply_fixes()
+
+
+# The Letter, appendix No. IX: the print sets the extracts of Thomas Pitt's speech (1783) and of William Pitt's (1792) in two
+# columns side by side on pp. 13-16; William Pitt's runs on alone over pp. 17-19. Winch prints the columns one after the other
+# and puts his page break "17" before William Pitt's heading. The pages of William Pitt's column, read on the film (Tesseract boxes,
+# tools/transcription/mvg_lp_check.py, and the page images): the column starts on p. 13; each later page at the words given ("|"
+# marks a word divided at the end of the page: the break goes inside the word).
+COLUMN_LP = {'book': ('App', '10'), 'start': '13',
+             'breaks': [('for their consideration; the first', '14'), ('Con|stitution he was perfectly ready', '15'),
+                        ('condi|tion, he had reason to think', '16'), ('the mind of the public, a desire', '17')]}
+
+
+def columns(paras):
+    C2 = COLUMN_LP; ps = [p for p in paras if p.target and p.target[:2] == C2['book']]
+    assert ps and ps[0].start.split('\x02')[0] == '17', ('COLUMN_LP', ps[0].start if ps else None)
+    # the appendix numbers its pages afresh: Winch's page names there carry a mark (parse(), seen_pg); the names the first column uses
+    name = {'17': ps[0].start}
+    for p in paras:
+        if p.target and p.target[0] == 'App' and p.target[1] != '10':
+            for x in [('pb', p.start)] + p.items:
+                if x[0] == 'pb' and x[1]: name.setdefault(x[1].split('\x02')[0], x[1])
+    C2 = dict(C2, start=name[C2['start']], breaks=[(w, name[n]) for w, n in C2['breaks']])
+    ps[0].start = C2['start']
+    for words, n in C2['breaks']:
+        want = words.replace('|', ''); cut = words.index('|') if '|' in words else 0
+        hits = [(p, m.start()) for p in ps for m in re.finditer(re.escape(want), p.text())]
+        assert len(hits) == 1, ('COLUMN_LP', words, len(hits))
+        p, i = hits[0]
+        cidx = [ii for ii, it in enumerate(p.items) if it[0] == 'c']
+        p.items.insert(cidx[i + cut], ('pb', n))
+        report['page break of the second column of No. IX'].append((n, words))
+    # a paragraph's start and end pages after the new breaks
+    cur = C2['start']
+    for p in ps:
+        p.start = cur
+        for x in p.items:
+            if x[0] == 'pb': cur = x[1]
+        p.end = cur
+
+
+if KEY == 'lp': columns(paras)
 if KEY == 'ds':
     # the 1799 title page
     p = Para(('Tit', '0', 'title'), None)
@@ -1292,69 +1348,13 @@ report['slip of the XML corrected from the print'] = [f for f in fixed if len(f)
 report['notes added'] = [f for f in fixed if len(f) == 3 and f not in FIX]
 report['notes dropped'] = [f for f in fixed if len(f) == 2]
 assert len(fixed) == len(FIX) + len(NOTEADD) + len(NOTEDROP), (len(fixed), len(FIX), len(NOTEADD), len(NOTEDROP))
-# the additions of the third edition (1800) that Winch quotes (work/mackintosh/ds/variants.json, tools/transcription/mvg_variants.py):
-# each marks the clause before Winch's note mark with <span class="v73" data-v="D1800~n">, for the "1800 edition" layer
-def fold1800(t):
-    t = ''.join(c for c in unicodedata.normalize('NFKD', t) if not unicodedata.combining(c)).lower()
-    return re.sub(r'[^a-z0-9]+', ' ', t.replace('æ', 'ae').replace('œ', 'oe')).strip()
-
-
-def mark1800(sections):
-    V = json.load(open(os.path.join(W, 'ds', 'variants.json'), encoding='utf-8'))
-    plain = {}
-    for sec in sections:
-        if sec['book'] != 'D': continue
-        h = sec['html']; chars = []   # (character, html offset) of the text outside the tags
-        for m in re.finditer(r'<span class="pb"[^>]*>[^<]*</span>|<[^>]+>|&[a-z]+;|.', h, re.S):
-            x = m.group()
-            if x.startswith('<') and len(x) > 1: continue
-            chars.append((html.unescape(x), m.start(), m.end()))
-        plain[sec['id']] = chars
-    for v in V:
-        ws = fold1800(v['context']).split(); hit = None
-        for k in range(min(12, len(ws)), 3, -1):
-            want = ' '.join(ws[-k:]); hits = []
-            for sid, chars in plain.items():
-                f = []; idx = []
-                for i, (c, a, b) in enumerate(chars):
-                    for d in fold1800(c) or ' ':
-                        if d == ' ' and f and f[-1] == ' ': continue
-                        f.append(d); idx.append(i)
-                fs = ''.join(f)
-                for m in re.finditer(r'(?<![a-z0-9])%s(?![a-z0-9])' % re.escape(want), fs):
-                    hits.append((sid, idx[m.start()], idx[m.end() - 1] + 1))
-            if len(hits) == 1: hit = hits[0]; break
-        if not hit: report['1800 addition not placed'].append(v['n']); continue
-        sid, a, b = hit; chars = plain[sid]; t = ''.join(c for c, x, y in chars)
-        cut = max(t.rfind(x, 0, b - 1) for x in ('. ', '; ', ', ', ': ', '—'))
-        start = max(cut + (1 if t[cut] == '—' else 2) if cut >= 0 else 0, b - 60)
-        while 0 < start < b and t[start - 1].isalnum(): start += 1
-        a = start if start < b else a
-        sec = next(x for x in sections if x['id'] == sid)
-        ha, hb = chars[a][1], chars[b - 1][2]
-        if '<' in sec['html'][ha:hb]:   # a page break or italics inside: the words after the last tag
-            ha += sec['html'][ha:hb].rindex('>') + 1
-            while sec['html'][ha] == ' ': ha += 1
-            a = next(i for i, x in enumerate(chars) if x[1] == ha)
-        before = sec['html'][:ha]
-        ital = before.count('<i>') > before.count('</i>')
-        span = '<span class="v73" data-v="D1800~%s">' % v['n']
-        if ital:   # as the viewer writes it: the italics closed around the mark and opened again inside it
-            mid = '</i>' + span + '<i>' + sec['html'][ha:hb] + '</i></span><i>'
-        else: mid = span + sec['html'][ha:hb] + '</span>'
-        sec['html'] = (before + mid + sec['html'][hb:]).replace('<i></i>', '')
-        report['1800 addition placed'].append((v['n'], sid, t[a:b]))
-        plain = {k: c for k, c in plain.items() if k != sid} | {sid: None}
-        # the section's offsets have moved: read it again
-        h = sec['html']; cs = []
-        for m in re.finditer(r'<span class="pb"[^>]*>[^<]*</span>|<[^>]+>|&[a-z]+;|.', h, re.S):
-            x = m.group()
-            if x.startswith('<') and len(x) > 1: continue
-            cs.append((html.unescape(x), m.start(), m.end()))
-        plain[sid] = cs
-
-
-if KEY == 'ds' and os.path.exists(os.path.join(W, 'ds', 'variants.json')): mark1800(sections)
+# the third edition (1800): its changes of wording and its additions, read on the page images (work/mackintosh/ds/changes1800.json,
+# tools/transcription/mvg_1800.py): each item marked as the viewer composes it, a span v73 on the 1799 words it changes or drops,
+# a span d58 with the 1800 words, for the "1800 edition" layer
+if KEY == 'ds' and os.path.exists(os.path.join(W, 'ds', 'changes1800.json')):
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import mvg_1800
+    mvg_1800.mark(sections, report)
 ids = [s['id'] for s in sections]
 dup = [k for k, v in collections.Counter(ids).items() if v > 1]
 assert not dup, dup

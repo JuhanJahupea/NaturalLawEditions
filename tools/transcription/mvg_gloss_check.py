@@ -4,7 +4,7 @@
 # offsets miss is moved to its words (the run as corrected, if a FIX of the unit changes it), nearest the old place. Writes the
 # layer back with the description naming tools/transcription/mvg_gloss_prep.py, which edited the runs.
 # Usage: python3 tools/transcription/mvg_gloss_check.py <key>   (key: vg, lp, ds, sf)
-import glob, json, os, sys
+import glob, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT
 import importlib.util
@@ -37,6 +37,15 @@ if os.path.exists(p):
         (pt, a, b), = g['at']; t = part(g['unit'], pt)
         if t[a:b] == g['text']: continue
         cands = [g['text']] + [g['text'].replace(o, n) for u, o, n in FX if u == g['unit'] and o in g['text']]
+        # a FIX whose string runs past the gloss's run (a quotation mark, the words after): its changed words alone
+        for u, o, n in FX:
+            if u != g['unit']: continue
+            ow, nw = re.findall(r'\w+', o), re.findall(r'\w+', n)
+            if len(ow) != len(nw): continue
+            c = g['text']
+            for x, y in zip(ow, nw):
+                if x != y: c = re.sub(r'\b%s\b' % re.escape(x), y, c)
+            if c != g['text']: cands.append(c)
         hits = [(abs(t.find(c) - a), t.find(c), c) for c in cands if c in t]
         if not hits:
             print('GLOSS LOST', g['id'], g['unit'], pt, a, b, repr(g['text'][:60]), '| text there:', repr(t[a:b][:60])); bad += 1; continue

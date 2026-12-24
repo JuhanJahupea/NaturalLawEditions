@@ -1,10 +1,11 @@
 # mvg_reuse.py <key> [--write]: the shared-wording screen of a Mackintosh edition (key vg, lp, ds, sf; tools/transcription/mvg_data.py)
 # against every edition of the collection, the Latin segments of Cicero and Seneca (work/latlib/segments.json), the French corpora
 # GRO24, PUF34, DEV56, Justinian's Digest, Code and Institutes (work/latlib/justinian.json), Montesquieu's De l'esprit des loix
-# (Geneve 1749, archive.org OCR, work/mackintosh/montesquieu/), and five keyed texts of ECCO-TCP and EEBO-TCP (CC0) that Mackintosh answers or quotes, saved in
+# (Geneve 1749, archive.org OCR by leaf, work/mackintosh/montesquieu_xml/), and five keyed texts of ECCO-TCP and EEBO-TCP (CC0) that Mackintosh answers or quotes, saved in
 # work/mackintosh/tcp/: Burke, Reflections on the Revolution in France (London: Dodsley, 1790, K043880.000), and A Letter to a Member
 # of the National Assembly (1791, K038710.000); Locke, Two Treatises of Government (London 1690, A48901); Paine, Rights of Man (2nd
-# ed. 1791, K023278.000); Price, A Discourse on the Love of our Country (1790, N17608). The method of km_reuse.py: content-word
+# ed. 1791, K023278.000); Price, A Discourse on the Love of our Country (the Boston reprint of 1790, N17608; the rows kept are set on
+# the first edition, London 1789, read on the page image: PRICE89 below). The method of km_reuse.py: content-word
 # 4-grams, one shared 4-gram makes a candidate, runs of four words or more. The TCP texts are cut by printed page. It prints every
 # candidate with both passages; with --write it writes the rows kept (KEEP below) to editions/<id>/passes/<text id>.json.
 # Verdict (2026-12-23, read by Claude Opus; every candidate read with both passages).
@@ -24,7 +25,8 @@
 # ds, Discourse: 61 candidates. Kept 16: Cicero, Pro Balbo 15, De inventione 1.3, De re publica 2.70 and 3.33, Tusculanae 4.5,
 #   De officiis 1.36, De legibus 1.17 (twice) and 1.25, each cited by Mackintosh; the Digest 1.1.1.3 (Ulpian) and 1.1.9 (Gaius), cited
 #   "D. 1. 1. 1. 3." and "D. 1. 1. 9."; Montesquieu, De l'esprit des loix I.3 (D.41, D.42) and V.14 (D.32 note), cited by book and
-#   chapter; Burke, Reflections pp. 141 and 230 (D.36, D.49), quoted as Burke's. Dropped: the Institutes 1.2.pr and 1.2.1, which repeat
+#   chapter (the rows give the page of the leaf in the Geneva 1749 OCR, which stands in for 1748); Burke, Reflections pp. 141 and
+#   230 (D.36, D.49), quoted as Burke's. Dropped: the Institutes 1.2.pr and 1.2.1, which repeat
 #   the Digest Mackintosh cites; "aut per senatum aut per populum" (In Catilinam 4.8), inside the De re publica quotation; the
 #   quotations of Cicero, Ulpian and Gaius as Grotius, Suarez, Cumberland, Pufendorf, Carmichael, Culverwell, Heineccius, Turnbull,
 #   Burlamaqui and Vattel give them (shared third texts); Horace, Satires 1.3.105 ("Neu quis fur esset", D.24; also in Grotius and
@@ -71,6 +73,11 @@ TCP = [('burke-reflections-1790', 'K043880.000', 'BUR90', 'Edmund Burke', 'Refle
         'Boston: Edward E. Powars, 1790 (reprint of London 1789)', '1790')]
 
 
+# London 1789, p. 34 (film leaf 35), read on the page image by Claude Opus (work/mackintosh/sfread/out.json, 2026-12-24); the line
+# before it begins "Thirdly;"
+READ_PRICE89 = 'The right to chuse our own governors; to cashier them for misconduct; and to frame a government for ourselves'
+
+
 def tcp_pages(f):
     """The printed pages of a TCP text: (page id, text)."""
     x = open(os.path.join(WORK, 'mackintosh', 'tcp', f + '.xml'), encoding='utf-8').read()
@@ -89,12 +96,21 @@ def tcp_pages(f):
 
 
 def montesquieu():
-    # De l'esprit des loix (Geneve: Barrillot, 1749), archive.org OCR (bub_gb_qq8hNilO1RkC, djvu.txt), saved in
-    # work/mackintosh/montesquieu/; the OCR has no page marks, so it is cut into stretches of about 2,500 characters
-    x = open(os.path.join(WORK, 'mackintosh', 'montesquieu', 'mon49_djvu.txt'), encoding='utf-8').read()
-    x = re.sub(r'-\s*\n\s*', '', x); x = re.sub(r'\s+', ' ', x)
-    for k, i in enumerate(range(0, len(x), 2500)):
-        yield 'c%d' % k, x[max(0, i - 200):i + 2700], {}
+    # De l'esprit des loix (Geneve: Barrillot, 1749), archive.org OCR (bub_gb_qq8hNilO1RkC, djvu.xml), saved in
+    # work/mackintosh/montesquieu_xml/: one stretch for each leaf, the leaf and the next (a passage may run over the page); the
+    # printed page of a leaf from the running heads (the number in the first line, page = leaf - offset, the offset most heads give)
+    x = open(os.path.join(WORK, 'mackintosh', 'montesquieu_xml', 'bub_gb_qq8hNilO1RkC_djvu.xml'), encoding='utf-8').read()
+    leaves = []; heads = {}
+    for k, o in enumerate(re.findall(r'<OBJECT.*?</OBJECT>', x, re.S)):
+        lines = [' '.join(html.unescape(w) for w in re.findall(r'<WORD[^>]*>([^<]*)</WORD>', l)) for l in re.findall(r'<LINE>(.*?)</LINE>', o, re.S)]
+        if lines:
+            m = re.search(r'(?:LOIX|ESPRIT)\W*?(\d{1,3})\s*$|^\s*(\d{1,3})\s+DE', lines[0])
+            if m: heads[k] = k - int(m.group(1) or m.group(2))
+        t = re.sub(r'-\s*\n\s*', '', '\n'.join(lines)); leaves.append(re.sub(r'\s+', ' ', t))
+    for k in range(len(leaves)):
+        near = collections.Counter(heads[j] for j in range(k - 12, k + 13) if j in heads)
+        page = k - near.most_common(1)[0][0] if near else None
+        yield k, leaves[k] + ' ' + (leaves[k + 1] if k + 1 < len(leaves) else ''), {'leaf': k, 'page': page}
 
 
 SEG = json.load(open(os.path.join(WORK, 'latlib', 'segments.json')))
@@ -173,19 +189,29 @@ KEEP = {
     'ds': [('latin', 3067, 'D.44', 't'), ('latin', 4228, 'D.5', 'n0'), ('latin', 6358, 'D.49', 't'), ('latin', 6384, 'D.4', 'n2'),
            ('latin', 7449, 'Lec.1', 't'), ('latin', 8599, 'D.4', 'n0'), ('latin', 16550, 'D.39', 't'), ('latin', 16550, 'D.21', 'n0'),
            ('latin', 16567, 'D.21', 'n1'), ('justinian', 0, 'D.4', 'n0'), ('justinian', 8, 'D.4', 'n0'),
-           ('montesquieu-esprit-des-loix-1749', 'c23', 'D.41', 't'), ('montesquieu-esprit-des-loix-1749', 'c23', 'D.42', 't'),
-           ('montesquieu-esprit-des-loix-1749', 'c71', 'D.32', 'n2'),
+           ('montesquieu-esprit-des-loix-1749', 40, 'D.41', 't'), ('montesquieu-esprit-des-loix-1749', 40, 'D.42', 't'),
+           ('montesquieu-esprit-des-loix-1749', 90, 'D.32', 'n2'),
            ('burke-reflections-1790', 'p. 141', 'D.36', 't'), ('burke-reflections-1790', 'p. 230', 'D.49', 't')],
     'sf': []}[KEY]
-DROPRUN = {('S4.6', 5), ('S5.21', 4), ('L.25', 4)}
+DROPRUN = {('S4.6', 5), ('S5.21', 4), ('L.25', 4), ('D.41', 4)}
 # a kept run that stops short of the quotation's end: (unit, part, first words) -> (last words of the passage, of the source)
 EXTEND = {('D.4', 'n0', 'Belli quidem'): ('feciali jure perscripta est', 'iure perscripta est')}
+# a kept run that starts after the quotation's first words (the OCR reads "eft", "fur", and the first words match an earlier line):
+# (unit, part, first words) -> (first words of the passage, of the source)
+START = {('D.41', 't', 'ce principe; que'): ('Le droit des gens est', 'Le Droit des Gens eft naturellement')}
 # loci given by hand: The Latin Library numbers the paragraphs of De legibus otherwise; the Digest segment is the whole lex;
-# the Montesquieu OCR has no page marks
+# Montesquieu's book and chapter (the page is the leaf's, montesquieu() above)
 LOCUS = {('latin', 16550): ('De legibus', '1.17'), ('latin', 16567): ('De legibus', '1.25'),
          ('justinian', 0): ('Digest', 'D. 1.1.1.3'), ('justinian', 8): ('Digest', 'D. 1.1.9'),
-         ('montesquieu-esprit-des-loix-1749', 'c23'): ('', 'Liv. I ch. 3'), ('montesquieu-esprit-des-loix-1749', 'c71'): ('', 'Liv. V ch. 14')}
-OUTID = {'latin': 'cicero-latin', 'justinian': 'digest-latin'}
+         ('montesquieu-esprit-des-loix-1749', 40): ('', 'Liv. I ch. 3'), ('montesquieu-esprit-des-loix-1749', 90): ('', 'Liv. V ch. 14')}
+OUTID = {'latin': 'cicero-latin', 'justinian': 'digest-latin', 'price-love-of-country-1790': 'price-love-of-country-1789'}
+# Price: the screen runs on the keyed text of the Boston reprint (1790); the rows kept are set on the first edition (London:
+# George Stafford for T. Cadell, 1789), the ECCO film on archive.org: its page and leaf, and its words as read on the page image
+# (Claude Opus, 2026-12-24; work/mackintosh/sfread/out.json, part B). The row's source is the stretch of the reading that holds
+# the words of the Boston run.
+PRICE89 = 'bim_eighteenth-century_a-discourse-on-the-love-_price-richard-dd_1789'
+SETON = {('price-love-of-country-1790', 'p. 30'): {'locus': 'p. 34', 'leaf': 35,
+         'reading': READ_PRICE89}}
 META = {   # text id: (family, row id base, work, name in the reason, link, text layer, table description, source label)
     'burke-reflections-1790': ('B', 1000, 'Burke, Reflections on the Revolution in France (London 1790)', "Burke's Reflections",
                                'https://github.com/textcreationpartnership/K043880.000',
@@ -193,11 +219,13 @@ META = {   # text id: (family, row id base, work, name in the reason, link, text
                                'tools/transcription/mvg_reuse.py; saved in work/mackintosh/tcp/, not kept in the repository.',
                                "Mackintosh's quotations of Burke's Reflections on the Revolution in France, read against the first edition (1790), whose pages he cites.",
                                'source (Burke)'),
-    'price-love-of-country-1790': ('P', 2000, 'Price, A Discourse on the Love of our Country (1789; Boston reprint 1790)', "Price's Discourse",
-                                   'https://github.com/textcreationpartnership/N17608',
-                                   'Evans-TCP N17608: the keyed text of the Boston reprint (Edward E. Powars, 1790) of London 1789 (CC0), cut by printed page '
-                                   'by tools/transcription/mvg_reuse.py; saved in work/mackintosh/tcp/, not kept in the repository.',
-                                   "Mackintosh's quotations of Price's Discourse on the Love of our Country (1789).", 'source (Price)'),
+    'price-love-of-country-1789': ('P', 2000, 'Price, A Discourse on the Love of our Country (London 1789)', "Price's Discourse",
+                                   'https://archive.org/details/' + PRICE89,
+                                   'The first edition (London: George Stafford for T. Cadell, 1789), the ECCO film on archive.org (' + PRICE89 + '): '
+                                   'the passages of the rows read on the page image. The screen ran on the keyed text of the Boston reprint '
+                                   '(Evans-TCP N17608, CC0), cut by printed page by tools/transcription/mvg_reuse.py; saved in work/mackintosh/tcp/, '
+                                   'not kept in the repository.',
+                                   "Mackintosh's quotations of Price's Discourse on the Love of our Country (1789), set on the first edition.", 'source (Price)'),
     'locke-two-treatises-1690': ('L', 3000, 'Locke, Two Treatises of Government (London 1690)', "Locke's Second Treatise",
                                  'https://github.com/textcreationpartnership/A48901',
                                  'EEBO-TCP A48901: the keyed text of London: Awnsham Churchill, 1690 (CC0), cut by printed page by '
@@ -214,9 +242,9 @@ META = {   # text id: (family, row id base, work, name in the reason, link, text
                      "Mackintosh's quotations of Ulpian and Gaius in the Digest, each cited in his note.", 'source (Justinian)'),
     'montesquieu-esprit-des-loix-1749': ('M', 7000, "Montesquieu, De l'esprit des loix (1748; Geneve 1749 text)", "De l'esprit des loix",
                                          'https://archive.org/details/bub_gb_qq8hNilO1RkC',
-                                         'archive.org OCR (bub_gb_qq8hNilO1RkC). Stands in for 1748. Cut into stretches of 2,500 characters by '
-                                         'tools/transcription/mvg_reuse.py; saved in work/mackintosh/montesquieu/, not kept in the repository.',
-                                         "Mackintosh's quotations of Montesquieu's De l'esprit des loix, each cited by book and chapter.",
+                                         'archive.org OCR (bub_gb_qq8hNilO1RkC, djvu.xml). Stands in for 1748. Cut by leaf, with the printed page '
+                                         'from the running heads, by tools/transcription/mvg_reuse.py; saved in work/mackintosh/montesquieu_xml/, not kept in the repository.',
+                                         "Mackintosh's quotations of Montesquieu's De l'esprit des loix, each cited by book and chapter; the page and the leaf are those of the Geneva text of 1749.",
                                          'source (Montesquieu)'),
     'mackintosh-letter-pitt-1792': ('K', 8000, 'Mackintosh, A Letter to the Right Honourable William Pitt (1792)', 'the Letter to Pitt', None,
                                     "The collection's edition mackintosh-letter-pitt-1792 (editions/mackintosh-letter-pitt-1792/text.json).",
@@ -236,6 +264,9 @@ if '--write' in sys.argv:
                 if (eu, ep) == (uid, part) and a[a0:].startswith(ew):
                     a1 = a.index(ea, a0) + len(ea); b1 = t.index(eb, b0) + len(eb)
                     n = len(toks(a[a0:a1]))
+            for (su, sp, sw), (sa, sb) in START.items():
+                if (su, sp) == (uid, part) and a[a0:].startswith(sw):
+                    a0 = a.rindex(sa, 0, a0); b0 = t.rindex(sb, 0, b0); n = len(toks(a[a0:a1]))
             out = OUTID.get(tid, tid)
             fam, base, work, name, link, *_ = META[out]
             if tid == 'latin':
@@ -246,7 +277,15 @@ if '--write' in sys.argv:
             elif tid.startswith('mackintosh-'):
                 locus = pid; links = []
             elif tid.startswith('montesquieu'):
-                locus = LOCUS[(tid, pid)][1]; name = "De l'esprit des loix, %s" % locus; links = [['archive.org', link]]
+                locus = '%s, p. %d' % (LOCUS[(tid, pid)][1], rec['page']); name = "De l'esprit des loix, %s" % locus
+                links = [['archive.org, p. %d' % rec['page'], '%s/page/n%d/mode/1up' % (link, rec['leaf'])]]
+            elif (tid, pid) in SETON:
+                so = SETON[(tid, pid)]; locus = so['locus']; name = '%s, %s' % (name, locus)
+                links = [['archive.org', '%s/page/n%d/mode/1up' % (link, so['leaf'])]]
+                rw = [(norm(m.group()), m.start(), m.end()) for m in re.finditer(r'[^\W\d_]+', so['reading'])]
+                bw = [x[0] for x in toks(t[b0:b1])]
+                k0 = next(k for k in range(len(rw)) if [x[0] for x in rw[k:k + len(bw)]] == bw)
+                src89 = so['reading'][rw[k0][1]:rw[k0 + len(bw) - 1][2]]
             else:
                 locus = pid; name = '%s, %s' % (name, pid); links = [['TCP', link]]
             if tid.startswith('mackintosh-'):
@@ -257,9 +296,10 @@ if '--write' in sys.argv:
                 label, conf = 'quotation', 0.95 if n >= 8 else 0.85
                 reason = '%d words of %s in runs of four or more, which Mackintosh quotes.' % (n, name)
                 rv = 'Read with both passages: Mackintosh quotes the text in quotation marks and names its author or cites it.'
-            r = {'id': 0, 'unit': uid, 'at': [[part, a0, a1]], 'family': fam, 'work': work, 'locus': locus, 'page': '',
+            r = {'id': 0, 'unit': uid, 'at': [[part, a0, a1]], 'family': fam, 'work': work, 'locus': locus,
+                 'page': 'MON49.p%d' % (rec['leaf'] + 1) if tid.startswith('montesquieu') else '',
                  'inNote': part.startswith('n'), 'label': label, 'confidence': conf, 'status': 'match', 'step': 'S',
-                 'passage': a[a0:a1], 'source': t[b0:b1], 'reason': reason, 'links': links,
+                 'passage': a[a0:a1], 'source': src89 if (tid, pid) in SETON else t[b0:b1], 'reason': reason, 'links': links,
                  'review': {'step': 'K', 'verdict': 'keep', 'confidence': conf, 'reason': rv, 'date': '2026-12-23'}}
             if tid.startswith('mackintosh-'): r['toUnit'] = pid
             rows[out].append(r)

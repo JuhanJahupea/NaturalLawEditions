@@ -2,6 +2,14 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-24)
+
+Built by `tools/transcription/mvg_data.py`, `mvg_1800.py`, `mvg_edition.py`, `mvg_reuse.py` and `tools/convert_mackintosh.py`.
+
+- Layer "1800 edition", new: the third edition (1800) against this text, read on the page images of the ECCO film (`tools/transcription/mvg_ds1800.py`, `mvg_1800.py`). Every page read by Claude Sonnet against the 1799 text. Each change confirmed where both OCRs of the film read the 1800 words at its place (110), or else checked by Claude Opus on a crop of its lines (81). 191 changes of wording in 175 items (131 changed, 18 added, 26 dropped), and 17 additions (13 notes, 4 passages), given as 1800 prints them, with Mackintosh's references and the Greek of the note on Aristotle. They replace the 15 additions in Winch's wording. Spelling, punctuation, capitals and paragraphs are not listed, nor a misprint of 1800 that leaves the wording as it was ("scarce to to be perceived").
+- Text: "mangent leur prisonniers" (D.42), as both copies of 1799 print it (read by Claude Opus); 1800 reads the same. Corrections now 115.
+- Reuse: the Montesquieu rows give the page of the Geneva text of 1749 ("Liv. I ch. 3, p. 5") and link to it.
+
 ## 1.0 (2026-12-23)
 
 First version. Built by `tools/transcription/mvg_data.py`, `mvg_variants.py`, `mvg_edition.py` and `tools/convert_mackintosh.py`.
