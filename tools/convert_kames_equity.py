@@ -90,12 +90,13 @@ LAYER = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'editions', 'kind': 'v
          'base': 'Edinburgh 1778, the third edition (Lobban 2014)', 'other': 'Edinburgh 1760 and 1767, as Lobban reports them',
          'description': "The readings of the first two editions (Edinburgh 1760, 1767) that Michael Lobban reports in his notes "
                         "(Liberty Fund 2014) and the passages of his appendix, Extracts from the First and Second Editions. An item "
-                        "of a note stands on the sentence its note is called from (at); a note on a heading is not placed (placed: "
-                        "false) and shows under the first paragraph. An extract is given with the note that sends the reader to it "
-                        "(otherPassage); an extract only his essay names stands under the paragraph that shares most words with it, "
-                        "or under the first paragraph of the chapter of 1778 that answers to the one he names. Lobban's page "
-                        "references are to his edition. Extracts of 1767 link to the page of the 1767 film (ECCO, archive.org). Lobban "
-                        "does not record every change (tools/transcription/keq_variants.py)."}
+                        "of a note stands on the sentence its note is called from (at); a note on a heading stands on the heading "
+                        "(the heading units NB.0, I1c4.3.0, I1c4.6.0, IIIc8.3.0). An extract is given with the note that sends the "
+                        "reader to it (otherPassage); an extract only his essay names stands under the paragraph that shares most "
+                        "words with it, or under the first paragraph of the chapter of 1778 that answers to the one he names. The "
+                        "page after his note number is the page of his edition; where a note refers to a page of his edition or of "
+                        "the third edition, the unit of this edition follows in brackets. Extracts of 1767 link to the page of the "
+                        "1767 film (ECCO, archive.org). Lobban does not record every change (tools/transcription/keq_variants.py)."}
 LAYER['items'] = items
 dump(LAYER, os.path.join(OUT, 'layers', 'editions.json'))
 

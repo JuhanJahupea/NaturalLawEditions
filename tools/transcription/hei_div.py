@@ -10,6 +10,11 @@
 #     batches of 8 for LEAN_DIV_VERIFY_PROMPT_HEI.md, each with the whole section (cut at 15000 characters).
 #   hei_div.py write <verify dir> <date> [--write]: the kept verdicts (confidence >= 0.5) ->
 #     editions/heineccius-elementa-1738/passes/divergences-<text id>.json (nle-pass/1, items of the comments layer).
+#   --djn (2026-12-24), with each mode: Pufendorf's De iure naturae et gentium in the Latin of 1688 (DJN88, the edition
+#     pufendorf-de-jure-naturae-1688) in place of Barbeyrac's French (PUF34), and only the pairs on it: the §§ that cite a section of
+#     it, and the §§ with shared wording (the S rows of tools/transcription/hei_shared.py --src DJN of eight matched words or more,
+#     work/j16/reuse_djn/rows_S.json, or the DJN pass once written). Prompts LEAN_DIV_SCREEN_PROMPT_HEI_DJN.md and
+#     LEAN_DIV_VERIFY_PROMPT_HEI_DJN.md. The pass divergences-pufendorf-de-jure-naturae-1688.json replaces the one on PUF34.
 import sys, os, re, json, glob, collections, textwrap
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT, WORK
@@ -17,12 +22,14 @@ from merge_find import find
 ED = 'heineccius-elementa-1738'; MODE = sys.argv[1]
 U = {u['id']: u for u in json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))['units'] if u['kind'] == 'section' and u['id'][0] == 'I'}
 EN = {k: v['text'] for k, v in json.load(open(os.path.join(WORK, 'en', 'hei', 'units.json'))).items()}
-TID = {'JBP46': 'grotius-de-jure-belli-1646', 'OFF73': 'pufendorf-de-officio-1673', 'PUF34': 'pufendorf-barbeyrac-1734'}
+DJN = '--djn' in sys.argv; sys.argv = [a for a in sys.argv if a != '--djn']
+TID = {'JBP46': 'grotius-de-jure-belli-1646', 'OFF73': 'pufendorf-de-officio-1673', 'PUF34': 'pufendorf-barbeyrac-1734', 'DJN88': 'pufendorf-de-jure-naturae-1688'}
 NAME = {'JBP46': 'Grotius, De iure belli ac pacis (Amsterdam 1646, Latin)', 'OFF73': 'Pufendorf, De officio hominis et civis (Lund 1673, Latin)',
-        'PUF34': 'Pufendorf, Le droit de la nature et des gens (Barbeyrac 1734, French; the Latin text of 1688)'}
-TITLE = {'JBP46': 'De iure belli ac pacis', 'OFF73': 'De officio hominis et civis', 'PUF34': 'Droit de la nature et des gens'}
+        'PUF34': 'Pufendorf, Le droit de la nature et des gens (Barbeyrac 1734, French; the Latin text of 1688)',
+        'DJN88': 'Pufendorf, De iure naturae et gentium (Amsterdam 1688, Latin)'}
+TITLE = {'JBP46': 'De iure belli ac pacis', 'OFF73': 'De officio hominis et civis', 'PUF34': 'Droit de la nature et des gens', 'DJN88': 'De iure naturae et gentium'}
 SEG = {}
-for k in ('JBP46', 'OFF73'):
+for k in ('JBP46', 'OFF73') + (('DJN88',) if DJN else ()):
     for u in json.load(open(os.path.join(ROOT, 'editions', TID[k], 'text.json')))['units']:
         if u.get('text'): SEG['%s:%s' % (k, u['id'])] = {'src': k, 'locus': u['id'], 'text': u['text']}
 FR = json.load(open(os.path.join(WORK, 'off_reuse', 'segments.json'))); PAGES = json.load(open(os.path.join(WORK, 'off_reuse', 'pages.json')))
@@ -55,6 +62,7 @@ def cites(text):
         b, c, s = (num(x) for x in l.groups()); pre = win[:l.start()]
         if g: out.append(('JBP46', 'JBP46:%s.%d.%d' % (roman(b), c, s)))
         elif re.search(r'offic', pre): out.append(('OFF73', 'OFF73:%s.%d.%d' % (roman(b), c, s)))
+        elif DJN: out.append(('DJN88', 'DJN88:%s.%d.%d' % (roman(b), c, s)))
         else: out.append(('PUF34', 'PUF34:Liv. %s ch. %s § %d' % (roman(b), roman(c), s)))
     return out
 cap = lambda t, n: t if len(t) <= n else t[:n] + ' [... cut]'
@@ -68,12 +76,16 @@ if MODE == 'screen':
     cand = collections.defaultdict(collections.Counter); why = collections.defaultdict(set); unknown = collections.Counter()
     for uid, u in U.items():
         for k, key in cites(full(u)):
+            if DJN and k != 'DJN88': continue
             if key in SEG: cand[uid][key] += 2; why[(uid, key)].add('cited')
             else: unknown[k] += 1
-    for k in ('JBP46', 'OFF73'):
+    for k in (('DJN88',) if DJN else ('JBP46', 'OFF73')):
         fn = os.path.join(ROOT, 'editions', ED, 'passes', TID[k] + '.json')
-        if not os.path.exists(fn): continue
-        for r in json.load(open(fn))['rows']:
+        if k == 'DJN88' and not os.path.exists(fn):
+            rows = [dict(r, label=r['label']) for r in json.load(open(os.path.join(WORK, 'j16', 'reuse_djn', 'rows_S.json'))) if r['matched'] >= 8 and r['toUnit']]
+        elif not os.path.exists(fn): continue
+        else: rows = json.load(open(fn))['rows']
+        for r in rows:
             key = '%s:%s' % (k, r.get('toUnit', ''))
             if key in SEG and r['unit'] in U: cand[r['unit']][key] += 1; why[(r['unit'], key)].add('reuse: ' + r['label'])
     items = [{'unit': uid, 'candidates': [{'key': c, 'why': sorted(why[(uid, c)])} for c, _ in cand[uid].most_common(4)]} for uid in ORDER if cand.get(uid)]
@@ -118,7 +130,7 @@ ZOT = {'PUF34T1': 'L42CQ82S', 'PUF34T2': 'S7XSE8FS'}
 IA = {'PUF34T1': 'ledroitdelanatur01pufe', 'PUF34T2': 'ledroitdelanatur02pufe'}
 def links(key, off):
     s = SEG[key]
-    if s['src'] != 'PUF34': return [['%s %s' % (TITLE[s['src']], s['locus']), '?ed=%s#%s' % (TID[s['src']], s['locus'])]]
+    if s['src'] != 'PUF34': return [['%s %s' % (TITLE[s['src']], s['locus']), '?ed=%s#%s' % (TID[s['src']], s['locus'])]]   # JBP46, OFF73, DJN88
     pg = PAGES[key][0][1]
     for o, pid in PAGES[key]:
         if o <= off: pg = pid
@@ -146,6 +158,7 @@ for f in sorted(glob.glob(vd + '/out/v*.json')):
                       'relation': v['relation'], 'severity': int(v['severity']), 'question': (v.get('question') or ins[key]['screen']['question']).strip(),
                       'comment': v['comment'].strip(), 'passage': full(u)[a[0]:a[1]], 'sourcePassage': s['text'][b[0]:b[1]],
                       'confidence': round(float(v['confidence']), 2), 'family': 'G' if k == 'JBP46' else 'P', 'links': links(key[1], b[0])})
+        if k == 'DJN88': items[-1]['sourceId'] = 'DJN88.%s' % s['locus']
 order = {uid: i for i, uid in enumerate(ORDER)}
 items.sort(key=lambda d: (order[d['unit']], -d['severity']))
 print(len(items), 'items', dict(collections.Counter(d['relation'] for d in items)), 'severity', dict(collections.Counter(d['severity'] for d in items)),
@@ -153,7 +166,8 @@ print(len(items), 'items', dict(collections.Counter(d['relation'] for d in items
 if '--write' in sys.argv:
     SRC = {'JBP46': "Grotius, De iure belli ac pacis (Amsterdam 1646), the collection's Latin edition",
            'OFF73': "Pufendorf, De officio hominis et civis (Lund 1673), the collection's Latin edition",
-           'PUF34': 'Pufendorf, Le droit de la nature et des gens, trad. Barbeyrac (1734; the text of 1688; his notes left out)'}
+           'PUF34': 'Pufendorf, Le droit de la nature et des gens, trad. Barbeyrac (1734; the text of 1688; his notes left out)',
+           'DJN88': "Pufendorf, De iure naturae et gentium (Amsterdam 1688), the collection's Latin edition"}
     for k, tid in TID.items():
         its = [d for d in items if d['text'] == tid]
         if not its: continue

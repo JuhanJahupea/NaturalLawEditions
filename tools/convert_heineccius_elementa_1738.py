@@ -34,6 +34,17 @@ def unit_head(s):
 
 X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'])
 write_text(ED, titles, X.units)
+# the concordance of printed § numerals and the cross-references that need a word (tools/transcription/hei38_data.py)
+XR = D.get('xrefs', [])
+odd = [r for r in XR if not r['to'] or r['how'] != 'series' or r['statementFound'] is False]
+dump({'edition': ED, 'description': "The § numerals of the 1738 print. id: the unit (the § by place in its book, as in the English of 1741); printed: the numeral "
+      "at the head of the §; value: its value; series: the numeral of its run (the printed one, except a lone misprint inside a run). Heineccius's "
+      "cross-references cite the printed numerals: a numeral resolves by the series; where two §§ print it, by the statement number after it, if it "
+      "stands in one of them. The text marks each reference as a link (xr). xrefs: the references that are not linked, that two §§ print, that "
+      "go to the other book, or whose statement number does not stand in the target (a slip of Heineccius or of the transcription). "
+      "%d references, %d linked." % (len(XR), sum(1 for r in XR if r['to'])),
+      'numerals': D.get('numerals', []),
+      'xrefs': odd}, os.path.join(ROOT, 'editions', ED, 'provenance', 'numerals.json'))
 div, div_sources = [], []
 for t in TEXTS:
     P = load_pass(ED, 'divergences-' + t[1])

@@ -58,6 +58,12 @@ KIND = {'TitA': 'title', 'TitB': 'title', 'Cn': 'contents'}
 TITLES = {'TitA': 'Title page, vol. I', 'Ded': 'To the King', 'Pref': 'Preface to the second edition', 'Cn': 'Contents',
           'In': 'Introduction', 'C9A': 'Appendix to Chapter IX. Concerning the Works of Nature, chiefly with respect to Uniformity and Variety',
           'TitB': 'Title page, vol. II', 'App': 'Appendix. Terms defined or explained', 'Ix': 'Index'}
+# Compounds that the 1785 print divides at a line end, in the form 1762 prints in mid-line in the same sentence (ECCO-TCP
+# K035616.001-.003; found by tools/transcription/kames_collate.py, compounds, over all the lines of the OCR, the notes' lines among
+# them). "semi-pause" (C18.s4.12; 1762 and most places of 1785 "semipause") stays as Jones prints it: nine glosses of the unit
+# stand after it. "over-rate" (C18.s2.20): 1785 prints it in mid-line in the sentence before.
+LINE_END = [('C1.6', 'in Whit-sun-week,', 'in Whitsun-week,'), ('C24.29', 'like fairyland:', 'like fairy-land:'),
+            ('C18.s2.20', 'as we overrate the', 'as we over-rate the'), ('C25.1', 'upon a signpost before', 'upon a sign-post before')]
 # Slips of the XML (provenance/PLAN.md, step 1): (unit, old, new), applied to the unit's HTML or one of its notes; old must occur
 # once. Filled from the QC (tools/transcription/kec_qc.py) and the readings for slips (SLIPS_PROMPT_KEC.md), each checked against the
 # OCR of the two 1785 copies.
@@ -630,21 +636,54 @@ for u in units:
     h = re.sub(r'\x00PB([^\x00]+)\x00', pbsub, h)
     h = h.replace('\x00P\x00', '<span class="para"></span>')
     assert '\x00' not in h and '\x01' not in h, u['id']
-    for k, old, new in FIX:
+    for k, old, new in FIX + LINE_END:
         if k == u['id']:
             parts = [h] + [n['html'] for n in nrecs]
             where = [i for i, x in enumerate(parts) if old in x]
             assert len(where) == 1 and parts[where[0]].count(old) == 1, (k, old)
             if where[0] == 0: h = h.replace(old, new)
             else: nrecs[where[0] - 1]['html'] = nrecs[where[0] - 1]['html'].replace(old, new)
-            report['slip of the XML corrected'].append((k, old, new))
+            report['slip of the XML corrected' if (k, old, new) in FIX else 'line-end compound in the form of 1762'].append((k, old, new))
     sections.append({'id': u['id'], 'book': u['book'], 'chap': u['chap'], 'para': u['para'], 'kind': u['kind'], 'html': h, 'notes': nrecs,
                      'pages': pages, 'margin': '', 'citedBy': []})
 
 assert len(report['slip of the XML corrected']) == len(FIX), (len(report['slip of the XML corrected']), len(FIX))
+assert len(report['line-end compound in the form of 1762']) == len(LINE_END)
 ids = [s['id'] for s in sections]
 dup = [k for k, v in collections.Counter(ids).items() if v > 1]
 assert not dup, dup
+
+# The index (one unit a letter): a page number after a volume ("i." or "ii.") links to the unit in which that page of 1785 begins
+# (the first unit whose pages hold it). The numbers that follow a volume belong to it until a word; a page not in the edition
+# (the preface, the dedication) is left unlinked. citedBy lists the units that link to a unit, in the order of the text.
+IXVOL = {'i': 'KEC85A', 'ii': 'KEC85B'}
+first_unit = {}
+for x in sections:
+    for q in x['pages']: first_unit.setdefault((q.get('vol'), q.get('printed')), x['id'])
+TOK = re.compile(r'\b(ii|i)\.(?=\s*\d)|\d+|[^\W\d_]+')
+for x in sections:
+    if x['book'] != 'Ix': continue
+    out = []; vol = None
+    for seg in re.split(r'(<[^>]+>)', x['html']):
+        if seg.startswith('<'): out.append(seg); continue
+        res = []; k = 0
+        for m in TOK.finditer(seg):
+            if m.group(1): vol = IXVOL[m.group(1)]; continue
+            if not m.group().isdigit(): vol = None; continue
+            if vol is None: continue
+            tgt = first_unit.get((vol, m.group()))
+            if not tgt: report['index page not in the edition'].append((x['id'], vol, m.group())); continue
+            res.append(seg[k:m.start()]); res.append('<a class="xr" href="#%s">%s</a>' % (tgt, m.group())); k = m.end()
+            report['index page linked'].append(1)
+        res.append(seg[k:]); out.append(''.join(res))
+    x['html'] = ''.join(out)
+report['index page linked'] = len(report['index page linked'])
+cited = collections.defaultdict(list)
+for x in sections:
+    for t in dict.fromkeys(re.findall(r'<a class="xr" href="#([^"]+)"', x['html'] + ''.join(n['html'] for n in x['notes']))):
+        cited[t].append(x['id'])
+for x in sections: x['citedBy'] = cited.get(x['id'], [])
+assert set(cited) <= set(ids)
 os.makedirs(OUT, exist_ok=True)
 json.dump({'sections': sections, 'titles': titles, 'rows': []}, open(os.path.join(OUT, 'data.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 json.dump({v: {c: {p: l for p, l in m.items()} for c, m in d.items()} for v, d in LEAF.items()}, open(os.path.join(OUT, 'leaves.json'), 'w'), indent=0)

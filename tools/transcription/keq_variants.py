@@ -126,6 +126,72 @@ for e in EX:
     it = {'id': e['id'], 'unit': unit, 'part': 't', 'placed': False, 'statement': st, 'lfPage': None, 'label': None, 'extracts': [e['id']]}
     items.append(it); e['items'] = [it['id']]
 
+# Lobban's pages. The units of this edition whose text stands on each page of his edition (<pb ed="current">), by shared word
+# 4-grams of the text and Kames's notes (his own notes left out). His references to his own pages are mapped by it:
+# - the "Referred to at p. P n. N" lines of the extracts that name no variant note of his: a note of Kames's on that page (n. *),
+#   a note of his essay on the editions (pp. 454-466: editor's matter, left out), or a variant note on that page that the extract
+#   is already joined to by its label (his line gives another number);
+# - the pages in his notes ("above, p. 102", "p. 434 below"), and the pages of the third edition he gives ("vol. 2 of the third
+#   edition, p. 112"): the unit is named after the page; REFUNIT chooses where his page holds more than one unit;
+# - ESSAY: the page of the third edition his essay gives for part of an extract that is placed on another unit.
+SEC = {sec['id']: sec for sec in DATA['sections']}; ORDER = [sec['id'] for sec in DATA['sections']]
+UGN = {u: grams(re.sub(r'<[^>]+>', ' ', SEC[u]['html'] + ' ' + ' '.join(n['html'] for n in SEC[u]['notes']))) for u in ORDER}
+ESSAY_AT = s.find('<div type="section" id="lf1635_div_114">'); ESSAY_END = s.find('<div type="appendix" id="lf1635_div_117">')
+ESSAYPAGES = set(re.findall(r'<pb ed="current" n="([^"]+)"/>', s[ESSAY_AT:ESSAY_END]))
+LFP = {}
+for m in re.finditer(r'<pb ed="current" n="([^"]+)"/>(.*?)(?=<pb ed="current"|\Z)', s[:ESSAY_AT], re.S):
+    seg = re.sub(r'<note type="footnote"[^>]*>\s*<label[^>]*>\s*\d+\.?\s*</label>.*?</note>', ' ', m.group(2), flags=re.S)
+    g = grams(html.unescape(re.sub(r'<[^>]+>', ' ', seg)))
+    LFP[m.group(1)] = [u for u in ORDER if g and UGN[u] and len(g & UGN[u]) >= max(2, 0.2 * min(len(g), len(UGN[u])))]
+KMARK = {'*', '†', '‡', '§', '||', 'a', 'b'}
+for e in EX:
+    for ref in e.pop('unresolved', []):
+        p_, n_ = re.fullmatch(r'p\. (\S+) n\. (\S+)', ref).groups()
+        if p_ in ESSAYPAGES: r = 'his essay on the editions, note %s (editor\'s matter, left out)' % n_
+        elif n_ in KMARK:
+            us = [u for u in LFP.get(p_, []) if any(n['mark'] == n_ for n in SEC[u]['notes'])]
+            assert len(us) == 1, (e['id'], ref, us)
+            r = 'Kames\'s note %s in %s (Lobban\'s bracket in it names the extract)' % (n_, us[0])
+        else:
+            js = [i for i in items if e['id'] in i['extracts'] and i['lfPage'] == p_]
+            assert len(js) == 1, (e['id'], ref, [i['id'] for i in js])
+            r = 'his note %s on that page (%s), which the extract is joined to' % (js[0]['label'], js[0]['id'])
+        e.setdefault('resolved', []).append('%s: %s' % (ref, r))
+REFUNIT = {('L071', '102'): 'I1c3.2a1.18'}   # Street contra Mason: Kames's note * on his p. 102 (X23's line names it)
+
+
+def first_page(u):
+    pg = SEC[u]['pages'][0]
+    return '%s, p. %s' % ({'I': 'vol. I', 'II': 'vol. II', '1767': '1767'}[pg['vol']], pg['printed'])
+
+
+def lf_ref(i, m):
+    p_ = m.group(2) or m.group(3)
+    us = LFP.get(p_, [])
+    u = REFUNIT.get((i['id'], p_)) or (us[0] if len(us) == 1 else None)
+    assert u and u in us, (i['id'], p_, us)
+    return '%s%s [his page: %s here, %s]' % (m.group(1), m.group(4) or '', u, first_page(u))
+
+
+def ed3_ref(i, m):
+    us = [u for u in ORDER if any(pg['vol'] == {'1': 'I', '2': 'II'}[m.group(1)] and pg['printed'] == m.group(2) for pg in SEC[u]['pages'])]
+    assert len(us) == 1, (i['id'], m.group(0), us)
+    return '%s [%s here]' % (m.group(0), us[0])
+
+
+for i in items:
+    st = re.sub(r'(above, p\. (\d+)|p\. (\d+))( below)?', lambda m: lf_ref(i, m) if 'above' in m.group(1) or m.group(4) else m.group(0), i['statement'])
+    st = re.sub(r'vol\. (\d) of the third edition, p\. (\d+)', lambda m: ed3_ref(i, m), st)
+    if st != i['statement']: i['statement'] = st; i['pageRefs'] = True
+ESSAY = {'X13': ('I', '164', -1, 'note 11, p. 456', 'on fraud by a third person')}
+for xid, (vol, pg, para, where, what) in ESSAY.items():
+    e = next(x for x in EX if x['id'] == xid); it = next(i for i in items if i['id'] == xid)
+    g = grams(e['paras'][para]); us = [u for u in ORDER if any(q['vol'] == vol and q['printed'] == pg for q in SEC[u]['pages'])]
+    u = max(us, key=lambda u: len(g & UGN[u]))
+    assert u != it['unit'] and len(g & UGN[u]) >= 5, (xid, u, len(g & UGN[u]))
+    it['statement'] += ' Its last paragraph, %s, answers to %s (vol. %s, p. %s), the page Lobban\'s essay gives for it (his %s).' % (what, u, vol, pg, where)
+    e['essayUnit'] = u
+
 # 1767 extracts: the leaf of the film with the first words
 F67 = 'bim_eighteenth-century_principles-of-equity_kames-henry-home-lord_1767'
 fx = open(os.path.join(D, 'ia', F67 + '_djvu.xml'), encoding='utf-8', errors='replace').read()
@@ -144,4 +210,6 @@ out = {'extracts': EX, 'items': items}
 json.dump(out, open(os.path.join(D, 'variants.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(EX), 'extracts', collections.Counter(e['edition'] for e in EX), len(items), 'items')
 for e in EX:
-    print(e['id'], e['label'], e['refs'], '->', e['items'], e.get('unresolved', ''), e.get('bestUnit', ''), e.get('shared', ''), e.get('leaf', ''), e.get('leafScore', ''))
+    print(e['id'], e['label'], e['refs'], '->', e['items'], e.get('resolved', ''), e.get('bestUnit', ''), e.get('shared', ''), e.get('leaf', ''), e.get('leafScore', ''), e.get('essayUnit', ''))
+for i in items:
+    if i.get('pageRefs'): print(i['id'], i['unit'], re.findall(r'[^.;]*here[^.;]*', i['statement']))

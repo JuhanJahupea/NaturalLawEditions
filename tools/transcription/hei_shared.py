@@ -17,15 +17,22 @@
 #    (first five letters) against the segments of that work; the stretch with the most words outside the stop list (three or
 #    more, one word pair in at most twenty segments) is a candidate row, for the second reader.
 #  - Writes <out>/rows_S.json, <out>/rows_F.json and <out>/gold.json.
+#  - --src DJN (2026-12-24): Pufendorf, De iure naturae et gentium (Amsterdam 1688; editions/pufendorf-de-jure-naturae-1688) alone,
+#    step S only: the rows of the other sources are not written again (their passes stand), but Cicero and Seneca stay in the
+#    segments, so that a DJN row gives way to a classical row as a JBP row does. The gold set counts DJN as held. Heineccius's
+#    citations of a place are read as citation rows (tools/transcription/hei_cite.py), not by step F.
 import sys, os, re, json, difflib, collections, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT, WORK
 OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True)
+SRCS = sys.argv[sys.argv.index('--src') + 1].split(',') if '--src' in sys.argv else ['CIC', 'SEN', 'JBP', 'OFF']
 ED = 'heineccius-elementa-1738'
 T = json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))
 SEG = [s for s in json.load(open(os.path.join(WORK, 'latlib', 'segments.json'))) if s['src'] in ('CIC', 'SEN')]
 EDS = {'JBP': ('grotius-de-jure-belli-1646', 'Grotius, De iure belli ac pacis (1646)'),
-       'OFF': ('pufendorf-de-officio-1673', 'Pufendorf, De officio hominis et civis (1673)')}
+       'OFF': ('pufendorf-de-officio-1673', 'Pufendorf, De officio hominis et civis (1673)'),
+       'DJN': ('pufendorf-de-jure-naturae-1688', 'Pufendorf, De iure naturae et gentium (1688)')}
+EDS = {k: v for k, v in EDS.items() if k in SRCS}
 for src, (ed, work) in EDS.items():
     for u in json.load(open(os.path.join(ROOT, 'editions', ed, 'text.json')))['units']:
         if u.get('text'): SEG.append({'src': src, 'work': work, 'locus': u['id'], 'unit': u['id'], 'url': '', 'text': u['text']})
@@ -87,7 +94,7 @@ def over(r, q): return r['unit'] == q['unit'] and r['part'] == q['part'] and r['
 cl = collections.defaultdict(list)
 for r in rows:
     if r['src'] in ('CIC', 'SEN'): cl[(r['unit'], r['part'])].append(r)
-yielded = [r for r in rows if r['src'] in ('JBP', 'OFF') and any(over(r, q) and q['matched'] >= 0.6 * r['matched'] for q in cl[(r['unit'], r['part'])])]
+yielded = [r for r in rows if r['src'] in ('JBP', 'OFF', 'DJN') and any(over(r, q) and q['matched'] >= 0.6 * r['matched'] for q in cl[(r['unit'], r['part'])])]
 rows = [r for r in rows if r not in yielded]
 rows.sort(key=lambda r: (-r['matched'], -r['cov']))
 keep = []; taken = collections.defaultdict(list)
@@ -99,6 +106,7 @@ order = {u['id']: i for i, u in enumerate(T['units'])}
 keep.sort(key=lambda r: (order[r['unit']], r['part'] != 't', r['part'], r['at'][1]))
 def label(c): return 'verbatim' if c >= 0.8 else 'close paraphrase' if c >= 0.6 else 'loose paraphrase'
 for r in keep: r['label'] = label(r['cov']); r['confidence'] = round(min(0.95, 0.45 + r['cov'] / 2), 2)
+keep = [r for r in keep if r['src'] in SRCS]
 json.dump(keep, open(os.path.join(OUT, 'rows_S.json'), 'w'), ensure_ascii=False, indent=0)
 # gold set
 WORKS = [('JBP', r'iur(?:e|\.)\s*bel|I\.\s*B\.|belli\s+ac\s+pac|prolegom', 'De iure belli ac pacis'), ('JBP', r'mare\s+lib', 'Mare liberum'),
@@ -116,7 +124,8 @@ WORKS = [('JBP', r'iur(?:e|\.)\s*bel|I\.\s*B\.|belli\s+ac\s+pac|prolegom', 'De i
          ('SEN', r'constant', 'De constantia sapientis'), ('SEN', r'otio', 'De otio'), ('SEN', r'thyest|troad|herc|medea|oedip|phoen|agam|octav|hippol|phaedr', 'a tragedy')]
 NAME = re.compile(r'\b(Grot(?:ius|ii|io|ium|\.)|Pufendorf\w*\.?|Puf\.|Cicero(?:nis|ni|nem)?|Cic\.|Tull(?:ius|ii)\b|Senec(?:a|ae|æ|am)|Sen\.)(?!\s*(?:pater|rhetor|Controv))')
 def author(n): return 'JBP' if n.startswith('Grot') else 'PUF' if n.startswith('Puf') else 'CIC' if n[0] in 'CT' else 'SEN'
-HELD = {'De iure belli ac pacis': 'JBP', 'De officio hominis et civis': 'OFF'}
+HELD = {'De iure belli ac pacis': 'JBP', 'De officio hominis et civis': 'OFF', 'De iure naturae et gentium': 'DJN'}
+HELD = {k: v for k, v in HELD.items() if v in SRCS}
 def src_of(g): return HELD.get(g['work']) if g['src'] in ('JBP', 'PUF') else g['src']
 def wkey(w): return re.sub(r'\s*\d+$', '', w)
 def covers(g, rs):
@@ -141,7 +150,7 @@ sdf = collections.Counter(g for st in STEM for g in {tuple(st[k:k + 2]) for k in
 U = {u['id']: u for u in T['units']}
 def part_text(uid, part): return U[uid].get('text', '') if part == 't' else U[uid]['notes'][int(part[1:])]['text']
 frows = []
-for g in gold:
+for g in (gold if SRCS == ['CIC', 'SEN', 'JBP', 'OFF'] else []):
     s = src_of(g); rs = [r for r in keep if r['unit'] == g['unit']]
     if not s or covers(g, rs): continue
     text = part_text(g['unit'], g['part']); at = text.find(g['raw'][:30])

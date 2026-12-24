@@ -85,6 +85,14 @@ The cost of the choice: the reader of 1774 sees it only through Harris's notes, 
 - `node tools/check_links.js`: no problem in this edition or in the tables into it. The 188 rows of `kames-equity-1778` into this text still match: one stands in a changed unit (III2.6.11), and the correction is in its note, not in the passage.
 - Viewer: I6.61 with the glosses layer (the Rousseau passage, the French gloss below it) and II1.17 with the Caesar row; no console errors.
 
+## Step 8: collation of 1774, Harris's statements (2026-12-24)
+
+- `tools/transcription/kames_collate.py ksk` aligns each unit of 1788 with the keyed text of the Dublin reprint of 1774 (ECCO-TCP K059867.001-.004) and writes the differences as items c74 into `work/kames_sketches/data.json` and `work/kames_sketches/collation.json`; `tools/convert_kames_sketches.py` adds them to the variants layer after Harris's items (`tools/kames_collation.py`). Each difference is looked up in the OCR of two copies of the Edinburgh print of 1774 (the ECCO film; the Wellcome copy, b30413679_0001 and _0002): 455 where the Edinburgh print reads as 1788 are readings of the reprint only and are left out. Set aside: spelling or word division only (902), 330 places inside a passage Harris reports.
+- Dating: each place is looked up in the OCR of 1778 (the ECCO film). 1778 reads as 1788: "in 1778"; as 1774: "in 1788"; not decided: "after 1774". 3901 items: 2946 in 1778, 224 in 1788, 731 after 1774. The link opens the Edinburgh page where the OCR places the words, else the Dublin page.
+- Harris's notes (`ksk_data.py`): the three statements left unread are read by patterns written for them: the title of 1778 (I1~1, "title in 1774 and 1778"), the order of Sketches V and VI in 1774 (new item I5~1), Harris's inference on the stages of religion (III3~5). The stages (III3~5, 7, 8, 10) are placed by hand on the number of 1788, with the number of 1774 (the keyed text agrees). 290 items; 9 not placed (titles and order of 1774, which have no words in 1788 to mark).
+- Screens (`tools/transcription/kames_screens.py`): Harris's items against the OCR of 1774 and 1778 (`screens/harris.json`: 242 agree, 14 not decided, 15 disagree); the two 1788 copies word by word (46 candidates kept of 3704, `screens/copies.json`); words where long s and f give two words (269, `screens/longs.json`).
+- Pending (prepared, not run): readings on page images by reader agents, listed in `work/open_problems/readers/kames_jobs.md` (built by `python3 -I tools/transcription/kames_screens.py batches`; prompt `tools/transcription/KAMES_READ_PROMPT.md`). The resume note is `work/open_problems/RESUME_kames.md`. Here: Harris's items that the screen did not confirm (`harris_*`), the copies (`copies`), long s and f (`longs_*`, read twice), a sample of 50 collation items (`sample_ksk_*`), and the first lines of vol. II p. 439 and vol. IV p. 446 (misc M7, M8).
+
 ## Checklist
 
 - [x] 0. Witness: base, Liberty Fund's copy text, the earlier editions
@@ -95,3 +103,5 @@ The cost of the choice: the reader of 1774 sees it only through Harris's notes, 
 - [x] 5. Divergences (none: no screen needed)
 - [x] 6. Slips reading and glosses
 - [x] 7. Changelog, catalogue, checks, PR (the main session commits)
+- [x] 8. Collation of the keyed first edition, as items of the variants layer
+- [ ] 9. Reader checks of the collation and the screens (prepared)

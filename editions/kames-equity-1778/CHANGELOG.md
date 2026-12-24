@@ -2,6 +2,15 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-24)
+
+- Heading units: four new units, NB.0, I1c4.3.0, I1c4.6.0 and IIIc8.3.0, the headings that carry one of Lobban's variant notes (the Notandum Bene; Book I, Part I, chap. IV, sects. 3 and 6; Book III, chap. VIII, sect. 3). The four notes (L001, L025, L033, L080) now stand on their heading, not under the first paragraph. 755 units. No unit id is retired.
+- Variants layer: Lobban's references to pages of his own edition are mapped to the units by the page marks of the XML. Three notes name the unit after the page (L035, L071, L082). The five "Referred to" lines of his appendix that named no variant note are resolved: three give another number for the note on that page that the extract is joined to (p. 279 n. 2 for n. 5, p. 390 n. 15 for n. 14, p. 193 n. 16 for n. 15); one names Kames's note * in I1c3.2a1.18; one names a note of his essay on the editions (editor's matter, left out). Extract [1st: 100–101] (X13) gives, after his essay, the unit its last paragraph answers to (I1c3.2a1.17).
+- Pages: vol. I pp. 104, 108, 256 and vol. II p. 1 are placed on their leaves by the Tesseract OCR of the films (shared word pairs 0.56, 0.78, 0.77, 0.40); archive.org's OCR of those leaves is noise. The leaves are the same as before.
+- Text: three misprints of the 1778 print that Lobban corrected are restored as printed, as misprints stay as printed: "payable to to himself" (I1c4.3.4), "a certain end of event" (I1c4.4.1), "the exercise his property" (I2c1.16). One translation (g109) and one Digest row move with the text.
+- QC: the 480 places where archive.org's OCR alone differs from the text are read on the page images (Claude Sonnet, checked by Claude Opus). None differs in its words. Three stops near them are the print's and are restored: "agreement. He" (I1c4.4.8), "deceased; and" (I1c8.2.4), "proprietor takes" (IIIc4.2). Two translations in IIIc4.2 move by one character.
+- Stops: Lobban's text has the stops of a later printing in many places. 423 places where the two OCRs of the films read another stop than the text were read on the page images (Claude Sonnet, checked by Claude Opus). The print's stop is restored at 90: 30 commas the print does not have, 22 full stops for commas (after a numeral or an abbreviation), 13 commas the text lacks, 10 full stops for question marks, 15 others. With them the print's chapter number in "9° Annae, cap. 13." (I1c5.1a3.4) and the glossary's "Propone. To propone a defence is" (Gl). Four places are not plain on the image and keep the text's stop. 15 translation runs and the reuse rows of the units move with the text.
+
 ## 1.0 (2026-12-23)
 
 First version. Built by `tools/transcription/keq_data.py`, `keq_variants.py`, `keq_edition.py` and `tools/convert_kames_equity.py`.

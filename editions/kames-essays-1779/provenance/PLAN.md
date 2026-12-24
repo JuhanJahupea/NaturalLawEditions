@@ -58,6 +58,13 @@ The cost of the choice: no 1779 page breaks (the XML has none), and no 1779 copy
 
 - `sys_gloss.py --ed kames-essays-1779`: 24 runs found; joined and completed by hand in the batch file where the finder cut a quotation (Livy, Terence, Cicero, "cogito, ergo sum"), one English run dropped. 17 runs, one batch read by a Claude Sonnet agent (`GLOSS_PROMPT_KAM.md`). 17 kept.
 
+## Step 7: collation of 1751 (2026-12-24)
+
+- `tools/transcription/kames_collate.py km` aligns each unit of 1779 with the keyed text of 1751 (ECCO-TCP K059833.000) and writes the differences as items c51 into `work/kames/data.json` and `work/kames/collation.json`; `tools/convert_kames.py` adds them to the variants layer after Moran's items (`tools/kames_collation.py`). An item inside a paragraph that one of Moran's notes marks is not placed but listed under its unit (124). Differences of spelling or word division only (133) are set aside.
+- Dating: each place is looked up in the djvu OCR of 1758 (the ECCO film). 1758 reads as 1779: "in 1758"; as 1751: "in 1779"; not decided: "after 1751". 2238 items: 902 in 1758, 975 in 1779, 361 after 1751.
+- Page links: the leaf of a page of 1751 is taken from the page heads of the film's OCR, then from archive.org's page numbers.
+- Pending (prepared, not run): readings on page images by reader agents, listed in `work/open_problems/readers/kames_jobs.md` (built by `python3 -I tools/transcription/kames_screens.py batches`; prompt `tools/transcription/KAMES_READ_PROMPT.md`). The resume note is `work/open_problems/RESUME_kames.md`. Here: the readings of 1758 that differ from both 1751 and 1779 (38 places, `third_*`) and a sample of 50 items on the 1751 film (`sample_km_*`).
+
 ## Checklist
 
 - [x] 0. Witness: base, Liberty Fund's copy text, the earlier editions
@@ -68,3 +75,5 @@ The cost of the choice: no 1779 page breaks (the XML has none), and no 1779 copy
 - [x] 5. Divergences (none: no screen needed)
 - [x] 6. Glosses
 - [x] 7. Changelog, catalogue, checks, PR
+- [x] 8. Collation of the keyed first edition, as items of the variants layer
+- [ ] 9. Reader checks of the collation and the screens (prepared)

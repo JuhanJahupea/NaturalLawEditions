@@ -89,6 +89,15 @@ Jones notes some readings of 1762 in his numbered notes (about 17, many of them 
 - The converter adds the layer entry `glosses` to `edition.json`.
 - Checks after the corrections and the merge: `node tools/check_edition.js kames-criticism-1785 work/kames_criticism/data.json` OK; `node tools/check_links.js`: no problem in this edition. Screenshots of C16.30, C18.s4.74 and C21.31 show the corrected text and the glosses, with no page error.
 
+## Step 7: collation of 1762, compounds, index links (2026-12-24)
+
+- `tools/transcription/kames_collate.py kec` aligns each unit of 1785 with the keyed text of 1762 (ECCO-TCP K035616.001-.003) and writes the differences as items c62 into `work/kames_criticism/data.json` and `work/kames_criticism/collation.json`. `tools/convert_kames_criticism.py` writes them as a new variants layer, "1762 edition" (`layers/editions.json`). The headings of 1762 are compared with those of 1785 (11 worded otherwise). Differences of spelling or word division only (545) are set aside. The editions between (1763 to 1774) were not read.
+- Jones's notes on the readings of 1762 are editor's notes and stay out. `kames_collate.py --jones` checks that each of the 19 places they name has items of the collation; the two that name a heading have the heading items.
+- Page links: the leaf of a page of 1762 is taken from the page heads of the film's OCR; archive.org's page numbers are off by four to six leaves on most of vol. I and by two on vol. II.
+- Compounds (`kames_collate.compounds`): every compound that the 1785 OCR shows divided at a line end (the lines of the notes included) was compared with the form 1762 prints in mid-line. Four differ and take the form of 1762 (LINE_END in `kec_data.py`): "Whitsun-week" (C1.6), "over-rate" (C18.s2.20), "fairy-land" (C24.29), "sign-post" (C25.1). "semi-pause" (C18.s4.12) stays: nine glosses of the unit stand after it. The others agree with 1762 or are not in 1762 in mid-line; they stay as Jones prints them.
+- Index: `kec_data.py` links each page number that follows a volume ("i.", "ii.") to the unit in which that page of 1785 begins (1890 links); `citedBy` lists the index letters that cite a unit (588 units).
+- Pending (prepared, not run): readings on page images by reader agents, listed in `work/open_problems/readers/kames_jobs.md` (built by `python3 -I tools/transcription/kames_screens.py batches`; prompt `tools/transcription/KAMES_READ_PROMPT.md`). The resume note is `work/open_problems/RESUME_kames.md`. Here: a sample of 50 items on the 1762 film (`sample_kec_*`) and the five readings of step 5 on both 1785 copies (misc M1 to M5).
+
 ## Checklist
 
 - [x] 0. Witness: base, Liberty Fund's copy text, the 1785 copies, 1762
@@ -100,3 +109,5 @@ Jones notes some readings of 1762 in his numbered notes (about 17, many of them 
 - [x] 6. Readings for slips (Claude Sonnet, then Claude Opus); corrections to FIX
 - [x] 7. Gloss translations (Claude Sonnet); merge into `layers/glosses.json`
 - [x] 8. Checks after the corrections; changelog 1.0
+- [x] 9. Collation of the keyed first edition, as items of the variants layer
+- [ ] 10. Reader checks of the collation and the screens (prepared)

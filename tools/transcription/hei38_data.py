@@ -10,6 +10,18 @@
 #  - The marginal summaries of a § are its margin. Notes of a §: Heineccius's notes (mark "*"), in order; a note continued
 #    on the next page is joined to it.
 #  - Reading text: as tools/transcription/off73_data.py (long s as s, hyphens joined, italics kept, catchwords dropped).
+#  - Cross-references. Heineccius cites his own §§ by the numeral printed at their head, not by place: "(§. XV, 43.)" in Liber II
+#    is the § that prints XV, II.14, which holds statement 43). The concordance (data.json "numerals") gives each § its printed
+#    numeral and the numeral of its run ("series"): the printed one, except a lone misprint inside a run (II.169 prints CLXI in a
+#    run that gives it CLXXI; I.284 repeats CCLXXXIII where the run gives CCLXXXIIII), which takes the numeral of the run. The
+#    references: a parenthesis that opens with "§." ("(§. VI.)", "(§. X, 13. 14.)", "(§. XL. et XLI.)"), or with "Lib. I. §."
+#    (Liber I, cited in Liber II), and "supra / infra / hoc / de qua §."; every Roman numeral in it that is not a book number is a §.
+#    A numeral resolves by the series; where two §§ print it, the statement number that follows it ("CCLXXXIII, 9.": the § that
+#    holds "9)") decides, if it stands in one of them. A numeral no § of the book prints, followed by a statement number that stands
+#    in the § of the other book with that numeral, is that § (II.13: "(§. CCCLXXXII, 217.)", I.382). The numeral becomes a link to
+#    its unit (<a class="xr">). A numeral that no § prints or takes stays text. Each reference is listed in data.json "xrefs", with
+#    statementFound: whether its statement number stands in the target (Heineccius's slips, or a misread number, where not).
+#    Each § gets citedBy: the §§ that link to it, in the order of the book.
 import sys, os, re, json, glob, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT, WORK
@@ -97,7 +109,7 @@ for p in pages():
                     r = re.match(r'(?:§\.?)?\s*([IVXLCDG]+)\s*[.,]', lines[i].strip().replace(' ', '')) if i < len(lines) else None
                     v = fromroman(r.group(1).replace('G', 'C')) if r else None
                     if v != k: misprint.append('%s.%d printed %s (%s scan %d, p. %s)' % (ROMB[book], k, lines[i].strip() if i < len(lines) else '?', VOL, s, printed))
-                    cur = new('%s.%d' % (ROMB[book], k), 'section', ROMB[book], k, mark=n)
+                    cur = new('%s.%d' % (ROMB[book], k), 'section', ROMB[book], k, mark=n, num=v, numeral=lines[i].strip() if i < len(lines) else '')
             elif kind == 'NOTA':
                 if cur is None or cur['kind'] != 'section' or cur['div'] not in ('I', 'II'): problems.append('scan %d: note outside a §' % s); continue
                 t = '\n'.join(lines[i:i + 1])
@@ -142,13 +154,72 @@ for x in secs:
     x['notes'] = [{'mark': '*', 'html': balance(esc(reading(n['text']))).strip()} for n in x.pop('anns')]
     x['margin'] = ' '.join(re.sub(r'<[^>]+>', '', reading(t)).strip() for t in x.pop('margins'))
 titles = {k: re.sub(r'<[^>]+>', '', reading(v)).strip() for k, v in titles.items()}
+# cross-references: the concordance of printed numerals, then the links
+NUMS, SERIES, PRINTED = [], {}, collections.defaultdict(list)
+for b in ('I', 'II'):
+    S = [x for x in secs if x['kind'] == 'section' and x['div'] == b]
+    for j, x in enumerate(S):
+        v = x.get('num'); prev = S[j - 1].get('num') if j else None; nxt = S[j + 1].get('num') if j + 1 < len(S) else None
+        lone = prev is not None and nxt is not None and v != prev + 1 and nxt == prev + 2
+        x['series'] = prev + 1 if lone else v
+        SERIES[(b, x['series'])] = x['id']
+        if v is not None: PRINTED[(b, v)].append(x['id'])
+        NUMS.append({'id': x['id'], 'printed': x.get('numeral', ''), 'value': v, 'series': x['series']})
+STMT = {x['id']: set(re.findall(r'(?<![\w.,])(\d{1,3})\s?\)', re.sub(r'<[^>]+>', '', x['html'] + ' '.join(n['html'] for n in x['notes'])))) for x in secs}
+ROMAN = r'(?<![A-Za-z])([IVXLCD]+)(?![A-Za-z])'
+XREFS = []
+def resolve(b, n, k):
+    cands = list(dict.fromkeys(([SERIES[(b, n)]] if (b, n) in SERIES else []) + PRINTED.get((b, n), [])))
+    if not cands:
+        o = {'I': 'II', 'II': 'I'}[b]; c = SERIES.get((o, n))
+        if k and c and k in STMT[c]: return c, 'Liber %s: no § of Liber %s prints it; statement %s stands there' % (o, b, k)
+        return None, 'no § prints or takes this numeral'
+    if k and len(cands) > 1:
+        hit = [c for c in cands if k in STMT[c]]
+        if len(hit) == 1: return hit[0], 'statement %s decides between %s' % (k, ', '.join(cands))
+    return cands[0], ('series' if (b, n) in SERIES else 'printed') + ('' if len(cands) == 1 else '; also printed by %s' % ', '.join(cands[1:]))
+def link_refs(uid, part, h):
+    book = uid.split('.')[0]
+    if book not in ('I', 'II'): return h
+    def inner(m, pre=''):
+        body = m.group('body'); b = book; out = []; k0 = 0
+        toks = list(re.finditer(r'Libr?\.\s*(I|II)\b|' + ROMAN, body))
+        for j, t in enumerate(toks):
+            if t.group(0).startswith('Lib'): b = t.group(1); continue
+            n = fromroman(t.group(2)); rest = body[t.end():toks[j + 1].start() if j + 1 < len(toks) else len(body)]
+            km = re.match(r'\s*[,.;]?\s*(\d{1,3})\b', rest); k = km.group(1) if km else None
+            tgt, how = resolve(b, n, k)
+            ctx = re.sub(r'\s+', ' ', m.group(0))
+            XREFS.append({'unit': uid, 'part': part, 'ref': ctx, 'numeral': t.group(2), 'book': b, 'statement': k, 'to': tgt, 'how': how,
+                          'statementFound': (k in STMT[tgt]) if k and tgt else None})
+            out.append(body[k0:t.start()]); k0 = t.end()
+            out.append('<a class="xr" href="#%s">%s</a>' % (tgt, t.group(2)) if tgt else t.group(2))
+        out.append(body[k0:])
+        return m.group('open') + ''.join(out) + m.group('close')
+    h = re.sub(r'(?P<open>\(\s*(?:per\s+)?(?=(?:Libr?\.\s*(?:I|II)\.?\s*)?§))(?P<body>[^()<]*?)(?P<close>\))', inner, h)
+    h = re.sub(r'(?P<open>\b(?:supra|infra|hoc|qua)\s+)(?P<body>§\.?\s*[IVXLCD]+)(?P<close>)(?=[\s.,;*])', inner, h)
+    return h
+for x in secs:
+    x['html'] = link_refs(x['id'], 't', x['html'])
+    for k, n in enumerate(x['notes']): n['html'] = link_refs(x['id'], 'n%d' % k, n['html'])
+# "cited at": the §§ whose text or notes link to a §, in the order of the book (as the viewer derives it from xr)
+ORDER = {x['id']: i for i, x in enumerate(secs)}; CITED = collections.defaultdict(set)
+for r in XREFS:
+    if r.get('to'): CITED[r['to']].add(r['unit'])
 LINK = {'HEI38': 'https://archive.org/details/gottlheineccii00hein/page/n{leaf}/mode/1up', 'HEI38N': 'https://archive.org/details/bub_gb_QeiUgZDCT_4C/page/n{leaf}/mode/1up'}
 for x in secs:
-    x.pop('mark', None); x['book'] = x.pop('div'); x['chap'] = str(x['chap']); x['para'] = str(x['para']); x['citedBy'] = []
+    for k in ('mark', 'num', 'numeral', 'series'): x.pop(k, None)
+    x['book'] = x.pop('div'); x['chap'] = str(x['chap']); x['para'] = str(x['para']); x['citedBy'] = sorted(CITED[x['id']], key=ORDER.get)
     for p in x['pages']: p['leaf'] = p['scan'] - 1; p['z'] = LINK[p['vol']].format(leaf=p['leaf'])
-json.dump({'sections': secs, 'rows': [], 'titles': titles, 'misprints': misprint, 'problems': problems}, open(OUT, 'w'), ensure_ascii=False, indent=1)
+json.dump({'sections': secs, 'rows': [], 'titles': titles, 'misprints': misprint, 'problems': problems, 'numerals': NUMS, 'xrefs': XREFS}, open(OUT, 'w'), ensure_ascii=False, indent=1)
 print(len(secs), 'units', dict(collections.Counter(x['book'] for x in secs)), 'chapters', len([k for k in titles if k.count('.') == 1 and k != 'Praef']),
       'notes', sum(len(x['notes']) for x in secs), 'margins', sum(1 for x in secs if x['margin']), 'duplicates', dup[:10])
 print('§ headings at the foot of a page dropped (printed again on the next):', len(FOOT))
 print('misprinted § numbers:', len(misprint)); [print(' ', m) for m in misprint]
 print('problems:', len(problems)); [print(' ', m) for m in problems[:60]]
+xc = collections.Counter('linked' if r['to'] else 'not linked' for r in XREFS)
+print('cross-references:', len(XREFS), dict(xc), 'statement decides', sum(1 for r in XREFS if r['how'].startswith('statement')),
+      'other book', sum(1 for r in XREFS if r['how'].startswith('Liber')), 'statement not in target', sum(1 for r in XREFS if r['statementFound'] is False),
+      'ambiguous left to the series', sum(1 for r in XREFS if 'also printed' in r['how']))
+for r in XREFS:
+    if not r['to'] or 'also printed' in r['how']: print(' ', r['unit'], r['part'], r['ref'], '->', r['to'], '|', r['how'])

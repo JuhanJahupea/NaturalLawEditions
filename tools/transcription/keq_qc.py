@@ -59,9 +59,41 @@ def ocr_words(t):
     return out
 
 
+def ocr_words_pos(elems):
+    """ocr_words over a leaf's WORD elements, with the elements each word comes from: [(word, [element indices])]."""
+    s = []; own = []
+    for k, t in enumerate(elems):
+        f = fold(html.unescape(t))
+        if k: s.append(' '); own.append(None)
+        s.append(f); own += [k] * len(f)
+    t = ''.join(s)
+    t = re.sub(r'([a-z])[-¬]\s+([a-z])', lambda m: m.group(1) + '\x01' * (len(m.group(0)) - 2) + m.group(2), t)
+    out = []
+    for m in re.finditer(r'[a-z\x01]+', t):
+        parts = [(p.group(), m.start() + p.start(), m.start() + p.end()) for p in re.finditer(r'[a-z]+', m.group())]
+        if not parts: continue
+        cur, a, b = parts[0]
+        for w, a2, b2 in parts[1:]:
+            j = cur + w
+            if fs(j) in FVOC or not (fs(cur) in FVOC and fs(w) in FVOC): cur, b = j, b2
+            else: out.append((cur, a, b)); cur, a, b = w, a2, b2
+        out.append((cur, a, b))
+    return [(w, sorted({own[i] for i in range(a, b) if own[i] is not None})) for w, a, b in out]
+
+
+POSL = {}   # (film, leaf) -> the element indices of each word of P[film][leaf]
+
+
 def leaves(name):
     x = open(os.path.join(D, 'ia', name + '_djvu.xml'), encoding='utf-8', errors='replace').read()
-    return [ocr_words(' '.join(re.findall(r'<WORD[^>]*>([^<]*)</WORD>', p))) for p in re.findall(r'<OBJECT.*?</OBJECT>', x, re.S)]
+    out = []
+    for lf, p in enumerate(re.findall(r'<OBJECT.*?</OBJECT>', x, re.S)):
+        el = re.findall(r'<WORD[^>]*>([^<]*)</WORD>', p)
+        wp = ocr_words_pos(el)
+        assert [w for w, _ in wp] == ocr_words(' '.join(el)), (name, lf)
+        POSL[(name, lf)] = [e for _, e in wp]
+        out.append([w for w, _ in wp])
+    return out
 
 
 def tcp():
@@ -116,9 +148,9 @@ def locate(uw, W, ix, pos=None):
     return start + bl[0].b, start + bl[-1].b + bl[-1].size, got / max(1, len(uw))
 
 
-def diffs(uw, W, conv=lambda x: x):
+def diffs(uw, W, conv=lambda x: x, pos=None):
     """Replace, delete and insert operations of one or two words: {(i1, i2): words of W}. Those between two runs of at least
-    three equal words are clean (CLEAN, for the print)."""
+    three equal words are clean (CLEAN, for the print). pos, if given, takes the place of each in W: {(i1, i2): (j1, j2)}."""
     cw = [conv(x) for x in uw]
     sm = difflib.SequenceMatcher(None, cw, W, autojunk=False)
     out = {}; ops = sm.get_opcodes()
@@ -127,6 +159,7 @@ def diffs(uw, W, conv=lambda x: x):
         if tag == 'replace' and i2 - i1 <= 2 and j2 - j1 <= 2: key = (i1, i2); out[key] = W[j1:j2]
         if tag == 'delete' and i2 - i1 <= 2: key = (i1, i2); out[key] = []
         if tag == 'insert' and j2 - j1 <= 2: key = (i1, i1); out[key] = W[j1:j2]
+        if key and pos is not None: pos[key] = (j1, j2)
         if key and 0 < k < len(ops) - 1 and ops[k - 1][0] == ops[k + 1][0] == 'equal' and \
                 ops[k - 1][2] - ops[k - 1][1] >= 3 and ops[k + 1][2] - ops[k + 1][1] >= 3:
             CLEAN.add(key)
@@ -172,15 +205,16 @@ posN = posT = None
 for s in DATA['sections']:
     vol = s['pages'][0]['vol'] if s['pages'] else None
     lv = sorted({p['leaf'] for p in s['pages']})
-    win = []; qwin = []
+    win = []; qwin = []; wpos = []
     if vol and lv:
-        for L in range(max(0, lv[0] - 1), min(len(P[vol]), lv[-1] + 2)): win += P[vol][L]; qwin += Q[vol].get(L, [])
+        for L in range(max(0, lv[0] - 1), min(len(P[vol]), lv[-1] + 2)):
+            win += P[vol][L]; qwin += Q[vol].get(L, []); wpos += [(L, e) for e in POSL[(FILMS[vol], L)]]
     parts = [('t', s['html'])] + [('n%d' % k, n['html']) for k, n in enumerate(s['notes'])]
     rec = {}
     for part, h in parts:
         uw = words(plain(h))
         if len(uw) < 4: continue
-        CLEAN.clear(); dp, sp = diffs(uw, win, fs) if win else ({}, 0); cleanP = set(CLEAN)
+        CLEAN.clear(); pp = {}; dp, sp = diffs(uw, win, fs, pp) if win else ({}, 0); cleanP = set(CLEAN)
         dq, sq = diffs(uw, qwin, fs) if qwin else ({}, 0)
         rn = locate(uw, N, IN, posN if part != 't' else posN)
         rt = locate(uw, T, IT, posT)
@@ -213,9 +247,13 @@ for s in DATA['sections']:
             elif 'P' in got and key in cleanP and all(len(x) > 1 and x in RVOC for x in got['P']) and \
                     fs(''.join(c)) != ''.join(got['P']) and not (len(c) == 1 == len(got['P']) and ocr_like(fs(c[0]), got['P'][0])):
                 # the print alone, in known words: with the 1825 copy on the XML's side (XN) or not
+                # where on the film: the leaf and the WORD elements of the print's words, or of the words either side of the gap
+                j1, j2 = pp[key]; gap = j1 == j2
+                at = [wpos[j] for j in (range(j1, j2) if not gap else (j1 - 1, j1)) if 0 <= j < len(wpos)]
                 out['printOnly'].append({'unit': s['id'], 'part': part, 'C': ' '.join(c), 'W': ' '.join(got['P']),
                                          'by': 'XN' if sn and key not in dn else '', 'T': ' '.join(dt.get(key, [])) if key in dt else '',
-                                         'ctx': ' '.join(uw[max(0, key[0] - 6):key[1] + 6])})
+                                         'ctx': ' '.join(uw[max(0, key[0] - 6):key[1] + 6]), 'ix': [key[0], key[1]],
+                                         'vol': vol, 'gap': gap, 'at': [[L, e] for L, e in at]})
             elif 'N' in got and 'T' in got and got['N'] == got['T'] and got['N']:
                 out['agreeNT'].append({'unit': s['id'], 'part': part, 'C': ' '.join(c), 'W': ' '.join(dn[key]),
                                        'ctx': ' '.join(uw[max(0, key[0] - 6):key[1] + 6])})

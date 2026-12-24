@@ -5,6 +5,7 @@
 # divergences come from passes (editions/<id>/passes/).
 import collections, html, json, os, re, sys
 from nle import ROOT, Split, dump, load, load_pass, provenance, update_catalogue, write_tables, write_text
+from kames_collation import collation
 
 DATA, VARS = sys.argv[1], sys.argv[2]
 ED = 'kames-essays-1779'
@@ -31,7 +32,8 @@ def unit_head(s):
     rec['pages'] = []
     return rec
 
-X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'])
+OLD_TITLE = 'reading of 1751 or 1758'   # the title of the older readings (span.d58) in data.json: the collation's (kames_collate.py km)
+X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'], OLD_TITLE)
 write_text(ED, titles, X.units)
 U = {u['id']: u for u in X.units}
 
@@ -66,7 +68,10 @@ for v in V:
     if v['quoted']:
         it['otherPassage'] = re.sub(r'\[([^\[\]]{0,200})\]', lambda m: '[' + sigla(m.group(1)) + ']', v['quoted'])
     items.append(it)
-assert set(X.var_at) <= {v['id'] for v in V}, set(X.var_at) - {v['id'] for v in V}
+COL, CC = collation(X, DATA, 'c51')   # the readings of 1751 from the keyed text (tools/transcription/kames_collate.py km)
+known = {v['id'] for v in V} | {i['id'] for i in COL}
+assert set(X.var_at) <= known and set(X.older) <= known and set(X.whole) <= known, (set(X.var_at) | set(X.older) | set(X.whole)) - known
+items += COL
 LAYER = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'editions', 'kind': 'variants',
          'base': 'Edinburgh 1779, the third edition (Moran 2005)', 'other': 'Edinburgh 1751 and London 1758, as Moran reports them',
          'description': "The significant variant readings of the first two editions (Edinburgh 1751, London 1758), from the appendix of "
@@ -77,6 +82,20 @@ LAYER = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'editions', 'kind': 'v
                         "first paragraph. otherPassage gives the earlier text she quotes, with Kames's notes in parentheses; her own notes "
                         "are left out. The eleven quotations of 1751 were compared with the keyed text of ECCO-TCP (K059833.000): 0.93 to 1.0 "
                         "of their words agree (tools/transcription/km_variants.py)."}
+if COL:
+    k = CC['kept']; n = CC['counts']
+    LAYER['other'] = 'Edinburgh 1751 and London 1758, as Moran reports them; 1751 from the keyed text, 1758 from its OCR'
+    LAYER['description'] += (
+        " The items c51.0001 to c51.%04d are a collation of the keyed text of 1751 with 1779, unit by unit: every passage where "
+        "1751 has other words (changed), more words (dropped, struck through at their place; a passage of more than %d words is "
+        "listed under its unit, placed: false) or fewer (added). type says when the change came as far as the OCR of 1758 (the ECCO "
+        "film, archive.org) tells: in 1758 (1758 reads as 1779), in 1779 (1758 reads as 1751), after 1751 (the OCR does not decide). "
+        "content names the page of the keyed text; otherLink opens it on the ECCO film of 1751. An item inside a paragraph that "
+        "one of Moran's notes marks is listed under its unit (%d). Not listed: differences of spelling or word division only (%d). "
+        "%d units of 1779 (%d words) were not found in 1751: each is one item, added; and 1751 has %d words between units that "
+        "1779 does not keep, listed as dropped. tools/transcription/kames_collate.py km." % (
+            len(COL), 40, k.get("unplaced on an editor's item", 0), n.get('spelling', 0), n.get('units not found', 0),
+            n.get('words of units not found', 0), n.get('words dropped between units', 0)))
 LAYER['items'] = items
 dump(LAYER, os.path.join(OUT, 'layers', 'editions.json'))
 
@@ -94,7 +113,8 @@ for c in cat_reuse:
     f = os.path.join(ROOT, c['path']); T = load(f)
     if source_dating.apply(T): dump(T, f)
 provenance(ED, 'work/kames/oll/Home_0995.xml (OLL title 1352) via tools/transcription/km_data.py and km_variants.py',
-           [('data.json', DATA), ('variants.json', VARS)], script='convert_kames')
+           [('data.json', DATA), ('variants.json', VARS)] + ([('collation.json', os.path.join(os.path.dirname(DATA), 'collation.json'))] if COL else []),
+           script='convert_kames')
 entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'authorShort': 'Kames', 'title': MAN['title'], 'short': MAN['short'],
          'imprint': MAN['imprint'], 'date': MAN['date'], 'lang': MAN['lang'], 'status': 'working edition',
          'menu': 'Kames, Essays on Morality and Natural Religion 1779'}
@@ -106,9 +126,10 @@ MAN['reuse'] = {'baseTag': 'Kames', 'sourceLabel': 'source', 'families': [
     {'key': 'C', 'label': 'Cicero', 'color': '#8a3b2e', 'dark': '#e39a8c'}]}
 lay = [l for l in MAN.get('layers', []) if l['id'] != 'editions']
 lay.insert(0, {'id': 'editions', 'file': 'layers/editions.json', 'kind': 'variants', 'label': '1751 and 1758 editions', 'default': False,
-               'tooltip': "Significant readings of the first two editions (1751, 1758), from Moran's appendix. Green: the 1779 paragraph a note "
-                          "speaks of. Moran does not record every change.",
-               'tag': '1779', 'otherTag': '1751 / 1758', 'otherLinkLabel': '', 'otherTitle': 'reading of 1751 or 1758'})
+               'tooltip': "Readings of the first two editions (1751, 1758): Moran's appendix, and a collation of the keyed text of 1751 "
+                          "(items c51). Green: the 1779 paragraph a note speaks of, or the 1779 words a collation item reports; struck "
+                          "through: words of 1751 that 1779 drops.",
+               'tag': '1779', 'otherTag': '1751 / 1758', 'otherLinkLabel': '1751 page', 'otherTitle': OLD_TITLE})
 if os.path.exists(os.path.join(OUT, 'layers', 'glosses.json')) and not any(l['id'] == 'glosses' for l in lay):
     lay.append({'id': 'glosses', 'file': 'layers/glosses.json', 'kind': 'glosses', 'label': 'Translations', 'default': True,
                 'tooltip': 'English translations of the Latin in the text and the notes. Dotted underline in the text: hover to read; the list follows each section.'})

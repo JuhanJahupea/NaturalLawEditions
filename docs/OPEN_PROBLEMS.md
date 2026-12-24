@@ -57,35 +57,32 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Writers Mackintosh quotes who are not in the collection: Calonne, Lally-Tolendal, Mounier, Mirabeau, Rousseau's *Contrat social*, Helvétius, Paine, Milton's *Defensio*, Bacon, Lucan. Paine and Burke's *Letter to a Member of the National Assembly* were screened from ECCO-TCP, and no rows were kept.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Principles of Equity* 1778 (version 1.0, 2026-12-23)
+## Kames, *Principles of Equity* 1778 (version 1.1, 2026-12-24)
 
 - The base is 1778 (Liberty Fund's copy text, Kames's last revision), not 1760 as the plan's row had it. No copy of 1760 was found. 1760 is present only as Lobban's notes and appendix report it. The contents of 1760 have no witness.
-- Lobban's text follows a later printing in many small places. The XML was checked against two OCRs of the 1778 films: 129 readings and 46 spellings of the print restored. 480 places where archive.org's OCR alone differs from the text were sampled, not all read. A slip that both OCRs miss stays.
-- Kames's Latin is kept as printed where the Digest reads otherwise ("quemadmodem", "adnumerandum", "oblatum", "prestare"), and "Harcase" for "Harcarse". Misprints of the print that Lobban corrected are kept as he has them ("payable to to himself"). The line between the two is a judgement.
-- Four of Lobban's variant notes sit on a heading and show under the first paragraph. Five extracts of his appendix are placed by his description, three by shared wording. Five references to his essay notes are not resolved. His variant statements give pages of his own edition.
-- Four pages are placed between their neighbours for a weak OCR match: vol. I pp. 104, 108, 256; vol. II p. 1.
+- Lobban's text follows a later printing in many small places. The XML was checked against two OCRs of the 1778 films, and on the page images wherever they differ from it: 130 readings, 46 spellings, 3 misprints and 93 stops of the print restored. Not read: stops that both OCRs misread alike (specks, this fount's full stop), places where the OCRs miss the words, and numerals, which the comparison leaves out (one, "cap. 13", was found by chance). Four stops are not plain on the images and stay as Lobban has them. A slip that both OCRs miss stays.
 - The Sketches table shows the Sketches of 1788 as the source of the Discourse of 1767. The Discourse is the earlier text; Kames put it into the Sketches of 1774. The table's `dating` header says so. The Essays, Elements and Law-Tracts tables carry the same kind of header: the collection holds later editions of those books, and wording added after 1778 cannot be told apart in the rows.
 - The 410 glosses were not checked by hand. Five source labels were dropped by the merge.
 - The writers Kames cites most (Stair, Dirleton, Fountainhall, Voet, Bacon, the English reports) are not in the collection.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Sketches of the History of Man* 1788 (version 1.0, 2026-12-23)
+## Kames, *Sketches of the History of Man* 1788 (version 1.1, 2026-12-24)
 
-- The base is 1788 (Liberty Fund's copy text, the edition with Kames's last additions, published after his death), not 1774 as the plan's row had it. 1774 and 1778 are present only as Harris's notes report them, and Harris does not record every change.
-- The check text of 1774 is the Dublin reprint (ECCO-TCP), not the Edinburgh print. Of 1778 only the title page was read; Harris's readings of 1778 are not checked.
-- The two 1788 copies differ at two places the readers found: I5.38 "then" (John Carter Brown) and "them" (ECCO), I6.61 "on" (John Carter Brown) and "en" (ECCO). The sense reading is taken. Other differences between the copies are not looked for.
+- The base is 1788 (Liberty Fund's copy text, the edition with Kames's last additions, published after his death), not 1774 as the plan's row had it. The variants layer has Harris's notes and a collation of the keyed text of 1774 (3901 items), dated by the OCR of 1778; 731 cannot be dated by the OCR. A sample check of the collation on the page images is prepared, not run.
+- The collation's text of 1774 is the Dublin reprint (ECCO-TCP). Each difference was looked up in the OCR of two copies of the Edinburgh print, and 455 readings of the reprint only are left out. Harris's items were screened against the OCR of 1774 and 1778: 242 agree. The reading of the other 29 on the page images is prepared, not run.
+- The two 1788 copies differ at two places the readers found: I5.38 "then" (John Carter Brown) and "them" (ECCO), I6.61 "on" (John Carter Brown) and "en" (ECCO). The sense reading is taken. A word-by-word screen of the two OCRs kept 46 more candidates; their reading on the page images is prepared, not run.
 - II6.2 (a note): the word "by" stands only as the catchword of the page ("taken [by] / storm"). It is taken into the text.
-- A slip of the XML that both OCRs and both readers missed stays. The OCR of the John Carter Brown copy reads long s as f; 7 places where the XML confuses f and long s were found ("fit" for "sit", "fait" for "sait", "favour" for "savour"). Others may stand where both readings are words.
+- A slip of the XML that both OCRs and both readers missed stays. The OCR of the John Carter Brown copy reads long s as f; 7 places where the XML confuses f and long s were found ("fit" for "sit", "fait" for "sait", "favour" for "savour"). A screen lists 269 more words where long s and f give two words; their reading on the page images is prepared, not run.
 - Kames's quotations keep the spelling of 1788, its misprints among them ("delunt", "établer", "Vaubhan").
-- Three statements in Harris's notes are not read by a pattern; their items show his full words. 12 variant items (titles and order of 1774) are not placed in the text.
+- 9 of Harris's items (titles and order of 1774) are not placed in the text.
 - Vol. II p. 439 and vol. IV p. 446 are placed between their neighbours, not matched.
 - The glosses were translated on the text before the last corrections and moved by script (`ksk_glossfix.py`). They are not checked by hand. French passages are found by a vocabulary screen (`ksk_gloss.py`); a French passage it missed has no gloss.
 - The writers Kames draws on most (Montesquieu, Hume, Robertson, Buffon, Rousseau, Raynal, the travel writers) are not in the collection. His French quotations have no source to link.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Elements of Criticism* 1785 (version 1.0, 2026-12-23)
+## Kames, *Elements of Criticism* 1785 (version 1.1, 2026-12-24)
 
-- The base is 1785, not 1762 as the plan's row had it. 1785 is Liberty Fund's copy text, the sixth edition, "with the author's last corrections and additions". 1762 serves only as a check text. Kames's revisions between 1762 and 1785 are not recorded. Jones's notes on some readings of 1762 (about 17) are left out with his other notes.
+- The base is 1785, not 1762 as the plan's row had it. 1785 is Liberty Fund's copy text, the sixth edition, "with the author's last corrections and additions". A collation of the keyed text of 1762 gives Kames's revisions as a layer (6880 items). The editions between were not read, so each change is dated only "after 1762". Jones's notes on readings of 1762 stay out with his other notes; each place they name has collation items. A sample check on the page images is prepared, not run.
 - Jones corrected "printer's errors" and gives no list. The QC found seven corrections of plain misprints of 1785 and kept them (`provenance/PLAN.md`, step 1). Any others stay as Jones made them.
 - Slips of the 1785 print and Kames's misquotations stay as printed. Among them: "Centention" (C2.p1s7.14), "Shadow." for Shallow and "Slender." for Silence (C21.11), "Hubibras" (C19.26), "Henry VI." for Henry IV (C20.s6.12), "tenez-vous centre les deux" (C21.19), and much of the French of Racine, Corneille and Boileau ("plaisible", "pouissiez", "conservir", "Ses superbs coursiers"). They are listed in `provenance/PLAN.md`, step 5.
 - Readings decided on the page image:
@@ -94,22 +91,21 @@ Cases left open when an edition was finished. None has been worked on since. New
   - "male sit" (C2.p4.10) and "fou" (C20.s1.18): long s or f.
   - "Fortune’s scar" (C17.9, note): the print's reading. The XML has "fear" and Shakespeare has "star".
 - A slip of the XML that the two 1785 OCRs, 1762 (where Kames did not revise), the screens and both readers all missed stays. The BSB OCR is weak (mean match 0.85).
-- Compounds are hyphenated or joined as the XML has them where the print divides them at a line end ("fellow-creatures", "water-nymph", "coach-house", "kitchen-garden", "Whit-sun-week").
+- Compounds the print divides at a line end take the form 1762 prints in mid-line where it differs from the XML ("Whitsun-week", "over-rate", "fairy-land", "sign-post"). "semi-pause" stays: glosses stand on it. Where 1762 lacks the word or also divides it at a line end, the XML's form stays.
 - The glosses were translated on the text before the last corrections and moved by script (`kec_gloss_shift.py`). They are not checked by hand.
   - The merge keeps 206 of the 233 sources the translator named. It looks for the first word, or any capitalized word cut to four letters, in the context ("Aeneid.", "Horat."). The 27 others are not named near the passage.
   - The Quintilian passage in C20.s6.12 is glossed only in part.
-- The index is one unit per letter. Its page references are not linked.
 - Kames's later books repeat passages of this one. Those passages are tables of `kames-sketches-1788` and `kames-equity-1778`, not of this edition.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Historical Law-Tracts* 1792 (version 1.0, 2026-12-22)
+## Kames, *Historical Law-Tracts* 1792 (version 1.1, 2026-12-24)
 
-- The base is 1792 (Liberty Fund's copy text, Kames's last revision), not 1758 as the plan's row had it. 1758, 1761 and 1776 are present only as Harris's notes report them, and Harris does not record every change.
+- The base is 1792 (Liberty Fund's copy text, Kames's last revision), not 1758 as the plan's row had it. A collation of the keyed text of 1758 adds the differences of 1758 to Harris's notes (2197 items), dated by the OCR of 1761; 442 cannot be dated by the OCR. 1776 is present only as Harris's notes report it. The reading on the page images of 14 places where 1761 may differ from both 1758 and 1792, and a sample check of the collation, are prepared, not run.
 - No scan of 1776 was found. Harris's readings of 1776 are not checked.
 - Slips of 1792 itself stay as printed, among them "Henry IV." for Henry VI (T14.17), "1759" for 1579 (T7.41, note), "revolution" for "re-valuation" (T14.14) and "writ out to issue" for "ought" (T14.2). They are listed in `provenance/PLAN.md`, step 6.
 - A slip of the XML that the 1792 OCR, the screens and both readers missed stays. The OCR of the footnotes is weak (mean match 0.72).
-- Five hyphens at a line end of the source can be read either way. Harris's forms are kept.
-- The contents of 1792 (two pages without numbers) are not in the XML and are left out.
+- Compounds 1792 divides at a line end take the form 1758 and 1761 print in mid-line where it differs from the XML ("with-held", "birthright", "new-comers", "land-rent"). "market-cross", "jury-trial", "paterfamilias" and "admiral-court" stay. T14.23 "landrent" waits for a reading of 1761 on the page image.
+- The contents of 1792 (two pages without numbers) are left out: Liberty Fund prints its own contents, not those of 1792.
 - Variant T3~8, a note of 1758 and 1761, has no place in 1792 and is not placed. Page 318 is placed between its neighbours.
 - The glosses were translated on the text before the last corrections and moved by script (`klt_glossfix.py`). They are not checked by hand.
 - `tools/link_editions.py` was not run.
@@ -215,13 +211,13 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Four gloss source labels were dropped by the merge, where the note names the author in short ("Virg.", "HOR.") or not at all.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Essays on the Principles of Morality and Natural Religion* 1779 (version 1.0, 2026-12-22)
+## Kames, *Essays on the Principles of Morality and Natural Religion* 1779 (version 1.1, 2026-12-24)
 
-- The base is 1779 (Liberty Fund's copy text), not 1751 as the plan's row had it. 1751 and 1758 are present only as Moran's appendix reports them.
+- The base is 1779 (Liberty Fund's copy text), not 1751 as the plan's row had it. A collation of the keyed text of 1751 adds the differences of 1751 to Moran's appendix (2238 items), dated by the OCR of 1758; 361 cannot be dated by the OCR. A sample check of the collation on the page images is prepared, not run.
 - No copy of 1779 was found (archive.org has 1751 and 1758 only; HathiTrust and Google Books refuse this session). The XML could be checked only where Kames did not revise. A slip in a revised passage that the two readers missed stays.
 - No 1779 page breaks: the XML has none.
 - 90 slips of the XML corrected on the evidence of 1751 and 1758 and of the sense. Word divisions that give real words and stand in both earlier editions are kept ("where ever", "other ways", "over balance").
-- Moran's appendix records the significant variants only. Many smaller changes of 1758 and 1779 are not in the layer.
+- Changes of 1758 that 1779 undid are found only where the OCR of 1758 reads words that differ from both 1751 and 1779 (38 places). Their reading on the page images is prepared, not run.
 - Kames argues with Hume, Clarke, Wollaston, Butler, Locke and Shaftesbury; none of the works he uses is in the collection.
 - `tools/link_editions.py` was not run (see the entry below).
 
@@ -353,25 +349,24 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The first edition (The Hague 1660, MDZ bsb10565726) is not collated.
 - Divergences: the screen paired 40 §§ with Grotius by vocabulary and the §§ with Grotius reuse rows. Differences in §§ that share no wording with Grotius may be missing.
 
-## Cumberland, *De legibus naturae* 1672 (version 1.1, 2026-12-10)
+## Cumberland, *De legibus naturae* 1672 (version 1.3, 2026-12-24)
 
 - Hobbes is not in the collection. Cumberland argues against him in nearly every chapter; no reuse row and no divergence can point to *De cive* or *Leviathan*.
 - The Berkeley copy lacks the Prolegomena; they come from the Michigan copy, a dark Google scan. The two copies are not collated elsewhere. The Dublin 1720 and Lübeck 1683 editions are not collated.
 - 6 marks of doubt in the Latin on 5 pages: scan 200 "u[?]" (read "ut"?); 322 "ac[?][?]mò", under a blot; 428 "Ci[v?]."; the errata, 458 "a[?]."; Michigan 52 "[certum?]". 35 in Maxwell's English on 21 pages, the worst on faint scans 363–364 and 383. List: `editions/cumberland-de-legibus-1672/provenance/open.json`, `doubt`.
 - Maxwell's scans 331–332 (pp. 127–128) stopped the Sonnet readers twice at a content filter. They were built from the PDF text layer and corrected against the image by the main loop. No second reader has read them.
-- The English is aligned by sentence length. The flag readers report bad alignment in II.24, V.51, V.56, V.58 and VI.6–7, where Latin and English sit in different pairs. Flags there may be missing.
+- The English is aligned by sentence length. Where Maxwell begins a § elsewhere than the Latin (II.12–13, V.51–52, V.57–58, VI.6–7, VIII.11–12, IX.1–2, IX.8), that English now goes with the Latin § it translates; II.24, V.20, V.51, V.56, V.58, VI.6, VI.7 and VIII.11 are aligned by hand (version 1.3). 12 groups have Latin only and 20 English only (50 and 36 before). The 106 pairs that the realignment made new, in 13 units, have not been read for flags.
 - Maxwell numbers §§ differently in II, VIII and IX. Those §§ are aligned as blocks; the English of a block is split among the Latin §§ by sentence length.
 - Reuse: 14 of the 20 mentions of Grotius, Cicero and Seneca have no row. Most of the Grotius mentions cite a chapter without quoting it.
 - Divergences: the screen paired 60 §§ with Grotius by vocabulary. It found none beyond the cited places. Cumberland's chief difference from Grotius, the ground of obligation in divine sanctions, may lie in §§ the screen did not pair.
-- Incoming links: 8 of the 19 Burlamaqui rows on Barbeyrac's French (CUM44) name no Latin §. 3 of them (1113, 1120, 1149) quote phrases that may stand in Cumberland's text; they were not placed. CUM44 has no § marks in its text layer.
 - 3 glosses doubt the Greek. VII.9 "χῆμα" is a misprint of 1672, confirmed on the scan; the other two (II.24, V.13) are not checked. List: the same file, `greek`.
 - Lists regenerated by `python3 tools/transcription/jbp_open.py cumberland-de-legibus-1672`.
 
-## Heineccius, *Elementa iuris naturae et gentium* 1738 (version 1.1, 2026-12-09)
+## Heineccius, *Elementa iuris naturae et gentium* 1738 (version 1.3, 2026-12-24)
 
 - 6 marks of doubt on 5 pages are left in the transcription. Two are under an ink blot on scan 147 (p. 111): "ſaeuiu[...]on", "i[...]nt manus". The Naples copy is not read for them. List: `editions/heineccius-elementa-1738/provenance/open.json`, `doubt`.
 - 16 glosses say the Greek is corrupt. Some are misprints of 1738; others may be errors of the transcription. One is on the Naples p. 190 (I.238, "τὰς σφόδρα, δρα, εὐσεβεστάτους"). List: the same file, `greek`.
-- The print's § numerals run off in both books (241 §§). The edition numbers by place, which matches the English of 1741. Heineccius's cross-references cite the printed numerals; the viewer does not convert them.
+- One cross-reference is not linked: II.203, note, "( §. CCXXXXV.)": no § of Liber II prints or takes the numeral. In 55 references the statement number after the numeral does not stand in the target §. List: `editions/heineccius-elementa-1738/provenance/numerals.json`, `xrefs`.
 - The preface stands as one unit of 16 pages. The print has no paragraph indents.
 - Reuse: 48 of the 54 mentions of Pufendorf have no row. 31 cite *De iure naturae et gentium*; the collection has it only in Barbeyrac's French, so the Latin pass cannot reach it. 52 of the 87 mentions of Grotius have no row: most cite a place without quoting it.
 - Divergences against Barbeyrac's French of Pufendorf compare Heineccius's Latin with a translation of the 1688 text. Barbeyrac's wording, not Pufendorf's, is quoted.

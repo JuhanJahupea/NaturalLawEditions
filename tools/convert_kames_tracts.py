@@ -4,6 +4,7 @@
 # tools/transcription/klt_edition.py. Reuse tables come from passes (editions/<id>/passes/, tools/transcription/klt_reuse.py).
 import collections, html, json, os, re, sys
 from nle import ROOT, Split, dump, load, load_pass, provenance, update_catalogue, write_tables, write_text
+from kames_collation import collation
 
 DATA = sys.argv[1]
 ED = 'kames-law-tracts-1792'
@@ -72,8 +73,10 @@ for v in D['vars']:
     if v.get('other'): it['otherPassage'] = v['other']
     assert it['placed'] == bool(at or it.get('otherReadings')), v['id']
     items.append(it)
-vids = {v['id'] for v in D['vars']}
+COL, CC = collation(X, DATA, 'c58')   # the readings of 1758 from the keyed text (tools/transcription/kames_collate.py klt)
+vids = {v['id'] for v in D['vars']} | {i['id'] for i in COL}
 assert set(X.var_at) <= vids and set(X.older) <= vids and set(X.whole) <= vids, (set(X.var_at) | set(X.older) | set(X.whole)) - vids
+items += COL
 QC = load(os.path.join(os.path.dirname(DATA), 'qc.json')) if os.path.exists(os.path.join(os.path.dirname(DATA), 'qc.json')) else {}
 older_qc = QC.get('older', {})
 LAYER = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'editions', 'kind': 'variants',
@@ -89,6 +92,21 @@ LAYER = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'editions', 'kind': 'v
                         "%d quotations, mean share of words found %.2f (tools/transcription/klt_qc.py). His readings of 1776 were not "
                         "checked: no copy of 1776 was found on archive.org." % (len(older_qc), sum(older_qc.values()) / max(1, len(older_qc))),
          'items': items}
+if COL:
+    k = CC['kept']; n = CC['counts']
+    LAYER['other'] = 'Edinburgh 1758, 1761 and 1776, as Harris reports them; 1758 from the keyed text, 1761 from its OCR'
+    LAYER['description'] += (
+        " The items c58.0001 to c58.%04d are a collation of the keyed text of 1758 with 1792, unit by unit: every passage where "
+        "1758 has other words (changed), more words (dropped, struck through at their place; a passage of more than %d words is "
+        "listed under its unit, placed: false) or fewer (added). type says when the change came as far as the OCR of 1761 (the "
+        "Boston copy, archive.org historicallawtra00kame) tells: in 1761 (1761 reads as 1792), after 1761 (1761 reads as 1758: "
+        "the change is of 1776 or 1792), after 1758 (the OCR does not decide). content names the page of the keyed text; "
+        "otherLink opens it on the ECCO film of 1758. Not listed: differences of spelling or word division only (%d), words the "
+        "keyed text could not read (%d), and %d places inside a passage that one of Harris's notes reports. %d units of 1792 "
+        "(%d words) were not found in 1758: each is one item, added. tools/transcription/kames_collate.py klt." % (
+            len(COL), 40, n.get('spelling', 0), n.get('gap', 0), k.get("inside an editor's item", 0), n.get('units not found', 0),
+            n.get('words of units not found', 0)))
+
 dump(LAYER, os.path.join(OUT, 'layers', 'editions.json'))
 
 # ---------- reuse tables, provenance, catalogue ----------
@@ -98,7 +116,8 @@ import source_dating   # the dating header of this edition's own tables (tools/l
 for c in cat_reuse:
     f = os.path.join(ROOT, c['path']); T = load(f)
     if source_dating.apply(T): dump(T, f)
-provenance(ED, 'work/kames_tracts/oll/Kames_1676.xml (OLL title 2793) via tools/transcription/klt_data.py', [('data.json', DATA)],
+provenance(ED, 'work/kames_tracts/oll/Kames_1676.xml (OLL title 2793) via tools/transcription/klt_data.py',
+           [('data.json', DATA)] + ([('collation.json', os.path.join(os.path.dirname(DATA), 'collation.json'))] if COL else []),
            script='convert_kames_tracts')
 entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'authorShort': 'Kames', 'title': MAN['title'], 'short': MAN['short'],
          'imprint': MAN['imprint'], 'date': MAN['date'], 'lang': MAN['lang'], 'status': 'working edition',
@@ -112,9 +131,9 @@ FAM = [{'key': 'R', 'label': 'Roman law', 'color': '#7a5c1e', 'dark': '#d9b872',
 if TEXTS: MAN['reuse'] = {'baseTag': 'Kames', 'sourceLabel': 'source', 'families': FAM}
 lay = [l for l in MAN.get('layers', []) if l['id'] not in ('editions', 'glosses')]
 lay.insert(0, {'id': 'editions', 'file': 'layers/editions.json', 'kind': 'variants', 'label': '1758, 1761 and 1776 editions', 'default': False,
-               'tooltip': "The major differences of the earlier editions (1758, 1761, 1776), from Harris's notes. Green: the 1792 words a note "
-                          "speaks of; struck through: words of 1758 and 1761 that 1792 drops. Harris does not record every change.",
-               'tag': '1792', 'otherTag': '1758 / 1761', 'otherLinkLabel': '', 'otherTitle': OLD_TITLE})
+               'tooltip': "The differences of the earlier editions (1758, 1761, 1776): Harris's notes, and a collation of the keyed text of "
+                          "1758 (items c58). Green: the 1792 words a note speaks of; struck through: words of 1758 and 1761 that 1792 drops.",
+               'tag': '1792', 'otherTag': '1758 / 1761', 'otherLinkLabel': '1758 page', 'otherTitle': OLD_TITLE})
 if os.path.exists(os.path.join(OUT, 'layers', 'glosses.json')):   # made by sys_gloss.py merge, then klt_glossfix.py
     lay.append({'id': 'glosses', 'file': 'layers/glosses.json', 'kind': 'glosses', 'label': 'Translations', 'default': True,
                 'tooltip': 'English translations of the Latin and French in the text and the notes. Dotted underline in the text: hover to read; the list follows each section.'})

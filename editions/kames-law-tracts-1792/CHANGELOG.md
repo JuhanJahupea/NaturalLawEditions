@@ -2,6 +2,12 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-24)
+
+- Variants layer: a collation of the keyed text of 1758 (ECCO-TCP K057665.001-.002) with 1792, unit by unit (`tools/transcription/kames_collate.py klt`). 2197 items, c58.0001 to c58.2197, beside Harris's 55: 1435 changed, 619 dropped, 109 added, 15 notes added, 19 notes dropped. 12 are not placed: passages of more than 40 words, listed under their unit. Each is dated by the OCR of 1761 (the Boston copy): 91 in 1761, 1664 after 1761 (1761 reads as 1758), 442 after 1758 (the OCR does not decide). The items name the page of 1758 and link its leaf on the ECCO film. Not listed: differences of spelling or word division only (441), and 60 places inside a passage that one of Harris's notes reports.
+- Text: four compounds that 1792 divides at a line end take the form that 1758 and 1761 print in mid-line: "with-held" (T6.2), "birthright" (T6.6), "new-comers" (T3.11), "land-rent" (T14.24). "market-cross", "jury-trial", "paterfamilias" and "admiral-court" stay as Harris prints them (`provenance/PLAN.md`, step 8).
+- No unit id is retired.
+
 ## 1.0 (2026-12-22)
 
 First version. Built by `tools/transcription/klt_data.py`, `klt_edition.py` and `tools/convert_kames_tracts.py`.

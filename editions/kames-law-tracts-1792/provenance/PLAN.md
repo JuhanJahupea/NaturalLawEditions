@@ -101,6 +101,15 @@ The reuse passes were written again (`klt_reuse.py --write`): two rows of the Di
 
 The main session had the 3 batches translated by Claude Sonnet (`work/kames_tracts/gloss/out/g000.json` to `g002.json`): 212 of 212, none skipped. `python3 -I tools/transcription/sys_gloss.py merge work/kames_tracts/gloss 2026-12-22 --ed kames-law-tracts-1792` writes `layers/glosses.json`: 212 glosses, 211 Latin and 1 French; 9 name a source; 10 carry a note. The batches were made before the corrections of step 6, so `python3 -I tools/transcription/klt_glossfix.py` moves each gloss through a character alignment of the old text (`work/kames_tracts/text_at_batches.json`) to the new one. 3 glosses moved; 2 passages changed by a space (T9.16) and a letter ("aut", App.5.1). The note of the App.5.1 gloss named "ant" as read "aut"; that phrase is taken out. Every gloss matches `text.json`. The notes of the glosses on "fordentibus" and "Offibus" read the words as "sordentibus" and "Ossibus"; the text keeps 1792. `tools/convert_kames_tracts.py` adds the layer entry "Translations".
 
+## Step 8: collation of 1758, compounds at a line end (2026-12-24)
+
+- `tools/transcription/kames_collate.py klt` aligns each unit of 1792 with the keyed text of 1758 (ECCO-TCP, long s folded, 5-gram index, then word by word) and writes the differences as items c58 into `work/kames_tracts/data.json` and `work/kames_tracts/collation.json`. `tools/kames_collation.py` hands them to `tools/convert_kames_tracts.py`, which adds them to the variants layer after Harris's items. Differences of spelling or word division only (441) are set aside; so are 60 places inside a passage one of Harris's notes reports.
+- Dating: each place is looked up in the djvu OCR of 1761 (the Boston copy, historicallawtra00kame). 1761 reads as 1792: "in 1761"; as 1758: "after 1761"; not decided: "after 1758". 2197 items: 91 in 1761, 1664 after 1761, 442 after 1758. A dropped passage of more than 40 words is listed under its unit (12).
+- Page links: the leaf of a page of 1758 is taken from the page heads of the film's OCR (`djvu_heads`), as archive.org's page_numbers.json is off by two to six leaves on parts of some films.
+- Compounds (`kames_collate.compounds`): every compound of 1792 that the 1792 OCR shows divided at a line end (the lines of the notes included), with the form 1758 prints in mid-line at the place, and 1761 by its OCR. Four differ and take the form of 1758 and 1761 (LINE_END in `klt_data.py`): "with-held" (T6.2), "birthright" (T6.6), "new-comers" (T3.11), "land-rent" (T14.24). Kept: "market-cross" (T7.35, note; 1758 divides it at a line end too), "jury-trial" (T7.59), "paterfamilias" (T3.18; the reuse row and the gloss stand on it), "admiral-court" (1792 prints it in mid-line; 1761 has "admiral court"). T14.23 "landrent": not in 1758; the 1761 OCR reads "land rent" in mid-line; to be read on the image (misc M9).
+- The 1792 contents (film leaves 14-15) stay out: Liberty Fund prints its own contents, not those of 1792.
+- Pending (prepared, not run): readings on page images by reader agents, listed in `work/open_problems/readers/kames_jobs.md` (built by `python3 -I tools/transcription/kames_screens.py batches`; prompt `tools/transcription/KAMES_READ_PROMPT.md`). The resume note is `work/open_problems/RESUME_kames.md`. Here: the readings of 1761 that differ from both 1758 and 1792 (14 places, `third_*`), a sample of 50 items on the 1758 film (`sample_klt_*`), page 318 on the leaves 334-336 (misc M6), and T14.23 (misc M9).
+
 ## Checklist
 
 - [x] 0. Base: 1792 in Harris's text; witnesses 1792 (ECCO film), 1761 (OCR), 1758 (ECCO-TCP)
@@ -111,3 +120,5 @@ The main session had the 3 batches translated by Claude Sonnet (`work/kames_trac
 - [x] 5. Divergences (none: the rows are short quotations Kames names)
 - [x] 6. Glosses (212)
 - [x] 7. Changelog, catalogue, checks (`check_edition`, `check_links`, screenshots); PR by the main session
+- [x] 8. Collation of 1758 (items c58), dated by 1761; compounds at a line end
+- [ ] 9. Reader checks: third readings of 1761, sample of 50, p. 318, T14.23
