@@ -6,6 +6,10 @@
 #         archive.org's page numbers (page_numbers.json). The fourth edition is the one Hutcheson's letters cite: their footnote
 #         "P. 89" is the page the Vindication of 1724 (printed in it) gives for the same words. The OCR is not corrected. Leaves
 #         476-494 have no page number at archive.org; their pages (the Vindication, pp. 459-477) are the leaf less 17.
+#         The 31 leaves of the pages Hutcheson's footnotes cite and of the first paragraph of the Preface (2026-12-24,
+#         tools/transcription/hoc_srcpages.py): the reading of the page images (Claude Sonnet, then Claude Opus;
+#         work/hutcheson_occasional/tr/MAN25), in place of the OCR: the body and footnotes, without the running head and page
+#         number; long s as s, line-end hyphens joined, the quotation marks at the line starts dropped. Such a record has "read": true.
 #  HOB84: Hobbes, Humane Nature (London 1684), EEBO-TCP A43995 (keyed text), one record a paragraph (<p>), with the chapter.
 import json, os, re, sys, xml.etree.ElementTree as ET
 W = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'work', 'hutcheson_occasional')
@@ -29,9 +33,20 @@ for ev, el in ET.iterparse(os.path.join(d, it + '_djvu.xml'), events=('end',)):
         pages.append({'id': 'MAN25.%d' % leaf, 'text': t, 'page': pg, 'leaf': leaf,
                       'url': 'https://archive.org/details/%s/page/n%d/mode/1up' % (it, leaf)})
         el.clear()
-json.dump({'note': 'Mandeville, The Fable of the Bees, 4th ed. (London 1725): uncorrected archive.org OCR of %s, by leaf.' % it,
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from hoc_srcpages import plain
+TR = os.path.join(W, 'tr', 'MAN25'); nread = 0
+for p in pages:
+    f = os.path.join(TR, 's%04d.json' % (p['leaf'] + 1))
+    if not os.path.exists(f): continue
+    q = json.load(open(f, encoding='utf-8'))
+    assert q.get('checked'), f   # the second reading applied (hoc_apply_check.py)
+    assert p['page'] == (q['page'] or p['page']) or p['page'] == 'Preface', (p['leaf'], p['page'], q['page'])
+    p['text'] = ' '.join([plain(q['body'])] + [plain(n['text']) for n in q.get('notes', [])]); p['read'] = True; nread += 1
+json.dump({'note': 'Mandeville, The Fable of the Bees, 4th ed. (London 1725), by leaf: archive.org OCR of %s, uncorrected; the %d leaves '
+                   'with "read": true are the reading of the page images (work/hutcheson_occasional/tr/MAN25).' % (it, nread),
            'pages': pages}, open(os.path.join(OUT, 'MAN25.json'), 'w', encoding='utf-8'), ensure_ascii=False)
-print('MAN25', len(pages), 'leaves', sum(bool(p['page']) for p in pages), 'with page numbers')
+print('MAN25', len(pages), 'leaves', sum(bool(p['page']) for p in pages), 'with page numbers', nread, 'read on the images')
 
 NS = '{http://www.tei-c.org/ns/1.0}'
 root = ET.parse(os.path.join(W, 'tcp', 'A43995.xml')).getroot()

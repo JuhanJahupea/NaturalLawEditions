@@ -22,8 +22,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The *Dublin Weekly Journal* copy (Oxford, Google scan) has whited-out patches round the initials and a blank block on p. 179. The journal's lost words are counted (96 places) and give no reading in the variants layer.
 - Misprints of the prints are kept as printed ("Laughter" for "Laugher", "it would it be", "Preception", "were to to be", "at last ninety-nine", "this Pow-/is", "cal-" with the rest of "called" lost). The list is in the plan, Step 7. The line between a misprint and a slip of the transcription was drawn on the page images.
 - The Glasgow prints of 1750 and 1772 and the London print of 1774 served only as OCR check texts. Their readings are not recorded.
-- The Mandeville rows rest on archive.org's uncorrected OCR of the 1725 *Fable*. They were kept by rule on the pages Hutcheson cites and were not read against the scan.
-- The *Inquiry* rows link to the second edition (1726). The letters of 1725 quote the first edition (1725). Wording revised in 1726 cannot be told apart in the rows.
+- The Mandeville screen also takes the page after each cited page. Those pages are archive.org's uncorrected OCR; no row stands on one. The 31 cited leaves were read on the images (`hutcheson-fable-1729` 1.1, 2026-12-24).
 - In the Burnet letters' table to itself, each row's family names the writer of the earlier letter. The link button shows the edition's short name, "Hutcheson and Burnet", for every row.
 - The 26 glosses were not checked by hand. Six sources abbreviated in the text ("HOR.", "JUV.") were put back after the merge by `hoc_gloss.py`.
 - `tools/link_editions.py` was not run.

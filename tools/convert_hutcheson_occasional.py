@@ -22,8 +22,10 @@ TEXTS = {   # per edition: (siglum, text id, author, title, imprint, date, lang,
            'work/hutcheson_occasional/tcp/, not kept in the repository.', {'first': '1650'})],
     FAB: [('MAN25', 'mandeville-fable-1725', 'Bernard Mandeville', 'The Fable of the Bees: or, Private Vices, Publick Benefits. The fourth edition',
            'London: J. Tonson, 1725', '1725', 'en',
-           'archive.org OCR of the 1725 print (bim_eighteenth-century_the-fable-of-the-bees-o_mandeville-bernard_1725), uncorrected, cut by '
-           'leaf by tools/transcription/hoc_sources.py; saved in work/hutcheson_occasional/ia/, not kept in the repository.', {'first': '1714'})],
+           'The 1725 print (ECCO film, archive.org bim_eighteenth-century_the-fable-of-the-bees-o_mandeville-bernard_1725), one record a leaf '
+           '(tools/transcription/hoc_sources.py): the 31 leaves of the pages the footnotes cite and of the first paragraph of the Preface read '
+           "on the page images (Claude Sonnet, then Claude Opus; tools/transcription/hoc_srcpages.py), the rest archive.org's uncorrected "
+           'OCR; kept in work/hutcheson_occasional/, not in the repository.', {'first': '1714'})],
     BUR: [CIC_T,
           ('INQ26', 'hutcheson-inquiry-1726', 'Francis Hutcheson', 'An Inquiry into the Original of our Ideas of Beauty and Virtue', 'London 1726, 2nd ed.',
            '1726', 'en', 'The hutcheson-inquiry-1726 edition of this collection.', {'first': '1725'}),
@@ -127,6 +129,9 @@ def convert(ed):
             if f['key'] not in [x['key'] for x in fams]: fams.append(f)
     if fams: MAN['reuse'] = {'baseTag': 'Hutcheson' if ed != BUR else 'Letters', 'sourceLabel': 'source', 'families': fams}
     else: MAN.pop('reuse', None)
+    if ed == BUR and fams:   # the rows against the Inquiry (1726) carry the words of its first edition (1725): tools/transcription/hoc_reuse.py
+        MAN['reuse']['earliest'] = {'witnessLabels': {'Hutcheson, Inquiry 1725': 'the first edition of the Inquiry (London 1725)'},
+                                    'showReason': True}
     gf = os.path.join(OUT, 'layers', 'glosses.json')
     if os.path.exists(gf):   # the glosses of tools/transcription/sys_gloss.py merge (work/hutcheson_occasional/gloss/<key>)
         G = load(gf)['items']

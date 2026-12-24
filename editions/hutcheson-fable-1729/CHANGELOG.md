@@ -2,6 +2,15 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-24)
+
+Built by the same scripts, with `tools/transcription/hoc_srcpages.py` and the rerun of `hoc_sources.py` and `hoc_reuse.py`. The text and the layers are unchanged.
+
+- Reuse against Mandeville's *Fable of the Bees* (4th ed., London 1725): the source was archive.org's uncorrected OCR. The 29 pages Hutcheson's footnotes cite and the first two leaves of the Preface (31 leaves of the ECCO film) were transcribed from the page images by Claude Sonnet and read again by Claude Opus. The second reading made 2 changes: letters the first reader had supplied from the sense are marked doubtful. This reading replaces the OCR of these leaves in the source, and the screen ran again on it.
+- The same 15 rows stand at the same places. Four are longer, because the OCR had broken the runs: p. 89 (11 to 20 words), p. 234 (4 to 6), p. 77 (4 to 5), p. 149 (15 to 24). Two sources had OCR slips and are corrected: p. 145 "Self- love", p. 467 "Disguises ;". Every source passage is now the print's words. No run needed a new judgement.
+- The rule also screens the page after each cited page. Those pages remain OCR. No row stands on one.
+- The table's text layer and the catalogue entry of `mandeville-fable-1725` describe the new source.
+
 ## 1.0 (2026-12-23)
 
 First version. Built by `tools/transcription/hoc_data.py`, `hoc_variants.py`, `hoc_edition.py` and `tools/convert_hutcheson_occasional.py`. The plan for this edition and three others made from Liberty Fund's *Correspondence and Occasional Writings* (rank 41) is `editions/hutcheson-laughter-1729/provenance/PLAN.md`.

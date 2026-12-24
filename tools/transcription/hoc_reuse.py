@@ -130,6 +130,11 @@ if '--write' not in sys.argv:
 #  text found in both (Juvenal in Cumberland and Turnbull, Horace and Hudibras in Kames); rows towards later texts (Turnbull's
 #  Principles 1740 and Observations 1742, Hutcheson's System 1755, Kames, Mackintosh); four-word phrases ("three or four hundred
 #  Pounds", "Lawyers, Attorneys, Physicians, Surgeons").
+#  2026-12-24 (open problems 2.5 and 2.6, tools/transcription/hoc_srcpages.py): the 31 pages of the Fable the footnotes cite (and
+#  the first paragraph of the Preface) were read on the page images (Claude Sonnet, then Claude Opus); MAN25.json takes that
+#  reading in place of the OCR, and the screen ran again on it. The same 15 rows: four are longer by the words the OCR had broken,
+#  and the sources of all are the print's words. The rows against the Inquiry carry the words of its first edition (London
+#  1725), read on the film, as their earliest witness (INQ25 below).
 #  Not written here: Hutcheson's Illustrations on the Moral Sense (in the Passions, 1728, section I) reuse his letter 6 to Burnet:
 #  those rows belong to hutcheson-passions-1728, the later text. --write lists them in
 #  work/hutcheson_occasional/reuse/passions_suggested.json.
@@ -175,8 +180,40 @@ MAN_DROP = {('N.47.4', '472', 'all this, and much more')}   # p. 472 is cited fo
 SUGGEST = {('L.6.2', 'IV.1.2'), ('L.6.3', 'IV.1.2'), ('L.6.4', 'IV.1.7'), ('L.6.7', 'IV.1.10'), ('L.6.9', 'IV.1.12'), ('L.6.11', 'IV.1.15'),
            ('L.6.13', 'IV.1.14'), ('L.6.13', 'IV.1.24'), ('L.6.6', 'IV.1.24'), ('L.6.14', 'IV.1.36')}
 RV_READ = 'Read in the screen printout, both passages: '
-RV_RULE = ('Kept by rule: a run on a page that the footnote cites (or the Preface the text names); the runs were read in a listing, '
-           'not against the scan. ')
+RV_RULE = ('Kept by rule: a run on a page that the footnote cites (or the Preface the text names); the source is the reading of the '
+           'page image (work/hutcheson_occasional/tr/MAN25). ')
+DATE = {'mandeville-fable-1725': '2026-12-24', INQ: '2026-12-24'}   # the tables changed on 2026-12-24; the others stay of 2026-12-23
+# INQ25: the first edition of the Inquiry (London 1725), which the letters of 1725 quote; the table's text is the second (1726).
+# tools/transcription/hoc_srcpages.py align reads the 1725 words of each row (work/hutcheson_occasional/inq25/readings.json).
+INQ25_ID = 'bim_eighteenth-century_an-inquiry-into-the-orig_hutcheson-francis_1725'
+INQ25_WITNESS = 'Hutcheson, Inquiry 1725'   # the heritage graph's lane: "Hutcheson, Inquiry", 1725 (viewer/app.js wnode)
+
+
+def inq25(rd):
+    """The row's earliest witness and its link: the 1725 words and where they differ from 1726."""
+    pg = [x for x in rd['pages'] if x]
+    loc = 'contents' if pg == ['contents'] else ('p. %s' % pg[0] if len(pg) == 1 else 'pp. %s–%s' % (pg[0], pg[-1]))
+    q = lambda t: '"%s"' % t
+    who = {'1725': 'the letter reads as 1725', '1726': 'the letter reads as 1726', 'both': 'the letter reads as both'}
+    W_ = lambda t: [w for w, _, _ in toks(t)]
+
+    def place(d):
+        a, b = d['1725'], d['1726']; wa, wb = W_(a), W_(b)
+        if len(wb) > len(wa) + 6 and wb[:len(wa)] == wa:   # a passage of 1726 that 1725 has not: name it, not the word before
+            extra = b[toks(b)[len(wa)][1]:].lstrip('. ,;')
+            txt = 'lacks %s' % q(extra)
+        else: txt = 'reads %s for %s%s' % (q(a), q(b), ', a spelling' if d['kind'] == 'spelling' else '')
+        return '%s (%s)' % (txt, who.get(d['letter']) or 'the letter reads %s' % q(d.get('letterWords', '')))
+    if not rd['diffs']:
+        why = 'The first edition (London 1725, %s) has the same words and spelling; capitals and stops were not compared.' % loc
+    else:
+        nw = sum(d['kind'] == 'words' for d in rd['diffs'])
+        why = ('The first edition (London 1725, %s) %s. %s' % (loc, '; '.join(place(d) for d in rd['diffs']),
+               ('The words of this row were revised in 1726.' if nw else 'Only the spelling differs.')))
+    ew = {'witness': INQ25_WITNESS, 'locus': loc, 'passage': rd['passage1725'],
+          'reason': why + ' Read on the film of 1725 (archive.org %s; Claude Sonnet, then Claude Opus).' % INQ25_ID}
+    link = ['1725, %s' % loc, 'https://archive.org/details/%s/page/n%d/mode/1up' % (INQ25_ID, rd['leaves'][0])]
+    return ew, link
 
 if '--write' in sys.argv:
     MAN = {p['id']: p for p in json.load(open(os.path.join(W, 'sources', 'MAN25.json')))['pages']}
@@ -200,7 +237,8 @@ if '--write' in sys.argv:
             r = mk(n); r.update({'id': 0, 'unit': uid, 'at': [[part, a0, a1]], 'page': '', 'inNote': part.startswith('n'),
                                  'status': 'match', 'step': 'S', 'passage': a[a0:a1]})
             r['source'] = r.pop('_src')[b0:b1]
-            r['review'] = {'step': 'K', 'verdict': 'keep', 'confidence': r['confidence'], 'reason': r.pop('_rv'), 'date': '2026-12-23'}
+            r['review'] = {'step': 'K', 'verdict': 'keep', 'confidence': r['confidence'], 'reason': r.pop('_rv'),
+                           'date': '2026-12-24' if out == 'mandeville-fable-1725' else '2026-12-23'}
             rows[(ed, out)].append(r)
 
     # (1) Mandeville: the pages the footnotes cite, compared whole
@@ -214,7 +252,8 @@ if '--write' in sys.argv:
                 why = ("Hutcheson's footnote cites p. %d." % pg) if pg else 'Hutcheson quotes "the first Paragraph of his Preface".'
                 return {'family': 'M', 'work': 'Mandeville, The Fable of the Bees (4th ed., London 1725)', 'locus': loc,
                         'label': 'quotation', 'confidence': 0.9 if n >= 6 else 0.8, 'links': [['archive.org', p['url']]],
-                        'reason': '%d words of the Fable of the Bees, %s (uncorrected OCR). %s' % (n, loc, why), '_src': p['text'],
+                        'reason': '%d words of the Fable of the Bees, %s (%s). %s' % (n, loc, 'read on the page image' if p.get('read') else 'uncorrected OCR', why),
+                        '_src': p['text'],
                         '_rv': RV_RULE + why}
             found = [r for r in runs(FAB, u['id'], p['text']) if (u['id'], p['page'], u['text'][r[1]:r[2]]) not in MAN_DROP]
             add(FAB, 'mandeville-fable-1725', u['id'], found, 4, mk)
@@ -250,14 +289,20 @@ if '--write' in sys.argv:
                   'For the Fable of the Bees, the pages the footnotes cite are compared whole.',
              'K': 'Verdict by Claude Opus on the printed candidates, keep or drop; the Fable rows kept by rule (a run on a cited page)'}
     LAYER = {'cicero-latin': 'Perseus Digital Library (TEI, CC BY-SA 4.0) (tools/transcription/latin_sources.py).',
-             'mandeville-fable-1725': 'archive.org OCR of the 1725 print (bim_eighteenth-century_the-fable-of-the-bees-o_mandeville-bernard_1725), '
-                                      'uncorrected, one record a leaf (tools/transcription/hoc_sources.py); kept in work/hutcheson_occasional/, not in the repository.',
+             'mandeville-fable-1725': 'The 1725 print (ECCO film, archive.org bim_eighteenth-century_the-fable-of-the-bees-o_mandeville-bernard_1725), '
+                                      'one record a leaf (tools/transcription/hoc_sources.py): the 31 leaves of the pages the footnotes cite and of '
+                                      'the first paragraph of the Preface read on the page images (Claude Sonnet, then Claude Opus; '
+                                      'tools/transcription/hoc_srcpages.py), the rest archive.org\'s uncorrected OCR; kept in '
+                                      'work/hutcheson_occasional/, not in the repository.',
              'hobbes-humane-nature-1684': 'EEBO-TCP A43995: the keyed text of London 1684 (CC0), one record a paragraph (tools/transcription/hoc_sources.py); '
                                           'kept in work/hutcheson_occasional/tcp/, not in the repository.'}
     DESC = {'cicero-latin': 'The motto of the title page, from Cicero.',
             'mandeville-fable-1725': "Hutcheson's quotations of the Fable of the Bees, at the pages his footnotes cite.",
             'hobbes-humane-nature-1684': "Hutcheson's quotation of Hobbes's account of laughter.",
-            INQ: "The letters' quotations of Hutcheson's Inquiry, and Hutcheson's repetition of its argument.",
+            INQ: ("The letters' quotations of Hutcheson's Inquiry, and Hutcheson's repetition of its argument. The source passages are "
+                  "the second edition (1726), the edition the collection holds; the letters of 1725 quote the first (London 1725). Each row "
+                  "gives the words of the first edition as its earliest witness, read on the film of 1725, and says where 1725 and 1726 "
+                  "differ and whose words the letter has there."),
             BUR: 'The letters quote one another: each row stands in the later letter and names the earlier one; its family is the writer of '
                  'the earlier letter (H Hutcheson, G Burnet, P Philopatris).'}
     SL = {'cicero-latin': 'source (Cicero)', 'mandeville-fable-1725': 'source (Mandeville)', 'hobbes-humane-nature-1684': 'source (Hobbes)',
@@ -267,7 +312,13 @@ if '--write' in sys.argv:
         ORDER = {u['id']: i for i, u in enumerate(TXT[ed])}
         R.sort(key=lambda r: (ORDER[r['unit']], r['at'][0][0] != 't', r['at'][0][0], r['at'][0][1]))
         for i, r in enumerate(R): r['id'] = BASE[tid] + i
-        P = {'format': 'nle-pass/1', 'edition': ed, 'text': tid, 'date': '2026-12-23',
+        if tid == INQ:   # the 1725 words of each row (tools/transcription/hoc_srcpages.py align)
+            RD = {(x['unit'], x['toUnit'], x['source']): x for x in json.load(open(os.path.join(W, 'inq25', 'readings.json'), encoding='utf-8'))['rows']}
+            for r in R:
+                ew, link = inq25(RD.pop((r['unit'], r['toUnit'], r['source'])))
+                r['earliest'] = ew; r['links'] = r['links'] + [link]
+            assert not RD, list(RD)
+        P = {'format': 'nle-pass/1', 'edition': ed, 'text': tid, 'date': DATE.get(tid, '2026-12-23'),
              'textLayer': LAYER.get(tid, "The collection's edition %s (editions/%s/text.json)." % (tid, tid)),
              'table': {'pass': 'editions/%s/passes/%s.json' % (ed, tid), 'steps': STEPS,
                        'description': DESC[tid] + ' status match: confidence >= 0.5.', 'sourceLabel': SL[tid]},
