@@ -91,6 +91,10 @@ body.resizing{user-select:none;cursor:col-resize}
 .page{max-width:68ch;margin:0 auto}
 .chead{font:13px var(--ui);color:var(--mut);letter-spacing:.06em;text-transform:uppercase}
 .ctitle{font:28px/1.25 var(--display);margin:4px 0 22px;text-wrap:balance}
+/* headings: one with something to show (translation, notes, layer items) opens its panel; a book's heading stands above the chapter's */
+.sh.hsh{margin:0}.sh.hb{margin-bottom:12px}.bhd{font:17px/1.35 var(--display);color:var(--fg);flex:1 1 20em;text-wrap:balance}
+.ctitle,.hd{scroll-margin-top:120px}.hd{cursor:pointer}.hd:hover{color:var(--accent)}.hd.sel{background:var(--paper);box-shadow:0 0 0 8px var(--paper)}
+.q.hdc div{margin:1px 0}
 .tp{margin:0 0 34px;padding-bottom:24px;border-bottom:1px solid var(--line)}
 .tpg{display:grid;grid-template-columns:minmax(0,1fr) 200px;gap:20px;align-items:start;margin-top:10px}
 .tpt{container-type:inline-size;text-align:center;font-family:var(--text);line-height:1.4;min-width:0}

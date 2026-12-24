@@ -110,7 +110,9 @@ function build(T,data,tables,incoming){
   const en=EN[u.id];if(en){s.en={s:en.sents,g:en.align,p:en.page,f:en.flags||[],n:en.notes||[]};s.fs=en.fr}
   Object.defineProperty(s,'_u',{value:u,enumerable:false});Object.defineProperty(s,'_mk',{value:marks[u.id]||{},enumerable:false});
   SEC.push(s);byId[s.id]=s});
- SEC.forEach(s=>{if(s.kind==='heading')return;const d=DIVS[s.book]||{};const k=d.chapters?s.book+'.'+s.chap:s.book;let c=CH[CH.length-1];if(!c||c.key!==k){c={key:k,book:s.book,chap:s.chap,secs:[]};CH.push(c)}c.secs.push(s);chOf[s.id]=c});
+ SEC.forEach(s=>{if(s.kind==='heading')return;const k=keyOf(s);let c=CH[CH.length-1];if(!c||c.key!==k){c={key:k,book:s.book,chap:s.chap,secs:[]};CH.push(c)}c.secs.push(s);chOf[s.id]=c});
+ // headings: not in a chapter's units (secs), but in its hds: the chapter of their own key, else the chapter of the unit after them (a book's heading)
+ let hp=[];const put=(h,c)=>{(c.hds=c.hds||[]).push(h);chOf[h.id]=c};SEC.forEach(s=>{if(s.kind!=='heading'){hp.forEach(h=>put(h,chOf[s.id]));hp=[];return}const c=CH.find(x=>x.key===keyOf(s));if(c)put(s,c);else hp.push(s)});
  st={src:true,pos:false,att:true,layers:{},fams:Object.fromEntries(FAMS.map(f=>[f[0],true])),boff:{},chap:null,sel:null,fold:false,focus:'orig'};
  LAYS.forEach(l=>{if(l.kind==='reuse'){if(l.default===false)st.fams[l.family]=false}else st.layers[l.id]=l.default!==false});
  try{const s=JSON.parse(localStorage.getItem('nle:'+ED)||'{}');Object.assign(st,s,{fams:Object.assign(st.fams,s.fams||{}),layers:Object.assign(st.layers,s.layers||{}),boff:s.boff&&typeof s.boff==='object'?s.boff:{}})}catch(e){}
@@ -123,7 +125,7 @@ const ORIG=()=>LANG[(edEntry(ED)||{}).lang]||'Original';
 const enLabel=()=>(LAY.translation||{}).label||'English';
 // unit labels from the id and the manifest's divisions: <div>.<n> or <div>.<chap>.<n>
 function unitLabel(man,id){const p=id.split('.'),d=man&&man._divs[p[0]];return d?fill(p.length>2&&p[1]==='0'&&d.introLabel||d.unitLabel,{n:p[p.length-1],chap:p.length>2?p[1]:''}):id}
-const lbl=id=>unitLabel(M,id);
+const lbl=id=>byId[id]&&byId[id].kind==='heading'?hdName(byId[id])+', heading':unitLabel(M,id);
 // the surname of a source text's author, from the catalogue
 const textShort=id=>{const t=(CAT.texts||[]).find(x=>x.id===id)||edEntry(id)||{};return t.authorShort||String(t.author||id).split(' ').pop()};
 // a source text that repeats a unit of an edition: link to that unit
@@ -144,6 +146,8 @@ const visDiv=d=>layerOn('comments')&&dvPass(d);
 const shown=r=>r.status!=='rejected'&&((r.status==='match'&&r.label!=='commonplace')||st.pos)&&(st.att||!isAtt(r));
 const visIn=r=>st.src&&shown(r);
 const ctitle=c=>{const d=DIVS[c.book]||{};return d.chapters?(TITLES[c.key]||''):(d.chapterTitle||'')};
+// the chapter key of a unit: <div>.<chap>, or <div> for a division without chapters
+const keyOf=s=>(DIVS[s.book]||{}).chapters?s.book+'.'+s.chap:s.book;
 const visRow=r=>st.src&&st.fams[r.fam]&&!st.boff[bkey(r.fam,r.book)]&&shown(r);
 function famDots(s){const c={};(rowsBySec[s.id]||[]).filter(visRow).forEach(r=>c[r.fam]=(c[r.fam]||0)+1);return FAMS.filter(f=>c[f[0]]).map(f=>`<span style="--c:var(--f${f[0]})" title="${esc(f[1])}: ${c[f[0]]}">${f[0]} ${c[f[0]]}</span>`).join('')}
 // edition menu
@@ -160,10 +164,10 @@ function tpHTML(p){const L=p.lines.map(([t,c])=>c==='rule'?'<hr class="tpr">':`<
 function rail(){let h='',last='',lastL='';CH.forEach(c=>{const tp=tpBefore(c.secs[0].id);if(c.book!==last){if(tp)h+=`<a class="tpl" href="#title-${esc(tp.vol)}">${esc(tpLabel(tp))}</a>`;if(DIVS[c.book].label!==lastL)h+=`<h3>${esc(DIVS[c.book].label)}</h3>`;last=c.book;lastL=DIVS[c.book].label}else if(tp)h+=`<a class="tpl" href="#title-${esc(tp.vol)}">${esc(tpLabel(tp))}</a>`
  const t=ctitle(c);h+=`<a href="#${c.secs[0].id}" data-ch="${c.key}" data-t="${esc(t)}"><span class="n">${DIVS[c.book].chapters&&DIVS[c.book].chapterNumbers!==false?(c.chap==='0'?DIVS[c.book].introWord||'':'ch. '+c.chap):''}</span><span>${esc(t)}</span><span class="meter"><b></b></span><span class="skm"></span></a>`;
  if(DIVS[c.book].railUnits)h+=c.secs.map(s=>`<a class="ru" href="#${s.id}" data-u="${s.id}"><span class="n">${s.para&&s.para!='0'?esc(DIVS[c.book].unitMark||'')+' '+s.para:''}</span><span>${esc(incipit(s))}</span><span class="meter"><b></b></span></a>`).join('')});$('rail').innerHTML=h;meters()}
-// the opening words of a unit, after its printed number; a paragraph break (para offsets, no character in the text) counts as a space
+// a unit's text on one line, and its opening words after its printed number; a paragraph break (para offsets, no character in the text) counts as a space
 const incCache={};
-function incipit(s){if(incCache[s.id]===undefined){const d=document.createElement('div');d.innerHTML=s.html;d.querySelectorAll('.old,.pb').forEach(x=>x.remove());d.querySelectorAll('.para').forEach(x=>x.replaceWith(' '));
- const t=d.textContent.replace(/^\s*\d+\s*\.\s*/,'').replace(/\s+/g,' ').trim();incCache[s.id]=t.length>48?t.slice(0,48).replace(/\s\S*$/,'')+' …':t}return incCache[s.id]}
+function flatText(s){const d=document.createElement('div');d.innerHTML=s.html;d.querySelectorAll('.old,.pb').forEach(x=>x.remove());d.querySelectorAll('.para').forEach(x=>x.replaceWith(' '));return d.textContent.replace(/\s+/g,' ').trim()}
+function incipit(s){if(incCache[s.id]===undefined){const t=flatText(s).replace(/^\d+\s*\.\s*/,'');incCache[s.id]=t.length>48?t.slice(0,48).replace(/\s\S*$/,'')+' …':t}return incCache[s.id]}
 const secOn=s=>(rowsBySec[s.id]||[]).some(visRow)||(s.div||[]).some(visDiv)||(layerOn('variants')&&(s.vars||[]).length>0);
 // characters of a unit (text and notes) under the rows the filters show
 function cover(s){const P={};(rowsBySec[s.id]||[]).filter(visRow).forEach(r=>r.at.forEach(([p,a,b])=>(P[p]=P[p]||[]).push([a,b])));let n=0;
@@ -244,17 +248,34 @@ function secHTML(s){const vars=s.vars||[];const unplaced=vars.filter(v=>!v.place
 function rinHTML(s){const inc=[...new Set((IN[s.id]||[]).filter(visIn).map(r=>r.from+'#'+r.sec))];return inc.length?`reused in ${inc.map(x=>{const [e,u]=x.split('#');return xref(e,u)}).join(', ')}`:''}
 // a unit's notes in the original, with their marks
 const frNotes=s=>s.notes.length?`<div class="notes">${s.notes.map(n=>`<div class="note${n.added?' added':''}"><span class="mk">${esc(n.mark)}</span>${n.html}</div>`).join('')}</div>`:'';
+// headings (kind "heading"): the chapter's title, or a line above it for a book's heading. They are not §§: no meters, unit counts
+// or search hits. One with something to show (a translation, notes, layer items, rows) opens its panel: the heading in full.
+const hdHas=s=>!!(s.en||s.notes.length||(s.div||[]).length||(s.gl||[]).length||s.vars.length||rowsBySec[s.id]||IN[s.id]);
+// a heading's English: t, the sentences aligned with the original (the title); r, the others (Kennett's CONTENTS), one per line
+const hdEN=s=>{if(!s.en)return null;const S=enSents(s).S,a=new Set(s.en.g.filter(g=>g[0].length).flatMap(g=>g[1]));return {t:S.filter((x,j)=>a.has(j)).join(' '),r:S.filter((x,j)=>!a.has(j))}};
+const hdName=s=>{const d=DIVS[s.book]||{};return String(d.label||s.book).split(' · ')[0]+(!d.chapters||d.chapterNumbers===false||!s.chap||s.chap==='0'?'':', '+(d.chapterWord||V.chapterWord||'ch.')+' '+s.chap)};
+const hdTools=h=>`<button class="dots" data-s="${h.id}" aria-label="Show sources for the heading">${famDots(h)}</button>${h.en&&h.en.f.length&&LAY.tflags?`<button class="tfc" data-hd="${h.id}" title="${esc(LAY.tflags.label)}: ${h.en.f.length}">Tr ${h.en.f.length}</button>`:''}<span class="tools">${h.en?`<button data-hd="${h.id}">${esc(FOC()==='en'?ORIG():enLabel())}</button>`:h.notes.length?`<button data-hd="${h.id}">Notes</button>`:''}<button data-link="${h.id}">Link</button></span>`;
+function hdPanel(s){const E=hdEN(s),o=ORIG(),L=enLabel(),F=s.en?s.en.f:[],N=s.en?s.en.n.filter(x=>x.trim()):[],P=k=>F.map(f=>({ph:f[k],sev:f.sev,type:tfType(f.type),note:f.note}));
+ return `<div class="q src"><small>${esc(o)}</small>${markPhrase(flatText(s),P('fr'))}</div>`+(E&&E.t?`<div class="q en" lang="en"><small>${esc(L)}${s.en.p?', p. '+esc(s.en.p):''}</small>${markPhrase(E.t,P('en'))}</div>`:'')+
+  (E&&E.r.length?`<div class="q en hdc" lang="en"><small>${esc(L)}, with no ${esc(o)}</small>${E.r.map(x=>`<div>${esc(x)}</div>`).join('')}</div>`:'')+F.map(tflHTML).join('')+
+  (N.length?`<h3 class="ph">${esc(L)} notes</h3><div class="notes" lang="en">${N.map(x=>`<div class="note">${esc(x)}</div>`).join('')}</div>`:'')+
+  (s.notes.length?`<h3 class="ph">Notes</h3><div class="notes">${s._u.notes.map(n=>`<div class="note"><span class="mk">${esc(n.mark)}</span>${esc(n.text)}</div>`).join('')}</div>`:'')+
+  (s.div||[]).filter(visDiv).map(dvCard).join('')+(layerOn('glosses')?(s.gl||[]).map(g=>glCard(g)).join(''):'')}
 function glLead(t){const w=t.split(/\s+/);return w.length>8?w.slice(0,6).join(' ')+' …':t}
 function layerClasses(){const p=$('page');p.classList.toggle('nogl',!layerOn('glosses'));p.classList.toggle('chg',layerOn('variants'));p.classList.toggle('nodiv',!layerOn('comments'));p.classList.toggle('noen',!layerOn('translation'));p.classList.toggle('notf',!layerOn('tflags'))}
 function show(chKey,target,keep){const c=CH.find(x=>x.key===chKey)||CH[0];st.chap=c.key;save();
  document.querySelectorAll('.rail a').forEach(a=>a.classList.toggle('on',a.dataset.ch===c.key));
  const d=DIVS[c.book]||{};const t=d.pageTitle||ctitle(c);
- const nr=c.secs.reduce((a,s)=>a+(rowsBySec[s.id]||[]).filter(visRow).length,0);
+ const hs=c.hds||[],th=hs.find(h=>keyOf(h)===c.key),ht=th&&hdHas(th),hT=h=>FOC()==='en'&&(hdEN(h)||{}).t;
+ const nr=[...hs,...c.secs].reduce((a,s)=>a+(rowsBySec[s.id]||[]).filter(visRow).length,0);
  const enNote=FOC()==='en'?`<p class="lsub ennote">${esc(enLabel())}: ${esc(String(LAY.translation.panelNote||'').replace(/,?\s*p\.\s*\{page\}/,''))} The marks of the original are carried over by that alignment and placed in proportion inside each aligned group of sentences: their ends are approximate.</p>`:'';
- const h=`<div class="chead">${esc(d.label)}${d.chapters&&d.chapterNumbers!==false?' · '+(c.chap==='0'?esc(d.introWord||''):esc(d.chapterWord||V.chapterWord)+' '+c.chap):''}</div><h1 class="ctitle">${esc(t)}</h1>${enNote}${nr?`<p class="lsub"><a href="?ed=${encodeURIComponent(ED)}&view=list&ch=${encodeURIComponent(c.key)}" data-chlist="${esc(c.key)}">${nr} reuse rows in this chapter, as a list</a></p>`:''}`+c.secs.map((s,i)=>{const tp=i?tpBefore(s.id):null;return (tp?tpHTML(tp):'')+secHTML(s)}).join('');
+ // headings: a book's heading with something to show stands above the chapter's; the chapter's own is its title (in the English focus, its English title)
+ const hA=h=>` id="${h.id}"${hdHas(h)?` data-hd="${h.id}" title="Open the heading in the side panel"`:''}${hT(h)?' lang="en"':''}`,ch=`${esc(d.label)}${d.chapters&&d.chapterNumbers!==false?' · '+(c.chap==='0'?esc(d.introWord||''):esc(d.chapterWord||V.chapterWord)+' '+c.chap):''}`;
+ const h=hs.filter(x=>x!==th&&hdHas(x)).map(x=>`<div class="sh hsh hb"><span class="bhd hd"${hA(x)}>${esc(hT(x)||flatText(x))}</span>${hdTools(x)}</div>`).join('')+(ht?`<div class="sh hsh"><span class="chead">${ch}</span>${hdTools(th)}</div>`:`<div class="chead">${ch}</div>`)+
+  `<h1 class="ctitle${ht?' hd':''}"${th?hA(th):''}>${esc(th&&hT(th)||t)}</h1>${enNote}${nr?`<p class="lsub"><a href="?ed=${encodeURIComponent(ED)}&view=list&ch=${encodeURIComponent(c.key)}" data-chlist="${esc(c.key)}">${nr} reuse rows in this chapter, as a list</a></p>`:''}`+c.secs.map((s,i)=>{const tp=i?tpBefore(s.id):null;return (tp?tpHTML(tp):'')+secHTML(s)}).join('');
  const tp0=tpBefore(c.secs[0].id);
  $('page').innerHTML=(tp0?tpHTML(tp0):'')+h;layerClasses();applyFilters();pbLinks();
- if(target){const el=$(target);if(el){el.scrollIntoView({block:'start'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1300);if(!keep)select(target)}}else $('read').scrollTop=0;
+ const el=target&&$(target);if(el){el.scrollIntoView({block:'start'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1300)}else $('read').scrollTop=0;if(target&&!keep&&byId[target])select(target);
  if(narrowR())$('rail').dataset.open='false'}
 function applyFilters(){if(VIEW==='list')listView();document.querySelectorAll('#page .u').forEach(u=>{const ids=u.dataset.m.split(',').map(Number).filter(i=>visRow(ROWS[i]));u.classList.toggle('off',!ids.length);u.classList.toggle('multi',new Set(ids.map(i=>ROWS[i].fam)).size>1);u.classList.toggle('poss',ids.length>0&&ids.every(i=>ROWS[i].status!=='match'||ROWS[i].label==='commonplace'));u.classList.toggle('att',ids.length>0&&ids.every(i=>isAtt(ROWS[i])));if(ids.length)u.style.setProperty('--c',`var(--f${ROWS[ids[0]].fam})`)});
  document.querySelectorAll('#page .dots').forEach(b=>b.innerHTML=famDots(byId[b.dataset.s]));
@@ -284,7 +305,7 @@ const varCard=v=>{const LV=LAY.variants||{};return `<div class="m" style="--c:va
 const glCard=(g,hl,fold)=>`<div class="m${hl?' hl':''}${fold?' fold':''}"><div class="mh"${mhAttr(fold)}><b>${esc(LANG[g.lang]||g.lang)}</b>${g.source?`<span>${esc(g.source)}</span>`:''}</div><div class="q"><small>${esc(LANG[g.lang]||g.lang)}</small><i lang="${esc(g.lang)}">${esc(g.text)}</i></div><div class="q src"><small>English</small>${esc(g.translation)}</div>${g.note?`<div class="why">${esc(g.note)}</div>`:''}</div>`;
 // fold or unfold every card in the panel
 const foldBar=n=>n>1?`<div class="pfold"><button class="lnk" data-fold="1">Fold all</button> · <button class="lnk" data-fold="0">Unfold all</button></div>`:'';
-function select(sid,ids,gid,glAll){const s=byId[sid];if(!s)return;st.sel=sid;save();document.querySelectorAll('.sec.sel').forEach(e=>e.classList.remove('sel'));const el=$(sid);if(el)el.classList.add('sel');
+function select(sid,ids,gid,glAll){const s=byId[sid];if(!s)return;st.sel=sid;save();document.querySelectorAll('#page .sel').forEach(e=>e.classList.remove('sel'));const el=$(sid);if(el)el.classList.add('sel');
  const g=gid&&(s.gl||[]).find(x=>x.id===gid)||null,focus=(ids&&ids.length)||!!g;
  const all=(rowsBySec[sid]||[]).filter(visRow);
  const rs=(focus?all.filter(r=>(ids||[]).includes(r.id)):all).sort((a,b)=>b.conf-a.conf);
@@ -302,8 +323,9 @@ function select(sid,ids,gid,glAll){const s=byId[sid];if(!s)return;st.sel=sid;sav
  const GLL=(LAY.glosses||{}).label||'Translations',gn=(s.gl||[]).length,gs=g?(glAll?[g,...s.gl.filter(x=>x!==g)]:[g]):[];
  const gh=g?(rs.length?`<h3 class="ph">${esc(GLL)}</h3>`:'')+gs.map((x,i)=>glCard(x,glAll&&!i)).join('')+(!glAll&&gn>1?`<p><button class="btn" data-glall="${esc(g.id)}">All ${gn} ${esc(GLL.toLowerCase())} in this section</button></p>`:''):'';
  const span=at=>Math.min(...(at||[]).map(([,a,b])=>b-a)),gFirst=g&&(!rs.length||span(g.at)<=Math.min(...rs.map(r=>span(r.at))));
- const rh=g&&rs.length?'<h3 class="ph">Reuse</h3>':'';
- panel(`<h2>${lbl(s.id)}</h2><div class="sub">${esc(s.margin)}</div>${foldBar(rs.length+gs.length+(focus?0:layerOn('variants')?(s.vars||[]).length:0))}${gFirst?gh:''}${rs.length?rh+cards:g?'':'<p class="empty">No source shown for this section with the current filters.</p>'}${more}${hidden?`<p class="empty">${hidden} more hidden by filters (possible matches, commonplaces, attributed rows, or a source or layer switched off).</p>`:''}${g&&!gFirst?gh:''}${focus?'':vars}${inH}`);
+ // a heading: its text, translation, notes and layer items above its rows
+ const H=s.kind==='heading',rh=(g||H)&&rs.length?'<h3 class="ph">Reuse</h3>':'';
+ panel(`<h2>${H?esc(hdName(s)):lbl(s.id)}</h2><div class="sub">${H?'Heading':esc(s.margin)}</div>${H&&!focus?hdPanel(s):''}${foldBar(rs.length+gs.length+(focus?0:layerOn('variants')?(s.vars||[]).length:0))}${gFirst?gh:''}${rs.length?rh+cards:g||H?'':'<p class="empty">No source shown for this section with the current filters.</p>'}${more}${hidden?`<p class="empty">${hidden} more hidden by filters (possible matches, commonplaces, attributed rows, or a source or layer switched off).</p>`:''}${g&&!gFirst?gh:''}${focus?'':vars}${inH}`);
  if(narrowP()&&(ids||g))$('panel').dataset.open='true'}
 function panel(h){$('panel').innerHTML=`<button class="btn only-narrow" data-close style="float:right">Close</button>${h}${verLine()}`;$('panel').scrollTop=0}
 // the edition's version, at the foot of every panel
@@ -447,6 +469,7 @@ function itemPanel(tab,x){const read=u=>`<a href="#${u}">Read ${esc(lbl(u))} in 
 function resort(th){const tb=th.closest('table'),id=tb.dataset.t,t=TBL[id],c=th.dataset.sort;if(t.sort===c)t.dir=-t.dir;else{t.sort=c;t.dir=1}tb.outerHTML=rowsTable(id,t.rows,t.cols)}
 // translation layer
 const tfType=t=>({mistranslation:'Mistranslation',shift:'Shift',omission:'Omission',addition:'Addition',terminology:'Term','false friend':'False friend'}[t]||String(t||'').replace(/^./,c=>c.toUpperCase()));
+const tflHTML=f=>`<div class="tfl"><b>${tfType(f.type)}${f.sev>=3?' · major':''}</b> · <i>${esc(f.fr)}</i>${f.en?` → “${esc(f.en)}”`:' → (not translated)'}. ${esc(f.note)}</div>`;
 let enMode='tr';try{enMode=localStorage.getItem('nleEnMode')||'tr'}catch(e){}
 function txOffset(tx,node,off){const w=document.createTreeWalker(tx,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('.old,.pb')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});let pos=0,n;
  if(node.nodeType!==3){const r=document.createRange();r.setStart(tx,0);r.setEnd(node,off);const f=r.cloneContents();const d=document.createElement('div');d.appendChild(f);d.querySelectorAll('.old,.pb').forEach(x=>x.remove());return d.textContent.length}
@@ -463,7 +486,7 @@ function showEN(sid,idx,extra){const s=byId[sid];if(!s||!s.en)return;const E=s.e
  const gs=E.g.map((g,k)=>({k,f:g[0],e:g[1]})).filter(g=>!idx||g.f.some(i=>idx.includes(i)));
  const fl=k=>(E.f||[]).filter(f=>f.k===k);
  const tl=tfType;
- const flagHTML=k=>fl(k).map(f=>`<div class="tfl"><b>${tl(f.type)}${f.sev>=3?' · major':''}</b> · <i>${esc(f.fr)}</i>${f.en?` → “${esc(f.en)}”`:' → (not translated)'}. ${esc(f.note)}</div>`).join('');
+ const flagHTML=k=>fl(k).map(tflHTML).join('');
  let body='';
  const OF=FOC()==='en',ES=enSents(s).S;
  if(enMode==='tr'){body=OF?`<div class="ent" lang="${esc((edEntry(ED)||{}).lang||'')}">${gs.map(g=>markPhrase(g.f.map(frT).join(' '),fl(g.k).map(f=>({ph:f.fr,sev:f.sev,type:tl(f.type),note:f.note})))).join(' ')}</div>`
@@ -532,7 +555,7 @@ let lastQ='';
 // then the edition's patterns (viewer.goto); then the id or label without its dots, commas, § and ¶
 let GOK=null;
 const gkey=q=>String(q).normalize('NFC').toLowerCase().replace(/\s+/g,' ').trim(),gloose=q=>gkey(String(q).replace(/[§¶.,:;]/g,' '));
-function gotoKeys(){if(GOK)return GOK;const ex={},lo={},put=(o,k,id)=>{if(k&&!(k in o))o[k]=id};const U=SEC.filter(s=>chOf[s.id]);
+function gotoKeys(){if(GOK)return GOK;const ex={},lo={},put=(o,k,id)=>{if(k&&!(k in o))o[k]=id};const U=SEC.filter(s=>chOf[s.id]&&s.kind!=='heading');
  U.forEach(s=>put(ex,gkey(s.id),s.id));Object.keys(M.aliases||{}).forEach(a=>put(ex,gkey(a),a));U.forEach(s=>put(ex,gkey(lbl(s.id)),s.id));
  U.forEach(s=>put(lo,gloose(s.id),s.id));U.forEach(s=>put(lo,gloose(lbl(s.id)),s.id));return GOK={ex,lo}}
 function gotoId(q){q=String(q).trim();if(!q)return null;const K=gotoKeys();if(K.ex[gkey(q)])return K.ex[gkey(q)];let first=null;
@@ -589,6 +612,7 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-close]')){$('pa
  const al=e.target.closest('[data-all]');if(al){select(al.dataset.all);return}
  const ga=e.target.closest('[data-glall]');if(ga){const g=GL[ga.dataset.glall];if(g)select(g.unit,null,g.id,true);return}
  const en=e.target.closest('[data-en]');if(en){showEN(en.dataset.en,null);return}
+ const hd=e.target.closest('#page [data-hd]');if(hd){if(getSelection().toString().trim())return;select(hd.dataset.hd);$('panel').dataset.open='true';return}
  const ea=e.target.closest('[data-enall]');if(ea){showEN(ea.dataset.enall,null);return}
  const em=e.target.closest('[data-enmode]');if(em){enMode=em.dataset.enmode;try{localStorage.setItem('nleEnMode',enMode)}catch(x){}if(enState)showEN(enState.sid,enState.idx);return}
  const tk=e.target.closest('[data-tfk]');if(tk){const f=TF[tk.dataset.tfk-1],sec=tk.closest('.sec'),s=sec&&byId[sec.id];if(f&&s&&s.en&&s.en.g[f.k])showEN(s.id,s.en.g[f.k][0]);return}
