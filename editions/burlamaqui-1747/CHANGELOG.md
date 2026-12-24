@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.18 (2026-12-24)
+
+- Two more rows on Barbeyrac's French of Cumberland (1744) name the § of Cumberland's Latin (1672) that the source passage translates (`repeats`, route `translation`: `tools/transcription/cum44_map.py`, set by `tools/link_editions.py --to cumberland-barbeyrac-1744`): 1113 on II.18, 1149 on V.18. They were placed by the archive.org djvu text of the 1744 print (traitphilosophi00cumbgoog). Row 1120 quotes Barbeyrac's own note on V.21 and has no Latin. 13 of the 19 rows are placed. The rows are otherwise unchanged.
+
 ## 1.17 (2026-12-24)
 
 - Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 133 flags read, 81 kept, 17 revised (type 3, severity 12, note only 2), 35 dropped (adequate 35). The layer had 133 flags and has 98.

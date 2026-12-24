@@ -5,6 +5,8 @@
 #    a lower-case letter follows it, and on scans 560-575, whose reader kept them all, every one goes; a hyphen before one is a line break
 #  - italics left open at the foot of a page are closed there and opened again on the next page
 #  - single fixes listed in FIXES
+#  - a catchword the reader also set at the end of the last body line, when the next page begins with it: the word goes from the body
+#    (added 2026-12-24: 23 pages, each checked against the archive.org OCR of the page, whose last text line ends before the word)
 import os, re, sys, json, glob, collections
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import WORK, ROOT
@@ -15,7 +17,8 @@ V = collections.Counter()
 for f in glob.glob(ROOT + '/editions/*/layers/english.json'):
     V.update(re.findall(r"[A-Za-z]+", re.sub(r'<[^>]+>', '', open(f).read())))
 for d in P.values(): V.update(re.findall(r"[A-Za-z]+", re.sub(r'<[^>]+>', '', d['body'])))
-FIXES = [(429, '\n§. XX. I chuse', '\n<<§ 20>>\n§. XX. I chuse'), (441, 'affiliance', 'alliance')]
+FIXES = [(429, '\n§. XX. I chuse', '\n<<§ 20>>\n§. XX. I chuse'), (441, 'affiliance', 'alliance'),
+         (352, 'brisknefs', 'briskness')]   # long s read as f (2026-12-24)
 ALLQ = set(range(560, 576))
 log = []
 for n, a, b in FIXES:
@@ -70,6 +73,22 @@ for n in sorted(P):
     if lead and not re.match(r'(<<[^>]+>>\n)*<i>', b):
         P[n]['body'] = '<i>' + b; log.append((n, 'italic opened', b[:20]))
     if d > 0: P[n]['body'] = P[n]['body'].rstrip() + '</i>'; log.append((n, 'italic closed', b[-20:]))
+# a catchword also set at the end of the last body line
+plain = lambda x: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', x)).strip()
+for n in sorted(P):
+    c = plain(P[n].get('catch') or '')
+    if not c or n + 1 not in P or not plain(P[n + 1]['body']).startswith(c): continue
+    b = P[n]['body'].rstrip(); last = b.split('\n')[-1]
+    if plain(last) == c or not plain(last).endswith(' ' + c): continue
+    k = len(b)          # cut the catchword's letters from the end, with the tags around them
+    for ch_ in reversed(c.replace(' ', '')):
+        while b[k - 1] in ' \n' or b[k - 1] == '>':
+            if b[k - 1] == '>': k = b.rindex('<', 0, k)
+            else: k -= 1
+        assert b[k - 1] == ch_, (n, c, b[-40:]); k -= 1
+    head, tail = b[:k].rstrip(), b[k:]
+    tags = ''.join(re.findall(r'</i>', tail)) if head.count('<i>') > head.count('</i>') else ''
+    P[n]['body'] = head + tags; log.append((n, 'catchword in body', c))
 ch = [n for n in P if P[n]['body'] != OLD[n]]
 for x in log: print(*x)
 print(len(ch), 'pages changed')
