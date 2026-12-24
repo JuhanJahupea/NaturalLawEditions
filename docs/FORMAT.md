@@ -92,7 +92,7 @@ Positions are 0-based, end-exclusive offsets into the `text` of a unit or of one
 }
 ```
 
-- `kind`: `section` for a numbered unit, `page` for a unit that is a printed page (the Préface), `front` for unnumbered front matter (Burlamaqui's Avertissement), `heading` for a part, book or chapter heading (number 0). The viewer does not show headings.
+- `kind`: `section` for a numbered unit, `page` for a unit that is a printed page (the Préface), `front` for unnumbered front matter (Burlamaqui's Avertissement), `heading` for a part, book or chapter heading (number 0). The viewer shows a heading as the title of its chapter (or above it, for a book heading) when the heading has content: English, notes, flags, glosses, divergences or rows. Clicking it opens its panel. Headings do not count as §§ in the meters, the search or the counts.
 - `n`: the number the unit carries in the edition. `unnumbered` marks a unit the print gives no number.
 - `pages`: the printed pages the unit runs over, with scan numbers.
 - `i`: italic ranges. `para`: paragraph starts inside the unit. `pb`: page breaks inside the unit (offset, volume or "", scan, printed page). `xr`: cross-references to other units.
