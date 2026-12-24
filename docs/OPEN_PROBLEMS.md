@@ -69,23 +69,23 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The writers Kames cites most (Stair, Dirleton, Fountainhall, Voet, Bacon, the English reports) are not in the collection.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Sketches of the History of Man* 1788 (version 1.0, 2026-12-23)
+## Kames, *Sketches of the History of Man* 1788 (version 1.1, 2026-12-24)
 
-- The base is 1788 (Liberty Fund's copy text, the edition with Kames's last additions, published after his death), not 1774 as the plan's row had it. 1774 and 1778 are present only as Harris's notes report them, and Harris does not record every change.
-- The check text of 1774 is the Dublin reprint (ECCO-TCP), not the Edinburgh print. Of 1778 only the title page was read; Harris's readings of 1778 are not checked.
-- The two 1788 copies differ at two places the readers found: I5.38 "then" (John Carter Brown) and "them" (ECCO), I6.61 "on" (John Carter Brown) and "en" (ECCO). The sense reading is taken. Other differences between the copies are not looked for.
+- The base is 1788 (Liberty Fund's copy text, the edition with Kames's last additions, published after his death), not 1774 as the plan's row had it. The variants layer has Harris's notes and a collation of the keyed text of 1774 (3901 items), dated by the OCR of 1778; 731 cannot be dated by the OCR. A sample check of the collation on the page images is prepared, not run.
+- The collation's text of 1774 is the Dublin reprint (ECCO-TCP). Each difference was looked up in the OCR of two copies of the Edinburgh print, and 455 readings of the reprint only are left out. Harris's items were screened against the OCR of 1774 and 1778: 242 agree. The reading of the other 29 on the page images is prepared, not run.
+- The two 1788 copies differ at two places the readers found: I5.38 "then" (John Carter Brown) and "them" (ECCO), I6.61 "on" (John Carter Brown) and "en" (ECCO). The sense reading is taken. A word-by-word screen of the two OCRs kept 46 more candidates; their reading on the page images is prepared, not run.
 - II6.2 (a note): the word "by" stands only as the catchword of the page ("taken [by] / storm"). It is taken into the text.
-- A slip of the XML that both OCRs and both readers missed stays. The OCR of the John Carter Brown copy reads long s as f; 7 places where the XML confuses f and long s were found ("fit" for "sit", "fait" for "sait", "favour" for "savour"). Others may stand where both readings are words.
+- A slip of the XML that both OCRs and both readers missed stays. The OCR of the John Carter Brown copy reads long s as f; 7 places where the XML confuses f and long s were found ("fit" for "sit", "fait" for "sait", "favour" for "savour"). A screen lists 269 more words where long s and f give two words; their reading on the page images is prepared, not run.
 - Kames's quotations keep the spelling of 1788, its misprints among them ("delunt", "établer", "Vaubhan").
-- Three statements in Harris's notes are not read by a pattern; their items show his full words. 12 variant items (titles and order of 1774) are not placed in the text.
+- 9 of Harris's items (titles and order of 1774) are not placed in the text.
 - Vol. II p. 439 and vol. IV p. 446 are placed between their neighbours, not matched.
 - The glosses were translated on the text before the last corrections and moved by script (`ksk_glossfix.py`). They are not checked by hand. French passages are found by a vocabulary screen (`ksk_gloss.py`); a French passage it missed has no gloss.
 - The writers Kames draws on most (Montesquieu, Hume, Robertson, Buffon, Rousseau, Raynal, the travel writers) are not in the collection. His French quotations have no source to link.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Elements of Criticism* 1785 (version 1.0, 2026-12-23)
+## Kames, *Elements of Criticism* 1785 (version 1.1, 2026-12-24)
 
-- The base is 1785, not 1762 as the plan's row had it. 1785 is Liberty Fund's copy text, the sixth edition, "with the author's last corrections and additions". 1762 serves only as a check text. Kames's revisions between 1762 and 1785 are not recorded. Jones's notes on some readings of 1762 (about 17) are left out with his other notes.
+- The base is 1785, not 1762 as the plan's row had it. 1785 is Liberty Fund's copy text, the sixth edition, "with the author's last corrections and additions". A collation of the keyed text of 1762 gives Kames's revisions as a layer (6880 items). The editions between were not read, so each change is dated only "after 1762". Jones's notes on readings of 1762 stay out with his other notes; each place they name has collation items. A sample check on the page images is prepared, not run.
 - Jones corrected "printer's errors" and gives no list. The QC found seven corrections of plain misprints of 1785 and kept them (`provenance/PLAN.md`, step 1). Any others stay as Jones made them.
 - Slips of the 1785 print and Kames's misquotations stay as printed. Among them: "Centention" (C2.p1s7.14), "Shadow." for Shallow and "Slender." for Silence (C21.11), "Hubibras" (C19.26), "Henry VI." for Henry IV (C20.s6.12), "tenez-vous centre les deux" (C21.19), and much of the French of Racine, Corneille and Boileau ("plaisible", "pouissiez", "conservir", "Ses superbs coursiers"). They are listed in `provenance/PLAN.md`, step 5.
 - Readings decided on the page image:
@@ -94,22 +94,21 @@ Cases left open when an edition was finished. None has been worked on since. New
   - "male sit" (C2.p4.10) and "fou" (C20.s1.18): long s or f.
   - "Fortune’s scar" (C17.9, note): the print's reading. The XML has "fear" and Shakespeare has "star".
 - A slip of the XML that the two 1785 OCRs, 1762 (where Kames did not revise), the screens and both readers all missed stays. The BSB OCR is weak (mean match 0.85).
-- Compounds are hyphenated or joined as the XML has them where the print divides them at a line end ("fellow-creatures", "water-nymph", "coach-house", "kitchen-garden", "Whit-sun-week").
+- Compounds the print divides at a line end take the form 1762 prints in mid-line where it differs from the XML ("Whitsun-week", "over-rate", "fairy-land", "sign-post"). "semi-pause" stays: glosses stand on it. Where 1762 lacks the word or also divides it at a line end, the XML's form stays.
 - The glosses were translated on the text before the last corrections and moved by script (`kec_gloss_shift.py`). They are not checked by hand.
   - The merge keeps 206 of the 233 sources the translator named. It looks for the first word, or any capitalized word cut to four letters, in the context ("Aeneid.", "Horat."). The 27 others are not named near the passage.
   - The Quintilian passage in C20.s6.12 is glossed only in part.
-- The index is one unit per letter. Its page references are not linked.
 - Kames's later books repeat passages of this one. Those passages are tables of `kames-sketches-1788` and `kames-equity-1778`, not of this edition.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Historical Law-Tracts* 1792 (version 1.0, 2026-12-22)
+## Kames, *Historical Law-Tracts* 1792 (version 1.1, 2026-12-24)
 
-- The base is 1792 (Liberty Fund's copy text, Kames's last revision), not 1758 as the plan's row had it. 1758, 1761 and 1776 are present only as Harris's notes report them, and Harris does not record every change.
+- The base is 1792 (Liberty Fund's copy text, Kames's last revision), not 1758 as the plan's row had it. A collation of the keyed text of 1758 adds the differences of 1758 to Harris's notes (2197 items), dated by the OCR of 1761; 442 cannot be dated by the OCR. 1776 is present only as Harris's notes report it. The reading on the page images of 14 places where 1761 may differ from both 1758 and 1792, and a sample check of the collation, are prepared, not run.
 - No scan of 1776 was found. Harris's readings of 1776 are not checked.
 - Slips of 1792 itself stay as printed, among them "Henry IV." for Henry VI (T14.17), "1759" for 1579 (T7.41, note), "revolution" for "re-valuation" (T14.14) and "writ out to issue" for "ought" (T14.2). They are listed in `provenance/PLAN.md`, step 6.
 - A slip of the XML that the 1792 OCR, the screens and both readers missed stays. The OCR of the footnotes is weak (mean match 0.72).
-- Five hyphens at a line end of the source can be read either way. Harris's forms are kept.
-- The contents of 1792 (two pages without numbers) are not in the XML and are left out.
+- Compounds 1792 divides at a line end take the form 1758 and 1761 print in mid-line where it differs from the XML ("with-held", "birthright", "new-comers", "land-rent"). "market-cross", "jury-trial", "paterfamilias" and "admiral-court" stay. T14.23 "landrent" waits for a reading of 1761 on the page image.
+- The contents of 1792 (two pages without numbers) are left out: Liberty Fund prints its own contents, not those of 1792.
 - Variant T3~8, a note of 1758 and 1761, has no place in 1792 and is not placed. Page 318 is placed between its neighbours.
 - The glosses were translated on the text before the last corrections and moved by script (`klt_glossfix.py`). They are not checked by hand.
 - `tools/link_editions.py` was not run.
@@ -215,13 +214,13 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Four gloss source labels were dropped by the merge, where the note names the author in short ("Virg.", "HOR.") or not at all.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Essays on the Principles of Morality and Natural Religion* 1779 (version 1.0, 2026-12-22)
+## Kames, *Essays on the Principles of Morality and Natural Religion* 1779 (version 1.1, 2026-12-24)
 
-- The base is 1779 (Liberty Fund's copy text), not 1751 as the plan's row had it. 1751 and 1758 are present only as Moran's appendix reports them.
+- The base is 1779 (Liberty Fund's copy text), not 1751 as the plan's row had it. A collation of the keyed text of 1751 adds the differences of 1751 to Moran's appendix (2238 items), dated by the OCR of 1758; 361 cannot be dated by the OCR. A sample check of the collation on the page images is prepared, not run.
 - No copy of 1779 was found (archive.org has 1751 and 1758 only; HathiTrust and Google Books refuse this session). The XML could be checked only where Kames did not revise. A slip in a revised passage that the two readers missed stays.
 - No 1779 page breaks: the XML has none.
 - 90 slips of the XML corrected on the evidence of 1751 and 1758 and of the sense. Word divisions that give real words and stand in both earlier editions are kept ("where ever", "other ways", "over balance").
-- Moran's appendix records the significant variants only. Many smaller changes of 1758 and 1779 are not in the layer.
+- Changes of 1758 that 1779 undid are found only where the OCR of 1758 reads words that differ from both 1751 and 1779 (38 places). Their reading on the page images is prepared, not run.
 - Kames argues with Hume, Clarke, Wollaston, Butler, Locke and Shaftesbury; none of the works he uses is in the collection.
 - `tools/link_editions.py` was not run (see the entry below).
 

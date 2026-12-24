@@ -2,6 +2,13 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-24)
+
+- New variants layer, "1762 edition": a collation of the keyed text of 1762 (ECCO-TCP K035616.001-.003) with 1785, unit by unit (`tools/transcription/kames_collate.py kec`). 6880 items, c62.0001 to c62.6880: 4803 changed, 1244 dropped, 720 added, 77 notes added, 25 notes dropped, 11 headings worded otherwise. 43 are not placed. The editions between were not read, so each change is dated after 1762. The items name the page of 1762 and link its leaf on the ECCO film. Not listed: differences of spelling or word division only (545). Jones's notes on 1762 are editor's notes and are not taken in; each of the 19 places they name has items of the collation.
+- Text: four compounds that 1785 divides at a line end take the form that 1762 prints in mid-line: "Whitsun-week" (C1.6), "over-rate" (C18.s2.20), "fairy-land" (C24.29), "sign-post" (C25.1). "semi-pause" (C18.s4.12) stays (`provenance/PLAN.md`, step 7).
+- Index: its 1890 page references link to the unit in which that page of 1785 begins. 588 units list the index entries that cite them.
+- No unit id is retired.
+
 ## 1.0 (2026-12-23)
 
 First version. Built by `tools/transcription/kec_data.py`, `kec_edition.py` and `tools/convert_kames_criticism.py`; glosses by `kec_gloss.py`, `sys_gloss.py` and `kec_gloss_shift.py`.

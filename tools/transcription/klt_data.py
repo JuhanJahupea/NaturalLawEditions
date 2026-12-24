@@ -106,6 +106,17 @@ FIX = [
     ('T10.3', 'Edw. l. cap. 18.', 'Edw. I. cap. 18.'), ('App.5.1', 'Regis ant ', 'Regis aut '),
     ('App.9.4', 'witnesses,&amp;c.', 'witnesses, &amp;c.'),
 ]
+# Compounds that 1792 divides at a line end, in the form 1758 and 1761 print in mid-line where Kames did not revise the sentence
+# (1758: ECCO-TCP K057665.001; 1761: the djvu OCR of historicallawtra00kame, its lines). The three others of the five stay as Harris
+# prints them: "market-cross" (T7.35, note; 1758 divides it at a line end too, and prints "market-cross" in mid-line twice),
+# "jury-trial" (T7.59; not in 1758, 1761 prints "jury-trial" in mid-line) and "paterfamilias" (T3.18; not in 1758, 1761 prints
+# "pater-familias" in mid-line, but the Digest has "paterfamilias" and the reuse row and the gloss of the quotation stand on it).
+# A screen of all the line ends of the 1792 OCR, the lines of the notes among them (kames_collate.py, compounds), found two more:
+# "new-comers" (T3.11) and "land-rent" (T14.24), joined by Harris; 1758 and 1761 print both in mid-line with the hyphen, and 1792
+# prints "land-rent" in mid-line in T14.21. Hyphened compounds that 1761 prints as two words ("admiral court") stay: 1792 prints
+# "admiral-court" in mid-line.
+LINE_END = [('T6.2', 'to be withheld from', 'to be with-held from'), ('T6.6', 'of their birth-right.', 'of their birthright.'),
+            ('T3.11', 'open to newcomers,', 'open to new-comers,'), ('T14.24', 'as the landrent in', 'as the land-rent in')]
 # Harris gives Kames's cross-references with the pages of his own edition. The heads of the appendix numbers take back the pages of
 # 1792, read in the page images of the 1792 film (leaves 474 to 502); the note "See p. 20" of Tract VIII is in FIX.
 APP_REF = {'1': ('p. 33.', 'p. 39.'), '2': ('p. 76.', 'p. 113.'), '3': ('p. 110.', 'p. 171.'), '4': ('p. 115.', 'p. 179.'),
@@ -657,21 +668,21 @@ for u in units:
     for q in pages: del q['tok']
     for q in pages:
         if q['printed'] and not q['scan']: report['page without a leaf'].append((u['id'], q['printed']))
-    for kk, old, new in FIX:
+    for kk, old, new in FIX + LINE_END:
         if kk == u['id']:
             parts = [h] + [n['html'] for n in nrecs]
             where = [i for i, x in enumerate(parts) if old in x]
             assert len(where) == 1 and parts[where[0]].count(old) == 1, (kk, old)
             if where[0] == 0: h = h.replace(old, new)
             else: nrecs[where[0] - 1]['html'] = nrecs[where[0] - 1]['html'].replace(old, new)
-            report['slip of the XML corrected'].append((kk, old, new))
+            report['slip of the XML corrected' if (kk, old, new) in FIX else 'line-end compound in the form of 1758 and 1761'].append((kk, old, new))
     sections.append({'id': u['id'], 'book': u['book'], 'chap': u['chap'], 'para': u['para'], 'kind': u['kind'], 'html': h, 'notes': nrecs,
                      'pages': pages, 'margin': '', 'citedBy': []})
     for pi, p in u['paras']:
         for it in p.items:
             if it[0] == 'var': VARS[it[1]]['unit'] = u['id']
 
-assert len(report['slip of the XML corrected']) == len(FIX)
+assert len(report['slip of the XML corrected']) == len(FIX) and len(report['line-end compound in the form of 1758 and 1761']) == len(LINE_END)
 ids = [s['id'] for s in sections]
 dup = [k for k, v in collections.Counter(ids).items() if v > 1]
 assert not dup, dup

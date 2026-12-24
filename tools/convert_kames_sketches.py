@@ -5,6 +5,7 @@
 # (editions/<id>/passes/).
 import collections, html, json, os, re, sys
 from nle import ROOT, Split, dump, load, load_pass, provenance, update_catalogue, write_tables, write_text
+from kames_collation import collation
 
 DATA, VARS = sys.argv[1], sys.argv[2]
 ED = 'kames-sketches-1788'
@@ -62,8 +63,10 @@ for v in V['items']:
         if v.get(k): it[k] = v[k]
     if older: it['otherReadings'] = older
     items.append(it)
-known = {v['id'] for v in V['items']}
+COL, CC = collation(X, DATA, 'c74')   # the readings of 1774 from the keyed text and the OCR (tools/transcription/kames_collate.py ksk)
+known = {v['id'] for v in V['items']} | {i['id'] for i in COL}
 assert set(X.var_at) <= known and set(X.older) <= known and set(X.whole) <= known
+items += COL
 tcp = [v['tcp'] for v in V['items'] if v.get('tcp') is not None]
 LAYER = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'editions', 'kind': 'variants',
          'base': 'Edinburgh 1788, the third edition (Harris 2007)', 'other': 'Edinburgh 1774 and 1778, as Harris reports them',
@@ -79,6 +82,22 @@ LAYER = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'editions', 'kind': 'v
                         "order of the sketches are not placed. %d quotations of 1774 of eight words or more were compared with the "
                         "keyed text of the Dublin reprint of 1774-75 (ECCO-TCP K059867.001-.004): %.2f to %.2f of their words agree "
                         "(tools/transcription/ksk_data.py). Harris's explanatory notes are left out." % (len(tcp), min(tcp), max(tcp))}
+if COL:
+    k = CC['kept']; n = CC['counts']
+    LAYER['other'] = 'Edinburgh 1774 and 1778, as Harris reports them; 1774 from the keyed text of the Dublin reprint and the OCR of two Edinburgh copies, 1778 from its OCR'
+    LAYER['description'] += (
+        " The items c74.0001 to c74.%04d are a collation of the keyed text of the Dublin reprint of 1774-75 with 1788, unit by unit: "
+        "every passage where it has other words (changed), more words (dropped, struck through at their place; a passage of more "
+        "than %d words is listed under its unit, placed: false) or fewer (added). Each was looked up in the OCR of two copies of the "
+        "Edinburgh print of 1774 (the ECCO film and the Wellcome copy, archive.org): %d places where the Edinburgh print reads as 1788 "
+        "are readings of the Dublin reprint only and are left out; content says whether the Edinburgh OCR confirms the reading. type "
+        "says when the change came as far as the OCR of 1778 (the ECCO film) tells: in 1778 (1778 reads as 1788), in 1788 (1778 "
+        "reads as 1774), after 1774 (the OCR does not decide). content names the page of the keyed text; otherLink opens the "
+        "Edinburgh page where the OCR places the words, else the Dublin page. Not listed: differences of spelling or word division "
+        "only (%d), words the keyed text could not read (%d), and %d places inside a passage that one of Harris's notes reports. %d "
+        "units of 1788 (%d words) were not found in 1774: each is one item, added. tools/transcription/kames_collate.py ksk." % (
+            len(COL), 40, k.get('the reprint only', 0), n.get('spelling', 0), n.get('gap', 0), k.get("inside an editor's item", 0),
+            n.get('units not found', 0), n.get('words of units not found', 0)))
 LAYER['items'] = items
 dump(LAYER, os.path.join(OUT, 'layers', 'editions.json'))
 
@@ -96,7 +115,8 @@ for c in cat_reuse:
     f = os.path.join(ROOT, c['path']); T = load(f)
     if source_dating.apply(T): dump(T, f)
 provenance(ED, 'work/kames_sketches/oll/Home_1400.01.xml, .02.xml, .03.xml (OLL titles 2032, 2033, 2034) via tools/transcription/ksk_data.py',
-           [('data.json', DATA), ('vars.json', VARS)], script='convert_kames_sketches')
+           [('data.json', DATA), ('vars.json', VARS)] + ([('collation.json', os.path.join(os.path.dirname(DATA), 'collation.json'))] if COL else []),
+           script='convert_kames_sketches')
 entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'authorShort': 'Kames', 'title': MAN['title'], 'short': MAN['short'],
          'imprint': MAN['imprint'], 'date': MAN['date'], 'lang': MAN['lang'], 'status': 'working edition',
          'menu': 'Kames, Sketches of the History of Man 1788'}
@@ -112,8 +132,9 @@ FAM = [{'key': 'E', 'label': 'Kames, Essays', 'color': '#2f5d7a', 'dark': '#8cc0
 MAN['reuse'] = {'baseTag': 'Kames', 'sourceLabel': 'source', 'families': FAM}
 lay = [l for l in MAN.get('layers', []) if l['id'] != 'editions']
 lay.insert(0, {'id': 'editions', 'file': 'layers/editions.json', 'kind': 'variants', 'label': '1774 and 1778 editions', 'default': False,
-               'tooltip': "Changes between the editions of 1774, 1778 and 1788, from Harris's notes. Green: a passage added in 1778 or 1788, "
-                          "or rewritten. Struck through: a reading of 1774 or 1778 that 1788 drops. Harris does not record every change.",
+               'tooltip': "Changes between the editions of 1774, 1778 and 1788: Harris's notes, and a collation of the keyed text of 1774 "
+                          "(items c74). Green: a passage added in 1778 or 1788, or rewritten. Struck through: a reading of 1774 or 1778 "
+                          "that 1788 drops.",
                'tag': '1788', 'otherTag': '1774 / 1778', 'otherLinkLabel': '1774 page', 'otherTitle': V['oldTitle']})
 lay = [l for l in lay if l['id'] != 'glosses']
 if os.path.exists(os.path.join(OUT, 'layers', 'glosses.json')):

@@ -2,6 +2,12 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-24)
+
+- Variants layer: a collation of the keyed text of 1774 (the Dublin reprint, ECCO-TCP K059867.001-.004) with 1788, unit by unit (`tools/transcription/kames_collate.py ksk`). Each difference was looked up in the OCR of two copies of the Edinburgh print of 1774 (the ECCO film and the Wellcome copy); 455 that are readings of the Dublin reprint only are left out. 3901 items, c74.0001 to c74.3901, beside Harris's 290: 2640 changed, 862 dropped, 335 added, 50 notes added, 14 notes dropped. 18 are not placed. Each is dated by the OCR of 1778 (the ECCO film): 2946 in 1778, 224 in 1788 (1778 reads as 1774), 731 after 1774 (the OCR does not decide). Not listed: differences of spelling or word division only (902), and 330 places inside a passage that one of Harris's notes reports.
+- Harris's notes: the three statements the patterns did not read are read by hand. I1~1 gives the titles of 1774 and of 1778. A new item, I5~1, gives the order of Sketches V and VI in 1774. The stages of religion (III3~5, III3~7, III3~8, III3~10) are placed on the word of 1788, with the number 1774 gives. 290 items; 9 are not placed (titles and order of 1774).
+- The text does not change. No unit id is retired.
+
 ## 1.0 (2026-12-23)
 
 First version. Built by `tools/transcription/ksk_data.py`, `ksk_edition.py` and `tools/convert_kames_sketches.py`.

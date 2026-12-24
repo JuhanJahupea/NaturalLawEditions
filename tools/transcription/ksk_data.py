@@ -682,7 +682,12 @@ R = [('span', re.compile(r'“(?P<q>[^“”]+?)”(?P<c1>\s*\((?:but not the ap
      ('quote', re.compile(r'Quotation added in (?P<ed>2nd|3rd) edition\.?')),
      ('old', re.compile(r'(?:In (?:the )?1st(?P<two> and 2nd)? editions?|The 1st edition)(?P<how>[^:“”]*?)(?::|\s(?=“))\s*“(?P<q>.+?)”'
                         r'(?=\s*\[\d|\s*\(|\s*;|\.\s|\.?$|(?<=[.?!]”)\s)(?:\s*\((?P<paren>[^()]*)\))?(?:\s*\[(?P<ref>\d:\d+)(?:[–-]\d+)?\])?\.?')),
-     ('info', re.compile(r'In (?:the )?1st edition[^“”]*?\.(?=\s|$)'))]
+     ('info', re.compile(r'In (?:the )?1st edition[^“”]*?\.(?=\s|$)')),
+     # read by hand (they were left unread by the patterns above): the title of 1778, the order of Sketches V and VI in 1774, and
+     # Harris's inference on the stages of religion (Sketch III.3, note 5)
+     ('later', re.compile(r';\s*in 2nd edition:\s*“(?P<q>[^”]+?)\.?”')),
+     ('order', re.compile(r'In (?:the )?1st edition, the order of this and Sketch [IVX]+ is reversed: first comes “[^”]+” then “[^”]+”\.?')),
+     ('guess', re.compile(r'It would appear that in the 1st edition [^.]*\.'))]
 
 
 def statements(t):
@@ -864,8 +869,10 @@ for hi, h in enumerate(HM):
         base['content'] = scontent(t, [], h['n']).lstrip()
         it = dict(base, unit=UD[ui]['u']['id'], type='title in 1774' if re.match(r'In (?:the )?1st edition(?::| this section is entitled)', t) else 'arrangement in 1774',
                   placed=False, spans=[], whole=[], older=[])
-        olds = [m for a, b, k, m in st if k == 'old']
+        olds = [m for a, b, k, m in st if k == 'old']; later = [m for a, b, k, m in st if k == 'later']
         if olds and it['type'] == 'title in 1774': it['otherPassage'] = olds[0].group('q')
+        if olds and later:   # a title of 1774 and another of 1778
+            it['type'] = 'title in 1774 and 1778'; it['otherPassage'] = '1774: %s; 1778: %s' % (olds[0].group('q'), later[0].group('q'))
         VITEMS.append(it); continue
     ui, pk, o, pi = ANCH[hi]
     items = []; cur = None
@@ -929,6 +936,21 @@ for bi, b in enumerate(HB):
         if not sp: report['span not found'].append((vid, b['body'][:80])); it['placed'] = False
         it['spans'] = sp or []
     VITEMS.append(it)
+
+# The stages of religion (Sketch III.3): Harris gives the number 1774 has in place of the number of 1788 (notes 5, 7, 8, 10; the
+# keyed Dublin text of 1774 reads "third", "fourth", "fifth" and "sixth" stage). Placed by hand on the word of 1788.
+STAGES = {'III3~5': ('constitutes the second stage', 'second', 'third'), 'III3~7': ('makes the third stage', 'third', 'fourth'),
+          'III3~8': ('is the fourth stage', 'fourth', 'fifth'), 'III3~10': ('The fifth stage is', 'fifth', 'sixth')}
+UIX = {d['u']['id']: ui for ui, d in enumerate(UD)}
+for it in VITEMS:
+    if it['id'] not in STAGES: continue
+    phrase, word, old = STAGES[it['id']]; ui = UIX[it['unit']]
+    tx_ = ''.join(c[0] for c in UD[ui]['parts'][0][0])
+    assert tx_.count(phrase) == 1, it['id']
+    a = tx_.index(phrase) + phrase.index(word)
+    it.update(type='1774 reading', placed=True, spans=[(ui, 0, a, a + len(word))], otherPassage=old)
+    report['stage of 1774 placed by hand'].append(it['id'])
+assert len(report['stage of 1774 placed by hand']) == len(STAGES)
 
 # "with note": the notes called inside the passage were added with it
 for it in VITEMS:

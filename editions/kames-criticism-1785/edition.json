@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "kames-criticism-1785",
- "version": "1.0",
- "changed": "2026-12-23",
+ "version": "1.1",
+ "changed": "2026-12-24",
  "author": "Henry Home, Lord Kames",
  "title": "Elements of Criticism. The sixth edition. With the author’s last corrections and additions",
  "short": "Elements of Criticism · 1785",
@@ -335,6 +335,18 @@
   }
  ],
  "layers": [
+  {
+   "id": "editions",
+   "file": "layers/editions.json",
+   "kind": "variants",
+   "label": "1762 edition",
+   "default": false,
+   "tooltip": "The readings of the first edition (1762), from a collation of its keyed text. Green: the 1785 words that 1762 has otherwise or has not; struck through: words of 1762 that 1785 drops.",
+   "tag": "1785",
+   "otherTag": "1762",
+   "otherLinkLabel": "1762 page",
+   "otherTitle": "reading of 1762"
+  },
   {
    "id": "glosses",
    "file": "layers/glosses.json",

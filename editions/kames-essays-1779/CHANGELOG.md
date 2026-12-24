@@ -2,6 +2,11 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-24)
+
+- Variants layer: a collation of the keyed text of 1751 (ECCO-TCP K059833.000) with 1779, unit by unit (`tools/transcription/kames_collate.py km`). 2238 items, c51.0001 to c51.2238, beside Moran's 23: 1450 changed, 485 dropped, 246 added, 47 notes added, 10 notes dropped. Each is dated by the OCR of 1758 (the ECCO film): 902 in 1758, 975 in 1779 (1758 reads as 1751), 361 after 1751 (the OCR does not decide). 157 are not placed: 124 stand inside a paragraph that one of Moran's notes marks and are listed under their unit; the others are passages of more than 40 words. 135 units of 1779 were not found in 1751; each is one item, added. Not listed: differences of spelling or word division only (133).
+- The text does not change. No unit id is retired.
+
 ## 1.0 (2026-12-22)
 
 First version. Built by `tools/transcription/km_data.py`, `km_variants.py`, `km_edition.py` and `tools/convert_kames.py`.
