@@ -1,8 +1,9 @@
 # The readings of the editions of Millar's lifetime, London 1787 and London 1790, where they differ from the text of
 # millar-historical-view-1803 in Books I and II (with the dedication to Fox and the introduction).
 # Usage: python3 -I tools/transcription/mhv_early.py cands   the collation and the batches for the first reading
-#        python3 -I tools/transcription/mhv_early.py check   after the first reading: the batch for the check
-#        python3 -I tools/transcription/mhv_early.py write   after the readings: editions/millar-historical-view-1803/layers/editions.json
+#        python3 -I tools/transcription/mhv_early.py round2  the second reading and the check of the first (work/millar_view/earlyn/)
+#        python3 -I tools/transcription/mhv_early.py round3  the check of the second reading (work/millar_view/earlyn/round3/)
+#        python3 -I tools/transcription/mhv_early.py write   after the readings: editions/millar-historical-view-1803/layers/changes-1787-1790.json
 # Witnesses (work/millar_view/ia/): E87 the ECCO film of London 1787; E90 the Toronto copy of London 1790, "The Second Edition"
 # (another setting); for 1803, the BSB copy and the second copy of vols. I and II. Each part of a unit (the text and each note)
 # is aligned word by word with the body of each witness (mil_collate.py: s and f one letter, accents dropped). A place is a
@@ -385,5 +386,295 @@ def cmd_round2():
     print('round 1 to check', len(items), 'jobs', [(j['model'], j['items']) for j in jobs])
 
 
+# ---------- round 3 (2026-12-28): Claude Opus checks the round 2 readings (Claude Sonnet); the places a print was not found are read
+# on whole pages, the leaf and its neighbours (where a print had no crop, the leaves of the other print's page number)
+R3 = os.path.join(R2, 'round3')
+# round 2: slips its reader reported in its own file
+R2FIX = {'e3204': {'reads1787': 'barbarous manners |of that age which occasioned its'},
+         'e1828': {'reads1787': 'a regulation of this sort would naturally be'}}
+
+
+def round2_readings():
+    rd = {x['key']: x for f in sorted(glob.glob(os.path.join(R2, 'out', 'b*.json'))) for x in json.load(open(f, encoding='utf-8'))['readings']}
+    for k, fx in R2FIX.items():
+        rd[k].update(fx); rd[k]['note'] = (rd[k].get('note', '') + ' [corrected from the reader\'s own report]').strip()
+    return rd
+
+
+def cmd_round3():
+    for d in ('in', 'out'): os.makedirs(os.path.join(R3, d), exist_ok=True)
+    os.makedirs(os.path.join(R2, 'pages'), exist_ok=True)
+    C2 = {c['key']: c for c in json.load(open(os.path.join(R2, 'cands.json'), encoding='utf-8'))['cands']}
+    rd2 = round2_readings()
+    V = mc.vocabulary(); Ws = witnesses(V)
+    pn = {k: Ws[k].page_numbers() for k in PRINTS}
+    inv = {k: collections.defaultdict(list) for k in PRINTS}
+    for k in PRINTS:
+        for lf, n in pn[k].items(): inv[k][n].append(lf)
+
+    def page_file(k, lf):
+        lab = PRINTS[k]; fn = os.path.join(R2, 'pages', '%s_n%d.jpg' % (lab, lf))
+        if not os.path.exists(fn): mc.stack([('%s   whole page, leaf %d' % (lab, lf), Ws[k].page(lf))], fn)
+        return fn
+    items = []
+    for k, x in sorted(rd2.items()):
+        c = C2[k]
+        it = {'key': k, 'unit': c['unit'], 'where': 'text' if c['part'] == 't' else 'note', 'image': c['image'], 'before': c['before'],
+              'words': c['text'], 'after': c['after'], 'reading1787': x.get('reads1787', ''), 'reading1790': x.get('reads1790', ''),
+              'reader_note': x.get('note', '')}
+        pages = list(c.get('pages_img', []))
+        for p, y in PRINTS.items():
+            if x.get('reads' + y) and x.get('same' + y) in ('yes', 'no'): continue
+            lf = c.get('leaf', {}).get(p)
+            if lf is None:
+                o = 'E90' if p == 'E87' else 'E87'
+                lo = c.get('leaf', {}).get(o)
+                lf = None
+                for d in (0, -1, 1, -2, 2, -3, 3):   # the leaf of the same page number, from the nearest leaf with a number
+                    cand = inv[p].get(pn[o].get(lo + d), []) if lo is not None else []
+                    if len(cand) == 1: lf = cand[0] - d; break
+            if lf is None: continue
+            for d in (-1, 0, 1):
+                if 0 <= lf + d < len(Ws[p].leaves):
+                    f = page_file(p, lf + d)
+                    if f not in pages: pages.append(f)
+        if pages: it['pages'] = pages
+        items.append(it)
+    jobs = []
+    P = os.path.join(ROOT, 'tools', 'transcription', 'CHECK_EARLY_PROMPT_MHV.md')
+    for b in range(0, len(items), PER):
+        n = b // PER
+        fin = os.path.join(R3, 'in', 'c%02d.json' % n); fout = os.path.join(R3, 'out', 'c%02d.json' % n)
+        json.dump({'items': items[b:b + PER]}, open(fin, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+        jobs.append({'job': 'historical view 1787 and 1790, check of round 2 and the places not found', 'model': 'Claude Opus',
+                     'items': len(items[b:b + PER]), 'in': fin, 'out': fout, 'prompt': 'Read %s and follow it. Read %s and write %s.' % (P, fin, fout)})
+    json.dump(jobs, open(os.path.join(R3, 'jobs.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    print('round 3 items', len(items), 'with pages', sum(1 for i in items if i.get('pages')), [(j['model'], j['items']) for j in jobs])
+
+
+# ---------- the layer: editions/millar-historical-view-1803/layers/changes-1787-1790.json (2026-12-28)
+# The final reading of each print at each place: round 1 (early/out) where round 2 kept it, as the check of round 1 corrected it
+# (earlyn/check_out); round 2 (earlyn/out, with R2FIX) as round 3 corrected it (earlyn/round3/out). A verdict "unsure" gives that print
+# no reading; "absent" means the print lacks the sentence that holds the place. Four places round 3 could not see, read by Claude Opus
+# on the leaves named (SELF). Each print's words at the place are compared with the text by their letters (capitals, accents,
+# punctuation and word division aside).
+SELF = {   # key: {print: (reading, leaf)}; None: the print lacks the sentence
+    'e7341': {'E90': ('of the crown are invested, that of prosecuting public offences.', 472)},   # 1790 p. 451, as 1803
+    'e9261': {'E87': (None, 573)}, 'e9264': {'E87': (None, 573)}, 'e9265': {'E87': (None, 573)},   # 1787 p. 558: the note ends at "Common Pleas."
+}
+LINK = 'https://archive.org/details/{item}/page/n{leaf}/mode/1up'
+OLD_TITLE = 'reading of 1787 or 1790 (the card names the print)'   # the otherTitle of the layer (tools/convert_millar_view.py)
+
+
+def final_places():
+    C1, rd1 = round1()
+    C2 = {c['key']: c for c in json.load(open(os.path.join(R2, 'cands.json'), encoding='utf-8'))['cands']}
+    rd2 = round2_readings()
+    chk1 = {x['key']: x for f in sorted(glob.glob(os.path.join(R2, 'check_out', 'c*.json'))) for x in json.load(open(f, encoding='utf-8'))['checks']}
+    chk3 = {x['key']: x for f in sorted(glob.glob(os.path.join(R3, 'out', 'c*.json'))) for x in json.load(open(f, encoding='utf-8'))['checks']}
+    redone = {c['redo'] for c in C2.values() if c.get('redo')}
+    places = []; lost = []
+    for src, C, rd, chk in (('r1', C1, rd1, chk1), ('r2', C2, rd2, chk3)):
+        for k, x in sorted(rd.items()):
+            c = C[k]
+            if src == 'r1' and (k in redone or k in R1FLAG or valid(c, x) is None): continue
+            got = {}
+            for p, y in PRINTS.items():
+                r = x.get('reads' + y) or ''; leaf = None; how = 'read'
+                if not r or x.get('same' + y) not in ('yes', 'no'): r = None
+                v = chk.get(k)
+                if v:
+                    vd = v.get('verdict' + y)
+                    if vd == 'right' and x.get('reads' + y): r = x['reads' + y]   # the check confirms a reading its reader marked unsure
+                    elif vd == 'corrected': r = v['reads' + y]; how = 'corrected'
+                    elif vd == 'absent': r = ''; how = 'absent'
+                    elif vd in ('unsure', 'none'): r = None
+                if k in SELF and p in SELF[k]:
+                    r, leaf = SELF[k][p]; how = 'self'
+                    if r is None: r = ''; how = 'absent'
+                if r is None: got[p] = None; continue
+                if how == 'absent': got[p] = ('', 'absent', leaf); continue
+                pt = mc.place_text(r, c['before'], c['text'], c['after'])
+                if pt is None:   # the print words the stretch otherwise: the reading stands for the whole stretch
+                    lost.append((k, y)); got[p] = (mc.join_lines(r), 'whole', leaf); continue
+                got[p] = (pt, how, leaf)
+            places.append((c, got))
+    return places, lost
+
+
+def cmd_write():
+    places, lost = final_places()
+    TX = json.load(open(os.path.join(ED, 'text.json'), encoding='utf-8'))
+    U = {u['id']: u for u in TX['units']}
+    V = mc.vocabulary(); Ws = witnesses(V)
+    pn = {k: Ws[k].page_numbers() for k in PRINTS}
+    als = {}
+
+    def leaf_of(c, p):
+        u = U[c['unit']]; text = u['text'] if c['part'] == 't' else u['notes'][int(c['part'][1:])]['text']
+        key = (c['unit'], c['part'], p)
+        if key not in als: als[key] = mc.align([t[0] for t in mc.tokens(text)], Ws[p])
+        for w in (6, 20, 60):
+            got = mc.near(als[key], c['i1'], c['i2'], w)
+            if got: return Ws[p].place(got[0])[0][0]
+        return (c.get('leaf') or {}).get(p)
+
+    def where(p, lf):
+        y = PRINTS[p]
+        if lf is None: return y
+        n = pn[p].get(lf)
+        return '%s, p. %s' % (y, n) if n else '%s, leaf %d of the scan' % (y, lf)
+    items = []; seen = set(); bad = []; stats = collections.Counter(); whole = []
+    for c, got in places:
+        u = U[c['unit']]; text = u['text'] if c['part'] == 't' else u['notes'][int(c['part'][1:])]['text']
+        a, b = c['at']
+        if text[a:b] != c['text']: bad.append(c['key']); continue
+        diff = {}
+        for p, g in got.items():
+            if g is None: continue
+            pt, how, lf = g
+            if how not in ('absent', 'whole') and mc.letters(pt) == mc.letters(c['text']): continue
+            diff[p] = (pt, how, lf if lf is not None else leaf_of(c, p))
+        if not diff: continue
+        nor = [PRINTS[p] for p in PRINTS if got.get(p) is None]
+        # group the prints that read alike
+        groups = collections.defaultdict(list)
+        kind = lambda h: h if h in ('absent', 'whole') else 'words'
+        for p, (pt, how, lf) in diff.items(): groups[(kind(how), mc.letters(pt) if how != 'absent' else '')].append(p)
+        for (how, lt), ps in groups.items():
+            absent = how == 'absent'
+            ps = sorted(ps); pt = diff[ps[0]][0]; yy = ' and '.join(PRINTS[p] for p in ps)
+            others = [PRINTS[p] for p in PRINTS if p not in ps and got.get(p) is not None and p not in diff]
+            last = PRINTS[ps[-1]]
+            if len(ps) == 2: when = 'after 1790'
+            elif ps == ['E87'] and 'E90' in [p for p in PRINTS if p not in diff and got.get(p) is not None]: when = 'after 1787'
+            elif ps == ['E87']: when = 'after 1787'
+            else: when = 'in 1790 only'
+            pages = '; '.join(where(p, diff[p][2]) for p in ps)
+            has = 'have' if len(ps) > 1 else 'has'
+            tail = ''
+            if others: tail += ' %s reads as 1803.' % ' and '.join(others)
+            if nor: tail += ' %s not read here.' % ' and '.join(nor)
+            it = {'id': '', 'unit': c['unit'], 'placed': True}
+            a2, b2 = a, b
+            if how == 'whole':   # merged below with the stretches that overlap it
+                T = mc.tokens(text); nb = len(mc.tokens(c['before'])); na = len(mc.tokens(c['after']))
+                s0 = T[max(0, c['i1'] - nb)][1]; e0 = T[min(len(T), c['i2'] + na) - 1][2]
+                whole.append({'unit': c['unit'], 'part': c['part'], 'a': s0, 'b': e0, 'ps': tuple(ps), 'reads': pt, 'pages': pages, 'tail': tail,
+                              'when': when, 'yy': yy, 'link': LINK.format(item=EARLY[ps[0]][1], leaf=diff[ps[0]][2]) if diff[ps[0]][2] is not None else None})
+                continue
+            if absent:
+                a2, b2 = mc.sentence(text, a, b)
+                if when == 'in 1790 only': typ = 'not in 1790'
+                else: typ = 'added ' + when
+                it.update({'type': typ, 'content': 'Not in %s: the sentence is wanting (%s).%s' % (yy, pages, tail), 'passage': text[a2:b2], 'at': [[c['part'], a2, b2]]})
+            elif b > a and pt:
+                typ = 'changed ' + when if when != 'in 1790 only' else '1790 reads otherwise'
+                it.update({'type': typ, 'content': '%s: %s (%s).%s' % (yy, pt, pages, tail), 'passage': c['text'], 'at': [[c['part'], a, b]], 'otherPassage': pt})
+            elif b > a and re.fullmatch(r'\w{1,2}', c['text']) and a > 0 and text[a - 1] in "’'":   # Pasquier’s: the print has the bare word
+                w0 = a - 1
+                while w0 > 0 and text[w0 - 1].isalpha(): w0 -= 1
+                typ = 'changed ' + when if when != 'in 1790 only' else '1790 reads otherwise'
+                a2 = w0
+                it.update({'type': typ, 'content': '%s: %s (%s).%s' % (yy, text[w0:a - 1], pages, tail), 'passage': text[w0:b], 'at': [[c['part'], w0, b]], 'otherPassage': text[w0:a - 1]})
+            elif b > a:
+                typ = 'added ' + when if when != 'in 1790 only' else 'not in 1790'
+                it.update({'type': typ, 'content': 'Not in %s (%s).%s' % (yy, pages, tail), 'passage': c['text'], 'at': [[c['part'], a, b]]})
+            else:
+                typ = 'dropped ' + when if when != 'in 1790 only' else 'only in 1790'
+                it.update({'type': typ, 'content': '%s %s these words here (%s).%s' % (yy, has, pages, tail), 'otherPassage': pt, 'otherReadings': [[c['part'], a, ' ' + pt]]})
+            it['otherPages'] = pages
+            p0 = ps[0]; lf = diff[p0][2]
+            if lf is not None: it['otherLink'] = LINK.format(item=EARLY[p0][1], leaf=lf)
+            key = (c['unit'], c['part'], a2, b2, typ, it.get('otherPassage'))
+            if key in seen: continue
+            seen.add(key); it['_o'] = (c['unit'], c['part'], a2); items.append(it); stats[typ] += 1
+    # stretches a print words otherwise, beyond the place: one item for the stretches that overlap, the longest reading
+    whole.sort(key=lambda w: (w['unit'], w['part'], w['ps'], w['a']))
+    merged = []
+    for w in whole:
+        m = merged[-1] if merged else None
+        same = m and (m['unit'], m['part'], m['ps']) == (w['unit'], w['part'], w['ps'])
+        lm, lw = (mc.letters(m['reads']), mc.letters(w['reads'])) if same else ('', '')
+        if same and (w['a'] < m['b'] or lw in lm or lm in lw):   # overlapping, or one reading holds the other: one passage
+            m['b'] = max(m['b'], w['b'])
+            if len(w['reads']) > len(m['reads']): m.update(reads=w['reads'], pages=w['pages'], link=w['link'], tail=w['tail'])
+        else: merged.append(dict(w))
+    for w in merged:
+        u = U[w['unit']]; text = u['text'] if w['part'] == 't' else u['notes'][int(w['part'][1:])]['text']
+        typ = 'changed ' + w['when'] if w['when'] != 'in 1790 only' else '1790 reads otherwise'
+        it = {'id': '', 'unit': w['unit'], 'placed': True, 'type': typ,
+              'content': '%s words this passage otherwise: %s (%s).%s' % (w['yy'], w['reads'], w['pages'], w['tail']),
+              'passage': text[w['a']:w['b']], 'at': [[w['part'], w['a'], w['b']]], 'otherPassage': w['reads'], 'otherPages': w['pages']}
+        if w['link']: it['otherLink'] = w['link']
+        it['_o'] = (w['unit'], w['part'], w['a']); items.append(it); stats[typ + ' (a passage)'] += 1
+    order = {u['id']: n for n, u in enumerate(TX['units'])}
+    items.sort(key=lambda i: (order[i['_o'][0]], i['_o'][1], i['_o'][2]))
+    # an item inside the stretch of a passage item of the same print says the same thing: dropped
+    spans = [(i['unit'], i['at'][0][0], i['at'][0][1], i['at'][0][2], i['otherPages'].split(',')[0]) for i in items if i['content'].find(' words this passage otherwise') > 0]
+    def inside(i):
+        if ' words this passage otherwise' in i['content']: return False
+        if i.get('at'): part, a, b = i['at'][0]
+        else: part, a, _ = i['otherReadings'][0]; b = a
+        return any(i['unit'] == s[0] and part == s[1] and s[2] <= a and b <= s[3] and i['otherPages'].split(',')[0] == s[4] for s in spans)
+    # a passage item that overlaps a sentence the same print lacks (a verdict "absent" of the check) says less: dropped
+    wanting = [(i['unit'], i['at'][0][0], i['at'][0][1], i['at'][0][2], i['otherPages'].split(',')[0]) for i in items if 'the sentence is wanting' in i['content']]
+    def over(i):
+        if ' words this passage otherwise' not in i['content']: return False
+        part, a, b = i['at'][0]
+        return any(i['unit'] == s[0] and part == s[1] and a < s[3] and s[2] < b and i['otherPages'].split(',')[0] == s[4] for s in wanting)
+    gone = [i for i in items if inside(i) or over(i)]
+    items = [i for i in items if not (inside(i) or over(i))]
+    # an item of words that a passage item of the same print overlaps in part: an addition keeps the words outside the passage;
+    # another item joins the passage, which then covers both
+    def text_of(i):
+        u = U[i['unit']]; part = i['at'][0][0]; return u['text'] if part == 't' else u['notes'][int(part[1:])]['text']
+    for P_ in [i for i in items if ' words this passage otherwise' in i['content']]:
+        for W_ in [i for i in items if i.get('at') and i is not P_ and ' words this passage otherwise' not in i['content']]:
+            if W_ in gone or (W_['unit'], W_['at'][0][0], W_['otherPages'].split(',')[0]) != (P_['unit'], P_['at'][0][0], P_['otherPages'].split(',')[0]): continue
+            (_, pa, pb), (_, wa, wb) = P_['at'][0], W_['at'][0]
+            if not (wa < pb and pa < wb): continue
+            t = text_of(W_)
+            if W_['type'].startswith('added'):
+                a2, b2 = (pb, wb) if wb > pb else (wa, pa)
+                while a2 < b2 and not t[a2].isalnum(): a2 += 1
+                while b2 > a2 and not t[b2 - 1].isalnum(): b2 -= 1
+                W_['at'] = [[W_['at'][0][0], a2, b2]]; W_['passage'] = t[a2:b2]
+            else:
+                a2, b2 = min(pa, wa), max(pb, wb)
+                P_['at'] = [[P_['at'][0][0], a2, b2]]; P_['passage'] = t[a2:b2]; gone.append(W_)
+    items = [i for i in items if i not in gone]
+    sp = collections.defaultdict(list)
+    for i in items:
+        for p, a, b in i.get('at', []): sp[(i['unit'], p)].append((a, b))
+    overlap = [(k, x, y) for k, v in sp.items() for x, y in zip(sorted(v), sorted(v)[1:]) if y[0] < x[1]]
+    assert not overlap, overlap
+    for n, it in enumerate(items, 1): it['id'] = 'c87.%04d' % n; it.pop('_o')
+    L = {'format': 'nle-layer/1', 'edition': 'millar-historical-view-1803', 'layer': 'changes-1787-1790', 'kind': 'variants',
+         'base': 'London 1803, the posthumous edition in four volumes (Phillips and Smith, Liberty Fund 2006)',
+         'other': 'London 1787, the first edition, read on the ECCO film (archive.org %s), and London 1790, the second (%s)' % (EARLY['E87'][1], EARLY['E90'][1]),
+         'description': ('The readings of the two editions of Millar\'s lifetime, London 1787 and London 1790, where their words or letters differ '
+                         'from this text in the parts they share: the dedication to Fox, the introduction and Books I and II (volumes I and II of 1803). '
+                         'Volumes III and IV were first printed in 1803. Found by a collation of the OCR of each print with this text, unit by unit and '
+                         'note by note; places where the OCR of a print differs by one to three words and the difference is not an OCR confusion by '
+                         'rule, and differences of four to twelve words that look like a revision (words of the collection, on one page of the print), '
+                         'were read on the page images of both prints by Claude Sonnet '
+                         'and checked by Claude Opus (every reading of the second round; of the first, every reading that differs from the OCR and a '
+                         'sample of the others). The card names the prints that differ; a print the readers could not see at the place is named as '
+                         'not read. Not compared: capitals, accents, punctuation, italics and word division. Not found: places where neither print\'s '
+                         'OCR differs from the text, differences the OCR rules set aside as noise, and differences of more than twelve words. '
+                         'Misprints of any print stay as printed. '
+                         'tools/transcription/mhv_early.py.'),
+         'items': items}
+    with open(os.path.join(ED, 'layers', 'changes-1787-1790.json'), 'w', encoding='utf-8') as f:
+        json.dump(L, f, ensure_ascii=False, indent=1); f.write('\n')
+    # the marks in work/millar_view/data.json, for tools/check_edition.js (run after mhv_data.py, before convert_millar_view.py)
+    PBT = json.load(open(os.path.join(ED, 'edition.json'), encoding='utf-8'))['viewer']['pageBreak']
+    mc.mark_data(os.path.join(W, 'data.json'), items, OLD_TITLE, PBT)
+    print('places', len(places), 'readings not usable', len(lost), lost[:20], 'offsets moved', bad)
+    final = collections.Counter(i['type'] + (' (a passage)' if ' words this passage otherwise' in i['content'] else '') for i in items)
+    print('items', len(items), dict(final), 'inside a passage item, dropped', len(gone))
+
+
 if __name__ == '__main__':
-    {'cands': cmd_cands, 'round2': cmd_round2}[sys.argv[1]]()
+    {'cands': cmd_cands, 'round2': cmd_round2, 'round3': cmd_round3, 'write': cmd_write}[sys.argv[1]]()

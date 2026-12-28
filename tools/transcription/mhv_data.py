@@ -54,17 +54,23 @@ chapters('II', ['041', '042', '043', '044', '045', ('046', ['047', '048', '049']
 chapters('III', [('065', ['066', '067', '068'], SR(3)), '069', '070', ('071', ['072', '073', '074'], SR(3)), '075', '076', '077'], {})
 chapters('IV', ['081', '082', '083', '084', '085', ('086', ['087', '088', '089'], SR(3)), '090', ('091', [('092', ['093', '094'])], ['Sect. I'])], {})
 BOOKHEAD = {'020': 'I', '040': 'II', '064': 'III', '080': 'IV', '062': 'Int3'}   # heads of books (titles only)
+# a book head followed by text of its own (2026-12-28): vol. II, pp. 1-2, Millar's opening paragraph of Book II ("The political
+# history of this extensive period ..."), before chapter I. It fell into the contents of vol. II (Cn2) with the label "BOOK II",
+# and its page breaks were dropped there. Now a unit of its own, II.0.1. The label "BOOK II" that ended Cn4 (the head of vol. IV,
+# p. 1) no longer falls into the contents either.
 TITLES = {'Tit1': 'Title page, vol. I', 'Adv': 'Advertisement (1803)', 'Ded': 'Dedication to Charles James Fox', 'Cn1': 'Contents, vol. I',
           'Int': 'Introduction', 'Tit2': 'Title page, vol. II', 'Cn2': 'Contents, vol. II', 'Tit3': 'Title page, vol. III',
           'Cn3': 'Contents, vol. III', 'Int3': 'Introduction to the history from the accession of the House of Stuart',
-          'Tit4': 'Title page, vol. IV', 'Cn4': 'Contents, vol. IV'}
+          'Tit4': 'Title page, vol. IV', 'Cn4': 'Contents, vol. IV',
+          'II.0': 'Book II. Of the English Government from the Reign of William the Conqueror, to the Accession of the House of Stewart.'}
+BOOKOPEN = {'040': ('II', '0', None)}
 SINGLE = {'Tit1', 'Tit2', 'Tit3', 'Tit4', 'Cn1', 'Cn2', 'Cn3', 'Cn4'}
 KIND = {k: 'title' for k in ('Tit1', 'Tit2', 'Tit3', 'Tit4')}; KIND.update({k: 'contents' for k in ('Cn1', 'Cn2', 'Cn3', 'Cn4')})
 PARAS = {'Adv', 'Ded', 'Int', 'Int3'}   # divisions by paragraph, without chapters
 # the first page of a front-matter piece the XML does not mark: Craig's advertisement p. v, the contents of vols. II-IV
 INIT = {'016': 'v', '039': 'v', '061': 'iii', '079': 'iii'}
 # page breaks of the XML dropped: p. x of vol. I is blank in the BSB copy (leaf 9); the XML sets its break with that of p. ix,
-# before the text of p. ix. The breaks inside the contents are not set (the XML places them at the ends of items).
+# before the text of p. ix. The XML places the breaks inside the contents at the ends of items: they are dropped, and CN_PB (below) sets them.
 DROP_PB = {('I', 'x')}
 # Slips of the XML (provenance/PLAN.md, step 2): (unit, old, new), filled after the QC.
 # Millar's note on the English landholders after the conquest (vol. II, pp. 31-33) stands once in 1803, marked at "believe.*";
@@ -207,7 +213,10 @@ def parse():
             if did in MAP:
                 close(); target[0] = MAP[did]; head_div[0] = did
                 if did in INIT: page[0] = INIT[did]
-            elif did in BOOKHEAD: close(); head_div[0] = did
+            elif did in BOOKHEAD:
+                close(); head_div[0] = did
+                if did in BOOKOPEN: target[0] = BOOKOPEN[did]
+                elif in_cn(): target[0] = None   # the head of the book after a contents: not part of the contents
             continue
         if tag == 'note' and not cl:
             depth = 1; j = k; body = []
@@ -340,6 +349,27 @@ def pairs(ws): return {(a, b) for a, b in zip(ws, ws[1:])}
 
 
 paras, heads = parse()
+# ---------- page breaks inside the contents (2026-12-28) ----------
+# The XML sets the breaks of the contents at the ends of items, and parse() drops them. Each page of the contents was read on the
+# BSB scans (work/millar_view/pages13/, Claude Opus): the words that open each page after the first. Vol. II, leaf 7 (p. viii) is
+# blank. A break inside a word ("contri-|buted", vol. IV) is set inside it; the hyphen pass below drops the hyphen.
+CN_PB = [('Cn1', 'I', 'xii', 'SECT. 2. The Establishment of Christianity in Britain'),
+         ('Cn2', 'II', 'vi', 'SECT. 1. The Introduction of the Representatives of Counties'),
+         ('Cn2', 'II', 'vii', 'CHAP. IX. Of Henry the Seventh'),
+         ('Cn3', 'III', 'iv', 'Commerce and Manufactures—Institutions for National Defence'),
+         ('Cn4', 'IV', 'iv', 'buted to the Extension and Diffusion of Knowledge')]
+for cn, v, n, words in CN_PB:
+    hit = []
+    rx = re.compile(r'\s+'.join(re.escape(w) for w in words.split()))
+    for p in paras:
+        if p.target is None or p.target[0] != cn: continue
+        cs = [i for i, x in enumerate(p.items) if x[0] == 'c']; t = ''.join(p.items[i][1] for i in cs)
+        ms = list(rx.finditer(t))
+        if ms: hit.append((p, cs[ms[0].start()], len(ms)))
+    assert len(hit) == 1 and hit[0][2] == 1, (cn, words, len(hit))
+    hit[0][0].items.insert(hit[0][1], ('pb', (v, n))); report['page break set inside the contents'].append((v, n, words[:30]))
+for p in paras:   # no book head is left at the end of a contents (BOOKOPEN, above)
+    if p.target is not None and p.target[0].startswith('Cn'): assert not p.text().rstrip().endswith('BOOK II'), p.text()[-40:]
 # ---------- hyphens and spaces at page breaks ----------
 VOC = collections.Counter(); HYV = collections.Counter()
 for p in paras:   # the words of the text, a page break splitting a word in two
@@ -418,6 +448,7 @@ for v in BSB:
         if pg in leaf_of: continue
         a = next((leaf_of[q] + (i - j) for j, q in reversed(list(enumerate(order[:i]))) if q in leaf_of), None)
         leaf_of[pg] = a; report['%s pages placed between neighbours' % v].append((pg[1], a))
+        # vol. II, pp. 263 and 482 (leaves 270 and 489): their OCR is weak; seen on the scans (work/millar_view/pages13/, 2026-12-28)
     report['%s pages placed' % v] = len(order)
     report['%s pages with a weak OCR match' % v] = low
     report['%s leaf steps other than 1' % v] = [(a[1], leaf_of[a], b[1], leaf_of[b]) for a, b in zip(order, order[1:])
@@ -464,6 +495,9 @@ for u in units:
 for u in units:
     if u['kind'] == 'contents': leaf_of[(u['vol'], u['printed'])] = u['leaf']
     if u['kind'] == 'title': leaf_of[(u['vol'], u['printed'])] = u['leaf']
+for cn, v, n, words in CN_PB:   # the later pages of the contents: the leaves that follow the first, as read on the scans
+    u = next(w for w in units if w['book'] == cn)
+    leaf_of[(v, n)] = u['leaf'] + ROMVAL[n] - ROMVAL[u['printed']]
 # the first page of a front-matter piece not marked in the XML (INIT): by the OCR
 for v, pg in (('I', 'v'),):
     if (v, pg) not in leaf_of:

@@ -22,6 +22,7 @@ The work on `docs/OPEN_PROBLEMS.md` stopped here at the user's request. This fol
 | J17 (scripts) | Cumberland 1.3, Burlamaqui 1747 1.18 | 1.3, 1.18 | this PR |
 | J17 | Cumberland: marks of doubt, Maxwell, flags, citations, divergences (2026-12-28) | 1.4 | #112 |
 | J19 | Grotius, De veritate: the marks of doubt read on the lossless images, two rounds (2026-12-28) | 1.1 | #113 |
+| J07, J22 | Millar: changes layers of 1779 (Ranks, 179 places) and of 1787/1790 (Historical View, 279 items); all 235 note marks read; Book II opening paragraph made unit II.0.1 (2026-12-28) | 1.1, 1.1 | #113 |
 | J16 (scripts) | Heineccius: cross-references linked | 1.3 | this PR |
 | J09 | Mackintosh: Vindiciae, Letter, Discourse (the 1800 layer), State of France | 1.1, 1.1, 1.1, 1.0 | #111 |
 | 27.1 (step 1) | Hutcheson, System: the 1755 print transcribed and checked (`texts/hutcheson-system-1755/`) | edition unchanged | this PR |
@@ -34,7 +35,6 @@ The reader jobs below were written to files in `work/`. In a new container, rebu
 |---|---|---|
 | J03, J10, J29 Kames | `RESUME_kames.md` | 23 agents (19 Opus, 4 Sonnet): third readings, samples, Harris items, long s, copies, misc. The code that applies them is not written. |
 | J05 DJNG | `RESUME_J05.md` | 4 agents: 2 Opus on addition boundaries, 1 Opus on Kennett's notes, 1 Sonnet on the VI.2 flags. Then the doubts and ligatures batch (2 Opus, not built), the `layer` mode of `djn_1672.py`, and DJNG 1.3 (`djn_edition.py` hardcodes version '1.1'). |
-| J07, J22 Millar | `RESUME_millar.md` | Round 2: 12 agents (4 Sonnet, 8 Opus). Then round 3 (Opus on the round-2 reads) and the apply steps. |
 | J15 Grotius DJBP | `RESUME_J15.md` | 18 agents: 9 Opus on the Greek, 4 Sonnet on the doubts, 1 Opus on 1738, 4 Sonnet on citations. Fix `reading()` in `jbp46_data.py` (Greek hyphen with tonos). Do not run `en_align_jbp.py`. |
 | J16 Heineccius | `RESUME_J16.md` | 14 agents (2 Opus, 12 Sonnet), then Opus divergence verifiers. |
 | J20 Thomasius | `RESUME_J19J20.md` | 28.2 done (2026-12-28: the 1702 readings noted, marks kept). 28.6: about 4 Opus (crops not made). 28.7 not started. Do not rebuild the English with `en_align_tho.py`. |

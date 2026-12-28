@@ -2,6 +2,15 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-28)
+
+Built by the same scripts and `tools/transcription/mhv_early.py write`. One unit added (II.0.1); no unit id retired.
+
+- New layer `changes-1787-1790` (variants, off by default): the readings of London 1787 (the first edition) and London 1790 (the second) where their words or letters differ from this text, in the dedication, the introduction and Books I and II, the parts they share with 1803. 279 items: 103 where 1787 and 1790 agree against 1803 (changed after 1790); 63 where 1787 alone has other words (45 places of a few words, 18 longer passages that 1787 words otherwise); 45 places where 1787 has words that 1790 and 1803 drop, and 34 where it lacks words of 1803 (three whole sentences among them, one of them in a note); 11 readings of 1790 alone; 14 and 9 places where both early prints have words more or fewer than 1803. Each item names the prints, gives their pages and links to the page of 1787 (the ECCO film) or of 1790 (the Toronto copy). Found by a collation of the OCR of both prints with the text (`tools/transcription/mil_collate.py`) and read on the page images: Claude Sonnet read 683 places in two rounds; Claude Opus checked 152 readings of the first round and all 102 of the second; Claude Opus read the last four places on the pages. Misprints of 1787, 1790 and 1803 stay as printed (1790 "tie" for "time", I.8.12; 1803 "herished", II.8.27).
+- New unit II.0.1: Millar's opening paragraph of Book II (vol. II, pp. 1 and 2, "The political history of this extensive period may be subdivided into three parts"). The XML gives it in the head of Book II, after the contents of vol. II, and 1.0 put it at the end of the contents unit Cn2 with the label "BOOK II" and without its page breaks. It is now a unit of its own, with the breaks of pp. 1 and 2. 1,765 units.
+- Contents: the page breaks inside the four contents are set, as read on the BSB scans: vol. I, p. xii; vol. II, pp. vi and vii (p. viii is blank); vol. III, p. iv; vol. IV, p. iv, inside "contri-buted", whose hyphen goes. Cn4 no longer ends with "BOOK II", the head of vol. IV, p. 1.
+- Vol. II, pp. 263 and 482, placed between their neighbours in 1.0, were seen on the scans: leaves 270 and 489 print them.
+
 ## 1.0 (2026-12-22)
 
 First version. Built by `tools/transcription/mhv_data.py`, `mhv_edition.py` and `tools/convert_millar_view.py`.

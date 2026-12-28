@@ -23,7 +23,7 @@ Options:
 2. London 1803 in Phillips and Smith's text. Chosen. It is Liberty Fund's copy text and the only text of vols. III and IV. The OLL XML marks the 1803 page breaks, and four scanned volumes of 1803 are on archive.org, so the edition has page links.
 3. London 1812, the corrected edition. Not chosen: Liberty Fund does not print it, and its changes are small.
 
-The cost of the choice: Books I and II stand in the form of 1803, not of 1787. Where 1803 differs from 1787 and 1790, the edition does not record it. A layer of the readings of 1787 could be added later from the ECCO film. Liberty Fund silently corrects misprints; the edition keeps those corrections of misprints and restores wording and spellings they changed (below).
+The cost of the choice: Books I and II stand in the form of 1803, not of 1787. Since 1.1 the readings of 1787 and 1790 where they differ from 1803 are a variants layer, `changes-1787-1790` (step 8). Liberty Fund silently corrects misprints; the edition keeps those corrections of misprints and restores wording and spellings they changed (below).
 
 Id: `millar-historical-view-1803`.
 
@@ -39,7 +39,8 @@ Id: `millar-historical-view-1803`.
 - Each volume: its title page (Tit1 to Tit4) and contents (Cn1 to Cn4). Vol. I also: the advertisement of 1803 (Adv), the dedication to Charles James Fox (Ded), the introduction (Int). Vol. III also: the introduction to the history from the accession of the House of Stuart (Int3).
 - Vol. I, Book I: chapters I to XIV and the conclusion of the Saxon period, by chapter and paragraph (I.3.12). Vol. II, Book II: chapters I to XI and the conclusion of the period (II.8.4). Vol. III, Book I: chapters I to VII (III.2.5). Vol. IV, Book II: chapters I to VIII (IV.7.21).
 - A chapter divided into sections is a division of its own, with chapter 0 its opening paragraphs and the sections numbered from 1: Ic5.1.3 (vol. I, chap. V, sect. 1, ¶ 3), IIc6, IIc7, IIIc1, IIIc4, IVc6, IVc8. The conclusion of a period is section 1 of the chapter before it (Ic14.1, IIc11.1), shown as "I.concl." and "II.concl.". Vol. IV, chap. VIII, sect. I is divided into Part I (epic) and Part II (dramatic poetry): IVc8s1.1, IVc8s1.2.
-- A paragraph under 300 characters joins the next. 1,764 units; 388 notes of Millar.
+- Vol. II, Book II opens with a paragraph of Millar's before chapter I (pp. 1 and 2): unit II.0.1 (since 1.1; step 9).
+- A paragraph under 300 characters joins the next. 1,765 units (1,764 in 1.0); 388 notes of Millar.
 
 ## Step 1: extraction (2026-12-22)
 
@@ -91,6 +92,26 @@ Id: `millar-historical-view-1803`.
 
 - `node tools/check_edition.js millar-historical-view-1803 work/millar_view/data.json`: OK. `node tools/check_links.js`: nothing for this edition. Every reuse row matches its text. Viewer screenshots of units with notes, glosses and a reuse row.
 
+## Step 8: the readings of 1787 and 1790 (2026-12-24 to 2026-12-28, version 1.1)
+
+- `tools/transcription/mhv_early.py`, with the helpers of `tools/transcription/mil_collate.py`. Each unit and note of the dedication, the introduction and Books I and II is aligned word by word with the djvu OCR of the 1787 film (ECCO) and of the 1790 copy (Toronto), s and f one letter, accents dropped. The OCR marks many lines of the notes `<LINE x-struct="caption">`; the first collation read only `<LINE>`. With them, the share of the words of the notes matched in 1787 is 0.981 (0.831 before).
+- A place is a candidate where a print differs from the text in one to three words, or in four to twelve words that look like a revision (words of the collection, on one page of the print). Candidates are sorted by rule: long s, word division, figures, OCR letter confusions, words that are no words, and differences found in one print only where its words are not words of the collection, are set aside. 9,432 candidates; 594 to read.
+- Round 1 (2026-12-24, `work/millar_view/early/`): 581 places read on crops of the lines of 1787 and 1790 by Claude Sonnet (`READ_EARLY_PROMPT_MHV.md`). Round 2 (`earlyn/`): 492 readings of round 1 kept where the place is the same; 102 places new or flagged by the readers, read by Claude Sonnet with whole pages; Claude Opus checked 152 readings of round 1 (`CHECK_EARLY_PROMPT_MHV.md`): 82 in full (every reading that differs from the OCR of its print), 40 of the 212 that read the text against one print's OCR, 30 of the 209 that the OCR confirms. 2 corrected: h7625 (both prints, "Westminster-hall, was the effect of") and h7708 (1787); h7695 (1790) unsure, damaged type: no reading. Round 3 (`earlyn/round3/`): Claude Opus checked the 102 readings of round 2: 11 corrected; e6690 (1787) unsure, no reading; 1787 lacks the sentences of e1588, e9192 and e9193 (verdict "absent"); "tie" (e2487, 1790) is a misprint and stays.
+- Four places round 3 could not see, read by Claude Opus on the pages (`SELF` in `mhv_early.py`): e7341, 1790 p. 451 (leaf 472), reads as 1803; e9261, e9264 and e9265, 1787 p. 558 (leaf 573): the note on Mulcaster's translation ends at "Common Pleas."; 1787 lacks the sentence "From the dedication, it should seem ... of that reign."
+- `mhv_early.py write` writes `layers/changes-1787-1790.json`: 279 items. The words of each print at the place are compared with the text by their letters. Prints that read alike share an item: "changed after 1790" (1787 and 1790 agree against 1803), "changed after 1787" (1790 reads as 1803), "1790 reads otherwise" (1787 reads as 1803), "added", "dropped" likewise. Where 1787 words a whole stretch otherwise (30 readings), the item covers the stretch and gives 1787's words; overlapping stretches are one item (18); the items of single words inside them are dropped (9), and an item that such a stretch overlaps in part is cut to the words outside it (an addition) or joined to it (3 in all). An absent sentence is one item ("added after 1787"). Each item names the prints that differ and those not read, with their pages (1787: leaf minus 15; 1790: leaf minus 21) and a link to the first print's page. The viewer shows one variants layer, so both prints share it: `otherTag` is "1787/1790", and the card names the print. `tools/convert_millar_view.py` adds the layer to `edition.json`. The command also marks `work/millar_view/data.json` with the items (spans v73 and d58, `mil_collate.mark_data`), as `hoc_variants.py` and `kames_collate.py` do, so that `check_edition.js` rebuilds the HTML with the layer; the converter reads the marks back and checks them against the layer.
+- Misprints stay as printed. h8209: 1803 prints "herished" (II.8.27); 1787 and 1790 read "cherished": an item of the layer; the text keeps the misprint.
+
+## Step 9: the contents and the opening of Book II (2026-12-28, version 1.1)
+
+- The pages of the contents and vol. II, pp. 263 and 482, were read on the BSB scans by Claude Opus (`tools/transcription/mhv_pages.py`, `PAGES_PROMPT_MHV.md`, `work/millar_view/pages13/out/pages.json`). Leaves 270 and 489 print pp. 263 and 482: their placement between neighbours (step 1) is right.
+- `CN_PB` in `mhv_data.py` sets the page breaks inside the contents, before the words that open each page: vol. I, p. xii; vol. II, pp. vi and vii (leaf 7, p. viii, is blank); vol. III, p. iv; vol. IV, p. iv, inside "contri-buted" (the hyphen goes, as at other breaks). Their leaves follow the first page of each contents.
+- `BOOKOPEN` in `mhv_data.py`: the head of Book II (div 040 of the XML) holds Millar's opening paragraph of the book, before chapter I. 1.0 put it, with the label "BOOK II", at the end of the contents of vol. II (Cn2), and dropped its page breaks there. It is now unit II.0.1, titled with the head of the book, with the breaks of pp. 1 and 2. The head of vol. IV ("BOOK II") no longer ends Cn4. The editors' note on the paragraph is dropped, as the others are.
+- No unit id is retired; Cn2 and Cn4 are shorter. Version 1.1.
+
+## Build order
+
+`mhv_data.py work/millar_view` → `mhv_early.py write` → `mhv_edition.py work/millar_view/data.json` → `convert_millar_view.py work/millar_view/data.json` → `mhv_reuse.py --write` → `convert_millar_view.py` again. The 1787 and 1790 layer: `python3 -I tools/transcription/mhv_early.py write` (from the readings in `work/millar_view/early/` and `earlyn/`), after `mhv_data.py` and before `convert_millar_view.py`: it writes the layer and its marks in data.json. `mhv_qc.py`, `mhv_slips.py` and `mhv_look.py` read data.json as `mhv_data.py` writes it, without the marks: run them before `mhv_early.py write`. Do not rerun `mhv_early.py cands` or `round2`: they rewrite the batches of the readings.
+
 ## Checklist
 
 - [x] 0. Witness: base, Liberty Fund's copy text, the earlier editions
@@ -102,3 +123,4 @@ Id: `millar-historical-view-1803`.
 - [x] 6. Glosses
 - [x] 7. Divergences (none: the rows are Millar's own text and one quotation)
 - [x] 8. Changelog, catalogue, checks
+- [x] 9. The readings of 1787 and 1790 (`changes-1787-1790`), the contents breaks, unit II.0.1 (1.1)

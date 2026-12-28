@@ -2,6 +2,13 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-28)
+
+Built by the same scripts and `tools/transcription/mro_r79.py write`. No unit id changed.
+
+- New layer `changes-1779` (variants, off by default): the readings of London 1779, the third edition and the last Millar revised, where its words or letters differ from this text. 179 places: 172 where 1779 has other words or spellings (superiour 30 times, inferiour 11, emperour, cloathing, connexion, houshold, intitled, encreased; "irritationibus" where 1806 prints "irrationibus"), 5 where 1779 has words that 1806 drops ("at the same time it", "in the practice", "ali hoc vires"), 2 where 1779 lacks a word of 1806. Each item gives the page of 1779 and links to the page of the ECCO film. Found by a collation of the OCR of the 1779 film and its 1781 reissue (the same setting) with the text, unit by unit and note by note (`tools/transcription/mil_collate.py`), and read on the page images: Claude Sonnet read 264 places in two rounds; Claude Opus checked 93 readings of the first round and, in a third, the 25 of the second and one left unsure; Claude Opus read 9 more places that the rules had set aside as OCR noise, 7 of which hold a reading. Misprints of 1779 stay as printed ("inhabitante", "estaablished", "Enggland").
+- Note marks: all 235 marks were read on the two copies of 1806 (`tools/transcription/mro_marks.py`; Claude Sonnet, and Claude Opus where the first reading was open). The rule of 1.0 (marks start again on each page) gives 232 of them. The other three print †, as the foot of their page begins with a note carried over from the page before: C2.2.10 (p. 134), C4.2.32 (p. 216), C6.3.10 (p. 266). They are set in `MARKS_READ` in `mro_data.py`. 11 units still hold two notes with the same mark, as 1806 prints them on two pages.
+
 ## 1.0 (2026-12-22)
 
 First version. Built by `tools/transcription/mro_data.py`, `mro_edition.py`, `mro_reuse.py` and `tools/convert_millar_ranks.py`; the glosses by `sys_gloss.py`, `mro_gloss_prep.py` and `mro_layers_check.py`.

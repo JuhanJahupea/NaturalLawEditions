@@ -175,5 +175,27 @@ def cmd_round2():
     print('pages', len(recs), 'notes', jobs[0]['notes'])
 
 
+def cmd_apply():
+    """The marks as read: round 2 (Claude Opus) where it read the note, else round 1 where Claude Sonnet read one mark at the anchor
+    and the note (and Claude Opus, where it read the page, the same). Writes work/millar_ranks/marks/final.json and lists where
+    the data (work/millar_ranks/report.json, "note anchors", written by mro_data.py) has another mark. After MARKS_READ in
+    mro_data.py and a rebuild, the list is empty."""
+    P, rule, rd = first_reading()
+    r2 = {x['key']: x for x in json.load(open(os.path.join(M, 'round2', 'out', 'opus2.json'), encoding='utf-8'))['marks']}
+    final = {}; open_ = []
+    for k, (pg, it) in rule.items():
+        xs = [r2[k]] if k in r2 else rd.get(k, [])
+        ms = {(NORM(x['anchor']), NORM(x['note'])) for x in xs}
+        a, n = next(iter(ms)) if len(ms) == 1 else (None, None)
+        if a and a == n and a in '*†‡§‖¶': final[k] = {'page': pg, 'mark': a, 'by': 'round 2' if k in r2 else 'round 1'}
+        else: open_.append(k)
+    json.dump(final, open(os.path.join(M, 'final.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    A = json.load(open(os.path.join(W, 'report.json'), encoding='utf-8'))['note anchors']
+    data = {'%s#%d' % (a['unit'], a['note']): a for a in A}
+    diff = [(k, final[k]['page'], data[k]['mark'], final[k]['mark']) for k in final if data[k]['mark'] != final[k]['mark']]
+    print('read', len(final), 'open', open_, 'data differs', len(diff))
+    for d in diff: print('  %s p. %s: data %s, 1806 prints %s' % d)
+
+
 if __name__ == '__main__':
-    {'batches': cmd_batches, 'round2': cmd_round2}[sys.argv[1]]()
+    {'batches': cmd_batches, 'round2': cmd_round2, 'apply': cmd_apply}[sys.argv[1]]()

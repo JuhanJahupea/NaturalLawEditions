@@ -77,7 +77,7 @@ goto = [{'re': '^%s([1-6])[\\s.,]+%s(\\d+)[\\s.,¶]+(\\d+)$' % (C, S), 'id': 'C{
         {'re': '^pref(?:ace)?\\.?\\s*(?:1771\\s*)?(?:¶\\s*)?(\\d+)$', 'id': 'P71.{1}'},
         {'re': '^tit(?:le)?$', 'id': 'Tit'}, {'re': '^cont(?:ents)?$', 'id': 'Cn'}, {'re': '^ded(?:ication)?$', 'id': 'Ded'}]
 VIEW['goto'] = goto
-out = {'format': 'nle-edition/1', 'id': ED, 'version': old.get('version', '1.0'), 'changed': old.get('changed', '2026-12-22')}
+out = {'format': 'nle-edition/1', 'id': ED, 'version': '1.1', 'changed': '2026-12-28'}   # CHANGELOG.md
 out.update({k: E[k] for k in ('author', 'title', 'short', 'imprint', 'date', 'lang', 'witness', 'transcription')})
 out.update({'text': 'text.json', 'aliases': {}, 'divisions': div, 'layers': old.get('layers', [])})
 if 'reuse' in old: out['reuse'] = old['reuse']

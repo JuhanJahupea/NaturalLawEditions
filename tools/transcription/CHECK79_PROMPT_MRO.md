@@ -4,7 +4,9 @@ Millar's *Origin of the Distinction of Ranks* was printed in London in 1779 and 
 
 ## Input
 
-A JSON file with `items`. Each item has `key`, `unit`, `where` (the text or a footnote), `image` (crops with red labels: "1779"; "1781", a reissue of the same printing, to be used where 1779 is faint; sometimes "1806"), `before`, `words`, `after` (the 1806 text at the place; `words` may be empty), `reading` (the first reader's copy of 1779 from the first word of `before` to the last word of `after`) and `reader_note`.
+A JSON file with `items`. Each item has `key`, `unit`, `where` (the text or a footnote), `image` (crops with red labels: "1779"; "1781", a reissue of the same printing, to be used where 1779 is faint; sometimes "1806"), `before`, `words`, `after` (the 1806 text at the place; `words` may be empty), `reading` (the first reader's copy of 1779 from the first word of `before` to the last word of `after`; "" where the reader did not find it) and `reader_note`. Some items have `pages`: images of whole pages of 1779 (the leaf and its neighbours) and of 1781. Open them where the crops do not show the place.
+
+Where `reading` is "", find the stretch yourself on the pages and give it with "corrected". If 1779 has no such passage (a note or sentence 1806 added, or one 1779 words otherwise), give "corrected" with what 1779 prints in its place, or "absent" if it prints nothing there, and say so in `note`.
 
 ## Task
 
@@ -21,7 +23,7 @@ Write one JSON file to the output path, with the Write tool, once:
 
 {"checks": [{"key": "r005", "verdict": "right", "reads": "", "note": ""}]}
 
-- `verdict`: "right" (the reading is right in its words and letters), "corrected" (give the whole stretch as 1779 prints it in `reads`), or "unsure" (say why in `note`).
+- `verdict`: "right" (the reading is right in its words and letters), "corrected" (give the whole stretch as 1779 prints it in `reads`), "absent" (1779 has nothing at this place: say in `note` what it has around it), or "unsure" (say why in `note`).
 - `reads`: only with "corrected"; else "".
 - `note`: short, or "".
 
