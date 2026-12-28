@@ -29,7 +29,19 @@ def unit_head(s):
     rec['pages'] = [{k: p[k] for k in ('vol', 'scan', 'printed', 'leaf') if k in p} for p in s['pages']]
     return rec
 
-X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'])
+# the variants layer (tools/transcription/mro_r79.py write): its marks in data.json (spans v73 and d58) are read back and must be those of
+# its items; the text holds none of them
+OLD_TITLE = 'reading of 1779'
+X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'], OLD_TITLE)
+_vp = os.path.join(OUT, 'layers', 'changes-1779.json')
+if os.path.exists(_vp):
+    _vi = load(_vp)['items']
+    for _it in _vi:
+        assert X.var_at.get(_it['id'], []) == _it.get('at', []), _it['id']
+        assert X.older.get(_it['id'], []) == _it.get('otherReadings', []), _it['id']
+    assert set(X.var_at) | set(X.older) <= {_it['id'] for _it in _vi}
+    print('variants layer: %d items, their marks in data.json as the items give them' % len(_vi))
+else: assert not X.var_at and not X.older
 write_text(ED, titles, X.units)
 
 # ---------- divergences ----------
@@ -59,6 +71,11 @@ lay = [l for l in MAN.get('layers', [])]
 if os.path.exists(os.path.join(OUT, 'layers', 'glosses.json')) and not any(l['id'] == 'glosses' for l in lay):
     lay.append({'id': 'glosses', 'file': 'layers/glosses.json', 'kind': 'glosses', 'label': 'Translations', 'default': True,
                 'tooltip': 'English translations of the Latin, French and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section.'})
+if os.path.exists(os.path.join(OUT, 'layers', 'changes-1779.json')) and not any(l['id'] == 'changes-1779' for l in lay):
+    # the readings of 1779, from tools/transcription/mro_r79.py write (a variants layer, as Vattel's changes-1773)
+    lay.append({'id': 'changes-1779', 'file': 'layers/changes-1779.json', 'kind': 'variants', 'label': '1779 edition', 'default': False,
+                'tooltip': 'The readings of the third edition (London 1779), the last Millar revised, read on the page images. Green: the 1806 words that 1779 has otherwise or has not; struck through: words of 1779 that 1806 drops.',
+                'tag': '1806', 'otherTag': '1779', 'otherLinkLabel': '1779 page', 'otherTitle': 'reading of 1779'})
 MAN['layers'] = lay
 with open(p, 'w', encoding='utf-8') as f: json.dump(MAN, f, ensure_ascii=False, indent=1); f.write('\n')
 print('units', len(X.units), dict(collections.Counter(u['div'] for u in X.units)), 'pb', sum(len(u.get('pb', [])) for u in X.units),

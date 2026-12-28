@@ -33,7 +33,19 @@ def unit_head(s):
     rec['pages'] = [{k: p[k] for k in ('vol', 'scan', 'printed', 'leaf', 'item') if k in p} for p in s['pages']]
     return rec
 
-X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'])
+# the variants layer (tools/transcription/mhv_early.py write): its marks in data.json (spans v73 and d58) are read back and must be those of
+# its items; the text holds none of them
+OLD_TITLE = 'reading of 1787 or 1790 (the card names the print)'
+X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'], OLD_TITLE)
+_vp = os.path.join(OUT, 'layers', 'changes-1787-1790.json')
+if os.path.exists(_vp):
+    _vi = load(_vp)['items']
+    for _it in _vi:
+        assert X.var_at.get(_it['id'], []) == _it.get('at', []), _it['id']
+        assert X.older.get(_it['id'], []) == _it.get('otherReadings', []), _it['id']
+    assert set(X.var_at) | set(X.older) <= {_it['id'] for _it in _vi}
+    print('variants layer: %d items, their marks in data.json as the items give them' % len(_vi))
+else: assert not X.var_at and not X.older
 write_text(ED, titles, X.units)
 
 # ---------- divergences ----------
@@ -62,6 +74,12 @@ lay = [l for l in MAN.get('layers', []) if l['id'] != 'glosses']
 if os.path.exists(os.path.join(OUT, 'layers', 'glosses.json')):
     lay.append({'id': 'glosses', 'file': 'layers/glosses.json', 'kind': 'glosses', 'label': 'Translations', 'default': True,
                 'tooltip': 'English translations of the Latin and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section.'})
+lay = [l for l in lay if l['id'] != 'changes-1787-1790']
+if os.path.exists(os.path.join(OUT, 'layers', 'changes-1787-1790.json')):
+    # the readings of 1787 and 1790, from tools/transcription/mhv_early.py write (a variants layer, as Vattel's changes-1773)
+    lay.append({'id': 'changes-1787-1790', 'file': 'layers/changes-1787-1790.json', 'kind': 'variants', 'label': '1787 and 1790 editions', 'default': False,
+                'tooltip': 'The readings of the editions of Millar\'s lifetime (London 1787 and 1790) in the dedication, the introduction and Books I and II, read on the page images. Green: the 1803 words that 1787 or 1790 has otherwise or has not; struck through: words of 1787 or 1790 that 1803 drops. The card names the print.',
+                'tag': '1803', 'otherTag': '1787/1790', 'otherLinkLabel': 'page of the earlier print', 'otherTitle': 'reading of 1787 or 1790 (the card names the print)'})
 MAN['layers'] = lay
 with open(p, 'w', encoding='utf-8') as f: json.dump(MAN, f, ensure_ascii=False, indent=1); f.write('\n')
 print('units', len(X.units), dict(collections.Counter(u['div'] for u in X.units)), 'notes', sum(len(u.get('notes', [])) for u in X.units))

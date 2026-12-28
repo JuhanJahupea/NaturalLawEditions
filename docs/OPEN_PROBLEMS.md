@@ -152,23 +152,23 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The *Principles* (rank 25, already published) could take 12 rows against these editions, suggested in the working files (`principles_suggested.json`). They are not added: the *Principles* edition was not changed.
 - `tools/link_editions.py` was not run.
 
-## Millar, *An Historical View of the English Government* 1803 (version 1.0, 2026-12-22)
+## Millar, *An Historical View of the English Government* 1803 (version 1.1, 2026-12-28)
 
-- The base is 1803 (Liberty Fund's copy text), not 1787 as the plan's row had it. Books I and II stand in the form of 1803. The readings of 1787 and 1790 are not recorded; a layer of them could be made from the ECCO film.
+- The base is 1803 (Liberty Fund's copy text), not 1787 as the plan's row had it. Books I and II stand in the form of 1803. The readings of 1787 and 1790 are a variants layer (`changes-1787-1790`, 279 items), found by a collation of the OCR and read on the page images. Not in it: places where neither print's OCR differs from the text, differences the rules set aside as OCR noise (about 6,000 places, not scanned by eye), and differences of more than twelve words. Capitals, punctuation, italics and word division are not compared. The viewer shows one variants layer, so 1787 and 1790 share it; the card names the print. 18 items give 1787's wording for a longer 1803 passage; some of these readings cover only part of the span (II.1.66).
 - The text is Phillips and Smith's (OLL XML), checked against the OCR of two copies of 1803. Only the places where both OCRs agree against the text, and the readers' proposals, were read on the images. A slip that the OCR of either copy shares stays.
 - Restore or keep: wording and spellings Liberty Fund changed are restored; its corrections of plain misprints are kept; the misprints of 1803 it prints are kept ("thoses", "herished", "admited"). IV.7.32 keeps its "remains", and IV.7.21 restores the print's "have occurred ... have been". The line is a judgement.
-- 1803 differs from 1787 and 1790 in places that may be misprints of 1803: "that latter district" (1787 "larger"), "public bargains" ("burdens"), "the investure", "those matters" ("latter"), "in this reign, by tending" ("which, by tending"). At Ic5.0.2 the catchword of p. 127 is "and", but p. 128 begins "a landed territory". The edition follows 1803.
+- 1803 differs from 1787 and 1790 in places that may be misprints of 1803: "that latter district" (1787 "larger"), "public bargains" ("burdens"), "the investure", "those matters" ("latter"), "in this reign, by tending" ("which, by tending"). At Ic5.0.2 the catchword of p. 127 is "and", but p. 128 begins "a landed territory". The edition follows 1803. The layer `changes-1787-1790` gives their readings.
 - The Latin misprints of Millar's notes are kept as 1803 prints them ("Mercatura antem, si tennis", "mentcantur", "cupictus", "roceribus", "constitutentis", "potuis"). The glosses translate the sense; their notes name some misprints. The glosses were not checked by hand.
-- Vol. I, pp. 96 and 97 are wanting in the BSB copy; they link to the copy of the Digital Library of India. Vol. II, pp. 263 and 482 were placed between their neighbours, as the OCR did not place them. Page breaks inside the contents are not marked.
+- Vol. I, pp. 96 and 97 are wanting in the BSB copy; they link to the copy of the Digital Library of India.
 - The 17 rows of the *Ranks* table point at unit ids of `millar-ranks-1806`. They break if that edition renumbers.
 - `tools/link_editions.py` was not run.
 
-## Millar, *The Origin of the Distinction of Ranks* 1806 (version 1.0, 2026-12-22)
+## Millar, *The Origin of the Distinction of Ranks* 1806 (version 1.1, 2026-12-28)
 
-- The base is 1806 (Liberty Fund's copy text), not 1771 or 1779 as the plan's row had it. 1779, Millar's last revision, differs from Garrett's text in 310 places, mostly spelling the 1806 printer made modern. They are listed in `work/millar_ranks/qc.json` (`r79`) and are not a layer.
+- The base is 1806 (Liberty Fund's copy text), not 1771 or 1779 as the plan's row had it. The readings of 1779, Millar's last revision, are a variants layer (`changes-1779`, 179 places, mostly spelling the 1806 printer made modern), found by a collation of the OCR of the 1779 film and its 1781 reissue and read on the page images. Not in it: places where neither film's OCR differs from the text, and differences of more than three words. Capitals, punctuation, italics and word division are not compared. Two places were not read, the type being broken on the film (n015 pudicitia, n019 inter).
 - 1806's own misprints stay where Garrett keeps them ("usuage", "descripions", "irrationibus" for Tacitus's "irritationibus", "at the same it", "not convenient" for 1779's "not inconvenient", "effect" for "affect"). Garrett's silent corrections of other 1806 misprints are kept ("logded", "beween", "fatres"). The line is a judgement.
 - Punctuation was checked only where both 1806 OCRs agree against the text. A comma or point that differs elsewhere stays (1806 "abhorrence, Mr Millar", Garrett a point).
-- The note marks are set by rule, by the place of each anchor on its 1806 page; 81 of Garrett's 235 changed. Five pages were checked on the images. 11 units hold two notes with the same mark.
+- The note marks are those of 1806, which starts them again on each page. All 235 were read on the two copies of 1806: the rule gives 232, and three print † (pp. 134, 216, 266). 11 units hold two notes with the same mark, as 1806 prints them on two pages.
 - Line-end hyphens at 1806 page breaks are dropped unless the text prints the word with a hyphen elsewhere. "whereever" (C2.1.16, C5.3.9) keeps Garrett's form: 1806 breaks it at a line end in both places.
 - The Greek (Herodotus, Aristotle, Homer) is printed with few or faulty accents, and is kept as printed.
 - `tools/link_editions.py` was not run.
@@ -266,12 +266,13 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Scripture, the Fathers, the councils, canon law and the scholastics Bellarmine cites are not in the collection. Barclay's *De potestate papae* (1609), which the *Tractatus* quotes paragraph by paragraph, is not in the collection either.
 - `tools/link_editions.py` was not run (see the entry below). The `dating` headers of the two tables against *De laicis* were set by `tools/source_dating.py` alone.
 
-## Grotius, *De veritate religionis christianae*, ed. Le Clerc 1724 (version 1.0, 2026-12-22)
+## Grotius, *De veritate religionis christianae*, ed. Le Clerc 1724 (version 1.1, 2026-12-28)
 
 - The Naples copy lacks pp. 242 and 260. Their text comes from the London reprint of 1755, which prints Le Clerc's preface of 1724; its notes carry the numbers the 1724 opening would give them, inferred. Two blotted words of the 1755 copy are read from the Leipzig edition of 1726 and marked "[?]". A second copy of 1724 would settle both pages.
 - The English layer is the London printing of 1829 from the Christian Classics Ethereal Library. Liberty Fund prints Clarke's text of 1743. The two were compared only in sample passages.
 - The dedication "Veritatis et virtutis amantibus", the Analysis, the addenda to the notes, the printer's address and the Loca praetermissa have no English. Clarke's dedication to Tenison and his preface have no Latin.
-- 53 marks of doubt remain, most in the Greek of the notes. The second readers left some abbreviated Greek article endings and italic æ/a as the first readers had them (remarks in `work/tr/VER24_check/`, not kept in the repository).
+- 16 marks of doubt remain in 16 places (scans 23, 24, 25, 31, 81, 86, 124, 159, 160, 167, 189, 209, 234, 244, 274, 407): words read from the sense under a blot or worn type, letters not read, a numeral, and two letters that did not print. "præcipuæ" (scan 16) may be "præcipua". They are blots and faint or broken sorts of the Naples copy; a second copy of 1724 could settle them.
+- Many glosses of the Greek are runs cut at the old marks of doubt (for example g1 and g2, g133 and g134, g350 and g351). `jbp_gloss.py batches` on the new text would join them; only the joined runs need a new translation. Six translations and 47 notes were revised by hand in 1.1 (Claude Opus) and have no second reading.
 - Grotius's own edition (Paris 1640) is not transcribed. Readings of Grotius's text are not checked against it.
 - `tools/link_editions.py` was not run (see the entry below). The `dating` header of the table against *De iure belli ac pacis* was set by `tools/source_dating.py` alone.
 
@@ -310,10 +311,10 @@ Cases left open when an edition was finished. None has been worked on since. New
 - English against Latin was not run for Grotius, Pufendorf and Cumberland. The reuse rows cover 5 of Hutcheson's 42 mentions of the sources the collection holds.
 - The glosses were not checked by hand.
 
-## Thomasius, *Institutiones jurisprudentiae divinae* 1688 (version 1.0, 2026-12-15)
+## Thomasius, *Institutiones jurisprudentiae divinae* 1688 (version 1.1, 2026-12-24)
 
 - "Deus" set in small capitals inside italic passages (scan 852 "DEUM") is transcribed both as "DEUM" and as "Deum", in or out of the italics. Not made uniform.
-- Four marks of doubt are left in the transcription, on scans 49, 348, 542 and 789.
+- Four marks of doubt are left in the transcription, on scans 49, 348, 542 and 789. Both 1688 copies show the same broken or faint sort at each place. The Halle printing of 1702 reads "adduceret", "declarandi", "Heres" and "privigni".
 - The German pages of the Dissertatio (scans 77–94) are in Fraktur. The MDZ OCR fails there, so the QC against the OCR does not check them; the second reading is their only check.
 - Two § numbers are misprinted and kept as printed: II.1.151 ("§. 51."), III.2.230 ("§. 203."). The unit ids follow the sequence.
 - The later editions (Halle 1694 to 1730) were not collated. Ahnert's notes name some of the changes; scans are listed in `provenance/PLAN.md`.

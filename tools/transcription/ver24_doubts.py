@@ -8,7 +8,17 @@
 #    the two note columns (lines found by the row profile of each column; the line pitch by autocorrelation). Each crop holds eleven
 #    note lines around the estimate (seven body lines).
 #  - apply: the readers' answers (work/ver24_doubts/out/<batch>.json) replace the marked words in the page files; --write saves them.
+#    Only the answers with status "read" are applied; "unsure", "unread" and "not in crop" leave the file as it is, and so do the
+#    answers held for a second look (HOLD). FIX gives a place whose ⟦ ⟧ ended inside a word; EXTRA the readings outside the ⟦ ⟧ that a
+#    reader saw on the same crop and named in the note.
 #    Then: export_tr.py grotius-de-veritate-1724 VER24, ver24_data.py, convert_grotius_de_veritate_1724.py.
+#  - glosses <old text.json>: after a rebuild, moves the glosses of layers/glosses.json to the new text (offsets mapped through the
+#    changes between the old and the new text.json), and sets the text, translation and note of the glosses on the places read
+#    (GLOSS: a run whose words changed, or whose note spoke of a doubt now settled). Every gloss must then quote its passage.
+#  - passes <old text.json>: the same for the rows of the reuse passes (editions/<ed>/passes/*.json): spans mapped to the new text; a
+#    row whose passage holds a changed reading takes the new wording. Then run the converter again (it writes the reuse tables).
+#  - prep2: the second look (round 2): the places not settled in round 1, on wider crops and on enlargements three times, with the
+#    whole page reduced for orientation. Batch w01; the answers go to out/w01.json; apply --round 2 [--write] applies them.
 import sys, os, re, json, glob, collections
 import numpy as np
 from PIL import Image
@@ -45,6 +55,28 @@ REMARKS = [
     (51, 'n', 'Judai', AE), (105, 'n', 'Sacula', AE), (123, 'n', 'Prater', AE), (191, 'n', 'ſape', AE), (200, 'n', 'atate', AE),
     (311, 'n', 'Praterea', AE),
 ]
+
+# round 1 answers held for a second look: the reader called the print a misprint (d004, d012) or saw only part of a compendium (d042)
+HOLD = {'d004', 'd012', 'd042'}
+# the ⟦ ⟧ of d100 ended inside τῷ: the whole word is the article
+FIX = {'d100': ('παρὰ τῷ', 'παρὰ τὸν')}
+# readings outside the ⟦ ⟧ that the reader saw on the crop and named in the note: (by item, scan, zone, note index, file text, print)
+EXTRA = [
+    ('d068', 135, 'n', 3, 'ſaculorum certis', 'ſæculorum certis'),
+    ('d082', 265, 'n', 0, 'ea qua capiant', 'ea quæ capiant'),
+    ('d100', 319, 'n', 2, 'Πρέσβεις ἐν Βυζαντίου', 'Πρέσβεις ἐκ Βυζαντίου'),
+    ('d100', 319, 'n', 2, 'τε τῷ Ἐφέσου', 'τε τῆς Ἐφέσου'),
+    ('d100', 319, 'n', 2, 'ἐκ τῆς ἐν Μακεδόσι', 'ἐκ τῶν ἐν Μακεδόσι'),
+    ('d105', 344, 'b', -1, 'τῶν\nδὲ ἀέρα', 'τὸν\nδὲ ἀέρα'),
+]
+
+# round 2: "unsure" or "unread" answers applied all the same, because they put the doubt where the print has it (a word read from the
+# sense where round 1 also read it so, a letter not read where the file named it): the mark of doubt stays. d051 (æ or a) is not
+# applied: the reader could not tell the letter and gave the grammar's form.
+R2_APPLY = {'d001', 'd003', 'd010', 'd022', 'd023', 'd028', 'd032', 'd036', 'd063', 'd076'}
+# d022: the file's stop after the first I is not in the print ("I[?]I." = III)
+FIX2 = {'d022': ('I. [?].', 'I[?]I.')}
+EXTRA2 = [('d059', 59, 'n', 1, 'munere vita,', 'munere vitæ,')]
 
 def page(s): return json.load(open(os.path.join(TR, 's%04d.json' % s)))
 def plain(t): return re.sub(r'<[^>]+>', '', t)
@@ -210,36 +242,266 @@ def prep():
     print('items', len(rows), collections.Counter(r['kind'] for r in rows), 'pages', len(by), 'crops', len(crops), 'batches', len(batches),
           [(len(b), len({r['crop'] for r in b})) for b in batches])
 
-def apply(write):
-    rows = {r['id']: r for r in json.load(open(os.path.join(D, 'items.json')))}
+def answers(rnd):
+    pat = 'v*.json' if rnd == 1 else 'w*.json'
     V = {}
-    for f in sorted(glob.glob(os.path.join(D, 'out', '*.json'))):
+    for f in sorted(glob.glob(os.path.join(D, 'out', pat))):
         for v in json.load(open(f)).get('items', []): V[v['id']] = v
+    return V
+
+def apply(write, rnd=1):
+    rows = {r['id']: r for r in json.load(open(os.path.join(D, 'items.json')))}
+    V = answers(rnd)
+    if rnd == 2: rows = {k: r for k, r in rows.items() if k in V}
+    W = os.path.join(D, 'written.json'); done = json.load(open(W)) if os.path.exists(W) else []   # ids already written to the page files
     pages, stat, log = {}, collections.Counter(), []
     for k, r in rows.items():
+        if k in done: stat['written before'] += 1; continue
         v = V.get(k)
         if not v: stat['no answer'] += 1; continue
-        new = v.get('reading', '')
-        if not new or v.get('status') == 'unread': stat[r['kind'] + ' unread'] += 1; log.append((k, r['scan'], r['old'], r['old'], v.get('note', ''))); continue
+        new, st = v.get('reading', ''), v.get('status', '')
+        if rnd == 1 and k in HOLD: stat['held'] += 1; log.append((k, r['scan'], r['old'], r['old'], 'held: ' + v.get('note', ''))); continue
+        if (st != 'read' and not (rnd == 2 and k in R2_APPLY)) or not new: stat[r['kind'] + ' ' + (st or 'no reading')] += 1; log.append((k, r['scan'], r['old'], r['old'], st + ': ' + v.get('note', ''))); continue
         if new == r['old']: stat[r['kind'] + ' confirmed'] += 1; log.append((k, r['scan'], r['old'], new, v.get('note', ''))); continue
+        old = r['old']; fx = FIX if rnd == 1 else FIX2
+        if k in fx: old, new = fx[k]
         P = pages.setdefault(r['scan'], page(r['scan']))
-        if r['zone'] == 'b':
-            t = P['body']; i = t.find(r['old'], max(0, r['start'] - 5)) if r['start'] >= 0 else t.find(r['old'])
-            assert i >= 0, (k, r['old']); P['body'] = t[:i] + new + t[i + len(r['old']):]
-        else:
-            n = P['notes'][r['note']]; t = n['text']
-            i = t.find(r['old'], max(0, r['start'] - 5)) if r['start'] >= 0 else t.find(r['old'])
-            if i < 0: stat['not placed'] += 1; print('not placed', k, r['scan'], r['old']); continue
-            n['text'] = t[:i] + new + t[i + len(r['old']):]
-        stat[r['kind'] + ' changed'] += 1; log.append((k, r['scan'], r['old'], new, v.get('note', '')))
+        fld = (P, 'body') if r['zone'] == 'b' else (P['notes'][r['note']], 'text'); t = fld[0][fld[1]]
+        occ = [m.start() for m in re.finditer(re.escape(old), t)]   # the occurrence nearest the place (earlier readings move it a little)
+        i = (min(occ, key=lambda x: abs(x - r['start'])) if r['start'] >= 0 else occ[0]) if occ else -1
+        if i < 0:   # applied before (the page file already has the reading), or the words are gone
+            if new in t[max(0, r['start'] - 40):r['start'] + len(new) + 40] if r['start'] >= 0 else new in t: stat['applied before'] += 1; continue
+            stat['not placed'] += 1; print('not placed', k, r['scan'], old); continue
+        fld[0][fld[1]] = t[:i] + new + t[i + len(old):]
+        stat[r['kind'] + ' changed'] += 1; log.append((k, r['scan'], old, new, v.get('note', '')))
+    tag = 'EXTRA' if rnd == 1 else 'EXTRA2'
+    if tag not in done:
+        for k, s, z, ni, old, new in (EXTRA if rnd == 1 else EXTRA2):
+            P = pages.setdefault(s, page(s)); fld = (P, 'body') if z == 'b' else (P['notes'][ni], 'text')
+            t = fld[0][fld[1]]
+            if t.count(old) == 0 and t.count(new) == 1: stat['applied before'] += 1; continue
+            assert t.count(old) == 1, (k, old, t.count(old))
+            fld[0][fld[1]] = t.replace(old, new); stat['outside the place, changed'] += 1; log.append((k + '+', s, old, new, 'seen on the crop of ' + k))
     for k, s, o, n, note in log:
-        if o != n: print(k, s, o, '->', n, '|', note[:120])
+        if o != n: print(k, s, repr(o), '->', repr(n), '|', note[:110])
     print(dict(stat))
-    json.dump([{'id': k, 'scan': s, 'old': o, 'new': n, 'note': note} for k, s, o, n, note in log], open(os.path.join(D, 'applied.json'), 'w'), ensure_ascii=False, indent=1)
     if write:
-        for s, P in pages.items(): json.dump(P, open(os.path.join(TR, 's%04d.json' % s), 'w'), ensure_ascii=False)
+        json.dump([{'id': k, 'scan': s, 'old': o, 'new': n, 'note': note} for k, s, o, n, note in log],
+                  open(os.path.join(D, 'applied%s.json' % ('' if rnd == 1 else '_r2')), 'w'), ensure_ascii=False, indent=1)
+        json.dump(sorted(set(done) | {x[0] for x in log if x[2] != x[3] and not x[0].endswith('+')} | {tag}), open(W, 'w'))
+        for s, P in pages.items():
+            f = os.path.join(TR, 's%04d.json' % s); ind = 1 if open(f).read(2) == '{\n' else None   # keep each file's layout
+            json.dump(P, open(f, 'w'), ensure_ascii=False, indent=ind)
         print('written', len(pages), 'pages')
+
+# ---------- glosses (layers/glosses.json) after the readings of round 1 ----------
+ED = 'grotius-de-veritate-1724'
+N_ = None   # a note to drop
+GLOSS = {
+    # runs whose words changed
+    'g30': {'note': N_},
+    'g260': {'text': 'περιέποντες', 'translation': 'upholding (the resurrection)', 'note': N_},
+    'g265': {'text': 'ένων χρόνων, εἰς ὃ νῦν ἐσμὲν ἀποκαταστήσεσθαι σχῆμα', 'note': 'Begins with the end of εἰλυμένων, cut from the run before.'},
+    'g288': {'translation': 'Strife, the destroyer of mortals, goes about shrieking emptily, sister of man-slaying Neikos (Contention) and of Eris',
+             'note': 'The last word, ἔριδος, is cut between this run and the next.'},
+    'g289': {'note': 'Begins with the end of ἔριδος, cut from the run before.'},
+    'g290': {'text': 'περὶ πάντα κυλίνδεται· αὐτὰρ ἔπειτα Ἔς τε βροτὸς στήριξε κάρη, καὶ ἐς ἐλπίδα βάλλει',
+             'translation': 'rolls about all things; but then it settles on the head of mortals and casts them into hope.', 'note': N_},
+    'g332': {'text': 'κατὰ', 'translation': 'against (κατὰ δὲ τῶν, "but against those that")', 'note': N_},
+    'g410': {'note': 'The Greek breaks off after τὸν Δανιῆλον; the sense is completed by the Latin (Daniel honoured by God).'},
+    'g446': {'text': 'ὥσπερ ὁ ἡμέτερος λόγος ἐκ τοῦ νοῦ γινεταινοούμενος', 'translation': 'just as our word comes to be from the mind, being conceived',
+             'note': 'The print runs γίνεται and νοούμενος together.'},
+    # notes that spoke of a doubt now settled
+    'g2': {'note': 'Opens with the ending -ας of the word cut in the run before. The run ends before κατὰ: καὶ κατὰ τὸ εἰκός, "and in all likelihood".'},
+    'g3': {'note': 'The run starts after κατὰ and is cut in mid-word at περι- (περιεσῶσθαι, "have been preserved").'},
+    'g7': {'note': N_}, 'g9': {'note': N_}, 'g11': {'note': N_},
+    'g10': {'note': 'With οὐκ before it (the run before): "man is not an aquatic animal but a land animal".'},
+    'g94': {'note': 'The run is cut in mid-word at κεκ- (κεκτήμεθα, "we possess"); the next run completes it.'},
+    'g259': {'note': 'The participle περιέποντες follows in the next run.'},
+    'g264': {'note': 'The last word, εἰλυμένων ("revolved"), is cut between this run and the next.'},
+    'g267': {'note': 'The verb προσραίνεται, "is sprinkled", is split between this run and the next.'},
+    'g268': {'note': 'Begins with the end of προσραίνεται, split from the run before.'},
+    'g283': {'note': 'Begins in the middle of the sentence; the article τὸν stands between this run and the one before.'},
+    'g291': {'note': N_},
+    'g296': {'note': 'The text continues in the next runs.'},
+    'g297': {'note': 'The Latin (ex inertia) supports "slackness".'},
+    'g298': {'note': N_}, 'g305': {'note': N_}, 'g309': {'note': N_}, 'g334': {'note': N_}, 'g445': {'note': N_},
+    'g315': {'note': 'The next word is τὸν, "him"; its τ ends this run.'},
+    'g355': {'note': 'The run ends inside ἑλομένου, "of the one who chooses".'},
+    'g360': {'note': 'The run ends with the τ of τῶν; the sentence continues in the following runs.'},
+    'g361': {'note': 'The last word, τὸν, is cut between this run and the next.'},
+    'g365': {'note': 'The run ends with the τ of τὸν.'}, 'g366': {'note': 'The run ends with the τ of τὸν.'},
+    'g375': {'note': 'The run begins inside οὗτος and ends inside οὐρανοῦ, which the next run completes.'},
+    'g376': {'note': 'Begins with the end of οὐρανοῦ, "heaven", cut from the run before.'},
+    'g377': {'note': 'The verb τρέπεσθαι, "to be changed", is cut between this run and the next.'},
+}
+
+# round 2 (glosses <old text.json> <date> --round 2)
+GLOSS2 = {
+    'g1': {'note': 'The run stops in mid-word; the next run begins with the ending of χωρίτας, as printed (for χωρίσας).'},
+    'g13': {'note': "The word before this run prints as [?]φ: its vowel is not clear and no apostrophe printed; the sense wants ὑφ' ἑαυτῇ."},
+    'g133': {'note': 'The run is cut in mid-word at ἐπιχ-; the print has ἐπιχαρίοισι, a misprint for ἐπιχωρίοισι, "natives".'},
+    'g134': {'translation': '(to the natives) it furnished', 'note': 'Completes ἐπιχαρίοισι (so printed, for ἐπιχωρίοισι) παρίχετο, "it provided for the natives".'},
+    'g208': {'text': 'τῶν Βαιτυλί[?]ν', 'note': 'The ending is not clear in the print: -ίων or -ίαν.'},
+    'g338': {'text': 'οὖκ', 'note': 'Printed οὖκ, a misprint for οὖν.'},
+    'g350': {'text': 'Σῶμα μὲν', 'note': 'The next word is doubtful in the print: [ἀδεξίβιν?].'},
+    'g351': {'text': 'βασάνοις αἰεὶ προβέβληται. Ψυχὴ δ᾽ εὐσεβέων εἰς οὐράνιον πόλον ἵζει',
+             'note': 'The word before, [ἀδεξίβιν?], is doubtful in the print: the δ is clear, the letters after ε crowded and smudged. From the Latin (invalidos dolores) the sense is of a feeble or short-lived body.'},
+    'g367': {'text': 'δερματινὸν οὐχ ἁγνὸν προσήκει διατηρεῖν, καὶ με',
+             'note': 'The sense is a rhetorical question, as the Latin shows: should not the outermost leather garment (the body) be kept pure? The print has με before ἁγνοῦ, where the sense wants μεθ᾽ ("with").'},
+}
+
+def glosses(old_path, day, table=None):
+    GLOSS_ = GLOSS if table is None else table
+    import difflib
+    O = {u['id']: u for u in json.load(open(old_path))['units']}
+    F = os.path.join(ROOT, 'editions', ED, 'layers', 'glosses.json'); L = json.load(open(F))
+    Nw = {u['id']: u for u in json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))['units']}
+    def part(u, p): return u['text'] if p == 't' else u['notes'][int(p[1:])]['text']
+    st = collections.Counter(); sm = {}
+    for g in L['items']:
+        p, a, b = g['at'][0]; ot, nt = part(O[g['unit']], p), part(Nw[g['unit']], p); fix = GLOSS_.get(g['id'], {})
+        assert ot[a:b] == g['text'], g['id']
+        key = (g['unit'], p)
+        if key not in sm: sm[key] = difflib.SequenceMatcher(None, ot, nt, autojunk=False).get_opcodes()
+        def mp(x):   # the new offset of old offset x (in an unchanged stretch), else the start of the changed stretch
+            for tag, i1, i2, j1, j2 in sm[key]:
+                if i1 <= x < i2: return j1 + (x - i1) if tag == 'equal' else j1
+            return len(nt)
+        na = mp(a); nb = mp(b - 1) + 1
+        want = fix.get('text', nt[na:nb] if nt[na:nb] == g['text'] else None)
+        if want is None:   # the run's own words changed: take the mapped span
+            want = nt[na:nb]; st['text changed'] += 1
+        if nt[na:na + len(want)] != want:
+            hits = [m.start() for m in re.finditer(re.escape(want), nt)]
+            assert hits, (g['id'], want); na = min(hits, key=lambda h: abs(h - na)); st['placed by text'] += 1
+        nb = na + len(want)
+        if [na, nb] != [a, b]: st['moved'] += 1
+        g['at'] = [[p, na, nb]]; g['text'] = want
+        if 'translation' in fix: g['translation'] = fix['translation']; st['translation'] += 1
+        if 'note' in fix:
+            if fix['note'] is None: g.pop('note', None)
+            else: g['note'] = fix['note']
+            st['note'] += 1
+    for g in L['items']:
+        p, a, b = g['at'][0]; assert part(Nw[g['unit']], p)[a:b] == g['text'], g['id']
+    L['date'] = day
+    if 'In version 1.1' not in L['description']:
+        L['description'] += (' In version 1.1 the glosses on the places read again from the page images were moved to the new text, and their '
+                             'notes, and the translation where the reading changed the sense, revised by Claude Opus.')
+    json.dump(L, open(F, 'w'), ensure_ascii=False, separators=(',', ':'))
+    print(dict(st), 'glosses', len(L['items']), 'all quote their passage')
+
+def passes(old_path):
+    import difflib
+    O = {u['id']: u for u in json.load(open(old_path))['units']}
+    Nw = {u['id']: u for u in json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))['units']}
+    def part(u, p): return u['text'] if p == 't' else u['notes'][int(p[1:])]['text']
+    st = collections.Counter(); sm = {}
+    for f in sorted(glob.glob(os.path.join(ROOT, 'editions', ED, 'passes', '*.json'))):
+        P = json.load(open(f)); ch = False
+        for r in P['rows']:
+            new_at = []
+            for p, a, b in r['at']:
+                ot, nt = part(O[r['unit']], p), part(Nw[r['unit']], p)
+                if ot == nt: new_at.append([p, a, b]); continue
+                key = (r['unit'], p)
+                if key not in sm: sm[key] = difflib.SequenceMatcher(None, ot, nt, autojunk=False).get_opcodes()
+                def mp(x, end=False):
+                    for tag, i1, i2, j1, j2 in sm[key]:
+                        if i1 <= x < i2 or (end and x == i2): return j1 + (x - i1) if tag == 'equal' else (j2 if end else j1)
+                    return len(nt)
+                na, nb = mp(a), mp(b - 1) + 1
+                new_at.append([p, na, nb])
+            if new_at != r['at']:
+                r['at'] = new_at; ch = True; st['moved'] += 1
+                if len(new_at) == 1:
+                    p, a, b = new_at[0]; nt = part(Nw[r['unit']], p)
+                    if nt[a:b] != r['passage']: r['passage'] = nt[a:b]; st['passage changed'] += 1
+        for r in P['rows']:
+            if len(r['at']) == 1:
+                p, a, b = r['at'][0]; assert part(Nw[r['unit']], p)[a:b] == r['passage'], (f, r['id'])
+        if ch: json.dump(P, open(f, 'w'), ensure_ascii=False, indent=1); st['files'] += 1
+    print(dict(st))
+
+# ---------- round 2: the second look ----------
+CROPS2 = os.path.join(D, 'crops2'); PROMPT2 = os.path.join(ROOT, 'tools', 'transcription', 'VER24_DOUBTS2_PROMPT.md')
+ASK2 = {   # what round 1 left open, in the reader's words, as the question of round 2
+    'd004': 'Round 1 read χωρίτας, a τ where the sense wants σ (χωρίσας). Look again at the letter after ί: τ or σ?',
+    'd012': 'Round 1 read ἐπιχαρίοισι, an α where the sense wants ω (ἐπιχωρίοισι). Look again at the letter after χ: α or ω?',
+    'd042': 'Round 1 saw only μ and ε, then a speck, where the sense wants μεθ᾽. Is there a θ, an apostrophe or a compendium sign?',
+    'd064': 'Find "Abrama autem in Damaſcena regione" (round 1 thought it stands on the page before, scan 85) and read the last letter of Abrama: italic a or æ.',
+    'd114': 'Read the last letter of Abrama in "Abrama habitaculum" (Abra- / ma at a line break, at the head of the notes; the round 1 reader of d064 saw it in this crop): italic a or æ.',
+}
+MORE_PAGES = {'d064': [85]}   # d114 stands in the crop of d064 (round 1 saw it there)
+
+def region(L, zone):
+    w, h = L['size']
+    if zone == 'b':
+        b = L['body']; return (max(0, L['x'][0] - 15), max(0, b[0][0] - 40), min(w, L['x'][1] + 15), min(h, b[-1][1] + 40))
+    cols = [c for c in L['notes'] if c['lines']]
+    top = min(c['lines'][0] for c in cols) - 40; bot = max(c['lines'][-1] for c in cols) + 40
+    return (max(0, L['x'][0] - 15), max(0, top), min(w, L['x'][1] + 15), min(h, bot))
+
+def save(im, box, f, name):
+    c = im.crop(box); c = c.resize((int(c.width * f), int(c.height * f)), Image.LANCZOS); c.save(os.path.join(CROPS2, name), quality=92)
+    return os.path.join(CROPS2, name)
+
+def prep2():
+    os.makedirs(CROPS2, exist_ok=True)
+    for f in glob.glob(os.path.join(CROPS2, '*.jpg')): os.remove(f)
+    rows = json.load(open(os.path.join(D, 'items.json'))); V = answers(1)
+    if not any(r['id'] == 'd114' for r in rows):   # the second Abrama of scan 86, asked "twice" in round 1
+        P = page(86); t = P['notes'][0]['text']; st = t.find('Abrama habitaculum'); r0 = next(r for r in rows if r['id'] == 'd064')
+        rows.append(dict(r0, id='d114', old='Abrama habitaculum', start=st, kind='remark',
+                         context=t[max(0, st - 160):st] + '⟦Abrama habitaculum⟧' + t[st + 18:st + 178]))
+        json.dump(rows, open(os.path.join(D, 'items.json'), 'w'), ensure_ascii=False, indent=1)
+    todo = [r for r in rows if r['id'] in HOLD or r['id'] == 'd114' or V.get(r['id'], {}).get('status') in ('unsure', 'unread', 'not in crop')]
+    lay = {}; lines = []; shared = {}
+    for r in todo:
+        s = r['scan']; P = page(s); L = lay.setdefault(s, layout(s, P)); im = Image.open(os.path.join(PNG, 's%04d.png' % s)).convert('L')
+        v = V.get(r['id'], {}); nic = v.get('status') == 'not in crop'; imgs = []
+        if not nic:
+            # the crop of round 1 for orientation; its box enlarged three times (the text 2.5 times), in a left and a right half
+            imgs.append(('the crop of round 1', r['crop']))
+            x0, y0, x1, y1 = r['box']; mid = (x0 + x1) // 2; f = 2.5 if r['zone'] == 'b' else 3
+            imgs.append(('left half, enlarged', save(im, (x0, y0, mid + 40, y1), f, '%s_z1.jpg' % r['id'])))
+            imgs.append(('right half, enlarged', save(im, (mid - 40, y0, x1, y1), f, '%s_z2.jpg' % r['id'])))
+        elif (s, r['zone'], tuple(MORE_PAGES.get(r['id'], []))) in shared:   # the same pages as an item before: the same images
+            imgs = shared[(s, r['zone'], tuple(MORE_PAGES.get(r['id'], [])))]
+        else:
+            shared[(s, r['zone'], tuple(MORE_PAGES.get(r['id'], [])))] = imgs
+            for ps in [s] + MORE_PAGES.get(r['id'], []):
+                Pp = page(ps); Lp = lay.setdefault(ps, layout(ps, Pp)); imp = Image.open(os.path.join(PNG, 's%04d.png' % ps)).convert('L')
+                bx = region(Lp, r['zone']); x0, y0, x1, y1 = bx
+                imgs.append(('scan %d, the whole %s' % (ps, 'text' if r['zone'] == 'b' else 'notes'), save(imp, bx, 1, '%s_s%04d_all.jpg' % (r['id'], ps))))
+                if r['zone'] == 'b':   # four bands of the text, 1.5 times
+                    hh = (y1 - y0) // 4
+                    for k in range(4):
+                        imgs.append(('scan %d, text band %d of 4' % (ps, k + 1), save(imp, (x0, y0 + k * hh - 30 if k else y0, x1, min(y1, y0 + (k + 1) * hh + 30)), 1.5, '%s_s%04d_b%d.jpg' % (r['id'], ps, k + 1))))
+                else:                  # each note column in an upper and a lower half, twice
+                    for c, col in enumerate([c for c in Lp['notes'] if c['lines']]):
+                        cx0, cx1 = max(0, col['x'][0] - 15), min(Lp['size'][0], col['x'][1] + 15); hh = (y1 - y0) // 2
+                        for k in range(2):
+                            imgs.append(('scan %d, %s column, %s half' % (ps, 'left' if c == 0 else 'right', 'upper' if k == 0 else 'lower'),
+                                         save(imp, (cx0, y0 if k == 0 else y0 + hh - 40, cx1, y0 + hh + 40 if k == 0 else y1), 2, '%s_s%04d_c%d%d.jpg' % (r['id'], ps, c + 1, k + 1))))
+        # the file text as it stands now (round 1 changed letters near some places)
+        t = P['body'] if r['zone'] == 'b' else P['notes'][r['note']]['text']; occ = [m.start() for m in re.finditer(re.escape(r['old']), t)]
+        if occ and r['start'] >= 0: r = dict(r, start=min(occ, key=lambda x: abs(x - r['start']))); r['context'] = context(P, r)[0]
+        q = ASK2.get(r['id'], r['question'])
+        r1 = 'status %s, reading %s: %s' % (v.get('status', ''), v.get('reading', ''), v.get('note', '')) if v else 'not asked'
+        lines.append('ITEM %s | scan %d (p. %s) | %s | %s\nQUESTION: %s\nROUND 1: %s\nIMAGES:\n%s\nFILE TEXT (the place in ⟦ ⟧): %s\n' % (
+            r['id'], s, P.get('page', ''), r['where'], r['kind'], q, r1, '\n'.join('- %s: %s' % (a, b) for a, b in imgs), r['context'].replace('\n', ' / ')))
+    open(os.path.join(BAT, 'w01.txt'), 'w').write('\n'.join(lines))
+    job = 'Read %s and follow it. Batch w01: %s (%d items). Write: %s' % (PROMPT2, os.path.join(BAT, 'w01.txt'), len(todo), os.path.join(D, 'out', 'w01.json'))
+    J = os.path.join(D, 'jobs2.txt')   # the jobs file of the second round; other jobs in it (Thomasius, tho_doubts.py) are kept
+    keep = [l for l in (open(J).read().splitlines() if os.path.exists(J) else []) if 'Batch w01' not in l]
+    open(J, 'w').write('\n'.join([job] + keep) + '\n')
+    print('round 2:', len(todo), 'items', len(glob.glob(os.path.join(CROPS2, '*.jpg'))), 'images')
 
 if __name__ == '__main__':
     if sys.argv[1] == 'prep': prep()
-    else: apply('--write' in sys.argv)
+    elif sys.argv[1] == 'prep2': prep2()
+    elif sys.argv[1] == 'glosses': glosses(sys.argv[2], sys.argv[3], GLOSS2 if '--round' in sys.argv else None)
+    elif sys.argv[1] == 'passes': passes(sys.argv[2])
+    else: apply('--write' in sys.argv, 2 if '--round' in sys.argv and sys.argv[sys.argv.index('--round') + 1] == '2' else 1)

@@ -2,6 +2,28 @@
 
 Jobs J07 (millar-ranks-1806: 14.1 the 1779 layer, 14.4 the note marks) and J22 (millar-historical-view-1803: 13.1 the 1787 and 1790 readings, 13.6 pages). The work stopped after round 2 was prepared. Nothing in editions/ has changed yet. Both editions are still at 1.0 (changed 2026-12-22).
 
+## State on 2026-12-28 (done: both editions at 1.1)
+
+- Round 3 is in. Both layers are written and both editions rebuilt at version 1.1 (changed 2026-12-28), with CHANGELOG and PLAN entries.
+- Ranks: `layers/changes-1779.json`, 179 items, by `mro_r79.py write` (round 3 corrections; 7 places Claude Opus read among those set aside, `SELF`; overlapping candidates joined). The marks: `MARKS_READ` in `mro_data.py`.
+- Historical View: `layers/changes-1787-1790.json`, 279 items, by `mhv_early.py write` (round 1 checks, round 2 with R2FIX, round 3; four places read by Claude Opus, `SELF`). `mhv_data.py`: `CN_PB` (breaks inside the contents) and `BOOKOPEN` (new unit II.0.1, Millar's opening paragraph of Book II, which 1.0 had put inside Cn2; Cn4 no longer ends with "BOOK II").
+- Both `write` commands also mark data.json (spans v73 and d58, `mil_collate.mark_data`), as `hoc_variants.py` and `kames_collate.py` do, so that `check_edition.js` rebuilds it. The converters read the marks back with the layer's title and check them against the layer. Build order: data script, then the `write` command, then the converter (see each PLAN.md).
+
+## State on 2026-12-28 (round 3 ready)
+
+- Round 2 is in for both books (r79n/out, r79n/check_out, marks/round2/out, earlyn/out, earlyn/check_out).
+- Marks are final: all 235 read. The rule gives 232. The 3 others print † (pp. 134, 216, 266: the page foot begins with a note carried over). MARKS_READ is in mro_data.py. `python3 -I tools/transcription/mro_marks.py apply` writes marks/final.json and reports no difference from work/millar_ranks/data.json, which is rebuilt. The edition files are not rebuilt yet.
+- Round 3: /home/user/NaturalLawEditions/work/millar_ranks/jobs_round3.json. 4 Claude Opus agents:
+  - Ranks: the 25 round 2 reads, plus r509, with whole pages where not found (n407); r79n/round3.
+  - Historical View: the 102 round 2 reads, with e3204 and e1828 patched by R2FIX, and whole pages of the leaf and its neighbours where a print was not found; earlyn/round3.
+- Rebuild the round 3 batches with `mro_r79.py round3` and `mhv_early.py round3`.
+- Next, after round 3: write `mro_r79.py write` (layer changes-1779), `mhv_early.py write` (layer changes-1787-1790), and CN_PB with the Cn4 slip in mhv_data.py. Then rebuild both editions, version 1.1 each, with the marks, the contents breaks and the two changes layers. The layers are changes layers in the manner of editions/vattel-1773/layers/changes-1773.json and editions/kames-criticism-1785/layers/editions.json: types "changed after 1779", "added after 1779", "dropped after 1779", content naming the page, otherLink to the film page.
+- Final readings:
+  - round 1, kept or corrected by its check (R1FIX; the checks' "corrected" reads);
+  - round 2, corrected by round 3;
+  - an "unsure" print gives no reading;
+  - h7695 1790 is unsure, damaged type.
+
 ## Done
 
 - Round 1 readings, all in:

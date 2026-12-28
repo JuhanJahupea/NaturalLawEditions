@@ -173,7 +173,8 @@ class Witness:
         for lf in range(len(self.leaves)):
             near = [(abs(k - lf), k - got[k]) for k in got if abs(k - lf) <= 6]
             if not near: continue
-            c = collections.Counter(o for _, o in near).most_common(1)[0][0]
+            cn = collections.Counter(o for _, o in near)
+            c = max(cn, key=lambda o: (cn[o], off[o]))   # a tie goes to the offset most heads give (a misread figure, 258 for 358, is rare)
             out[lf] = lf - c
         return out
 
@@ -389,3 +390,121 @@ def place_tokens(reads, before, words, after):
         elif (e1 < nb + nm and e2 > nb) or (e1 == e2 and nb <= e1 <= nb + nm) or (nm == 0 and e1 <= nb <= e2):
             out += R[r1:r2]
     return out
+
+
+def join_lines(reads):
+    """A reading with its line ends (|) taken out: a word divided at a line end is joined, the printed hyphen dropped
+    ("supe-|riour" -> "superiour"); a line end between words becomes a space."""
+    s = re.sub(r'(?<=[^\W\d_])(?:-\||\|-)\s*[“"‘\']?\s*(?=[^\W\d_])', '', reads)   # pa-|“ tre: a hyphen printed, a quotation mark at the line start
+    return re.sub(r'\s+', ' ', s.replace('|', ' ')).strip()
+
+
+def place_text(reads, before, words, after, divided=False):
+    """The words of a reading that stand where the text has `words`, as the reader wrote them (line ends joined); '' where the
+    reading has nothing there; None where the reading does not hold the stretch (see place_tokens)."""
+    s = join_lines(re.sub(r'(?<=[^\W\d_])\s*\|\s*(?=[^\W\d_])', '-|', reads) if divided else reads)   # divided: a word broken at the line end without a hyphen
+    R = [(fold(m.group()), m.start(), m.end()) for m in WORDRE.finditer(s)]
+    B, M, A = ([t[0] for t in tokens(x)] for x in (before, words, after))
+    E = B + M + A
+    if not R or not E: return None
+    sim = lambda a, b: difflib.SequenceMatcher(None, a, b, autojunk=False).ratio() >= 0.6
+    if not (sim(R[0][0], E[0]) and sim(R[-1][0], E[-1])): return None
+    nb, nm = len(B), len(M)
+    got = []
+    for tag, e1, e2, r1, r2 in difflib.SequenceMatcher(None, E, [r[0] for r in R], autojunk=False).get_opcodes():
+        if tag == 'equal':
+            got += [r1 + k for k in range(e2 - e1) if nb <= e1 + k < nb + nm]
+        elif (e1 < nb + nm and e2 > nb) or (e1 == e2 and nb <= e1 <= nb + nm) or (nm == 0 and e1 <= nb <= e2):
+            got += list(range(r1, r2))
+    if not got: return ''
+    return s[R[min(got)][1]:R[max(got)][2]]
+
+
+def letters(t):
+    """The letters of a passage, folded, for comparison: capitals, accents, long s, punctuation and word division aside."""
+    t = ''.join(c for c in unicodedata.normalize('NFD', t) if not unicodedata.combining(c))
+    t = t.lower().replace('ſ', 's').replace('æ', 'ae').replace('œ', 'oe')
+    return ''.join(m.group() for m in WORDRE.finditer(t))
+
+
+def sentence(text, a, b):
+    """The bounds of the sentence (or sentences) of text that hold text[a:b]."""
+    s = max([m.end() for m in re.finditer(r'[.!?][”’"]?\s+', text[:a])] + [0])
+    m = re.search(r'[.!?][”’"]?(?=\s|$)', text[max(b, a):])
+    e = max(b, a) + m.end() if m else len(text)
+    return s, e
+
+
+# ---------- the marks of a variants layer in data.json (2026-12-28) ----------
+# The collection's way (tools/transcription/hoc_variants.py, kames_collate.py): the working edition's data.json carries the marks
+# of its variants layer, a span "v73" data-v=<id> on the words of an item and a span "d58" holding the other print's words where
+# the base drops them, as the viewer composes them (viewer/compose.js), so that tools/check_edition.js rebuilds it exactly. The
+# HTML of each part is read back (tools/nle.py Parse, marks of an earlier run set aside) and rendered again with the items' marks.
+def _esc(s):
+    return s.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;').replace("'", '&#x27;')
+
+
+def _render(chars, addv, breaks, fam):
+    """viewer/compose.js renderPart: chars [(ch, ital, ref, var, cover)], addv [vid], breaks {pos: html}, fam {row id: family}."""
+    n = len(chars)
+    ckey = [','.join(str(x) for x in sorted(c[4])) for c in chars]
+    sig = lambda k: (ckey[k], addv[k], chars[k][2] or '', bool(chars[k][1]))
+    out = []; i = 0
+    while i < n:
+        if i in breaks: out.append(breaks[i])
+        j = i + 1
+        while j < n and j not in breaks and sig(j) == sig(i): j += 1
+        h = _esc(''.join(c[0] for c in chars[i:j]))
+        if chars[i][1]: h = '<i>%s</i>' % h
+        if chars[i][2]: h = '<a class="xr" href="#%s">%s</a>' % (chars[i][2], h)
+        if ckey[i]: h = '<span class="u" data-m="%s" data-f="%s">%s</span>' % (ckey[i], ' '.join(sorted({fam[x] for x in chars[i][4]})), h)
+        if addv[i]: h = '<span class="v73" data-v="%s">%s</span>' % (addv[i], h)
+        out.append(h); i = j
+    if n in breaks: out.append(breaks[n])
+    return ''.join(out)
+
+
+def mark_data(data_path, items, old_title, page_break):
+    """Write the marks of the variants items into data.json; check first that the HTML without them comes back unchanged."""
+    import sys
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    from nle import Parse, PageBreak
+    D = json.load(open(data_path, encoding='utf-8')); pbt = PageBreak(page_break)
+    fam = {r['id']: r.get('fam', '') for r in D.get('rows', [])}
+    var = collections.defaultdict(list); old = collections.defaultdict(lambda: collections.defaultdict(list))
+    for it in items:
+        for p, a, b in it.get('at', []): var[(it['unit'], p)].append((a, b, it['id']))
+        for p, pos, txt in it.get('otherReadings', []):
+            old[(it['unit'], p)][pos].append('<span class="d58" data-v="%s" title="%s">%s</span>' % (it['id'], _esc(old_title), _esc(txt)))
+    units = {s['id'] for s in D['sections']}
+    assert {k[0] for k in var} | {k[0] for k in old} <= units
+
+    def part(uid, p, src, marks):
+        P = Parse(src, pbt, old_title); ch = P.chars; n = len(ch)
+        tb = {}
+        def add(pos, h): tb[pos] = tb.get(pos, '') + h
+        ob = old[(uid, p)] if marks else {}
+        pbs = {}
+        for k in sorted(P.at):
+            for e in P.at[k]:
+                if e[0] == 'para':
+                    assert p == 't'
+                    if 0 < k < n: add(k, '<span class="para"></span>')
+                elif e[0] == 'pb':
+                    vol, scan, pr = e[1:]
+                    pbs[k] = page_break.replace('{vol}', vol).replace('{scan}', str(scan)).replace('{printed}', _esc(pr))
+        for k in sorted(set(ob) | set(pbs)):
+            for h in ob.get(k, []): add(k, h)
+            if k in pbs: add(k, pbs[k])
+        addv = [''] * n
+        for a, b, v in (var[(uid, p)] if marks else []):
+            for q in range(a, min(b, n)): addv[q] = v
+        return _render(ch, addv, tb, fam)
+    for s in D['sections']:
+        srcs = [('t', s['html'])] + [('n%d' % k, nt['html']) for k, nt in enumerate(s['notes'])]
+        for p, h in srcs:   # unmarked HTML is rendered back as it stands
+            if 'class="v73"' not in h and 'class="d58"' not in h: assert part(s['id'], p, h, False) == h, (s['id'], p, 'the HTML does not come back')
+        s['html'] = part(s['id'], 't', s['html'], True)
+        for k, nt in enumerate(s['notes']): nt['html'] = part(s['id'], 'n%d' % k, nt['html'], True)
+    with open(data_path, 'w', encoding='utf-8') as f: json.dump(D, f, ensure_ascii=False, indent=1)
+    return D

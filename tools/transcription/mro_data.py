@@ -359,16 +359,22 @@ def parse():
 paras = parse()
 
 # ---------- note marks: Garrett's marks follow neither 1806 nor 1779. 1806 starts its marks again on each page (*, †, ‡, §, ‖, ¶), in
-# the order of the anchors; each note takes the mark of its place on the page of its anchor (checked on the Mumbai copy, p. 41).
+# the order of the anchors; each note takes the mark of its place on the page of its anchor. All 235 marks were read on the Mumbai
+# and Google copies of 1806 (tools/transcription/mro_marks.py; Claude Sonnet, Claude Opus where open, 2026-12-24 and 28): the rule
+# gives 232 of them. MARKS_READ holds the other three, (group, page, place on the page): the only anchored note of the page is
+# marked †, as the foot of the page begins with the end of a note carried over from the page before (p. 266; pp. 134 and 216 alike).
 MARKS = '*†‡§‖¶'
+MARKS_READ = {('R', '134', 0): '†', ('R', '216', 0): '†', ('R', '266', 0): '†'}
 onpage = collections.Counter()
 for p in paras:
     if p.target is None: continue
     for n in p.notes:
         k = onpage[n['page']]; onpage[n['page']] += 1
         if k >= len(MARKS): report['page with more than six notes'].append(n['page']); continue
-        if n['mark'] != MARKS[k]: report['note mark set by its 1806 page'].append((n['page'][1], n['mark'], MARKS[k]))
-        n['mark'] = MARKS[k]
+        mk = MARKS_READ.get(n['page'] + (k,), MARKS[k])
+        if n['page'] + (k,) in MARKS_READ: report['note mark as read, not by the rule'].append((n['page'][1], MARKS[k], mk))
+        if n['mark'] != mk: report['note mark set by its 1806 page'].append((n['page'][1], n['mark'], mk))
+        n['mark'] = mk
 
 # ---------- 1806 breaks inside a word: the break goes before the word; the hyphen is dropped unless the text has the word with a hyphen
 VOC = collections.Counter()
