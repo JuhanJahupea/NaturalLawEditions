@@ -2,6 +2,14 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.5 (2026-12-28)
+
+- The rows against Barbeyrac's French of the *De iure naturae et gentium* (PUF34) now say whether Lund 1672, the edition *De officio* abridges, already has the passage (`earliest`; `tools/transcription/off_earliest.py`). Barbeyrac translates the Latin of 1688, which reprints Frankfurt 1684. The *De officio* passage is placed in the Latin § the row names by its words, and the place is held against the 1684 changes layer of `pufendorf-de-jure-naturae-1688` (a collation with the OCR of Lund 1672, untuned error 12%).
+- Pufendorf 1672: 684 rows. 232 stand on §§ where the collation found no addition of 1684; 452 are placed outside the additions of their §. The card shows the Latin of 1688 at the place.
+- Not found: 2 rows stand on a 1684 addition, later than *De officio*. Row 1446 (*De officio* II.1.4) on the new opening of II.2.2; row 1096 (I.4.4) on II.4.3, in a chapter that is in effect new in 1684. Here 1684 seems to draw on *De officio*.
+- No witness: 78 rows. 72 could not be placed in a § that has additions, and 6 stand across an addition's edge or on too few shared words. 11 rows have no Latin § (Barbeyrac's insertions from *De officio*).
+- The rows themselves are unchanged. The viewer labels the second kind "none: an addition of 1684, later than De officio" (`edition.json`, `reuse.earliest`).
+
 ## 1.4 (2026-12-24)
 
 - Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 127 flags read, 83 kept, 19 revised (type 6, severity 6, note only 7), 25 dropped (adequate 24, slip 1). The layer had 127 flags and has 102.

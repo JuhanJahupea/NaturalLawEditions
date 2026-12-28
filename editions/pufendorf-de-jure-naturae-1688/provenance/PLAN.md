@@ -182,13 +182,13 @@ From the citations in the 1688 OCR (counts are lower bounds; the italic OCR is p
 
 ## OPEN_PROBLEMS
 
-- The English layer's Latin spans (`fr` in `layers/english.json`) were cut on the text before the slips. In 70 units with English the slips changed the Latin. `tools/transcription/djn_fr_remap.py` carried the spans over the change (only `fr` changed; `sents`, `align` and `flags` stay). In 67 units the result equals a fresh split of the new text. In I.3.11, IV.8.11 and V.4.7 a fresh split would join or cut a sentence; the mapped spans keep the old count. The flags of these 70 units quote the Latin before the slips.
+- (Closed 1.3) The English layer's Latin spans were cut on the text before the slips and carried over by script. I.3.11, IV.8.11 and V.4.7 are now split afresh and aligned again; every flag quotes Latin that stands in its pair.
 - Frankfurt 1694 is not checked. Simons calls it revised by the author. No scan is reachable here.
-- The 1684 additions are not marked. A collation of 1688 with Lund 1672 can supply them as a variants layer.
-- 17 marks of doubt remain: I.4.2, II.3.3 (two), II.3.7, II.5.17, II.5.18, III.1.7, III.5.8, III.6.11, III.7.3, IV.2.5 (two), IV.8.11, IV.9.7, V.7.9, VI.1.30, VIII.10.8. Most are figures in citations.
-- Readings applied with a doubt in the reader's note: I.2.4 "ταῖς" (small scale), I.6.10 "extrinsecæ" (blotted), II.4.18 "28" and II.4.19 "15" (faint figures), IV.1.13 "πλεονεξίας" (perhaps a stray comma), IV.6.13 "l. 2." (a 7 not excluded), V.13.9 "1585" (a 6 not excluded), V.13.9 "fidæ", VIII.3.16 "l." (a figure that did not ink not excluded), VIII.5.1 "transmittere" (grave or speck), VIII.11.7 "subterfugerè" (grave or speck).
-- The 14 στ ligatures were looked at once by the builder on crops at 300 ppi. VI.1.35 "ἀθεμιστίαν", VII.5.11 "ἕκαστοι" and "ἔστω" are the least clear. VIII.9.3 "προσάγματα" and IV.2.2 "προσάπτετε" take σ, as the image reader saw.
-- The English layer follows Kennett, who follows Barbeyrac's order in VI.2: Barbeyrac's §§ 10, 11, 12 are Latin §§ 11, 12, 10. The layer pairs Latin VI.2.10 with Kennett's § X (Latin 11), VI.2.11 with XI (Latin 12) and VI.2.12 with XII (Latin 10). In III.6, where Barbeyrac also moves two §§, the layer follows the Latin. Not changed: the English layer is the Kennett builder's.
+- (1.3) The 1684 changes are a variants layer, found by a collation with the OCR of Lund 1672 (untuned error 12%). The 1672 wording is given at 68 places only; single-word rewordings, the 768 places with Greek and the 115 at chapter headings were not compared. II.4.3 and II.4.16 (5 places) were not seen on the 1672 page.
+- 15 marks of doubt remain (1.3: II.5.18 and III.6.11 settled): I.4.2, II.3.3 (two), II.3.7, II.5.17, III.1.7, III.5.8, III.7.3, IV.2.5 (two), IV.8.11, IV.9.7, V.7.9, VI.1.30, VIII.10.8. The 1688 print does not show the figure; the readings of 1672 and 1706 are listed under "Version 1.3".
+- Readings applied with a doubt (read again in 1.3): I.2.4 "ταῖς" (1672 and 1706 read ταῖς; the 1688 mark cannot be told from τῶν), IV.1.13 "πλεονεξίας" (1672 reads it; 1688 may print πλεονεξία,), IV.6.13 "l. 2." and V.13.9 "1585" stay as applied: the images cannot tell. The others stand as read; VIII.5.1 now reads "transmitterè", with the grave the print sets.
+- (Closed 1.3) The 14 στ ligatures were read again at full size: all are στ. IV.2.2 now reads "προστάττετε" and VIII.9.3 "προστάγματα".
+- (Closed 1.3) Kennett follows Barbeyrac's order in VI.2 (his §§ X, XI, XII are Latin §§ 11, 12, 10). Each Latin § now stands with the English that translates it. In III.6, VIII.6 and VIII.7 Kennett follows the Latin (checked by content).
 - Rows on Barbeyrac's chapter titles (5) have no Latin link: the locus names no §. Burlamaqui 1747 row 3571, on Burlamaqui's heading P2.12.0, has none either: `tools/check_links.js` counts heading units as not shown, while the viewer now shows a heading that has content. Once the check follows the viewer, the five rows can link to the Latin chapter headings (I.1.0 and so on) and row 3571 to II.3.21 (drop the heading rule in `djn_map.row`).
 - The viewer does not show heading units: Kennett's chapter titles and CONTENTS are in the layer but not on screen (the Kennett builder's note).
 
@@ -205,9 +205,39 @@ From the citations in the 1688 OCR (counts are lower bounds; the italic OCR is p
 - [x] Slips: two readings, settled by the OCR, the errata and the images (2026-12-23)
 - [x] Glosses (2026-12-23)
 - [x] English layer (the Kennett builder, 2026-12-23)
+- [x] The 1684 changes layer; the doubts and ligatures; Kennett's note calls; the VI.2 pairs; the remap of three units (version 1.3, 2026-12-28)
 - [ ] Cost: not recorded here
 
 ## Second reading of the translation flags (2026-12-24)
 
 - The flags were read twice, first by Claude Sonnet, then by Claude Opus: 2,069 flags read, 1,298 kept, 440 revised, 331 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/pufendorf-de-jure-naturae-1688/summary.json`, which git does not track).
 - The second reading stands in `layers/english.json` only. `tools/transcription/ken_align.py` rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.
+
+## Version 1.3 (2026-12-28): the 1684 changes, the doubts, Kennett's notes, the remap
+
+### The 1684 changes (`layers/additions-1684.json`)
+
+- Witness for the first edition: Lund 1672, the Boston Public Library copy (archive.org samuelispufendor1672pufe), its OCR (djvu.xml) and page images. Frankfurt 1706 (archive.org bub_gb_eLx22JS4RcAC) served as a check for the doubts.
+- `tools/transcription/djn_1672.py`: `lines` (the OCR lines with their boxes, `work/djng/collate/lines_1672.json`), `collate` (the alignment), `layer` (the additions refined, `work/djng/collate/additions.json`, and the layer), `checks` and `checks2` (the boundary checks), `score`, `variants` (the 1672 wording), `relayer` (the layer again from additions.json). The method is in the script's header and in the layer's description.
+- Readers. Round 1: Claude Opus read 38 candidates of the first pass on 1672 crops (`work/djng/collate/check/`): 17 right, 18 wrong edges, 3 not additions. The edge rules were made on them: the first sample now scores 33 of 38. Round 2: Claude Sonnet and Claude Opus read a fresh sample of 40 (`check2/`, prompt `ADDITIONS_CHECK_PROMPT_DJN.md`): 35 right, untuned (12% error). Wrong: B02 (II.4.13 holds 1672 text that 1684 moved), B06, B08, B21 and B28 (an edge a word or two off). Round 3: the 1672 wording at 68 places (`variants/`, prompt `VARIANTS_1672_PROMPT_DJN.md`), read by Claude Sonnet and Claude Opus: 46 different, 17 same, 5 not seen. The readings are in `djn_1672.py` (READ3), cleaned to whole words; runs that the machine cut at chance letter matches are one item. V0037, V0043, V0046 and V0049 were read further on the 1672 page by Claude Opus (the crops ended too soon).
+- Result: 1,561 items (additions 1,519, whole §§ 15, changed 17, dropped 10). The additions cover 356,317 letters. 11 stretches (529 letters) were found elsewhere in 1672: moved, not added.
+- Not compared: rewordings of a single word, the 768 places where 1688 has Greek, the 115 at chapter headings, the 4 at the 1672 chapter summaries. Not seen: V0023-V0027 (II.4.3, II.4.16), where the alignment met chance letters and the crops miss the place. II.4 is in effect a chapter new in 1684.
+
+### The doubts (`djn_data.py`, DOUBTS)
+
+- `tools/transcription/djn_doubts.py` stacked the 1688 crop (600 ppi) with the 1672 and 1706 pages at the place: 17 marks of doubt, 11 readings settled with a doubt, 14 στ ligatures. Claude Opus read them (`work/djng/doubts/out_1.json`, `out_2.json`).
+- Applied: II.5.18 "l. 6." (1706: 6), III.6.11 "*Is*" (1672, 1706), IV.2.2 "προστάττετε", VIII.9.3 "προστάγματα", VIII.5.1 "tranſmitterè" (the grave as printed).
+- The 15 marks left, with the other prints: I.4.2 "§. [?]" (1706 §. 2), II.3.3 "p. [?]40" (1672, 1706: 340) and "c. [?]" (1672, 1706: 3), II.3.7 "l. [?]" (1706 l. 2), II.5.17 "c. [?]" (neither print shows it), III.1.7 "l. 5[?]" (1672 l. 52, 1706 LII), III.5.8 "§. [?]" (1672, 1706: 6), III.7.3 "l. [?]0" (1672 l. 40), IV.2.5 "§. [?]" (1706 §. 2) and "Gorinch. [?]658" (neither print shows it), IV.8.11 "l 3[?]" (1706 XXXI), IV.9.7 "l. [?]" (1672 l. 3), V.7.9 "Deut 2[3?]" (1672 Deut. 23; 1706 XXIII), VI.1.30 "1[?]" (1672, 1706: 19), VIII.10.8 "des[?]tus" (1672 deſtitutus; the 1688 smudge is too narrow for it). The edition keeps the 1688 print, so the marks stay.
+- The reuse rows, glosses and English spans of the five units were carried over the change: `tools/transcription/djn_remap.py` (7 Grotius rows), `djn_gloss.py merge work/djng/gloss 2026-12-23` (11 glosses; two Greek runs corrected), `djn_fr_remap.py` (4 units).
+
+### English
+
+- VI.2: `ken_data.py` ORDER pairs Kennett's §§ X, XI, XII with the Latin §§ 11, 12, 10. `ken_align.py` drops the flags of a unit paired anew (REPAIRED) and keeps the sentence on the second reading in the description. The new pairs were flagged by Claude Sonnet (`work/djng_en/flags_vi2/`) and read again by Claude Opus (`ken_flags.py second-merge --units VI.2.10,VI.2.11,VI.2.12 --dir work/djng_en/flags_vi2`): 16 read, 7 kept, 5 revised, 4 dropped.
+- Note calls: `ken_notecheck.py` cropped the 11 pages; Claude Opus read them (`work/djng_en/notecheck/`). The answers are NOTEFIX in `ken_data.py`. Notes without a call 2, calls without a note 2 (`provenance/english_kennett.json`).
+- Remap: `ken_align.py` splits I.3.11, IV.8.11 and V.4.7 afresh; 13 flags carried by their quotes. 1,746 flags.
+
+### Checks
+
+- Build order: `djn_data.py` (data.json without the layer marks), `djn_1672.py relayer --write` (the layer and its marks in data.json, as Millar's and Vattel's variants layers: `mil_collate.mark_data`), `djn_edition.py`, the converter (it checks the marks against the layer's items).
+- Checks on http://127.0.0.1:8731/ (2026-12-28): `check_links.js` OK (220 tables, 20,107 rows, 8,613 link targets). `check_edition.js` OK for this edition (1,091 units) and for *De officio* (479 units). A screenshot of I.1 § 3 with the layer on shows the 1672 "digerendæ" struck through beside "dirigendæ", and its card; no console error.
+

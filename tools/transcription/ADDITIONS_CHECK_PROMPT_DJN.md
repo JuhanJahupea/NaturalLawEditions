@@ -3,7 +3,7 @@
 Pufendorf enlarged his book in the second edition (Frankfurt 1684). The Amsterdam print of 1688 reprints that text. A machine compared the 1688 text with the OCR of the first edition, Lund 1672, and found passages that 1672 seems to lack. The OCR of 1672 is poor, so some may be misreadings. You check them on the 1672 page images.
 
 The input file lists items. Each gives:
-- IMAGE: a crop of the 1672 page (or of two pages, at a page end) around the place. Read it with the Read tool.
+- IMAGE: a crop of the 1672 page (or of two pages, at a page end) around the place. Read it with the Read tool. For a whole § that 1688 has and the machine did not find in 1672, two whole pages of 1672 where the § would stand: say whether 1672 has it, or its matter, on these pages (verdict "right" if not, "not added" if it has it, "not seen" if the pages cannot tell).
 - 1688 TEXT: the words before, the passage in [[ ]], the words after. A long passage is shortened with [...].
 - 1672 OCR: the machine reading of the place, with [[ ]] round what it has between the same words.
 

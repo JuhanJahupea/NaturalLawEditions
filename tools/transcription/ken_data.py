@@ -32,6 +32,37 @@ from praedae_align import en_sentences
 ROM = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII']
 SPLIT = {'IV.12.7': ('Again, many do not scruple to acknowledge', 'IV.12.8')}
 ORDER = {('VI', 2): {10: 11, 11: 12, 12: 10}}   # (book, chapter): {English §: Latin §}
+# Note calls that the pairing by marks cannot settle, read on the page images (work/djng_en/notecheck, KEN_NOTES_PROMPT.md, Claude
+# Opus, 2026-12-28; tools/transcription/ken_notecheck.py). Kinds:
+#   ('text', scan, field, old, new, why): a slip of the page file (field 'body').
+#   ('split', scan, field, mark, at, new mark, why): a note the transcription joined to the note before it, cut at the words `at`.
+#   ('nonote', scan, call mark, nth, listed, why): the nth call of that mark on the page has no note of its own; it stays in the text
+#       as printed; listed: it is a call no note answers (callsWithoutNote), else a further call of a note already paired.
+#   ('pair', scan, call mark, nth, note scan, field, note mark, why): the nth call of that mark takes this note (a misprinted call,
+#       or a note printed on the next page).
+#   ('innote', scan, field, mark, host field, host mark, why): the note's call stands inside another note: the note goes with it.
+#   ('nocall', scan, field, mark, why): the print has no call for the note (it stays unplaced, with the reason).
+NOTEFIX = [
+ ('text', 129, 'body', '<i>Words at</i> [^b]', '<i>Words at</i> b', 'the b of the side note "Xenophon\'s Words at b are inserted according to the Original" is not a call'),
+ ('nonote', 148, '1', 1, True, 'a call printed before "Aristotle" that no note on the page answers; note 1 answers the second call 1'),
+ ('nonote', 162, 'a', 1, True, 'a call printed after "Drunkenness" that no note on the page answers; note a (Arrian) answers the second call a'),
+ ('innote', 299, 'notes', '*', 'notes', 'a', 'the call * stands inside the author\'s note a ("the * Interpretation of Matth. v. 25.")'),
+ ('split', 346, 'bnotes', '2', 'Certaiuly such a Permission', '3', 'a paragraph printed after note 2 without a numeral (Certaiuly as printed) '
+  'answers the call 3 after "People": it takes the mark of that call'),
+ ('innote', 455, 'notes', '*', 'notes', 'a', 'the call * stands inside the author\'s note a, before "To retain Words that have been long abolished"'),
+ ('nocall', 465, 'notes', 'b', 'the print has no call b on p. 325'),
+ ('nonote', 476, '1', 2, False, 'the figure 1 after the call 8 points to part 1 of note 8'),
+ ('nonote', 476, '2', 2, False, 'the figure 2 after the call 8 points to part 2 of note 8'),
+ ('nonote', 476, '3', 2, False, 'the figure 3 after the call 8 points to part 3 of note 8'),
+ ('nonote', 476, '4', 2, False, 'the figure 4 after the call 8 points to part 4 of note 8'),
+ ('nonote', 476, '8', 2, False, 'a further call of note 8'),
+ ('nonote', 476, '8', 3, False, 'a further call of note 8'),
+ ('nonote', 476, '8', 4, False, 'a further call of note 8'),
+ ('pair', 629, '3', 2, 629, 'bnotes', '4', 'the second call 3 (after "cambire") is a misprint for 4: note 4 answers it by content'),
+ ('pair', 629, '4', 1, 629, 'bnotes', '5', 'after the misprinted 3 the calls run one behind the notes: the call 4 (after "Disjunction") takes note 5'),
+ ('pair', 629, '5', 1, 630, 'bnotes', '5', 'the call 5 (before "Grotius") takes the note 5 printed at the head of p. 476'),
+ ('nocall', 667, 'bnotes', '2', 'the print has no call 2 on p. 511'),
+]
 PB, PE, CB, CE = '\x01', '\x02', '\x03', '\x04'
 st = collections.Counter()
 
@@ -94,14 +125,40 @@ def vocabularies(P):
                 for w in re.findall(r"[A-Za-zÆæŒœ]+", re.sub(r'\w+-$', '', line.rstrip())): vocab.add(w.lower())
     return hyph, vocab
 
-def pair(p, fields):
+def notefix_pages(P):
+    """the 'text' and 'split' fixes of NOTEFIX applied to the page files (copies)"""
+    import copy
+    by = {r['scan']: r for r in P}
+    for fx in NOTEFIX:
+        if fx[0] not in ('text', 'split') or fx[1] not in by: continue
+        r = by[fx[1]]; r['p'] = copy.deepcopy(r['p']); p = r['p']
+        if fx[0] == 'text':
+            _, scan, field, old, new, why = fx
+            assert p[field].count(old) == 1, fx; p[field] = p[field].replace(old, new); st['note calls fixed (page files)'] += 1
+        else:
+            _, scan, field, mark, at, nmark, why = fx
+            i = next(i for i, n in enumerate(p[field]) if str(n.get('mark')) == mark); t = p[field][i]['text']
+            assert t.count(at) == 1, fx; k = t.index(at)
+            p[field][i] = dict(p[field][i], text=t[:k].rstrip()); p[field].insert(i + 1, {'mark': nmark, 'text': t[k:]})
+            st['notes split'] += 1
+
+def nth_call(calls, mark, nth):
+    ks = [k for k, c in enumerate(calls) if c == mark]
+    assert len(ks) >= nth, (mark, nth, calls); return ks[nth - 1]
+
+def note_index(p, field, mark):
+    ks = [i for i, n in enumerate(p.get(field) or []) if str(n.get('mark', '')).strip() == mark]
+    assert len(ks) == 1, (field, mark); return ks[0]
+
+def pair(p, fields, skip_calls=(), skip_notes=()):
     """the page's calls (in body order) paired with its notes of the given fields: returns ({call index: [(field, note index)]},
     [(field, note index)] not paired, [call index] without a note). For each field, its calls (figures for Barbeyrac's notes,
     letters and signs for the author's, a sign printed in one field only for that field) are aligned with its notes by their
     marks in order; between two matched pairs, calls and notes left over are paired in order (a mark misread on one side)."""
     import difflib
     calls = [c.strip() for c in re.findall(r'\[\^([^\]]{1,4})\]', p.get('body', ''))]
-    marks = {f: [(i, str(n.get('mark', '')).strip()) for i, n in enumerate(p.get(f) or []) if n.get('mark') != 'cont'] for f in fields}
+    marks = {f: [(i, str(n.get('mark', '')).strip()) for i, n in enumerate(p.get(f) or []) if n.get('mark') != 'cont' and (f, i) not in skip_notes]
+             for f in fields}
     def field_of(c):
         inf = [f for f in fields if any(m == c for i, m in marks[f])]
         if len(inf) == 1: return inf[0]
@@ -109,7 +166,7 @@ def pair(p, fields):
         return 'bnotes' if c.isdigit() and 'bnotes' in fields else 'notes'
     out = collections.defaultdict(list); left = []; used = set()
     for f in fields:
-        C = [(k, c) for k, c in enumerate(calls) if field_of(c) == f]; N = marks[f]
+        C = [(k, c) for k, c in enumerate(calls) if field_of(c) == f and k not in skip_calls]; N = marks[f]
         sm = difflib.SequenceMatcher(None, [c for k, c in C], [m for i, m in N], autojunk=False)
         for op, i1, i2, j1, j2 in sm.get_opcodes():
             n = min(i2 - i1, j2 - j1)
@@ -119,9 +176,9 @@ def pair(p, fields):
             for t in range(n, j2 - j1): left.append((f, N[j1 + t][0]))
     for f, i in list(left):   # a note and a call of the same mark left over in different places (a sign set out of order)
         m = dict(marks[f])[i]
-        k = next((k for k, c in enumerate(calls) if k not in used and c == m), None)
+        k = next((k for k, c in enumerate(calls) if k not in used and k not in skip_calls and c == m), None)
         if k is not None: out[k].append((f, i)); used.add(k); left.remove((f, i))
-    return out, left, [k for k in range(len(calls)) if k not in used]
+    return out, left, [k for k in range(len(calls)) if k not in used and k not in skip_calls]
 
 def note_text(t, hyph, vocab):
     pa = Para(hyph, vocab)
@@ -136,7 +193,7 @@ class Builder:
         self.hyph, self.vocab, self.by = hyph, vocab, by
         self.units = collections.OrderedDict(); self.cur = None; self.para = None
         self.pending = None; self.page = None; self.notes_last = {}; self.unplaced = []; self.nocall = []
-        self.callmap = {}
+        self.callmap = {}; self.xcall = {}
     def start(self, uid, **kw):
         self.flush()
         u = self.units.setdefault(uid, {'id': uid, 'page': None, 'paras': [], 'notes': []})
@@ -182,7 +239,31 @@ def run_part(P, hyph, vocab, unit_of, fields_by):
                 o = {'by': by, 'mark': str(n.get('mark', '')).strip(), 'sect': (n.get('sect') or '').strip(), 'text': t,
                      'pages': [lab], 'scan': scan, 'placed': True}
                 objs[(f, i)] = o; allnotes.append(o); B.notes_last[f] = o
-        paired, left, nocall = pair(p, list(fields_by))
+        # the fixes of NOTEFIX for this page
+        calls0 = [c.strip() for c in re.findall(r'\[\^([^\]]{1,4})\]', p.get('body', ''))]
+        skip_c, skip_n, forced, listed, innote, xnote = set(), set(), {}, [], [], []
+        for fx in NOTEFIX:
+            if fx[0] == 'nonote' and fx[1] == scan:
+                k = nth_call(calls0, fx[2], fx[3]); skip_c.add(k)
+                if fx[4]: listed.append((k, fx[5]))
+                else: st['calls of a note already paired (NOTEFIX)'] += 1
+            elif fx[0] == 'pair' and fx[1] == scan:
+                k = nth_call(calls0, fx[2], fx[3]); skip_c.add(k)
+                if fx[4] == scan: fi = (fx[5], note_index(p, fx[5], fx[6])); skip_n.add(fi); forced[k] = fi
+                else: B.xcall[(fx[4], fx[5], fx[6])] = (scan, k)
+                st['calls paired by NOTEFIX'] += 1
+            elif fx[0] == 'pair' and fx[4] == scan and fx[1] != scan:
+                xnote.append(((fx[5], note_index(p, fx[5], fx[6])), B.xcall[(fx[4], fx[5], fx[6])]))
+                skip_n.add(xnote[-1][0])
+            elif fx[0] == 'innote' and fx[1] == scan:
+                fi = (fx[2], note_index(p, fx[2], fx[3])); skip_n.add(fi); innote.append((fi, (fx[4], note_index(p, fx[4], fx[5]))))
+                st['notes placed with the note that holds their call'] += 1
+        why_nocall = {(fx[2], fx[3]): fx[4] for fx in NOTEFIX if fx[0] == 'nocall' and fx[1] == scan}
+        paired, left, nocall = pair(p, list(fields_by), skip_c, skip_n)
+        for k, fi in forced.items(): paired[k] = [fi]
+        for fi, (sc, k) in xnote:   # a note printed on this page for a call of an earlier page
+            uid = B.callmap.get((sc, k))
+            if uid: B.units[uid]['notes'].append(objs[fi]); st['calls paired by NOTEFIX (note on the next page)'] += 1
         calls_seen = []
         body = p.get('body', '')
         k = 0
@@ -210,15 +291,22 @@ def run_part(P, hyph, vocab, unit_of, fields_by):
             if B.cur is None: continue
         # attach notes
         first_unit = B.callmap.get((scan, min(calls_seen))) if calls_seen else (B.cur['id'] if B.cur else None)
+        host = {h: fi for fi, h in innote}
         for ci in sorted(calls_seen):
             for fi in paired.get(ci, []):
                 B.units[B.callmap[(scan, ci)]]['notes'].append(objs[fi])
+                if fi in host: B.units[B.callmap[(scan, ci)]]['notes'].append(objs[host.pop(fi)])
+        left += list(host.values())   # a note whose host note found no call
         for fi in left:
             o = objs[fi]; o['placed'] = False
             if first_unit: B.units[first_unit]['notes'].append(o)
-            B.unplaced.append({'scan': scan, 'page': lab, 'by': o['by'], 'mark': o['mark'], 'unit': first_unit, 'start': o['text'][:60]})
+            rec = {'scan': scan, 'page': lab, 'by': o['by'], 'mark': o['mark'], 'unit': first_unit, 'start': o['text'][:60]}
+            if (fi[0], o['mark']) in why_nocall: rec['why'] = why_nocall[(fi[0], o['mark'])]
+            B.unplaced.append(rec)
         for ci in nocall:
             B.nocall.append({'scan': scan, 'page': lab, 'mark': marks[ci], 'unit': B.callmap.get((scan, ci))})
+        for ci, why in listed:
+            B.nocall.append({'scan': scan, 'page': lab, 'mark': marks[ci], 'unit': B.callmap.get((scan, ci)), 'why': why})
         B.callmarks = getattr(B, 'callmarks', {}); B.callmarks.update({(scan, i): mk for i, mk in enumerate(marks)})
     B.flush()
     return B
@@ -300,6 +388,7 @@ def front(P, hyph, vocab):
 def main():
     P = pages()
     assert all(r['p'] for r in P)
+    notefix_pages(P)
     hyph, vocab = vocabularies(P)
     WK = [r for r in P if r['part'] == 'text']
     FR = [r for r in P if r['part'] != 'text']

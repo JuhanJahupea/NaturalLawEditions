@@ -48,6 +48,11 @@ if os.path.exists(os.path.join(OUT, 'layers', 'english.json')):
                                 "heading carries Kennett's CONTENTS. The print has no § VIII in IV.12; the English of § 8 is cut from its § VII. "
                                 "Pufendorf's prefaces have no English; Kennett's preface, the dedication and Barbeyrac's prefatory discourse are left out. "
                                 "Sentence alignment by machine.", 'toggle': False})
+if os.path.exists(os.path.join(OUT, 'layers', 'additions-1684.json')):   # written by djn_1672.py layer --write
+    layers.append({'id': 'additions-1684', 'file': 'layers/additions-1684.json', 'kind': 'variants', 'label': '1684 changes', 'default': False,
+                   'tooltip': 'Marked: added or reworded in the second edition (Frankfurt 1684). Struck through: the words of the first '
+                              '(Lund 1672) that 1684 changed or dropped, where they were read.',
+                   'tag': '1684', 'otherTag': '1672', 'otherLinkLabel': '1672 page', 'otherTitle': 'Lund 1672'})
 if os.path.exists(os.path.join(OUT, 'layers', 'divergences.json')):
     layers.append(L.get('divergences') or {'id': 'divergences', 'file': 'layers/divergences.json', 'kind': 'comments', 'label': 'Divergences',
                                            'tooltip': 'Places where Grotius answers the question of a § and Pufendorf answers it differently'})
@@ -56,7 +61,7 @@ if os.path.exists(os.path.join(OUT, 'layers', 'glosses.json')):
                                        'tooltip': 'English glosses of the Greek'})
 
 E = {
- 'format': 'nle-edition/1', 'id': ED, 'version': '1.1', 'changed': '2026-12-24',
+ 'format': 'nle-edition/1', 'id': ED, 'version': '1.3', 'changed': '2026-12-28',
  'author': 'Samuel Pufendorf',
  'title': 'De jure naturae et gentium libri octo. Editio ultima, auctior multo, et emendatior',
  'short': 'De jure naturae et gentium · 1688',
@@ -81,7 +86,9 @@ E = {
                   '(tools/transcription/djn_data.py, SETTLE). Two further readings looked for slips (Claude Sonnet, Claude Opus); their 2,825 proposals were '
                   'settled against the OCR of the scan, the Carnegie errata and the page images (Claude Opus; tools/transcription/djn_slipcheck.py): '
                   '103 transcription errors corrected (djn_data.py, SLIPS), 2,710 readings kept as printed (provenance/kept_as_printed.json). '
-                  '17 marks of doubt remain, most of them figures in citations.',
+                  'The marks of doubt and doubtful readings left were read again on the 1688 images beside Lund 1672 and Frankfurt 1706 '
+                  '(Claude Opus): 2 marks settled, 2 στ ligatures and a grave accent corrected (djn_data.py, DOUBTS). 15 marks of doubt '
+                  'remain, most of them figures in citations.',
  'text': 'text.json',
  'aliases': {},
  'reuse': {'baseTag': 'Pufendorf', 'sourceLabel': 'source', 'families': FAMILIES},
