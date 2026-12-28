@@ -4,4 +4,4 @@ Converted by `tools/convert_cumberland_de_legibus_1672.py` from `texts/cumberlan
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 1107366 | `33e9b34cecafecc54fd27e3238cf3cee2555c87d646eee8f3354d2ea92bd40ab` |
+| `data.json` | 1107356 | `748a828f07933aff6a94ad9d6d2e9a0b10166071ad72db3a535e0527b04c2195` |

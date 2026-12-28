@@ -26,7 +26,7 @@ Each book goes through the steps of the Défense edition:
 
 Layers where they apply:
 - English: the Liberty Fund text from OLL, aligned by sentence, with translation flags.
-- Variants between the base and a second printing, where the collection holds one or the edition debate requires one.
+- Changes: where a work has other important editions (the author's revisions, or the edition Liberty Fund follows), a variants layer gives the changes between them and the base, as Vattel 1773 has the changes of 1773 against 1758 (decision 7).
 - Glosses: passages in other languages.
 - Skeleton maps against the main sources.
 
@@ -133,6 +133,7 @@ The groups as first listed:
 5. No new printings where it can be avoided. An edition uses the printings the collection holds. A second printing comes in only when a gap or the edition debate requires it.
 
 6. The order of group A.
+7. Changes layers (2026-12-28). Where a work has other important editions, the edition gets a layer of the changes between them and the base, like Vattel's 1773 layer. This limits decision 5: those printings come in for the layer. The list of editions that lack one is in `docs/handoff-open-problems/CHANGES_LAYERS.md`.
 
 Open: scope of collections and selections (nos. 19, 23, 34, 36, 38, 41). Proposal: what Liberty Fund prints, no more.
 

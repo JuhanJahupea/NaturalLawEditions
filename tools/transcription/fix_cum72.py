@@ -26,6 +26,11 @@ FIXES = [   # (vol, scan, field, old, new, why)
     ('CUM72', 113, 'body', 'ſugam', 'fugam', "reader's slip, image"),
     ('CUM72', 174, 'body', 'soliditatis', 'ſoliditatis', "reader's slip"),
     ('CUM72', 217, 'catch', 'induſtriâ', 'duſtriâ.', "the catchword as printed"),
+    # marks of doubt read again by Claude Opus on full-resolution crops of two copies (2026-12-28; cum_doubt_batch.py)
+    ('CUM72', 200, 'body', 'contingit u[?]', 'contingit ut', "Berkeley shows the u only; the Michigan copy reads 'ut'"),
+    ('CUM72', 322, 'body', 'ac[?][?]mò', 'ac primò', "Berkeley rubbed; the Michigan copy reads 'ac primò'"),
+    ('CUM72', 428, 'body', '<i>de Ci[v?]. c.</i>', '<i>de Civ. c.</i>', "a stain in Berkeley; the Michigan copy reads 'Civ.'"),
+    ('CUM72M', 52, 'body', 'levoli [certum?] indicium', 'levoli certum indicium', "heavy ink in Michigan; the EEBO film reads 'certum'"),
 ]
 P = {(v, int(os.path.basename(f)[1:5])): json.load(open(f)) for v in ('CUM72', 'CUM72M') for f in sorted(glob.glob(WORK + '/tr/%s/s*.json' % v))}
 counts = collections.Counter(); log = []; changed = set()

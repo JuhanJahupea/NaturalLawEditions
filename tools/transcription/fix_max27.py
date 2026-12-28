@@ -18,7 +18,39 @@ for f in glob.glob(ROOT + '/editions/*/layers/english.json'):
     V.update(re.findall(r"[A-Za-z]+", re.sub(r'<[^>]+>', '', open(f).read())))
 for d in P.values(): V.update(re.findall(r"[A-Za-z]+", re.sub(r'<[^>]+>', '', d['body'])))
 FIXES = [(429, '\n§. XX. I chuse', '\n<<§ 20>>\n§. XX. I chuse'), (441, 'affiliance', 'alliance'),
-         (352, 'brisknefs', 'briskness')]   # long s read as f (2026-12-24)
+         (352, 'brisknefs', 'briskness'),   # long s read as f (2026-12-24)
+         # the marks of doubt read again by Claude Opus on full-resolution crops (2026-12-28; tools/transcription/cum_doubt_batch.py,
+         # DOUBT_CHECK_PROMPT_CUM.md), with misreadings next to them that the reader reported and the main loop checked on the crops;
+         # the marks on pp. 155-156 (scans 363-364), lost in a tear across the leaf, stay, except 'Know-[...]' (p. 156, 'ledge')
+         (243, 'direct our [voluntary?] Actions', 'direct our voluntary Actions'),
+         (243, 'our said [Adversaries?] as expresly [deny?].', 'our said Adversaries as expressly deny.'),
+         (245, 'Cause of all [necessary?] Effects', 'Cause of all necessary Effects'),
+         (260, 'arising from [...] Contemplations', 'arising from such Contemplations'),
+         (260, 'the [Truth of?] <i>Moral', 'the Truth of <i>Moral'),
+         (262, 'by a [like?] Necessity', 'by a like Necessity'),
+         (263, 'Effects is [laid?] out', 'Effects is laid out'),
+         (310, 'in [the same?] Circumstances [...] may', 'in like Circumstances justly may'),
+         (310, 'at a great distance the [Costs?] thereof', 'at a great distance, the Causes thereof'),
+         (331, "miserably afflict'd with", 'miserably afflicted with'),   # Maxwell's pp. 127-128, read again whole
+         (331, 'to the Cherisher of the Passion', 'to the Cherisher of the Passion.'),
+         (352, '<i>more [quickly?]</i>', '<i>more quickly</i>'),
+         (364, '<i>Know-</i>[...] of the Laws', '<i>Knowledge</i> of the Laws'),
+         (383, 'and [...] proper to [...] to the Perceptions', 'and they are proportionable to the Perceptions'),
+         (383, 'give six of the former [...] and one.', 'give six of the former net and true.'),
+         (416, 'endeavours to [their?] own', 'endeavours to their own'),
+         (416, 'the [pro?]<i>ductive', 'the <i>productive'),
+         (420, 'But the [prosecution?] of', 'But the prosecution of'),
+         (425, '<i>§.</i> 1[?].)', '<i>§.</i> 10.)'),
+         (426, 'Benevolence, that by arrogating', 'Benevolence, than by arrogating'),
+         (426, 'to [iterate?] the consequence', 'to foresee the consequence'),
+         (426, "compar'd,</i> than in a <i>few", "compar'd,</i> than if a <i>few"),
+         (427, "more safety [claim'd?], because", "more safety injoin'd, because"),
+         (470, 'the very [laws?] and <i>regular Truths</i>', 'the very long and <i>regular Train</i>'),
+         (528, 'particular Manner [...] and [...] him upon', 'particular Manner serve and represent him upon'),
+         (536, 'Title of [Honestas?] laudable', 'Title of [Honestas] laudable'),   # the brackets are printed
+         (550, 'they are [evident?] from', 'they are evident from'),
+         (555, 'Men;” and [word?] “The Welfare', 'Men;” and because “The Welfare'),
+         (574, 'That they are [most?] harmless</i>', 'That they are wholly lawless</i>')]
 ALLQ = set(range(560, 576))
 log = []
 for n, a, b in FIXES:
