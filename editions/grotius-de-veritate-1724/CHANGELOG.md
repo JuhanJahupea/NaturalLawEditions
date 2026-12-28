@@ -2,6 +2,19 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-28)
+
+Readings settled on the scan's original page images (`tools/transcription/ver24_doubts.py`).
+
+- Images: the Google scan's lossless PNGs (archive.org bub_gb_yT1XXJjh-24C, `_images.tar`), which read better than the JPEG halves of the first readings. Round 1: 113 places on 77 pages, 97 crops, read by Claude Opus. Round 2: the 25 places round 1 left open and the second "Abrama" of scan 86, on enlargements three times or on the whole notes, read by Claude Opus again.
+- Marks of doubt: 36 of the 50 places (53 marks) settled, 31 of them in the Greek of the notes: compendia of κατά, μετά, μέν, περί and the articles τὸν, τῶν, τῆς, ligatures (κτ, σθ, ου), and blotted letters. 14 places remain marked. At 8 of them the mark now stands where the print has the doubt: a word read from the sense under a blot or worn type ("[tanquam?]", "[potuit?]", "[Germanorum?]", "[Habet?] id", "[Hexaëmeron?]", "[ἀδεξίβιν?]"), "[?]φ" for "[ὑφ'?]" (no apostrophe printed), "I[?]I." for "I. [?]." (a middle I that barely printed). 4 are unchanged; at 2 a letter did not print.
+- The second readers' remarks: 64 places read again. 44 readings changed: 35 in the italic of the notes (a read as æ 33 times, œ as æ twice), 9 Greek articles and letters (Κάδμου, σήματα, ἕτεραι, Δανιῆλον, παρὰ τὸν, διὰ τῆς, τὸν δὲ τυραννοῦντα). 17 confirmed. 2 now carry a mark of doubt ("τῶν Βαιτυλί[?]ν", the article read and the ending not; "[Hebræas?]"); 1 is open ("præcipuæ", scan 16: æ or a).
+- Seven readings outside these places, seen on the same crops (scans 59, 135, 265, 319, 344): "munere vitæ", "ſæculorum certis", "ea quæ capiant", "ἐκ Βυζαντίου", "τε τῆς Ἐφέσου", "ἐκ τῶν ἐν Μακεδόσι", "τὸν δὲ ἀέρα".
+- Misprints stay as printed: "χωρίτας" (for χωρίσας), "ἐπιχαρίοισι" (for ἐπιχωρίοισι), "οὖκ" (for οὖν), "με" (for μεθ᾽), "rominibus" (scan 311) for "[nominibus?]"; "hamanæ", "Bræiverat" and "Praterea" confirmed; "ἐκλελῦσθαι" with its circumflex.
+- 16 marks of doubt remain in 16 places.
+- Glosses: 87 moved to the new text; the passage of 19 changed with the readings; 6 translations and 47 notes revised by Claude Opus where a reading changed the sense or settled a doubt they spoke of. Several glosses are still runs cut at the old marks.
+- English layer: rebuilt; only offsets move. Reuse: two rows against *De iure belli ac pacis* (I.2, I.16 note 20) moved to the new text.
+
 ## 1.0 (2026-12-22)
 
 First version. Built by `tools/transcription/ver24_data.py` and `tools/convert_grotius_de_veritate_1724.py`.

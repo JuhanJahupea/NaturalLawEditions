@@ -266,12 +266,13 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Scripture, the Fathers, the councils, canon law and the scholastics Bellarmine cites are not in the collection. Barclay's *De potestate papae* (1609), which the *Tractatus* quotes paragraph by paragraph, is not in the collection either.
 - `tools/link_editions.py` was not run (see the entry below). The `dating` headers of the two tables against *De laicis* were set by `tools/source_dating.py` alone.
 
-## Grotius, *De veritate religionis christianae*, ed. Le Clerc 1724 (version 1.0, 2026-12-22)
+## Grotius, *De veritate religionis christianae*, ed. Le Clerc 1724 (version 1.1, 2026-12-28)
 
 - The Naples copy lacks pp. 242 and 260. Their text comes from the London reprint of 1755, which prints Le Clerc's preface of 1724; its notes carry the numbers the 1724 opening would give them, inferred. Two blotted words of the 1755 copy are read from the Leipzig edition of 1726 and marked "[?]". A second copy of 1724 would settle both pages.
 - The English layer is the London printing of 1829 from the Christian Classics Ethereal Library. Liberty Fund prints Clarke's text of 1743. The two were compared only in sample passages.
 - The dedication "Veritatis et virtutis amantibus", the Analysis, the addenda to the notes, the printer's address and the Loca praetermissa have no English. Clarke's dedication to Tenison and his preface have no Latin.
-- 53 marks of doubt remain, most in the Greek of the notes. The second readers left some abbreviated Greek article endings and italic æ/a as the first readers had them (remarks in `work/tr/VER24_check/`, not kept in the repository).
+- 16 marks of doubt remain in 16 places (scans 23, 24, 25, 31, 81, 86, 124, 159, 160, 167, 189, 209, 234, 244, 274, 407): words read from the sense under a blot or worn type, letters not read, a numeral, and two letters that did not print. "præcipuæ" (scan 16) may be "præcipua". They are blots and faint or broken sorts of the Naples copy; a second copy of 1724 could settle them.
+- Many glosses of the Greek are runs cut at the old marks of doubt (for example g1 and g2, g133 and g134, g350 and g351). `jbp_gloss.py batches` on the new text would join them; only the joined runs need a new translation. Six translations and 47 notes were revised by hand in 1.1 (Claude Opus) and have no second reading.
 - Grotius's own edition (Paris 1640) is not transcribed. Readings of Grotius's text are not checked against it.
 - `tools/link_editions.py` was not run (see the entry below). The `dating` header of the table against *De iure belli ac pacis* was set by `tools/source_dating.py` alone.
 
@@ -310,10 +311,10 @@ Cases left open when an edition was finished. None has been worked on since. New
 - English against Latin was not run for Grotius, Pufendorf and Cumberland. The reuse rows cover 5 of Hutcheson's 42 mentions of the sources the collection holds.
 - The glosses were not checked by hand.
 
-## Thomasius, *Institutiones jurisprudentiae divinae* 1688 (version 1.0, 2026-12-15)
+## Thomasius, *Institutiones jurisprudentiae divinae* 1688 (version 1.1, 2026-12-24)
 
 - "Deus" set in small capitals inside italic passages (scan 852 "DEUM") is transcribed both as "DEUM" and as "Deum", in or out of the italics. Not made uniform.
-- Four marks of doubt are left in the transcription, on scans 49, 348, 542 and 789.
+- Four marks of doubt are left in the transcription, on scans 49, 348, 542 and 789. Both 1688 copies show the same broken or faint sort at each place. The Halle printing of 1702 reads "adduceret", "declarandi", "Heres" and "privigni".
 - The German pages of the Dissertatio (scans 77–94) are in Fraktur. The MDZ OCR fails there, so the QC against the OCR does not check them; the second reading is their only check.
 - Two § numbers are misprinted and kept as printed: II.1.151 ("§. 51."), III.2.230 ("§. 203."). The unit ids follow the sequence.
 - The later editions (Halle 1694 to 1730) were not collated. Ahnert's notes name some of the changes; scans are listed in `provenance/PLAN.md`.

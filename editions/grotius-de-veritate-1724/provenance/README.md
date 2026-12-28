@@ -4,4 +4,4 @@ Converted by `tools/convert_grotius_de_veritate_1724.py` from `texts/grotius-de-
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 908974 | `35ba81f69f45aee84df08d85c8a6174870131ba0712a67af3c33f3573e9a20e6` |
+| `data.json` | 909013 | `72321da4654f1e46eea26f9f490b430be4149124c81211801483c8057ef28750` |
