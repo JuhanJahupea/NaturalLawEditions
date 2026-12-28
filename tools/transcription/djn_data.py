@@ -267,6 +267,15 @@ SLIPS = [   # written by djn_slipcheck.py apply (103): slips of the transcriptio
  (1004, '<i>terfugere, aut', '<i>terfugerè, aut', 'a grave stands over the last e (VIII.11.7, p2800)'),
 ]
 SETTLE = SETTLE + SLIPS
+DOUBTS = [   # the marks of doubt, doubtful readings and στ ligatures read again on the 1688 images beside 1672 and 1706 (djn_doubts.py,
+             # Claude Opus, 2026-12-28; work/djng/doubts/out_1.json, out_2.json). Applied after SLIPS. The other 15 marks of doubt stay.
+ (283, 'l.</i> [?]. c. 19.', 'l.</i> 6. c. 19.', 'the damaged italic figure has the shape of a 6 with its loop broken; 1706 reads 6 (II.5.18)'),
+ (365, 'quam [?] ſubjungit', 'quam <i>Is</i> ſubjungit', 'italic Is (Cicero), as 1672 and 1706 print (III.6.11)'),
+ (415, 'προσάπτετε', 'προστάττετε', 'the στ ligature and then the ττ ligature, not πτ: the print reads προστάττετε; 1672 προσ-τάττετε (IV.2.2)'),
+ (950, 'tranſmittere', 'tranſmitterè', 'a grave stands over the final e, shaped like the grave of ſubterfugerè on scan 1004: kept as printed (VIII.5.1)'),
+ (986, 'προσάγματα', 'προστάγματα', 'the στ ligature: the print reads προστάγματα (VIII.9.3)'),
+]
+SETTLE = SETTLE + DOUBTS
 
 def pages():
     f = os.path.join(ROOT, 'texts', TID, VOL + '.json')

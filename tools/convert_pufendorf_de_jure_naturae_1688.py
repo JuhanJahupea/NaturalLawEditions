@@ -43,7 +43,19 @@ def unit_head(s):
     if s.get('margin'): rec['margin'] = s['margin']
     return rec
 
-X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'])
+# the 1684 changes layer (tools/transcription/djn_1672.py layer --write): its marks in data.json (spans v73 and d58) are read back
+# and must be those of its items; the text holds none of them
+OLD_TITLE = 'Lund 1672'
+X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'], OLD_TITLE)
+_vp = os.path.join(ROOT, 'editions', ED, 'layers', 'additions-1684.json')
+if os.path.exists(_vp) and (X.var_at or X.older):
+    _vi = load(_vp)['items']
+    for _it in _vi:
+        assert X.var_at.get(_it['id'], []) == _it.get('at', []), _it['id']
+        assert X.older.get(_it['id'], []) == _it.get('otherReadings', []), _it['id']
+    assert set(X.var_at) | set(X.older) <= {_it['id'] for _it in _vi}
+    print('variants layer: %d items, their marks in data.json as the items give them' % len(_vi))
+else: assert not X.var_at and not X.older
 write_text(ED, titles, X.units)
 div, div_sources = [], []
 for t in TEXTS:

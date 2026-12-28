@@ -9,7 +9,7 @@
 #       (in/tNNN.json, out/tNNN.json) and merges them into the layer with tools/transcription/en_flags.py. The merge keeps a flag
 #       whose Latin stands in its pair and whose English stands in the pair or in the pair before or after it.
 #   --units A,B,C --dir DIR (batches and merge): only these units, batches and outputs in DIR (the units ken_align.py left without
-#       flags because their English changed: VI.2.10-12 in 2026-12-24, work/djng_en/flags_vi2). The merge then touches only them.
+#       flags because their English changed: VI.2.10-12 in 2026-12-28, work/djng_en/flags_vi2). The merge then touches only them.
 #   python3 -I tools/transcription/ken_flags.py second --units A,B,C --dir DIR   the second reading of those units' flags (Claude Opus,
 #       tools/transcription/FLAGS_SECOND_PROMPT.md, the items of tools/transcription/flags_second.py): DIR/second/<ed>/in/b000.json
 #       and the task line in DIR/second/jobs.json.
@@ -71,7 +71,16 @@ elif mode == 'merge':
         o = os.path.join(D, 'out_%03d.json' % n)
         if not os.path.exists(o): missing.append(n); continue
         shutil.copy(f, os.path.join(M, 'in', 't%03d.json' % n))
-        shutil.copy(o, os.path.join(M, 'out', 't%03d.json' % n))
+        # a flag whose Latin phrase is not in its pair but stands in one pair only of its unit goes to that pair (a reader's
+        # miscounted k), when its English phrase stands there or in the pair before or after
+        pairs = {it['sid']: it['pairs'] for it in json.load(open(f))}; out = json.load(open(o)); moved = 0
+        for fl in out.get('flags', []) if isinstance(out, dict) else out:
+            P = pairs.get(fl.get('sid')); fr = (fl.get('fr') or '').strip(); en = (fl.get('en') or '').strip()
+            if not P or not fr or any(x['k'] == fl.get('k') and fr in x['fr'] for x in P): continue
+            ks = [i for i, x in enumerate(P) if fr in x['fr'] and (not en or any(en in P[j]['en'] for j in (i - 1, i, i + 1) if 0 <= j < len(P)))]
+            if len(ks) == 1: fl['k'] = P[ks[0]]['k']; moved += 1
+        if moved: print('batch %d: %d flag(s) moved to the pair that holds their Latin' % (n, moved))
+        json.dump(out, open(os.path.join(M, 'out', 't%03d.json' % n), 'w'), ensure_ascii=False, indent=0)
     if missing: print('no reader output for batches', missing, '(their units keep their flags)')
     subprocess.run([sys.executable, '-I', os.path.join(ROOT, 'tools', 'transcription', 'en_flags.py'), 'merge', LAYER, M], check=True)
 elif mode in ('second', 'second-merge'):
@@ -81,6 +90,17 @@ elif mode in ('second', 'second-merge'):
     if mode == 'second':
         items, nopair, lang = F2.edition_items(ED)
         items = [it for it in items if it['unit'] in ONLY]
+        # Kennett moves many of Pufendorf's references and quotations into his footnotes: an omission flag gets the unit's notes
+        LU = json.load(open(LAYER))['units']
+        SCAN = [('VI.2.10', 'his Nature and Institution', 'The 1749 print reads "Nature" here (checked on the page image, p. 608): not a slip of the transcription.'),
+                ('VI.2.11', 'many Parents of civil Society', 'The 1749 print reads "Parents" here (checked on the page image, p. 605): not a slip of the transcription.')]
+        for it in items:
+            for u, w, t in SCAN:
+                if it['unit'] == u and w in (it['flag'].get('en') or ''): it['check'] = ((it['check'] + ' ') if it.get('check') else '') + t
+            if it['flag'].get('type') == 'omission':
+                ns = ' | '.join(n if len(n) < 600 else n[:600] + ' [...]' for n in LU[it['unit']]['notes'])
+                it['check'] = ((it['check'] + ' ') if it.get('check') else '') + (
+                    "The omitted matter may stand in Kennett's footnotes, which are not in the pairs. The footnotes of this unit: " + ns)
         os.makedirs(os.path.join(E, 'in'), exist_ok=True); os.makedirs(os.path.join(E, 'out'), exist_ok=True)
         for f in glob.glob(os.path.join(E, 'in', '*.json')): os.remove(f)
         parts = F2.split_batches(ED, lang, items, F2.MAX_FLAGS, F2.MAX_CHARS)
@@ -99,7 +119,7 @@ elif mode in ('second', 'second-merge'):
         for k, why in res['bad']: print('  problem:', k, why)
         if not res['complete']: sys.exit('not all verdicts valid: the layer is not written')
         L = res['layer']; c = res['counts']
-        L['description'] += (' The flags of %s, whose English was paired anew (2026-12-24), were read twice in the same way: %d read, '
+        L['description'] += (' The flags of %s, whose English was paired anew (2026-12-28), were read twice in the same way: %d read, '
                              '%d kept, %d revised, %d dropped.' % (', '.join(ONLY), c['read'], c['kept'], c['revised'], c['dropped']))
         with open(LAYER, 'w', encoding='utf-8') as f: json.dump(L, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
         json.dump(res['log'], open(os.path.join(E, 'summary.json'), 'w'), ensure_ascii=False, indent=1)

@@ -81,3 +81,11 @@ About 270 pages to transcribe (about 1.8M tokens). Total for the book about 10M 
 
 - The flags were read twice, first by Claude Sonnet, then by Claude Opus: 127 flags read, 83 kept, 19 revised, 25 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/pufendorf-de-officio-1673/summary.json`, which git does not track).
 - The second reading stands in `layers/english.json` only. `tools/transcription/en_align_off.py` rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.
+
+## Earliest witness of the PUF34 rows (2026-12-28, version 1.5)
+
+- `tools/transcription/off_earliest.py` writes `earliest` into the rows of `passes/pufendorf-barbeyrac-1734.json`, from the Latin § of each row (`repeats.unit` in the reuse table, `tools/transcription/djn_map.py`), the 1684 changes layer of `pufendorf-de-jure-naturae-1688` and the OCR of Lund 1672 (`work/djng/collate/lines_1672.json`). The method and the thresholds are in the script's header.
+- Counts: Pufendorf 1672 684 (§ without additions 232, placed outside the additions 452); not found 2 (rows 1096, 1446); no witness 78 (not placed 72; across an edge, or under five shared words, 6: rows 1093, 1103, 1208, 1265, 1716, 1770); no Latin § 11.
+- Rebuild: `python3 -I tools/transcription/off_earliest.py`, `python3 tools/convert_pufendorf_de_officio_1673.py work/off73_data.json`, `python3 tools/link_editions.py --to pufendorf-barbeyrac-1734` and `--to grotius-barbeyrac-1724` (the converter writes both tables from their passes; the linker puts back `repeats` and `dating`).
+- The `dating` note of the table (`tools/source_dating.py`) still says the rows do not tell the additions apart. It is a shared tool; the new wording is in the job's report.
+

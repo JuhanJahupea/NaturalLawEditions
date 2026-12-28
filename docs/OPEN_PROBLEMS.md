@@ -2,19 +2,19 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
-## Pufendorf, *De jure naturae et gentium* (rank 42, version 1.0, 2026-12-23)
+## Pufendorf, *De jure naturae et gentium* (rank 42, version 1.3, 2026-12-28)
 
-- The English layer's Latin spans were cut on the text before the slips and carried over the slips by script in 70 units (`tools/transcription/djn_fr_remap.py`). In I.3.11, IV.8.11 and V.4.7 a fresh sentence split would differ. The flags of these units quote the Latin before the slips.
+- (Closed 2026-12-28, version 1.3) The English layer's Latin spans were carried over the slips by script. I.3.11, IV.8.11 and V.4.7 are now split afresh on the corrected Latin and aligned again; 13 flags were carried to their new groups by their quotes. Every flag quotes Latin that stands in its pair.
 - Frankfurt 1694 is not checked. Simons calls it revised by the author. No scan is reachable here.
-- The 1684 additions are not marked. A collation of 1688 with Lund 1672 can supply them as a variants layer.
-- 17 marks of doubt remain: I.4.2, II.3.3 (two), II.3.7, II.5.17, II.5.18, III.1.7, III.5.8, III.6.11, III.7.3, IV.2.5 (two), IV.8.11, IV.9.7, V.7.9, VI.1.30, VIII.10.8. Most are figures in citations.
-- Readings applied with a doubt in the reader's note: I.2.4 "ταῖς" (small scale), I.6.10 "extrinsecæ" (blotted), II.4.18 "28" and II.4.19 "15" (faint figures), IV.1.13 "πλεονεξίας" (perhaps a stray comma), IV.6.13 "l. 2." (a 7 not excluded), V.13.9 "1585" (a 6 not excluded), V.13.9 "fidæ", VIII.3.16 "l." (a figure that did not ink not excluded), VIII.5.1 "transmittere" (grave or speck), VIII.11.7 "subterfugerè" (grave or speck).
-- The 14 στ ligatures were looked at once by the builder on crops at 300 ppi. VI.1.35 "ἀθεμιστίαν", VII.5.11 "ἕκαστοι" and "ἔστω" are the least clear. VIII.9.3 "προσάγματα" and IV.2.2 "προσάπτετε" take σ, as the image reader saw.
+- (2026-12-28, version 1.3) The 1684 changes are a variants layer (`layers/additions-1684.json`, 1,561 items), found by a collation with the OCR of Lund 1672 (`tools/transcription/djn_1672.py`). The untuned error is 12% (35 of 40 right in a fresh sample read on the 1672 images). The 1672 wording is given only at the 68 places where the filter found real Latin in the 1672 OCR, read by Claude Sonnet and Claude Opus. Not compared: rewordings of a single word, the 768 places where 1688 has Greek, the 115 places at chapter headings and the 1672 chapter summaries; elsewhere a recast sentence shows only in part. II.4.3 and II.4.16 (5 places) were not seen on the 1672 page.
+- 15 marks of doubt remain (version 1.3: II.5.18 and III.6.11 settled on the images beside Lund 1672 and Frankfurt 1706): I.4.2, II.3.3 (two), II.3.7, II.5.17, III.1.7, III.5.8, III.7.3, IV.2.5 (two), IV.8.11, IV.9.7, V.7.9, VI.1.30, VIII.10.8. The 1688 print does not show the figure; the readings of 1672 and 1706 are listed in the edition's PLAN.md (Version 1.3).
+- Readings applied with a doubt, read again on the images (version 1.3): I.2.4 "ταῖς" (as 1672 and 1706; the 1688 mark cannot be told from τῶν), IV.1.13 "πλεονεξίας" (as 1672; 1688 may print πλεονεξία,), IV.6.13 "l. 2." and V.13.9 "1585" stay as applied: the images cannot tell. The other six stand as read. VIII.5.1 now reads "transmitterè", with the grave the print sets.
+- (Closed 2026-12-28, version 1.3) The 14 στ ligatures were read again at full size beside 1672 and 1706 (Claude Opus): all are στ. IV.2.2 now reads "προστάττετε" and VIII.9.3 "προστάγματα".
 - (2026-12-24, version 1.1) The tables of other editions on Barbeyrac's French now also link 3,388 rows to the Latin § (`tools/transcription/djn_map.py`, `tools/link_editions.py --to pufendorf-barbeyrac-1734`). Rows on Barbeyrac's chapter titles (5) have no link: the locus names no §. Burlamaqui 1747 row 3571 stands on a heading unit (P2.12.0) and has none: `tools/check_links.js` counts heading units as not shown, while the viewer now shows a heading that has content.
-- The English layer follows Kennett, who follows Barbeyrac's order in VI.2 (Barbeyrac's §§ 10, 11, 12 are Latin §§ 11, 12, 10). It pairs Latin VI.2.10 with Kennett's § X (Latin 11), VI.2.11 with XI (Latin 12) and VI.2.12 with XII (Latin 10). Not changed.
+- (Closed 2026-12-28, version 1.3) Kennett follows Barbeyrac's order in VI.2 (his §§ X, XI, XII are Latin §§ 11, 12, 10). Each Latin § now stands with the English that translates it; the new pairs were flagged and read twice (16 read, 7 kept, 5 revised, 4 dropped). In III.6, VIII.6 and VIII.7 Kennett follows the Latin (checked by content).
 - (2026-12-24) The viewer now shows heading units that have content: Kennett's chapter titles in the English focus, and his CONTENTS in the heading's panel.
-- 2,069 translation flags, read twice (Claude Sonnet, then Claude Opus, 2026-12-24): 1,298 kept, 440 revised, 331 dropped. 1,738 remain. The two of severity 0 were dropped.
-- Kennett's footnote calls and notes are paired per page: 5 notes found no call and stand with the unit of the page's first call; 12 calls have no note (`provenance/english_kennett.json`).
+- 2,069 translation flags, read twice (Claude Sonnet, then Claude Opus, 2026-12-24): 1,298 kept, 440 revised, 331 dropped. The two of severity 0 were dropped. With the VI.2 pairs (version 1.3) the layer has 1,746 flags.
+- Kennett's footnote calls and notes are paired per page. The 11 pages where the pairing failed were read on the images (Claude Opus, version 1.3): 2 notes have no call in the print (IV.1.10, p. 325; V.7.4, p. 511) and 2 calls have no note on the page (I.5.7, p. 46; I.6.4, p. 58) (`provenance/english_kennett.json`).
 
 ## Hutcheson, *Correspondence and Occasional Writings* (rank 41; four editions, version 1.0, 2026-12-23)
 
@@ -380,11 +380,12 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Reuse: 60 of the 205 citations of Cicero or Seneca that name a work have no row, nor 94 of the 312 that name none. The gold set is built by `tools/transcription/jbp_shared.py` (`work/jbp_reuse/gold.json`, not in git).
 - Lists regenerated by `python3 tools/transcription/jbp_open.py`.
 
-## Pufendorf, *De officio* 1673 (version 1.1, 2026-12-08)
+## Pufendorf, *De officio* 1673 (version 1.5, 2026-12-28)
 
 - The Elenchus keeps three marks of doubt. It is not in the edition.
-- (2026-12-11, version 1.2) The 775 rows against *De iure naturae et gentium* rest on Barbeyrac's French of the revised Latin of 1688. Passages Pufendorf added in 1688 are later than *De officio*; the rows do not tell them apart. Only the Latin of 1672 would settle it, and the collection does not hold it. The source passages are Barbeyrac's wording, not Pufendorf's.
-- (2026-12-24, version 1.3) 764 of the 775 rows now name the § of the Latin of 1688 (`pufendorf-de-jure-naturae-1688`). That text reprints Frankfurt 1684: the passages later than *De officio* are the additions of 1684, not of 1688. The edition does not mark them, so the rows still do not tell them apart. 11 rows stand on passages Barbeyrac took from *De officio* itself into his French and have no link.
+- (2026-12-11, version 1.2) The 775 rows against *De iure naturae et gentium* rest on Barbeyrac's French of the revised Latin of 1688. Passages Pufendorf added in 1688 are later than *De officio*; the rows do not tell them apart. Only the Latin of 1672 would settle it, and the collection does not hold it. The source passages are Barbeyrac's wording, not Pufendorf's. (Settled 2026-12-28, version 1.5: below.)
+- (2026-12-24, version 1.3) 764 of the 775 rows now name the § of the Latin of 1688 (`pufendorf-de-jure-naturae-1688`). That text reprints Frankfurt 1684: the passages later than *De officio* are the additions of 1684, not of 1688. (Version 1.5: the rows now tell them apart, below.) 11 rows stand on passages Barbeyrac took from *De officio* itself into his French and have no link.
+- (2026-12-28, version 1.5) Each row against PUF34 names its earliest witness (`tools/transcription/off_earliest.py`), from the 1684 changes layer of `pufendorf-de-jure-naturae-1688`. Pufendorf 1672: 684 rows. Not found, a 1684 addition later than *De officio*: 2 (rows 1096 on II.4.3 and 1446 on II.2.2, where 1684 seems to draw on *De officio*). No witness: 78 (72 could not be placed in a § that has additions; 6 stand across an edge or on too few shared words). The layer's untuned error is 12%, so a row's witness is as good as the layer at its place. The table's `dating` note says so (`tools/source_dating.py`).
 
 ## Collection
 

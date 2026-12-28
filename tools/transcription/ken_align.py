@@ -12,11 +12,12 @@
 #    a group gains for each number (Roman figures read as numbers) and each word stem (first five letters of a word of six or
 #    more) that its Latin and English share. C, the English characters per Latin character, is fixed (all §§, first run).
 #  - VI.2: the 1749 print follows Barbeyrac's order; ken_data.py puts its §§ X, XI, XII with the Latin §§ 11, 12, 10.
-#  - Flags: a unit whose English, Latin spans and groups are unchanged keeps its flags. A unit whose English is unchanged but
-#    whose spans or groups changed (a fresh split of a Latin text the slips corrected) keeps each flag whose Latin phrase stands
-#    in one group and whose English phrase stands in that group or the group before or after it, with the index of that group
-#    (carry). A unit whose English changed loses its flags (they are read again). The description keeps what the old layer's
-#    description says after "flags: translation problems." (the readings of the flags).
+#  - Flags: a unit whose English, Latin spans and groups are unchanged keeps its flags. In a unit where one of them changed (a
+#    fresh split of a Latin text the slips corrected, a note call corrected in the English) each flag whose Latin phrase stands in
+#    one group and whose English phrase stands in that group or the group before or after it is kept, with the index of that
+#    group (carry); the others are dropped and listed. A unit whose English was paired anew (REPAIRED) loses its flags: they are
+#    read again. The description keeps what the old layer's description says after "flags: translation problems." (the readings
+#    of the flags).
 #  - sents: the English sentences; note calls stay as printed, [a] (the author's references) and [1] (Barbeyrac's notes);
 #    <N> is a page break of the 1749 print. notes: the notes of the unit in the order of their calls, each "[mark] Pufendorf: ..."
 #    or "[mark] Barbeyrac: ..." (a § label of Barbeyrac's in brackets after his name).
@@ -86,6 +87,8 @@ def ensents(text):
         assert re.sub(r'\s', '', ''.join(para[x:y] for x, y in sp)) == re.sub(r'\s', '', para), para[:80]
     return S
 
+REPAIRED = {'VI.2.10', 'VI.2.11', 'VI.2.12'}   # units whose English was paired anew (ken_data.ORDER): their old flags are dropped
+
 def carry(o, rec, text, st, log):
     """the flags of the old unit o placed on the groups of the new unit rec: the group whose Latin holds the flag's Latin phrase,
     with its English phrase in that group or the group before or after; flags that find none are dropped (listed in log)"""
@@ -121,9 +124,9 @@ def build_layer(T, EN, old=None, stats=None, log=None):
         o = (old or {}).get(uid)
         if o and o.get('flags') and o['sents'] == rec['sents'] and o['fr'] == rec['fr'] and o['align'] == rec['align']:
             rec['flags'] = o['flags']; st['flags kept'] += len(o['flags'])
-        elif o and o.get('flags') and o['sents'] == rec['sents']:
+        elif o and o.get('flags') and uid not in REPAIRED:
             rec['flags'] = carry(o, rec, tu['text'], st, log if log is not None else []); st['units realigned'] += 1
-        elif o and o.get('flags'): st['flags dropped (English changed)'] += len(o['flags'])
+        elif o and o.get('flags'): st['flags dropped (English paired anew)'] += len(o['flags'])
         layer[uid] = rec
         st['units'] += 1; st['groups'] += len(g); st['1-1'] += sum(1 for a, b in g if len(a) == 1 and len(b) == 1)
         st['la sents'] += len(F); st['en sents'] += len(S); st['notes'] += len(rec['notes'])
