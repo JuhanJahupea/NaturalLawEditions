@@ -6,9 +6,12 @@
 #     60 units with the highest score, the Grotius section most like it by vocabulary (tf-idf of word stems, cosine; chapter heads
 #     left out); Prol.1, which names Grotius's proof from testimonies, gets Prolegomena § 41 and I.1.12. At most 3,
 #     each cut at 3000 characters. Maxwell's English of the unit (1727) goes with it. Writes <out>/in/dNNN.txt and dNNN.json.
-#   cum_div.py verify <screen dir> <out dir> [min confidence, default 0.4]: the flagged pairs in batches of 8 for
-#     LEAN_DIV_VERIFY_PROMPT_CUM.md, each with the whole section (cut at 15000 characters).
-#   cum_div.py write <verify dir> <date> [--write]: the kept verdicts (confidence >= 0.5) ->
+#     --all [--skip <earlier screen dir>] [--min <score>]: every unit with English instead, as the comment at --all says (the Latin
+#     cut at 7000 characters, the English and each section at 2500); --min: no vocabulary pair below this cosine.
+#   cum_div.py verify <screen dir> <out dir> [min confidence, default 0.4] [--skip <earlier verify dir>]: the flagged pairs in
+#     batches of 8 for LEAN_DIV_VERIFY_PROMPT_CUM.md, each with the whole section (cut at 15000 characters); --skip leaves out the
+#     pairs an earlier verification holds.
+#   cum_div.py write <verify dir>[,<verify dir>...] <date> [--write]: the kept verdicts (confidence >= 0.5) ->
 #     editions/cumberland-de-legibus-1672/passes/divergences-grotius-de-jure-belli-1646.json.
 import sys, os, re, json, glob, collections, textwrap, math, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -86,21 +89,44 @@ if MODE == 'screen':
     best = {uid: max((x for x in VEC if not x.endswith('.0')), key=lambda x: cos(UV[uid], VEC[x])) for uid in U if EN.get(uid)}
     top = sorted(best, key=lambda uid: -cos(UV[uid], VEC[best[uid]]))[:60]
     for uid in top: cand[uid][best[uid]] += 1; why[(uid, best[uid])].add('vocabulary %.2f' % cos(UV[uid], VEC[best[uid]]))
+    CAPL, CAPE, CAPS = 1000000, 4000, 3000
+    if '--all' in sys.argv:
+        # every § with English (2026-12-24, open problem 32.8): its section of Grotius with the most words in common and, for the
+        # Prolegomena and Chapters I and V, the closest of Grotius's sections on the ground of natural law and its obligation
+        # (Prolegomena §§ 6-16, I.1.9-I.1.17); the pairs of an earlier screen (--skip <its dir>) are left out
+        old = {(it['unit'], c['key']) for f in glob.glob(sys.argv[sys.argv.index('--skip') + 1] + '/in/d*.json') for it in json.load(open(f))
+               for c in it['candidates']} if '--skip' in sys.argv else set()
+        MINV = float(sys.argv[sys.argv.index('--min') + 1]) if '--min' in sys.argv else 0.0
+        OBL = [x for x in VEC if re.match(r'JBP46:(Prol\.(?:[6-9]|1[0-6])|I\.1\.(?:9|1[0-7]))$', x)]
+        cand = collections.defaultdict(collections.Counter)
+        for uid in ORDER:
+            if not EN.get(uid): continue
+            ks = [(best[uid], 'vocabulary %.2f' % cos(UV[uid], VEC[best[uid]]))] if cos(UV[uid], VEC[best[uid]]) >= MINV else []
+            if uid.split('.')[0] in ('Prol', 'I', 'V'):
+                o = max(OBL, key=lambda x: cos(UV[uid], VEC[x])); ks.append((o, 'obligation sections %.2f' % cos(UV[uid], VEC[o])))
+            for k, w in ks:
+                if (uid, k) in old or k in cand[uid]: continue
+                cand[uid][k] = 1; why[(uid, k)] = {w}
+        CAPL, CAPE, CAPS = 7000, 2500, 2500
     items = [{'unit': uid, 'candidates': [{'key': c, 'why': sorted(why[(uid, c)])} for c, _ in cand[uid].most_common(3)]} for uid in ORDER if cand.get(uid)]
     for b in range(0, len(items), per):
         its = items[b:b + per]; name = 'd%03d' % (b // per); o = []
         for k, it in enumerate(its):
-            o.append('=============== ITEM %d: %s ===============\nCUMBERLAND, DE LEGIBUS NATURAE (Latin, 1672), the §:\n%s\n' % (k + 1, it['unit'], full(U[it['unit']])))
-            o.append("MAXWELL'S ENGLISH OF THE § (1727; for orientation only, do not quote it; his § numbers can differ):\n%s\n" % cap(EN.get(it['unit'], ''), 4000))
-            for c in it['candidates']: o.append(seg_block(c['key'], 3000).replace('\n', ' (%s)\n' % '; '.join(c['why']), 1))
+            o.append('=============== ITEM %d: %s ===============\nCUMBERLAND, DE LEGIBUS NATURAE (Latin, 1672), the §:\n%s\n' % (k + 1, it['unit'], cap(full(U[it['unit']]), CAPL)))
+            o.append("MAXWELL'S ENGLISH OF THE § (1727; for orientation only, do not quote it; his § numbers can differ):\n%s\n" % cap(EN.get(it['unit'], ''), CAPE))
+            for c in it['candidates']: o.append(seg_block(c['key'], CAPS).replace('\n', ' (%s)\n' % '; '.join(c['why']), 1))
         open('%s/in/%s.txt' % (out, name), 'w').write(wrap(o)); json.dump(its, open('%s/in/%s.json' % (out, name), 'w'), ensure_ascii=False)
     print(len(items), 'items;', sum(len(x['candidates']) for x in items), 'pairs', dict(collections.Counter(c['key'].split(':')[0] for x in items for c in x['candidates'])),
           ';', (len(items) + per - 1) // per, 'batches; citations to sections not found', dict(unknown))
     sys.exit()
 
 if MODE == 'verify':
-    sd, out = sys.argv[2:4]; MINC = float(sys.argv[4]) if len(sys.argv) > 4 else 0.4; os.makedirs(out + '/in', exist_ok=True); os.makedirs(out + '/out', exist_ok=True)
-    items, seen, st = [], set(), collections.Counter()
+    A = [a for i, a in enumerate(sys.argv) if a != '--skip' and sys.argv[i - 1] != '--skip']
+    SKIP = [sys.argv[i + 1] for i, a in enumerate(sys.argv) if a == '--skip']
+    sd, out = A[2:4]; MINC = float(A[4]) if len(A) > 4 else 0.4; os.makedirs(out + '/in', exist_ok=True); os.makedirs(out + '/out', exist_ok=True)
+    items, st = [], collections.Counter()
+    # --skip <verify dir>: the pairs an earlier verification already holds
+    seen = {(it['unit'], it['source_ref']) for d in SKIP for f in glob.glob(d + '/in/v*.json') for it in json.load(open(f))}
     for f in sorted(glob.glob(sd + '/out/d*.json')):
         for it in json.load(open(f))['items']:
             uid = it.get('unit')
@@ -123,13 +149,13 @@ if MODE == 'verify':
     print(dict(st), ';', len(items), 'flagged;', (len(items) + 7) // 8, 'batches')
     sys.exit()
 
-vd, DATE = sys.argv[2:4]
+vd, DATE = sys.argv[2:4]; VD = vd.split(',')   # several verify dirs, comma-separated (the first screen's, then the second's)
 def links(key, off):
     s = SEG[key]; return [['%s %s' % (TITLE[s['src']], s['locus']), '?ed=%s#%s' % (TID[s['src']], s['locus'])]]
 def source_id(key): k, loc = key.split(':', 1); return '%s.%s' % (k, loc)
-ins = {(it['unit'], it['source_ref']): it for f in sorted(glob.glob(vd + '/in/v*.json')) for it in json.load(open(f))}
+ins = {(it['unit'], it['source_ref']): it for d in VD for f in sorted(glob.glob(d + '/in/v*.json')) for it in json.load(open(f))}
 items, fails, seen = [], collections.Counter(), set()
-for f in sorted(glob.glob(vd + '/out/v*.json')):
+for f in [f for d in VD for f in sorted(glob.glob(d + '/out/v*.json'))]:
     for v in json.load(open(f))['items']:
         if v.get('verdict') != 'keep': fails['rejected'] += 1; continue
         if float(v.get('confidence', 0)) < 0.5: fails['below 0.5'] += 1; continue
@@ -153,7 +179,16 @@ if '--write' in sys.argv:
     for k, tid in TID.items():
         its = [d for d in items if d['text'] == tid]
         if not its: continue
+        # many items of the second screen record one disagreement; each stays where Cumberland makes it (2026-12-28)
+        ONE = ['Prol.4', 'Prol.15', 'Prol.16', 'I.12', 'IV.2', 'V.3', 'V.4', 'V.5', 'V.11', 'V.24', 'V.27', 'V.42', 'V.44', 'V.58']
+        note = ''
+        if len(VD) > 1:
+            assert all(any(d['unit'] == x and d['locus'].endswith(' I.1.10') for d in its) for x in ONE), 'a § of the I.1.10 note has no item'
+            note = ('. %d items (%s) record one disagreement with Grotius I.1.10, each where Cumberland makes it: Grotius marks a law of nature '
+                    "by an act's agreement or disagreement with rational nature, which God therefore commands or forbids; Cumberland by the act's "
+                    'effect on the common good, made a law by the rewards and punishments God has joined to it') % (len(ONE), ', '.join(ONE))
         P = {'format': 'nle-pass/1', 'edition': ED, 'text': tid, 'date': DATE,
-             'source': '%s: pairs screened by Claude Sonnet on the §§ that cite the section or chapter, reuse it, or share the most vocabulary with it (60 §§), kept or rejected by Claude Opus' % SRC[k], 'items': its}
+             'source': '%s: pairs screened by Claude Sonnet on the §§ that cite the section or chapter, reuse it, or share the most vocabulary with it (60 §§)%s, kept or rejected by Claude Opus%s' % (
+                 SRC[k], '; then (2026-12-28) every other § with English against the Grotius sections it cites or shares the most vocabulary with' if len(VD) > 1 else '', note), 'items': its}
         json.dump(P, open(os.path.join(ROOT, 'editions', ED, 'passes', 'divergences-%s.json' % tid), 'w'), ensure_ascii=False, indent=1)
     print('written')

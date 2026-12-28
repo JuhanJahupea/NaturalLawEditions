@@ -1,6 +1,7 @@
 # cum_merge.py <reuse dir> check <check dir> | <reuse dir> write <check dir> <date> [--write]
 # The reuse rows of Cumberland, De legibus naturae (1672), against Grotius (1646), Cicero and Seneca
-# (tools/transcription/cum_shared.py: step S, <dir>/rows_S.json; step F, <dir>/rows_F.json), as tools/transcription/hei_merge.py:
+# (tools/transcription/cum_shared.py: step S, <dir>/rows_S.json; step F, <dir>/rows_F.json; step C, <dir>/rows_C.json from
+# tools/transcription/cum_cite.py), as tools/transcription/hei_merge.py:
 #  - check: every F row, every S row of fewer than eight matched words, every Grotius row of fewer than twelve, and a random sample
 #    of 40 others go to a second reader (Claude Sonnet, LEAN_CHECK_PROMPT_CUM.md): <check dir>/kNNN.txt and kNNN.json.
 #  - write: the reader's verdicts decide the rows it read (keep; weak: possible, 0.3-0.45; drop: left out); F rows without a
@@ -79,17 +80,31 @@ for r in sorted(rows, key=lambda r: (order[r['unit']], r['part'] != 't', r['part
     if k in ('JBP', 'OFF'): row['work'] = SEG[r['seg']]['work']; row['toUnit'] = SEG[r['seg']]['unit']
     if review: row['review'] = review
     out[k].append(row)
+# step C (2026-12-28): citation rows for mentions no other row covers (tools/transcription/cum_cite.py -> <dir>/rows_C.json), after
+# the rows of S and F so that their ids stay
+fc = os.path.join(D, 'rows_C.json'); KEY = {'C': 'CIC', 'S': 'SEN', 'G': 'JBP'}; CDATE = '2026-12-28'
+if os.path.exists(fc):
+    for r in sorted(json.load(open(fc)), key=lambda r: (order[r['unit']], r['at'][0][1])):
+        conf = r['confidence']
+        row = {'unit': r['unit'], 'at': r['at'], 'family': r['family'], 'work': r['work'], 'locus': r['locus'], 'page': '', 'inNote': False,
+               'label': 'citation', 'confidence': conf, 'status': 'match' if conf >= 0.5 else 'possible', 'step': 'C',
+               'passage': r['passage'], 'source': r['source'], 'reason': r['reason'], 'links': r['links']}
+        if 'toUnit' in r: row['toUnit'] = r['toUnit']
+        out[KEY[r['family']]].append(row); stat['C row'] += 1
 print('verdicts', dict(stat)); print({k: (len(v), dict(collections.Counter(x['status'] for x in v)), dict(collections.Counter(x['label'] for x in v))) for k, v in out.items()})
 if '--write' in sys.argv:
     pdir = os.path.join(ROOT, 'editions', ED, 'passes'); os.makedirs(pdir, exist_ok=True)
     for k, rs in out.items():
-        P = {'format': 'nle-pass/1', 'edition': ED, 'text': TID[k], 'date': DATE, 'textLayer': LAYER[k],
+        P = {'format': 'nle-pass/1', 'edition': ED, 'text': TID[k], 'date': CDATE if any(x['step'] == 'C' for x in rs) else DATE, 'textLayer': LAYER[k],
              'table': {'pass': 'editions/%s/passes/%s.json' % (ED, TID[k]),
                        'steps': {'S': 'Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more; a Grotius row gives way to a Cicero or Seneca row on the same words (tools/transcription/cum_shared.py)',
                                  'F': "Near each mention of %s that no S row covers, word stems against the named work (tools/transcription/cum_shared.py); every F row read by the second reader" % NAME[k],
-                                 'K': 'Read again by Claude Sonnet (every F row, every S row of fewer than eight matched words, every Grotius row of fewer than twelve, a sample of the others): keep, weak (possible) or drop'},
-                       'description': "Cumberland's quotations and paraphrases of %s in De legibus naturae (1672). "
-                                      'status match: confidence >= 0.5; possible: 0.3-0.5.' % NAME[k],
+                                 'K': 'Read again by Claude Sonnet (every F row, every S row of fewer than eight matched words, every Grotius row of fewer than twelve, a sample of the others): keep, weak (possible) or drop',
+                                 **({'C': "Citation rows (2026-12-28): Cumberland's mentions of %s that no S or F row covers, each with candidate passages found by shared word stems; "
+                                          'Claude Sonnet named the passage or gave none (tools/transcription/cum_cite.py, CITE_PROMPT_CUM.md); '
+                                          'three places it gave from memory were checked in the source text' % NAME[k]} if any(x['step'] == 'C' for x in rs) else {})},
+                       'description': "Cumberland's quotations and paraphrases of %s in De legibus naturae (1672)%s. "
+                                      'status match: confidence >= 0.5; possible: 0.3-0.5.' % (NAME[k], ', and his citations of places he names without quoting (step C)' if any(x['step'] == 'C' for x in rs) else ''),
                        'sourceLabel': 'source (%s)' % NAME[k]},
              'rows': [dict({'id': BASE[k] + i}, **r) for i, r in enumerate(rs)]}
         json.dump(P, open(os.path.join(pdir, '%s.json' % TID[k]), 'w'), ensure_ascii=False, indent=1)

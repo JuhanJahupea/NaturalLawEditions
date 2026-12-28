@@ -282,7 +282,10 @@ L = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'english', 'kind': 'transl
                     'flags: translation problems. '
                     'Second reading of the flags (2026-12-24): the flags were read twice, first by Claude Sonnet, then by Claude Opus, each flag '
                     'against its pair and the pairs before and after it (tools/transcription/flags_second.py, tools/transcription/FLAGS_SECOND_PROMPT.md). '
-                    'Of 109 flags read, 54 kept, 11 revised, 44 dropped.',
+                    'Of 109 flags read, 54 kept, 11 revised, 44 dropped. '
+                    'The 106 pairs that the hand alignment made new (13 units) were read for flags by Claude Sonnet and its 11 flags read again '
+                    'by Claude Opus (2026-12-28): 3 kept, 8 revised. Three flags (V.41, VII.6, IX.18) were dropped on 2026-12-28: they rested on '
+                    'misreadings of the transcription of the 1727 print, corrected after a reading of the page images.',
      'units': layer}
 with open(p, 'w', encoding='utf-8') as fh: json.dump(L, fh, ensure_ascii=False, separators=(',', ':')); fh.write('\n')
 print(dict(st), dict(moved), 'chars en/la %.2f' % C, 'English units', len(EN), 'Latin units without English:', [u for u in U if u not in layer])

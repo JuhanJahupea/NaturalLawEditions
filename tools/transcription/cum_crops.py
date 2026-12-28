@@ -11,8 +11,8 @@
 #    most letters with them (long s, f and s as one letter, u and v, i and j) is the place; the crop takes the lines around it
 #    ("before", "after", default 2) across the width of the text. A place on a page the OCR cannot read gives "box": fractions
 #    [y0, y1] of the page height (the OCR page is then the scan). A place on a second copy gives "find": words to find the page by
-#    (the first page whose OCR holds most of them, searched from "near" on). Otherwise the image is the one within 12 of the scan
-#    whose OCR line best holds the anchor: the archive.org image numbers drift from the PDF pages.
+#    (the first page whose OCR holds most of them, searched from "near" on), or "pages": [first, last], the OCR pages to search
+#    for the line that best holds the anchor.
 #  - places.json: [{"id", "vol", "scan" (or "find" and "near"), "anchor" or "box", "before", "after"}]. Writes <out>/<id>.jpg and
 #    <out>/crops.json (the id, the page, the box, the OCR text of the lines). Run with python3 -I (it reads downloaded files).
 import difflib, json, os, re, sys, time, unicodedata, urllib.request
@@ -84,15 +84,15 @@ def locate(lines, anchor):
 places, out = json.load(open(sys.argv[1])), sys.argv[2]; os.makedirs(out, exist_ok=True); log = []
 for p in places:
     vol = p['vol']
-    if 'find' in p: leaf = find_page(vol, p['find'], p.get('near', 0))
-    elif 'anchor' in p:   # the image numbers drift from the PDF's (MAX27: 820 images, 812 PDF pages): the leaf near the scan whose line best holds the anchor
+    if 'pages' in p:   # a second copy: the OCR page in this range whose line best holds the anchor
         a = norm(p['anchor']); P_ = pages(vol); best = None
-        for lf in range(max(0, p['scan'] - 12), min(len(P_), p['scan'] + 12)):
+        for lf in range(max(0, p['pages'][0]), min(len(P_), p['pages'][1] + 1)):
             for l in P_[lf][2]:
                 sm = difflib.SequenceMatcher(None, a, norm(l[4]), autojunk=False); sc = sum(b.size for b in sm.get_matching_blocks() if b.size >= 3)
                 if best is None or sc > best[0]: best = (sc, lf)
         leaf = best[1]
-    else: leaf = p['scan'] if OCR[vol][0] == 'hocr' else p['scan'] - 1   # hOCR page = leafNum = PDF page up to the first leaf the PDF leaves out
+    elif 'find' in p: leaf = find_page(vol, p['find'], p.get('near', 0))
+    else: leaf = p['scan'] if OCR[vol][0] == 'hocr' else p['scan'] - 1   # hOCR page = scandata leaf = PDF page (below the first leaf the PDF leaves out)
     w, h, lines = pages(vol)[leaf]; im = image(vol, leaf); sx, sy = im.size[0] / w, im.size[1] / h
     body = [l for l in lines if (l[2] - l[0]) > 0.25 * w]           # the lines of the text block, not the running head or a margin note
     if 'box' in p:
