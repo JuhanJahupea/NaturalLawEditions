@@ -4,4 +4,4 @@ Converted by `tools/convert_heineccius_elementa_1738.py` from `texts/heineccius-
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 1652589 | `34f82dfb5022f738c80a71c8959716ea285eef1ab16d4c3e114064ad45d48b38` |
+| `data.json` | 1652582 | `6c46a3a6cfa54b5c26d45105c5b129965a36f0497e357e072a87852f6b4b2a54` |

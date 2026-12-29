@@ -9,7 +9,8 @@
   "steps": {
    "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more; a Grotius or Pufendorf row gives way to a Cicero or Seneca row on the same words (tools/transcription/hei_shared.py)",
    "F": "Near each mention of Grotius that no S row covers, word stems against the named work (tools/transcription/hei_shared.py); every F row read by the second reader",
-   "K": "Read again by Claude Sonnet (every F row, every S row of fewer than eight matched words, every Grotius or Pufendorf row of fewer than twelve, a sample of the others): keep, weak (possible) or drop"
+   "K": "Read again by Claude Sonnet (every F row, every S row of fewer than eight matched words, every Grotius or Pufendorf row of fewer than twelve, a sample of the others): keep, weak (possible) or drop",
+   "C": "Heineccius's citations of a place (book, chapter and §) that no shared-wording row covers, each read against the cited § by Claude Sonnet (tools/transcription/hei_cite.py, LEAN_CITE_PROMPT_HEI.md): the source passage he cites, or his wording where he quotes or paraphrases it"
   },
   "description": "Heineccius's quotations and paraphrases of Grotius in the Elementa iuris naturae et gentium (1738): the text and the notes (*). status match: confidence >= 0.5; possible: 0.3-0.5.",
   "sourceLabel": "source (Grotius)"
@@ -1469,6 +1470,1020 @@
     "reason": "'Pignus pacis ex foedere restituerunt' in the same Grotius passage.",
     "date": "2026-12-09"
    }
+  },
+  {
+   "id": 1500,
+   "unit": "Praef.1",
+   "at": [
+    [
+     "t",
+     10268,
+     10387
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "Prol.49",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "C",
+   "passage": "inuenisse sibi visus est quam plurima, quae ad ius illud naturae et gentium illustrandum non parum adferant vtilitatis.",
+   "source": "Librorum, quos à Deo afflati homines aut scripserunt aut probarunt, auctoritate sæpe utor, cum discrimine antiquæ & novæ legis.",
+   "toUnit": "Prol.49",
+   "reason": "Prol.49 covers only the use of Scripture; canon law and the scholastics would fall in later sections not given.",
+   "links": [],
+   "citation": "Grotius, prolegom. §. XXXXVIII. et sequ. inuenisse sibi visu"
+  },
+  {
+   "id": 1501,
+   "unit": "I.9",
+   "at": [
+    [
+     "n0",
+     343,
+     391
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "Prol.12",
+   "page": "",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "nec a Ioue, vti post Scip. Gentil. Orig. p. 270.",
+   "source": "à quo Iovis nomine jus Latinis dictum probabiliter dici potest.",
+   "toUnit": "Prol.12",
+   "reason": "Heineccius rejects the derivation of ius from Jove that the section proposes.",
+   "links": [],
+   "citation": "Grotius prolegom. iur. belli et pac. §. XII. sed a iubendo."
+  },
+  {
+   "id": 1502,
+   "unit": "I.14",
+   "at": [
+    [
+     "t",
+     502,
+     629
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "Prol.11",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "etiamsi detur, quod sine impietate dari nequeat, non esse Deum, nec res humanas curare, tamen aliquod ius naturae futurum esse.",
+   "source": "Et hæc quidem quæ jam diximus, locum aliquem haberent etiamsi daremus, quod sine summo scelere dari nequit, non esse Deum, aut non curari ab eo negotia humana",
+   "toUnit": "Prol.11",
+   "reason": "Heineccius follows Grotius's wording in order to reject the view.",
+   "links": [],
+   "citation": "Grot. proleg. iur. bell. et pac. §. XI."
+  },
+  {
+   "id": 1503,
+   "unit": "I.22",
+   "at": [
+    [
+     "n0",
+     342,
+     408
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.8.1",
+   "page": "",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "Postea mores Germanorum paene omnibus gentibus communes facti sunt",
+   "source": "Sicut enim olim jura Græca, ita tunc Germanica instituta passim recepta sunt, & nunc etiam vigent.",
+   "toUnit": "II.8.1",
+   "reason": "The section states the general reception of Germanic customs.",
+   "links": [],
+   "citation": "Grot. de iure belli et pac. II, 8, 1. 2. Denique et inter Ch"
+  },
+  {
+   "id": 1504,
+   "unit": "I.182",
+   "at": [
+    [
+     "t",
+     528,
+     691
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.1.3",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "ius defensionis hic non nascitur ex peccato atque iniustitia eius, a quo intentatur periculum, sed a iure nostro periculum nobis intentatum propulsandi quouis modo",
+   "source": "Notandum est jus hoc defensionis per se ac primario nasci ex eo, quod natura quemque sibi commendat, non ex injustitia aut peccato alterius unde periculum est",
+   "toUnit": "II.1.3",
+   "reason": "Heineccius quotes Grotius closely.",
+   "links": [],
+   "citation": "Grotius de iure belli et pac. II, 1, 3. ius defensionis hic"
+  },
+  {
+   "id": 1505,
+   "unit": "I.187",
+   "at": [
+    [
+     "t",
+     272,
+     344
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.1.10",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "et hinc sint, qui hic quoque locum esse violentae defensioni, existiment",
+   "source": "Si cui periculum immineat accipiendæ alapæ aut mali similis, huic quoque jus esse id arcendi cum cæde inimici sunt qui putant.",
+   "toUnit": "II.1.10",
+   "reason": "The section reports and discusses the view on killing to avert a slap.",
+   "links": [],
+   "citation": "Grot. de iure belli et pac. II, 1, 10.) tamen, quia solum pe"
+  },
+  {
+   "id": 1506,
+   "unit": "I.211",
+   "at": [
+    [
+     "t",
+     357,
+     434
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.17.22",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "C",
+   "passage": "satisfactio semper et poenam, et reparationem damni, suo ambitu complectitur.",
+   "source": "vitiositas actus ab effectu discernenda est. nam illi pœna responder, huic damni reparatio",
+   "toUnit": "II.17.22",
+   "reason": "Grotius assigns punishment to the vice of the act and reparation to the damage.",
+   "links": [],
+   "citation": "Grot. de iure belli et pac. II, 17, 22. et 120) vna alteram"
+  },
+  {
+   "id": 1507,
+   "unit": "I.243",
+   "at": [
+    [
+     "t",
+     225,
+     308
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.2.4",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "Et priorem quidem occupationem PER VNIVERSITATEM; posteriorem PER FVNDOS fieri, ait",
+   "source": "duplicem esse occupationem, unam per universitatem, alteram per fundos.",
+   "toUnit": "II.2.4",
+   "reason": "Grotius's terms are taken over.",
+   "links": [],
+   "citation": "Grotius de iure belli et pac. II, 2, 4. Quia vero, qui totum"
+  },
+  {
+   "id": 1508,
+   "unit": "I.243",
+   "at": [
+    [
+     "n0",
+     3,
+     152
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.3.4",
+   "page": "",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "Hinc in aliquo terrae tractu singuli possunt res singulares tamquam sibi proprias possidere, quum tamen totum territorium sit populi vel reipublicae.",
+   "source": "Regio civitatis est: at non eo minus in ea suum quisque possidet.",
+   "toUnit": "II.3.4",
+   "reason": "Same point with the same Dio Chrysostom quotation.",
+   "links": [],
+   "citation": "Grotius de iure belli et pac. II, 3. 4."
+  },
+  {
+   "id": 1509,
+   "unit": "I.249",
+   "at": [
+    [
+     "t",
+     367,
+     397
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.8.7",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "C",
+   "passage": "Qua de re varias gentium leges",
+   "source": "Romanorum Imperatorum leges valde hac in parte variarunt",
+   "toUnit": "II.8.7",
+   "reason": "The section surveys the laws of various peoples on treasure.",
+   "links": [],
+   "citation": "Grot. de iure belli et pac. II, 8, 7. Pufend. IIII, 6, 13. e"
+  },
+  {
+   "id": 1510,
+   "unit": "I.275",
+   "at": [
+    [
+     "t",
+     316,
+     389
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.6.1",
+   "page": "",
+   "inNote": false,
+   "label": "shared argument",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "vix tamen probabile est, hanc subtilitatem probare ius naturae et gentium",
+   "source": "Vt verò traditio etiam requiratur, ex lege est civili.",
+   "toUnit": "II.6.1",
+   "reason": "Grotius holds that delivery is required only by civil law.",
+   "links": [],
+   "citation": "Grot. de iure belli et pac. II, 6, 1, 2. II, 8, 25. et Pufen"
+  },
+  {
+   "id": 1511,
+   "unit": "I.286",
+   "at": [
+    [
+     "n0",
+     487,
+     607
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.13.19",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "C",
+   "passage": "vt illam nec clausula derogatoria, nec adiecto prioribus tabulis iureiurando, sibi adimere posse testatorem, contendant.",
+   "source": "ut si sola fides sit obstricta, valeat actus contra juramentum factus, puta testamentum, venditio: non valeat autem si ita conceptum sit jusjurandum, ut simul contineat abdicationem plenam potestatis ad actum.",
+   "toUnit": "II.13.19",
+   "reason": "Grotius upholds a testament made against an oath, with a proviso for oaths that renounce the power itself.",
+   "links": [],
+   "citation": "Grot. de iure belli et pac. II, 13, 19. Leyser. Medit. ad Pa"
+  },
+  {
+   "id": 1512,
+   "unit": "I.313",
+   "at": [
+    [
+     "n0",
+     70,
+     108
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.10.4",
+   "page": "",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "C",
+   "passage": "sed non nisi de fructibus naturalibus.",
+   "source": "dico fructus rei; nam industriæ fructus eriam si sine re non procederent, rei tamen non debentur.",
+   "toUnit": "II.10.4",
+   "reason": "The section limits restitution to the fruits of the thing, excluding industrial fruits.",
+   "links": [],
+   "citation": "Grotius de iure belli et pac. II, 8, 23. et II, 10, 4. sed n"
+  },
+  {
+   "id": 1513,
+   "unit": "I.324",
+   "at": [
+    [
+     "n0",
+     159,
+     223
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.10.11",
+   "page": "",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "C",
+   "passage": "nihil obstat, quo minus bonae fidei possessor rem sibi retineat.",
+   "source": "eum qui rem habeat cujus dominus ignoratur, non teneri naturaliter eam rem pauperibus dare",
+   "toUnit": "II.10.11",
+   "reason": "The section holds that natural law does not oblige the holder to give up a thing of unknown owner, though local rules may.",
+   "links": [],
+   "citation": "Grot. de iure belli et pac. II, 10, 11."
+  },
+  {
+   "id": 1514,
+   "unit": "I.343",
+   "at": [
+    [
+     "n0",
+     60,
+     200
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.12.13",
+   "page": "",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "distinguit, res ne apud dominum similiter peritura fuisset, an non, et posteriore saltim casu damnum a commodatario ferendum esse, existimat",
+   "source": "quod ita verum est, nisi omnino & apud dominum fuisset peritura.",
+   "toUnit": "II.12.13",
+   "reason": "The section makes exactly this distinction.",
+   "links": [],
+   "citation": "Grotius de iure belli et pac. II, 12, 13. distinguit, res ne"
+  },
+  {
+   "id": 1515,
+   "unit": "I.379",
+   "at": [
+    [
+     "n0",
+     452,
+     547
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.12.24",
+   "page": "",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "C",
+   "passage": "Vniuersalem et generalem aleam quodammodo continere, in singulari aequalitatem obseruandam esse",
+   "source": "In societate autem universorum bonorum non id quod hinc aut illinc obvenit, sed quod probabiliter sperari poterat comparandum est.",
+   "toUnit": "II.12.24",
+   "reason": "The § requires equality in a business partnership and compares only probable expectations in a universal one.",
+   "links": [],
+   "citation": "Grot. de iure belli et pac. II, 12, 24."
+  },
+  {
+   "id": 1516,
+   "unit": "I.412",
+   "at": [
+    [
+     "t",
+     152,
+     206
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.19.14",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "alterutrius partis PERFIDIA non abrum pit obligationem",
+   "source": "Nam unius ejusdemque contractus capita singula alia aliis inesse videntur per modum conditionis, quasi expressum esset, hæc ita faciam, si & alter faciat, quæ promisit.",
+   "toUnit": "III.19.14",
+   "reason": "The § holds the view Heineccius rejects, that one party's failure releases the other.",
+   "links": [],
+   "citation": "Grotio de iure belli et pac. III, 19, 14. et Pufendorffio de"
+  },
+  {
+   "id": 1517,
+   "unit": "II.55",
+   "at": [
+    [
+     "n0",
+     108,
+     190
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.5.2",
+   "page": "",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "maiorem esse huius potestatis vim in primae aetatis liberis, quam in adultioribus.",
+   "source": "In primo tempore omnes liberorum actiones sub dominio sunt parentum",
+   "toUnit": "II.5.2",
+   "reason": "The § distinguishes the ages of children and gives fullest power over the first.",
+   "links": [],
+   "citation": "Grot. de iure belli et pac. II, 5, 2. et Pufendorff. Iur. na"
+  },
+  {
+   "id": 1518,
+   "unit": "II.104",
+   "at": [
+    [
+     "n0",
+     235,
+     364
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.4.7",
+   "page": "",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "qui denique infirmitatem familiarum segregum homines putant subegisse, vt libertatem illam naturalem cum statu ciuili permutarent",
+   "source": "primo homines non Dei præcepto, sed sponte adductos experimento infirmitatis familiarum segregum adversus violentiam, in societatem civilem coiisse",
+   "toUnit": "I.4.7",
+   "reason": "I.4.7 holds the point; Prol.19 as given does not.",
+   "links": [],
+   "citation": "Grotio de iure belli et pacis proleg. §. XVIIII. et Lib. I."
+  },
+  {
+   "id": 1519,
+   "unit": "II.128",
+   "at": [
+    [
+     "n0",
+     678,
+     805
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.3.8",
+   "page": "",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "ac si seruus, qui se vltro domino alicui in seruitutem obnoxiam addixit, (§. LXXVIIII. 8.) sese domino superiorem dicere vellet",
+   "source": "Licet homini cuique se in privatam servitutem cui velit addicere, ut & ex lege Hebræa & Romana apparet. quidni ergo populo sui juris liceat se uni cuipiam, aut pluribus ita addicere",
+   "toUnit": "I.3.8",
+   "reason": "The § argues against popular supremacy from the analogy of voluntary servitude.",
+   "links": [],
+   "citation": "Grot. de iure belli et pac. I, 3, 8. V. A. Zach. Huber. Diss"
+  },
+  {
+   "id": 1520,
+   "unit": "II.129",
+   "at": [
+    [
+     "n0",
+     298,
+     390
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.3.8",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "C",
+   "passage": "quodammodo praelusisse huic doctrinae de passiua, quam vocant, obedientia, non pauci censent",
+   "source": "Atque hoc loco primum rejicienda est eorum opinio, qui ubique & sine exceptione summam potestatem esse volunt populi.",
+   "toUnit": "I.3.8",
+   "reason": "The § begins Grotius's denial that the people may always coerce and punish kings.",
+   "links": [],
+   "citation": "Grotium de iure belli et pac. I, 3. 8. sequ. quodammodo prae"
+  },
+  {
+   "id": 1521,
+   "unit": "II.140",
+   "at": [
+    [
+     "n0",
+     716,
+     794
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.3.7",
+   "page": "",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "redire ad vniuersum populum, adeoque formam quamdam democratiae prae se ferre.",
+   "source": "extincta domo regnatrice imperium ad quemque populum seorsim revertitur.",
+   "toUnit": "I.3.7",
+   "reason": "The § says that sovereignty reverts to the people when the ruling house is extinct.",
+   "links": [],
+   "citation": "Grotio de iure belli et pac. I, 3, 7. obseruatur,) redire ad"
+  },
+  {
+   "id": 1522,
+   "unit": "II.145",
+   "at": [
+    [
+     "t",
+     206,
+     291
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.3.12",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "non adeo firmo talo stare distinctionem inter imperia PATRIMONIALIA et VSVFRVCTVARIA.",
+   "source": "quædam imperia esse in pleno jure proprietatis, id est in patrimonia imperantis",
+   "toUnit": "I.3.12",
+   "reason": "The § defends the patrimonial kind of sovereignty that Heineccius questions, as II.6.3 also applies it.",
+   "links": [],
+   "citation": "Grotius de iure belli et pac. II, 6, 3. et I, 3, 12. eumque"
+  },
+  {
+   "id": 1523,
+   "unit": "II.166",
+   "at": [
+    [
+     "n0",
+     203,
+     234
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.6",
+   "page": "",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "primus vocauit dominium eminens",
+   "source": "in res singulorum majus est dominium regis ad bonum commune, quam dominorum singularium",
+   "toUnit": "I.1.6",
+   "reason": "The § introduces the eminent right and the king's higher dominion over private things.",
+   "links": [],
+   "citation": "Grotius de iure belli et pac. I, 1, 6. primus vocauit domini"
+  },
+  {
+   "id": 1524,
+   "unit": "II.170",
+   "at": [
+    [
+     "n0",
+     3,
+     16
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.14.7",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "C",
+   "passage": "Agnoscunt hoc",
+   "source": "posse subditis jus etiam quæsitum auferri per regem duplici modo, aut in pœnam, aut ex vi supereminentis dominii.",
+   "toUnit": "II.14.7",
+   "reason": "The § affirms eminent dominion; the statement the note supports is not shown.",
+   "links": [],
+   "citation": "Grot. de iure belli et pac. II, 14, 7. Pufend. iur. nat. et"
+  },
+  {
+   "id": 1525,
+   "unit": "II.171",
+   "at": [
+    [
+     "n0",
+     77,
+     148
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.2.10",
+   "page": "",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "eorum facinus tanto videtur iniquius, quamuis id improbare non videatur",
+   "source": "Græci qui cum Xenophonte erant, cum navibus omnino opus haberent, ipsius Xenophontis consilio ceperunt transeuntes, sed ita ut merces dominis intactas conservarent",
+   "toUnit": "II.2.10",
+   "reason": "The § cites the Greeks' seizure of ships as a case of necessity.",
+   "links": [],
+   "citation": "Grotius de iure belli vt pac. II, 2, 10. Auctor militibus fu"
+  },
+  {
+   "id": 1526,
+   "unit": "II.188",
+   "at": [
+    [
+     "n0",
+     799,
+     884
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.2.5",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "Plura iuri bellandi argumenta ex scriptura sacra opposuerunt veteris ecclesiae patres",
+   "source": "Solet ergo primum à nonnullis contra bellum adferri lex data Noæ ejusque posteris",
+   "toUnit": "I.2.5",
+   "reason": "From this § on Grotius answers the scriptural arguments against war.",
+   "links": [],
+   "citation": "Grotius ibid. §. V. sequ. et Huber. de iure ciu. III, 4, 4,"
+  },
+  {
+   "id": 1527,
+   "unit": "II.192",
+   "at": [
+    [
+     "n0",
+     345,
+     443
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.20.43",
+   "page": "",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "qui tamen, iniqua esse illa certamina, existimat, quia nemo sit vitae membrorumque suorum dominus.",
+   "source": "Quod si vera esset veterum Græcorum, Romanorum & aliarum gentium opinio, quemque vitæ suæ esse summo jure dominum, jam & interna justitia talibus præliis non deesset. Sed hanc sententiam rectæ rationi ac Dei præceptis pugnare aliquoties jam diximus.",
+   "toUnit": "III.20.43",
+   "reason": "The § gives the examples and the objection that no one is master of his own life.",
+   "links": [],
+   "citation": "Grot. de iure belli et pac. III. 20, 43. sequ. qui tamen, in"
+  },
+  {
+   "id": 1528,
+   "unit": "II.196",
+   "at": [
+    [
+     "n0",
+     1277,
+     1369
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.20.40",
+   "page": "",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "Sed et Hispanorum sententiam de Mexicanis, ob delicta aduersus naturam admissa, iure punitis",
+   "source": "sententiam sequimur Innocentii & aliorum qui bello ajunt peti posse eos * qui in naturam delinquunt",
+   "toUnit": "II.20.40",
+   "reason": "The § supports punitive war against offenders against nature.",
+   "links": [],
+   "citation": "Grotius de iure belli et pac. II, 20, 40. sequ: patrocinium"
+  },
+  {
+   "id": 1529,
+   "unit": "II.199",
+   "at": [
+    [
+     "n0",
+     185,
+     225
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.4.15",
+   "page": "",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "Venenis non vti solent gentes humaniores",
+   "source": "At jus gentium, si non omnium, certe meliorum jam olim est, ne hostem veneno interficere liceat",
+   "toUnit": "III.4.15",
+   "reason": "The § holds that the better nations forbid killing an enemy by poison.",
+   "links": [],
+   "citation": "Grotius de iure belli et pac. III, 4, 15. et XVIII. Sed non"
+  },
+  {
+   "id": 1530,
+   "unit": "II.203",
+   "at": [
+    [
+     "n0",
+     192,
+     282
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.2.7",
+   "page": "",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "C",
+   "passage": "Eius aequitatem ex iure pignorandi, quod singulis competere existimant, ostendere conantur",
+   "source": "Iure gentium singulis pignorandi jus est",
+   "toUnit": "III.2.7",
+   "reason": "The § asserts the individual's right of taking pledges under the law of nations.",
+   "links": [],
+   "citation": "Grot. de iure belli et pac. III, 2, 7, 3. et Bodin. de Rep."
+  },
+  {
+   "id": 1531,
+   "unit": "II.212",
+   "at": [
+    [
+     "t",
+     432,
+     531
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.15.9",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "Nec iure diuino *) quidquam circa hanc veritatem, rectae rationis principiis subnixam, mutatum esse",
+   "source": "Neque id lex per Mosem data mutavit.",
+   "toUnit": "II.15.9",
+   "reason": "Grotius argues here and in the next section that neither Mosaic nor Gospel law forbade treaties with those of another religion.",
+   "links": [],
+   "citation": "Grot. de iure belli et pac. II, 15, 9. sequ."
+  },
+  {
+   "id": 1532,
+   "unit": "II.212",
+   "at": [
+    [
+     "n0",
+     607,
+     675
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.15.9",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "Quae obuerti solent huic doctrinae, ex II. Paral. XVIIII, 2. XXV, 2.",
+   "source": "Quæ vero contra adferuntur, causas habent peculiares.",
+   "toUnit": "II.15.9",
+   "reason": "The section answers the objections drawn from the prophets' rebukes in Chronicles.",
+   "links": [],
+   "citation": "Grotius ibid."
+  },
+  {
+   "id": 1533,
+   "unit": "II.217",
+   "at": [
+    [
+     "n0",
+     231,
+     274
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.19.11",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "exceptionem quod metus caussa paci opponere",
+   "source": "ut quæ in eo bello aut ejus finiendi causa promittuntur adeo sint valida, ut ex causa metus injuste illati, invito eo cui promissa sunt in irritum deduci non possint",
+   "toUnit": "III.19.11",
+   "reason": "III.19.11 holds the view on the exception of fear; the other place, II.17.20, concerns rulers' liability for privateers and looks like a wrong number.",
+   "links": [],
+   "citation": "Grotium (Lib. II. Cap. XVII. §. XX. et Lib. III. Cap. XVIIII"
+  },
+  {
+   "id": 1534,
+   "unit": "II.218",
+   "at": [
+    [
+     "t",
+     87,
+     142
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.19.6",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "an et pax, cum ciuibus rebellibus inita, seruanda sit ?",
+   "source": "Tamen si quasi cum desertoribus aut rebellibus actum sit, pœna promisso opponi non potest",
+   "toUnit": "III.19.6",
+   "reason": "Grotius affirms that promises made to rebels must be kept.",
+   "links": [],
+   "citation": "Grot. III, 19, 6. et Pufendorffius de iure nat. et gent. VII"
+  },
+  {
+   "id": 1535,
+   "unit": "II.219",
+   "at": [
+    [
+     "t",
+     219,
+     249
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.20.25",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "ne moram quidem purgare licere",
+   "source": "Quod vero quidam ajunt moræ purgationem intra breve tempus admitti, * verum non est nisi improvisa necessitas impedimento fuerit.",
+   "toUnit": "III.20.25",
+   "reason": "Grotius rejects the purging of delay, save for unforeseen necessity.",
+   "links": [],
+   "citation": "Grot. III, 20, 25. Sed et id nemo non intelligit, 132) MEDIA"
+  },
+  {
+   "id": 1536,
+   "unit": "II.219",
+   "at": [
+    [
+     "n0",
+     103,
+     186
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.4.14",
+   "page": "",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "C",
+   "passage": "siue vltro et sua voluntate accesserint, siue ab eo, qui imperium habet, dati sint.",
+   "source": "nec in eos tantum qui se obligaverant, quasi ex conventione, sed & in eos qui ab aliis traditi.",
+   "toUnit": "III.4.14",
+   "reason": "The section distinguishes self-bound from delivered hostages, but in the context of the right to kill them.",
+   "links": [],
+   "citation": "Grot. de iure belli et pac. III, 4, 14. Priore enim casu ex"
+  },
+  {
+   "id": 1537,
+   "unit": "II.219",
+   "at": [
+    [
+     "n0",
+     684,
+     737
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.20.53",
+   "page": "",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "Obsides non esse pro seruis aut bello captis habendos",
+   "source": "Servi quoque non fiunt : imo & jure gentium bona habere & hæredibus relinquere possunt, quanquam Romano jure cautum est ut bona eorum in fiscum cogantur.",
+   "toUnit": "III.20.53",
+   "reason": "The following section named by 'sequ.' states that hostages do not become slaves and may leave their goods to heirs.",
+   "links": [],
+   "citation": "Grotius de iure belli et pac. III, 20, 52. sequ. Pusend. de"
+  },
+  {
+   "id": 1538,
+   "unit": "II.227",
+   "at": [
+    [
+     "n0",
+     3,
+     147
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.9.4",
+   "page": "",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "Paucos illos superstites ad modum priuatorum sibi adrogare posse dominium rerum, quas antea populus possederit, non autem imperium illius populi",
+   "source": "jam poterit in illis subsistere dominium quod populus habet ad modum privatorum : non siquid populo, ut populo competit.",
+   "toUnit": "II.9.4",
+   "reason": "Grotius states the view that Heineccius reports and then questions.",
+   "links": [],
+   "citation": "Grot. de iure belli et pac. II,9,4. Sed quamdiu superstitibu"
   }
  ]
 }
