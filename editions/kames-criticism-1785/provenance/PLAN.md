@@ -98,6 +98,18 @@ Jones notes some readings of 1762 in his numbered notes (about 17, many of them 
 - Index: `kec_data.py` links each page number that follows a volume ("i.", "ii.") to the unit in which that page of 1785 begins (1890 links); `citedBy` lists the index letters that cite a unit (588 units).
 - Pending (prepared, not run): readings on page images by reader agents, listed in `work/open_problems/readers/kames_jobs.md` (built by `python3 -I tools/transcription/kames_screens.py batches`; prompt `tools/transcription/KAMES_READ_PROMPT.md`). The resume note is `work/open_problems/RESUME_kames.md`. Here: a sample of 50 items on the 1762 film (`sample_kec_*`) and the five readings of step 5 on both 1785 copies (misc M1 to M5).
 
+## Step 8: dating the changes, 1763 to 1769 (2026-12-29)
+
+- `python3 -I tools/transcription/kec_dating.py write` takes the place of `kames_collate.py kec`. It runs the collation unchanged and dates each item by the OCR of the editions between: 1765 (3rd ed.) in two copies, the ECCO film (`bim_eighteenth-century_elements-of-criticism-_kames-henry-home-lord_1765_1`, `_2`) and the Google copy (`elementscritici16kamegoog` vol. I, `elementscritici05kamegoog` vol. II); 1769 (4th ed.), the ECCO film (`..._1769_1`, `_2`). The OCR files are in `work/open_problems/dl/<id>/`. The item ids and marks are those of `kames_collate.py`; the type becomes "<kind> in 1763 or 1765", "in 1769", "after 1769", "after 1765", "in 1763, 1765 or 1769" or "after 1762" (method and counts: `CHANGELOG.md`, 1.2).
+- Not read: 1763 (2nd ed.) and 1774 (5th ed.). No copy is on archive.org (search API, 2026-12-29). `elementsofcritic0003unse`, dated 1763 there, is vol. III of the Johnson Reprint (New York 1967) of 1762. It serves as a third control OCR of 1762 for vol. III.
+- Dublin 1772 (`elementsofcritic02inkame`, `elementscritici09kamegoog`), "The fifth edition. With additions and improvements", Charles Ingham: a Dublin reprint of 1769 (`kec_dating.py checks`: it agrees with 1769 at 2366 of 2401 places where both decide; of the items dated after 1769 it has the 1785 words at 2 of 467). Not an edition Kames revised; not used.
+- Controls: the OCR of 1762 (ECCO film, Google copy `elementscritici19kamegoog`, `08kamegoog`, `07kamegoog`, Johnson Reprint) and of 1785 (ECCO film, BSB copy). Two 1762 OCRs reading as 1785 at a difference mark a slip of the keyed text: 8 differences set aside. One control OCR reading otherwise than its print leaves the item undated (38).
+- A third wording: where neither copy of 1765 decides and both OCRs read the same known words at the place, words of neither text, 1765 has a third wording (113 items; 115 with the two the readers found). It counts as not yet the words of 1785, and content quotes it.
+- Links: `otherLink` opens the page of the earliest print read that has the words of 1785; `otherPages` names it. Printed page numbers come from the page heads of the OCR, or from archive.org's `page_numbers.json` where it agrees with the nearest head (three checked on the image: 1769 vol. II leaf 109, p. 110; 1765 vol. I leaf 300, p. 285; Google 1765 vol. I leaf 200, p. 176).
+- Sample on crops for Claude Opus: `python3 -I tools/transcription/kec_dating.py batches` writes 56 items, 72 crops (`work/kames_criticism/dating/sample/`), stratified by date and by how the date was found; the script's verdicts in `work/kames_criticism/dating/sample_key.json`; batches `work/open_problems/readers/kec_dating_1.json` to `_4.json`; jobs file `work/open_problems/readers/kec_dating.json`; prompt `tools/transcription/KEC_DATING_PROMPT.md`. Readings that differ from the script go into `READ` in `kec_dating.py`, the others into `CHECKED`.
+- Sample read (2026-12-29, 4 Claude Opus agents, outputs `work/open_problems/readers/out/kec_dating_1_opus.json` to `_4`): all 72 crops opened. At 68 of the 71 crops where the script decided, the print reads as it found; at 3 the print has a third wording (c62.2114, c62.2198, c62.1820); none reads the reverse. One date moved (c62.2995, after 1765 to after 1769). The 515 items that no print decides were not put to readers (cost above the budget).
+- Build order: `kec_data.py`, then `kec_dating.py write`, then `tools/convert_kames_criticism.py work/kames_criticism/data.json`.
+
 ## Checklist
 
 - [x] 0. Witness: base, Liberty Fund's copy text, the 1785 copies, 1762
@@ -111,3 +123,5 @@ Jones notes some readings of 1762 in his numbered notes (about 17, many of them 
 - [x] 8. Checks after the corrections; changelog 1.0
 - [x] 9. Collation of the keyed first edition, as items of the variants layer
 - [ ] 10. Reader checks of the collation and the screens (prepared)
+- [x] 11. Dating of the changes by 1765 and 1769 (`kec_dating.py`)
+- [x] 12. Claude Opus sample of the dating on crops (56 items)
