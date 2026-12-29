@@ -28,7 +28,7 @@ Options:
 ## Sources the collection holds
 
 - Pufendorf, *De officio* 1673 (OFF73): the text Carmichael prints. He says he followed the first edition and not Weber's.
-- Pufendorf, *De jure naturae et gentium*, in Barbeyrac's French (PUF34); Barbeyrac's *Devoirs* with his notes (DEV56). Carmichael cites both often. DEV56 also holds Leibniz's letter on Pufendorf (1706) in Barbeyrac's French, the *Jugement d'un anonyme*, with Barbeyrac's *Réflexions*; Carmichael answers the letter in Supplements I and II.
+- Pufendorf, *De jure naturae et gentium*: the Latin of Amsterdam 1688 (DJN88, edition `pufendorf-de-jure-naturae-1688`), compared since version 1.6; Barbeyrac's French of it (PUF34) and Barbeyrac's *Devoirs* with his notes (DEV56), not compared (French). Carmichael cites the Latin work often ("J. N. & G.") and Barbeyrac's notes now and then. DEV56 also holds Leibniz's letter on Pufendorf (1706) in Barbeyrac's French, the *Jugement d'un anonyme*, with Barbeyrac's *Réflexions*; Carmichael answers the letter in Supplements I and II.
 - Grotius, *De jure belli ac pacis* 1646 (JBP46) and Barbeyrac's French (GRO24); Cumberland 1672 (CUM72); Locke in Coste's French; Le Clerc's *Pneumatologia*; Cicero and Seneca.
 - Not in the collection: Titius's *Observationes* on Pufendorf; Leibniz's letter in Latin; Huber, *De jure civitatis*; Weber's edition of *De officio*.
 
@@ -38,16 +38,17 @@ Options:
 - [x] 1. Transcription (Claude Sonnet, `lean-reader`): CAR24 scans 1–574 and 590. QC against the OCR and the Basel reprint; second reading (Claude Opus) of the worst pages. Done 2026-12-13: `texts/carmichael-supplementa-1724/`, 572 scans; 161 pages read twice, 425 corrections; supply pass from the Basel pages, 49 pages, 385 corrections.
 - [x] 2. Units: dedication, preface, Supplementa I–IV by article, observations by Pufendorf's §, appendix by thesis. Done 2026-12-13: 603 units, 514 observations (517 in version 1.1) (`tools/transcription/car24_data.py`). The gold set of citations: step 3.
 - [x] 3. Sources: from Carmichael's citations. Done 2026-12-13: the mentions of Grotius (120), Pufendorf (30), Cicero (8) and Cumberland (1) in his own text and observations (`tools/transcription/car_shared.py`, gold set). Most of his references to Pufendorf name "Auctor" and are not counted.
-- [x] 4. Reuse: Pufendorf's text against OFF73; observations against PUF34, DEV56, JBP46, CUM72. Done 2026-12-13: Carmichael's own text and observations against OFF73, JBP46, CUM72, Cicero and Seneca, Latin against Latin (52 rows); Pufendorf's text collated against OFF73 (`tools/transcription/car_collate.py`, 97.5% of words the same). PUF34 and DEV56 are French: not compared.
+- [x] 4. Reuse: Pufendorf's text against OFF73; observations against PUF34, DEV56, JBP46, CUM72. Done 2026-12-13: Carmichael's own text and observations against OFF73, JBP46, CUM72, Cicero and Seneca, Latin against Latin (52 rows); Pufendorf's text collated against OFF73 (`tools/transcription/car_collate.py`, 97.5% of words the same). PUF34 and DEV56 are French: not compared. No table on PUF34 was made. The Latin of *De jure naturae* came with the edition `pufendorf-de-jure-naturae-1688`: step 9.
 - [x] 5. Divergences: Pufendorf (OFF73) and Barbeyrac's notes. Done 2026-12-13: each observation against the section of Pufendorf it comments on (`tools/transcription/car_div.py`): Claude Sonnet screened 515, Claude Opus read the 72 flagged at confidence 0.6 or more and kept 69. Barbeyrac's notes are French: not compared.
 - [x] 6. Incoming links. None: no table of the collection has Carmichael as its source. Vattel's table against Barbeyrac's Grotius names Carmichael's view as Barbeyrac reports it, with no passage of this text.
 - [x] 7. Build; glosses; catalogue; checks; changelog. Done 2026-12-13: version 1.1; glosses of 22 Greek passages.
 - [x] 8. English layer. Done 2026-12-15: version 1.3 (`tools/transcription/en_extract_car.py`, `tools/transcription/en_align_car.py`); 42 translation flags on Silverthorne's text (Claude Sonnet, 4 agents, $0.53).
+- [x] 9. Reuse against *De jure naturae et gentium* 1688 (DJN88, version 1.3 of its text), Latin against Latin. Done 2026-12-29, version 1.6: Carmichael's own text and observations, step S (`tools/transcription/car_shared.py --src DJN`; 98 candidates, 11 book citations dropped by script); every row read by Claude Sonnet, the 66 rows of fewer than eight matched words read again, apart, by Claude Opus, whose verdict decides (`car_merge.py --src DJN`, `car_djn_rows.py`, `LEAN_CHECK_PROMPT_CAR_DJN.md`): 56 rows kept. Step C: his 42 citations of a place in the work read against the place by Claude Sonnet (`car_cite.py`, `LEAN_CITE_PROMPT_CAR.md`): 30 rows. 86 rows in all (`passes/pufendorf-de-jure-naturae-1688.json`). The text of *De officio* that Carmichael prints is not searched: its table against OFF73 stands.
 - [x] Cost: agent calls and tokens per step (below).
 
 ## Costs (measured)
 
-`python3 tools/agent_cost.py 'CAR24' --since 2026-12-13`, API-equivalent prices. Tokens include cache reads.
+`python3 tools/agent_cost.py 'CAR24' --since 2026-12-13`, API-equivalent prices; step 9: `python3 tools/agent_cost.py 'CAR-DJN' --since 2026-12-29`. Tokens include cache reads.
 
 | Step | Agents | Tokens | Cost |
 |---|---|---|---|
@@ -60,8 +61,11 @@ Options:
 | 5. Divergence screen (Claude Sonnet) | 4 | 1.03M | $1.63 |
 | 5. Divergence verify (Claude Opus) | 4 | 0.52M | $3.42 |
 | 7. Glosses (Claude Sonnet) | 1 | 0.04M | $0.05 |
-| 1–7. Fixes, units, reuse by script, collation, build | main loop | — | — |
-| Total | 82 | 36.99M | $64.60 |
+| 9. Reuse check against *De jure naturae* (Claude Sonnet) | 3 | 0.34M | $0.55 |
+| 9. Second reading of the short rows (Claude Opus) | 2 | 0.26M | $1.07 |
+| 9. Citations of *De jure naturae* (Claude Sonnet) | 2 | 0.36M | $0.70 |
+| 1–7, 9. Fixes, units, reuse by script, collation, build | main loop | — | — |
+| Total | 89 | 37.95M | $66.92 |
 
 ## Second reading of the translation flags (2026-12-24)
 

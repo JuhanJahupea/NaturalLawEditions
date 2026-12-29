@@ -339,13 +339,17 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Reuse finds shared wording only. Hutcheson paraphrases Carmichael and Pufendorf more than he copies them; most of that debt is not in the tables.
 - Translation flags may mark places where the 1747 translator follows the 1742 Latin.
 
-## Carmichael, *Supplementa et observationes* 1724 (version 1.3, 2026-12-15)
+## Carmichael, *Supplementa et observationes* 1724 (version 1.6, 2026-12-29)
 
 - The 1724 print heads the observation on I.7 § 3 (the golden rule) "§ II.", so the edition keeps it under § 2 as its second observation. Silverthorne numbers it I.7.3.i. Moving it would change a note index that other layers may cite.
 - Silverthorne's numbers that do not match the Latin, read as: "[I.3.5.i]" in the chapter on parents and children = II.3.5 (1); the second "[II.2.4.i]" = II.2.4 (2); "[I.9.6.i and ii]" = one English text for I.9.6 (1) and (2). Thesis "XXXXVIII." of the OLL text is corrected to XXXVIII.
 - The observation on advocates and physicians (II.18.10, mark *) has no number in the 2002 edition; it ends the editors' chapter 21.
 - The editors give Carmichael's cross-references as their own pages and chapters ("chapter 18" for "Cap. XI."). The layer keeps them as printed.
 - 317 of the 517 observations have no English: the 2002 edition leaves them out.
+- Seven citations of *De jure naturae* read "b. t." where Carmichael means "h. t." (hoc titulo). The film shows "b. t." at scan 353; the other places were not looked at. The text stays as transcribed; `car_cite.py` reads both as "h. t.".
+- Citations by "h. t." rest on a map of *De officio* chapters to the *De jure naturae* chapters they abridge (`car_cite.py`, HT). *De officio* I.1, I.4, I.9, I.12, I.15, II.1 and II.18 draw on several chapters and have no entry; no "h. t." citation falls in them.
+- II.6.9 cites "J. N. & G. b. t. § 3." (VII.2.3), which does not hold the point; the shared wording stands in VII.2.7–8. No citation row.
+- Barbeyrac's French (PUF34, DEV56) and his notes are not compared. Carmichael names Barbeyrac's notes on *De jure naturae* (II.11.2, II.17.8); no row points to them.
 
 ## Pufendorf, *Elementorum jurisprudentiae universalis* 1672 (version 1.2, 2026-12-15)
 

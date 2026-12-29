@@ -111,7 +111,7 @@ function build(T,data,tables,incoming){
   const en=EN[u.id];if(en){s.en={s:en.sents,g:en.align,p:en.page,f:en.flags||[],n:en.notes||[]};s.fs=en.fr}
   Object.defineProperty(s,'_u',{value:u,enumerable:false});Object.defineProperty(s,'_mk',{value:marks[u.id]||{},enumerable:false});
   SEC.push(s);byId[s.id]=s});
- SEC.forEach(s=>{if(s.kind==='heading')return;const k=keyOf(s);let c=CH[CH.length-1];if(!c||c.key!==k){c={key:k,book:s.book,chap:s.chap,secs:[]};CH.push(c)}c.secs.push(s);chOf[s.id]=c});
+ SEC.forEach(s=>{if(s.kind==='heading')return;const k=keyOf(s);let c=CH[CH.length-1];if(!c||c.base!==k){let kk=k,n=2;while(CH.some(x=>x.key===kk))kk=k+'~'+(n++);c={key:kk,base:k,book:s.book,chap:s.chap,secs:[]};CH.push(c)}c.secs.push(s);chOf[s.id]=c});
  // headings: not in a chapter's units (secs), but in its hds: the chapter of their own key, else the chapter of the unit after them (a book's heading)
  let hp=[];const put=(h,c)=>{(c.hds=c.hds||[]).push(h);chOf[h.id]=c};SEC.forEach(s=>{if(s.kind!=='heading'){hp.forEach(h=>put(h,chOf[s.id]));hp=[];return}const c=CH.find(x=>x.key===keyOf(s));if(c)put(s,c);else hp.push(s)});
  st={src:true,pos:false,att:true,layers:{},fams:Object.fromEntries(FAMS.map(f=>[f[0],true])),boff:{},chap:null,sel:null,fold:false,focus:'orig'};
@@ -268,7 +268,7 @@ function layerClasses(){const p=$('page');p.classList.toggle('nogl',!layerOn('gl
 function show(chKey,target,keep){const c=CH.find(x=>x.key===chKey)||CH[0];st.chap=c.key;save();
  document.querySelectorAll('.rail a').forEach(a=>a.classList.toggle('on',a.dataset.ch===c.key));
  const d=DIVS[c.book]||{};const t=d.pageTitle||ctitle(c);
- const hs=c.hds||[],th=hs.find(h=>keyOf(h)===c.key),ht=th&&hdHas(th),hT=h=>FOC()==='en'&&(hdEN(h)||{}).t;
+ const hs=c.hds||[],th=hs.find(h=>keyOf(h)===c.base),ht=th&&hdHas(th),hT=h=>FOC()==='en'&&(hdEN(h)||{}).t;
  const nr=[...hs,...c.secs].reduce((a,s)=>a+(rowsBySec[s.id]||[]).filter(visRow).length,0);
  const enNote=FOC()==='en'?`<p class="lsub ennote">${esc(enLabel())}: ${esc(String(LAY.translation.panelNote||'').replace(/,?\s*p\.\s*\{page\}/,''))} The marks of the original are carried over by that alignment and placed in proportion inside each aligned group of sentences: their ends are approximate.</p>`:'';
  // headings: a book's heading with something to show stands above the chapter's; the chapter's own is its title (in the English focus, its English title)
