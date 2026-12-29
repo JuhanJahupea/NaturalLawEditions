@@ -9,7 +9,8 @@
   "steps": {
    "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more; a Grotius or Pufendorf row gives way to a Cicero or Seneca row on the same words (tools/transcription/hei_shared.py)",
    "F": "Near each mention of Pufendorf that no S row covers, word stems against the named work (tools/transcription/hei_shared.py); every F row read by the second reader",
-   "K": "Read again by Claude Sonnet (every F row, every S row of fewer than eight matched words, every Grotius or Pufendorf row of fewer than twelve, a sample of the others): keep, weak (possible) or drop"
+   "K": "Read again by Claude Sonnet (every F row, every S row of fewer than eight matched words, every Grotius or Pufendorf row of fewer than twelve, a sample of the others): keep, weak (possible) or drop",
+   "C": "Heineccius's citations of a place (book, chapter and §) that no shared-wording row covers, each read against the cited § by Claude Sonnet (tools/transcription/hei_cite.py, LEAN_CITE_PROMPT_HEI.md): the source passage he cites, or his wording where he quotes or paraphrases it"
   },
   "description": "Heineccius's quotations and paraphrases of Pufendorf in the Elementa iuris naturae et gentium (1738): the text and the notes (*). status match: confidence >= 0.5; possible: 0.3-0.5.",
   "sourceLabel": "source (Pufendorf)"
@@ -487,6 +488,32 @@
     "reason": "Pufendorf II.8.14 quoted, cited.",
     "date": "2026-12-09"
    }
+  },
+  {
+   "id": 3500,
+   "unit": "II.226",
+   "at": [
+    [
+     "n0",
+     3,
+     77
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "II.18.7",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "C",
+   "passage": "Itaque non necessarium fuerit, ad singulorum officia specialia descendere.",
+   "source": "Qui consilio suo rectoribus civitatum adsistunt, in omnes reip. partes aciem mentis convertant",
+   "toUnit": "II.18.7",
+   "reason": "The section begins the special duties of public officers to which the reader is sent.",
+   "links": [],
+   "citation": "Pufendorff. de offic. hom. et ciu. II, 18, 7. sequ. quem hic"
   }
  ]
 }

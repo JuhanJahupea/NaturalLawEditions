@@ -17,6 +17,8 @@ The user widened the scope on 2026-12-29: "The OLL collection!" New editions may
 
 ## Waves
 
+On 2026-12-29 the user held the plan at wave 1: "don't go for all OLL books yet". Wave 1 runs to the end. Waves 2–4 wait for the user.
+
 Numbers are OLL title ids. Sizes are of the XML file.
 
 ### Wave 1: patriarchalism and its critics, and Hobbes

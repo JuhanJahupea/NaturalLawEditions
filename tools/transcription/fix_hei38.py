@@ -21,6 +21,22 @@ FIXES = [   # (scan, field, old, new, why)
     (('HEI38N', 224), 'body', 'δ[?][?], εὐσεβεστάτης,', 'δρα, εὐσεβεστάτους,', 'image read (Scymnus: σφόδρα εὐσεβεστάτους)'),
     (('HEI38N', 224), 'body', 'tradit lam-', 'tradit Iam-', 'image read (Iamblich.)'),
     (308, 'body', '<<§ 333>>\n§. CCCXXXIII.', '<<§ 334>>\n§. CCCXXXIII.', 'print repeats CCCXXXIII; the § is 334 (English section cccxxxiv)'),
+    # J16 (2026-12-29): the marks of doubt and the Greek the glosses called corrupt, read by Claude Opus on crops of the Getty and
+    # Naples copies (tools/transcription/hei_crops.py, GREEK_DOUBT_PROMPT_HEI.md). Misprints of the print stay as printed.
+    (37, 'body', '[?]ius durationem', 'eius durationem', 'image read: the e is lost in the gutter of the Getty copy; Naples "eius"'),
+    (147, 'body', 'ſaeuiu[...]on cum', 'ſaeuiunt: non cum', 'image read: an ink blot in the Getty copy; Naples clean'),
+    (147, 'body', 'ſibi i[...]nt manus', 'ſibi inferunt manus', 'image read: an ink blot in the Getty copy; Naples clean'),
+    (198, 'body', '[Hebrew] <i>Tom. IIII.', 'שבועות <i>Tom. IIII.', 'image read: the tractate Shevuot; at this resolution the print could also be שבעות'),
+    (313, 'body', 'Iliad. [η?]. v. 482.', 'Iliad. η. v. 482.', 'image read: an italic η in both copies'),
+    (418, 'body', 'con[?]eniant', 'conueniant', 'image read: an ink blot in the Getty copy; Naples "conueniant"'),
+    (111, 'body', 'πεϱίστασιν', 'περίστασιν', 'the curly rho of the print is ρ, not the symbol ϱ (U+03F1)'),
+    (125, 'body', 'Οὐδ᾽ ἃς γε', 'Οὐδ᾽ ἅς γε', 'image read: the print has an acute (ἅς, itself a misprint for ὅς)'),
+    (125, 'body', 'Ἀλλ᾽ ὃς, τις ἄδολον γνησίαν τ᾽ ἔχων Φύσιν', 'Ἀλλ᾽ ὅς, τις ἄδολον γνησίαν τ᾽ ἔχων φύσιν', 'image read: acute on ὅς; the tall φ is lower case'),
+    (225, 'body', 'ſimul vocat τὰς σφό-\nδρα,', 'ſimul vocat τοὺς σφό-', 'image read: τȣ̀ς is τοὺς; "δρα," below the last line is the catchword (Naples p. 190 begins "δρα, εὐσεβεστάτους")'),
+    (225, 'catch', '', 'δρα,', 'the catchword of p. 189, taken into the body by the transcription'),
+    (241, 'body', 'θρύλητον,', 'θρύλλητον,', 'image read: the λλ ligature, both copies'),
+    (331, 'body', 'πρεοτιμήσεως', 'προτιμήσεως', 'image read: the curly rho was read as ρε; the print is sound'),
+    (509, 'body', 'Ὅιος Ὀδυσσεὺς', 'Ὁ͂ιος Ὀδυσσεὺς', 'image read: rough breathing and circumflex on the capital (οἷος)'),
 ]
 # keys (vol, scan); the Naples pp. 190-191 (HEI38N 224-225) stand after Getty scan 225 in the order of the § sequence
 P = {(v, int(os.path.basename(f)[1:5])): json.load(open(f)) for v in ('HEI38', 'HEI38N') for f in sorted(glob.glob(WORK + '/tr/%s/s*.json' % v))}

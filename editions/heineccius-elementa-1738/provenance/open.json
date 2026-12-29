@@ -1,170 +1,97 @@
 {
  "edition": "heineccius-elementa-1738",
- "version": "1.1",
- "date": "2026-12-09",
- "description": "Cases left open. greek: glosses whose note says the Greek is corrupt or cut off, in the 1738 print or in the transcription; the sense was taken from Heineccius's Latin. doubt: marks of doubt the readers left in the transcription (\"[?]\", \"[...]\", \"[word?]\", \"[Hebrew]\", \"[Greek]\"); scan: the page of the archive.org PDF gottlheineccii00hein (HEI38) or bub_gb_QeiUgZDCT_4C (HEI38N). Neither list has been read again against the images.",
+ "version": "1.4",
+ "date": "2026-12-29",
+ "description": "Cases left open. greek: glosses whose Greek is faulty in the 1738 print (misprints, kept as printed; g32 only in the Getty copy) or, in g178, unsettled; the sense was taken from Heineccius's Latin. Each was read on the page images of the Getty and Naples copies on 2026-12-29 (tools/transcription/hei_greek.py); the five glosses where the print is sound left the list. doubt: marks of doubt the readers left in the transcription (\"[?]\", \"[...]\", \"[word?]\", \"[Hebrew]\", \"[Greek]\"); scan: the page of the archive.org PDF gottlheineccii00hein (HEI38) or bub_gb_QeiUgZDCT_4C (HEI38N). The six marks of 1.3 were read on the images and resolved.",
  "greek": [
   {
    "gloss": "g10",
    "unit": "I.3",
    "part": "n0",
    "text": "τὴν ἀυτεξούσιον ἀυτοθελῶς καὶ ἄνευ βίας ποτὲ μὲν τὸ ἀληθῶς ἀγαθὸν αἱρουμένην, ποτὲ δὲ τὸ φαινόμενον",
-   "note": "Transcription 'ἀυτεξούσιον' is read as αὐτεξούσιον; accusative as in the Latin version."
+   "note": "Read on the page images of the Getty and Naples copies (2026-12-29): both print ἀυτεξούσιον and ἀυτοθελῶς, the breathing on α (Simplicius: αὐτεξούσιον αὐτοθελῶς). A misprint of 1738, kept as printed.",
+   "print": "misprint of 1738, kept as printed"
   },
   {
    "gloss": "g32",
    "unit": "I.35",
    "part": "n0",
    "text": "ὧν, η καρδία αὐτῶν καταγινώσκει",
-   "note": "The transcription has 'η' for 'ἡ'; the reading is clear."
+   "note": "Read on the page images of the Getty and Naples copies (2026-12-29): the Getty copy prints \"ὧν, η\": the rough breathing slipped to a comma after ὧν, a misprint of that copy. The Naples copy prints \"ὧν ἡ\". The text follows the Getty copy.",
+   "print": "misprint of 1738, kept as printed"
   },
   {
    "gloss": "g45",
    "unit": "I.55",
    "part": "n0",
    "text": "Τὸ γὰρ ἀποστῆναι χαλεπὸν Φύσεως, ἣν ἔχει τις ἀεί. Καὶ τοι πολλοὶ ταῦτ' ἔπαθον Ξήνοντες γνώμαις ἑτέρων Μετεβάλλοντο τοὺς τρόπους",
-   "note": "Text is corrupt in places ('Ξήνοντες' for 'ξυνόντες' or similar, 'led by / associating with the opinions of others'); sense follows the Latin version."
-  },
-  {
-   "gloss": "g70",
-   "unit": "I.100",
-   "part": "t",
-   "text": "πεϱίστασιν",
-   "note": "Transcribed 'πεϱίστασιν' with a stray character (rho variant); read as περίστασιν."
-  },
-  {
-   "gloss": "g79",
-   "unit": "I.107",
-   "part": "n0",
-   "text": "ΦΥΛΑΞΑΙ",
-   "note": "The Athenian warning cry, imperative; transcribed in capitals."
+   "note": "Read on the page images of the Getty and Naples copies (2026-12-29): both print Ξήνοντες, a misprint for ξυνόντες (Aristophanes, Wasps 1457-61), and Μετεβάλλοντο for μετεβάλοντο. Kept as printed.",
+   "print": "misprint of 1738, kept as printed"
   },
   {
    "gloss": "g88",
    "unit": "I.116",
    "part": "n0",
-   "text": "Οὐδ᾽ ἃς γε ταῦτα πάντα διατηρεῖ μόνον, Ἀλλ᾽ ὃς, τις ἄδολον γνησίαν τ᾽ ἔχων Φύσιν Εἶναι δίκαιος, κ᾽ οὐ δοκεῖν εἶναι θέλει",
-   "note": "First word 'Οὐδ᾽ ἃς γε' is a misprint for 'Οὐχ ὅς γε' or similar; sense follows the Latin version."
+   "text": "Οὐδ᾽ ἅς γε ταῦτα πάντα διατηρεῖ μόνον, Ἀλλ᾽ ὅς, τις ἄδολον γνησίαν τ᾽ ἔχων φύσιν Εἶναι δίκαιος, κ᾽ οὐ δοκεῖν εἶναι θέλει",
+   "note": "Read on the page images of the Getty and Naples copies (2026-12-29): the print has ἅς and ὅς with acutes and a lower-case φ in φύσιν; the transcription's graves and capital Φ are corrected in version 1.4. The print's ἅς is a misprint for ὅς (Philemon in Stobaeus: οὐδ᾽ ὃς γε), and it divides ὅστις as \"ὅς, τις\". Kept as printed.",
+   "print": "misprint of 1738, kept as printed"
   },
   {
    "gloss": "g134",
    "unit": "I.178",
    "part": "n0",
    "text": "σωματικὸν ἐλάττωμα εἰς κλῆσιν, ἐκεῖ ἡ βλάβη· ὅπου εἰς τὴν προαίρεσιν, οὐδεμία βλάβη· οὔτε γὰρ τὴν κεφαλὴν ἀλγεῖ ὁ ἐξαπατηθεὶς, ἢ ἀδικήσας, οὔτε τὸν ὀφθαλμὸν οὔτε τὸ ἰσχίον, οὔτε τὸν ἀγρὸν ἀπολλύει. ἡμεῖς δ᾽ ἄλλο οὐδὲν ἐθέλομεν, ἢ ταῦτα. τὴν προαίρεσιν δὲ πότερον αἰδήμονα καὶ πιστὴν ἕξομεν, ἢ ἀναίσχυντον, καὶ ἄπιστον οὐδ᾽ ἐγγὺς διαφερόμεθα",
-   "note": "'εἰς κλῆσιν' is probably corrupt; sense of the passage follows the Latin version."
-  },
-  {
-   "gloss": "g160",
-   "unit": "I.238",
-   "part": "n0",
-   "text": "τὰς σφόδρα, δρα, εὐσεβεστάτους",
-   "note": "Transcription 'σφόδρα, δρα, εὐσεβεστάτους' is garbled; read as 'τοὺς σφόδρα εὐσεβεστάτους'."
-  },
-  {
-   "gloss": "g168",
-   "unit": "I.257",
-   "part": "n0",
-   "text": "πολυθρύλητον",
-   "note": "Transcribed 'πολυθρύλητον' with a single lambda; read as πολυθρύλλητον."
+   "note": "Read on the page images of the Getty and Naples copies (2026-12-29): both print κλῆσιν, a misprint for κτῆσιν (Epictetus, Dissertationes II.10.27: εἰς κτῆσιν). Kept as printed.",
+   "print": "misprint of 1738, kept as printed"
   },
   {
    "gloss": "g175",
    "unit": "I.284",
    "part": "n0",
    "text": "Δεινὸν τὸ τίκτειν, καὶ φέρει φίλτρον μέγα, Πᾶσίν τε κοινὸν ὥσθ' ὑπερκράμνειν τέκνων",
-   "note": "'ὑπερκράμνειν' is probably a misprint for 'ὑπερκάμνειν' (toil on behalf of)."
+   "note": "Read on the page images of the Getty and Naples copies (2026-12-29): both print ὑπερκράμνειν, a misprint for ὑπερκάμνειν (Euripides, Iphigenia in Aulis 918). Kept as printed.",
+   "print": "misprint of 1738, kept as printed"
   },
   {
    "gloss": "g178",
    "unit": "I.293",
    "part": "n0",
    "text": "Πείραι' οὐ γὰρ τ' ἴδμεν, ὅπως ἔσται τάδ' ἔργα, Εἴκεν ἐμὲ μνηστῆρες ἀγήνορες ἐν μεγάροισι Λάθρῃ κτείναντες πατρώϊα πάντα δάσονται· Αὐτὸν ἔχοντά σε βούλομ', ἐπαυρέμεν, ἤ τινα τῶνδε. Εἰ δὲ κ' ἐγὼ τούτοισι φόνον, καὶ κῆρα φυτεύσω, Δὴ τότε μοι χαίροντι φερῶν πρὸς δώματα χαίρων",
-   "note": "Transcription is somewhat corrupt in the last lines ('χαίροντι φερῶν πρὸς δώματα χαίρων'); sense as in Homer."
-  },
-  {
-   "gloss": "g207",
-   "unit": "I.357",
-   "part": "n0",
-   "text": "πρεοτιμήσεως",
-   "note": "Print has 'πρεοτιμήσεως', a probable misprint for 'προτιμήσεως'."
+   "note": "Read on the page images of the Getty and Naples copies (2026-12-29): the print departs from Homer (Odyssey XVII.78-83): Εἴκεν for εἴ κεν, τάδ' for τάδε, δάσονται for δάσωνται. In the last line it probably has φερεῖν (Homer: φέρειν), not φερῶν as transcribed; the images are too coarse to settle it. Kept as transcribed.",
+   "print": "unsettled on the images"
   },
   {
    "gloss": "g280",
    "unit": "II.97",
    "part": "n0",
    "text": "Ἡ δ᾽ ἀταξία ὅμοιόν τι μοὶ δοκεῖ εἶναι, οἷόν περ εἰ γεωργὸς ὁμοῦ ἐμβάλοι κριθὰς, καὶ πυροὺς, καὶ ὄσπρια· κἄπειτα, ὁπότε δέοι ἢ μάτης, ἢ ἄρτου, ἢ ὄψου, διαλέγειν δέοι αὐτῷ, ἀντὶ τοῦ λαβόντα διευκρινημένοις χρῆσθαι",
-   "note": "'μάτης' is probably a misprint for 'μάζης' (barley-cake); 'διευκρινημένοις' for 'διακεκριμένοις/διευκρινημένοις', sorted."
+   "note": "Read on the page images of the Getty and Naples copies (2026-12-29): both print μάτης, a misprint for μάζης (Xenophon, Oeconomicus 8.9), and διευκρινημένοις, where modern texts read διακεκριμένοις. Kept as printed.",
+   "print": "misprint of 1738, kept as printed"
   },
   {
    "gloss": "g289",
    "unit": "II.107",
    "part": "n0",
    "text": "τῷ μὴ ἔστη πατρίς",
-   "note": "'τῷ μὴ ἔστη πατρίς' is a faulty transcription; the sense is 'to the man who has no city/country'."
+   "note": "Read on the page images of the Getty and Naples copies (2026-12-29): both print ἔστη, a misprint for ἔστι. Kept as printed.",
+   "print": "misprint of 1738, kept as printed"
   },
   {
    "gloss": "g324",
    "unit": "II.129",
    "part": "n0",
-   "text": "Ὅιος Ὀδυσσεὺς ἔσκε μεθ' ἡμετέροις τοκεῦσιν, Ὀυδὲ τινὰ ῥέξας ἐξαίσιον, οὐδέ τι εἰπὼν Ἐν δήμῳ, ἥτ' ἐστὶ δίκη θείων ἀνθρώπων",
-   "note": "The print is a loose, partly corrupted version: 'Ὅιος Ὀδυσσεὺς' (such as Odysseus), 'ἐξαίσιον' (outrageous), 'δίκη θείων ἀνθρώπων' (the way of godlike men). Heineccius's Latin renders it as 'such was divine Ulysses'. 'Ὀυδὲ' is for 'Οὐδὲ'."
+   "text": "Ὁ͂ιος Ὀδυσσεὺς ἔσκε μεθ' ἡμετέροις τοκεῦσιν, Ὀυδὲ τινὰ ῥέξας ἐξαίσιον, οὐδέ τι εἰπὼν Ἐν δήμῳ, ἥτ' ἐστὶ δίκη θείων ἀνθρώπων",
+   "note": "Read on the page images of the Getty and Naples copies (2026-12-29): the first word has rough breathing and circumflex on the capital (Ὁ͂ιος, that is οἷος); the transcription's acute is corrected in version 1.4. The print departs from Homer (Odyssey IV.689-91): ἡμετέροις for ὑμετέροισι, Ὀυδὲ and οὐδέ for οὔτε, ἀνθρώπων for βασιλήων. Heineccius may quote from memory. Kept as printed.",
+   "print": "misprint of 1738, kept as printed"
   },
   {
    "gloss": "g327",
    "unit": "II.141",
    "part": "n0",
    "text": "τότε γὰρ ἄῤῥεν φύσει τοῦ θήλεος ἡγεμονικώτερον, εἰ μή που συνέστηκε παρὰ φύσιν",
-   "note": "The print's 'τότε γὰρ' is probably a corruption of 'τό τε γὰρ'."
+   "note": "Read on the page images of the Getty and Naples copies (2026-12-29): both print τότε as one word, a misprint for τό τε (Aristotle, Politics 1259b). Kept as printed.",
+   "print": "misprint of 1738, kept as printed"
   }
  ],
- "doubt": [
-  {
-   "vol": "HEI38",
-   "scan": 37,
-   "page": "",
-   "field": "body",
-   "mark": "[?]",
-   "context": "CONSERVARE HOMINEM dicitur, quidquid ad [?]ius durationem et continuationem ſtatus"
-  },
-  {
-   "vol": "HEI38",
-   "scan": 147,
-   "page": "111",
-   "field": "body",
-   "mark": "[...]",
-   "context": "ſcientes et prudentes in ſe ipſos ſaeuiu[...]on cum iis, qui ex furore vel inſania ſi"
-  },
-  {
-   "vol": "HEI38",
-   "scan": 147,
-   "page": "111",
-   "field": "body",
-   "mark": "[...]",
-   "context": "um iis, qui ex furore vel inſania ſibi i[...]nt manus. His actio tam triſtis ne imput"
-  },
-  {
-   "vol": "HEI38",
-   "scan": 198,
-   "page": "162",
-   "field": "body",
-   "mark": "[Hebrew]",
-   "context": "s non agnouerunt. Vid. Codex Talmudicus [Hebrew] <i>Tom. IIII. edit. Surenhuſ.</i> Maimo"
-  },
-  {
-   "vol": "HEI38",
-   "scan": 313,
-   "page": "277",
-   "field": "body",
-   "mark": "[η?]",
-   "context": "m eſt exemplum apud Home- rum <i>Iliad. [η?]. v. 482.</i> de Romanis videndus Pliniu"
-  },
-  {
-   "vol": "HEI38",
-   "scan": 418,
-   "page": "382",
-   "field": "body",
-   "mark": "[?]",
-   "context": "ae omnia an naturae huius ſocietatis con[?]eniant, facile intelliget, quisquis vxor"
-  }
- ]
+ "doubt": []
 }
