@@ -6,6 +6,7 @@ Version `nle/1`. All files are UTF-8 JSON.
 
 ```
 catalogue.json                  the collection: editions, source texts, reuse tables
+collections.json                groups of editions for browsing: traditions and themes (below)
 index.html                      landing page, built from catalogue.json
 viewer/index.html, app.js       shared viewer: viewer/?ed=<edition id>#<unit id>; reuse list: viewer/?ed=<edition id>&view=list;
                                 the translation as the text: viewer/?ed=<edition id>&focus=en
@@ -24,6 +25,10 @@ tools/                          conversion and checks
 ```
 
 Source texts in `texts/` come in two forms. `nle-transcription/1`: page transcriptions, one record per scan (`scan`, `kind`, `page`, `head`, `body` with marker lines such as `<<§ n>>`, `margin`, `notes`, `catch`, `notes_scan`). `nle-sections/1`: a text taken from a published digital edition, one record per section (`id`, `part`, `label`, `text`, `scan` with the archive.org `item`, `leaf` and `url` of the page of a period edition where the section begins, `approx` where the leaf is placed between its neighbours); `source` names both. `nle-ocr/1`: the OCR text layer of a PDF, one record per printed page (`scan`, `page`, `part`, `head` = the running head line, `text` with the line breaks of the OCR); `source` names the copy and the layer. `nle-quoted/1`: a lost or unreachable text as another text quotes it, one record per passage (`id`, `letter` and its `title`, `journal`, `issue`, `page`, `resolved`, `kind` = `verbatim` or `report`, `text`, `at` = the quoting unit, text or note, character offsets and match, `embedded` = words the passage itself quotes, `note`).
+
+## Collections
+
+`collections.json` (`nle-collections/1`) groups the editions for the collection page. Each collection has `id`, `kind`, `label`, `description` and `editions`, a list of edition ids. `kind` is `tradition` (where and in which school a work was written; each edition is in exactly one) or `theme` (what it is about; an edition may be in none, one or several). The groups are editorial and are not part of an edition: changing them changes no edition's version. The collection page shows a filter of the collections and each edition's tags; `index.html?c=<collection id>` opens it filtered. `python3 tools/check_collections.py` checks that every id names an edition and that every edition has one tradition.
 
 ## Identifiers
 
