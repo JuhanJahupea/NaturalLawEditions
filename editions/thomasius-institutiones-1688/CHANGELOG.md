@@ -2,6 +2,16 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-29)
+
+- New reuse table against Pufendorf, *De jure naturae et gentium*, in the Latin of Amsterdam 1688, which reprints Frankfurt 1684 (`passes/pufendorf-de-jure-naturae-1688.json`): 479 rows (match 442, possible 37) in 365 §§.
+- Step S, Latin against Latin, on the DJN text of version 1.3 (`tools/transcription/tho_shared.py --src DJN`). There were 526 candidates in 405 §§. One passage that is only a citation was dropped by script. Claude Sonnet read the other 525 (`LEAN_CHECK_PROMPT_THO_DJN.md`). Claude Opus read the 203 rows of fewer than eight matched words again, on its own, and its verdict decides them. The two readings agree on 189 of the 203. Verdicts: keep 432, weak 37 (written as possible), drop 56. 469 rows in 355 §§ (verbatim 387, close paraphrase 45, commonplace 30, loose paraphrase 7).
+- Step C (`tools/transcription/tho_cite.py`, `LEAN_CITE_PROMPT_THO.md`, Claude Sonnet). Thomasius names a place of *De jure naturae* once. Diss. § 41 says that he took nearly all the canons of imputation of I.1 §§ 66-77 from DJN I.5 (and from *De officio* I.1). The citing § and the twelve §§ were read against the whole of DJN I.5: 10 rows (citation 1, loose paraphrase 6, shared argument 2, close paraphrase 1). I.1.72 (the error of a third) and I.1.75 (fear) have no counterpart in I.5. I.1.74 already has an S row on I.5.9.
+- *De officio* abridges *De jure naturae*. 149 of the S rows stand on the same letters as a row of the *De officio* table; each keeps its row in its own table. 244 of the 365 §§ have a row on DJN and none on *De officio*. Most rows: III.2 on marriage (83, all on DJN VI.1), II.11 on interpretation (62, 61 of them on V.12), III.6 on the duties of citizens (61, on Book VII). Longest: III.6.10 (63 words, VII.1.3), III.4.15 (58, VI.2.4), II.2.5 (55, III.2.2).
+- 1684 additions (the DJN edition's `layers/additions-1684.json`): 8 kept rows stand on an addition (half of the source passage or more) and 2 more touch one; no C row does. Among them are III.4.14-16 and III.4.25 on VI.2.4 (consent and paternal power), II.8.89 on IV.2.3 (Hobbes on oaths, in Pufendorf's Latin), II.7.17 on IV.1.1 and II.9.27 on IV.3.6. Thomasius wrote after 1684, so the rows are not marked. They show that he read the enlarged text of 1684.
+- The mentions of Pufendorf (`work/tho_djn/reuse/gold.json`) now include the name in capitals (Diss. §§ 6 and 25): 30. The tables cover 2 of them, Diss. § 24 (*De officio*) and Diss. § 41 (*De jure naturae*, row 9500). The other mentions name no place.
+- Readers: 22 agents (Claude Sonnet 16, Claude Opus 6).
+
 ## 1.1 (2026-12-24)
 
 - Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 281 flags read, 192 kept, 53 revised (type 20, severity 26, note only 7), 36 dropped (adequate 36). The layer had 281 flags and has 245.

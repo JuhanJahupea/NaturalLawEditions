@@ -14,6 +14,8 @@ D = load(DATA)
 TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse and divergence passes
     ('OFF73', 'pufendorf-de-officio-1673', 'Samuel Pufendorf', 'De officio hominis et civis juxta legem naturalem libri duo', 'Londini Scanorum [Lund]: Adam Junghans, 1673', '1673', 'la',
      'The pufendorf-de-officio-1673 edition of this collection.'),
+    ('DJN88', 'pufendorf-de-jure-naturae-1688', 'Samuel Pufendorf', 'De jure naturae et gentium libri octo', 'Amstelodami: apud Andream ab Hoogenhuysen, 1688', '1688', 'la',
+     'The pufendorf-de-jure-naturae-1688 edition of this collection.'),
     ('ELE72', 'pufendorf-elementorum-1672', 'Samuel Pufendorf', 'Elementorum jurisprudentiae universalis libri II', 'Cantabrigiae [Cambridge]: Joann. Hayes, impensis Joann. Creed, 1672', '1672', 'la',
      'The pufendorf-elementorum-1672 edition of this collection.'),
     ('JBP46', 'grotius-de-jure-belli-1646', 'Hugo Grotius', 'De iure belli ac pacis libri tres', 'Amstelaedami [Amsterdam]: Ioannes Blaeu, 1646', '1646', 'la',

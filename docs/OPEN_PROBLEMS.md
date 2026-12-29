@@ -311,7 +311,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - English against Latin was not run for Grotius, Pufendorf and Cumberland. The reuse rows cover 5 of Hutcheson's 42 mentions of the sources the collection holds.
 - The glosses were not checked by hand.
 
-## Thomasius, *Institutiones jurisprudentiae divinae* 1688 (version 1.1, 2026-12-24)
+## Thomasius, *Institutiones jurisprudentiae divinae* 1688 (version 1.2, 2026-12-29)
 
 - "Deus" set in small capitals inside italic passages (scan 852 "DEUM") is transcribed both as "DEUM" and as "Deum", in or out of the italics. Not made uniform.
 - Four marks of doubt are left in the transcription, on scans 49, 348, 542 and 789. Both 1688 copies show the same broken or faint sort at each place. The Halle printing of 1702 reads "adduceret", "declarandi", "Heres" and "privigni".
@@ -319,7 +319,9 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Two § numbers are misprinted and kept as printed: II.1.151 ("§. 51."), III.2.230 ("§. 203."). The unit ids follow the sequence.
 - The later editions (Halle 1694 to 1730) were not collated. Ahnert's notes name some of the changes; scans are listed in `provenance/PLAN.md`.
 - Ahnert follows a later edition at I.1.75 (his note 10). Other places where he does so may stand among the translation flags.
-- The reuse tables cover 7 of Thomasius's 59 mentions of Grotius and 1 of his 28 mentions of Pufendorf.
+- The reuse tables cover 7 of Thomasius's 59 mentions of Grotius and 2 of his 30 mentions of Pufendorf (Diss. § 24, *De officio*; Diss. § 41, *De jure naturae*). The other mentions of Pufendorf name no place.
+- No divergence screen against *De jure naturae* (the Latin of 1688). It needs a --djn mode in tho_div.py, as in hei_div.py --djn. The DJN §§ must be cut around the matched passage: 458 are longer than the 3,000-character cut. It also needs a rule for the 20 *De officio* divergences, 10 of whose §§ have DJN rows. Estimate: 400-550 pairs, 35-45 screen batches (Claude Sonnet, about $2-4), 50-80 flagged pairs in 7-10 verify batches (Claude Opus, about $4-6).
+- Diss. § 41 says the canons of I.1 §§ 66-77 come from DJN I.5, but two have no counterpart in that chapter: § 72 (the error of a third) and § 75 (just and unjust fear). They may come from another chapter (fear in pacts is III.6); not searched.
 - The Digest, which Thomasius cites, was not compared. The collection holds Book I only.
 
 ## Hutcheson, *Philosophiae moralis institutio compendiaria* 1745 (version 1.0, 2026-12-15)

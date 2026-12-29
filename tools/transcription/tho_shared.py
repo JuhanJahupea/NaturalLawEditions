@@ -1,16 +1,23 @@
-# tho_shared.py <out dir>: reuse rows of Thomasius's Institutiones jurisprudentiae divinae (Frankfurt and Leipzig 1688) from shared
-# wording, Latin against Latin: Pufendorf, De officio (1673) and Elementorum jurisprudentiae universalis (1672), Grotius, De iure belli ac
-# pacis (1646), Cicero and Seneca (work/latlib/segments.json). The method, the gold set of mentions and step F are those of
-# tools/transcription/tho_shared.py ("qv" folds to "qu" with v to u).
-#  - Writes <out>/rows_S.json, <out>/rows_F.json and <out>/gold.json.
+# tho_shared.py <out dir> [--src DJN]: reuse rows of Thomasius's Institutiones jurisprudentiae divinae (Frankfurt and Leipzig 1688) from
+# shared wording, Latin against Latin: Pufendorf, De officio (1673) and Elementorum jurisprudentiae universalis (1672), Grotius, De iure
+# belli ac pacis (1646), Cicero and Seneca (work/latlib/segments.json). The method, the gold set of mentions and step F are those of
+# tools/transcription/hei_shared.py ("qv" folds to "qu" with v to u).
+#  - Writes <out>/rows_S.json, <out>/rows_F.json and <out>/gold.json. A row's sat is the place of the source passage in its segment.
+#  - --src DJN (2026-12-29): Pufendorf, De jure naturae et gentium (Amsterdam 1688; editions/pufendorf-de-jure-naturae-1688) alone,
+#    step S only, as tools/transcription/hei_shared.py --src DJN. The segments are Cicero, Seneca and DJN (tho_segments.py): a DJN row
+#    gives way to a classical row on the same words, and the other passes stand. De officio is not among the segments: it abridges De
+#    jure naturae, and a passage may match both; each keeps its own table. The gold set counts DJN as held and also reads the name in
+#    capitals ("PUFENDORFFII", Diss. 6). Thomasius's citations of a place in DJN are read as citation rows
+#    (tools/transcription/tho_cite.py), not by step F.
 import sys, os, re, json, difflib, collections, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT, WORK
 OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True)
+DJN = '--src' in sys.argv and sys.argv[sys.argv.index('--src') + 1] == 'DJN'
 ED = 'thomasius-institutiones-1688'
 T = json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))
 from tho_segments import segments
-SEG = segments()
+SEG = segments(('CIC', 'SEN', 'DJN')) if DJN else segments()
 STOP = set('et in est non ad ut cum quod qui quae quam si sed de ex a ab e nec aut atque ac quid esse sit se sunt enim autem etiam per hoc '
            'id ea eius eo eam haec hic illa ille ita tam vel neque nam pro sine sub tamen quoque iam tum ne an quidem nos uos me te mihi tibi '
            'sibi suis suo sua suam is erat fuit esset omnia omnes quibus quo qua quem cuius rem re res ius iure iuris'.replace('v', 'u').split())
@@ -44,7 +51,7 @@ def same(uid, to): return False
 def row(u, part, text, tk, a0, a1, i, b0, b1, matched):
     st = SRC[i]; s = SEG[i]; cov = matched / (a1 - a0)
     r = {'unit': u, 'part': part, 'at': [part, tk[a0][1], tk[a1 - 1][2]], 'seg': i, 'matched': matched, 'cov': round(cov, 2),
-         'passage': text[tk[a0][1]:tk[a1 - 1][2]], 'source': s['text'][st[b0][1]:st[b1 - 1][2]],
+         'passage': text[tk[a0][1]:tk[a1 - 1][2]], 'source': s['text'][st[b0][1]:st[b1 - 1][2]], 'sat': [st[b0][1], st[b1 - 1][2]],
          'src': s['src'], 'work': s['work'], 'locus': s['locus'], 'url': s['url']}
     if 'unit' in s: r['toUnit'] = s['unit']
     return r
@@ -81,6 +88,7 @@ order = {u['id']: i for i, u in enumerate(T['units'])}
 keep.sort(key=lambda r: (order[r['unit']], r['part'] != 't', r['part'], r['at'][1]))
 def label(c): return 'verbatim' if c >= 0.8 else 'close paraphrase' if c >= 0.6 else 'loose paraphrase'
 for r in keep: r['label'] = label(r['cov']); r['confidence'] = round(min(0.95, 0.45 + r['cov'] / 2), 2)
+if DJN: keep = [r for r in keep if r['src'] == 'DJN']
 json.dump(keep, open(os.path.join(OUT, 'rows_S.json'), 'w'), ensure_ascii=False, indent=0)
 # gold set
 WORKS = [('JBP', r'[ij]ur(?:e|\.)\s*bel|[IJ]\.\s*B\.|belli\s+ac\s+pac|prolegom', 'De iure belli ac pacis'), ('JBP', r'mare\s+lib', 'Mare liberum'),
@@ -97,8 +105,10 @@ WORKS = [('JBP', r'[ij]ur(?:e|\.)\s*bel|[IJ]\.\s*B\.|belli\s+ac\s+pac|prolegom',
          ('SEN', r'vita beata|beata vita', 'De vita beata'), ('SEN', r'brevit', 'De brevitate vitae'), ('SEN', r'consol|helv|marc|polyb', 'Consolationes'),
          ('SEN', r'constant', 'De constantia sapientis'), ('SEN', r'otio', 'De otio'), ('SEN', r'thyest|troad|herc|medea|oedip|phoen|agam|octav|hippol|phaedr', 'a tragedy')]
 NAME = re.compile(r'\b(Grot(?:ius|ii|io|ium|\b\.?)|Puff?end(?:orf\w*|\.)|Cicero(?:nis|ni|nem|ne)?|Cic\.|Tull(?:ius|ii)\b|Senec(?:a|ae|æ|am)|Sen\.)(?!\s*(?:pater|rhetor|Controv))')
-def author(n): return 'JBP' if n.startswith('Grot') else 'PUF' if n.startswith('Puf') else 'CIC' if n[0] in 'CT' else 'SEN'
+if DJN: NAME = re.compile(NAME.pattern.replace('Puff?end(?:orf\\w*|\\.)', 'Puff?end(?:orf\\w*|\\.)|PUFF?ENDORF\\w*'))
+def author(n): return 'JBP' if n.startswith('Grot') else 'PUF' if n.upper().startswith('PUF') else 'CIC' if n[0] in 'CT' else 'SEN'
 HELD = {'De iure belli ac pacis': 'JBP', 'De officio hominis et civis': 'OFF', 'Elementa jurisprudentiae universalis': 'ELE'}
+if DJN: HELD = {'De iure naturae et gentium': 'DJN'}
 def src_of(g): return HELD.get(g['work']) if g['src'] in ('JBP', 'PUF') else g['src']
 def wkey(w): return re.sub(r'\s*\d+$', '', w)
 def covers(g, rs):
@@ -124,7 +134,7 @@ sdf = collections.Counter(g for st in STEM for g in {tuple(st[k:k + 2]) for k in
 U = {u['id']: u for u in T['units']}
 def part_text(uid, part): return U[uid].get('text', '') if part == 't' else U[uid]['notes'][int(part[1:])]['text']
 frows = []
-for g in gold:
+for g in ([] if DJN else gold):
     s = src_of(g); rs = [r for r in keep if r['unit'] == g['unit']]
     if not s or covers(g, rs): continue
     text = part_text(g['unit'], g['part']); at = text.find(g['raw'][:30])
