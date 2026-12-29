@@ -28,7 +28,7 @@ Source texts in `texts/` come in two forms. `nle-transcription/1`: page transcri
 
 ## Collections
 
-`collections.json` (`nle-collections/1`) groups the editions for the collection page. Each collection has `id`, `kind`, `label`, `description` and `editions`, a list of edition ids. `kind` is `tradition` (where and in which school a work was written; each edition is in exactly one) or `theme` (what it is about; an edition may be in none, one or several). The groups are editorial and are not part of an edition: changing them changes no edition's version. The collection page shows a filter of the collections and each edition's tags; `index.html?c=<collection id>` opens it filtered. `python3 tools/check_collections.py` checks that every id names an edition and that every edition has one tradition.
+`collections.json` (`nle-collections/1`) groups the editions for the collection page. Each collection has `id`, `kind`, `label`, `description` and `editions`, a list of edition ids. `kind` is `tradition` (where and in which school a work was written; each edition is in exactly one) or `theme` (what it is about; an edition may be in none, one or several). The groups are editorial and are not part of an edition: changing them changes no edition's version. The collection page has a drop-down list of traditions and one of themes, and shows each edition's tags; a tag sets its list. `index.html?c=<collection id>` opens the page filtered, and `?c=<tradition id>,<theme id>` filters by both. `python3 tools/check_collections.py` checks that every id names an edition and that every edition has one tradition.
 
 ## Identifiers
 
