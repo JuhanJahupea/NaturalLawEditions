@@ -38,12 +38,12 @@ h2 .n{font-variant-numeric:tabular-nums;letter-spacing:0}
 .edl th[aria-sort]::after{content:" ▴";font-size:10px}.edl th[aria-sort=descending]::after{content:" ▾"}
 @media (max-width:760px){.edl .ly,.edl .vv,.edl th.ly,.edl th.vv{display:none}}
 /* collections: a filter above the editions, and tags on each line */
-.cf{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:baseline;margin:0 0 12px;font:13px var(--ui)}
-.cf .k{color:var(--mut);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
-.cf .bs{display:flex;flex-wrap:wrap;gap:5px}
-.cf button,.tg{font:12.5px var(--ui);color:var(--fg);background:none;border:1px solid var(--line);border-radius:14px;padding:1px 10px;cursor:pointer}
-.cf button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
-.cf .n{color:var(--mut);font-variant-numeric:tabular-nums}.cf button[aria-pressed=true] .n{color:inherit}
+.cf{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:0 0 12px;font:13px var(--ui)}
+.cf label{display:flex;align-items:center;gap:8px;color:var(--mut);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.cf select{font:13px var(--ui);color:var(--fg);background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:3px 6px;max-width:320px;letter-spacing:0;text-transform:none}
+.cf select.on{border-color:var(--accent);color:var(--accent)}
+.cf button{font:12.5px var(--ui);color:var(--accent);background:none;border:0;padding:0;cursor:pointer}.cf button:hover{text-decoration:underline}
+.tg{font:12.5px var(--ui);border:1px solid var(--line);border-radius:14px;cursor:pointer}
 .cdesc{font:14px/1.5 var(--ui);color:var(--mut);margin:-4px 0 12px;max-width:680px}
 .edl .tgs{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
 .tg{font-size:11.5px;padding:0 8px;color:var(--mut);background:var(--soft);border-color:transparent}
@@ -118,19 +118,28 @@ const KIND={report:'Data report',essay:'Essay',findings:'Findings'};
  const COL=(K.collections||[]).map(k=>({...k,editions:k.editions.filter(id=>M[id])})),byEd={};
  COL.forEach(k=>k.editions.forEach(id=>(byEd[id]=byEd[id]||[]).push(k)));
  ROW.forEach(r=>{r.cols=(byEd[r.e.id]||[]).sort((a,b)=>(a.kind==='tradition'?0:1)-(b.kind==='tradition'?0:1))});
- let coll=new URLSearchParams(location.search).get('c')||'';if(!COL.some(k=>k.id===coll))coll='';
- const setColl=c=>{coll=c;const q=new URLSearchParams(location.search);c?q.set('c',c):q.delete('c');
-  history.replaceState(null,'',location.pathname+(q.toString()?'?'+q:'')+location.hash);drawCols();drawEds()};
+ // one filter per kind of collection; ?c= holds the chosen ids, comma-separated
+ const KINDS=[['tradition','Tradition','All traditions'],['theme','Theme','All themes']],sel={tradition:'',theme:''};
+ (new URLSearchParams(location.search).get('c')||'').split(',').forEach(id=>{const k=COL.find(k=>k.id===id);if(k&&k.kind in sel)sel[k.kind]=k.id});
+ const inSel=(r,skip)=>KINDS.every(([kind])=>kind===skip||!sel[kind]||r.cols.some(k=>k.id===sel[kind]));
+ const setSel=(kind,id)=>{sel[kind]=id;const q=new URLSearchParams(location.search),c=KINDS.map(([k])=>sel[k]).filter(Boolean).join(',');
+  c?q.set('c',c):q.delete('c');history.replaceState(null,'',location.pathname+(q.toString()?'?'+q:'')+location.hash);drawCols();drawEds()};
  const drawCols=()=>{if(!COL.length)return;$('cf').hidden=false;
-  const grp=(kind,lab)=>`<span class="k">${lab}</span><span class="bs">`+(kind==='tradition'?`<button data-c="" aria-pressed="${!coll}">All <span class="n">${ROW.length}</span></button>`:'')+
-   COL.filter(k=>k.kind===kind).map(k=>`<button data-c="${esc(k.id)}" aria-pressed="${coll===k.id}" title="${esc(k.description||'')}">${esc(k.label)} <span class="n">${k.editions.length}</span></button>`).join('')+'</span>';
-  $('cf').innerHTML=grp('tradition','Tradition')+grp('theme','Theme');
-  const k=COL.find(k=>k.id===coll);$('cdesc').hidden=!k;$('cdesc').textContent=k?k.description||'':''};
- $('cf').onclick=ev=>{const b=ev.target.closest('button');if(b)setColl(b.dataset.c===coll?'':b.dataset.c)};
- $('eds').onclick=ev=>{const b=ev.target.closest('.tg');if(b){ev.preventDefault();setColl(b.dataset.c===coll?'':b.dataset.c);$('editions').scrollIntoView({block:'start'})}};
+  // counts in each list follow the choice in the other list
+  $('cf').innerHTML=KINDS.map(([kind,lab,all])=>{const base=ROW.filter(r=>inSel(r,kind));
+   return `<label>${lab} <select data-kind="${kind}"${sel[kind]?' class="on"':''}><option value="">${all} (${base.length})</option>`+
+    COL.filter(k=>k.kind===kind).map(k=>{const n=base.filter(r=>r.cols.includes(k)).length;
+     return `<option value="${esc(k.id)}"${sel[kind]===k.id?' selected':''}${n||sel[kind]===k.id?'':' disabled'}>${esc(k.label)} (${n})</option>`}).join('')+'</select></label>'}).join('')+
+   (sel.tradition||sel.theme?'<button type="button" id="cfx">Clear</button>':'');
+  const D=KINDS.map(([k])=>COL.find(c=>c.id===sel[k])).filter(Boolean);
+  $('cdesc').hidden=!D.length;$('cdesc').textContent=D.map(k=>D.length>1?`${k.label}: ${k.description||''}`:k.description||'').join(' ')};
+ $('cf').onchange=ev=>{const s=ev.target.closest('select');if(s)setSel(s.dataset.kind,s.value)};
+ $('cf').onclick=ev=>{if(ev.target.id==='cfx'){sel.tradition=sel.theme='';setSel('theme','')}};
+ $('eds').onclick=ev=>{const b=ev.target.closest('.tg');if(b){ev.preventDefault();const k=COL.find(k=>k.id===b.dataset.c);if(!k)return;
+  setSel(k.kind,sel[k.kind]===k.id?'':k.id);$('editions').scrollIntoView({block:'start'})}};
  let sortK='date',sortD=1;
  const drawEds=()=>{
-  const L=ROW.filter(r=>!coll||r.cols.some(k=>k.id===coll)).sort((a,b)=>{const x=a[sortK],y=b[sortK];const c=typeof x==='number'?x-y:Array.isArray(x)?x.length-y.length:String(x).localeCompare(String(y));return sortD*c||a.date.localeCompare(b.date)||a.e.id.localeCompare(b.e.id)});
+  const L=ROW.filter(r=>inSel(r)).sort((a,b)=>{const x=a[sortK],y=b[sortK];const c=typeof x==='number'?x-y:Array.isArray(x)?x.length-y.length:String(x).localeCompare(String(y));return sortD*c||a.date.localeCompare(b.date)||a.e.id.localeCompare(b.e.id)});
   $('edh').innerHTML='<tr>'+COLS.map(([k,l,c])=>`<th class="s ${c}" data-k="${k}"${k===sortK?` aria-sort="${sortD>0?'ascending':'descending'}"`:''}>${l}</th>`).join('')+'</tr>';
   $('eds').innerHTML=L.map(r=>`<tr><td class="d">${esc(r.date)}</td><td class="au">${esc(r.e.authorShort||r.author)}</td>
    <td><a class="ti" href="viewer/?ed=${encodeURIComponent(r.e.id)}" title="${esc(r.author)}, ${esc(r.e.title)}">${esc(r.title)}</a><span class="im">${esc(r.e.imprint||'')}</span>${r.cols.length?`<span class="tgs">${r.cols.map(k=>`<button class="tg${k.kind==='tradition'?' tr':''}" data-c="${esc(k.id)}" title="${esc(k.description||'')}">${esc(k.label)}</button>`).join('')}</span>`:''}</td>
@@ -138,7 +147,7 @@ const KIND={report:'Data report',essay:'Essay',findings:'Findings'};
    <td class="c${r.rows?'':' z'}" title="${r.src} source text${r.src===1?'':'s'}">${r.rows?num(r.rows):'·'}${r.src?` <span class="y">/ ${r.src}</span>`:''}</td>
    <td class="ly">${esc(r.layers.join(', '))}</td>
    <td class="vv">${r.version?`v${esc(r.version)}`:''}${r.changed?` · ${esc(r.changed)}`:''}${r.e.status?`<br>${esc(r.e.status)}`:''}</td></tr>`).join('');
-  $('edN').textContent=coll?`${L.length} of ${ROW.length}`:ROW.length};
+  $('edN').textContent=L.length<ROW.length?`${L.length} of ${ROW.length}`:ROW.length};
  $('edh').onclick=ev=>{const th=ev.target.closest('th');if(!th)return;const k=th.dataset.k;if(k===sortK)sortD=-sortD;else{sortK=k;sortD=['rows','layers','version'].includes(k)?-1:1}drawEds()};
  drawCols();drawEds();
  // reports and essays
