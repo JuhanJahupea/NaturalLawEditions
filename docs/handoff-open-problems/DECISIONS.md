@@ -16,3 +16,7 @@ By the user's standing rules (misprints kept as printed; scope is what Liberty F
 ## Decision of 2026-12-28
 
 - Where a work has other important editions, the edition gets a layer of the changes between them and the base, like Vattel's 1773 layer (`NLEC_PLAN.md`, decision 7). The Discourse's 1800 layer stays. Inventory: `CHANGES_LAYERS.md`.
+
+## Decision of 2026-12-29
+
+- New editions may come from any title in the Online Library of Liberty ("The OLL collection!"). Before this, the limit was what Liberty Fund prints in the Natural Law and Enlightenment Classics series. The plan, in waves: `docs/OLL_PLAN.md`.
