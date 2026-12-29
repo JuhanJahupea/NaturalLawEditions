@@ -13,6 +13,8 @@ D = load(DATA)
 TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the texts of the reuse and divergence passes
     ('OFF73', 'pufendorf-de-officio-1673', 'Samuel Pufendorf', 'De officio hominis et civis juxta legem naturalem libri duo', 'Londini Scanorum [Lund]: Adam Junghans, 1673', '1673', 'la',
      'The pufendorf-de-officio-1673 edition of this collection.'),
+    ('DJN88', 'pufendorf-de-jure-naturae-1688', 'Samuel Pufendorf', 'De jure naturae et gentium libri octo', 'Amstelodami: apud Andream ab Hoogenhuysen, 1688', '1688', 'la',
+     'The pufendorf-de-jure-naturae-1688 edition of this collection.'),
     ('JBP46', 'grotius-de-jure-belli-1646', 'Hugo Grotius', 'De iure belli ac pacis libri tres', 'Amstelaedami [Amsterdam]: Ioannes Blaeu, 1646', '1646', 'la',
      'The grotius-de-jure-belli-1646 edition of this collection.'),
     ('CUM72', 'cumberland-de-legibus-1672', 'Richard Cumberland', 'De legibus naturae disquisitio philosophica', 'Londini [London]: Typis E. Flesher, prostat verò apud Nathanaelem Hooke, 1672', '1672', 'la',
@@ -24,7 +26,7 @@ TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer): the 
     ('SEN', 'seneca-latin', 'Lucius Annaeus Seneca', 'Tragedies, dialogues, De beneficiis, De clementia, Epistulae, Naturales quaestiones', 'Perseus Digital Library; The Latin Library', '1st c. AD', 'la',
      'Perseus Digital Library (TEI, CC BY-SA 4.0); the Dialogi and Naturales quaestiones from The Latin Library (tools/transcription/latin_sources.py).'),
 ]
-EXTRA = {t: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t, t)} for t in ('grotius-de-jure-belli-1646', 'pufendorf-de-officio-1673', 'cumberland-de-legibus-1672', 'suarez-de-legibus-1612')}
+EXTRA = {t: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t, t)} for t in ('grotius-de-jure-belli-1646', 'pufendorf-de-officio-1673', 'pufendorf-de-jure-naturae-1688', 'cumberland-de-legibus-1672', 'suarez-de-legibus-1612')}
 
 titles = {k: html.unescape(re.sub(r'<[^>]+>', '', v)) for k, v in D['titles'].items()}
 

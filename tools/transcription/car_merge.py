@@ -7,34 +7,52 @@
 #  - write: the reader's verdicts decide the rows it read (keep; weak: possible, 0.3-0.45; drop: left out); F rows without a
 #    verdict are left out; S rows it did not read keep the machine's label and confidence. Rows go to
 #    editions/carmichael-supplementa-1724/passes/<text id>.json. A Pufendorf, Grotius or Cumberland row names the unit of that edition (toUnit).
+#  - --src DJN (2026-12-29): the rows against Pufendorf, De iure naturae et gentium (1688; car_shared.py --src DJN), as
+#    tools/transcription/hei_merge.py --src DJN. check: a shared legal citation ("l. 5. D. de adqu. rer. dom.") or book citation
+#    ("Grotium, de J. B. & P") is dropped by script; every other row goes to Claude Sonnet (LEAN_CHECK_PROMPT_CAR_DJN.md), 36 items
+#    a batch or fewer, evenly filled: <check dir>/kNNN.txt; the rows of fewer than eight matched words go also, apart, to Claude
+#    Opus (the same prompt): <check dir>/second/kNNN.txt. The source segment is cut around the matched passage (1,200 characters
+#    each side), and the rows of Carmichael's other tables on the same letters are named. write: only the DJN pass; on a row both
+#    read, Claude Opus's verdict decides. The row's page is the DJN88 scan of the source passage (tools/link_editions.py then
+#    looks for its unit on that scan). The citation rows of tools/transcription/car_cite.py are added after it.
 import sys, os, re, json, glob, random, collections, textwrap
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT, WORK
 D, MODE = sys.argv[1], sys.argv[2]
+SRCS = sys.argv[sys.argv.index('--src') + 1].split(',') if '--src' in sys.argv else ['CIC', 'SEN', 'JBP', 'OFF', 'CUM']
+DJN = SRCS == ['DJN']
 ED = 'carmichael-supplementa-1724'
 U = {u['id']: u for u in json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json')))['units']}
 # the segments as tools/transcription/car_shared.py builds them (the row's seg indexes this list)
 SEG = [s for s in json.load(open(os.path.join(WORK, 'latlib', 'segments.json'))) if s['src'] in ('CIC', 'SEN')]
 EDS = {'JBP': ('grotius-de-jure-belli-1646', 'Grotius, De iure belli ac pacis (1646)'), 'OFF': ('pufendorf-de-officio-1673', 'Pufendorf, De officio hominis et civis (1673)'),
-       'CUM': ('cumberland-de-legibus-1672', 'Cumberland, De legibus naturae (1672)')}
+       'CUM': ('cumberland-de-legibus-1672', 'Cumberland, De legibus naturae (1672)'),
+       'DJN': ('pufendorf-de-jure-naturae-1688', 'Pufendorf, De iure naturae et gentium (1688)')}
+EDS = {k: v for k, v in EDS.items() if k in SRCS}
 for src, (ed, work) in EDS.items():
     for u in json.load(open(os.path.join(ROOT, 'editions', ed, 'text.json')))['units']:
         if u.get('text'): SEG.append({'src': src, 'work': work, 'locus': u['id'], 'unit': u['id'], 'url': '', 'text': u['text']})
         for k, n in enumerate(u.get('notes', [])):
             SEG.append({'src': src, 'work': work, 'locus': u['id'] + ' note', 'unit': u['id'], 'note': k, 'url': '', 'text': n['text']})
-TID = {'CIC': 'cicero-latin', 'SEN': 'seneca-latin', 'JBP': 'grotius-de-jure-belli-1646', 'OFF': 'pufendorf-de-officio-1673', 'CUM': 'cumberland-de-legibus-1672'}
-FAM = {'CIC': 'C', 'SEN': 'S', 'JBP': 'G', 'OFF': 'P', 'CUM': 'Cu'}
-NAME = {'CIC': 'Cicero', 'SEN': 'Seneca', 'JBP': 'Grotius', 'OFF': 'Pufendorf', 'CUM': 'Cumberland'}
+TID = {'CIC': 'cicero-latin', 'SEN': 'seneca-latin', 'JBP': 'grotius-de-jure-belli-1646', 'OFF': 'pufendorf-de-officio-1673', 'CUM': 'cumberland-de-legibus-1672',
+       'DJN': 'pufendorf-de-jure-naturae-1688'}
+FAM = {'CIC': 'C', 'SEN': 'S', 'JBP': 'G', 'OFF': 'P', 'CUM': 'Cu', 'DJN': 'P'}
+NAME = {'CIC': 'Cicero', 'SEN': 'Seneca', 'JBP': 'Grotius', 'OFF': 'Pufendorf', 'CUM': 'Cumberland', 'DJN': 'Pufendorf'}
 LAYER = {'CIC': 'Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0); De legibus from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository.',
          'SEN': 'Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0): tragedies, De beneficiis, De clementia, Epistulae; the Dialogi and Naturales quaestiones from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository.'}
 LAYER['JBP'] = "The collection's edition grotius-de-jure-belli-1646: vision transcription of the Naples copy of Amsterdam 1646 (texts/grotius-de-jure-belli-1646/)."
 LAYER['CUM'] = "The collection's edition cumberland-de-legibus-1672: vision transcription of the Berkeley copy of London 1672, the Prolegomena from the Michigan copy (texts/cumberland-de-legibus-1672/)."
 LAYER['OFF'] = "The collection's edition pufendorf-de-officio-1673: vision transcription of the Rome copy of Lund 1673 (texts/pufendorf-de-officio-1673/)."
-BASE = {'CIC': 5000, 'SEN': 7000, 'JBP': 1000, 'OFF': 3000, 'CUM': 9000}
+LAYER['DJN'] = "The collection's edition pufendorf-de-jure-naturae-1688: vision transcription of the photographic facsimile of Amsterdam 1688 in the Classics of International Law (1934) (texts/pufendorf-de-jure-naturae-1688/)."
+BASE = {'CIC': 5000, 'SEN': 7000, 'JBP': 1000, 'OFF': 3000, 'CUM': 9000, 'DJN': 12000}
 LABELS = {'verbatim', 'close paraphrase', 'loose paraphrase', 'shared argument', 'citation', 'commonplace'}
 def part_text(uid, part): return U[uid].get('text', '') if part == 't' else U[uid]['notes'][int(part[1:])]['text']
 rows = [dict(r, key='S|%d' % i, step='S') for i, r in enumerate(json.load(open(os.path.join(D, 'rows_S.json'))))]
 rows += [dict(r, key='F|%d' % i, step='F') for i, r in enumerate(json.load(open(os.path.join(D, 'rows_F.json'))))]
+if DJN:
+    import car_djn_rows
+    car_djn_rows.run(D, MODE, rows, SEG, U, part_text, sys.argv, dict(TID=TID, LAYER=LAYER['DJN'], BASE=BASE['DJN'], LABELS=LABELS))
+    sys.exit()
 if MODE == 'check':
     CD = sys.argv[3]; os.makedirs(os.path.join(CD, 'out'), exist_ok=True); random.seed(11)
     big = [r for r in rows if r['step'] == 'S' and r['matched'] >= 8]

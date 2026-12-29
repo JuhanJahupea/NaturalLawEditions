@@ -1,0 +1,2592 @@
+{
+ "format": "nle-pass/1",
+ "edition": "carmichael-supplementa-1724",
+ "text": "pufendorf-de-jure-naturae-1688",
+ "date": "2026-12-29",
+ "textLayer": "The collection's edition pufendorf-de-jure-naturae-1688: vision transcription of the photographic facsimile of Amsterdam 1688 in the Classics of International Law (1934) (texts/pufendorf-de-jure-naturae-1688/).",
+ "table": {
+  "pass": "editions/carmichael-supplementa-1724/passes/pufendorf-de-jure-naturae-1688.json",
+  "steps": {
+   "S": "Shared wording, Latin against Latin, in Carmichael's own text and observations: rare word 4-grams, then word alignment; a run of four matched words or more; a row gives way to a Cicero or Seneca row on the same words; a row whose words stand in the De officio text Carmichael prints above the observation (its lemma) is left out (tools/transcription/car_shared.py --src DJN)",
+   "K": "Every row read again by Claude Sonnet (LEAN_CHECK_PROMPT_CAR_DJN.md): keep, weak (possible) or drop; a shared legal or book citation dropped by script",
+   "K2": "The rows of fewer than eight matched words read again, apart, by Claude Opus (the same prompt); its verdict decides",
+   "C": "Carmichael's citations of a place (book and chapter, or book, chapter and §) in De iure naturae et gentium that no shared-wording row covers, each read against the cited place by Claude Sonnet (tools/transcription/car_cite.py, LEAN_CITE_PROMPT_CAR.md): the source passage he cites, or his wording where he quotes or paraphrases it"
+  },
+  "description": "Carmichael's quotations and paraphrases of Pufendorf's De iure naturae et gentium (the Latin of 1688) in his preface, Supplementa, observations and Appendix (1724). Also his citations of a place in it, read against the place. De officio abridges the work: a passage that matches both has a row in each table. status match: confidence >= 0.5; possible: 0.3-0.5.",
+  "sourceLabel": "source (Pufendorf, De iure naturae et gentium)"
+ },
+ "rows": [
+  {
+   "id": 12000,
+   "unit": "Praef.7",
+   "at": [
+    [
+     "t",
+     2253,
+     2280
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VIII.1.1",
+   "page": "DJN88.s854",
+   "inNote": false,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "sunt extra publicas tabulas",
+   "source": "sunt extra publicas tabulas",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "VIII.1.1",
+   "review": {
+    "step": "K2",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Seneca's line (de Ira II.27), which Pufendorf quotes on the same point about natural duties outside civil law; Carmichael may have it from either.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12001,
+   "unit": "I.1.8",
+   "at": [
+    [
+     "n2",
+     32,
+     102
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "I.3.10",
+   "page": "DJN88.s113",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "vel talis est in se, sed non in suâ causâ ; vel & in se & in sua causa",
+   "source": "vel talis in se, sed non in sua causa: vel in se & in sua causa",
+   "reason": "15 words shared in a run (coverage 0.94).",
+   "links": [],
+   "toUnit": "I.3.10",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Carmichael repeats the division of invincible ignorance almost word for word.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12002,
+   "unit": "I.2.15",
+   "at": [
+    [
+     "n1",
+     560,
+     588
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.3.5",
+   "page": "DJN88.s208",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.3,
+   "status": "possible",
+   "step": "S",
+   "passage": "lædere, suum cuique tribuere",
+   "source": "lædere, suum cuique tribuere",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.3.5",
+   "review": {
+    "step": "K2",
+    "verdict": "weak",
+    "confidence": 0.3,
+    "reason": "A precept of Roman law that Carmichael cites from the Institutes; Pufendorf uses it on divine justice.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12003,
+   "unit": "S2.8",
+   "at": [
+    [
+     "t",
+     124,
+     164
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.3.15",
+   "page": "DJN88.s224",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "S",
+   "passage": "Cuilibet homini, quantum in se, colendam",
+   "source": "cuilibet homini, quantum in se, colendam",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.3.15",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "The fundamental law of sociality in Pufendorf's words, with small changes, and the gloss on 'quantum penes ipsum est' follows this section.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12004,
+   "unit": "I.4.4",
+   "at": [
+    [
+     "n0",
+     1124,
+     1166
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.4",
+   "page": "DJN88.s242",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "precum, pœnitentiæ, & emendationis, perimi",
+   "source": "precum, pœnitentiæ, & emendationis perimi",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.4.4",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Carmichael cites J. N. & G. II.4.4 and quotes this clause.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12005,
+   "unit": "I.4.4",
+   "at": [
+    [
+     "n0",
+     2949,
+     2971
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.4",
+   "page": "DJN88.s243",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "circa actiones suas ad",
+   "source": "circa actiones suas ad",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.4.4",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "The same section on superstition is cited just before, and 'parum solliciti circa actiones suas ad normam' is reworded from it.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12006,
+   "unit": "I.4.5",
+   "at": [
+    [
+     "n5",
+     875,
+     917
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.3",
+   "page": "DJN88.s241",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "cæteræ res originem & motûs sui principium",
+   "source": "cæteræ res originem, & motus sui principium",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.4.3",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Pufendorf's sentence on God as creator and judge, reproduced through 'rationem exacturum'.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12007,
+   "unit": "I.4.5",
+   "at": [
+    [
+     "n5",
+     1066,
+     1207
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.3",
+   "page": "DJN88.s241",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "quorum observatio ipsi probetur, violatio & neglectus displiceat ; eoque nomine ab omnibus incorruptè, & citra respectum personarum, rationem",
+   "source": "quorum observatio ipsi probetur, violatio & neglectus displiceat, eoque nomine ab omnibus incorrupte & citra respectum personarum rationem",
+   "reason": "16 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.4.3",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "A long run is taken over from II.4.3.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12008,
+   "unit": "S3.4",
+   "at": [
+    [
+     "t",
+     133,
+     176
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.8",
+   "page": "DJN88.s246",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "excedant, & ad finem ejus legitimum faciant",
+   "source": "excedant, & ad finem ejus legitimum faciant",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.4.8",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Supplementum III follows II.4.8 nearly word for word here.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12009,
+   "unit": "S3.4",
+   "at": [
+    [
+     "t",
+     303,
+     380
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.8",
+   "page": "DJN88.s246",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ob mala, quæ citra suam culpam sibi obvenerunt, aut posthac obvenire poterunt",
+   "source": "ob mala, quæ sine sua culpa obvenerunt, aut posthac obvenire poterunt",
+   "reason": "8 words shared in a run (coverage 0.67).",
+   "links": [],
+   "toUnit": "II.4.8",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The clause on evils befalling without our fault follows II.4.8 closely.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12010,
+   "unit": "S3.4",
+   "at": [
+    [
+     "t",
+     542,
+     654
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.8",
+   "page": "DJN88.s246",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "ita, si quantum penes nos est factum fuerit, de cætero, improvisum, & a nostra directione non pendentem, eventum",
+   "source": "ita si quantum penes nos est, factum sit, de cætero improvisum, & à nostra directione non pendentem eventum",
+   "reason": "16 words shared in a run (coverage 0.94).",
+   "links": [],
+   "toUnit": "II.4.8",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "The sentence on unforeseen outcomes is quoted with slight changes.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12011,
+   "unit": "S3.4",
+   "at": [
+    [
+     "t",
+     686,
+     735
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.8",
+   "page": "DJN88.s247",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "sicut sapientis est, non ea tantùm quæ ante pedes",
+   "source": "sicut sapientis est non quod ante pedes",
+   "reason": "6 words shared in a run (coverage 0.67).",
+   "links": [],
+   "toUnit": "II.4.8",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Pufendorf's sentence on the foresight of the wise and swimming against the torrent, reworded.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12012,
+   "unit": "S3.4",
+   "at": [
+    [
+     "t",
+     1167,
+     1223
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.8",
+   "page": "DJN88.s247",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "nec præsentibus nimis securè est confidendum, nec futura",
+   "source": "nec præsentibus nimis secure confidendum, nec futura",
+   "reason": "7 words shared in a run (coverage 0.88).",
+   "links": [],
+   "toUnit": "II.4.8",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Pufendorf's sentence on present security, future anxiety, insolence and despair, with small changes.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12013,
+   "unit": "S3.6",
+   "at": [
+    [
+     "t",
+     151,
+     185
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.10",
+   "page": "DJN88.s249",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "quantum vires, occasio, & honestas",
+   "source": "quantum vires, occasio, & honestas",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.4.10",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Follows II.4.10 on acquiring external goods, with 'permittit' for 'admittit'.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12014,
+   "unit": "S3.6",
+   "at": [
+    [
+     "t",
+     429,
+     490
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.10",
+   "page": "DJN88.s249",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "subsidia nostræ necessitatis, & materia de aliis bene merendi",
+   "source": "subsidia nostræ necessitatis, & materia de aliis bene merendi",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.4.10",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "The phrase on goods as aids to need and matter for beneficence is taken from II.4.10.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12015,
+   "unit": "S3.9",
+   "at": [
+    [
+     "t",
+     857,
+     1028
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.12",
+   "page": "DJN88.s251",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.98,
+   "status": "match",
+   "step": "S",
+   "passage": "ut in objectum dignum feratur ; ut ad turpia patranda se non vertat, aut ex turpibus pabulum sibi quærat ; ne aliis officiis remoram injiciat, aut in morbum degeneret ; ne",
+   "source": "ut in objectum dignum feratur; ut ad turpia patranda se non vertat, aut ex turpibus velut pabulum sibi quærat; ut aliis officiis remoram ne injiciat; ne in morbum degeneret; ne",
+   "reason": "25 words shared in a run (coverage 0.89).",
+   "links": [],
+   "toUnit": "II.4.12",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.98,
+    "reason": "The rules on tempering love are copied from II.4.12.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12016,
+   "unit": "S3.9",
+   "at": [
+    [
+     "t",
+     1873,
+     1938
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.12",
+   "page": "DJN88.s251",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "si quis quàm maximè odio dignus sit, ideo nobis ipsis ægritudinem",
+   "source": "si quis omnino dignus sit quem aversemur, ne tamen ideo nobis ipsis ægritudinem",
+   "reason": "8 words shared in a run (coverage 0.73).",
+   "links": [],
+   "toUnit": "II.4.12",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The remark on not vexing ourselves over one worthy of hatred rewords II.4.12.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12017,
+   "unit": "S3.10",
+   "at": [
+    [
+     "t",
+     1121,
+     1157
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.12",
+   "page": "DJN88.s251",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "sæpe in aliis, semper in ipso invido",
+   "source": "sæpe in aliis, semper autem in ipso invido",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.4.12",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Pufendorf's sentence on envy and the rust on iron, with small changes.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12018,
+   "unit": "S3.11",
+   "at": [
+    [
+     "t",
+     113,
+     155
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.12",
+   "page": "DJN88.s251",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ne intempestivè, aut ex causis non idoneis",
+   "source": "ne intempestive, aut ex causis non idoneis",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.4.12",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Pufendorf's rule for moderating joy, with small changes.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12019,
+   "unit": "S3.11",
+   "at": [
+    [
+     "t",
+     406,
+     501
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.12",
+   "page": "DJN88.s251",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ita temperanda est ; ne per eam animus ægrescat ; ne, dum vana, incerta, aut supra vires posita",
+   "source": "ita temperanda, ne animus per eam ægrescat, ac ne dum vana, incerta, aut supra vires posita",
+   "reason": "12 words shared in a run (coverage 0.75).",
+   "links": [],
+   "toUnit": "II.4.12",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The rule on tempering hope is taken over with small changes.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12020,
+   "unit": "S3.14",
+   "at": [
+    [
+     "t",
+     123,
+     160
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.15",
+   "page": "DJN88.s256",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "honestum, proficuum, & suæ capacitati",
+   "source": "honestum, proficuum & suæ capacitati",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.4.15",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Pufendorf's sentence on choosing an honest, profitable and suitable way of life, with 'fortunæque' added.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12021,
+   "unit": "I.8.4",
+   "at": [
+    [
+     "n0",
+     122,
+     324
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "III.3.3",
+   "page": "DJN88.s318",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "S",
+   "passage": "Magis definitè quis aliis in- ‘ servit, si certis Hominibus aliquid indulgeat, quod ‘ ipsis utilitatem quampiam possit afferre : id quod ‘sæpe, citra nostrum detrimentum, &c. fieri potest ; ‘ quale quid",
+   "source": "Magis definite quis aliis inservit, si certis hominibus aliquid indulgeat, quod ipsis utilitatem quampiam possit afferre. Id quod sæpe citra nostrum detrimentum, aut molestiam, laboremque fieri potest. Quale quid",
+   "reason": "25 words shared in a run (coverage 0.89).",
+   "links": [],
+   "toUnit": "III.3.3",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 1.0,
+    "reason": "Carmichael quotes III.3.3 at length, saying it is taken from the larger work.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12022,
+   "unit": "I.9.1",
+   "at": [
+    [
+     "n0",
+     5260,
+     5293
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "V.2.2",
+   "page": "DJN88.s555",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "Duorum pluriumve in idem placitum",
+   "source": "duorum pluriumvè in idem placitum",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "V.2.2",
+   "review": {
+    "step": "K2",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Ulpian's definition of a pact, which Carmichael cites from the Digest and Pufendorf also gives.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12023,
+   "unit": "I.9.12",
+   "at": [
+    [
+     "n4",
+     7,
+     31
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "III.6.7",
+   "page": "DJN88.s359",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "S",
+   "passage": "rei de qua pactum initur",
+   "source": "rei, de qua pactum initur",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "III.6.7",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "Pufendorf's view that a pact's essentials include the qualities of the thing the party had in view, restated.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12024,
+   "unit": "I.9.20",
+   "at": [
+    [
+     "n0",
+     186,
+     214
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "V.11.9",
+   "page": "DJN88.s618",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "insunt per modum Conditionis",
+   "source": "insunt per modum conditionis",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "V.11.9",
+   "review": {
+    "step": "K2",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Carmichael attributes the phrase to De officio I.16.5; DJN V.11.9 has the same phrase and the same Grotius citation, but the link is uncertain.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12025,
+   "unit": "I.9.20",
+   "at": [
+    [
+     "n1",
+     335,
+     376
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "III.8.3",
+   "page": "DJN88.s382",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "S",
+   "passage": "Conditiones quæ ad præsens vel præteritum",
+   "source": "conditiones, quæ ad præsens vel præteritum",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "III.8.3",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "Follows Pufendorf's report of Inst. III.16.6 (word order and infinitives), and the point that the condition is uncertain to one or both parties matches.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12026,
+   "unit": "I.9.20",
+   "at": [
+    [
+     "n2",
+     250,
+     276
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "III.8.5",
+   "page": "DJN88.s384",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "per leges fieri non debent",
+   "source": "per leges fieri non debent",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "III.8.5",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Glosses 'moraliter impossibiles' with Pufendorf's own definition from III.8.5.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12027,
+   "unit": "I.10.6",
+   "at": [
+    [
+     "n0",
+     247,
+     277
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "I.3.8",
+   "page": "DJN88.s112",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "faciendâ mala ut eveniant bona",
+   "source": "facienda mala, ut eveniant bona",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "I.3.8",
+   "review": {
+    "step": "K2",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Pauline maxim (Rom. 3:8) that Carmichael calls a well-known rule; Pufendorf quotes it from the Apostle in a different argument.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12028,
+   "unit": "I.11.5",
+   "at": [
+    [
+     "n0",
+     100,
+     135
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "IV.2.5",
+   "page": "DJN88.s420",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Non ego juravi, legi jurantia verba",
+   "source": "Non ego juravi; legi jurantia verba",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "IV.2.5",
+   "review": {
+    "step": "K2",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Ovid's Cydippe line on the intent to swear, quoted by both Pufendorf and Grotius, so the source is uncertain.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12029,
+   "unit": "I.11.6",
+   "at": [
+    [
+     "n2",
+     307,
+     330
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "III.6.13",
+   "page": "DJN88.s367",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "S",
+   "passage": "malum ab altero injustè",
+   "source": "malum, ab altero injuste",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "III.6.13",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.55,
+    "reason": "Takes Pufendorf's formula for extorted promises (malum ab altero injuste intentatum) while arguing against his view.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12030,
+   "unit": "I.15.8",
+   "at": [
+    [
+     "n0",
+     165,
+     205
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "V.2.9",
+   "page": "DJN88.s558",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Do ut Des, Facio ut Facias, Facio ut Des",
+   "source": "do ut des, facio ut facias, do ut facias, facio ut des",
+   "reason": "9 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "V.2.9",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Carmichael follows Pufendorf's sentence reducing onerous contracts to the four Roman formulae.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12031,
+   "unit": "I.16.1",
+   "at": [
+    [
+     "n4",
+     147,
+     191
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "V.11.2",
+   "page": "DJN88.s615",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "creditor actionem suam cessisse intelligatur",
+   "source": "creditor actionem suam cessisse intelligatur",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "V.11.2",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Explicitly cited (de J. N. & G. h. t. sect. 2) and quoted word for word, with 'simplicissimum est'.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12032,
+   "unit": "I.17.10",
+   "at": [
+    [
+     "n0",
+     552,
+     587
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "V.12.17",
+   "page": "DJN88.s633",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "verba nulla sui parte præ se ferunt",
+   "source": "verba nulla sui parte præ se ferunt",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "V.12.17",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Follows Pufendorf's argument on extensive interpretation (Auctor d. l.), with 'non penitus abhorrentes' and the need for firm conjectures.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12033,
+   "unit": "II.1.10",
+   "at": [
+    [
+     "n4",
+     186,
+     255
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "V.13.9",
+   "page": "DJN88.s649",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "S",
+   "passage": "non solùm, quia unus faciliùs decipi aut corrumpi potest, quàm plures",
+   "source": "non solum, quia unus facilius decipi, corrumpi, aut mentiri potest, quam plures",
+   "reason": "9 words shared in a run (coverage 0.82).",
+   "links": [],
+   "toUnit": "V.13.9",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 1.0,
+    "reason": "Carmichael reproduces V.13.9 on requiring two witnesses, with an explicit reference.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12034,
+   "unit": "II.1.10",
+   "at": [
+    [
+     "n4",
+     258,
+     352
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "V.13.9",
+   "page": "DJN88.s649",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "S",
+   "passage": "sed etiam, quia a cordato Judice mendacia testium deprehendi possunt, si diversi interrogentur",
+   "source": "sed etiam, quia à cordato judice mendacia testium deprehendi possunt, si diversi interrogentur",
+   "reason": "13 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "V.13.9",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 1.0,
+    "reason": "The clause on detecting false witnesses is quoted word for word from V.13.9.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12035,
+   "unit": "II.2.8",
+   "at": [
+    [
+     "n1",
+     1625,
+     1650
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VI.1.35",
+   "page": "DJN88.s699",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "Veteres, (teste Grotio, d",
+   "source": "veteres, teste Grotio d",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "VI.1.35",
+   "review": {
+    "step": "K2",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "The Hebrew argument from natural shame comes from Grotius, whom both cite; Carmichael's 'sanguinis commixtione' follows Grotius rather than Pufendorf.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12036,
+   "unit": "II.2.8",
+   "at": [
+    [
+     "n1",
+     1696,
+     1824
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VI.1.35",
+   "page": "DJN88.s699",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "cum sua sobole, aut in seipsis, aut etiam per personas, sanguine aut nuptiali sanguinis commixtione, proximè cohærentes, misceri",
+   "source": "cum sua sobole aut in seipsis, aut etiam per personas sanguine aut nuptiali commixtione proxime cohærentes misceri",
+   "reason": "17 words shared in a run (coverage 0.94).",
+   "links": [],
+   "toUnit": "VI.1.35",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "The words are Grotius's, cited by Carmichael by section, so he may have them from Grotius rather than from Pufendorf.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12037,
+   "unit": "II.6.9",
+   "at": [
+    [
+     "n0",
+     1497,
+     1545
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VII.2.7",
+   "page": "DJN88.s746",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "salutis ac securitatis rationes communi consilio",
+   "source": "salutis, ac securitatis rationes communi consilio",
+   "reason": "6 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "VII.2.7",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Wording of Pufendorf's first pact, quoted in a discussion of the two pacts; the same words also stand in De officio II.6.7.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12038,
+   "unit": "II.6.9",
+   "at": [
+    [
+     "n0",
+     1938,
+     1994
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VII.2.8",
+   "page": "DJN88.s747",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "stare decretis & jussis a consilio universorum profectis",
+   "source": "stare decretis & jussis, à concilio universorum profectis",
+   "reason": "6 words shared in a run (coverage 0.86).",
+   "links": [],
+   "toUnit": "VII.2.8",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Reports Pufendorf's (cited J. N. & G.) argument on the democratic second pact, word for word.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12039,
+   "unit": "II.6.12",
+   "at": [
+    [
+     "n1",
+     127,
+     165
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VII.2.18",
+   "page": "DJN88.s758",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "quarum altera partem alterius continet",
+   "source": "quarum altera partem alterius continet",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "VII.2.18",
+   "review": {
+    "step": "K2",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "Rule on combining votes taken from Grotius II.5.19, whom Carmichael names; Pufendorf repeats it.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12040,
+   "unit": "II.6.14",
+   "at": [
+    [
+     "n0",
+     1834,
+     1888
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VII.3.1",
+   "page": "DJN88.s765",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "S",
+   "passage": "quod quis non habet, id non potest in alterum conferre",
+   "source": "quod quis non habet, non potest in alterum conferre",
+   "reason": "9 words shared in a run (coverage 0.90).",
+   "links": [],
+   "toUnit": "VII.3.1",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "The maxim is raised and answered as the same objection to sovereignty arising from pacts as in VII.3.1.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12041,
+   "unit": "II.8.2",
+   "at": [
+    [
+     "n0",
+     15,
+     53
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VII.5.1",
+   "page": "DJN88.s781",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "vel in uno Homine, vel in uno Concilio",
+   "source": "vel in uno homine, vel in uno concilio",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "VII.5.1",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "The short formula on one man or one council also stands in De officio II.8.1, which Carmichael is glossing.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12042,
+   "unit": "II.9.6",
+   "at": [
+    [
+     "n0",
+     2220,
+     2325
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VII.6.7",
+   "page": "DJN88.s809",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "S",
+   "passage": "in omni Civitate propriè dictâ, existere Imperium absolutum, saltem habitualiter, si non semper exercitio",
+   "source": "in omni civitate proprie dicta existit imperium absolutum, saltem habitualiter, si non semper exercitio",
+   "reason": "13 words shared in a run (coverage 0.93).",
+   "links": [],
+   "toUnit": "VII.6.7",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 1.0,
+    "reason": "He quotes the sentence of De J. N. & G. with an explicit reference.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12043,
+   "unit": "II.9.7",
+   "at": [
+    [
+     "n0",
+     978,
+     1001
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VII.2.7",
+   "page": "DJN88.s746",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "S",
+   "passage": "in unum perpetuum cœtum",
+   "source": "in unum & perpetuum cœtum",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "VII.2.7",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "Echoes the wording of Pufendorf's first pact ('in unum & perpetuum coetum'), which De officio II.6.7 also has.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12044,
+   "unit": "II.10.4",
+   "at": [
+    [
+     "n1",
+     245,
+     306
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VII.7.8",
+   "page": "DJN88.s828",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "S",
+   "passage": "in antecessum constitutum non fuerat penes quos solio vacante",
+   "source": "in antecessum constituerunt, penes quos, solio vacante",
+   "reason": "6 words shared in a run (coverage 0.67).",
+   "links": [],
+   "toUnit": "VII.7.8",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "Echoes Pufendorf's interregnum provision (in antecessum constituerunt, penes quos, solio vacante), in Carmichael's report of Titius.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12045,
+   "unit": "II.10.4",
+   "at": [
+    [
+     "n1",
+     1146,
+     1208
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VII.7.7",
+   "page": "DJN88.s827",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "S",
+   "passage": "Interregna indolem Democratiæ alicujus temporariæ præ se ferre",
+   "source": "interregna indolem democratiæ alicujus temporariæ præ se ferre",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "VII.7.7",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 1.0,
+    "reason": "He quotes VII.7.7 on interregna as temporary democracies and cites it.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12046,
+   "unit": "II.10.12",
+   "at": [
+    [
+     "n0",
+     255,
+     315
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VII.7.15",
+   "page": "DJN88.s836",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "ejusmodi declaratio magis naturam habet Sententiæ judiciariæ",
+   "source": "ejusmodi declaratio non magis naturam habet sententiæ judiciariæ",
+   "reason": "7 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "VII.7.15",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Explicitly cited (de J. N. & G. b. t. sect. ult.) and quoted, including the donor comparison.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12047,
+   "unit": "II.10.12",
+   "at": [
+    [
+     "n0",
+     368,
+     434
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VII.7.15",
+   "page": "DJN88.s836",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "S",
+   "passage": "quàm si Donator obscura aut ambigua sua verba interpretatus fuerit",
+   "source": "quam si donator obscura aut ambigua sua verba interpretatus fuerit",
+   "reason": "10 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "VII.7.15",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 1.0,
+    "reason": "This continues the same cited quotation of VII.7.15 with the donor comparison.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12048,
+   "unit": "II.13.5",
+   "at": [
+    [
+     "n0",
+     549,
+     710
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VIII.3.1",
+   "page": "DJN88.s873",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "S",
+   "passage": "singuli sese obligant, quod non solum non defendere velint, sed &, si opus sit, vires suas accommodare, contra eum quem Rector Civitatis supplicio est affecturus",
+   "source": "singuli sese obligant, quod non solum non defendere velint, sed & si opus sit, vires suas accommodare contra eum, quem rector civitatis supplicio est affecturus",
+   "reason": "24 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "VIII.3.1",
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 1.0,
+    "reason": "He quotes VIII.3.1 at length and cites it.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12049,
+   "unit": "II.13.15",
+   "at": [
+    [
+     "n0",
+     286,
+     310
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VIII.3.17",
+   "page": "DJN88.s894",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "liberandi aliquem a pœna",
+   "source": "liberandi aliquem à pœna",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "VIII.3.17",
+   "review": {
+    "step": "K2",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "Grotius's distinction, which Carmichael names (internas & externas follows Grotius); Pufendorf only reports it.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12050,
+   "unit": "II.16.7",
+   "at": [
+    [
+     "n0",
+     6085,
+     6218
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.3.24",
+   "page": "DJN88.s239",
+   "inNote": true,
+   "label": "commonplace",
+   "confidence": 0.35,
+   "status": "possible",
+   "step": "S",
+   "passage": "de iis tantùm agit Naturale Jus, quæ citra voluntatem humanam existunt ; sed de multis etiam quæ voluntatis humanæ actum consequuntur",
+   "source": "de iis tantum agit, quæ citra voluntatem humanam existunt, sed & de multis, quæ voluntatis humanæ actum consequuntur",
+   "reason": "17 words shared in a run (coverage 0.85).",
+   "links": [],
+   "toUnit": "II.3.24",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.35,
+    "reason": "The line is Grotius I.1.10, which Carmichael cites by name and Pufendorf also quotes.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12051,
+   "unit": "II.17.7",
+   "at": [
+    [
+     "n0",
+     103,
+     125
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VIII.9.6",
+   "page": "DJN88.s990",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "Fœdera a Regibus inita",
+   "source": "fœdera à regibus inita",
+   "reason": "4 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "VIII.9.6",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Cites J. N. & G. b. t. sect. 6 & seqq. and restates its question of which royal treaties are real or personal.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12052,
+   "unit": "II.18.15",
+   "at": [
+    [
+     "n0",
+     1099,
+     1124
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VIII.12.8",
+   "page": "DJN88.s1009",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "ut coire amplius inter se",
+   "source": "ut coiré amplius inter se",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "VIII.12.8",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Discusses Pufendorf's Scots example (Puffend. d. sect. 8 in fin.) using his words.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12053,
+   "unit": "App.10",
+   "at": [
+    [
+     "t",
+     548,
+     579
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.3.15",
+   "page": "DJN88.s224",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "Homini, quantum in se, colendam",
+   "source": "homini, quantum in se, colendam",
+   "reason": "5 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "II.3.15",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Pufendorf's fundamental law of sociality, with the 'ut salvum sit... sociabile' argument; De officio I.3.9 has nearly the same words.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12054,
+   "unit": "App.18",
+   "at": [
+    [
+     "t",
+     18,
+     71
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "V.2.4",
+   "page": "DJN88.s556",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "S",
+   "passage": "circa res vel operas in commercium venientes, adeòque",
+   "source": "circa res & actiones in commercium venientes, adeoque",
+   "reason": "6 words shared in a run (coverage 0.75).",
+   "links": [],
+   "toUnit": "V.2.4",
+   "review": {
+    "step": "K2",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "Pufendorf's definition of contracts as concerning things in commerce, attributed to Puffendorfius.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12055,
+   "unit": "App.33",
+   "at": [
+    [
+     "t",
+     68,
+     106
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VII.5.1",
+   "page": "DJN88.s781",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "S",
+   "passage": "vel in uno Homine, vel in uno Concilio",
+   "source": "vel in uno homine, vel in uno concilio",
+   "reason": "8 words shared in a run (coverage 1.00).",
+   "links": [],
+   "toUnit": "VII.5.1",
+   "review": {
+    "step": "K",
+    "verdict": "weak",
+    "confidence": 0.4,
+    "reason": "The thesis summarises De officio chapter VIII in a formula that both works share.",
+    "date": "2026-12-29"
+   }
+  },
+  {
+   "id": 12500,
+   "unit": "Praef.15",
+   "at": [
+    [
+     "t",
+     2882,
+     2938
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.1",
+   "page": "DJN88.s240",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "Cum itaque Doctrina de officiis Hominis erga suam mentem",
+   "source": "ETsi homo cum cæteris animantibus hoc commune habeat, quod sua conservatio curæ ipsi sit, ac ut quam optime sese habeat, ultro gaudeat:",
+   "toUnit": "II.4.1",
+   "reason": "The chapter as a whole treats the duties toward one's own mind that Weber imported. The citation names the whole chapter: the row points to its first §, since the viewer does not open a chapter heading.",
+   "links": [],
+   "citation": "majoris Operis Lib. II. Cap. IV. hùc advexit Weberus, non si"
+  },
+  {
+   "id": 12501,
+   "unit": "I.1.6",
+   "at": [
+    [
+     "n0",
+     644,
+     702
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "I.3.8",
+   "page": "DJN88.s112",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "immeritò eâ de causâ notatus a Puffendorfio, & Barbeyracio",
+   "source": "Ubi tamen arbitramur, hoc axioma proprie locum habere in malis damnosis, ac non moralibus;",
+   "toUnit": "I.3.8",
+   "reason": "The section qualifies Grotius's exception, which is the criticism Carmichael rejects.",
+   "links": [],
+   "citation": "J. N. & G. Lib. I. Cap. III. § 8."
+  },
+  {
+   "id": 12502,
+   "unit": "I.2.1",
+   "at": [
+    [
+     "n0",
+     32,
+     122
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.1.2",
+   "page": "DJN88.s180",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "ad humani generis incolumitatem pertinere, ut certâ regulâ hominum {a}ctiones contineantur",
+   "source": "omnimodam libertatem humanæ naturæ esse inutilem; ac perniciosam; adeoque ad salutem ipsius conducere, ut legibus ista constringatur.",
+   "toUnit": "II.1.2",
+   "reason": "The chapter is cited for this point, which § 2 states directly.",
+   "links": [],
+   "citation": "J. N. & G. Lib. II. Cap. 1. quòd verò tali regulæ actu {s}ub"
+  },
+  {
+   "id": 12503,
+   "unit": "I.2.5",
+   "at": [
+    [
+     "n1",
+     0,
+     180
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "I.6.12",
+   "page": "DJN88.s151",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "C",
+   "passage": "Rationes ab Auctore hìc adductæ, præter ultimam (quæ non originariam sed derivatam duntaxat potestatem fundat) haud satis sunt validæ, sive seorsim, sive conjunctim, intelligantur.",
+   "source": "accedere insuper oportere, ut aut ab isto insignia quædam bona sint in me profecta, aut ut ipse ultro in ejusdem directionem consenserim.",
+   "toUnit": "I.6.12",
+   "reason": "The section gives the grounds of authority (benefits, consent) that Carmichael asks the reader to compare.",
+   "links": [],
+   "citation": "J. N. & G. Lib. I. Cap. VI. § 12.) Rectiùs itaque dicemus, O"
+  },
+  {
+   "id": 12504,
+   "unit": "I.5.2",
+   "at": [
+    [
+     "n0",
+     43,
+     143
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.4.1",
+   "page": "DJN88.s240",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "Culturam Animi ; quæ tamen, inter officia Jure Naturali nobis præscripta, haud infimum locum obtinet",
+   "source": "ETsi homo cum cæteris animantibus hoc commune habeat, quod sua conservatio curæ ipsi sit, ac ut quam optime sese habeat, ultro gaudeat:",
+   "toUnit": "II.4.1",
+   "reason": "The whole chapter is named as the source of the Supplement on the culture of the mind. The citation names the whole chapter: the row points to its first §, since the viewer does not open a chapter heading.",
+   "links": [],
+   "citation": "J. N. & G. Lib. II. Cap. IV. ita nos sequens Supplementum, m"
+  },
+  {
+   "id": 12505,
+   "unit": "I.5.23",
+   "at": [
+    [
+     "n2",
+     90,
+     165
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.6.6",
+   "page": "DJN88.s290",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "C",
+   "passage": "summam necessitatem, cui aliter satisfieri non potest, jus perfectum facere",
+   "source": "eum, qui est locuples, teneri succurrere innocenter egeno ex obligatione imperfecta, ad quam explendam quidem regulariter nemo per vim adigi debet",
+   "toUnit": "II.6.6",
+   "reason": "The section holds the contrary view and reasons that Carmichael rejects.",
+   "links": [],
+   "citation": "J. N. & G. Lib. II. Cap. VI. § 6. sunt nimis frivolæ."
+  },
+  {
+   "id": 12506,
+   "unit": "I.8.4",
+   "at": [
+    [
+     "n1",
+     191,
+     260
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "III.3.5",
+   "page": "DJN88.s321",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "C",
+   "passage": "quas tamen vide examinatas & quodammodo temperatas, ab Auctore nostro",
+   "source": "Hæc res tamen accuratiore indiget discussione.",
+   "toUnit": "III.3.5",
+   "reason": "Pufendorf's examination of Grotius's instances of innocent utility begins here and runs through later sections.",
+   "links": [],
+   "citation": "J. N. & G. b. t. Ego in genere censuerim, haud temerè urgend"
+  },
+  {
+   "id": 12507,
+   "unit": "I.9.9",
+   "at": [
+    [
+     "n0",
+     6,
+     51
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "III.6.2",
+   "page": "DJN88.s354",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "C",
+   "passage": "Horum omnium exempla videre est apud Auctorem",
+   "source": "Conditionum autem & exceptionum tacitarum exempla passim occurrunt.",
+   "toUnit": "III.6.2",
+   "reason": "The section gives examples of tacit pacts, conditions and exceptions.",
+   "links": [],
+   "citation": "J. N. & G. Lib. III. Cap. VI. § 2. Negotia verò quæ Romanis"
+  },
+  {
+   "id": 12508,
+   "unit": "I.9.19",
+   "at": [
+    [
+     "n1",
+     595,
+     719
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "IV.2.11",
+   "page": "DJN88.s425",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "nec impedit, quò minùs subsequens alienatio, sive actualis Dominii translatio, licèt contra promissi fidem facta, sit valida",
+   "source": "jure suo in rem promissor juratus sese abdicaverit, & in alterum illud transtulerit, non erit actus irritus, si post in tertium actu idem conferat.",
+   "toUnit": "IV.2.11",
+   "reason": "The section holds that a later alienation is valid even against a sworn promise.",
+   "links": [],
+   "citation": "J. N. & G. Lib. IV. Cap. II. § 11. Quo in casu, ei qui prius"
+  },
+  {
+   "id": 12509,
+   "unit": "I.9.21",
+   "at": [
+    [
+     "n1",
+     250,
+     312
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "III.9.1",
+   "page": "DJN88.s386",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "C",
+   "passage": "Plures quæstiones hùc pertinentes, vide discussas apud Grotium",
+   "source": "FRequentissimum est, ut promissa & pacta sanciantur aliorum hominum interventu.",
+   "toUnit": "III.9.1",
+   "reason": "The last chapter of Book III is cited as a whole for questions about agents and mandates. The citation names the whole chapter: the row points to its first §, since the viewer does not open a chapter heading.",
+   "links": [],
+   "citation": "J. N. & G. Lib. III. Cap. ult."
+  },
+  {
+   "id": 12510,
+   "unit": "I.10.1",
+   "at": [
+    [
+     "n0",
+     1130,
+     1277
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "IV.1.12",
+   "page": "DJN88.s404",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "non de prioris, sed de posterioris generis signis (in quorum numero sunt voces & alia quælibet signa eodem munere fungentia) intelligi debet Regula",
+   "source": "inter signa illa, quæ sunt reperta ad significandum μετὰ συνθήκης seu cum mutua obligatione, & inter res alias, circa quas ejusmodi conventio non intercessit",
+   "toUnit": "IV.1.12",
+   "reason": "The section states the distinction between kinds of signs that Carmichael attributes to it.",
+   "links": [],
+   "citation": "J. N. & G. Lib. IV. Cap. I. § 12. ejusque distinctionis usus"
+  },
+  {
+   "id": 12511,
+   "unit": "I.11.6",
+   "at": [
+    [
+     "n2",
+     616,
+     679
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "IV.2.8",
+   "page": "DJN88.s423",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "additâ ratione minùs idoneâ, & quæ ab Auctore nostro refellitur",
+   "source": "Ubi plane videtur expirare obligatio, si in homine, cui promittitur, vitium sit, ob quod recte acceptare promissum is non possit.",
+   "toUnit": "IV.2.8",
+   "reason": "The section refutes Grotius's reason for the binding force of an extorted oath.",
+   "links": [],
+   "citation": "J. N. & G. Lib. IV. Cap. II. § 8."
+  },
+  {
+   "id": 12512,
+   "unit": "I.12.2",
+   "at": [
+    [
+     "n0",
+     850,
+     917
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "IV.4.2",
+   "page": "DJN88.s444",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "Communio negativa, est Status rerum in medio quibusvis expositarum.",
+   "source": "Vocantur etiam res in medio quibusvis expositæ.",
+   "toUnit": "IV.4.2",
+   "reason": "Section 2 gives the distinction between negative and positive community.",
+   "links": [],
+   "citation": "J. N. & G. Lib. IV. Cap. IV. alia est Positiva, alia Negativ"
+  },
+  {
+   "id": 12513,
+   "unit": "I.12.6",
+   "at": [
+    [
+     "n4",
+     400,
+     504
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "IV.6.7",
+   "page": "DJN88.s473",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "jus impediendi, si velit, quo minùs alii in suo territorio res istas capiant, vel capiendo suas faciant.",
+   "source": "per ejusmodi leges Principibus proprie loquendo non dominium ferarum fuit datum, sed tantum jus, ut ipsi soli easdem occupando suas possent facere.",
+   "toUnit": "IV.6.7",
+   "reason": "The section grants the prince an exclusive right of taking, not ownership.",
+   "links": [],
+   "citation": "J. N. & G. Lib. IV. Cap. VI. § 7. Atqui Princeps, vel Populu"
+  },
+  {
+   "id": 12514,
+   "unit": "I.12.7",
+   "at": [
+    [
+     "n0",
+     1956,
+     2068
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "IV.7.10",
+   "page": "DJN88.s485",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "C",
+   "passage": "alteri vehementius indigenti cedere teneatur ; & pro sua parte Dominii in ista re, aliquam pensationem accipere.",
+   "source": "Enimvero, ubi neque communiter res haberi potest, nec dividi, ex æquitate utique aut legibus positivis definiendum est, quisnam alteri, recepta partis suæ æstimatione, rem integram debeat concedere.",
+   "toUnit": "IV.7.10",
+   "reason": "The section gives yielding the whole for compensation, and elsewhere in it favours the party in greater need.",
+   "links": [],
+   "citation": "J. N. & G. Lib. IV. Cap. VII. § 10. Quod sc. Is, qui minore"
+  },
+  {
+   "id": 12515,
+   "unit": "I.16.9",
+   "at": [
+    [
+     "n0",
+     989,
+     1028
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "V.11.15",
+   "page": "DJN88.s621",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "Juris Civilis subtilitatibus accensetur",
+   "source": "Novatio autem juris civilis positivi propria esse videtur, nec ad jus naturæ & gentium spectare.",
+   "toUnit": "V.11.15",
+   "reason": "The last section assigns novation to positive civil law.",
+   "links": [],
+   "citation": "J. N. & G. b. t. § ult. Juris Civilis subtilitatibus accense"
+  },
+  {
+   "id": 12516,
+   "unit": "I.17.13",
+   "at": [
+    [
+     "n8",
+     2,
+     99
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.2.1",
+   "page": "DJN88.s186",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "Doctrinam hujus Capitis, præter § 10. (quæ sola in majore opere hunc locum obtinet) Auctor tradit",
+   "source": "PEr statum hominis naturalem non intelligimus heic illam conditionem, quam velut perfectissimam, & homini quam maxime congruentem natura ultimo intendit;",
+   "toUnit": "II.2.1",
+   "reason": "The whole chapter is cited for its subject. The citation names the whole chapter: the row points to its first §, since the viewer does not open a chapter heading.",
+   "links": [],
+   "citation": "J. N. & G. Lib. II. Cap. II."
+  },
+  {
+   "id": 12517,
+   "unit": "II.1.4",
+   "at": [
+    [
+     "n0",
+     206,
+     344
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.2.1",
+   "page": "DJN88.s186",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "Atqui Naturale non hìc eo sensu sumitur, quo coincidit cum Connaturali, atque adeò Præternaturali opponitur ; sed quo excludit Adventitium",
+   "source": "prout abstracta intelliguntur inventa, atque instituta humana, aut homini divinitus suggesta",
+   "toUnit": "II.2.1",
+   "reason": "Section 1 defines the natural state by abstracting from human and divinely suggested additions.",
+   "links": [],
+   "citation": "J. N. & G."
+  },
+  {
+   "id": 12518,
+   "unit": "II.1.9",
+   "at": [
+    [
+     "n0",
+     74,
+     163
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "II.2.5",
+   "page": "DJN88.s195",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "cum possit esse sociabilis Hominum convictus, absque ullo particularis Societatis vinculo",
+   "source": "cum etiam illi, qui in statu naturali vivunt, socialem invicem vitam agere possint, debeantque, & sæpe numero soleant.",
+   "toUnit": "II.2.5",
+   "reason": "Near the end of the § Pufendorf says those in the natural state can live a social life together.",
+   "links": [],
+   "citation": "J. N. & G. Lib. II. Cap. II. § 5. prope finem."
+  },
+  {
+   "id": 12519,
+   "unit": "II.1.10",
+   "at": [
+    [
+     "n2",
+     144,
+     224
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "V.13.4",
+   "page": "DJN88.s645",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "sed nec ab hac, si Arbiter justam sententiam tulerit, ut ipse Auctor se explicat",
+   "source": "non autem sub hac conditione, siquidem æquam iste sententiam pronunciaverit.",
+   "toUnit": "V.13.4",
+   "reason": "The § excludes a compromise conditional on a just award, because of the regress to further arbiters.",
+   "links": [],
+   "citation": "J. N. & G. Lib. V. Cap. XIII. § 4. quippe, quæ conditio admi"
+  },
+  {
+   "id": 12520,
+   "unit": "II.2.8",
+   "at": [
+    [
+     "n0",
+     150,
+     387
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VI.1.32",
+   "page": "DJN88.s693",
+   "inNote": true,
+   "label": "shared argument",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "C",
+   "passage": "còquòd affectus & consuetudo conjugalis, a reverentiali pudore, quem Parentibus & Liberis cujuscunque gradus intercedere, hujus necessitudinis, atque inde resultantium officiorum, ratio exigit, prorsus abludat, imo cum eo componi nequeat",
+   "source": "Alias enim si pudor ille, quem diximus, removeatur, non adeo absurdum erat, matrem cum filio sui juris jungi",
+   "toUnit": "VI.1.32",
+   "reason": "The § explains Grotius's argument from reverence by resting the prohibition on modesty.",
+   "links": [],
+   "citation": "J. N. & G. Lib. VI. Cap. I. § 32."
+  },
+  {
+   "id": 12521,
+   "unit": "II.3.3",
+   "at": [
+    [
+     "n0",
+     41,
+     110
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VI.2.5",
+   "page": "DJN88.s705",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "C",
+   "passage": "pacto enim hæc res determinari potest, etiam extra justum matrimonium",
+   "source": "Ubi vero pactum inter marem & fœminam antecessit, in quo super prole dispositum, ex eodem satis constabit, utri in prolem imperium competat.",
+   "toUnit": "VI.2.5",
+   "reason": "The § holds that a pact settles who has authority over the offspring.",
+   "links": [],
+   "citation": "J. N. & G. h. t. § 5. imo, si citra pactum quocunque modo de"
+  },
+  {
+   "id": 12522,
+   "unit": "II.7.9",
+   "at": [
+    [
+     "n0",
+     112,
+     236
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VII.4.11",
+   "page": "DJN88.s776",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "incommodam & malè cohærentem fore Civitatis compagem, ubi variæ Summi Imperii partes ponuntur in subjectis adæquatè diversis",
+   "source": "tantam esse inter omnes partes summi imperii conjunctionem, ut una ab altera non possit avelli, nisi regularis forma civitatis corrumpatur, & irregulare corpus resultet, male firmo duntaxat pacto cohærens.",
+   "toUnit": "VII.4.11",
+   "reason": "§ 11 argues that dividing the parts of sovereignty yields an ill-cohering body.",
+   "links": [],
+   "citation": "J. N. & G. h. t. § 10. & seqq. largiamur, incommodam & malè"
+  },
+  {
+   "id": 12523,
+   "unit": "II.9.4",
+   "at": [
+    [
+     "n0",
+     77,
+     126
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VII.8.7",
+   "page": "DJN88.s842",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "C",
+   "passage": "sed & de singulis hic traditam doctrinam temperat",
+   "source": "judicari posse, num ne extrema quidem summi imperantis injuria vi repelli queat.",
+   "toUnit": "VII.8.7",
+   "reason": "The § follows Grotius in qualifying non-resistance in cases of extreme injury.",
+   "links": [],
+   "citation": "J. N. & G. Lib. VII. Cap. VIII. § 7. & Grotius ibi citatus,"
+  },
+  {
+   "id": 12524,
+   "unit": "II.10.1",
+   "at": [
+    [
+     "n0",
+     76,
+     194
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VII.7.1",
+   "page": "DJN88.s823",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "non ad Imperia Democratica, quod ad primam eorum constitutionem, sed ad Aristocratica, & præcipuè Monarchica, pertinet",
+   "source": "manifestum est, quæstionem hanc democratias parum tangere",
+   "toUnit": "VII.7.1",
+   "reason": "§§ 1-2 say the question hardly touches democracies but applies to aristocracies and monarchies.",
+   "links": [],
+   "citation": "J. N. & G. h. t. §§ 1. & 2.) non ad Imperia Democratica, quo"
+  },
+  {
+   "id": 12525,
+   "unit": "II.10.2",
+   "at": [
+    [
+     "n0",
+     5606,
+     5794
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VIII.8.1",
+   "page": "DJN88.s982",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "C",
+   "passage": "in quam tamen, fatente ipso Auctore, consentire non præsumitur, qui justam & necessariam ob causam, frustrà tentatis mollioribus juris sui tuendi vel obtinendi mediis, in bellum descendit.",
+   "source": "Ergo verius videtur, eum, qui bello injusto petitus, postquam ad pacificam disceptationem sese obtulit, & bellum deprecatus est, ad iniquam pacem adigitur, nullo jure prohiberi, quo minus paci nondum impletæ exceptionem metus opponat",
+   "toUnit": "VIII.8.1",
+   "reason": "The § holds the opposite position Carmichael points to, allowing the exception of fear to the unjustly attacked.",
+   "links": [],
+   "citation": "J. N. & G. Lib. VIII. Cap. VIII. § 1: ubi Auctor, in hoc cas"
+  },
+  {
+   "id": 12526,
+   "unit": "II.10.2",
+   "at": [
+    [
+     "n0",
+     6288,
+     6335
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VII.7.3",
+   "page": "DJN88.s824",
+   "inNote": true,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "nec posse illum jure, intentatis extremis malis",
+   "source": "sed eundem per intentata extrema mala queant extroquere.",
+   "toUnit": "VII.7.3",
+   "reason": "The § holds the view Carmichael rejects, that a just victor may extort consent by threatening extreme evils.",
+   "links": [],
+   "citation": "J. N. & G. h. t. § 3.) hos ut in Imperium ejus consentiant a"
+  },
+  {
+   "id": 12527,
+   "unit": "II.16.15",
+   "at": [
+    [
+     "n0",
+     213,
+     312
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VIII.7.2",
+   "page": "DJN88.s977",
+   "inNote": true,
+   "label": "loose paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "omnium pactorum inter hostes, Belli statum non tollentium, naturalem obligationem videtur impugnare",
+   "source": "tamen circa illa, quæ statum belli relinquunt, neque ad eum tollendum spectant, res non omni caret dubio.",
+   "toUnit": "VIII.7.2",
+   "reason": "The § holds the view Carmichael rejects, doubting pacts that leave the state of war in place.",
+   "links": [],
+   "citation": "J. N. & G. L. VIII. C. VII. § 2. omnium pactorum inter hoste"
+  },
+  {
+   "id": 12528,
+   "unit": "II.16.17",
+   "at": [
+    [
+     "n0",
+     119,
+     242
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VIII.8.1",
+   "page": "DJN88.s982",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "si fortè injustâ vi fuerint extorta, nimis laxa est, & Humanæ Societatis paci haud satis amica, Philosophia Auctoris nostri",
+   "source": "Ergo verius videtur, eum, qui bello injusto petitus, postquam ad pacificam disceptationem sese obtulit, & bellum deprecatus est, ad iniquam pacem adigitur, nullo jure prohiberi, quo minus paci nondum impletæ exceptionem metus opponat",
+   "toUnit": "VIII.8.1",
+   "reason": "The § holds the view on peace extorted by unjust force that Carmichael criticises.",
+   "links": [],
+   "citation": "J. N. & G. Lib. VIII. Cap. VIII. § 1. Confer quæ annotavimus"
+  },
+  {
+   "id": 12529,
+   "unit": "II.17.8",
+   "at": [
+    [
+     "n3",
+     41,
+     79
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De iure naturae et gentium (1688)",
+   "locus": "VIII.10.1",
+   "page": "DJN88.s994",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "C",
+   "passage": "aliud Caput de Pactis Regum promiscuis",
+   "source": "REstat ut videamus de illis quæstionibus, quæ circa pacta regum promiscua agitari solent.",
+   "toUnit": "VIII.10.1",
+   "reason": "The whole chapter is cited for its subject. The citation names the whole chapter: the row points to its first §, since the viewer does not open a chapter heading.",
+   "links": [],
+   "citation": "J. N. & G. aliud Caput de Pactis Regum promiscuis, confer de"
+  }
+ ]
+}
