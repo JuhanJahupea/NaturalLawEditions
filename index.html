@@ -37,6 +37,17 @@ h2 .n{font-variant-numeric:tabular-nums;letter-spacing:0}
 .edl th.s{cursor:pointer;user-select:none}.edl th.s:hover{color:var(--fg)}
 .edl th[aria-sort]::after{content:" ▴";font-size:10px}.edl th[aria-sort=descending]::after{content:" ▾"}
 @media (max-width:760px){.edl .ly,.edl .vv,.edl th.ly,.edl th.vv{display:none}}
+/* collections: a filter above the editions, and tags on each line */
+.cf{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;align-items:baseline;margin:0 0 12px;font:13px var(--ui)}
+.cf .k{color:var(--mut);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.cf .bs{display:flex;flex-wrap:wrap;gap:5px}
+.cf button,.tg{font:12.5px var(--ui);color:var(--fg);background:none;border:1px solid var(--line);border-radius:14px;padding:1px 10px;cursor:pointer}
+.cf button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+.cf .n{color:var(--mut);font-variant-numeric:tabular-nums}.cf button[aria-pressed=true] .n{color:inherit}
+.cdesc{font:14px/1.5 var(--ui);color:var(--mut);margin:-4px 0 12px;max-width:680px}
+.edl .tgs{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.tg{font-size:11.5px;padding:0 8px;color:var(--mut);background:var(--soft);border-color:transparent}
+.tg.tr{color:var(--accent);background:var(--accent-soft)}.tg:hover{border-color:var(--accent)}
 /* reports */
 .filt{display:flex;gap:6px;margin:0 0 12px}
 .filt button{font:13px var(--ui);color:var(--fg);background:none;border:1px solid var(--line);border-radius:14px;padding:2px 11px;cursor:pointer}
@@ -71,6 +82,7 @@ footer{margin-top:48px;padding-top:12px;border-top:1px solid var(--line);font:13
     <nav><a href="#editions">Editions</a><a href="#reports">Reports and essays</a><a href="#issues">Issues</a><a href="#sources">Source texts</a><a href="https://github.com/JuhanJahupea/NaturalLawEditions">Repository</a></nav>
   </header>
   <section id="editions"><h2>Editions <span class="n" id="edN"></span></h2>
+    <div class="cf" id="cf" hidden></div><p class="cdesc" id="cdesc" hidden></p>
     <div class="edl"><table><thead id="edh"></thead><tbody id="eds"></tbody></table></div></section>
   <section id="reports"><h2>Reports and essays <span class="n" id="repN"></span></h2>
     <p class="sub">Data reports are built by a script from the reuse tables and are built again when the tables change. Essays make one argument from the editions and the secondary literature; each names the edition versions it rests on, and the list marks it when the data has changed since.</p>
@@ -101,18 +113,34 @@ const KIND={report:'Data report',essay:'Essay',findings:'Findings'};
   return {e,m,date:String(e.date),author:e.author||'',title:(e.short||e.title||'').replace(/\s*·\s*\d{4}$/,''),lang:LANG[e.lang]||e.lang||'',
    rows:tb.reduce((a,r)=>a+r.rows,0),src:tb.length,layers:(m.layers||[]).filter(l=>l.kind!=='reuse').map(l=>l.label),version:m.version||'',changed:m.changed||''}});
  const COLS=[['date','Date','d'],['author','Author','au'],['title','Edition','tt'],['lang','Language','lg'],['rows','Reuse rows','c'],['layers','Layers','ly'],['version','Version','vv']];
+ // collections (collections.json): a tradition for each edition, themes for some
+ const K=await fetch('collections.json').then(r=>r.json()).catch(()=>({collections:[]}));
+ const COL=(K.collections||[]).map(k=>({...k,editions:k.editions.filter(id=>M[id])})),byEd={};
+ COL.forEach(k=>k.editions.forEach(id=>(byEd[id]=byEd[id]||[]).push(k)));
+ ROW.forEach(r=>{r.cols=(byEd[r.e.id]||[]).sort((a,b)=>(a.kind==='tradition'?0:1)-(b.kind==='tradition'?0:1))});
+ let coll=new URLSearchParams(location.search).get('c')||'';if(!COL.some(k=>k.id===coll))coll='';
+ const setColl=c=>{coll=c;const q=new URLSearchParams(location.search);c?q.set('c',c):q.delete('c');
+  history.replaceState(null,'',location.pathname+(q.toString()?'?'+q:'')+location.hash);drawCols();drawEds()};
+ const drawCols=()=>{if(!COL.length)return;$('cf').hidden=false;
+  const grp=(kind,lab)=>`<span class="k">${lab}</span><span class="bs">`+(kind==='tradition'?`<button data-c="" aria-pressed="${!coll}">All <span class="n">${ROW.length}</span></button>`:'')+
+   COL.filter(k=>k.kind===kind).map(k=>`<button data-c="${esc(k.id)}" aria-pressed="${coll===k.id}" title="${esc(k.description||'')}">${esc(k.label)} <span class="n">${k.editions.length}</span></button>`).join('')+'</span>';
+  $('cf').innerHTML=grp('tradition','Tradition')+grp('theme','Theme');
+  const k=COL.find(k=>k.id===coll);$('cdesc').hidden=!k;$('cdesc').textContent=k?k.description||'':''};
+ $('cf').onclick=ev=>{const b=ev.target.closest('button');if(b)setColl(b.dataset.c===coll?'':b.dataset.c)};
+ $('eds').onclick=ev=>{const b=ev.target.closest('.tg');if(b){ev.preventDefault();setColl(b.dataset.c===coll?'':b.dataset.c);$('editions').scrollIntoView({block:'start'})}};
  let sortK='date',sortD=1;
  const drawEds=()=>{
-  const L=[...ROW].sort((a,b)=>{const x=a[sortK],y=b[sortK];const c=typeof x==='number'?x-y:Array.isArray(x)?x.length-y.length:String(x).localeCompare(String(y));return sortD*c||a.date.localeCompare(b.date)||a.e.id.localeCompare(b.e.id)});
+  const L=ROW.filter(r=>!coll||r.cols.some(k=>k.id===coll)).sort((a,b)=>{const x=a[sortK],y=b[sortK];const c=typeof x==='number'?x-y:Array.isArray(x)?x.length-y.length:String(x).localeCompare(String(y));return sortD*c||a.date.localeCompare(b.date)||a.e.id.localeCompare(b.e.id)});
   $('edh').innerHTML='<tr>'+COLS.map(([k,l,c])=>`<th class="s ${c}" data-k="${k}"${k===sortK?` aria-sort="${sortD>0?'ascending':'descending'}"`:''}>${l}</th>`).join('')+'</tr>';
   $('eds').innerHTML=L.map(r=>`<tr><td class="d">${esc(r.date)}</td><td class="au">${esc(r.e.authorShort||r.author)}</td>
-   <td><a class="ti" href="viewer/?ed=${encodeURIComponent(r.e.id)}" title="${esc(r.author)}, ${esc(r.e.title)}">${esc(r.title)}</a><span class="im">${esc(r.e.imprint||'')}</span></td>
+   <td><a class="ti" href="viewer/?ed=${encodeURIComponent(r.e.id)}" title="${esc(r.author)}, ${esc(r.e.title)}">${esc(r.title)}</a><span class="im">${esc(r.e.imprint||'')}</span>${r.cols.length?`<span class="tgs">${r.cols.map(k=>`<button class="tg${k.kind==='tradition'?' tr':''}" data-c="${esc(k.id)}" title="${esc(k.description||'')}">${esc(k.label)}</button>`).join('')}</span>`:''}</td>
    <td>${esc(r.lang)}</td>
    <td class="c${r.rows?'':' z'}" title="${r.src} source text${r.src===1?'':'s'}">${r.rows?num(r.rows):'·'}${r.src?` <span class="y">/ ${r.src}</span>`:''}</td>
    <td class="ly">${esc(r.layers.join(', '))}</td>
-   <td class="vv">${r.version?`v${esc(r.version)}`:''}${r.changed?` · ${esc(r.changed)}`:''}${r.e.status?`<br>${esc(r.e.status)}`:''}</td></tr>`).join('')};
+   <td class="vv">${r.version?`v${esc(r.version)}`:''}${r.changed?` · ${esc(r.changed)}`:''}${r.e.status?`<br>${esc(r.e.status)}`:''}</td></tr>`).join('');
+  $('edN').textContent=coll?`${L.length} of ${ROW.length}`:ROW.length};
  $('edh').onclick=ev=>{const th=ev.target.closest('th');if(!th)return;const k=th.dataset.k;if(k===sortK)sortD=-sortD;else{sortK=k;sortD=['rows','layers','version'].includes(k)?-1:1}drawEds()};
- drawEds();
+ drawCols();drawEds();
  // reports and essays
  const I=await fetch('reports/index.json').then(r=>r.json()).catch(()=>({reports:[]}));
  const R=[...(I.reports||[])].sort((a,b)=>String(b.date).localeCompare(String(a.date)));
