@@ -1,0 +1,91 @@
+{
+ "format": "nle-pass/1",
+ "edition": "sidney-discourses-1698",
+ "text": "grotius-de-jure-belli-1646",
+ "date": "2026-12-30",
+ "table": {
+  "pass": "editions/sidney-discourses-1698/passes/grotius-de-jure-belli-1646.json",
+  "steps": {
+   "S": "Shared wording: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/sid_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: quotation, borrowing, shared, phrase or noise; quotation and borrowing kept"
+  },
+  "description": "Sidney's quotations of Grotius, De iure belli ac pacis, read against the Latin of 1646. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Grotius)"
+ },
+ "rows": [
+  {
+   "id": 5000,
+   "unit": "II.7.5",
+   "at": [
+    [
+     "t",
+     1286,
+     1347
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (Amsterdam 1646)",
+   "locus": "I.4.13",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Rex partem habeat summi Imperii, partem Senatus, sive Populus",
+   "source": "rex partem habeat summi imperii, * partem alteram populus aut senatus",
+   "reason": "Sidney gives Grotius's Latin (De jure belli I.4.13) as the obstacle 'He finds', recast with 'Cum' and 'Senatus, sive Populus'.",
+   "links": [
+    [
+     "Grotius, De iure belli ac pacis I.4.13",
+     "?ed=grotius-de-jure-belli-1646#I.4.13"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.4.13"
+  },
+  {
+   "id": 5001,
+   "unit": "II.24.16",
+   "at": [
+    [
+     "t",
+     2059,
+     2118
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (Amsterdam 1646)",
+   "locus": "I.4.13",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "S",
+   "passage": "Regi in partem non suam involanti, vis just a opponi potest",
+   "source": "regi in partem non suam involanti, vis justa opponi poterit",
+   "reason": "Sidney names Grotius ('we may follow Grotius ... he says') and quotes De jure belli I.4.13, after paraphrasing the clause before it ('Ubi partem Imperii'). The quotation runs to 'opponi potest'.",
+   "links": [
+    [
+     "Grotius, De iure belli ac pacis I.4.13",
+     "?ed=grotius-de-jure-belli-1646#I.4.13"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.92,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.4.13"
+  }
+ ]
+}

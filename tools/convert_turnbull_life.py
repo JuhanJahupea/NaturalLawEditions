@@ -18,6 +18,12 @@ CIC_T = ('CIC', 'cicero-latin', 'Marcus Tullius Cicero', 'Speeches, rhetorical a
          'Perseus Digital Library (TEI, CC BY-SA 4.0); De legibus from The Latin Library (tools/transcription/latin_sources.py).')
 MIR_T = ('MIR39', 'turnbull-miracles-1739', 'George Turnbull', 'A Philosophical Enquiry concerning the Connexion betwixt the Doctrines and Miracles of Jesus Christ',
          'London 1739, 3rd ed.', '1739', 'en', 'The turnbull-miracles-1739 edition of this collection.', {'first': '1731'})
+CHANGES = {   # the variants layers: the readings of the earlier prints (a layer as Vattel's changes-1773)
+    MIR: {'id': 'changes-1731-1732', 'file': 'layers/changes-1731-1732.json', 'kind': 'variants', 'label': '1731 and 1732 editions', 'default': False,
+          'tooltip': 'The readings of the first edition (London 1731) and the second (London 1732), read on the page images. Green: the 1739 '
+                     'words that 1731 or 1732 has otherwise or has not; struck through: words of 1731 or 1732 that 1739 drops. The card names the print.',
+          'tag': '1739', 'otherTag': '1731/1732', 'otherLinkLabel': 'page of the earlier print',
+          'otherTitle': 'reading of 1731 or 1732 (the card names the print)'}}
 TEXTS = {   # per edition: (siglum, text id, author, title, imprint, date, lang, layer[, extra fields]): the texts of its reuse passes
     MIR: [CIC_T],
     CHR: [CIC_T, MIR_T],
@@ -98,7 +104,17 @@ def convert(ed):
     OUT = os.path.join(ROOT, 'editions', ed); DATA = data_path(ed)
     MAN = load(os.path.join(OUT, 'edition.json')); D = load(DATA)
     titles = {k: title(v) for k, v in D['titles'].items()}
-    X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'])
+    lf = os.path.join(OUT, CHANGES[ed]['file']) if ed in CHANGES else None
+    old = CHANGES[ed]['otherTitle'] if lf and os.path.exists(lf) else None
+    X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'], old)
+    if old:   # the marks of the changes layer (tools/transcription/mir_changes.py write) read back as the layer has them
+        L = load(lf); ids = {it['id'] for it in L['items']}
+        for it in L['items']:
+            assert X.var_at.get(it['id'], []) == it.get('at', []), (it['id'], X.var_at.get(it['id']), it.get('at'))
+            assert X.older.get(it['id'], []) == it.get('otherReadings', []), it['id']
+            assert X.whole.get(it['id'], []) == it.get('wholeNotes', []), it['id']
+        assert set(X.var_at) | set(X.older) | set(X.whole) <= ids
+    else: assert not X.var_at and not X.older
     write_text(ed, titles, X.units)
     T = TEXTS.get(ed, [])
     TX = [dict({'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]}, **(t[8] if len(t) > 8 else {}))
@@ -134,6 +150,8 @@ def convert(ed):
         if 'in the text and the notes.' in GL['description'] and where != 'the text and the notes':
             GL['description'] = GL['description'].replace('in the text and the notes.', 'in %s.' % where)
             with open(gf, 'w', encoding='utf-8') as f: json.dump(GL, f, ensure_ascii=False, separators=(',', ':'))
+    lay = [l for l in lay if l['id'] != CHANGES.get(ed, {}).get('id')]
+    if old: lay.append(dict(CHANGES[ed]))
     MAN['layers'] = lay
     with open(p, 'w', encoding='utf-8') as f: json.dump(MAN, f, ensure_ascii=False, indent=1); f.write('\n')
     print(ed, 'units', len(X.units), dict(collections.Counter(u['div'] for u in X.units)), 'pb', sum(len(u.get('pb', [])) for u in X.units),

@@ -1,0 +1,2514 @@
+{
+ "format": "nle-pass/1",
+ "edition": "locke-two-treatises-1764",
+ "text": "filmer-patriarcha-1680",
+ "date": "2026-12-30",
+ "table": {
+  "pass": "editions/locke-two-treatises-1764/passes/filmer-patriarcha-1680.json",
+  "steps": {
+   "S": "Shared wording: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/lok_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop",
+   "C": "Citation: Locke names the author and quotes his words; placed by hand (CITE in tools/transcription/lok_reuse.py)"
+  },
+  "description": "Locke's quotations of Filmer's Patriarcha in the First Treatise, read against the edition of 1680, whose pages he cites. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Filmer)"
+ },
+ "rows": [
+  {
+   "id": 1000,
+   "unit": "I.4",
+   "at": [
+    [
+     "t",
+     866,
+     1016
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "bravely vindicated the right of kings in most points, never thought of this, but with one consent admitted the natural liberty and equality of mankind",
+   "source": "bravely vindicated the Right of Kings in most Points, yet all of them, when they come to the Argument drawn from the Natural Liberty and Equality of Mankind",
+   "reason": "16 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.1"
+  },
+  {
+   "id": 1001,
+   "unit": "I.6",
+   "at": [
+    [
+     "t",
+     2968,
+     2996
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.10",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "natural right of regal power",
+   "source": "Natural Right of Regal Power",
+   "reason": "5 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.10"
+  },
+  {
+   "id": 1002,
+   "unit": "I.8",
+   "at": [
+    [
+     "t",
+     188,
+     298
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Not only Adam, but the succeeding patriarchs, had, by right of fatherhood, royal authority over their children",
+   "source": "not only Adam, but the succeeding Patriarchs had, by Right of Father-hood, Royal Authority over their Children",
+   "reason": "16 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.3"
+  },
+  {
+   "id": 1003,
+   "unit": "I.8",
+   "at": [
+    [
+     "t",
+     307,
+     561
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "This lordship which Adam by command had over the whole world, and by right descending from him the patriarchs did enjoy, was as large and ample as the absolute dominion of any monarch, which hath been since the creation, p. 13. Dominion of life and death",
+   "source": "This Lordship which Adam by Command had over the whole World, and by Right descending from him the Patriarchs did enjoy, was as large and ample as the Absolutest Dominion of any Monarch which hath been since the Creation: For Dominion of Life and Death",
+   "reason": "43 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.4"
+  },
+  {
+   "id": 1004,
+   "unit": "I.8",
+   "at": [
+    [
+     "t",
+     563,
+     595
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "making war, and concluding peace",
+   "source": "making War, and concluding Peace",
+   "reason": "5 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.4"
+  },
+  {
+   "id": 1005,
+   "unit": "I.8",
+   "at": [
+    [
+     "t",
+     604,
+     664
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Adam and the patriarchs had absolute power of life and death",
+   "source": "Adam and the Patriarchs had Absolute power of Life and Death",
+   "reason": "11 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.3"
+  },
+  {
+   "id": 1006,
+   "unit": "I.8",
+   "at": [
+    [
+     "t",
+     705,
+     752
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "succeed to the exercise of supreme jurisdiction",
+   "source": "succeed to the Exercise of Supreme Jurisdiction",
+   "reason": "7 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.8"
+  },
+  {
+   "id": 1007,
+   "unit": "I.8",
+   "at": [
+    [
+     "t",
+     761,
+     936
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "As kingly power is by the law of God, so it hath no inferior law to limit it; Adam was lord of all, p. 40. The father of a family governs by no other law, than by his own will",
+   "source": "as Kingly Power is by the Law of God, so it hath no inferiour Law to limit it.The Father of a Family Governs by no other Law than by his own Will",
+   "reason": "32 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.1"
+  },
+  {
+   "id": 1008,
+   "unit": "I.8",
+   "at": [
+    [
+     "t",
+     1008,
+     1061
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.2",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "jurisdiction of kings is so amply described by Samuel",
+   "source": "Jurisdiction of Kings is so amply described by Samuel",
+   "reason": "9 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.2"
+  },
+  {
+   "id": 1009,
+   "unit": "I.8",
+   "at": [
+    [
+     "t",
+     1427,
+     1811
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "The reason why laws have been also made by kings, was this; when kings were either busied with wars, or distracted with public cares, so that every private man could not have access to their persons, to learn their wills and pleasure, then were laws of necessity invented, that so every particular subject might find his prince’s pleasure decyphered unto him in the tables of his laws",
+   "source": "The reason why Laws have been also made by Kings, was this, when Kings were either busyed with Wars, or distracted with Publick Cares, so that every private man could not have accesse to their persons, to learn their Wills and Pleasure; then of necessity were Laws invented, that so every particular Subject might find his Prince's Pleasure decyphered unto him in the Tables of his Laws",
+   "reason": "61 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.5"
+  },
+  {
+   "id": 1010,
+   "unit": "I.8",
+   "at": [
+    [
+     "t",
+     1820,
+     1879
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "In a monarchy, the king must by necessity be above the laws",
+   "source": "in a Monarchy the King must of necessity be above the Laws",
+   "reason": "11 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.8"
+  },
+  {
+   "id": 1011,
+   "unit": "I.8",
+   "at": [
+    [
+     "t",
+     1889,
+     1975
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "A perfect kingdom is that, wherein the king rules all things according to his own will",
+   "source": "a perfect Kingdom is that wherein the King rules all things according to his Own Will",
+   "reason": "16 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.8"
+  },
+  {
+   "id": 1012,
+   "unit": "I.8",
+   "at": [
+    [
+     "t",
+     2012,
+     2117
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.11",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "laws are, or can be, any diminution of that general power, which kings have over their people by right of",
+   "source": "Laws are or can be any Diminution of that Natural Power which Kings have over their People, by right of",
+   "reason": "19 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.11"
+  },
+  {
+   "id": 1013,
+   "unit": "I.11",
+   "at": [
+    [
+     "t",
+     1427,
+     1637
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.10",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "To confirm this natural right of regal power, we find in the Decalogue, that the law which enjoyns obedience to kings, is delivered in the terms, Honour thy father, as if all power were originally in the father",
+   "source": "To confirm this Natural Right of Regal Power, we find in the Decalogue, That the Law which enjoyns Obedience to Kings, is delivered in the terms of Honour thy Father, as if all power were originally in the Father",
+   "reason": "38 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.10"
+  },
+  {
+   "id": 1014,
+   "unit": "I.12",
+   "at": [
+    [
+     "t",
+     296,
+     377
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "By conferring these proofs and reasons, drawn from the authority of the scripture",
+   "source": "BY conferring these Proofs and Reasons drawn from the Authority of the Scripture",
+   "reason": "13 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.1"
+  },
+  {
+   "id": 1015,
+   "unit": "I.12",
+   "at": [
+    [
+     "t",
+     543,
+     655
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "In these words we have an evident confession, viz. of Bellarmine, that creation made man prince of his posterity",
+   "source": "In these words we have an Evident Confession, that Creation made man Prince of his Posterity",
+   "reason": "16 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.3"
+  },
+  {
+   "id": 1016,
+   "unit": "I.20",
+   "at": [
+    [
+     "t",
+     945,
+     986
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "creation made man prince of his posterity",
+   "source": "Creation made man Prince of his Posterity",
+   "reason": "7 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.3"
+  },
+  {
+   "id": 1017,
+   "unit": "I.50",
+   "at": [
+    [
+     "t",
+     347,
+     454
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "not only Adam, but the succeeding patriarchs had by right of fatherhood royal authority over their children",
+   "source": "not only Adam, but the succeeding Patriarchs had, by Right of Father-hood, Royal Authority over their Children",
+   "reason": "16 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.3"
+  },
+  {
+   "id": 1018,
+   "unit": "I.50",
+   "at": [
+    [
+     "t",
+     485,
+     554
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "this subjection of children being the fountain of all regal authority",
+   "source": "this subjection of Children being the Fountain of all Regal Authority",
+   "reason": "11 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.4"
+  },
+  {
+   "id": 1019,
+   "unit": "I.60",
+   "at": [
+    [
+     "t",
+     165,
+     293
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.10",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "natural right of regal power, we find in the Decalogue, that the law which enjoins obedience to kings, is delivered in the terms",
+   "source": "Natural Right of Regal Power, we find in the Decalogue, That the Law which enjoyns Obedience to Kings, is delivered in the terms",
+   "reason": "22 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.10"
+  },
+  {
+   "id": 1020,
+   "unit": "I.66",
+   "at": [
+    [
+     "t",
+     21,
+     149
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.10",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "obedience to kings is delivered, says our author, in the terms, Honour thy father, as if all power were originally in the father",
+   "source": "Obedience to Kings, is delivered in the terms of Honour thy Father, as if all power were originally in the Father",
+   "reason": "17 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.10"
+  },
+  {
+   "id": 1021,
+   "unit": "I.67",
+   "at": [
+    [
+     "t",
+     1807,
+     1944
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "the right of kings, could not deny it, but admit with one consent the natural liberty and equality of mankind, for a truth unquestionable",
+   "source": "the Right of Kings in most Points, yet all of them, when they come to the Argument drawn from the Natural Liberty and Equality of Mankind, do with one consent admit it for a Truth unquestionable",
+   "reason": "15 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.1"
+  },
+  {
+   "id": 1022,
+   "unit": "I.67",
+   "at": [
+    [
+     "t",
+     2248,
+     2270
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "of this vast engine of",
+   "source": "of this vast Engine of",
+   "reason": "5 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.1"
+  },
+  {
+   "id": 1023,
+   "unit": "I.68",
+   "at": [
+    [
+     "t",
+     298,
+     388
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "of his children, so his children under him had a command and power over their own children",
+   "source": "of his Children, so his Children under him, had a Command and Power over their own Children",
+   "reason": "17 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.3"
+  },
+  {
+   "id": 1024,
+   "unit": "I.68",
+   "at": [
+    [
+     "t",
+     1316,
+     1364
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "but still with subordination to the first parent",
+   "source": "but still with subordination to the First Parent",
+   "reason": "8 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.3"
+  },
+  {
+   "id": 1025,
+   "unit": "I.69",
+   "at": [
+    [
+     "t",
+     134,
+     239
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "I see not then how the children of Adam, or of any man else, can be free from subjection to their parents",
+   "source": "I see not then how the Children of Adam, or of any man else can be free from subjection to their Parents",
+   "reason": "22 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.4"
+  },
+  {
+   "id": 1026,
+   "unit": "I.70",
+   "at": [
+    [
+     "t",
+     1522,
+     1557
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "royal authority over their children",
+   "source": "Royal Authority over their Children",
+   "reason": "5 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.3"
+  },
+  {
+   "id": 1027,
+   "unit": "I.71",
+   "at": [
+    [
+     "t",
+     1497,
+     1588
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "heirs to those first progenitors, who were at first the natural parents of the whole people",
+   "source": "Heirs to those first Progenitors, who were at first the Natural Parents of the whole People",
+   "reason": "16 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.8"
+  },
+  {
+   "id": 1028,
+   "unit": "I.77",
+   "at": [
+    [
+     "t",
+     42,
+     146
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "the three sons of Noah, who, as he says, p. 13. had the whole world divided amongst them by their father",
+   "source": "The three Sons of Noah had the whole World divided amongst them by their Father",
+   "reason": "15 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.5"
+  },
+  {
+   "id": 1029,
+   "unit": "I.77",
+   "at": [
+    [
+     "t",
+     191,
+     228
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "find the establishment of regal power",
+   "source": "find the Establishment of Regal Power",
+   "reason": "6 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.5"
+  },
+  {
+   "id": 1030,
+   "unit": "I.78",
+   "at": [
+    [
+     "t",
+     673,
+     807
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "either are, or are to be reputed, the next heirs to those first progenitors, who were at first the natural parents of the whole people",
+   "source": "either are, or are to be reputed the next Heirs to those first Progenitors, who were at first the Natural Parents of the whole People",
+   "reason": "25 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.8"
+  },
+  {
+   "id": 1031,
+   "unit": "I.78",
+   "at": [
+    [
+     "t",
+     1337,
+     1435
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.0",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "either fathers of their people, or heirs of such fathers, or usurpers of the right of such fathers",
+   "source": "either Fathers of their People, (8) Or Heirs of such Fathers, or Vsurpers of the Right of such Fathers",
+   "reason": "18 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.0"
+  },
+  {
+   "id": 1032,
+   "unit": "I.78",
+   "at": [
+    [
+     "t",
+     1837,
+     2092
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "It skills not which way kings come by their power, whether by election, donation, succession, or by any other means; for it is still the manner of the government by supreme power, that makes them properly kings, and not the means of obtaining their crowns",
+   "source": "It skills not which way Kings come by their Power, whether by Election, Donation, Succession, or by any other means; for it is still the manner of the Government by Supreme Power that makes them properly Kings, and not the means of obtaining their Crowns",
+   "reason": "45 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.8"
+  },
+  {
+   "id": 1033,
+   "unit": "I.104",
+   "at": [
+    [
+     "t",
+     503,
+     639
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.9",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "If Adam himself were still living, and now ready to die, it is certain that there is one man, and but one in the world, who is next heir",
+   "source": "If Adam himself were still living, and now ready to die, it is certain that there is One Man, and but One in the World who is next Heir",
+   "reason": "29 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.9"
+  },
+  {
+   "id": 1034,
+   "unit": "I.108",
+   "at": [
+    [
+     "t",
+     210,
+     458
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "This subjection of children, being the fountain of all regal authority, by the ordination of God himself; it follows, that civil power, not only in general, is by divine institution, but even the assignment of it, specifically to the eldest parents",
+   "source": "this subjection of Children being the Fountain of all Regal Authority, by the Ordination of God himself; It follows, that Civil Power not only in general is by Divine Institution, but even the Assignment of it specifically to the Eldest Parents",
+   "reason": "41 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.4"
+  },
+  {
+   "id": 1035,
+   "unit": "I.111",
+   "at": [
+    [
+     "t",
+     2101,
+     2157
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "such heirs are not only lords of their own children, but",
+   "source": "such Heirs are not only Lords of their own Children, but",
+   "reason": "11 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.8"
+  },
+  {
+   "id": 1036,
+   "unit": "I.112",
+   "at": [
+    [
+     "t",
+     38,
+     162
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "And therefore we find God told Cain of his brother Abel; his desire shall be subject unto thee, and thou shalt rule over him",
+   "source": "And therefore we find, that God told Cain of his Brother Abel, His Desires shall be subject unto thee, and thou shalt rule over him",
+   "reason": "23 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.8"
+  },
+  {
+   "id": 1037,
+   "unit": "I.113",
+   "at": [
+    [
+     "t",
+     19,
+     173
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Accordingly when Jacob bought his brother’s birth-right, Isaac blessed him thus; Be lord over thy brethren, and let the sons of thy mother bow before thee",
+   "source": "Accordingly, when Jacob bought his Brother's Birth-right, Isaac blessed him thus, Be Lord over thy Brethren, and let the Sons of thy Mother bow before thee",
+   "reason": "28 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.8"
+  },
+  {
+   "id": 1038,
+   "unit": "I.120",
+   "at": [
+    [
+     "t",
+     329,
+     453
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "That civil power not only in general is by divine institution, but even the assignment of it specially to the eldest parents",
+   "source": "that Civil Power not only in general is by Divine Institution, but even the Assignment of it specifically to the Eldest Parents",
+   "reason": "21 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.4"
+  },
+  {
+   "id": 1039,
+   "unit": "I.129",
+   "at": [
+    [
+     "t",
+     135,
+     260
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "This lordship which Adam by command had over the whole world, and by right descending from him, the patriarchs did enjoy, was",
+   "source": "This Lordship which Adam by Command had over the whole World, and by Right descending from him the Patriarchs did enjoy, was",
+   "reason": "22 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.4"
+  },
+  {
+   "id": 1040,
+   "unit": "I.129",
+   "at": [
+    [
+     "t",
+     337,
+     489
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "for dominion of life and death, says he, we find Judah the father pronounced sentence of death against Thamar his daughter in law for playing the harlot",
+   "source": "For Dominion of Life and Death, we find that Judah the Father pronounced Sentence of Death against Thamar his Daughter-in-law, for playing the Harlot",
+   "reason": "23 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.4"
+  },
+  {
+   "id": 1041,
+   "unit": "I.130",
+   "at": [
+    [
+     "t",
+     0,
+     197
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Touching war, we see that Abraham commanded an army of 318 soldiers of his own family, and Esau met his brother Jacob with 400 men at arms: for matter of peace, Abraham made a league with Abimelech",
+   "source": "Touching War, we see that Abram commanded an Army of 318 Souldiers of his own Family. And Esau met his Brother Jacob with 400 Men at Arms. For matter of Peace, Abraham made a League with Abimelech",
+   "reason": "33 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.4"
+  },
+  {
+   "id": 1042,
+   "unit": "I.134",
+   "at": [
+    [
+     "t",
+     306,
+     657
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.10",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "in the world, whether the prince be the supreme father of the people, or but the true heir to such a father, or come to the crown by usurpation or election, or whether some few or a multitude govern the common-wealth; yet still the authority that is in any one, or in many, or in all these, is the only right, and natural authority of a supreme father",
+   "source": "in the World, whether the Prince be the Supreme Father of the People, or but the true Heir of such a Father, or whether he come to the Crown by Usurpation, or by Election of the Nobles, or of the People, or by any other way whatsoever; or whether some Few or a Multitude govern the Commonwealth: yet still the Authority that is in any One, or in Many, or in All these, is the only Right and Natural Authority of a Supreme Father",
+   "reason": "65 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.10"
+  },
+  {
+   "id": 1043,
+   "unit": "I.136",
+   "at": [
+    [
+     "t",
+     383,
+     493
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "did enjoy, was as large and ample as the absolutest dominion of any monarch which hath been since the creation",
+   "source": "did enjoy, was as large and ample as the Absolutest Dominion of any Monarch which hath been since the Creation",
+   "reason": "20 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.4"
+  },
+  {
+   "id": 1044,
+   "unit": "I.137",
+   "at": [
+    [
+     "t",
+     88,
+     168
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "had over the whole world, by right descending from him, the patriarchs did enjoy",
+   "source": "had over the whole World, and by Right descending from him the Patriarchs did enjoy",
+   "reason": "14 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.4"
+  },
+  {
+   "id": 1045,
+   "unit": "I.137",
+   "at": [
+    [
+     "t",
+     208,
+     255
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Esau met his brother Jacob with 400 men at arms",
+   "source": "Esau met his Brother Jacob with 400 Men at Arms",
+   "reason": "9 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.4"
+  },
+  {
+   "id": 1046,
+   "unit": "I.138",
+   "at": [
+    [
+     "t",
+     81,
+     151
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "the flood, but after it, as the name patriarch doth in part prove. The",
+   "source": "the Flood, but after it, this Patriarchal Power did continue, as the very name Patriarch doth in part prove. The",
+   "reason": "12 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.5"
+  },
+  {
+   "id": 1047,
+   "unit": "I.138",
+   "at": [
+    [
+     "t",
+     680,
+     734
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "by right descending from him, the patriarchs did enjoy",
+   "source": "by Right descending from him the Patriarchs did enjoy",
+   "reason": "9 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.4"
+  },
+  {
+   "id": 1048,
+   "unit": "I.139",
+   "at": [
+    [
+     "t",
+     0,
+     124
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "The three sons of Noah had the world, says our author, divided amongst them by their father, for of them was the whole world",
+   "source": "The three Sons of Noah had the whole World divided amongst them by their Father; for of them was the whole World",
+   "reason": "20 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.5"
+  },
+  {
+   "id": 1049,
+   "unit": "I.141",
+   "at": [
+    [
+     "t",
+     12,
+     126
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Most of the civilest nations of the earth labour to fetch their original from some of the sons, or nephews of Noah",
+   "source": "Most of the Civilest Nations of the Earth labour to fetch their Original from some One of the Sons or Nephews of Noah",
+   "reason": "22 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.5"
+  },
+  {
+   "id": 1050,
+   "unit": "I.142",
+   "at": [
+    [
+     "t",
+     734,
+     918
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.6",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Howsoever the manner of this division be uncertain, yet it is most certain the division itself was by families from Noah and his children, over which the parents were heads and princes",
+   "source": "howsoever the manner of this Division be uncertain, yet it is most certain the Division it self was by Families from Noah and his Children, over which the Parents were Heads and Princes",
+   "reason": "31 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.6"
+  },
+  {
+   "id": 1051,
+   "unit": "I.143",
+   "at": [
+    [
+     "t",
+     28,
+     121
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "we must certainly find the establishment of royal power, throughout the kingdoms of the world",
+   "source": "we must certainly find the Establishment of Regal Power throughout the Kingdoms of the World",
+   "reason": "14 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.5"
+  },
+  {
+   "id": 1052,
+   "unit": "I.144",
+   "at": [
+    [
+     "t",
+     53,
+     298
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "were distinct families, which had fathers for rulers over them; whereby it appears, that even in the confusion, God was careful to preserve the fatherly authority, by distributing the diversity of languages according to the diversity of families",
+   "source": "were distinct Families, which had Fathers for Rulers over them; whereby it appears that even in the Confusion God was careful to preserve the Fatherly Authority, by distributing the diversity of Languages according to the diversity of Families",
+   "reason": "38 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.5"
+  },
+  {
+   "id": 1053,
+   "unit": "I.144",
+   "at": [
+    [
+     "t",
+     579,
+     683
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "These are the sons of Shem after their families, after their tongues in their lands, after their nations",
+   "source": "These are the Sons of Shem after their Families, after their Tongues, in their Lands, after their Nations",
+   "reason": "18 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.5"
+  },
+  {
+   "id": 1054,
+   "unit": "I.145",
+   "at": [
+    [
+     "t",
+     495,
+     582
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "were not confused multitudes without heads and governors, and at liberty to choose what",
+   "source": "were not Confused Multitudes, without Heads or Governours, and at Liberty to choose what",
+   "reason": "12 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.5"
+  },
+  {
+   "id": 1055,
+   "unit": "I.147",
+   "at": [
+    [
+     "t",
+     501,
+     551
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "God was careful to preserve the fatherly authority",
+   "source": "God was careful to preserve the Fatherly Authority",
+   "reason": "8 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.5"
+  },
+  {
+   "id": 1056,
+   "unit": "I.147",
+   "at": [
+    [
+     "t",
+     3688,
+     3752
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "was as large and ample as the absolutest dominion of any monarch",
+   "source": "was as large and ample as the Absolutest Dominion of any Monarch",
+   "reason": "12 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.4"
+  },
+  {
+   "id": 1057,
+   "unit": "I.148",
+   "at": [
+    [
+     "t",
+     184,
+     257
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.6",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "his empire, by seizing violently on the rights of other lords of families",
+   "source": "his Empire, by seizing violently on the Rights of other Lords of Families",
+   "reason": "13 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.6"
+  },
+  {
+   "id": 1058,
+   "unit": "I.148",
+   "at": [
+    [
+     "t",
+     995,
+     1048
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.6",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "And in this sense he may be said to be the author and",
+   "source": "And in this sense he may be said to be the Author and",
+   "reason": "13 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.6"
+  },
+  {
+   "id": 1059,
+   "unit": "I.150",
+   "at": [
+    [
+     "t",
+     55,
+     121
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.6",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "continued in Abraham, Isaac, and Jacob, until the Egyptian bondage",
+   "source": "continued in Abraham, Isaac, and Jacob, even until the Egyptian Bondage",
+   "reason": "10 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.6"
+  },
+  {
+   "id": 1060,
+   "unit": "I.150",
+   "at": [
+    [
+     "t",
+     143,
+     364
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "By manifest footsteps we may trace this paternal government unto the Israelites coming into Egypt, where the exercise of supreme patriarchal government was intermitted, because they were in subjection to a stronger prince",
+   "source": "By manifest Footsteps we may trace this Paternal Government unto the Israelites coming into AEgypt, where the Exercise of Supreme Patriarchal Jurisdiction was intermitted, because they were in subjection to a stronger Prince",
+   "reason": "31 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.7"
+  },
+  {
+   "id": 1061,
+   "unit": "I.151",
+   "at": [
+    [
+     "t",
+     13,
+     129
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "the exercise of supreme patriarchal government was intermitted, because they were in subjection to a stronger prince",
+   "source": "the Exercise of Supreme Patriarchal Jurisdiction was intermitted, because they were in subjection to a stronger Prince",
+   "reason": "16 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.7"
+  },
+  {
+   "id": 1062,
+   "unit": "I.152",
+   "at": [
+    [
+     "t",
+     1786,
+     1834
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "the exercise of supreme patriarchal jurisdiction",
+   "source": "the Exercise of Supreme Patriarchal Jurisdiction",
+   "reason": "6 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.7"
+  },
+  {
+   "id": 1063,
+   "unit": "I.154",
+   "at": [
+    [
+     "t",
+     1116,
+     1305
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "after the return of the Israelites out of bondage, God, out of a special care of them, chose Moses and Joshua successively to govern as princes in the place and stead of the supreme fathers",
+   "source": "After the Return of these Israelites out of Bondage, God out of a special Care of them, chose Moses and Josuah successively to govern as Princes in the Place and Stead of the Supreme Fathers",
+   "reason": "33 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.7"
+  },
+  {
+   "id": 1064,
+   "unit": "I.156",
+   "at": [
+    [
+     "t",
+     47,
+     80
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "God out of a special care of them",
+   "source": "God out of a special Care of them",
+   "reason": "8 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.7"
+  },
+  {
+   "id": 1065,
+   "unit": "I.157",
+   "at": [
+    [
+     "t",
+     23,
+     56
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "successively to govern as princes",
+   "source": "successively to govern as Princes",
+   "reason": "5 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.7"
+  },
+  {
+   "id": 1066,
+   "unit": "I.157",
+   "at": [
+    [
+     "t",
+     474,
+     519
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "in the place and stead of the supreme fathers",
+   "source": "in the Place and Stead of the Supreme Fathers",
+   "reason": "9 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.7"
+  },
+  {
+   "id": 1067,
+   "unit": "I.158",
+   "at": [
+    [
+     "t",
+     20,
+     113
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "and after them likewise for a time he raised up judges, to defend his people in time of peril",
+   "source": "and after them likewise for a time, he raised up Judges, to defend his People in time of Peril",
+   "reason": "19 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.7"
+  },
+  {
+   "id": 1068,
+   "unit": "I.159",
+   "at": [
+    [
+     "t",
+     21,
+     146
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "when God gave the Israelites kings, he re-established the ancient and prime right of lineal succession to paternal government",
+   "source": "when God gave the Israelites Kings, he reestablished the Antient and Prime Right of Lineal Succession to Paternal Government",
+   "reason": "16 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.7"
+  },
+  {
+   "id": 1069,
+   "unit": "I.160",
+   "at": [
+    [
+     "t",
+     222,
+     271
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "right of lineal succession to paternal government",
+   "source": "Right of Lineal Succession to Paternal Government",
+   "reason": "7 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.7"
+  },
+  {
+   "id": 1070,
+   "unit": "I.161",
+   "at": [
+    [
+     "t",
+     788,
+     847
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "and prime right of lineal succession to paternal government",
+   "source": "and Prime Right of Lineal Succession to Paternal Government",
+   "reason": "9 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.7"
+  },
+  {
+   "id": 1071,
+   "unit": "I.162",
+   "at": [
+    [
+     "t",
+     51,
+     220
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "made choice of any special person to be king, he intended that the issue also should have benefit thereof, as being comprehended sufficiently in the person of the father",
+   "source": "made choice of any special Person to be King, he intended that the Issue also should have benefit thereof, as being comprehended sufficiently in the Person of the Father",
+   "reason": "29 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.7"
+  },
+  {
+   "id": 1072,
+   "unit": "I.163",
+   "at": [
+    [
+     "t",
+     50,
+     182
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "made choice of any special person to be a king, he intended that the (I suppose he means his) issue also should have benefit thereof",
+   "source": "made choice of any special Person to be King, he intended that the Issue also should have benefit thereof",
+   "reason": "19 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.7"
+  },
+  {
+   "id": 1073,
+   "unit": "I.165",
+   "at": [
+    [
+     "t",
+     377,
+     419
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "careful to preserve the fatherly authority",
+   "source": "careful to preserve the Fatherly Authority",
+   "reason": "6 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.5"
+  },
+  {
+   "id": 1074,
+   "unit": "I.166",
+   "at": [
+    [
+     "t",
+     79,
+     122
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "choice of any special person to be king, he",
+   "source": "choice of any special Person to be King, he",
+   "reason": "9 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.7"
+  },
+  {
+   "id": 1075,
+   "unit": "I.167",
+   "at": [
+    [
+     "t",
+     31,
+     127
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "comprehended sufficiently in the person of the father, although the father only was named in the",
+   "source": "comprehended sufficiently in the Person of the Father, although the Father only was named in the",
+   "reason": "16 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.7"
+  },
+  {
+   "id": 1076,
+   "unit": "I.168",
+   "at": [
+    [
+     "t",
+     981,
+     1040
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "and prime right of lineal succession to paternal government",
+   "source": "and Prime Right of Lineal Succession to Paternal Government",
+   "reason": "9 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.7"
+  },
+  {
+   "id": 1077,
+   "unit": "I.169",
+   "at": [
+    [
+     "t",
+     267,
+     326
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "and prime right of lineal succession to paternal government",
+   "source": "and Prime Right of Lineal Succession to Paternal Government",
+   "reason": "9 words of Filmer's Patriarcha in runs of four or more, which Locke quotes.",
+   "links": [],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.7"
+  }
+ ]
+}

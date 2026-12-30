@@ -33,6 +33,14 @@ Locke, Sidney and Tyrrell quote Filmer at length and answer him passage by passa
 | 2168 | Tyrrell, *Patriarcha non monarcha* | 1681 | 564 KB |
 | 869 | Hobbes, *Leviathan* | 1651 | 1.5 MB |
 
+#### Wave 1 editions
+
+| Edition | Status |
+|---|---|
+| `filmer-patriarcha-1680` | Working edition 1.0, 2026-12-30, of the first edition. Text: the EEBO-TCP keyed text A41308 (Davis); 70 keying slips corrected on the page images; the Greek read (7 places); the erratum applied. 53 units. Layer "1685 edition": Bohun's edition against this text, 204 items (read by Claude Sonnet, checked by Claude Opus). Reuse: Filmer's other tracts (`filmer-tracts-1679`, 43 rows, derivative), Bellarmine *De laicis* (14), Suárez *De legibus* (13), each with how Filmer's English renders the Latin (2 rows alter it). 12 divergences. Glosses: 30. |
+| `locke-two-treatises-1764` | Working edition 1.0, 2026-12-30. The OLL text (London 1764, Hollis) checked against three copies of 1764 (OCR and page images): 24 slips of the XML corrected; the Greek and Hebrew set as printed; 420 units, 11 notes, 385 page breaks. Changes layer: the keyed text of 1690 (EEBO-TCP A48901, 5 keying slips corrected on the film) against 1764, dated by the OCR of 1694, 1698 and 1713; 818 items. Reuse 155: Filmer's *Patriarcha* 78, his other tracts 59, Hooker's *Laws* 16 (new source text `hooker-laws-1888`), Grotius 2. Divergences 59 (34 *Patriarcha*, 25 other tracts). Glosses 31 (Latin 19, French 1, Greek 3, Hebrew 8). Mackintosh's *Letter to Pitt* points its 5 Locke rows here. |
+| `sidney-discourses-1698` | Working edition 1.0, 2026-12-30, of the first edition. Text: the EEBO-TCP keyed text (A60214, CC0), not West's modernized text (OLL title 223). It was checked word by word against West's text and the OCR of the 1698 film; the 438 places where the keyed text disagrees with both were read on the page images by Claude Sonnet and Claude Opus. 235 keying slips corrected, the 20 illegible stretches read or supplied, the 10 errata applied (corrections layer 263); 59 doubtful places kept as keyed and listed. Toland's preface kept; West's trial passage left out. 759 units, 358 notes. No changes layer: 1704 and 1763 are not Sidney's revisions. Reuse 141: Filmer's *Patriarcha* 122, Filmer's other tracts 1, Hooker 6, Grotius 8, Seneca 3, Cicero 1. 75 divergences (*Patriarcha* 59, Filmer's tracts 9, Grotius 3, Bellarmine 3, Suárez 1). Glosses 304 (Latin 293, French 8, Spanish 2, Italian 1). |
+
 ### Wave 2: the Revolution controversy, 1789–1791
 
 Each work answers Burke's *Reflections*, which is a source text already (`burke-reflections-1790`). Mackintosh's *Vindiciae* is an edition.

@@ -1,0 +1,214 @@
+{
+ "format": "nle-edition/1",
+ "id": "locke-two-treatises-1764",
+ "version": "1.0",
+ "changed": "2026-12-29",
+ "author": "John Locke",
+ "title": "Two Treatises of Government. In the Former the False Principles and Foundation of Sir Robert Filmer and his Followers are Detected and Overthrown. The Latter is an Essay concerning the True Original Extent and End of Civil Government",
+ "short": "Two Treatises of Government · 1764",
+ "imprint": "London: A. Millar, H. Woodfall, I. Whiston and B. White, and others, 1764 (\"London printed MDCLXXXVIIII; reprinted, the sixth time\"). Edited by Thomas Hollis",
+ "date": "1764",
+ "lang": "en",
+ "witness": {
+  "copy": "The John Carter Brown Library copy, archive.org twotreatisesofgo00lock_0 (page links). Checked against the ECCO film of the British Library copy (bim_eighteenth-century_two-treatises-of-governm_locke-john_1764), the York University copy (ytwotreatisesofg00lockuoft), and the page images of the copy the XML was keyed from (the Online Library of Liberty PDF, title 222, from the library of the United Presbyterian College).",
+  "contents": "The title page; Thomas Hollis's note on the text on its verso; the half-title; the preface; the contents of Books I and II; Book I, Of Government (the First Treatise, §§ 1–169, pp. 1–191); Book II, Of Civil-Government (the Second Treatise, §§ 1–243, pp. 193–416). The frontispiece portrait is not given.",
+  "note": "Hollis's edition, the first to print Locke's last corrections: \"collated with the first three Editions\" and corrected from the copy Locke gave Pierre Coste, now at Christ's College, Cambridge. The front pages carry no numbers in the print; they are counted in brackets from the title page ([1]–[10]). The print gives the paragraph between I §§ 158 and 160 no number (here I.159), and prints II § 241 as \"§. 141.\"; both stand as printed. Misprints of the print are kept (\"governwent\", II.1)."
+ },
+ "transcription": "The keyed text of the Online Library of Liberty (Liberty Fund, title 222, Locke_0057.xml), with its page breaks of 1764. Small capitals as capitals. Checked word by word against the OCR of three copies of 1764 (tools/transcription/lok_qc.py); the places where the copies or a non-word screen disagree with the text were read on the page images.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Adv",
+   "label": "Note on this edition",
+   "chapterTitle": "Note on this edition (Thomas Hollis)",
+   "unitLabel": "Note on this edition",
+   "unitMark": "",
+   "cite": "{prefix}, Hollis's note on the text{page}."
+  },
+  {
+   "key": "HT",
+   "label": "Half-title",
+   "chapterTitle": "Half-title",
+   "unitLabel": "Half-title",
+   "unitMark": "",
+   "cite": "{prefix}, half-title{page}."
+  },
+  {
+   "key": "Pref",
+   "label": "Preface",
+   "chapterTitle": "Preface",
+   "unitLabel": "Pref. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "CnI",
+   "label": "Contents of Book I",
+   "chapterTitle": "Contents of Book I",
+   "unitLabel": "Contents of Book I",
+   "unitMark": "",
+   "cite": "{prefix}, contents of Book I{page}."
+  },
+  {
+   "key": "CnII",
+   "label": "Contents of Book II",
+   "chapterTitle": "Contents of Book II",
+   "unitLabel": "Contents of Book II",
+   "unitMark": "",
+   "cite": "{prefix}, contents of Book II{page}."
+  },
+  {
+   "key": "I",
+   "label": "Book I",
+   "chapters": true,
+   "unitLabel": "I § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, book I (First Treatise), chap. {chap}, § {n}{unnum}{page}."
+  },
+  {
+   "key": "II",
+   "label": "Book II",
+   "chapters": true,
+   "unitLabel": "II § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, book II (Second Treatise), chap. {chap}, § {n}{unnum}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "editions",
+   "file": "layers/editions.json",
+   "kind": "variants",
+   "label": "1690 edition",
+   "default": false,
+   "tooltip": "The readings of the first edition (1690) where this text (1764) differs, dated by the editions of 1694, 1698 and 1713. Green: the 1764 words a change concerns; struck through: words of 1690 that 1764 drops.",
+   "tag": "1764",
+   "otherTag": "1690",
+   "otherLinkLabel": "1690 page",
+   "otherTitle": "reading of 1690"
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Locke rejects, corrects or qualifies what Filmer holds in the passage he answers. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Locke answers this otherwise than Filmer",
+   "sourceTag": "Filmer",
+   "baseTag": "Locke",
+   "family": "F"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin, Greek, Hebrew and French in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "viewer": {
+  "brand": "Locke, Two Treatises of Government · 1764",
+  "start": "I.1",
+  "searchPlaceholder": "Search, or go to I 23, II 27, pref 2",
+  "unitsWord": "§§",
+  "chapterWord": "Chap.",
+  "unnumberedLabel": "no § number in the print",
+  "unnumberedTitle": "The print gives this paragraph no § number: it stands between §§ 158 and 160 of Book I. The 1690 edition and later editions number it § 159.",
+  "citeUnnumbered": " (unnumbered in 1764)",
+  "citePrefix": "Locke, Two Treatises of Government (London 1764)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/twotreatisesofgo00lock_0/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page of 1764 (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "L64": {
+    "label": "1764",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/twotreatisesofgo00lock_0/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:1|I|1st|first|FT|1T|T1)(?:\\s*tr(?:eatise)?\\.?)?[\\s.,§]+(\\d+)$",
+    "id": "I.{1}"
+   },
+   {
+    "re": "^(?:b(?:ook)?\\.?\\s*)?(?:2|II|2nd|second|ST|2T|T2)(?:\\s*tr(?:eatise)?\\.?)?[\\s.,§]+(\\d+)$",
+    "id": "II.{1}"
+   },
+   {
+    "re": "^pref(?:ace)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Pref.{1}"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   },
+   {
+    "re": "^(?:note|hollis|adv)",
+    "id": "Adv.1"
+   },
+   {
+    "re": "^half",
+    "id": "HT"
+   },
+   {
+    "re": "^(?:contents?|cn)\\s*(?:1|I)$",
+    "id": "CnI"
+   },
+   {
+    "re": "^(?:contents?|cn)\\s*(?:2|II)$",
+    "id": "CnII"
+   }
+  ]
+ },
+ "reuse": {
+  "baseTag": "Locke",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "F",
+    "label": "Filmer",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c",
+    "sourceLabel": "source (Filmer)"
+   },
+   {
+    "key": "T",
+    "label": "Filmer, other tracts",
+    "color": "#6a4c93",
+    "dark": "#c2a8e8",
+    "sourceLabel": "source (Filmer)"
+   },
+   {
+    "key": "H",
+    "label": "Hooker",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0",
+    "sourceLabel": "source (Hooker)"
+   },
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea",
+    "sourceLabel": "source (Grotius)"
+   }
+  ]
+ }
+}

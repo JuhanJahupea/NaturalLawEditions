@@ -76,3 +76,11 @@ Not in the table: the reuse readers of version 1.2 (22 agents: Claude Sonnet 16,
 - Rows on the 1684 additions: 8 stand on an addition, 2 more touch one. They are counted, not marked: Thomasius wrote after 1684.
 - Converter: DJN88 in TEXTS. `tools/link_editions.py --to pufendorf-de-jure-naturae-1688` changed no table of another edition. It set the toUnit of 4 short rows to another § by the 5-letter share (the rows have no page id). The converter, run last, puts back the pass's toUnit; the table has no toScore.
 - Not done: divergences against DJN. A screen would need a `--djn` mode in `tho_div.py`, like `hei_div.py --djn`. It would take the DJN §§ of the pass rows and the §§ nearest by vocabulary, and cut each DJN § around the matched passage: 458 DJN §§ are longer than the 3,000-character cut. It would also need a rule for the 20 *De officio* divergences, 10 of whose §§ have DJN rows. Estimate: 400-550 pairs, 35-45 screen batches (Claude Sonnet, about $2-4), 50-80 flagged pairs in 7-10 verify batches (Claude Opus, about $4-6).
+
+## Ahnert and the 1730 Latin (2026-12-30, version 1.3)
+
+- Collation of 1730 (both archive.org copies, ABBYY OCR) with 1688: `python3 -I tools/transcription/tho_changes.py collate` (work/tho_changes/collate.json; downloads in work/tho1694/, work/tho1730a/, work/tho1730b/).
+- Flags: `python3 -I tools/transcription/tho_ahnert.py prep` (18 items, Claude Opus, `THO_AHNERT_PROMPT.md`), then `apply --write`: it adds the reader's sentence to each flag where Ahnert follows 1730 (sure), and the notes 124 and 136 to the layer's `source`. It edits `layers/english.json` in place and can be run again. Do not run `en_align_tho.py`.
+- Round 2: `tho_ahnert.py prep2` (the two doubtful flags, I.1.16 and II.1.148, on whole 1730 pages).
+- Build order for this edition: `export_tr.py`, `tho88_data.py work/tho/tho88_data.json`, `convert_thomasius_institutiones_1688.py work/tho/tho88_data.json`, `tho_ahnert.py apply --write`.
+

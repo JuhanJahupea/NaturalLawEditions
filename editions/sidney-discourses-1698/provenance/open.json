@@ -1,0 +1,1236 @@
+{
+ "format": "nle-open/1",
+ "edition": "sidney-discourses-1698",
+ "description": "The places of the quality check (tools/transcription/sid_qc.py) where the keyed text of the TCP stays with a doubt: the two readings of the page image disagree, both are unsure, the only reading is unsure, or the place was not on the crop. keyed: the TCP words; sonnet, opus: [reading, sure]. Then the title page and the preface (pref): the differences that only one reader gave, or gave as unsure. Written by tools/transcription/sid_qc_resolve.py. Then the divergence items kept at confidence 0.5, the lowest kept (divergences): the reader judged them with the least certainty. Written by tools/transcription/sid_div.py write --write.",
+ "places": [
+  {
+   "id": "Q024",
+   "unit": "I.16.7",
+   "part": "t",
+   "page": "38",
+   "keyed": "Wise",
+   "context": "sferred to Tiberius, either through the malice of Octavius, or the fraud of his ⟦Wise⟧; a wet Blanket laid over his face, and a few corrupted Soldiers could invest Ca",
+   "sonnet": [
+    "Wife",
+    true
+   ],
+   "opus": [
+    "Wise",
+    false
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "the third letter looks like long s (Wise, misprint for Wife), unlike the crossed f of 'fraud' and 'of' just before it; a faint crossbar cannot be ruled out"
+   ]
+  },
+  {
+   "id": "Q037",
+   "unit": "I.19.5",
+   "part": "t",
+   "page": "51",
+   "keyed": "lectarum",
+   "context": "nius the Censor chusing Q. Fabius Maximus to that Honour, gave for a reason, Se ⟦lectarum⟧ Q. Fabium Maximum, quem tum Principem Romanae Civitatis esse, vel Annibale judi",
+   "sonnet": [
+    "lectarum",
+    false
+   ],
+   "opus": [
+    "lecturum",
+    true
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "the letter after the ct ligature looks like italic a, but could be u (lecturum)",
+    "Se lecturum (ct ligature); not lectarum"
+   ]
+  },
+  {
+   "id": "Q040",
+   "unit": "I.20.5",
+   "part": "t",
+   "page": "56",
+   "keyed": "Vsurpation",
+   "context": "s People, or the true Heir of such a Father; or whether he come to the Crown by ⟦Vsurpation⟧, or Election of the Nobles or People, or by any other way whatsoever, &c. it is",
+   "sonnet": [
+    "Usurpation",
+    true
+   ],
+   "opus": [
+    "Vsurpation",
+    true
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "initial is the round-bottomed italic capital, read as U",
+    "italic V"
+   ]
+  },
+  {
+   "id": "Q042",
+   "unit": "I.20.6",
+   "part": "t",
+   "page": "57",
+   "keyed": "Vrbs",
+   "context": "r care of most pious Fathers. Tacitus sadly describes the state of his Country, ⟦Vrbs⟧ incendiis vastata, consumptis antiquissimis delubris, ipso Capitolio Civium man",
+   "sonnet": [
+    "Urbs",
+    true
+   ],
+   "opus": [
+    "Vrbs",
+    true
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "initial is the round-bottomed italic capital, read as U"
+   ]
+  },
+  {
+   "id": "Q043",
+   "unit": "I.20.6",
+   "part": "t",
+   "page": "57",
+   "keyed": "Vrbe",
+   "context": "ae; magna Adulteria; plenum Exiliis mare; infecti caedibus scopuli; atrocius in ⟦Vrbe⟧ saevitum; Nobilitas, opes, omissi vel gesti honores pro crimine, & ob virtutes ",
+   "sonnet": [
+    "Urbe",
+    true
+   ],
+   "opus": [
+    "Vrbe",
+    true
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "initial is the round-bottomed italic capital, read as U"
+   ]
+  },
+  {
+   "id": "Q054",
+   "unit": "II.4.6",
+   "part": "t",
+   "page": "73",
+   "keyed": "juvcntutis",
+   "context": "cevola, when he was apprehended by Porsenna, say, Trecenti conjuravimus Romanae ⟦juvcntutis⟧ Principes; which was never otherwise understood, than of such young Citizens as",
+   "sonnet": [
+    "juventutis",
+    true
+   ],
+   "opus": [
+    "juvcntutis",
+    false
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "third letter after juv looks like c; could be a broken or faint e"
+   ]
+  },
+  {
+   "id": "Q055",
+   "unit": "II.4.11",
+   "part": "t",
+   "page": "74",
+   "keyed": "Grandsather",
+   "context": "se the Son cannot tell whether he should obey his Father, Grandfather, or Great-⟦Grandsather⟧, and cannot be equally subject to them all; most especially, when they live in ",
+   "sonnet": [
+    "Grandfather",
+    true
+   ],
+   "opus": [
+    "Grandsather",
+    false
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "letter after d looks like long s with no crossbar visible; could be f with a faint bar (Grandfather on the line above clearly has f)"
+   ]
+  },
+  {
+   "id": "Q063",
+   "unit": "II.5.12",
+   "part": "n2",
+   "page": "81",
+   "keyed": "Gail",
+   "context": "⟦Gail⟧. Malms. Polid.",
+   "sonnet": [
+    "Guil",
+    false
+   ],
+   "opus": [
+    "Gail",
+    false
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "the u is broken or faint",
+    "second letter faint/broken; looks like a, could be a damaged u (Guil.)"
+   ]
+  },
+  {
+   "id": "Q065",
+   "unit": "II.5.12",
+   "part": "n7",
+   "page": "81",
+   "keyed": "Ingulf",
+   "context": "⟦Ingulf⟧.",
+   "sonnet": [
+    "Irgulf",
+    false
+   ],
+   "opus": [
+    "Irgulf",
+    false
+   ],
+   "why": "both readings not sure",
+   "notes": [
+    "marginal note on page 82; the second letter looks like r, possibly a broken n",
+    "marginal note on page 82 (not 81), beside 'omni populo: And another, Omnium Electione in Edwardum concordatur'; the second letter looks like r, but it could be an n with a broken or faint right stroke"
+   ]
+  },
+  {
+   "id": "Q080",
+   "unit": "II.7.13",
+   "part": "t",
+   "page": "92",
+   "keyed": "solly",
+   "context": " not the greatest or strongest. 'Tis far more easy to find a Remedy against the ⟦solly⟧ of a Child (if the State be well regulated) than the more rooted Vices of grown",
+   "sonnet": [
+    "folly",
+    false
+   ],
+   "opus": [
+    "folly",
+    false
+   ],
+   "why": "both readings not sure",
+   "notes": [
+    "the crossbar of the f is faint; could be taken for long s",
+    "first letter faint and broken at the top; can't tell whether it is f or long s"
+   ]
+  },
+  {
+   "id": "Q087",
+   "unit": "II.10.1",
+   "part": "t",
+   "page": "102",
+   "keyed": "sound",
+   "context": "ial, brought forth and slain. But he dos withal confess, that if no such man be ⟦sound⟧, there is no natural King: All the Prerogatives belonging to him vanish, for wa",
+   "sonnet": [
+    "found",
+    true
+   ],
+   "opus": [
+    "sound",
+    false
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "first letter looks like long s (no crossbar visible on the right), i.e. a misprint for found; a faint f-bar can't be ruled out"
+   ]
+  },
+  {
+   "id": "Q091",
+   "unit": "II.11.10",
+   "part": "t",
+   "page": "108",
+   "keyed": "Wise",
+   "context": "oward. His Successors did not differ from him: When they had killed his Mother, ⟦Wise⟧ and Children, they exercised their fury against one another; and tearing the Ki",
+   "sonnet": [
+    "Wife",
+    true
+   ],
+   "opus": [
+    "Wise",
+    false
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "the tall letter looks like long s (Wiſe, a misprint for Wife); a faint f-crossbar can't be ruled out"
+   ]
+  },
+  {
+   "id": "Q102",
+   "unit": "II.13.3",
+   "part": "t",
+   "page": "117",
+   "keyed": "Inauspitati",
+   "context": "e, as to look upon themselves to have something of divine, and the others to be ⟦Inauspitati⟧ or prophane, and brought the City into danger by that division; nor to make the",
+   "sonnet": [
+    "Inauspitati",
+    false
+   ],
+   "opus": [
+    "Inauspicati",
+    false
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "the letter after 'Inauspi' looks like t, but the italic is blurred and c is not wholly excluded",
+    "the letter after 'Inauspi' is blurred in the film; it looks like c, but t (as keyed) is possible"
+   ]
+  },
+  {
+   "id": "Q121",
+   "unit": "II.18.9",
+   "part": "t",
+   "page": "143",
+   "keyed": "Melius",
+   "context": " fighting without order: Two Legions were decimated by Appius Claudius: Spurius ⟦Melius⟧ refusing to appear before the Dictator, was killed by Servilius Ahala General o",
+   "sonnet": [
+    "Melins",
+    false
+   ],
+   "opus": [
+    "Melius",
+    true
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "the fifth letter looks like an n (turned u) rather than u; u/n in doubt"
+   ]
+  },
+  {
+   "id": "Q128",
+   "unit": "II.21.2",
+   "part": "n0",
+   "page": "154",
+   "keyed": "Au",
+   "context": "Tacit. ⟦Au⟧. l. 1.",
+   "sonnet": [
+    "",
+    false
+   ],
+   "opus": [
+    "",
+    false
+   ],
+   "why": "not found on the crop",
+   "notes": [
+    "the note is not visible on the crop, which shows only body text with no marginal or foot note",
+    "the marginal note 'Tacit. Au. l. 1.' is not on the crop; the margin beside these lines is blank"
+   ]
+  },
+  {
+   "id": "Q132",
+   "unit": "II.21.5",
+   "part": "t",
+   "page": "156",
+   "keyed": "Figleave",
+   "context": " speak, nor the Government Monarchical, but Aristocratical. These are imperfect ⟦Figleave⟧ coverings of Nakedness. It was in vain to give good counsel to Sardanapalus; an",
+   "sonnet": [
+    "Figleave",
+    true
+   ],
+   "opus": [
+    "Fig-leave",
+    true
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "divided at the line end as Fig- / leave",
+    "hyphenated across the line break (Fig- / leave); you cannot tell whether the hyphen belongs to a compound or only to the line break"
+   ]
+  },
+  {
+   "id": "Q149",
+   "unit": "II.23.5",
+   "part": "t",
+   "page": "167",
+   "keyed": "Amiloar, Hannibal, Asdrubal",
+   "context": " pleased, they did chuse Camillus, Corvinus, Torquatus, Fabius, Rullus, Scipio, ⟦Amiloar, Hannibal, Asdrubal⟧, Pelopidas, Epaminondas, Pericles, Aristides, Themistocles, Phocion, Alcibiades",
+   "sonnet": [
+    "Amiloar, Hannibal, Asdrubal",
+    false
+   ],
+   "opus": [
+    "Amilcar, Hannibal, Asdrubal",
+    false
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "the fifth letter of Amiloar looks like o but may be a c filled with ink",
+    "heavily inked page; fourth letter of Amilcar seems c but could be o"
+   ]
+  },
+  {
+   "id": "Q155",
+   "unit": "II.24.20",
+   "part": "t",
+   "page": "178",
+   "keyed": "seared",
+   "context": "curr'd the general hatred of the people by the wickedness of his Government, he ⟦seared⟧ revenge; and endeavouring to destroy those he seared (that is the City) he migh",
+   "sonnet": [
+    "feared",
+    false
+   ],
+   "opus": null,
+   "why": "one reading, not sure",
+   "notes": [
+    "f or long s: seems to have the f bar, unlike 'seared' in the next line"
+   ]
+  },
+  {
+   "id": "Q156",
+   "unit": "II.24.20",
+   "part": "t",
+   "page": "178",
+   "keyed": "seared",
+   "context": "ness of his Government, he seared revenge; and endeavouring to destroy those he ⟦seared⟧ (that is the City) he might easily have accomplish'd his work, if the judgment ",
+   "sonnet": [
+    "seared",
+    false
+   ],
+   "opus": null,
+   "why": "the reader confirms the keyed text, not sure",
+   "notes": [
+    "first letter looks like long s (nub on the left only); sense asks f"
+   ]
+  },
+  {
+   "id": "Q158",
+   "unit": "II.24.21",
+   "part": "t",
+   "page": "179",
+   "keyed": "sase",
+   "context": "f this were the condition of men living under Government, Forests would be more ⟦sase⟧ than Cities; and 'twere better for every man to stand in his own defence, than ",
+   "sonnet": [
+    "safe",
+    false
+   ],
+   "opus": null,
+   "why": "one reading, not sure",
+   "notes": [
+    "third letter seems to be f, bar is slight"
+   ]
+  },
+  {
+   "id": "Q160",
+   "unit": "II.24.27",
+   "part": "t",
+   "page": "183",
+   "keyed": "seel",
+   "context": "ed as a fit instrument for such a purpose. It was thought that those who should ⟦seel⟧ the effects of his Pride, Cruelty, and Lust, would look upon the Death of Augus",
+   "sonnet": [
+    "seel",
+    false
+   ],
+   "opus": null,
+   "why": "the reader confirms the keyed text, not sure",
+   "notes": [
+    "first letter looks like long s; f with a weak bar is possible; sense asks f"
+   ]
+  },
+  {
+   "id": "Q162",
+   "unit": "II.24.27",
+   "part": "t",
+   "page": "183",
+   "keyed": "sell",
+   "context": "cording to their number, or his passion. These either destroy'd one another, or ⟦sell⟧ under the Sword of a third who had the fortune of their Father, the greatest pa",
+   "sonnet": [
+    "sell",
+    false
+   ],
+   "opus": null,
+   "why": "the reader confirms the keyed text, not sure",
+   "notes": [
+    "first letter looks like long s; f with a weak bar is possible; sense asks f"
+   ]
+  },
+  {
+   "id": "Q167",
+   "unit": "II.24.45",
+   "part": "n0",
+   "page": "196",
+   "keyed": "Bachan",
+   "context": "⟦Bachan⟧. de reb Scot.",
+   "sonnet": [
+    "Buchan",
+    false
+   ],
+   "opus": [
+    "Buchan",
+    false
+   ],
+   "why": "both readings not sure",
+   "notes": [
+    "marginal note; the B is poorly inked and looks like E",
+    "marginal note; first letter faint and looks like E (B with weak bowls); u broken, looks like ii"
+   ]
+  },
+  {
+   "id": "Q171",
+   "unit": "II.25.1",
+   "part": "t",
+   "page": "200",
+   "keyed": "sound",
+   "context": " which principally induced him to renounce the Empire, was the impossibility he ⟦sound⟧ of defending himself against those that were in credit with him, who daily betr",
+   "sonnet": [
+    "sound",
+    false
+   ],
+   "opus": null,
+   "why": "the reader confirms the keyed text, not sure",
+   "notes": [
+    "first letter looks like long s; f with a weak bar is possible; sense asks f"
+   ]
+  },
+  {
+   "id": "Q177",
+   "unit": "II.28.1",
+   "part": "t",
+   "page": "215",
+   "keyed": "sar",
+   "context": "uty so slackly and meanly: But 'tis strange that Tacitus, and others, should so ⟦sar⟧ overlook the Reason, and so grosly mistake the matter of Fact, as not only to s",
+   "sonnet": [
+    "sar",
+    false
+   ],
+   "opus": [
+    "sar",
+    false
+   ],
+   "why": "both readers confirm the keyed text, not sure",
+   "notes": [
+    "first letter looks like long s; f with a weak bar is possible; sense asks f",
+    "first letter looks like long s (same as in the preceding so), no visible crossbar; could be an f with a broken bar"
+   ]
+  },
+  {
+   "id": "Q179",
+   "unit": "II.28.3",
+   "part": "t",
+   "page": "218",
+   "keyed": "Imployments",
+   "context": "will cease; and no man caring to render himself or his Children worthy of great ⟦Imployments⟧,  such as desire to have them will by little intrigues, corruption, scurrility ",
+   "sonnet": [
+    "Imployments",
+    false
+   ],
+   "opus": [
+    "Imployments",
+    false
+   ],
+   "why": "both readers confirm the keyed text, not sure",
+   "notes": [
+    "crop shows only the second part, 'ments,', at the head of p. 219; the first part (Imploy-) is on p. 218, not in the image",
+    "crop shows only the end 'ments,' at the head of p. 219; the first part of the word (foot of p. 218) is not on the image, so 'Imploy-' is unchecked"
+   ]
+  },
+  {
+   "id": "Q185",
+   "unit": "II.28.4",
+   "part": "t",
+   "page": "219",
+   "keyed": "Richlieu",
+   "context": "in such fools; and the treachery only of our Countrymen did enable the Cardinal ⟦Richlieu⟧ to do it (as for his own glory, and the advancement of the Popish Cause he real",
+   "sonnet": [
+    "Richlien",
+    false
+   ],
+   "opus": [
+    "Richlieu",
+    false
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "last letter looks like n (possibly a turned u); u/n in doubt",
+    "italic; no e between h and l; final letter read as u, italic u/n hard to tell at this size"
+   ]
+  },
+  {
+   "id": "Q188",
+   "unit": "II.29.5",
+   "part": "t",
+   "page": "225",
+   "keyed": "Sabjects",
+   "context": " be a God, yet he must die like a Man; and that there is not the meanest of his ⟦Sabjects⟧, but may find a means to revenge himself of the Injuries offer'd him: and from ",
+   "sonnet": [
+    "Subjects",
+    false
+   ],
+   "opus": [
+    "Sabjects",
+    false
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "the u is faint and broken; divided Sub-jects",
+    "italic, hyphenated Sab-|jects; second letter faint, looks like a but could be a worn u"
+   ]
+  },
+  {
+   "id": "Q192",
+   "unit": "II.30.5",
+   "part": "n0",
+   "page": "230",
+   "keyed": "Pelit",
+   "context": "Plat. de Leg. Arist. ⟦Pelit⟧.",
+   "sonnet": [
+    "",
+    false
+   ],
+   "opus": [
+    "",
+    false
+   ],
+   "why": "not found on the crop",
+   "notes": [
+    "place not on the image: the crop shows the Boccalini footnote, not 'Plat. de Leg. Arist. ...'",
+    "place not found: crop shows the foot note 'Che I Tiranni ... Boccal. Rag. de Parn.' only; no marginal note 'Plat. de Leg. Arist. ...' visible"
+   ]
+  },
+  {
+   "id": "Q198",
+   "unit": "II.30.7",
+   "part": "t",
+   "page": "230",
+   "keyed": "Jadah",
+   "context": "ch was for bidden by the Law. All the Kings of Israel, and most of the Kings of ⟦Jadah⟧ utterly rejected it, and every one of them did very much depart from the observ",
+   "sonnet": [
+    "Judah",
+    false
+   ],
+   "opus": [
+    "Judah",
+    false
+   ],
+   "why": "both readings not sure",
+   "notes": [
+    "the u is broken",
+    "italic, faint; second letter broken (left stroke almost gone), read as u; differs from the a later in the word"
+   ]
+  },
+  {
+   "id": "Q226",
+   "unit": "III.1.17",
+   "part": "t",
+   "page": "259",
+   "keyed": "Ishbosbeth",
+   "context": "ituted by and for themselves. But as David did resist the Authority of Saul and ⟦Ishbosbeth⟧, without assuming the Power of a King, tho designed by God, and anointed by the",
+   "sonnet": [
+    "Ishbosbeth",
+    true
+   ],
+   "opus": [
+    "Ishbosheth",
+    false
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "italic h and b look alike on this film; the letter after the second long s is more likely h than b, but it could be b (Ishbosbeth)"
+   ]
+  },
+  {
+   "id": "Q249",
+   "unit": "III.8.3",
+   "part": "n4",
+   "page": "285",
+   "keyed": "Iertul",
+   "context": "nim magis inimici Christianorum, quam de quorum Majestate convenimur in crimen. ⟦Iertul⟧. ib.",
+   "sonnet": [
+    "Iertul",
+    false
+   ],
+   "opus": [
+    "Tertul",
+    true
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "first letter shows as an italic I; may be a T whose top bar failed to print",
+    "italic T, crossbar light"
+   ]
+  },
+  {
+   "id": "Q250",
+   "unit": "III.8.3",
+   "part": "t",
+   "page": "285",
+   "keyed": "renounced",
+   "context": " He proceeds to say, We cannot fight to defend our Goods, having in our Baptism ⟦renounced⟧ the World, and all that is in it; nor to gain Honors, accounting nothing  more ",
+   "sonnet": [
+    "renounc'd",
+    false
+   ],
+   "opus": [
+    "renounc'd",
+    false
+   ],
+   "why": "both readings not sure",
+   "notes": [
+    "ink blot covers the initial r; print has the elided form renounc'd, not renounced",
+    "print has the elided form renounc'd, not renounced; an ink blot covers the initial r (the blot shows no clear reading); enounc'd is plain"
+   ]
+  },
+  {
+   "id": "Q275",
+   "unit": "III.13.5",
+   "part": "t",
+   "page": "308",
+   "keyed": "os",
+   "context": "ther Magistrate or private Citizen, was subject, did no way bind the whole body ⟦os⟧ the People, who still retained in themselves the Power os changing both the mat",
+   "sonnet": [
+    "of",
+    false
+   ],
+   "opus": null,
+   "why": "one reading, not sure",
+   "notes": [
+    "f against long s is a fine distinction at this resolution"
+   ]
+  },
+  {
+   "id": "Q276",
+   "unit": "III.13.5",
+   "part": "t",
+   "page": "308",
+   "keyed": "os",
+   "context": "y bind the whole body os the People, who still retained in themselves the Power ⟦os⟧ changing both the matter and the form of their Government, as appears by their ",
+   "sonnet": [
+    "of",
+    false
+   ],
+   "opus": null,
+   "why": "one reading, not sure",
+   "notes": [
+    "f against long s is a fine distinction at this resolution"
+   ]
+  },
+  {
+   "id": "Q279",
+   "unit": "III.15.2",
+   "part": "t",
+   "page": "315",
+   "keyed": "sor",
+   "context": "he power of altering were allow'd to Kings, who often want the inclination, and ⟦sor⟧ the most part the capacity of doing it rightly. 'Tis not therefore upon the unc",
+   "sonnet": [
+    "for",
+    false
+   ],
+   "opus": null,
+   "why": "one reading, not sure",
+   "notes": [
+    "f against long s is a fine distinction at this resolution"
+   ]
+  },
+  {
+   "id": "Q282",
+   "unit": "III.16.8",
+   "part": "t",
+   "page": "320",
+   "keyed": "sresher",
+   "context": "If I often repeat these hateful names, 'tis not for want of ⟦sresher⟧ examples of the same nature; but I chuse such as Mankind has universally condem",
+   "sonnet": [
+    "sresher",
+    false
+   ],
+   "opus": null,
+   "why": "the reader confirms the keyed text, not sure",
+   "notes": [
+    "first letter looks like long s (no bar to the right), but could be a weak f"
+   ]
+  },
+  {
+   "id": "Q286",
+   "unit": "III.17.3",
+   "part": "t",
+   "page": "325",
+   "keyed": "sor",
+   "context": "on, who being taken by the Pyrats of Algier should not pay what he had promised ⟦sor⟧ his Liberty. 'Twere in vain to say they had no right of exacting, or that the p",
+   "sonnet": [
+    "for",
+    false
+   ],
+   "opus": null,
+   "why": "one reading, not sure",
+   "notes": [
+    "f against long s is a fine distinction here"
+   ]
+  },
+  {
+   "id": "Q293",
+   "unit": "III.18.13",
+   "part": "t",
+   "page": "334",
+   "keyed": "preserred",
+   "context": " and made him King. Alphonso dying without issue, Don Ramiro Son to Bermudo was ⟦preserred⟧ before the Nephews of Alphonso. Don Ordonno, fourth from Ramiro, left four legi",
+   "sonnet": [
+    "preferred",
+    false
+   ],
+   "opus": null,
+   "why": "one reading, not sure",
+   "notes": [
+    "the f could be a long s"
+   ]
+  },
+  {
+   "id": "Q295",
+   "unit": "III.18.13",
+   "part": "t",
+   "page": "334",
+   "keyed": "resused",
+   "context": "rning Monk, recommended his Son Ordonno to the Estates of the Kingdom; but they ⟦resused⟧ him, and made his Brother Ramiro King. Ordonno third Son to Ramiro dying, left ",
+   "sonnet": [
+    "refused",
+    false
+   ],
+   "opus": null,
+   "why": "one reading, not sure",
+   "notes": [
+    "the f looks very like a long s"
+   ]
+  },
+  {
+   "id": "Q297",
+   "unit": "III.18.13",
+   "part": "t",
+   "page": "334",
+   "keyed": "lest",
+   "context": "regard to the Daughters of Peter, or to the House of La Cerda. Henry the Fourth ⟦lest⟧ a Daughter called Joan, whom he declared his Heir; but the Estates gave the Kin",
+   "sonnet": [
+    "lest",
+    false
+   ],
+   "opus": [
+    "left",
+    false
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "third letter looks like long s rather than f",
+    "ft or long-s-t ligature: at this resolution the crossbar of the f is not clearly seen; read as f by shape and sense"
+   ]
+  },
+  {
+   "id": "Q298",
+   "unit": "III.18.13",
+   "part": "t",
+   "page": "334",
+   "keyed": "salling",
+   "context": "th Ferdinand of Arragon her Husband. Joan Daughter to this Ferdinand and Isabel ⟦salling⟧ mad, the Estates committed the care of the Government to her Father Ferdinand, ",
+   "sonnet": [
+    "falling",
+    false
+   ],
+   "opus": [
+    "falling",
+    false
+   ],
+   "why": "both readings not sure",
+   "notes": [
+    "first letter faint and partly under the box edge; f against long s not certain",
+    "first letter: the f crossbar is faint and the top looks broken; read as f, could be taken for long s"
+   ]
+  },
+  {
+   "id": "Q304",
+   "unit": "III.19.1",
+   "part": "t",
+   "page": "341",
+   "keyed": "persar'd",
+   "context": "and affirms, that tho the worst of Tyrants should command a man to be false and ⟦persar'd⟧, and back his injunction with the utmost of Torments, he ought to prefer his in",
+   "sonnet": [
+    "perjur'd",
+    false
+   ],
+   "opus": [
+    "persur'd",
+    false
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "ink spots over the letters per and j",
+    "italic; the letter after 'per' looks tall like the italic long s in 'should' on the line above, not like the j in 'injunction' on the same line, so it may be a misprint for perjur'd; 'per' is blotted with dark specks above it, which may be ink; u (not a) is clear"
+   ]
+  },
+  {
+   "id": "Q305",
+   "unit": "III.19.3",
+   "part": "t",
+   "page": "342",
+   "keyed": "sor",
+   "context": "ery one endeavours to advance that to which he is addicted, occasions of hatred ⟦sor⟧ injuries every day done, or thought to be done and received, must necessarily a",
+   "sonnet": [
+    "for",
+    false
+   ],
+   "opus": null,
+   "why": "one reading, not sure",
+   "notes": [
+    "crossbar of the f is faint beside the box edge; f against long s"
+   ]
+  },
+  {
+   "id": "Q317",
+   "unit": "III.23.1",
+   "part": "n1",
+   "page": "358",
+   "keyed": "pae",
+   "context": " initio injustum est, nullum potest habere juris effectum. Grot. de jur. bel. & ⟦pae⟧. l, 3.",
+   "sonnet": [
+    "pac",
+    false
+   ],
+   "opus": [
+    "pac",
+    false
+   ],
+   "why": "both readings not sure",
+   "notes": [
+    "the last letter is heavily inked and could be c or e",
+    "heavily inked bold type; last letter read as c (pac, for pacis) but it could be e; followed by a comma"
+   ]
+  },
+  {
+   "id": "Q340",
+   "unit": "III.27.1",
+   "part": "t",
+   "page": "376",
+   "keyed": "sor",
+   "context": "s; but none who are not in judgment and honesty like to our Author, can propose ⟦sor⟧ a remedy to the evils that proceed from the error of giving too much, the resig",
+   "sonnet": [
+    "sor",
+    false
+   ],
+   "opus": null,
+   "why": "the reader confirms the keyed text, not sure",
+   "notes": [
+    "first letter looks like long s (nub on the left only, no full crossbar), though the sense calls for f"
+   ]
+  },
+  {
+   "id": "Q360",
+   "unit": "III.28.17",
+   "part": "t",
+   "page": "390",
+   "keyed": "Vniversitas",
+   "context": "em justly called Concilium Regni Generale, Vniversitas totius Angliae Nobilium, ⟦Vniversitas⟧ Baronagii, according to the variety of times and other occurrences. We have suc",
+   "sonnet": [
+    "Universitas",
+    true
+   ],
+   "opus": [
+    "Vniversitas",
+    true
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "same rounded italic capital U",
+    "initial is the italic swash V, the same letter form as the first 'Vniversitas totius' in the line above"
+   ]
+  },
+  {
+   "id": "Q361",
+   "unit": "III.28.18",
+   "part": "n0",
+   "page": "391",
+   "keyed": "Ecol",
+   "context": ", Procerum, Comitum & omnium Sapientum, Seniorum & Populorum totius regni. Bed. ⟦Ecol⟧. Hist.",
+   "sonnet": [
+    "Ecol",
+    false
+   ],
+   "opus": [
+    "Eccl",
+    false
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "footnote on p. 391: 'Bed. Ecol. Hist.'; heavy inking and show-through, the o could be a filled c",
+    "footnote is heavily inked; the letters after E look like 'ccl', but the second c could be read as o"
+   ]
+  },
+  {
+   "id": "Q363",
+   "unit": "III.29.5",
+   "part": "t",
+   "page": "393",
+   "keyed": "sor",
+   "context": " of the same nature, tho the words mero motu nostro seem to imply the contrary; ⟦sor⟧ Kings speak always in the plural number, to shew that they do not act for thems",
+   "sonnet": [
+    "sor",
+    false
+   ],
+   "opus": null,
+   "why": "the reader confirms the keyed text, not sure",
+   "notes": [
+    "first letter looks like long s (no right half of the crossbar visible); could be a faint or broken f"
+   ]
+  },
+  {
+   "id": "Q365",
+   "unit": "III.29.5",
+   "part": "t",
+   "page": "393",
+   "keyed": "Abasaerus",
+   "context": "e single number, as appears by the decrees of Nabuchodonosor, Cyrus, Darius and ⟦Abasaerus⟧ recited in Scripture, with others that we hear of daily from those parts: but w",
+   "sonnet": [
+    "Ahasuerus",
+    false
+   ],
+   "opus": [
+    "Abasuerus",
+    false
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "broken over two lines (Aha-suerus), heavily inked italic; the h could be b and the u could be a",
+    "hyphenated across the line, 'Aba-' / 'suerus', and heavily inked; the second letter could be b or h, and the letter after s could be u or a (keyed 'Abasaerus')"
+   ]
+  },
+  {
+   "id": "Q367",
+   "unit": "III.29.5",
+   "part": "t",
+   "page": "393",
+   "keyed": "sor",
+   "context": "rom him. The question is not whether such a one be justly or unjustly deprived (⟦sor⟧ that concerns only those who do it or suffer it) but whether he can oblige the ",
+   "sonnet": [
+    "sor",
+    false
+   ],
+   "opus": [
+    "for",
+    true
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "first letter looks like long s or a damaged letter after the parenthesis; could be a broken f",
+    "f, not long s"
+   ]
+  },
+  {
+   "id": "Q368",
+   "unit": "III.29.6",
+   "part": "t",
+   "page": "394",
+   "keyed": "consers",
+   "context": "on of Lands and the like, yet it no way diminishes the right of the People, nor ⟦consers⟧ any upon them otherwise to dispose of what belongs to the publick, than may ten",
+   "sonnet": [
+    "consers",
+    false
+   ],
+   "opus": null,
+   "why": "the reader confirms the keyed text, not sure",
+   "notes": [
+    "fourth letter looks like long s; could be a faint f"
+   ]
+  },
+  {
+   "id": "Q369",
+   "unit": "III.30.5",
+   "part": "t",
+   "page": "397",
+   "keyed": "sather",
+   "context": "still living, that of Rufus is by the same reason overthrown; and William their ⟦sather⟧ being a bastard could have none. This fundamental defect could never be repair'",
+   "sonnet": [
+    "sather",
+    false
+   ],
+   "opus": [
+    "father",
+    true
+   ],
+   "why": "the two readings disagree",
+   "notes": [
+    "first letter looks like long s; could be f with a faint crossbar"
+   ]
+  },
+  {
+   "id": "Q374",
+   "unit": "III.33.1",
+   "part": "n0",
+   "page": "406",
+   "keyed": "Pat",
+   "context": "⟦Pat⟧ in parem non habet imperium.",
+   "sonnet": [
+    "",
+    false
+   ],
+   "opus": [
+    "",
+    false
+   ],
+   "why": "not found on the crop",
+   "notes": [
+    "the note is not on the crop, which shows only body text (Tertullian, Ab eo Imperium à quo spiritus)",
+    "marginal note 'Par/Pat in parem non habet imperium' is not on the crop; the margin next to the Tertullian passage is blank in the image"
+   ]
+  },
+  {
+   "id": "Q398",
+   "unit": "III.41.3",
+   "part": "t",
+   "page": "440",
+   "keyed": "lise",
+   "context": "es nothing better than to live under a gentle Master, which is but a precarious ⟦lise⟧, and little to be valued by men of bravery and spirit. But those Nations that a",
+   "sonnet": [
+    "lise",
+    false
+   ],
+   "opus": null,
+   "why": "the reader confirms the keyed text, not sure",
+   "notes": [
+    "third letter looks like long s (no bar to the right); may be an f with a failed crossbar"
+   ]
+  },
+  {
+   "id": "Q403",
+   "unit": "III.43.2",
+   "part": "t",
+   "page": "446",
+   "keyed": "sor",
+   "context": "hey fell into ill hands, three just men must be thrown into the burning Furnace ⟦sor⟧ refusing to worship an Idol; Daniel must be cast to the Lions; the holy City es",
+   "sonnet": [
+    "for",
+    false
+   ],
+   "opus": null,
+   "why": "one reading, not sure",
+   "notes": [
+    "crossbar of the f is faint; close to long s"
+   ]
+  },
+  {
+   "id": "Q404",
+   "unit": "III.44.1",
+   "part": "t",
+   "page": "450",
+   "keyed": "theresore",
+   "context": "e Delegate can have none except what is conferred upon him by his Principal. If ⟦theresore⟧ the Knights, Citizens and Burgesses sent by the People of England to serve in P",
+   "sonnet": [
+    "therefore",
+    false
+   ],
+   "opus": null,
+   "why": "one reading, not sure",
+   "notes": [
+    "crossbar of the f is faint; close to long s"
+   ]
+  },
+  {
+   "id": "Q408",
+   "unit": "III.45.1",
+   "part": "t",
+   "page": "455",
+   "keyed": "sor",
+   "context": " of the highest importance yield to slight temptations. No man serves the Devil ⟦sor⟧ nothing: Small wages will not content those who expose themselves to perpetual ",
+   "sonnet": [
+    "sor",
+    false
+   ],
+   "opus": null,
+   "why": "the reader confirms the keyed text, not sure",
+   "notes": [
+    "first letter looks like long s (no bar to the right); may be an f with a failed crossbar"
+   ]
+  },
+  {
+   "id": "Q416",
+   "unit": "III.46.2",
+   "part": "t",
+   "page": "459",
+   "keyed": "sourth",
+   "context": "n; Henry the sixth was wise, valiant, and no way guided by his Wife; Edward the ⟦sourth⟧ continent, sober, and contented with what the Nation gave him; Richard the thir",
+   "sonnet": [
+    "sourth",
+    false
+   ],
+   "opus": null,
+   "why": "the reader confirms the keyed text, not sure",
+   "notes": [
+    "first letter looks like long s (no bar to the right); may be an f with a failed crossbar"
+   ]
+  }
+ ],
+ "pref": [
+  {
+   "where": "Tit",
+   "keyed": "Published from an Original Manuscript of the Author.",
+   "print": "*Published from an Original Manuscript of the Author.*",
+   "sure": true,
+   "readers": 1,
+   "note": "The whole line is set in italic in the print; the keyed text gives it as roman. (The ink inscription 'Mr. Moyle' at the head of the title page is an ownership mark, not a correction.)"
+  },
+  {
+   "where": "Tit",
+   "keyed": "MDCXCVIII.",
+   "print": "MDCXCVIII,",
+   "sure": false,
+   "readers": 1,
+   "note": "The mark after the date has a descender and looks like a comma, but the film is heavily inked here and it may be a smudged full stop."
+  },
+  {
+   "where": "Pref.5",
+   "keyed": "*Filmer's* Book",
+   "print": "*Filmer*'s Book",
+   "sure": false,
+   "readers": 2,
+   "note": "Only 'Filmer' is in the contrasting (roman) font; the apostrophe and s appear to be in the italic of the body. Small type, so not certain."
+  },
+  {
+   "where": "Pref.6",
+   "keyed": "whose name it bears.",
+   "print": "whose name it bears,",
+   "sure": false,
+   "readers": 1,
+   "note": "The final mark looks like a comma (it has a descender) where a full stop would be expected at the end of the preface; it may be a smudged full stop. If it is a comma, keep it as a misprint."
+  },
+  {
+   "where": "Pref.3",
+   "keyed": "their inestimable value",
+   "print": "their iuestimable value",
+   "sure": false,
+   "readers": 1,
+   "note": "The second letter looks like a u (possibly a turned n), but it may be only the inking or the film."
+  },
+  {
+   "where": "Pref.6",
+   "keyed": "a thousand demonstrations",
+   "print": "a thousand demoustrations",
+   "sure": false,
+   "readers": 1,
+   "note": "The letter before the long s looks like a u (possibly a turned n), but it may be only the inking or the film."
+  }
+ ],
+ "divergences": [
+  {
+   "unit": "I.20.2",
+   "text": "filmer-tracts-1679",
+   "locus": "Observations upon Aristotles Politiques, p. 25",
+   "relation": "partly",
+   "confidence": 0.5,
+   "question": "whether monarchy alone secures the ends of government",
+   "why": "kept at confidence 0.5, the lowest kept"
+  },
+  {
+   "unit": "II.5.1",
+   "text": "bellarmine-de-laicis-1620",
+   "locus": "De laicis, VI.2",
+   "relation": "partly",
+   "confidence": 0.5,
+   "question": "whether the power of the multitude rests on the free agreement of its members",
+   "why": "kept at confidence 0.5, the lowest kept"
+  },
+  {
+   "unit": "III.5.1",
+   "text": "filmer-patriarcha-1680",
+   "locus": "Patriarcha, III.2",
+   "relation": "partly",
+   "confidence": 0.5,
+   "question": "whether the miseries Samuel describes belong to kingly government as such",
+   "why": "kept at confidence 0.5, the lowest kept"
+  },
+  {
+   "unit": "III.10.4",
+   "text": "grotius-de-jure-belli-1646",
+   "locus": "De iure belli ac pacis, I.4.7",
+   "relation": "partly",
+   "confidence": 0.5,
+   "question": "whether civil society was instituted by God's command",
+   "why": "kept at confidence 0.5, the lowest kept"
+  }
+ ]
+}

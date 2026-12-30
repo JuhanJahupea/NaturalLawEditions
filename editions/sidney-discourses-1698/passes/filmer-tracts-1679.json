@@ -1,0 +1,53 @@
+{
+ "format": "nle-pass/1",
+ "edition": "sidney-discourses-1698",
+ "text": "filmer-tracts-1679",
+ "date": "2026-12-30",
+ "table": {
+  "pass": "editions/sidney-discourses-1698/passes/filmer-tracts-1679.json",
+  "steps": {
+   "S": "Shared wording: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/sid_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: quotation, borrowing, shared, phrase or noise; quotation and borrowing kept"
+  },
+  "description": "Sidney's quotations of Filmer's other tracts, read against the collected volume of 1679 (texts/filmer-tracts-1679). status match: confidence >= 0.5.",
+  "sourceLabel": "source (Filmer)"
+ },
+ "rows": [
+  {
+   "id": 3000,
+   "unit": "III.23.1",
+   "at": [
+    [
+     "t",
+     95,
+     178
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations upon Aristotles Politiques, p. 4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "That a perfect Kingdom is that wherein the King rules all according to his own will",
+   "source": "that A perfect Kingdom is that wherein the King rules all things according to his own Will",
+   "reason": "Sidney quotes 'our Author' bringing in Aristotle (Politics 3.16): 'That a perfect Kingdom is that wherein the King rules all according to his own will'. The sentence is Filmer's, and it stands here in the Observations upon Aristotles Politiques p. 4.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n119/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   }
+  }
+ ]
+}

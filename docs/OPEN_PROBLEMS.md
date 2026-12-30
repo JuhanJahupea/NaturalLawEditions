@@ -148,17 +148,16 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The glosses were not checked by hand. The Greek has no accents, as in the print and the XML.
 - `tools/link_editions.py` was not run.
 
-## Turnbull, *Education for Life* 1718–1746 (eight editions, version 1.0, 2026-12-22)
+## Turnbull, *Education for Life* 1718–1746 (eight editions, version 1.0, 2026-12-22; the *Miracles* 1.1, 2026-12-30)
 
 - Turnbull's graduation theses (Aberdeen 1723, 1726) are left out. Liberty Fund prints only Silverthorne's English. They wait for a scan of the Latin; Silverthorne's English would be their English layer.
 - The letters and "The Religion of the State" have no witness beyond the editors' text: no scan of the manuscripts is open. A slip of the XML that both readers missed stays.
 - The six prints were checked against the OCR of one or two copies and by two readings. Christianity's OCR is poor (0.635 of the words match), so a slip there that the readers missed is more likely to stay.
 - The print's own misprints stay where the editors keep them ("sufficent", "forciby", "wordly", "seting"); the editors' silent corrections of misprints are kept too ("morse" for "more"). The line is a judgement.
-- The *Miracles* is the third edition (1739); 1731 and 1732 served only as second copies for the QC. Their variants are not recorded.
+- The *Miracles* is the third edition (1739). Since 1.1 the readings of 1731 and 1732 are a variants layer (244 items). Not compared: capitals, punctuation, italics, word division and headings. 157 places that the script set aside as OCR noise were not read; of 14 read, 2 held a change. One word under an ink blot is not read (P2.8.9).
 - Only Turnbull's parts of the *Three Dissertations*, the Justin and the *Treatise on Ancient Painting* are in the collection: the translations and the rest of the *Treatise* are not.
 - The *Impartial Enquiry* and the *Principles* both appeared in 1740. The row between them (E.29, C3.6.35) is filed under the *Impartial Enquiry*; which came first is not known.
 - The merge's source check dropped 35 gloss sources where Turnbull abbreviates the author. The converter puts them back by its own rule.
-- The *Principles* (rank 25, already published) could take 12 rows against these editions, suggested in the working files (`principles_suggested.json`). They are not added: the *Principles* edition was not changed.
 - `tools/link_editions.py` was not run.
 
 ## Millar, *An Historical View of the English Government* 1803 (version 1.1, 2026-12-28)
@@ -244,7 +243,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - No reuse table: the writers Fordyce names (Butler, Clarke, Wollaston) are not in the collection.
 - `tools/link_editions.py` was not run (see the entry below).
 
-## Turnbull, *Principles of Moral and Christian Philosophy* 1740 (version 1.0, 2026-12-22)
+## Turnbull, *Principles of Moral and Christian Philosophy* 1740 (version 1.1, 2026-12-30)
 
 - The text is Broadie's (OLL XML), not a new transcription. It was checked against the OCR of two copies of each volume; only places where both OCRs agree against it were read on the images. A slip that the OCR of either copy shares stays.
 - Restore or keep: a change of wording or spelling with no erratum behind it is restored from the print (37); a manifest misprint Broadie corrects is kept. The line between the two is a judgement ("does it follows", "an infinity wise", "carry one" kept).
@@ -252,6 +251,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The contents headings read "Chapter" where 1740 prints "CHAP.".
 - Long paragraphs are not split: C4.6.3 has 26,689 characters.
 - No divergence screen against Hutcheson was run.
+- The 12 rows towards Turnbull's *Miracles* (8) and *Ancient Painting* (4) (version 1.1) are all the candidates Claude Opus kept. No error rate was measured.
 - `tools/link_editions.py` was not run (see the entry below).
 
 ## Bayle, *Commentaire philosophique* 1686–1688 (version 1.0, 2026-12-22)
@@ -341,16 +341,18 @@ Cases left open when an edition was finished. None has been worked on since. New
 - English against Latin was not run for Grotius, Pufendorf and Cumberland. The reuse rows cover 5 of Hutcheson's 42 mentions of the sources the collection holds.
 - The glosses were not checked by hand.
 
-## Thomasius, *Institutiones jurisprudentiae divinae* 1688 (version 1.2, 2026-12-29)
+## Thomasius, *Institutiones jurisprudentiae divinae* 1688 (version 1.3, 2026-12-30)
 
 - "Deus" set in small capitals inside italic passages (scan 852 "DEUM") is transcribed both as "DEUM" and as "Deum", in or out of the italics. Not made uniform.
 - Four marks of doubt are left in the transcription, on scans 49, 348, 542 and 789. Both 1688 copies show the same broken or faint sort at each place. The Halle printing of 1702 reads "adduceret", "declarandi", "Heres" and "privigni".
 - The German pages of the Dissertatio (scans 77–94) are in Fraktur. The MDZ OCR fails there, so the QC against the OCR does not check them; the second reading is their only check.
 - Two § numbers are misprinted and kept as printed: II.1.151 ("§. 51."), III.2.230 ("§. 203."). The unit ids follow the sequence.
-- The later editions (Halle 1694 to 1730) were not collated. Ahnert's notes name some of the changes; scans are listed in `provenance/PLAN.md`.
-- Ahnert follows a later edition at I.1.75 (his note 10). Other places where he does so may stand among the translation flags.
-- The reuse tables cover 7 of Thomasius's 59 mentions of Grotius and 2 of his 30 mentions of Pufendorf (Diss. § 24, *De officio*; Diss. § 41, *De jure naturae*). The other mentions of Pufendorf name no place.
-- No divergence screen against *De jure naturae* (the Latin of 1688). It needs a --djn mode in tho_div.py, as in hei_div.py --djn. The DJN §§ must be cut around the matched passage: 458 are longer than the 3,000-character cut. It also needs a rule for the 20 *De officio* divergences, 10 of whose §§ have DJN rows. Estimate: 400-550 pairs, 35-45 screen batches (Claude Sonnet, about $2-4), 50-80 flagged pairs in 7-10 verify batches (Claude Opus, about $4-6).
+- The later editions are not yet a layer. `tools/transcription/tho_changes.py` collates the OCR of two archive.org copies of 1730 with 1688 and dates by the 1694 OCR. Round 1 (Claude Sonnet) read 805 places on the 1730 page: 482 changes. Round 2 runs: a Claude Opus check of 268 readings, 1694 dating of 361 changes on crops (109 dated by the OCR), and first readings of 300 places round 1 did not read. The German Programma and the 1730 index stay out of the layer.
+- From 1694 the later editions add Thomasius's notes (about 6,100 lines on 525 pages of 1730), chapter summaries and a Quaestio de definitione favorabilium et odiosorum. Their OCR is not usable as text. A transcription would cost about $6-8. Deferred.
+- Ahnert follows 1730 at I.1.75 (his note 10) and at 4 flags (Diss.37, I.1.29, I.1.120, I.1.144). Two flags (I.1.16, II.1.148) are doubtful and are read again in round 2. At 224 flags both 1730 copies read the 1688 words by script; in 40 controls the script missed 3 changes.
+- The reuse tables cover 7 of Thomasius's 59 mentions of Grotius and 2 of his 30 mentions of Pufendorf. Claude Sonnet read 79 of the others against candidate passages: 37 rows proposed, 24 of them on places named from memory. A Claude Opus check of all 37 against the text of the place runs in round 2. No rows are written.
+- Divergences against *De jure naturae*: the screen ran (`tho_div.py --djn`, Claude Sonnet, 20 batches): 406 pairs, 61 flagged diverges or partly, 10 more matching a *De officio* divergence already in the layer. The Claude Opus verify (8 batches) runs in round 2.
+- (version 1.3) The converter writes the table to *De jure naturae* from the pass. 4 short rows take the pass's unit again: 9171 IV.12.9, 9226 I.3.8, 9353 VI.2.4, 9374 I.1.13. Version 1.2 had other units there from a `tools/link_editions.py` run (J01).
 - Diss. § 41 says the canons of I.1 §§ 66-77 come from DJN I.5, but two have no counterpart in that chapter: § 72 (the error of a third) and § 75 (just and unjust fear). They may come from another chapter (fear in pacts is III.6); not searched.
 - The Digest, which Thomasius cites, was not compared. The collection holds Book I only.
 
@@ -427,6 +429,39 @@ Cases left open when an edition was finished. None has been worked on since. New
 - (version 1.6) Seven page numbers of the French stand out of sequence as transcribed: vol. I scans 61-64 ("ij", "lij", "iij", "liv" in the preface, probably lj-liv misread) and scan 160 ("80" after "77": the gap of pp. 78-79); vol. II scans 169-170 ("156", "160" after "158"). Not read on the scan.
 - (version 1.6) Three line-end hyphens of the French stay unjoined where the transcription cannot tell a break from a printed hyphen.
 - (version 1.6) The sentence alignment is by machine in 351 units. Readers re-aligned the 127 units where the machine's groups were wrong among the 198 it doubted; the other 280 units were not read. Barbeyrac's notes are not aligned with the Latin. The layer has no translation flags yet.
+
+## Filmer, *Patriarcha* 1680 (version 1.0, 2026-12-30)
+
+- The passage 1685 adds to II.1 (about three pages, on Grotius and the Digest) has no reuse rows, because rows point into the 1680 text. The 1680 text names Grotius only in Heylyn's letter.
+- Filmer names no book or chapter of Bellarmine or Suárez. The places were found by vocabulary, four candidates a unit. All pairs with a parallel are "diverges". Claude Opus read 4 of the 12 divergences; the other 8 have severity 3 by rule. II.5 with *De laicis* VI.5 lost its only row at the check and is not a divergence item.
+- Two renderings alter Suárez (II.4 with *De legibus* III.2.3): Filmer drops the "could" of "potuit ... habere", and the "illa" that ties "community" to the political community.
+- 65 italic capitals keyed I where the print has J are corrected. Others may remain where the second keying (A41310) has the same I and no witness flagged it.
+- Misprints kept as printed: "Suctonius", "whatfoever", and the Greek "χειταὶ" for "κριταὶ" (II.17).
+- 1685 misnumbers p. 53 and pp. 102 to 111; the layer gives pages as printed. Two readings in the Greek of the 1685 margin are uncertain (p. 108: Ὁ or Ὡ, πᾶς or πῶς).
+- The side titles are editorial: the items of the chapter lists. Neither print has side titles beside the text.
+- The Chiswell setting of 1680 is a check witness, not a layer.
+
+## Locke, *Two Treatises of Government* 1764 (version 1.0, 2026-12-30)
+
+- The changes layer dates its items by the OCR of the films of 1694, 1698 and 1713. 126 items stay "after 1690": the OCR does not decide. The film of 1694 is poor (median 0.58 of words aligned); 36 of its verdicts are set aside. Samples read on the page images agree with the OCR dating (1694 20 of 20, 1698 30 of 30, 1713 15 of 15); the other dated items are not read.
+- Three dropped words of 1690 (I §§ 86, 89) keep the doubt "both copies of 1690 read as 1764 (OCR)". They have no place in 1764 to crop.
+- 6 of the 40 sampled changes of 1690 were not placed on the film and are not read.
+- The *Works* of 1714 and the Christ's College copy with Locke's last corrections are not compared. Laslett's apparatus is in copyright.
+- Two Hebrew words are misprinted in 1764 (I § 25 חרמשת, I § 27 דרמש) and stay as printed. The glosses give the intended forms.
+- The Latin and French glosses are by Claude Sonnet and have no second reader. Locke does not name the source of the Greek gloss at I § 6 (1 Peter 2.13); the source is given from own knowledge.
+- Divergences cover the First Treatise against Filmer only. The Second Treatise's answers to Filmer (chapter VI, of paternal power) are not screened.
+- `cg_lex.py` and `cg_sources.py` resolve citations of the *Two Treatises* to `locke-two-treatises-1690`, which is no longer a catalogue text.
+
+## Sidney, *Discourses Concerning Government* 1698 (version 1.0, 2026-12-30)
+
+- Bellarmine: the divergence pairs of reader stop 1 were given unit III.6 of `bellarmine-de-laicis-1620`, a paragraph of chapter III, not chapter VI (Bellarmine's book III, chapter 6, which Filmer quotes). They were made again with chapter VI and read by Claude Opus: 3 kept (I.6.2, I.10.1, II.5.1, all partly), 7 rejected. II.5.1 is kept at confidence 0.5, the threshold; it and the three other items at 0.5 are listed in `provenance/open.json` (`divergences`).
+- 59 places of the quality check stay as keyed with a doubt: 25 where the two readings disagree (mostly f against long s, and italic letters), 7 where both are unsure, 11 where the only reading is unsure, 13 where the readers confirm the keyed text but are unsure. Three are notes the readers' crops did not show (II.21.2 "Tacit. Au.", II.30.5 "Pelit.", III.33.1 "Pat in parem"). List: `editions/sidney-discourses-1698/provenance/open.json`, `places`.
+- Four illegible stretches in notes are supplied from West's text, not read on the scans: I.18.9 "Deut. 17", II.28.4 "Paruta" and "Guicciard", III.2.2 "1 Kings 21". The layer types them "letters supplied from the OLL text".
+- An italic capital V that a reader took for U stays as the TCP keys it (6 places). The 1698 italic has both forms.
+- Section I.15 has no heading in 1698, and the Table skips it. The unit I.15.1 begins after the notice of two pages wanting, where the margin of p. 35 reads "Sect. 15."
+- The filmed copy (Huntington) has the errata corrected in ink. Erratum E3 (II.24.46): under the ink the print seems to read "...quir'd"; the TCP keys "required". Erratum E6 (III.7.10): the erratum names l. 3; the words stand in l. 5. Erratum E1: the TCP keys lowercase "numbers" where the erratum quotes "Numbers".
+- The preface is printed in italic with the names in roman. The edition keeps the TCP's marking of the contrasting letter, so the names show in italics. One reader saw the title page's "Published from an Original Manuscript of the Author." in italic; it stays roman, as keyed. List: `open.json`, `pref`.
+- Livy, whom Sidney quotes most, is not in the collection. Tacitus is there only in the *Germania* and *Annals* I (`tacitus-latin`), which were not screened.
 
 ## Collection
 

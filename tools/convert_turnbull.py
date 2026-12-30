@@ -19,6 +19,11 @@ TEXTS = [   # (siglum, text id, author, title, imprint, date, lang, layer)
      'The hutcheson-inquiry-1726 edition of this collection.'),
     ('HUT28', 'hutcheson-passions-1728', 'Francis Hutcheson', 'An Essay on the Nature and Conduct of the Passions and Affections, with Illustrations on the Moral Sense', 'London 1728', '1728', 'en',
      'The hutcheson-passions-1728 edition of this collection.'),
+    # Turnbull's own earlier books (1.1, TRIAGE J31): passes of tools/transcription/tur_turnbull_rows.py
+    ('MIR39', 'turnbull-miracles-1739', 'George Turnbull', 'A Philosophical Enquiry concerning the Connexion betwixt the Doctrines and Miracles of Jesus Christ',
+     'London 1739, 3rd ed.', '1739', 'en', 'The turnbull-miracles-1739 edition of this collection.', {'first': '1731'}),
+    ('PAI40', 'turnbull-ancient-painting-1740', 'George Turnbull', 'A Treatise on Ancient Painting', 'London 1740', '1740', 'en',
+     'The turnbull-ancient-painting-1740 edition of this collection.'),
 ]
 EXTRA = {t[1]: {'toLayer': "The %s edition's transcription (editions/%s/text.json)." % (t[1], t[1])} for t in TEXTS if os.path.isdir(os.path.join(ROOT, 'editions', t[1]))}
 
@@ -44,7 +49,8 @@ for t in TEXTS:
     if P: div += P['items']; div_sources.append(P['source'])
 
 # ---------- reuse tables, provenance, catalogue ----------
-TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
+TX = [dict({'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]}, **(t[8] if len(t) > 8 else {}))
+      for t in TEXTS]
 cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
 import source_dating   # the dating header of this edition's own tables (tools/link_editions.py is not run: docs/OPEN_PROBLEMS.md)
 for c in cat_reuse:
@@ -59,7 +65,8 @@ update_catalogue(entry, [t for t in TX if t['id'] in used], cat_reuse)
 p = os.path.join(OUT, 'edition.json'); MAN = load(p)
 MAN['reuse'] = {'baseTag': 'Turnbull', 'sourceLabel': 'source', 'families': [
     {'key': 'H', 'label': 'Hutcheson', 'color': '#7a5c1e', 'dark': '#d9b871', 'sourceLabel': 'source (Hutcheson)'},
-    {'key': 'C', 'label': 'Cicero', 'color': '#8a3b2e', 'dark': '#e39a8c'}, {'key': 'S', 'label': 'Seneca', 'color': '#2f6b4f', 'dark': '#7cc4a0'}]}
+    {'key': 'C', 'label': 'Cicero', 'color': '#8a3b2e', 'dark': '#e39a8c'}, {'key': 'S', 'label': 'Seneca', 'color': '#2f6b4f', 'dark': '#7cc4a0'},
+    {'key': 'T', 'label': 'Turnbull', 'color': '#5b4a8a', 'dark': '#b9a8e8', 'sourceLabel': 'source (Turnbull)'}]}
 with open(p, 'w', encoding='utf-8') as f: json.dump(MAN, f, ensure_ascii=False, indent=1); f.write('\n')
 print('units', len(X.units), dict(collections.Counter(u['div'] for u in X.units)), 'pb', sum(len(u.get('pb', [])) for u in X.units),
       'notes', sum(len(u.get('notes', [])) for u in X.units))

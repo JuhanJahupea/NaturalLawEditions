@@ -87,7 +87,8 @@ goto += [{'re': '^concl(?:usion)?\\.?\\s*(?:¶\\s*)?(\\d+)$', 'id': 'MC.0.{1}'},
          {'re': '^C([1-4])[\\s.,]+(\\d+)[\\s.,¶]+(\\d+)$', 'id': 'C{1}.{2}.{3}'}, {'re': '^C([1-4])[\\s.,]+(\\d+)$', 'id': 'C{1}.{2}.1'},
          {'re': '^tit(?:le)?$', 'id': 'TitA'}]
 VIEW['goto'] = goto
-out = {'format': 'nle-edition/1', 'id': ED, 'version': old.get('version', '1.0'), 'changed': old.get('changed', '2026-12-22')}
+VERSION, CHANGED = '1.1', '2026-12-30'   # 1.1: the rows towards Turnbull's own earlier books (CHANGELOG.md)
+out = {'format': 'nle-edition/1', 'id': ED, 'version': VERSION, 'changed': CHANGED}
 out.update({k: E[k] for k in ('author', 'title', 'short', 'imprint', 'date', 'lang', 'witness', 'transcription')})
 out.update({'text': 'text.json', 'aliases': {}, 'divisions': div, 'layers': old.get('layers', [])})
 if 'reuse' in old: out['reuse'] = old['reuse']

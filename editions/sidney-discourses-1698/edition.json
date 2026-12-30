@@ -1,0 +1,236 @@
+{
+ "format": "nle-edition/1",
+ "id": "sidney-discourses-1698",
+ "version": "1.0",
+ "changed": "2026-12-30",
+ "author": "Algernon Sidney",
+ "title": "Discourses Concerning Government. Published from an Original Manuscript of the Author",
+ "short": "Discourses Concerning Government · 1698",
+ "imprint": "London: printed, and are to be sold by the booksellers of London and Westminster, 1698",
+ "date": "1698",
+ "lang": "en",
+ "witness": {
+  "copy": "The first edition (Wing S3761, ESTC R11837), the Huntington Library copy as filmed for Early English Books (image set 50815): archive.org bim_early-english-books-1641-1700_discourses-concerning-go_sidney-algernon_1698 (page links). The filmed copy has the errata corrected in ink.",
+  "contents": "The title page; the preface (two unnumbered pages, by the editor, usually taken to be John Toland); chapters I–III with their sections (pp. 3–462). Left out: the Table of the sections (pp. [463–467]) and the errata, which are applied (layer Corrections).",
+  "note": "Sidney wrote the Discourses about 1681–1683 in answer to Filmer's Patriarcha (1680); the manuscript was used against him at his trial in 1683 and the book was published from it in 1698. The print marks three places where the manuscript was wanting (I.14, II.3, end of chapter II). Section I.15 has no heading in the print; the marginal heads of its pages read “Sect. 15.” Not in this edition: the passage from the trial record that Thomas G. West prints at the end of chapter II (Liberty Fund, 1990), which is not in the 1698 print; West's editor's notes, translations and index."
+ },
+ "transcription": "The EEBO-TCP keyed text of the 1698 print (TCP A60214, Phase 1, CC0), with its page breaks, placed on the leaves of the film. Long s as s, line-end hyphens joined (kept for compounds hyphenated elsewhere), spelling, capitals, italics and punctuation as keyed. Checked word by word against the Online Library of Liberty text (West's edition, title 223) and the OCR of the film; the places where the keyed text disagrees with both were read on the page images (tools/transcription/sid_qc.py). Keying slips corrected and the TCP's illegible letters read are listed in the layer Corrections.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Pref",
+   "label": "The Preface",
+   "chapterTitle": "The Preface (the editor, John Toland?)",
+   "unitLabel": "Pref. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I",
+   "label": "Chapter I",
+   "chapters": true,
+   "chapterNumbers": false,
+   "chapterWord": "Sect.",
+   "unitLabel": "I.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. I, sect. {chap}, ¶ {n}{page}."
+  },
+  {
+   "key": "II",
+   "label": "Chapter II",
+   "chapters": true,
+   "chapterNumbers": false,
+   "chapterWord": "Sect.",
+   "unitLabel": "II.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. II, sect. {chap}, ¶ {n}{page}."
+  },
+  {
+   "key": "III",
+   "label": "Chapter III",
+   "chapters": true,
+   "chapterNumbers": false,
+   "chapterWord": "Sect.",
+   "unitLabel": "III.{chap} ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. III, sect. {chap}, ¶ {n}{page}."
+  }
+ ],
+ "layers": [
+  {
+   "id": "corrections",
+   "file": "layers/corrections.json",
+   "kind": "variants",
+   "label": "Corrections",
+   "default": false,
+   "tooltip": "What this edition changes in the EEBO-TCP keyed text: the errata of 1698 applied, keying slips corrected on the page images, illegible letters read. Marked in the text; hover for the keyed reading.",
+   "tag": "1698",
+   "otherTag": "TCP",
+   "otherLinkLabel": "",
+   "otherTitle": "TCP reading"
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Filmer, Grotius, Bellarmine or Suárez answer a question of the Discourses differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Sidney answers this differently from his source",
+   "sourceTag": "Source",
+   "baseTag": "Sidney",
+   "family": "F"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin, French, Italian and Spanish, by Claude Sonnet. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "Sidney",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "F",
+    "label": "Filmer, Patriarcha",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c",
+    "sourceLabel": "source (Filmer)"
+   },
+   {
+    "key": "T",
+    "label": "Filmer, other tracts",
+    "color": "#6a4c93",
+    "dark": "#c2a8e8",
+    "sourceLabel": "source (Filmer)"
+   },
+   {
+    "key": "H",
+    "label": "Hooker",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0",
+    "sourceLabel": "source (Hooker)"
+   },
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea",
+    "sourceLabel": "source (Grotius)"
+   },
+   {
+    "key": "B",
+    "label": "Bellarmine",
+    "color": "#8a2d5c",
+    "dark": "#e29bc0",
+    "sourceLabel": "source (Bellarmine)"
+   },
+   {
+    "key": "U",
+    "label": "Suárez",
+    "color": "#0f7480",
+    "dark": "#6fc6cf"
+   },
+   {
+    "key": "C",
+    "label": "Cicero",
+    "color": "#7a5c1e",
+    "dark": "#d9b872"
+   },
+   {
+    "key": "S",
+    "label": "Seneca",
+    "color": "#5b6b2a",
+    "dark": "#b8c77a"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Sidney, Discourses Concerning Government · 1698",
+  "start": "I.1.1",
+  "searchPlaceholder": "Search, or go to I.2.3, III 21 4, pref 2",
+  "unitsWord": "paragraphs",
+  "chapterWord": "Sect.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The print numbers no paragraphs. A unit is a paragraph of the print within a section; a paragraph of fewer than 300 characters joins the next. The number counts the units of the section.",
+  "citeUnnumbered": "",
+  "citePrefix": "Sidney, Discourses Concerning Government (London 1698)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bim_early-english-books-1641-1700_discourses-concerning-go_sidney-algernon_1698/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "SD98": {
+    "label": "London 1698",
+    "pageMark": ""
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:1|i)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "I.{1}.{2}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:1|i)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)$",
+    "id": "I.{1}.1"
+   },
+   {
+    "re": "^ch(?:ap)?\\.?\\s*(?:1|i)$",
+    "id": "I.1.1"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:2|ii)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "II.{1}.{2}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:2|ii)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)$",
+    "id": "II.{1}.1"
+   },
+   {
+    "re": "^ch(?:ap)?\\.?\\s*(?:2|ii)$",
+    "id": "II.1.1"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:3|iii)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "III.{1}.{2}"
+   },
+   {
+    "re": "^(?:ch(?:ap)?\\.?\\s*)?(?:3|iii)[\\s.,]+(?:s(?:ect)?\\.?\\s*)?(\\d+)$",
+    "id": "III.{1}.1"
+   },
+   {
+    "re": "^ch(?:ap)?\\.?\\s*(?:3|iii)$",
+    "id": "III.1.1"
+   },
+   {
+    "re": "^pref(?:ace)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Pref.{1}"
+   },
+   {
+    "re": "^pref(?:ace)?$",
+    "id": "Pref.1"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   }
+  ]
+ }
+}

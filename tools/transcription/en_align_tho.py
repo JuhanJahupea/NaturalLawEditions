@@ -100,7 +100,8 @@ L = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'english', 'kind': 'transl
      'source': "Christian Thomasius, Institutes of Divine Jurisprudence, with Selections from Foundations of the Law of Nature and Nations, "
                "edited and translated by Thomas Ahnert (Indianapolis: Liberty Fund, 2011), from the text of the print PDF "
                "(Thomasius_1590_LFeBk.pdf). Ahnert translates the Latin of 1688, checked against 1730 and the German of 1709; at I.1.75 he "
-               "follows the later editions (his note 10). His bracketed Latin words stand in the text; his note numbers are removed. Left "
+               "follows the later editions (his note 10), and he translates the sentences the later editions add at II.11.86 (his note "
+               "124) and II.11.148 (his note 136). His bracketed Latin words stand in the text; his note numbers are removed. Left "
                "out: his introduction, note on the text, notes and index, and the selections from the Fundamenta (1705). He does not "
                "translate the general title, the dedications to von Rhez and Bachoff von Echt, or the misprint list (Dissertatio § 55).",
      'description': 'page: page of the Liberty Fund print where the English unit starts. sents: English sentences. '
