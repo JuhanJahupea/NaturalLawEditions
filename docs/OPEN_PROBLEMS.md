@@ -75,31 +75,25 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The writers Kames cites most (Stair, Dirleton, Fountainhall, Voet, Bacon, the English reports) are not in the collection.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Sketches of the History of Man* 1788 (version 1.1, 2026-12-24)
+## Kames, *Sketches of the History of Man* 1788 (version 1.2, 2026-12-30)
 
-- The base is 1788 (Liberty Fund's copy text, the edition with Kames's last additions, published after his death), not 1774 as the plan's row had it. The variants layer has Harris's notes and a collation of the keyed text of 1774 (3901 items), dated by the OCR of 1778; 731 cannot be dated by the OCR. A sample check of the collation on the page images is prepared, not run.
-- The collation's text of 1774 is the Dublin reprint (ECCO-TCP). Each difference was looked up in the OCR of two copies of the Edinburgh print, and 455 readings of the reprint only are left out. Harris's items were screened against the OCR of 1774 and 1778: 242 agree. The reading of the other 29 on the page images is prepared, not run.
-- The two 1788 copies differ at two places the readers found: I5.38 "then" (John Carter Brown) and "them" (ECCO), I6.61 "on" (John Carter Brown) and "en" (ECCO). The sense reading is taken. A word-by-word screen of the two OCRs kept 46 more candidates; their reading on the page images is prepared, not run.
+- The base is 1788 (Liberty Fund's copy text, the edition with Kames's last additions, published after his death), not 1774 as the plan's row had it. The variants layer has Harris's notes and a collation of the keyed text of 1774 (3901 items), dated by the OCR of 1778; 731 cannot be dated by the OCR and were not read. A Claude Opus sample of 50 items on the Edinburgh film of 1774 found no wrong words; at 3 the Dublin reprint differs in stops or spelling.
+- The collation's text of 1774 is the Dublin reprint (ECCO-TCP). Each difference was looked up in the OCR of two copies of the Edinburgh print, and 455 readings of the reprint only are left out. Harris's items were screened against the OCR of 1774 and 1778: 242 agree. Claude Opus read the other 29 on the page images; what the pages show is in content. At 5 the pages do not bear out Harris's type, or not in full (I7~1, II1~2, II8~8; II1~17 and I6~11 in part). These rest on one reader.
+- The two 1788 copies differ at two places the readers found: I5.38 "then" (John Carter Brown) and "them" (ECCO), I6.61 "on" (John Carter Brown) and "en" (ECCO). The sense reading is taken. A word-by-word screen of the two OCRs kept 46 more candidates; Claude Opus read them on the page images: the copies are the same at all 46.
 - II6.2 (a note): the word "by" stands only as the catchword of the page ("taken [by] / storm"). It is taken into the text.
-- A slip of the XML that both OCRs and both readers missed stays. The OCR of the John Carter Brown copy reads long s as f; 7 places where the XML confuses f and long s were found ("fit" for "sit", "fait" for "sait", "favour" for "savour"). A screen lists 269 more words where long s and f give two words; their reading on the page images is prepared, not run.
+- A slip of the XML that both OCRs and both readers missed stays. The OCR of the John Carter Brown copy reads long s as f; 7 places where the XML confuses f and long s were found ("fit" for "sit", "fait" for "sait", "favour" for "savour"). A screen listed 269 more words where long s and f give two words; Claude Sonnet and Claude Opus read them on the page images: all 269 are as the XML.
 - Kames's quotations keep the spelling of 1788, its misprints among them ("delunt", "établer", "Vaubhan").
 - 9 of Harris's items (titles and order of 1774) are not placed in the text.
-- Vol. II p. 439 and vol. IV p. 446 are placed between their neighbours, not matched.
 - The glosses were translated on the text before the last corrections and moved by script (`ksk_glossfix.py`). They are not checked by hand. French passages are found by a vocabulary screen (`ksk_gloss.py`); a French passage it missed has no gloss.
 - The writers Kames draws on most (Montesquieu, Hume, Robertson, Buffon, Rousseau, Raynal, the travel writers) are not in the collection. His French quotations have no source to link.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Elements of Criticism* 1785 (version 1.2, 2026-12-29)
+## Kames, *Elements of Criticism* 1785 (version 1.3, 2026-12-30)
 
-- The base is 1785, not 1762 as the plan's row had it. 1785 is Liberty Fund's copy text, the sixth edition, "with the author's last corrections and additions". A collation of the keyed text of 1762 gives Kames's revisions as a layer (6872 items). Each change is dated by the OCR of 1765 (two copies) and 1769 (one copy). 1763 and 1774 have no scan, so a change first seen in 1765 is dated "in 1763 or 1765", and one absent from 1769 "after 1769". The 1769 dates rest on one OCR. 558 items stay "after 1762": at 515 no print decides; reading them on crops would cost more than twice the budget. A Claude Opus sample of 56 items agrees with the script at 68 of 71 crops; at 3 the print has a third wording. The earlier sample of the 1762 readings is not run. Jones's notes on readings of 1762 stay out with his other notes; each place they name has collation items.
+- The base is 1785, not 1762 as the plan's row had it. 1785 is Liberty Fund's copy text, the sixth edition, "with the author's last corrections and additions". A collation of the keyed text of 1762 gives Kames's revisions as a layer (6869 items). Each change is dated by the OCR of 1765 (two copies) and 1769 (one copy). 1763 and 1774 have no scan, so a change first seen in 1765 is dated "in 1763 or 1765", and one absent from 1769 "after 1769". The 1769 dates rest on one OCR. 558 items stay "after 1762": at 515 no print decides; reading them on crops would cost more than twice the budget. A Claude Opus sample of 56 items agrees with the script at 68 of 71 crops; at 3 the print has a third wording. A Claude Opus sample of 50 items of the collation on the 1762 film found no error at the 49 seen (c62.4795 not seen). Jones's notes on readings of 1762 stay out with his other notes; each place they name has collation items.
 - The 1772 items on archive.org (`elementsofcritic02inkame`, `elementscritici09kamegoog`) are Dublin 1772, a reprint of 1769. `elementsofcritic0003unse`, dated 1763 there, is the Johnson Reprint (1967) of 1762 vol. III. Neither is used for dating.
 - Jones corrected "printer's errors" and gives no list. The QC found seven corrections of plain misprints of 1785 and kept them (`provenance/PLAN.md`, step 1). Any others stay as Jones made them.
 - Slips of the 1785 print and Kames's misquotations stay as printed. Among them: "Centention" (C2.p1s7.14), "Shadow." for Shallow and "Slender." for Silence (C21.11), "Hubibras" (C19.26), "Henry VI." for Henry IV (C20.s6.12), "tenez-vous centre les deux" (C21.19), and much of the French of Racine, Corneille and Boileau ("plaisible", "pouissiez", "conservir", "Ses superbs coursiers"). They are listed in `provenance/PLAN.md`, step 5.
-- Readings decided on the page image:
-  - "d’inefficabil" (C16.19): ffi ligature or long s. Kept.
-  - "tuorum" (C13.15): the print has "tu." at a line end. Joined.
-  - "male sit" (C2.p4.10) and "fou" (C20.s1.18): long s or f.
-  - "Fortune’s scar" (C17.9, note): the print's reading. The XML has "fear" and Shakespeare has "star".
 - A slip of the XML that the two 1785 OCRs, 1762 (where Kames did not revise), the screens and both readers all missed stays. The BSB OCR is weak (mean match 0.85).
 - Compounds the print divides at a line end take the form 1762 prints in mid-line where it differs from the XML ("Whitsun-week", "over-rate", "fairy-land", "sign-post"). "semi-pause" stays: glosses stand on it. Where 1762 lacks the word or also divides it at a line end, the XML's form stays.
 - The glosses were translated on the text before the last corrections and moved by script (`kec_gloss_shift.py`). They are not checked by hand.
@@ -108,15 +102,15 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Kames's later books repeat passages of this one. Those passages are tables of `kames-sketches-1788` and `kames-equity-1778`, not of this edition.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Historical Law-Tracts* 1792 (version 1.1, 2026-12-24)
+## Kames, *Historical Law-Tracts* 1792 (version 1.2, 2026-12-30)
 
-- The base is 1792 (Liberty Fund's copy text, Kames's last revision), not 1758 as the plan's row had it. A collation of the keyed text of 1758 adds the differences of 1758 to Harris's notes (2197 items), dated by the OCR of 1761; 442 cannot be dated by the OCR. 1776 is present only as Harris's notes report it. The reading on the page images of 14 places where 1761 may differ from both 1758 and 1792, and a sample check of the collation, are prepared, not run.
+- The base is 1792 (Liberty Fund's copy text, Kames's last revision), not 1758 as the plan's row had it. A collation of the keyed text of 1758 adds the differences of 1758 to Harris's notes (2181 items), dated by the OCR of 1761; 442 cannot be dated by the OCR and were not read. 1776 is present only as Harris's notes report it. The 14 places where the OCR of 1761 read a third wording are misreadings of the OCR. A Claude Opus sample of 50 items found 2 wrong, both by the "&" of the keyed text; the script now handles it.
 - No scan of 1776 was found. Harris's readings of 1776 are not checked.
 - Slips of 1792 itself stay as printed, among them "Henry IV." for Henry VI (T14.17), "1759" for 1579 (T7.41, note), "revolution" for "re-valuation" (T14.14) and "writ out to issue" for "ought" (T14.2). They are listed in `provenance/PLAN.md`, step 6.
 - A slip of the XML that the 1792 OCR, the screens and both readers missed stays. The OCR of the footnotes is weak (mean match 0.72).
-- Compounds 1792 divides at a line end take the form 1758 and 1761 print in mid-line where it differs from the XML ("with-held", "birthright", "new-comers", "land-rent"). "market-cross", "jury-trial", "paterfamilias" and "admiral-court" stay. T14.23 "landrent" waits for a reading of 1761 on the page image.
+- Compounds 1792 divides at a line end take the form 1758 and 1761 print in mid-line where it differs from the XML ("with-held", "birthright", "new-comers", "land-rent" in T14.23 and T14.24). "market-cross", "jury-trial", "paterfamilias" and "admiral-court" stay.
 - The contents of 1792 (two pages without numbers) are left out: Liberty Fund prints its own contents, not those of 1792.
-- Variant T3~8, a note of 1758 and 1761, has no place in 1792 and is not placed. Page 318 is placed between its neighbours.
+- Variant T3~8, a note of 1758 and 1761, has no place in 1792 and is not placed.
 - The glosses were translated on the text before the last corrections and moved by script (`klt_glossfix.py`). They are not checked by hand.
 - `tools/link_editions.py` was not run.
 
@@ -163,7 +157,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 
 ## Millar, *An Historical View of the English Government* 1803 (version 1.1, 2026-12-28)
 
-- The base is 1803 (Liberty Fund's copy text), not 1787 as the plan's row had it. Books I and II stand in the form of 1803. The readings of 1787 and 1790 are a variants layer (`changes-1787-1790`, 279 items), found by a collation of the OCR and read on the page images. Not in it: places where neither print's OCR differs from the text, differences the rules set aside as OCR noise (about 6,000 places, not scanned by eye), and differences of more than twelve words. Capitals, punctuation, italics and word division are not compared. The viewer shows one variants layer, so 1787 and 1790 share it; the card names the print. 18 items give 1787's wording for a longer 1803 passage; some of these readings cover only part of the span (II.1.66).
+- The base is 1803 (Liberty Fund's copy text), not 1787 as the plan's row had it. Books I and II stand in the form of 1803. The readings of 1787 and 1790 are a variants layer (`changes-1787-1790`, 279 items), found by a collation of the OCR and read on the page images. Not in it: places where neither print's OCR differs from the text, differences the rules set aside as OCR noise (about 6,000 places, not scanned by eye), and differences of more than twelve words. Capitals, punctuation, italics and word division are not compared. 1787 and 1790 share one layer; the card names the print. 18 items give 1787's wording for a longer 1803 passage; some of these readings cover only part of the span (II.1.66).
 - The text is Phillips and Smith's (OLL XML), checked against the OCR of two copies of 1803. Only the places where both OCRs agree against the text, and the readers' proposals, were read on the images. A slip that the OCR of either copy shares stays.
 - Restore or keep: wording and spellings Liberty Fund changed are restored; its corrections of plain misprints are kept; the misprints of 1803 it prints are kept ("thoses", "herished", "admited"). IV.7.32 keeps its "remains", and IV.7.21 restores the print's "have occurred ... have been". The line is a judgement.
 - 1803 differs from 1787 and 1790 in places that may be misprints of 1803: "that latter district" (1787 "larger"), "public bargains" ("burdens"), "the investure", "those matters" ("latter"), "in this reign, by tending" ("which, by tending"). At Ic5.0.2 the catchword of p. 127 is "and", but p. 128 begins "a landed territory". The edition follows 1803. The layer `changes-1787-1790` gives their readings.
@@ -224,13 +218,14 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Four gloss source labels were dropped by the merge, where the note names the author in short ("Virg.", "HOR.") or not at all.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Essays on the Principles of Morality and Natural Religion* 1779 (version 1.1, 2026-12-24)
+## Kames, *Essays on the Principles of Morality and Natural Religion* 1779 (version 1.2, 2026-12-30)
 
-- The base is 1779 (Liberty Fund's copy text), not 1751 as the plan's row had it. A collation of the keyed text of 1751 adds the differences of 1751 to Moran's appendix (2238 items), dated by the OCR of 1758; 361 cannot be dated by the OCR. A sample check of the collation on the page images is prepared, not run.
+- The base is 1779 (Liberty Fund's copy text), not 1751 as the plan's row had it. A collation of the keyed text of 1751 adds the differences of 1751 to Moran's appendix (2242 items), dated by the OCR of 1758; 359 cannot be dated by the OCR and were not read. A Claude Opus sample of 50 items on the 1751 film found no error.
 - No copy of 1779 was found (archive.org has 1751 and 1758 only; HathiTrust and Google Books refuse this session). The XML could be checked only where Kames did not revise. A slip in a revised passage that the two readers missed stays.
 - No 1779 page breaks: the XML has none.
 - 90 slips of the XML corrected on the evidence of 1751 and 1758 and of the sense. Word divisions that give real words and stand in both earlier editions are kept ("where ever", "other ways", "over balance").
-- Changes of 1758 that 1779 undid are found only where the OCR of 1758 reads words that differ from both 1751 and 1779 (38 places). Their reading on the page images is prepared, not run.
+- Changes of 1758 that 1779 undid are found only where the OCR of 1758 reads words that differ from both 1751 and 1779 (38 places). Claude Sonnet and Claude Opus read them on the page images: at 18, 1758 has its own words (in the content of 10 items, and 4 new items "1758 only"). A change of 1758 that the OCR read as 1751 or 1779 is not found.
+- 1758 and 1779 were not compared in the 135 units that 1751 lacks (28798 words). Each such unit is one item, dated by whether 1758 has it; a change of 1758 or 1779 inside it is not recorded.
 - Kames argues with Hume, Clarke, Wollaston, Butler, Locke and Shaftesbury; none of the works he uses is in the collection.
 - `tools/link_editions.py` was not run (see the entry below).
 
@@ -290,16 +285,21 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Grotius's own edition (Paris 1640) is not transcribed. Readings of Grotius's text are not checked against it.
 - `tools/link_editions.py` was not run (see the entry below). The `dating` header of the table against *De iure belli ac pacis* was set by `tools/source_dating.py` alone.
 
-## Thomasius, six essays on church and state, 1697–1725 (version 1.0, 2026-12-22)
+## Thomasius, six essays on church and state, 1697–1725 (version 1.0, 2026-12-22; *An haeresis* 1.1, 2026-12-30)
 
 - The *Mittel-Dingen* rests on the German of 1705. Liberty Fund's Essay 2 translates the Latin disputation *De jure principis circa adiaphora* (Halle 1695) with the German. No copy of the Latin is on archive.org; HathiTrust, Google Books and MDZ are closed to this session.
-- The German versions of *An haeresis* (1705) and *De crimine magiae* (1704) are not transcribed. The translators drew on them; their notes on the differences are left out with the other editors' notes.
-- *An haeresis* keeps the praeses's letter (4 pages). Liberty Fund does not print it.
+- The German of *De crimine magiae* (1704) is not transcribed. The translators drew on it; their notes on the differences are left out with the other editors' notes. The German of *An haeresis* (no. III of the *Auserlesene und in Deutsch noch nie gedruckte Schriften*, Halle 1705, pp. 211–307) is a translation layer from version 1.1.
+- *An haeresis* keeps the praeses's letter (4 pages). Liberty Fund does not print it. The German of 1705 prints it ("Erinnerung des Herrn PRÆSIDIS", pp. 301–307); the German layer gives it beside the Latin.
 - *De crimine magiae*: the English side notes come from Liberty Fund's setting of the Summaria. The edition keeps the Summaria as one Latin unit without English.
 - The copy of the 1707 preface has a reader's underlining and marginalia. The transcription leaves them out.
 - The *Mittel-Dingen* section title has no imprint. "Halle, 1705" is the volume's; the publisher is not checked.
 - In the Fraktur volumes the transcribers write "J" for the I/J glyph. Some words in "I" (Ich, In) remain where the readers read a roman or a different glyph. They are left as read.
-- Print errors followed by sequence: *Mittel-Dingen* Zugabe "9." for 6 (scan 209); *An haeresis* section "IV." for VI (scan 19); *De crimine magiae* Summaria "§. IV." for LIV. *An haeresis* note (a) on p. 39 has no call; it stands with S.12.
+- Print errors followed by sequence: *Mittel-Dingen* Zugabe "9." for 6 (scan 209); *An haeresis* section "IV." for VI (scan 19), where the German of 1705 prints "VI." (p. 245); *De crimine magiae* Summaria "§. IV." for LIV. *An haeresis* note (a) of S.12 has its call on p. 38 ("quà blasphemos & seditiosos, (a)") and the note on p. 39. The build looked for the call only on the note's page.
+- *An haeresis*, letter: two gaps on scan 47 ("mit Ge[...] zwingen"; "Christlichen [...] be und das Christliche Wesen unter ꝛc."). The German of 1705 has the passage whole (p. 306, scan 310): "mit Geſetz zwingen und dringen will denn in einem Chriſtlichen Volck ſoll und kan kein Zwang ſeyn / … ſo gehet bald der Glaube und das Chriſtliche Weſen unter ꝛc." The German layer shows it; text.json keeps the gaps.
+- *An haeresis*, S.12: the foot of p. 39 (scan 41) is cut off in the copy, and the end of note (a) and notes (b) to (d) are lost. The German of 1705 gives them in German (pp. 291–293), in the layer.
+- *An haeresis*, German layer: the alignment is by machine. 575 of 735 groups are one to one and 146 merged. The title page is one group of 20 Latin to 1 German. Weakest: Latin with no German in S.1 ("Sed Tu fortè, Orthodoxe …"), S.10 ("An eo tempore …"), S.12 ("Quis numerare posset …") and Ep (the German quotation "Welches denn einem jeglichen …" and "Ille vero locus …"); German with no Latin in S.5, S.7, S.11, Sum (3) and Ep (1). Most come from length. One omission is real: S.12 "Equidem Pontificiorum minûs astuti …", absent from the German (p. 292), as Liberty Fund notes. It shifts the groups after it by one sentence.
+- *An haeresis*, German text: 32 of 98 pages were read twice. The error measured on 10 pages drawn at random is 0 in 2,215 words of text. The other 66 pages rest on one reading and the item's OCR (76% of words agree). The German was not collated word by word with the Latin (for example, its note (f) of S.3 adds three references). The second scan of the volume (the Fraktur copy behind MIT05) was not read for no. III.
+- *An haeresis*, German text: the long s was restored by rule on scans 234–253 (860 letters); the rule may err on compounds not checked ("halſſtarrig", "Handwerckſman", scans 250 and 236). Scan 229 prints signature "R" where the gatherings want P 1.
 - The OCR check is weak for the Fraktur copies of 1705 and 1707 (median shares 0.17 and 0.31). Those pages rest on the two readings.
 - Incoming links: the later texts of the collection were not searched for the six essays.
 - `tools/link_editions.py` was not run (see the entry below).
@@ -342,17 +342,20 @@ Cases left open when an edition was finished. None has been worked on since. New
 - English against Latin was not run for Grotius, Pufendorf and Cumberland. The reuse rows cover 5 of Hutcheson's 42 mentions of the sources the collection holds.
 - The glosses were not checked by hand.
 
-## Thomasius, *Institutiones jurisprudentiae divinae* 1688 (version 1.3, 2026-12-30)
+## Thomasius, *Institutiones jurisprudentiae divinae* 1688 (version 1.4, 2026-12-30)
 
 - "Deus" set in small capitals inside italic passages (scan 852 "DEUM") is transcribed both as "DEUM" and as "Deum", in or out of the italics. Not made uniform.
 - Four marks of doubt are left in the transcription, on scans 49, 348, 542 and 789. Both 1688 copies show the same broken or faint sort at each place. The Halle printing of 1702 reads "adduceret", "declarandi", "Heres" and "privigni".
 - The German pages of the Dissertatio (scans 77–94) are in Fraktur. The MDZ OCR fails there, so the QC against the OCR does not check them; the second reading is their only check.
 - Two § numbers are misprinted and kept as printed: II.1.151 ("§. 51."), III.2.230 ("§. 203."). The unit ids follow the sequence.
-- The later editions are not yet a layer. `tools/transcription/tho_changes.py` collates the OCR of two archive.org copies of 1730 with 1688 and dates by the 1694 OCR. Round 1 (Claude Sonnet) read 805 places on the 1730 page: 482 changes. Round 2 runs: a Claude Opus check of 268 readings, 1694 dating of 361 changes on crops (109 dated by the OCR), and first readings of 300 places round 1 did not read. The German Programma and the 1730 index stay out of the layer.
+- The 1730 layer (729 items) reads only the places the OCR collation could not settle. The script judged 9,405 places OCR errors; round 2 read the 137 where both copies agree on other words. Of 40 such places read as controls, 3 were changes, and 2 of the 3 are not of that kind: some 5% of the places not read may hide a change, mostly of one word (range about 1% to 17%). Reading them all would take about 370 batches of 25 for Claude Sonnet, eleven times round 1. A tighter filter was not tried.
+- The 1730 layer does not compare Greek (60 places), 26 places among German or French words, or the headings. 1702 was not used: an item dated "after 1694" may be of 1702 or later. 51 items are not dated: 23 changes Claude Opus saw beside a checked place (not checked a second time), 14 places the first reader called "same", 8 not found in the 1694 OCR, 6 on the title page. Where Claude Opus changed a reading, the 1694 reader had compared the page with the first reading.
+- The types "1688 misprint corrected" and "misprint in 1730" rest on the word being found nowhere else in the collection's Latin. A rare real form can pass for a misprint: II.6.35 "strinxit" for "stringit" is typed a misprint of 1730.
+- 1730 is posthumous: Thomasius died in 1728 (own knowledge).
 - From 1694 the later editions add Thomasius's notes (about 6,100 lines on 525 pages of 1730), chapter summaries and a Quaestio de definitione favorabilium et odiosorum. Their OCR is not usable as text. A transcription would cost about $6-8. Deferred.
-- Ahnert follows 1730 at I.1.75 (his note 10) and at 4 flags (Diss.37, I.1.29, I.1.120, I.1.144). Two flags (I.1.16, II.1.148) are doubtful and are read again in round 2. At 224 flags both 1730 copies read the 1688 words by script; in 40 controls the script missed 3 changes.
-- The reuse tables cover 7 of Thomasius's 59 mentions of Grotius and 2 of his 30 mentions of Pufendorf. Claude Sonnet read 79 of the others against candidate passages: 37 rows proposed, 24 of them on places named from memory. A Claude Opus check of all 37 against the text of the place runs in round 2. No rows are written.
-- Divergences against *De jure naturae*: the screen ran (`tho_div.py --djn`, Claude Sonnet, 20 batches): 406 pairs, 61 flagged diverges or partly, 10 more matching a *De officio* divergence already in the layer. The Claude Opus verify (8 batches) runs in round 2.
+- Ahnert follows 1730 at I.1.75 (his note 10) and at 5 flags (Diss.37, I.1.29, I.1.120, I.1.144, II.1.148); each flag's note gives the 1730 reading. At I.1.16 the English renders 1688. At 224 flags both 1730 copies read the 1688 words by script; in 40 controls the script missed 3 changes.
+- The reuse tables cover 34 of Thomasius's 59 mentions of Grotius by name and 5 of his 28 of Pufendorf; 36 rows of step M were added in 1.4 after a Claude Opus check. 48 of the 79 mentions read have no row. Most of the Pufendorf mentions without a row are in the Dissertatio and name him without a passage.
+- (version 1.4) Divergences against *De jure naturae*: 51 written. The screen read 395 sections, those with a row of the DJN table and the 120 nearest by vocabulary; the other sections were not screened against DJN.
 - (version 1.3) The converter writes the table to *De jure naturae* from the pass. 4 short rows take the pass's unit again: 9171 IV.12.9, 9226 I.3.8, 9353 VI.2.4, 9374 I.1.13. Version 1.2 had other units there from a `tools/link_editions.py` run (J01).
 - Diss. § 41 says the canons of I.1 §§ 66-77 come from DJN I.5, but two have no counterpart in that chapter: § 72 (the error of a third) and § 75 (just and unjust fear). They may come from another chapter (fear in pacts is III.6); not searched.
 - The Digest, which Thomasius cites, was not compared. The collection holds Book I only.
@@ -486,6 +489,22 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The Bear and Ornaments issues were compared by OCR spelling counts only.
 - Leviathan's answer to Bellarmine's *De summo pontifice* (III.42) and its use of Suárez's *De concursu* (I.8.27) have no rows: neither work is in the collection. Leviathan I.13-16 rework Elements I.14-19 (De Corpore Politico), which is not a source text.
 - Other editions name Hobbes or Leviathan about 680 times (Cumberland 359, Pufendorf DJN 223, Thomasius 14, Heineccius 12, Tyrrell 12); none has rows pointing to this edition yet.
+
+## Vattel, *Le droit des gens* 1773 (version 1.27, 2026-12-30)
+
+- The layer "1773 changes" compares 1773 with the Carnegie facsimile of 1758 (Washington 1916), not with a copy of 1758. The Leide edition of 1758 (`ledroitdesgensou00vatt`, OCR yes) was not compared. The editor of 1775 says the 1773 text follows Leide. A test: read Leide at the layer's 388 places and see which side 1773 takes.
+- 119 clear slips of the press in 1773, where 1758 has the right word, are not items (`provenance/changes-1758.json`, `misprints1773`). text.json keeps them. The 1773 pages were not read again, so some may be slips of the transcription. 35 rest on the OCRs of 1758 alone.
+  - Non-words (36): I.42 "amélioer"; I.98 "commuue"; I.169 "injuses"; I.174 "généralelement"; I.176 "chiméque"; II.32 "engagamens"; II.58 "ouvrge"; II.70 "prétentention"; II.162 "discution"; II.191 "allianees"; II.196 "couronnne"; II.209 "fourehes"; II.306 "emsemble"; II.330 "pénipotentiaires"; II.339 "partiqués"; II.351 "perens"; III.15 "cnt"; III.18 "premere"; III.104 "saroit"; III.105 "grader"; III.124 "partiqué"; III.145 "viellards"; III.178 "meutrier"; III.187 "supris", "souvarain"; III.197 "propiété"; III.223 "entrependre"; III.285 "proété"; III.290 "caupables"; IV.10 "intéiêts"; IV.68 "solennnellement"; IV.74 "minitres"; IV.84 "pourrroit"; IV.86 "appportent"; IV.92 "arbitaire"; IV.93 "partique".
+  - Agreement (14): I.13 "il"; I.52 "Le"; I.88 "le"; I.176 "le"; II.66 "il"; II.209 "elle"; II.307 "le"; III.23 "elle"; III.46 "leur"; III.63 "leur"; III.228 "le"; IV.10 "état"; IV.11 "le"; IV.117 "le" (1758 plural each time).
+  - Doubled words (14): I.144 "sont"; I.148 "plus"; I.295 "en", "de"; II.96 "occuper"; II.111 "même"; II.143 "&"; III.46 "de"; IV.12 "qui"; IV.50 "fraude"; IV.66 "France"; IV.85 "la"; IV.107 "qui"; IV.115 "ce".
+  - Other slips (54), 1773 with 1758 in brackets: Pref.3 le (de); Prelim.19 qu (qui); I.69 par (pas); I.133 publi-bliques (publiques); I.139 le (la); I.146 de (des); I.146 n4 33 (35); I.150 il (ils); I.156 attire (attirent); I.171 re (none); I.172 da (de); I.183 pas (par); I.190 il (ils); I.285 prendre (perdre); II.37 neté (none) and drops "entre"; II.58 il (ils); II.62 par (pas); II.117 supporter (supposer); II.128 commodité (incommodité); II.149 les (none); II.175 par (pas), commencer (commercer); II.202 ce (se); II.211 particulier (particuliers); II.221 qu'il (none); II.249 partie (patrie), du (des); II.268 par (pas); II.277 compris (compromis), par (pas); II.297 juger (Juges); II.299 de (le); II.309 tout (tous), incomparable (incompatible); II.310 aux (au); II.326 aimable (amiable); II.329 le (la); II.330 ce (de); III.4 de (le); III.30 violence la (la violence); III.31 juste (justes); III.35 ou (on); III.36 termes (terres); III.60 honneurs (horreurs); III.143 partie (Patrie); III.151 du (de); III.209 ce (ces); III.276 qu'il (qui); III.287 que (none); IV.22 prr (par); IV.42 pas (par); IV.74 part (par); IV.101 pas (par).
+- III.190 "außi" and II.1 "verißimum": ß stands for long s and s in the transcription. text.json keeps them.
+- 17 items say the 1773 reading may be a slip of the press. They need the 1773 pages. 63 items rest on the OCRs of 1758 alone; in a sample of 25 such places, 3 were no change. Reading those 63 on the 1758 pages would cost about $0.3.
+- 15 places left unsettled. Readers unsure: I.171 "coupable"; I.190 n2 "75. 76"; II.40 "rang"; II.160 "dans"; IV.68 "son intérêt & celui de son"; IV.110 n3 "M. DE BYNKERSHOEK". A letter not read: II.207 "ma-gistrats". OCR words not known: I.50 "muni"; I.104 "peage"; I.165 "longueur"; II.244 "impotheque"; II.249 "prevale"; II.273 "tumerlan"; IV.42 "de"; IV.84 "77".
+- Not compared: 62 places at the first or last word of a part; 247 places where one OCR alone differs; section titles and side titles; 1758 text that 1773 drops whole outside the aligned parts.
+- III.155 n6 (Greek, Plutarch) is present in 1758, p. 127. The reader was not sure whether 1758 reads σῇ or τῇ, and ἡμῶν or ἡμῖν. Not an item.
+- 11 continuations of notes the first items give as added are marked whole because no OCR of 1758 has them. No reader looked for them: Prelim.6 n1, I.50 n2, I.154 n3, I.242 n1, II.58 n1, II.64 n1, III.150 n1, III.155 n4, IV.101 n3, IV.124 n1, IV.125 n1.
+- `tools/convert_vattel_1773.py` was not run: the working edition is outside this repository. `tools/transcription/vat_1758.py mark` writes the record into its data.json. It was tested on stand-ins made from the viewer, in both numberings of the notes.
 
 ## Collection
 

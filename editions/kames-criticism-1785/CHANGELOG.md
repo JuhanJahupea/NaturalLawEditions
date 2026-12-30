@@ -2,6 +2,14 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.3 (2026-12-30)
+
+- Variants layer "Editions 1762, 1765, 1769": the collation is now run by `tools/transcription/kames_readings.py kec`, which runs `kec_dating.py write` with `kames_collate.build` wrapped. `kames_collate.py` reads no word for a standalone "&" of the keyed text. So where 1762 has "&" and 1785 "and", the collation listed "and" as added. These 3 items are set aside after the numbering (c62.5277, c62.5283, c62.5431). Their ids are left unused; the other ids stay. 6869 items.
+- Sample of the collation: Claude Opus read 50 items on the page images of 1762 (the ECCO film). At all 49 seen, the print reads as the keyed text: error 0 of 49. c62.4795 was not seen: the page image given was p. 459, not p. 461. c62.3834 was read in a second round on the whole page (`tools/transcription/kames_round2.py`).
+- Readings decided on the page image: Claude Opus read the five places on both 1785 copies (the ECCO film, the BSB copy). All five read as the text: "d’inefficabil" with the ffi ligature (C16.19); "tu-" and "orum" divided at a line end (C13.15); "male ſit" with long s (C2.p4.10); "fou" with f (C20.s1.18; the letter is small at this resolution); "ſcar" (C17.9, note). No change.
+- Not compared: 1763 and 1774 (no scan). The 515 items no print decides were not read.
+- The text does not change. No unit id is retired.
+
 ## 1.2 (2026-12-29)
 
 - Variants layer "1762 edition", now "Editions 1762, 1765, 1769": each change is dated by the Edinburgh editions between (`tools/transcription/kec_dating.py write`, which runs `kames_collate.py kec` unchanged and dates its items). Read: the OCR of 1765 (3rd ed.) in two copies, the ECCO film and the Google copy (`elementscritici16kamegoog`, `elementscritici05kamegoog`), and the OCR of 1769 (4th ed.), the ECCO film. Not read: 1763 (2nd ed.) and 1774 (5th ed.), with no copy on archive.org. `elementsofcritic0003unse`, dated 1763 on archive.org, is vol. III of the Johnson Reprint (New York 1967) of 1762: its title page reads MDCCLXII and its lines are those of the 1762 film. `elementsofcritic02inkame` and `elementscritici09kamegoog` are Dublin 1772, "The fifth edition", printed by Charles Ingham: a reprint of 1769, not used. Where both read, it agrees with 1769 at 2366 of 2401 places.

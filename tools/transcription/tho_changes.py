@@ -1,5 +1,5 @@
 # tho_changes.py <mode>: the changes layer of Thomasius, Institutiones jurisprudentiae divinae (Frankfurt and Leipzig 1688; edition
-# thomasius-institutiones-1688) against the seventh edition (Halle 1730), the last in Thomasius's lifetime, with the second (Halle 1694)
+# thomasius-institutiones-1688) against the seventh edition (Halle 1730, two years after Thomasius's death in 1728), with the second (Halle 1694)
 # to date each change. Job 15 of docs/handoff-open-problems/CHANGES_LAYERS.md. Run with python3 -I (the OCR is downloaded data).
 # Witnesses (archive.org djvu OCR, each in its own folder under work/):
 #   1730a  bub_gb_B63jMMFThlwC   Halle 1730, the Naples copy (Google scan, ABBYY OCR)       work/tho1730a/ocr/
@@ -21,8 +21,17 @@
 #             page images at 1600 px, work/tho_changes/img/), the 1688 context and the OCR of both copies; 25 a batch. Crops of the
 #             confirmed places too (for tho_ahnert.py). Writes work/tho_changes/read1/ (crops/, in/cNN.txt, items.json,
 #             allcrops.json, jobs.json); the readers write read1/out/cNN.json.
-#   Not compared: Greek, German and French (the OCR fails there); the notes, the chapter summaries, the Quaestio de definitione
-#   favorabilium et odiosorum and the German Programma that the later editions add (they need a transcription, not a collation).
+#   prep2     round 2: a Claude Opus check of about a third of round 1 (THO_CHANGES_CHECK_PROMPT.md), the dating of each change by
+#             1694 (its OCR, else a crop of the 1694 page read by Claude Sonnet, THO_CHANGES_DATE_PROMPT.md, with 20 controls of the
+#             OCR dating) and first readings of the places round 1 did not read (the confirmed places, and the ocr places where both
+#             copies read the same other words). Writes work/tho_changes/read2/; the readers write read2/out/kNN.json and dNN.json.
+#   layer <date> [--write]   the variants layer layers/changes-1730.json from both rounds (the check's reading stands where it
+#             read the place; a place is listed when the 1730 reading differs from the 1688 words beyond spelling, word division
+#             and abbreviation: norm_same), and its marks in work/tho/tho88_data.json (mil_collate.mark_data), which
+#             tools/convert_thomasius_institutiones_1688.py reads back. Run after tho88_data.py and before the converter.
+#   Not compared: Greek, German and French (the OCR fails there); the headings of books and chapters; the notes, the chapter
+#   summaries and the Quaestio de definitione favorabilium et odiosorum that the later editions add (they need a transcription, not
+#   a collation); the German Programma of 1691 and the index of 1730 (left out of the layer).
 import bisect, collections, difflib, html, json, os, re, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT, WORK
@@ -932,9 +941,442 @@ def prep2(per=25, share=1 / 3):
     print('jobs', collections.Counter(j['model'] for j in jobs))
 
 
+# ---------- the layer ----------
+LAYER = os.path.join(ROOT, 'editions', ED, 'layers', 'changes-1730.json')
+DATA = os.path.join(WORK, 'tho', 'tho88_data.json')
+OLD_TITLE = 'reading of 1730'
+CTOK = re.compile(r"[^\W\d_](?:[^\W\d_]|[\u0300-\u036f])*(?:\[\?\])?(?:[^\W\d_]|[\u0300-\u036f])*\.?|&")
+
+
+def ckey(w, ti=True):
+    """A word for the comparison of a reading with the 1688 words: folded (fold), with the period spellings of ortho but "qu" kept
+    apart from "c" (cui, qui); "~" for the stroke of an abbreviation on a vowel (m or n), "?" for a letter the transcription marks
+    as doubtful."""
+    if w == '&': return 'et'
+    w = unicodedata.normalize('NFD', w.replace('[?]', '?'))
+    w = re.sub(r'([aeiouAEIOU])\u0303', r'\1~', w)
+    w = fold(unicodedata.normalize('NFC', w))
+    if w.endswith('q'): w += 'ue'
+    w = w.replace('ae', 'e').replace('oe', 'e').replace('y', 'i').replace('ph', 'f').replace('th', 't').replace('ch', 'c').replace('k', 'c').replace('h', '')
+    if ti: w = re.sub(r'ti(?=[aeiou])', 'ci', w)
+    return w.replace('mpt', 'mt').replace('mpf', 'mf').replace('quum', 'cum')
+
+
+def cjoined(s):
+    """The words of s run together, for the comparison across word division (ti and ci taken after the joining)."""
+    s = re.sub(r'(\w)-\s+(\w)', r'\1\2', unicodedata.normalize('NFC', s))
+    return re.sub(r'ti(?=[aeiou])', 'ci', ''.join(ckey(m.group().rstrip('.'), ti=False) for m in CTOK.finditer(s)))
+
+
+ABBR = {fold(w) for w in ('c', 'cap', 'v', 'vers', 'vid', 'gr', 'g', 'p', 'pag', 'seq', 'seqq', 'sq', 'lib', 'l', 'n', 'num', 'tit', 'd',
+                          'ff', 'art', 'conf', 'cf', 'f', 'it', 'ib', 'ibid', 'resp', 'obj', 'concl', 'part', 'qu', 'quaest', 'dist', 'sect')}
+ABV = {}   # the collection's vocabulary (vocabulary()), set by layer(): a word followed by a stop that is a common word ends a sentence
+
+
+def ckeys(s, short=False):
+    """The words of s for the comparison: (key, abbreviated, folded). Figures are left out, and words of one letter unless short
+    (the collation does not compare them); a word divided at a line end is joined."""
+    s = re.sub(r'(\w)-\s+(\w)', r'\1\2', unicodedata.normalize('NFC', s))
+    out = [(ckey(m.group().rstrip('.')), m.group().endswith('.'), fold(m.group().rstrip('.'))) for m in CTOK.finditer(s)]
+    return out if short else [x for x in out if len(x[0].replace('~', 'x')) >= 2 or x[1]]
+
+
+def _pat(x):
+    return re.compile(''.join('[mn]' if c == '~' else '.' if c == '?' else re.escape(c) for c in x))
+
+
+def _single(x): return re.sub(r'(.)\1+', r'\1', x)
+
+
+def ceq(x, y):
+    """Two keys the same: doubled letters as one; "~" (a stroke: m or n) and "?" as wildcards."""
+    x, y = _single(x), _single(y)
+    if x == y: return True
+    if ('~' in x or '?' in x) and _pat(x).fullmatch(y): return True
+    if ('~' in y or '?' in y) and _pat(y).fullmatch(x): return True
+    return False
+
+
+def cabbr(t, y=''):
+    """A word with a stop that is an abbreviation (of y): of one letter, a common abbreviation, not a word of the collection, or of
+    four letters or more and two or more letters shorter than y (a word that ends a sentence is no abbreviation: "ne." and "nec")."""
+    k, ab, f = t
+    return ab and (len(f) <= 1 or f in ABBR or ABV.get(f, 0) == 0 or (len(k) >= 4 and len(_single(y)) - len(_single(k)) >= 2))
+
+
+def cprefix(x, y):
+    """x begins y and is shorter."""
+    x, y = _single(x).replace('~', ''), _single(y)
+    return len(x) < len(y) and y.startswith(x)
+
+
+def norm_same(a, b):
+    """The 1730 reading a and the 1688 words b the same apart from spelling (ortho, "qu" kept apart from "c"), accents, word
+    division, abbreviations written out or made ("c." and "cap.", "Illustr." and "Illustrem"), punctuation, figures and words of one
+    letter."""
+    if b.rstrip().endswith('.') and not a.rstrip().endswith('.'): a = a.rstrip() + '.'   # the readers leave out the last stop
+    if ceq(cjoined(a), cjoined(b)): return True
+    A, B = ckeys(a), ckeys(b)
+    if not A and not B: return True
+    i = j = 0
+    while i < len(A) and j < len(B):
+        x, y = A[i][0], B[j][0]
+        if ceq(x, y) or (cabbr(A[i], y) and cprefix(x, y)) or (cabbr(B[j], x) and cprefix(y, x)): i += 1; j += 1; continue
+        if j + 1 < len(B):
+            y2 = y + B[j + 1][0]
+            if ceq(x, y2) or (cabbr(A[i], y2) and cprefix(x, y2)): i += 1; j += 2; continue
+        if i + 1 < len(A):
+            x2 = x + A[i + 1][0]
+            if ceq(y, x2) or (cabbr(B[j], x2) and cprefix(y, x2)): i += 2; j += 1; continue
+        return False
+    return i == len(A) and j == len(B)
+
+
+def widen(t, a, b):
+    """[a, b) widened to whole words: combining marks, a word divided at a line end, the "q;" of -que, a doubt mark "[?]" (the
+    places of round 1 were cut by a tokenization that split words at combining marks)."""
+    al = lambda c: c.isalpha() or unicodedata.combining(c)
+    while True:
+        while a > 0 and al(t[a - 1]): a -= 1
+        if a >= 3 and t[a - 3:a] == '[?]': a -= 3; continue
+        break
+    while True:
+        while b < len(t) and al(t[b]): b += 1
+        if t[b:b + 3] == '[?]': b += 3; continue
+        m = re.match(r'-\s+(?=\w)', t[b:b + 4])
+        if b and al(t[b - 1]) and m: b += m.end(); continue
+        break
+    if b < len(t) and t[b] == ';' and t[b - 1] == 'q': b += 1
+    return a, b
+
+
+def cmp_text(t, a, b, follow=True):
+    """The 1688 words of [a, b) for the comparison, with the stop after them; with follow, also the figures and abbreviations of one
+    letter that follow them ("Matth. 22. v. 37."), which the collation leaves outside the place."""
+    m = re.match(r'(?:[\s.,;:]*(?:\d+\.?|[^\W\d_]\.))*\.?' if follow else r'\.?', t[b:])
+    return t[a:b + m.end()]
+
+
+def same_as(prt, parts):
+    """The reading prt the same as the 1688 words of parts [(unit text, a, b)], with or without what follows them (cmp_text)."""
+    return any(norm_same(prt, ' '.join(cmp_text(t, a, b, f) for t, a, b in parts)) for f in (True, False))
+
+
+def lev(x, y):
+    d = list(range(len(y) + 1))
+    for i, cx in enumerate(x, 1):
+        p, d[0] = d[0], i
+        for j, cy in enumerate(y, 1): p, d[j] = d[j], min(d[j] + 1, d[j - 1] + 1, p + (cx != cy))
+    return d[-1]
+
+
+def misprint(V, x, y):
+    """'1688' when the one 1688 word x that the 1730 reading y changes is found nowhere else in the collection's Latin and y is a
+    common word a letter or two away; '1730' when y is found nowhere in the collection's Latin and x is common; else ''."""
+    X, Y = [k for k, _, _ in ckeys(x)], [k for k, _, _ in ckeys(y)]
+    if len(X) != len(Y): return ''
+    diff = [(p, q) for p, q in zip(X, Y) if not ceq(p, q)]
+    if len(diff) != 1: return ''
+    fx = [fold(w) for w in CTOK.findall(x)]; fy = [fold(w) for w in CTOK.findall(y)]
+    if len(fx) != len(X) or len(fy) != len(Y): return ''
+    k = next(n for n, (p, q) in enumerate(zip(X, Y)) if not ceq(p, q))
+    u, w = fx[k].rstrip('.'), fy[k].rstrip('.')
+    if '&' in (u, w) or lev(u, w) > 2: return ''
+    if V.get(u, 0) <= 1 and V.get(w, 0) >= 3: return '1688'
+    if V.get(w, 0) == 0 and V.get(u, 0) >= 3: return '1730'
+    return ''
+
+
+def split_print(parts, text):
+    """A reading of 1730 over the 1688 words of several §§ (parts: [(unit, a, b, words)]) cut into one reading for each §, by a word
+    alignment: the 1730 words that stand for words of a § go with it; words that replace the words on both sides of a § break, or
+    are added at it, go with the § before."""
+    P = [(n, ckey(m.group().rstrip('.'))) for n, (_, _, _, w) in enumerate(parts) for m in CTOK.finditer(w)]
+    Q = [(m.start(), m.end(), ckey(m.group().rstrip('.'))) for m in CTOK.finditer(text)]
+    sm = difflib.SequenceMatcher(None, [_single(k) for _, k in P], [_single(k) for _, _, k in Q], autojunk=False)
+    owner = [None] * len(Q)
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == 'equal':
+            for d in range(i2 - i1): owner[j1 + d] = P[i1 + d][0]
+        elif j2 > j1:
+            n = P[i1][0] if i2 > i1 else (P[i1 - 1][0] if i1 > 0 else 0)
+            for j in range(j1, j2): owner[j] = n
+    for j in range(len(owner)):   # monotone: a word never goes with a § before the one of a word before it
+        if j and owner[j] < owner[j - 1]: owner[j] = owner[j - 1]
+    out = []
+    for n in range(len(parts)):
+        js = [j for j in range(len(Q)) if owner[j] == n]
+        out.append(text[Q[js[0]][0]:Q[js[-1]][1]] if js else '')
+    if Q:   # the words between the first and last word of a part, with the punctuation between them; trailing stops kept for abbreviations
+        pass
+    return out
+
+
+def layer(date, do_write=False):
+    """The variants layer changes-1730 from the readings: round 1 (read1/out, Claude Sonnet), the check of round 2 (read2/out/kNN,
+    Claude Opus: its reading stands where it read the place), the new readings and the dating of round 2 (read2/out/dNN, Claude
+    Sonnet), the dating by the 1694 OCR (prep2, read2/items.json dated). A place is a change when the reading of 1730 differs from
+    the 1688 words by norm_same: the readers' "same" is a check on it, and the two are counted where they differ. Writes
+    layers/changes-1730.json and the marks of its items in work/tho/tho88_data.json (mil_collate.mark_data), which the converter
+    reads back."""
+    import glob
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import mil_collate as mc
+    V, Tl, A, Ws, ms = load_witnesses(); ABV.update(V)
+    T = {u['id']: u for u in Tl}; order = {u['id']: n for n, u in enumerate(Tl)}
+    col = json.load(open(os.path.join(OUTD, 'collate.json'), encoding='utf-8'))
+    same_streams = all(len(Ws[k].words) == col['witnesses'][k]['tokens'] for k in WIT)
+    R = readings1(); I2 = json.load(open(os.path.join(RD2, 'items.json'), encoding='utf-8'))
+    K, D = {}, {}
+    for f in sorted(glob.glob(os.path.join(RD2, 'out', 'k*.json'))):
+        for v in json.load(open(f, encoding='utf-8'))['items']: K[v['id']] = v
+    for f in sorted(glob.glob(os.path.join(RD2, 'out', 'd*.json'))):
+        for v in json.load(open(f, encoding='utf-8'))['items']: D[v['id']] = v
+    chk = {r['id']: r for r in I2['check']}
+    assert set(K) == set(chk) and set(D) == {x['id'] for x in I2['date'] + I2['read']}
+    dated = I2['dated']; dates = {x['of']: x for x in I2['date'] if not x.get('control')}
+    st = collections.Counter(); notes = collections.Counter()
+    W94, m94 = Ws['1694'], ms['1694']
+
+    def scan94(i1, i2):
+        if not same_streams: return None
+        sp = place94(W94, m94, i1, i2)
+        return sp[0][0] if sp else None
+
+    def when_of(rid, rng):
+        """(in1694, by, p1694, scan) for a reading of round 1."""
+        if rid in dated:
+            d = dated[rid]
+            return (d['r1694'], 'the 1694 OCR' if d['r1694'] else d['by'], '', scan94(*rng) if (rng and d['r1694']) else None)
+        x = dates.get(rid)
+        if x:
+            v = D[x['id']]
+            r1694 = v.get('r1694') if v.get('seen', True) is not False and v.get('r1694') in ('1688', '1730', 'other') else None
+            return (r1694, 'Claude Sonnet, on the 1694 page' if r1694 else 'not found on the 1694 crop', v.get('p1694', ''), scan94(*rng) if rng else None)
+        return (None, 'not dated', '', None)
+
+    items = []
+    def add(unit, a, b, pos_text, passage, other, kind, src, when, w1730, extra_note='', multi=None):
+        items.append({'unit': unit, 'a': a, 'b': b, 'pos': pos_text, 'passage': passage, 'other': other, 'kind': kind, 'src': src,
+                      'when': when, 'w1730': w1730, 'note': extra_note, 'multi': multi})
+
+    def words_place(spans, prt, src, when, w1730):
+        """A place of 1688 words: one item per § it covers; none where the reading is the 1688 words (norm_same)."""
+        parts = []
+        for u, a, b in spans:
+            if u not in T: continue
+            t = T[u]['text']; a2, b2 = widen(t, a, b); parts.append((u, a2, b2, t[a2:b2]))
+        if not parts: st['in a heading (not compared)'] += 1; return
+        if same_as(prt, [(T[u]['text'], a, b) for u, a, b, _ in parts]): st['same'] += 1; return
+        cuts = split_print(parts, prt) if len(parts) > 1 else [prt]
+        units = [p[0] for p in parts]
+        for (u, a, b, w), c in zip(parts, cuts):
+            if same_as(c, [(T[u]['text'], a, b)]): continue
+            add(u, a, b, None, w, c, 'words', src, when, w1730, multi=units if len(units) > 1 else None)
+        st['changed place'] += 1
+
+    def insert_place(unit, pos, prt, where, src, when, w1730):
+        if not prt.strip(): st['same'] += 1; return
+        # an insert between two §§: the anchor is the end of the § before or the start of the next; "where" says which § the words close or open
+        if where == 'end' and pos == 0 and order[unit] > 0:
+            unit = Tl[order[unit] - 1]['id']; pos = len(T[unit]['text'].rstrip()); st['moved to the end of the § before'] += 1
+        elif where == 'start' and pos >= len(T[unit]['text'].rstrip()) and order[unit] + 1 < len(Tl):
+            unit = Tl[order[unit] + 1]['id']; pos = 0; st['moved to the start of the next §'] += 1
+        add(unit, pos, pos, pos, '', prt.strip(), 'insert', src, when, w1730)
+        st['changed place'] += 1
+
+    # round 1, with the check of round 2
+    disagree = collections.Counter(); extras = []
+    for r in R:
+        v = K.get(r['id'], r)
+        if v.get('seen', True) is False: st['not seen'] += 1; continue
+        src = ('Claude Sonnet and Claude Opus' if K[r['id']].get('agree') else 'Claude Opus') if r['id'] in K else 'Claude Sonnet'
+        rng = to_new(A, r)
+        when = when_of(r['id'], rng)
+        w1730 = (r['witness'], r['leaves'][0] if r['leaves'] else None)
+        n0 = len(items)
+        if r['spans']: words_place(r['spans'], v['print'], src, when, w1730)
+        elif r.get('anchor'): insert_place(r['anchor'][0], r['anchor'][1], v['print'], v.get('where', ''), src, when, w1730)
+        else: st['in a heading (not compared)'] += 1; continue
+        disagree[(bool(v['same']), len(items) > n0)] += 1
+        if os.environ.get('THO_DEBUG') and bool(v['same']) == (len(items) > n0): print('  same/script', r['id'], v['same'], repr(' | '.join(T[u]['text'][a:b] for u, a, b in r['spans'] if u in T)[:70]), '->', repr(v['print'][:70]))
+        if v.get('sure', True) is False:
+            for it in items[n0:]: it['note'] = 'The reader was not sure of every letter.'
+        for e in (K[r['id']].get('extra') or []) if r['id'] in K else []: extras.append((r, e, w1730))
+    # round 2: the new places
+    for x in I2['read']:
+        v = D[x['id']]
+        if v.get('seen', True) is False: st['not seen'] += 1; continue
+        if x['task'] == 'read and date':
+            r1694 = v.get('r1694') if v.get('r1694') in ('1688', '1730', 'other') else None
+            when = (r1694, 'Claude Sonnet, on the 1694 page' if r1694 else 'not found on the 1694 crop', v.get('p1694', ''),
+                    scan94(x['i1'], x['i2']) if r1694 else None)
+        else:
+            when = (x['r1694'], 'the 1694 OCR' if x['r1694'] else 'not dated', '', scan94(x['i1'], x['i2']) if x['r1694'] else None)
+        w1730 = (x['witness'], x['leaves'][0] if x['leaves'] else None)
+        n0 = len(items)
+        if x['kind'] == 'words': words_place(x['spans'], v['print'], 'Claude Sonnet (round 2)', when, w1730)
+        else: insert_place(x['anchor'][0], x['anchor'][1], v['print'], '', 'Claude Sonnet (round 2)', when, w1730)
+        disagree[(bool(v['same']), len(items) > n0)] += 1
+        if os.environ.get('THO_DEBUG') and bool(v['same']) == (len(items) > n0): print('  same/script', x['id'], v['same'], repr(' | '.join(T[u]['text'][a:b] for u, a, b in x['spans'] if u in T)[:70]), '->', repr(v['print'][:70]))
+        if v.get('sure', True) is False:
+            for it in items[n0:]: it['note'] = 'The reader was not sure of every letter.'
+    # the extras of the check: words that 1730 changes just outside a place, as Claude Opus gave them; they come last, so that they
+    # give way to a place read on its own
+    for r, e, w1730 in extras:
+            st['extra given'] += 1
+            u = (r['spans'][0][0] if r['spans'] else r['anchor'][0])
+            if u not in T: st['extra not placed'] += 1; continue
+            t = T[u]['text']; lo = min(x[1] for x in r['spans'] if x[0] == u) if r['spans'] else r['anchor'][1]
+            hi = max(x[2] for x in r['spans'] if x[0] == u) if r['spans'] else r['anchor'][1]
+            def near(word):
+                if not word: return None
+                hits = [m.start() for m in re.finditer(re.escape(word), t) if (m.end() <= lo or m.start() >= hi)]
+                hits = [h for h in hits if min(abs(h - lo), abs(h - hi)) < 200]
+                return min(hits, key=lambda h: min(abs(h - lo), abs(h - hi))) if hits else None
+            if e.get('1688'):
+                h = near(e['1688'])
+                if h is None: st['extra not placed'] += 1; continue
+                a2, b2 = widen(t, h, h + len(e['1688'])) if e['1688'] != '&' else (h, h + 1)
+                if norm_same(e.get('1730', ''), t[a2:b2]): st['extra the same'] += 1; continue
+                add(u, a2, b2, None, t[a2:b2], e.get('1730', ''), 'words', 'extra', (None, 'not dated', '', None), w1730)
+            else:
+                h = near(e.get('after', ''))
+                if h is None: st['extra not placed'] += 1; continue
+                end = widen(t, h, h + len(e['after']))[1]
+                add(u, end, end, end, '', e.get('1730', ''), 'insert', 'extra', (None, 'not dated', '', None), w1730)
+    # overlaps: a later item (round 2, then the extras) gives way to an earlier one
+    keep = []; spans = collections.defaultdict(list)
+    def wordset(x): return {ckey(m.group().rstrip('.')) for m in CTOK.finditer(x)}
+    for it in items:
+        sp = spans[it['unit']]
+        # an added word of the check that the item beside it already gives among its 1730 words
+        if it['src'] == 'extra' and it['kind'] == 'insert' and any(
+                (j['b'] == it['a'] or 0 <= j['a'] - it['a'] <= 2) and wordset(it['other']) <= wordset(j['other'])
+                for j in keep if j['unit'] == it['unit'] and j['kind'] == 'words'):
+            st['set aside (repeats the item beside it, extra)'] += 1; continue
+        if it['kind'] == 'words': clash = any(it['a'] < b and a < it['b'] for a, b, k in sp if k == 'words') or any(it['a'] < p < it['b'] for a, b, k in sp if k == 'insert' for p in [a])
+        else: clash = any(a < it['a'] < b for a, b, k in sp if k == 'words') or (it['src'] == 'extra' and any(a == it['a'] for a, b, k in sp if k == 'insert'))
+        if clash:
+            st['set aside (overlaps another item, %s)' % it['src']] += 1
+            if os.environ.get('THO_DEBUG'): print('  overlap', it['unit'], it['a'], it['b'], it['src'], repr(it['passage'][:50]), '->', repr(it['other'][:50]), '| with', [(a, b) for a, b, k in sp if a < it['b'] + 1 and it['a'] < b + 1])
+            continue
+        sp.append((it['a'], it['b'], it['kind'])); keep.append(it)
+    items = keep
+    # the layer's items
+    WITLABEL = {'1730a': 'Naples copy', '1730b': 'Florence copy'}
+    out = []
+    for it in sorted(items, key=lambda i: (order[i['unit']], i['a'], i['b'])):
+        t = T[it['unit']]['text']
+        other = it['other'].strip()
+        mp = misprint(V, it['passage'], other) if it['kind'] == 'words' and other else ''
+        action = 'added' if it['kind'] == 'insert' else ('dropped' if not other else 'changed')
+        r1694, by, p1694, scan = it['when']
+        if it['unit'].startswith('Tit'): r1694, by, p1694, scan = None, 'title page', '', None   # each edition has its own title page
+        when = {'1730': 'in 1694', '1688': 'after 1694', 'other': 'in 1694 and again after it'}.get(r1694, 'by 1730, not dated')
+        if mp == '1688': typ = '1688 misprint corrected ' + when
+        elif mp == '1730': typ = 'misprint in 1730'
+        else: typ = '%s %s' % (action, when)
+        if it['unit'].startswith('Tit'): typ = 'title page of 1730'
+        c = []
+        if action == 'added': c.append('1730 adds: %s.' % other)
+        elif action == 'dropped': c.append('1730 leaves out these words.')
+        else: c.append('1730: %s (1688: %s).' % (other, it['passage']))
+        if mp == '1688': c.append('The 1688 form is found nowhere else in the collection\'s Latin.')
+        if mp == '1730': c.append('The 1730 form is found nowhere in the collection\'s Latin; it stays as printed.')
+        if it['multi']: c.append('The change runs over §§ %s to %s.' % (it['multi'][0], it['multi'][-1]))
+        sc = ', scan %d of the Getty copy' % scan if scan is not None else ''
+        if r1694 == '1730': c.append('1694 already reads so (%s%s).' % (by, sc))
+        elif r1694 == '1688': c.append('1694 reads as 1688 (%s%s).' % (by, sc))
+        elif r1694 == 'other': c.append('1694 reads "%s" (%s%s).' % (p1694.strip(), by, sc))
+        elif it['unit'].startswith('Tit'): c.append('Not dated: each edition has its own title page.')
+        elif it['src'] != 'extra':
+            c.append('Not dated: %s.' % {'1694 place not found': 'the place was not found in the 1694 OCR', 'not placed': 'the place was not found in the 1694 OCR',
+                                         'not found on the 1694 crop': 'the reader did not find the place on the 1694 page',
+                                         'not dated': 'the 1694 page was not read here (the first reading found no change)'}.get(by, by))
+        rd = {'Claude Sonnet': 'Read on the 1730 page by Claude Sonnet.', 'Claude Sonnet and Claude Opus': 'Read on the 1730 page by Claude Sonnet and checked by Claude Opus.',
+              'Claude Opus': 'Read on the 1730 page by Claude Sonnet; Claude Opus corrected the reading.',
+              'Claude Sonnet (round 2)': 'Read on the 1730 page by Claude Sonnet.',
+              'extra': 'Seen by Claude Opus on the 1730 page, beside a place it checked; not dated.'}[it['src']]
+        c.append(rd)
+        if it['note']: c.append(it['note'])
+        rec = {'id': '', 'unit': it['unit'], 'type': typ, 'content': ' '.join(c), 'placed': True, 'passage': it['passage']}
+        if it['kind'] == 'words': rec['at'] = [['t', it['a'], it['b']]]
+        if other:
+            rec['otherPassage'] = other
+            p = it['b'] if it['kind'] == 'words' else it['a']
+            gap = ' ' + other if (p > 0 and not t[p - 1].isspace()) or p == len(t) else other + ' '
+            rec['otherReadings'] = [['t', p, gap]]
+        wk, lf = it['w1730']
+        if lf is not None:
+            rec['otherPages'] = '1730 (%s), scan %d' % (WITLABEL[wk], lf)
+            rec['otherLink'] = LINK % (WIT[wk][0], lf)
+        rec['in1694'] = {'1730': 'as 1730', '1688': 'as 1688', 'other': 'otherwise'}.get(r1694, '')
+        rec['readBy'] = it['src'].replace(' (round 2)', '')
+        out.append(rec)
+    for n, rec in enumerate(out, 1): rec['id'] = 'c30.%04d' % n
+    types = collections.Counter(r['type'] for r in out)
+    # the error of the script dating (controls) and of round 1 (the check's sample)
+    ctl = [x for x in I2['date'] if x.get('control')]
+    ctl_ok = sum(1 for x in ctl if D[x['id']].get('r1694') == x['control'])
+    smp = [r for r in I2['check'] if r['why'] == 'sample']
+    smp_dis = [r['id'] for r in smp if not K[r['id']].get('agree')]
+    T_ = {u: T[u]['text'] for u in T}
+    def is_change(prt, r):
+        if r['spans']: return not same_as(prt, [(T_[u],) + widen(T_[u], a, b) for u, a, b in r['spans'] if u in T_])
+        return bool(prt.strip())
+    flips = [r['id'] for r in smp if is_change(r['print'], r) != is_change(K[r['id']]['print'], r)]
+    print('items', len(out), dict(st))
+    for k, n in sorted(types.items(), key=lambda x: -x[1]): print('  %4d  %s' % (n, k))
+    print('readers\' same against the script (same, item):', dict(disagree))
+    print('1694 OCR dating: controls %d of %d agree' % (ctl_ok, len(ctl)))
+    print('round 1 against the check, random sample: %d of %d readings changed, %d of them change whether the place is a change: %s' % (
+        len(smp_dis), len(smp), len(flips), flips))
+    print('in1694', dict(collections.Counter(r['in1694'] for r in out)), 'readBy', dict(collections.Counter(r['readBy'] for r in out)))
+    if not same_streams: print('WARNING: the witness streams differ from collate.json; no 1694 scans')
+    json.dump(out, open(os.path.join(OUTD, 'layer_items.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    if do_write:
+        L = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'changes-1730', 'kind': 'variants',
+             'base': 'Frankfurt and Leipzig 1688, the first edition',
+             'other': ('Halle 1730, the seventh edition, read on the page images of two copies '
+                       '(archive.org %s, the Naples copy, and %s, the Florence copy), to which the items link; dated by Halle 1694, the '
+                       'second edition (archive.org %s, the Getty copy)') % (WIT['1730a'][0], WIT['1730b'][0], WIT['1694'][0]),
+             'description': DESCRIPTION % {'n': len(out), 'ctl': ctl_ok, 'nctl': len(ctl), 'smp': len(smp), 'dis': len(smp_dis), 'flips': len(flips)},
+             'items': out}
+        with open(LAYER, 'w', encoding='utf-8') as f: json.dump(L, f, ensure_ascii=False, indent=1); f.write('\n')
+        PBT = json.load(open(os.path.join(ROOT, 'editions', ED, 'edition.json'), encoding='utf-8'))['viewer']['pageBreak']
+        mc.mark_data(DATA, out, OLD_TITLE, PBT)
+        print('written', LAYER, 'and the marks in', DATA)
+
+
+DESCRIPTION = (
+    "The readings of the seventh edition (Halle 1730), where its words differ from this text (the "
+    "first edition, 1688), each dated by the second edition (Halle 1694) where it can be. Found by a collation of the OCR of two copies "
+    "of 1730 with the 1688 text (tools/transcription/tho_changes.py collate); every place where the copies do not both read the 1688 "
+    "words, or read other words of the collection, was read on the 1730 page by Claude Sonnet (round 1: 805 places; round 2: 300 "
+    "places that both copies read otherwise), and Claude Opus checked about a third of round 1 (268 readings: those the reader was "
+    "unsure of, those with words noted outside the place, the long ones and a random sample); its reading stands. In the random "
+    "sample Claude Opus changed %(dis)d of %(smp)d readings; %(flips)d of these decides whether the place is a change. The "
+    "places the script judged OCR errors (9,405) were not read, except the 137 where both copies agree on other words (round 2). "
+    "Of 40 such places read as controls in round 1, 3 were changes, and only 1 of the 3 is of the kind round 2 read: some 5%% of "
+    "the places not read may hide a change, most of one word, that is not in the layer. A place is listed when the 1730 "
+    "words differ from the 1688 words beyond spelling (ae, e and oe; i and y; u and v; doubled letters; ti and ci; h; accents), "
+    "word division, abbreviations written out or made, punctuation, figures and words of one letter. Misprints of 1730 stay as "
+    "printed. Dating (in1694): the 1694 OCR settles the place where it reads the 1688 words or the 1730 words exactly; else Claude "
+    "Sonnet read it on the 1694 page. The OCR dating agreed with the page in %(ctl)d of %(nctl)d controls. Types: changed, added or "
+    "dropped 'in 1694' (1694 already has the 1730 reading), 'after 1694' (1694 has the 1688 reading; the change came later, by 1730), "
+    "'in 1694 and again after it' (1694 has a third reading, given in the content); '1688 misprint corrected' and 'misprint in "
+    "1730' where the one word changed is found nowhere else in the collection's Latin. at: the 1688 words; otherReadings: the 1730 "
+    "words, after them. readBy: who read the place. Not compared: Greek (60 places) and 26 places among German or French words, where the OCR fails; the headings of books and chapters; "
+    "the notes, chapter summaries and the Quaestio de definitione favorabilium et odiosorum that the later editions add (they "
+    "are not yet transcribed); the German Programma of 1691 and the index of 1730 (left out of the layer). %(n)d items."
+)
+
+
 if __name__ == '__main__':
     mode = sys.argv[1] if len(sys.argv) > 1 else ''
     if mode == 'collate': collate()
     elif mode == 'prep': prep()
     elif mode == 'prep2': prep2()
-    else: sys.exit('usage: tho_changes.py collate [--fresh] | prep | prep2')
+    elif mode == 'layer': layer(sys.argv[2], '--write' in sys.argv)
+    else: sys.exit('usage: tho_changes.py collate [--fresh] | prep | prep2 | layer <date> [--write]')

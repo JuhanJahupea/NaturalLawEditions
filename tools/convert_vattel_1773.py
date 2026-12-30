@@ -1,8 +1,12 @@
 # Convert the Vattel 1773 working edition (edition_data/*.json) into the collection format (docs/FORMAT.md).
 # Usage: python tools/convert_vattel_1773.py <edition_data folder>
 # Reads data.json, en_sections.json, align.json, flags.json, para_final.json. Writes editions/vattel-1773/, reuse/, catalogue.json.
+# The changes of 1758 beyond the first 67 items (provenance/changes-1758.json) are in data.json once
+# `python3 tools/transcription/vat_1758.py mark <data.json>` has written them there; the converter checks that they are.
 import collections, os, re, shutil, sys
 from nle import ROOT, Split, apply_note_moves, apply_row_edits, dump, load, load_pass, provenance, update_catalogue, write_tables, write_text
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), 'transcription'))
+import vat_1758
 
 SRC = sys.argv[1]
 ED = 'vattel-1773'
@@ -89,10 +93,9 @@ for s in SECS:
         if older.get(v['id']): it['otherReadings'] = older[v['id']]
         items.append(it)
 assert set(var_at) <= vids and set(older) <= vids and set(whole) <= vids
+items = vat_1758.check_items(items)
 dump({'format': 'nle-layer/1', 'edition': ED, 'layer': 'changes-1773', 'kind': 'variants',
-      'base': 'Neuchâtel 1773', 'other': 'Londres [Neuchâtel] 1758, Library copy; Leide 1758 as a check',
-      'description': 'Changes between the first edition (1758) and 1773, found by collation of OCR against the 1773 transcription (method log, step 7). '
-                     'Changes under 8 tokens are not detected. otherReadings are 1758 readings dropped in 1773, cleaned by hand from the OCR.',
+      'base': 'Neuchâtel 1773', 'other': vat_1758.OTHER, 'description': vat_1758.DESCRIPTION,
       'items': items}, os.path.join(OUT, 'layers', 'changes-1773.json'))
 
 # ---------- divergences: Wolff from the working edition, other sources from passes ----------

@@ -1,0 +1,1378 @@
+{
+ "format": "nle-pass/1",
+ "edition": "thomasius-institutiones-1688",
+ "date": "2026-12-30",
+ "steps": {
+  "M": "Thomasius's mentions of Grotius or Pufendorf by name that no other row covers (work/tho/reuse/gold.json): for each, candidate passages ranked by the rare word stems they share with the text around the mention, read by Claude Sonnet, who proposed a row or none (tools/transcription/tho_mentions.py, THO_MENTIONS_PROMPT.md); every row then read by Claude Opus against the text of the place, the candidate's whole section or the section the first reader named (THO_MENTIONS_CHECK_PROMPT.md); its verdict decides, and it gives the passages"
+ },
+ "rows": [
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9800,
+   "unit": "Diss.5",
+   "at": [
+    [
+     "t",
+     734,
+     852
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "Prol.31",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "M",
+   "passage": "cùm ipse in prolegomenis profiteatur, se tractationem istam succepisse ut Jurisprudentiæ nobilissimam partem adjuvaret",
+   "source": "Simul & jurisprudentiam, quam ante hac in muneribus publicis,quanta potui integritate exercui, nunc quod mihi indigne è patria tot meis laboribus ornata ejecto restabat, privatæ diligentiæ studio adjuvare volui.",
+   "toUnit": "Prol.31",
+   "reason": "Thomasius reports Grotius's statement in Prol. 31 that he meant by the work to aid jurisprudence.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Thomasius reports Grotius's statement in Prol. 31 that he meant by the work to aid jurisprudence.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "Prol.31",
+    "label": "loose paraphrase",
+    "confidence": 0.75
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9801,
+   "unit": "Diss.14",
+   "at": [
+    [
+     "t",
+     643,
+     751
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.16.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "M",
+   "passage": "an ex regulis bonæ interpretationis ex Grotio & Pufendorffio haustis ipse medium conciliandi reperire possem",
+   "source": "Rectæ interpretationis mensura est collectio mentis ex signis maxime probabilibus.",
+   "toUnit": "II.16.1",
+   "reason": "The rules of interpretation he says he drew from Grotius are those of II.16, which opens here; the place is named by subject only.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.55,
+    "reason": "The rules of interpretation he says he drew from Grotius are those of II.16, which opens here; the place is named by subject only.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "II.16.1",
+    "label": "citation",
+    "confidence": 0.6
+   }
+  },
+  {
+   "table": "pufendorf-de-jure-naturae-1688",
+   "id": 9802,
+   "unit": "Diss.14",
+   "at": [
+    [
+     "t",
+     643,
+     751
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De jure naturae et gentium (1688)",
+   "locus": "V.12.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "M",
+   "passage": "an ex regulis bonæ interpretationis ex Grotio & Pufendorffio haustis ipse medium conciliandi reperire possem",
+   "source": "maximopere est necessarium, nosse certas regulas, quibus genuinus eorundem sensus eruatur.",
+   "toUnit": "V.12.1",
+   "reason": "Pufendorf's rules of interpretation are those of DJNG V.12, which opens here; the place is named by subject only.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.55,
+    "reason": "Pufendorf's rules of interpretation are those of DJNG V.12, which opens here; the place is named by subject only.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "V.12.1",
+    "label": "citation",
+    "confidence": 0.6
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9803,
+   "unit": "Diss.20",
+   "at": [
+    [
+     "t",
+     672,
+     753
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.15",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "M",
+   "passage": "qvamvis Hugo Grotius distinctionem istam legis divinæ satis perspicuè proposuerit",
+   "source": "Hoc autem jus aut datum est humano generi, aut populo uni.",
+   "toUnit": "I.1.15",
+   "reason": "Grotius distinguishes voluntary divine law from natural law and sets out a positive divine law given to all mankind in I.1.15.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "Grotius distinguishes voluntary divine law from natural law and sets out a positive divine law given to all mankind in I.1.15.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "I.1.15",
+    "label": "citation",
+    "confidence": 0.85
+   }
+  },
+  {
+   "table": "pufendorf-elementorum-1672",
+   "id": 9804,
+   "unit": "Diss.23",
+   "at": [
+    [
+     "t",
+     41,
+     142
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Elementorum jurisprudentiae universalis libri II (1672)",
+   "locus": "Praef.5",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "M",
+   "passage": "scio eqvidem multa in scholis disputari de methodo synthetica & analytica, otiosè magis qvàm utiliter",
+   "source": "syntheticæ & analyticæ vulgo feruntur, inania sunt.",
+   "toUnit": "Praef.5",
+   "reason": "In the same paragraph that names the Elementa, Thomasius repeats the preface's dismissal of the common talk of synthetic and analytic method.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "In the same paragraph that names the Elementa, Thomasius repeats the preface's dismissal of the common talk of synthetic and analytic method.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "Praef.5",
+    "label": "shared argument",
+    "confidence": 0.6
+   }
+  },
+  {
+   "table": "pufendorf-elementorum-1672",
+   "id": 9805,
+   "unit": "Diss.23",
+   "at": [
+    [
+     "t",
+     576,
+     769
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, Elementorum jurisprudentiae universalis libri II (1672)",
+   "locus": "Praef.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "M",
+   "passage": "naturalissimam methodum videri, qvæ mathematica dicitur à definitionibꝰ progrediens ad axiomata, & ex his observationes colligens , secundum qvam etiam Elementa sua olim ordinavit Pufendorffius",
+   "source": "Unde quævis disciplina tribus absolvi debet partibus, quarum una Definitiones, altera Principia, & tertia Propositiones seu Conclusiones ex principiis derivatas complectatur",
+   "toUnit": "Praef.4",
+   "reason": "He reports the method of the Elementa, which Pufendorf explains in this part of the preface (definitions, principles, conclusions).",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "He reports the method of the Elementa, which Pufendorf explains in this part of the preface (definitions, principles, conclusions).",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "Praef.4",
+    "label": "citation",
+    "confidence": 0.75
+   }
+  },
+  {
+   "table": "pufendorf-de-jure-naturae-1688",
+   "id": 9806,
+   "unit": "Diss.26",
+   "at": [
+    [
+     "t",
+     495,
+     567
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De jure naturae et gentium (1688)",
+   "locus": "III.6.11",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "M",
+   "passage": "sententiam Pufendorffii de defectu obligationis in pacto cũ latroneinito",
+   "source": "Enimvero invalida judicamus illa pacta & promissa, ad quæ ab illo ipso, cui promittit, aut quicum paciscitur, injusta ejusdem vi quis compellitur.",
+   "toUnit": "III.6.11",
+   "reason": "DJNG III.6.11 holds that pacts extorted by unjust force from the other party (the robber's case) do not bind, the view Uffelmann attacks.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "DJNG III.6.11 holds that pacts extorted by unjust force from the other party (the robber's case) do not bind, the view Uffelmann attacks.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "III.6.11",
+    "label": "citation",
+    "confidence": 0.4
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9807,
+   "unit": "Diss.26",
+   "at": [
+    [
+     "t",
+     2553,
+     2670
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.18",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "M",
+   "passage": "In capite 9. & 10. de officiis erga legatos & mortuos conferri debent Grotii lib. 2. c. 18. & 19. cum commentatoribus",
+   "source": "CAPVT XVIII. De legationum jure.",
+   "toUnit": "II.18.1",
+   "reason": "Explicit reference to Grotius II.18 on embassies, cited whole.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Explicit reference to Grotius II.18 on embassies, cited whole.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "II.18",
+    "label": "citation",
+    "confidence": 0.9
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9808,
+   "unit": "Diss.26",
+   "at": [
+    [
+     "t",
+     2553,
+     2670
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.19",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "M",
+   "passage": "In capite 9. & 10. de officiis erga legatos & mortuos conferri debent Grotii lib. 2. c. 18. & 19. cum commentatoribus",
+   "source": "CAPVT XIX. De jure sepulturæ.",
+   "toUnit": "II.19.1",
+   "reason": "Explicit reference to Grotius II.19 on burial, cited whole.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Explicit reference to Grotius II.19 on burial, cited whole.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "II.19",
+    "label": "citation",
+    "confidence": 0.9
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9809,
+   "unit": "Diss.38",
+   "at": [
+    [
+     "t",
+     639,
+     761
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "Prol.11",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "M",
+   "passage": "simul ut contradicerem ex parte Grotio, leges naturales etiam obligaturas fuisse, asserenti, etiamsi ponamus Deum non esse",
+   "source": "Et hæc quidem quæ jam diximus, locum aliquem haberent etiamsi daremus, quod sine summo scelere dari nequit, non esse Deum, aut non curari ab eo negotia humana",
+   "toUnit": "Prol.11",
+   "reason": "Thomasius partly contradicts the 'etiamsi daremus' thesis of Prol. 11.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Thomasius partly contradicts the 'etiamsi daremus' thesis of Prol. 11.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "Prol.11",
+    "label": "loose paraphrase",
+    "confidence": 0.97
+   }
+  },
+  {
+   "table": "pufendorf-de-officio-1673",
+   "id": 9810,
+   "unit": "Diss.41",
+   "at": [
+    [
+     "t",
+     334,
+     423
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.1.17",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "M",
+   "passage": "quod non possint imputari homini, quæ ut adessent, vel non adessent, penes ipsũ non fuit.",
+   "source": "quod de illis actionibus rationem posci queat homo, quæ ut fiant vel non fiant penes ipsum est.",
+   "toUnit": "I.1.17",
+   "reason": "He says his canons of imputation come from De officio I.1, and his chief maxim, which he restricts to the human forum, renders Pufendorf's primary axiom of imputation for the forum humanum.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "He says his canons of imputation come from De officio I.1, and his chief maxim, which he restricts to the human forum, renders Pufendorf's primary axiom of imputation for the forum humanum.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "I.1.17",
+    "label": "loose paraphrase",
+    "confidence": 0.8
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9811,
+   "unit": "I.1.28",
+   "at": [
+    [
+     "t",
+     7,
+     71
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.9",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "M",
+   "passage": "Legem aliter Grotius, aliter Aristoteles definiunt, aliter JCti.",
+   "source": "ut sit Regula actuum moralium obligans ad id quod rectum est.",
+   "toUnit": "I.1.9",
+   "reason": "He refers to Grotius's definition of law, which is given in I.1.9.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "He refers to Grotius's definition of law, which is given in I.1.9.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "I.1.9",
+    "label": "citation",
+    "confidence": 0.9
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9812,
+   "unit": "I.1.104",
+   "at": [
+    [
+     "t",
+     16,
+     124
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.4",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "M",
+   "passage": "Jus I. dividitur in perfectum, qvod Grotio facultas dicitur, & imperfectum, seu aptitudinem secundum eundem.",
+   "source": "Qualitas autem moralis perfecta, Facultas nobis dicitur; minus perfecta, Aptitudo",
+   "toUnit": "I.1.4",
+   "reason": "Reports Grotius's division of right into perfect (facultas) and less perfect (aptitudo) in his terms.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Reports Grotius's division of right into perfect (facultas) and less perfect (aptitudo) in his terms.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "I.1.4",
+    "label": "close paraphrase",
+    "confidence": 0.98
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9813,
+   "unit": "I.1.119",
+   "at": [
+    [
+     "t",
+     139,
+     188
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.3.13",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "M",
+   "passage": "Ita Grotius imperium in mare concedit Reipublicæ.",
+   "source": "Vt autem solum * imperium in maris partem sine alia proprietate occupetur, facilius potuit procedere",
+   "toUnit": "II.3.13",
+   "reason": "Grotius allows a people imperium over a part of the sea in II.3.13, which Thomasius reports.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.65,
+    "reason": "Grotius allows a people imperium over a part of the sea in II.3.13, which Thomasius reports.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "II.3.13",
+    "label": "citation",
+    "confidence": 0.75
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9814,
+   "unit": "I.1.142",
+   "at": [
+    [
+     "t",
+     8,
+     136
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "M",
+   "passage": "Duobus his juris significatibus, de quibus hactenus, Grotius addit tertium, quasi scilicet etiam sumatur pro attributo actionis.",
+   "source": "Nam jus hic nihil aliud quam quod justum est significat",
+   "toUnit": "I.1.3",
+   "reason": "The sense Thomasius counts as Grotius's third, right as what is just in an action, is the one Grotius gives in I.1.3.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "The sense Thomasius counts as Grotius's third, right as what is just in an action, is the one Grotius gives in I.1.3.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "I.1.3",
+    "label": "citation",
+    "confidence": 0.85
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9815,
+   "unit": "I.1.144",
+   "at": [
+    [
+     "t",
+     42,
+     149
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.3",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "M",
+   "passage": "stylo Grotii justa in sensu ajente, quæ nimirũ à Legibus præcipitur, vel licita, seu justa in sensu negante",
+   "source": "idque negante magis sensu, quam ajente, ut jus sit quod injustum non est.",
+   "toUnit": "I.1.3",
+   "reason": "He takes over Grotius's terms for the affirmative and negative senses of the just.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "He takes over Grotius's terms for the affirmative and negative senses of the just.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "I.1.3",
+    "label": "close paraphrase",
+    "confidence": 0.95
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9816,
+   "unit": "I.2.24",
+   "at": [
+    [
+     "t",
+     412,
+     502
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.2.2",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "M",
+   "passage": "simplices fuisse Protoplastos & magis ignorantia vitiorum, quàm virtutis scientia præditos",
+   "source": "Erat in illis ignoratio magis vitiorum quam cognitio virtutis",
+   "toUnit": "II.2.2",
+   "reason": "Attacks Grotius's account of the first men's simplicity, nearly in his words.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Attacks Grotius's account of the first men's simplicity, nearly in his words.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "II.2.2",
+    "label": "close paraphrase",
+    "confidence": 0.98
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9817,
+   "unit": "I.2.104",
+   "at": [
+    [
+     "t",
+     192,
+     268
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.14",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "M",
+   "passage": "qui cum Grotio Jus Gentium speciem juris voluntarii & quidem humani faciunt.",
+   "source": "Latius autem patens est jus Gentium, id est quod Gentium omnium * aut multarum volnntate vim obligandi accepit.",
+   "toUnit": "I.1.14",
+   "reason": "Grotius makes the law of nations the wider kind of human voluntary law in I.1.14.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Grotius makes the law of nations the wider kind of human voluntary law in I.1.14.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "I.1.14",
+    "label": "citation",
+    "confidence": 0.8
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9818,
+   "unit": "I.2.134",
+   "at": [
+    [
+     "t",
+     37,
+     134
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.17",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "M",
+   "passage": "Quæ verò in secundo & tertio usu à Grotio de Christo novo legislatore admiscentur, jam rejecimus.",
+   "source": "Huic primæ observationi affinis est altera, licere nunc his qui imperium inter Christianos obtinent, leges ferre ejus sensus cujus sunt leges per Mosem datæ, nisi si quæ sint leges, quarum tota substantia ad tempus Christi exspectati & Euangelii nondum revelati pertineat, aut nisi Christus ipse contrarium aut in genere aut in specie constituerit.",
+   "toUnit": "I.1.17",
+   "reason": "He rejects the second and third of Grotius's uses of the Mosaic law in I.1.17, both of which bring in Christ.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "He rejects the second and third of Grotius's uses of the Mosaic law in I.1.17, both of which bring in Christ.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "I.1.17",
+    "label": "citation",
+    "confidence": 0.85
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9819,
+   "unit": "I.2.134",
+   "at": [
+    [
+     "t",
+     135,
+     237
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.17",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "M",
+   "passage": "Præter id negamus etiam in reliquis universaliter procedere secundum usum Grotii quoad leges forenses.",
+   "source": "Huic primæ observationi affinis est altera, licere nunc his qui imperium inter Christianos obtinent, leges ferre ejus sensus cujus sunt leges per Mosem datæ",
+   "toUnit": "I.1.17",
+   "reason": "Denies that Grotius's second use of the Mosaic law, that Christian rulers may make laws of the same sense, holds universally for forensic laws.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Denies that Grotius's second use of the Mosaic law, that Christian rulers may make laws of the same sense, holds universally for forensic laws.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "I.1.17",
+    "label": "citation",
+    "confidence": 0.85
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9820,
+   "unit": "II.11.103",
+   "at": [
+    [
+     "t",
+     8,
+     236
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.16.22",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "M",
+   "passage": "Interpretationem restrictivam, qvæ adhuc restat, Grotius petendam esse ait ex defectu voluntatis originario aut ex casus emergentis cum voluntate repugnantia. Prius fieri vult ex absurdo, ex defectu rationis, ex defectu materiæ.",
+   "source": "Restringens interpretatio extra significationem verborum quæ promissionem continent, aut ex defectu petitur originario voluntatis, aut ex casus emergentis repugnantia cum voluntate.Defectus voluntatis originarius intelligitur ex absurdo quod alioqui evidenter sequeretur ; ex cessatione rationis * quæ sola plene & efficiter movit voluntatem; & ex materiæ defectu.",
+   "toUnit": "II.16.22",
+   "reason": "Reports Grotius's two grounds of restrictive interpretation and the three signs of original defect of will, in close wording.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Reports Grotius's two grounds of restrictive interpretation and the three signs of original defect of will, in close wording.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "II.16.22",
+    "label": "close paraphrase",
+    "confidence": 0.97
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9821,
+   "unit": "II.11.103",
+   "at": [
+    [
+     "t",
+     237,
+     375
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.16.26",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "M",
+   "passage": "Posterius vel ex naturali aliqvâ ratione, ut puta, si ab æqvitate foret discedendum aut ab humanitate, vel ex aliò aliqvo signo voluntatis",
+   "source": "Est autem duplex : nam aut voluntas colligitur ex naturali ratione, aut ex alio signo voluntatis.",
+   "toUnit": "II.16.26",
+   "reason": "Reports Grotius's twofold repugnancy of an emergent case with the will, from natural reason or another sign of will.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Reports Grotius's twofold repugnancy of an emergent case with the will, from natural reason or another sign of will.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "II.16.26",
+    "label": "close paraphrase",
+    "confidence": 0.95
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9822,
+   "unit": "II.11.141",
+   "at": [
+    [
+     "t",
+     32,
+     123
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.16.29",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "M",
+   "passage": "Juratum pactum si concurrat cum alio, cui abest jurisjurandi religio, huic præferendum esse",
+   "source": "Quare & si juratum pactum cum non jurato pugnet certo eventu, * præferendum erit cui adest jurisjurandi religio.",
+   "toUnit": "II.16.29",
+   "reason": "Quotes nearly word for word Grotius's rule that a sworn pact prevails over a conflicting unsworn one.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Quotes nearly word for word Grotius's rule that a sworn pact prevails over a conflicting unsworn one.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "II.16.29",
+    "label": "close paraphrase",
+    "confidence": 0.97
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9823,
+   "unit": "II.11.168",
+   "at": [
+    [
+     "t",
+     37,
+     87
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.16.10",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "M",
+   "passage": "qvod Grotius divisionem hanc in promissis adhibeat",
+   "source": "Simul notandum est eorum quæ promittuntur, alia esse favorabilia ,alia odiosa, alia mixta, aut media.",
+   "toUnit": "II.16.10",
+   "reason": "Refers to Grotius's division of promises into favourable and odious, which this section introduces.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Refers to Grotius's division of promises into favourable and odious, which this section introduces.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "II.16.10",
+    "label": "citation",
+    "confidence": 0.85
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9824,
+   "unit": "II.11.168",
+   "at": [
+    [
+     "t",
+     171,
+     284
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.16.10",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "M",
+   "passage": "qvæ Grotius de æqvalitate & in æqvalitate affert, ad leges qvæ semper in æqvalibus feruntur accommodari neqveunt.",
+   "source": "Favorabilia sunt quæ æqualitatem in se habent",
+   "toUnit": "II.16.10",
+   "reason": "Equality, and unequal burden, are Grotius's marks of the favourable and the odious here, which Thomasius says do not fit laws.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Equality, and unequal burden, are Grotius's marks of the favourable and the odious here, which Thomasius says do not fit laws.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "II.16.10",
+    "label": "citation",
+    "confidence": 0.7
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9825,
+   "unit": "II.11.170",
+   "at": [
+    [
+     "t",
+     428,
+     534
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.16.10",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "M",
+   "passage": "ex Grotii notis hæc posterior pro se afferet, favorabile esse negotium, cum ad pacem ineundam sit directum",
+   "source": "eo major est promissi favor, ut eorum quæ ad pacem faciunt major quam ad bellum",
+   "toUnit": "II.16.10",
+   "reason": "Applies Grotius's mark that what serves peace is favourable to a peace treaty on prisoners.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Applies Grotius's mark that what serves peace is favourable to a peace treaty on prisoners.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "II.16.10",
+    "label": "loose paraphrase",
+    "confidence": 0.85
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9826,
+   "unit": "II.11.171",
+   "at": [
+    [
+     "t",
+     261,
+     397
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.16.10",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "M",
+   "passage": "lex ista ad odiosas ex dictis Grotii referenda esset, non solum qvia de priori licentia aliqvid immutat, sed & qvia pœnam in se continet",
+   "source": "Odiosa sunt quæ partem alteram tantum, aut plus altera onerant, & quæ pœnam in se continent, & quæ actus faciunt irritos, & quæ de prioribus aliquid immutant.",
+   "toUnit": "II.16.10",
+   "reason": "Applies two of Grotius's marks of the odious, changing what went before and containing a penalty, in shared wording.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Applies two of Grotius's marks of the odious, changing what went before and containing a penalty, in shared wording.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "II.16.10",
+    "label": "close paraphrase",
+    "confidence": 0.97
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9827,
+   "unit": "II.11.175",
+   "at": [
+    [
+     "t",
+     175,
+     259
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.16.12",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "M",
+   "passage": "non opus est ad convincendum iniqvitatis Caligulam ad primam Grotii regulam refugere",
+   "source": "In non odiosis sumenda verba secundum totam proprietatem usus popularis, & si plures sint, eam quæ latissima est, quale est ut masculinum sumatur pro genere communi, & indefinita locutio pro universali.",
+   "toUnit": "II.16.12",
+   "reason": "The first of Grotius's rules after the favourable/odious division, taking words in non-odious matters in their widest sense, is the one that would condemn Caligula's narrowing of posteri.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "The first of Grotius's rules after the favourable/odious division, taking words in non-odious matters in their widest sense, is the one that would condemn Caligula's narrowing of posteri.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "II.16.12",
+    "label": "citation",
+    "confidence": 0.6
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9828,
+   "unit": "III.2.16",
+   "at": [
+    [
+     "t",
+     18,
+     196
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "Prol.41",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "M",
+   "passage": "Grotius causas universales testimonia Gentium elicientes recenset , insufficientem earum enumerationem tradit, dum saltem ad dictamen rectæ rationis & communem consensum provocat",
+   "source": "id ad causam universalem referri debeat: quæ in nostris quæstionibus alia esse non potest, quam aut recta illatio ex naturæ principiis procedens, aut communis aliquis consensus.",
+   "toUnit": "Prol.41",
+   "reason": "Attacks the prolegomena's reduction of the universal cause of agreeing testimonies to right inference from nature or common consent.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Attacks the prolegomena's reduction of the universal cause of agreeing testimonies to right inference from nature or common consent.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "Prol.41",
+    "label": "loose paraphrase",
+    "confidence": 0.9
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9829,
+   "unit": "III.2.16",
+   "at": [
+    [
+     "t",
+     233,
+     389
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.15",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "M",
+   "passage": "initio eruditi sui operis inter leges universales totum humanum genus adeoqve & gentes obligantes, etiam recensuerat legis divinæ voluntariæ aliqvam speciem",
+   "source": "Tria hæc jura haud dubie omnes homines obligant, ex quo, quantum satis est ad eorum notitiam pervenerunt.",
+   "toUnit": "I.1.15",
+   "reason": "Thomasius recalls that early in the work Grotius set out a voluntary divine law given to and binding all mankind, which is what I.1.15 says.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Thomasius recalls that early in the work Grotius set out a voluntary divine law given to and binding all mankind, which is what I.1.15 says.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "I.1.15",
+    "label": "citation",
+    "confidence": 0.8
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9830,
+   "unit": "III.2.18",
+   "at": [
+    [
+     "t",
+     150,
+     208
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "Prol.41",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "M",
+   "passage": "qvod porrò Grotius de consensu & jure gentium hic immiscet",
+   "source": "Illa jus naturæ indicat, hic jus gentium",
+   "toUnit": "Prol.41",
+   "reason": "In §§16-19 Thomasius is discussing the testimonies passage of Prol.41, where common consent is said to point to the law of nations; 'hic' refers to that passage.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.65,
+    "reason": "In §§16-19 Thomasius is discussing the testimonies passage of Prol.41, where common consent is said to point to the law of nations; 'hic' refers to that passage.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "Prol.41",
+    "label": "citation",
+    "confidence": 0.5
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9831,
+   "unit": "III.2.19",
+   "at": [
+    [
+     "t",
+     20,
+     148
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "Prol.41",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "M",
+   "passage": "Grotius fatetur non tam ex testimoniis Gentilium qvam ex materiæ qvalitate dijudicandum esse, qvid sit juris naturalis, qvid non",
+   "source": "quorum discrimen non quidem ex ipsis testimoniis ( passim enim scriptores voces juris naturæ & gentium permiscent ) sed ex materiæ qualitate intelligendum est.",
+   "toUnit": "Prol.41",
+   "reason": "Both draw the same contrast: testimonies versus the quality of the matter, with the key words in common.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Both draw the same contrast: testimonies versus the quality of the matter, with the key words in common.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "Prol.41",
+    "label": "close paraphrase",
+    "confidence": 0.98
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9832,
+   "unit": "III.6.133",
+   "at": [
+    [
+     "t",
+     8,
+     106
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.3.11",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "M",
+   "passage": "Priora regna melioris distinctionis gratia Grotius vocavit Patrimonialia, posteriora Usufructuaria",
+   "source": "reges denique tam qui primi eliguntur, quam qui electis legitimo ordine succedunt, jure usufructuario : at quidam reges pleno jure proprietatis",
+   "toUnit": "I.3.11",
+   "reason": "I.3.11 introduces kings who hold in full property and kings who hold by usufruct; the word 'patrimonialia' and the point about alienation come rather from I.3.12.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "I.3.11 introduces kings who hold in full property and kings who hold by usufruct; the word 'patrimonialia' and the point about alienation come rather from I.3.12.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "I.3.11",
+    "label": "citation",
+    "confidence": 0.65
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9833,
+   "unit": "III.6.134",
+   "at": [
+    [
+     "t",
+     36,
+     170
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.3.11",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.55,
+   "status": "match",
+   "step": "M",
+   "passage": "qui hanc divisionem Grotii impugnarunt, denominationem istam non extendendam esse ultra tertium, in qvo Grotius qværebat similitudinem",
+   "source": "Sed hæc alii habent jure pleno proprietatis, alii jure usufructuario, alii jure temporario.",
+   "toUnit": "I.3.11",
+   "reason": "Defends Grotius's division of kingdoms, which rests on the comparison with property and usufruct in things drawn in I.3.11.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.55,
+    "reason": "Defends Grotius's division of kingdoms, which rests on the comparison with property and usufruct in things drawn in I.3.11.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "I.3.11",
+    "label": "citation",
+    "confidence": 0.6
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9834,
+   "unit": "III.7.31",
+   "at": [
+    [
+     "t",
+     72,
+     171
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.20.7",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "M",
+   "passage": "Grotius pari qvoqve tribuat potestatem pœnæ inferendæ, illi nimirum qui simile delictum non admisit",
+   "source": "Punitionem quæ huic fini inservit natura cuivis esse licitam, qui judicio valeat & ejusmodi generis aut paribus vitiis non teneatur ex ea quæ verbis fit castigatione apparet.",
+   "toUnit": "II.20.7",
+   "reason": "Grotius lets anyone free of like vices punish for the offender's amendment and proves it from verbal castigation, which Thomasius reports and then criticizes.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Grotius lets anyone free of like vices punish for the offender's amendment and proves it from verbal castigation, which Thomasius reports and then criticizes.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "II.20.7",
+    "label": "loose paraphrase",
+    "confidence": 0.65
+   }
+  },
+  {
+   "table": "grotius-de-jure-belli-1646",
+   "id": 9835,
+   "unit": "III.7.31",
+   "at": [
+    [
+     "t",
+     426,
+     539
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.20.3",
+   "page": "",
+   "inNote": false,
+   "label": "loose paraphrase",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "M",
+   "passage": "ita arbitratur, qvasi per vitam à delictis abstinentem homo nanciscatur superioritatem aliquam in alterum hominem",
+   "source": "nisi vox superioris eo sumatur sensu, ut is qui male egit, eo ipso se quovis alio inferiorem censeatur fecisse",
+   "toUnit": "II.20.3",
+   "reason": "Thomasius attacks Grotius's idea that the wrongdoer becomes inferior to anyone, so that the innocent gain a superiority enough to punish.",
+   "links": [],
+   "review": {
+    "step": "M",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "Thomasius attacks Grotius's idea that the wrongdoer becomes inferior to anyone, so that the innocent gain a superiority enough to punish.",
+    "date": "2026-12-30"
+   },
+   "firstReading": {
+    "locus": "II.20.3",
+    "label": "loose paraphrase",
+    "confidence": 0.7
+   }
+  }
+ ]
+}

@@ -82,19 +82,28 @@ LAYER = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'editions', 'kind': 'v
                         "first paragraph. otherPassage gives the earlier text she quotes, with Kames's notes in parentheses; her own notes "
                         "are left out. The eleven quotations of 1751 were compared with the keyed text of ECCO-TCP (K059833.000): 0.93 to 1.0 "
                         "of their words agree (tools/transcription/km_variants.py)."}
+VERSION = ('1.2', '2026-12-30')   # CHANGELOG.md
 if COL:
     k = CC['kept']; n = CC['counts']
+    DATED = sum(1 for i in COL if '(1758, p. ' in i['content'] and 'read on the page image' in i['content'] and not i['id'].startswith('c51.t'))
     LAYER['other'] = 'Edinburgh 1751 and London 1758, as Moran reports them; 1751 from the keyed text, 1758 from its OCR'
     LAYER['description'] += (
         " The items c51.0001 to c51.%04d are a collation of the keyed text of 1751 with 1779, unit by unit: every passage where "
         "1751 has other words (changed), more words (dropped, struck through at their place; a passage of more than %d words is "
         "listed under its unit, placed: false) or fewer (added). type says when the change came as far as the OCR of 1758 (the ECCO "
-        "film, archive.org) tells: in 1758 (1758 reads as 1779), in 1779 (1758 reads as 1751), after 1751 (the OCR does not decide). "
-        "content names the page of the keyed text; otherLink opens it on the ECCO film of 1751. An item inside a paragraph that "
-        "one of Moran's notes marks is listed under its unit (%d). Not listed: differences of spelling or word division only (%d). "
-        "%d units of 1779 (%d words) were not found in 1751: each is one item, added; and 1751 has %d words between units that "
-        "1779 does not keep, listed as dropped. tools/transcription/kames_collate.py km." % (
-            len(COL), 40, k.get("unplaced on an editor's item", 0), n.get('spelling', 0), n.get('units not found', 0),
+        "film, archive.org) tells: in 1758 (1758 reads as 1779), in 1779 (1758 reads as 1751, or has a third wording), after 1751 "
+        "(the OCR does not decide). content names the page of the keyed text; otherLink opens it on the ECCO film of 1751. The %d "
+        "places where the OCR of 1758 read a third wording were read on the page images by Claude Sonnet and Claude Opus. At %d "
+        "there is no difference of words: the OCR misread the print, or its words were set against other words of the page. At the "
+        "other %d, 1758 has its own words. They are given in content (read on the page image), with "
+        "the page of 1758, at %d items, which are dated by them, and at %d new items, c51.t01 to c51.t04, type 1758 only: words of "
+        "1758 where 1751 and 1779 agree (otherLink opens the page of 1758). Claude Opus read a sample of %d items on the page images of 1751 (ECCO film): at "
+        "all %d the print reads as the keyed text. An item inside a paragraph that one of Moran's notes marks is listed under its "
+        "unit (%d). Not listed: differences of spelling or word division only (%d). %d units of 1779 (%d words) were not found in "
+        "1751: each is one item, added; and 1751 has %d words between units that 1779 does not keep, listed as dropped. In the "
+        "units 1751 has not, 1758 and 1779 were not compared. tools/transcription/kames_readings.py km (kames_collate.py km)." % (
+            max(int(i['id'][4:]) for i in COL if i['id'][4:].isdigit()), 40, 38, 20, 18, DATED, sum(1 for i in COL if i['id'].startswith('c51.t')), CC['sample']['read'],
+            CC['sample']['ok'], k.get("unplaced on an editor's item", 0), n.get('spelling', 0), n.get('units not found', 0),
             n.get('words of units not found', 0), n.get('words dropped between units', 0)))
 LAYER['items'] = items
 dump(LAYER, os.path.join(OUT, 'layers', 'editions.json'))
@@ -129,11 +138,12 @@ lay.insert(0, {'id': 'editions', 'file': 'layers/editions.json', 'kind': 'varian
                'tooltip': "Readings of the first two editions (1751, 1758): Moran's appendix, and a collation of the keyed text of 1751 "
                           "(items c51). Green: the 1779 paragraph a note speaks of, or the 1779 words a collation item reports; struck "
                           "through: words of 1751 that 1779 drops.",
-               'tag': '1779', 'otherTag': '1751 / 1758', 'otherLinkLabel': '1751 page', 'otherTitle': OLD_TITLE})
+               'tag': '1779', 'otherTag': '1751 / 1758', 'otherLinkLabel': 'page of the earlier print', 'otherTitle': OLD_TITLE})
 if os.path.exists(os.path.join(OUT, 'layers', 'glosses.json')) and not any(l['id'] == 'glosses' for l in lay):
     lay.append({'id': 'glosses', 'file': 'layers/glosses.json', 'kind': 'glosses', 'label': 'Translations', 'default': True,
                 'tooltip': 'English translations of the Latin in the text and the notes. Dotted underline in the text: hover to read; the list follows each section.'})
 MAN['layers'] = lay
+MAN['version'], MAN['changed'] = VERSION
 with open(p, 'w', encoding='utf-8') as f: json.dump(MAN, f, ensure_ascii=False, indent=1); f.write('\n')
 print('units', len(X.units), dict(collections.Counter(u['div'] for u in X.units)), 'notes', sum(len(u.get('notes', [])) for u in X.units))
 print('variants', len(items), 'placed', sum(1 for i in items if i['placed']), collections.Counter(i['type'] for i in items))

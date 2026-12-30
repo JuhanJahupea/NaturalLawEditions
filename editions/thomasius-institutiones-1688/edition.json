@@ -1,7 +1,7 @@
 {
  "format": "nle-edition/1",
  "id": "thomasius-institutiones-1688",
- "version": "1.3",
+ "version": "1.4",
  "changed": "2026-12-30",
  "author": "Christian Thomasius",
  "title": "Christiani Thomasii Institutiones jurisprudentiae divinae, in positiones succinctè contractae, in quibus hypotheses illustris Pufendorffii circa doctrinam juris naturalis apodicticè demonstrantur & corroborantur, praecepta verò juris divini positivi universalis primùm à jure naturali distinctè secernuntur, & perspicuè explicantur. His praemissa est Dissertatio prooemialis & magnam partem apologetica",
@@ -123,12 +123,26 @@
    "kind": "comments",
    "label": "Divergences",
    "default": true,
-   "tooltip": "Places where Thomasius answers a question of Pufendorf's De officio or of Grotius's De iure belli ac pacis differently. Shown as notes under the section.",
+   "tooltip": "Places where Thomasius answers a question of Pufendorf's De officio or De jure naturae, or of Grotius's De iure belli ac pacis, differently. Shown as notes under the section.",
    "chip": "≠",
    "chipTitle": "Thomasius answers this differently from Pufendorf or Grotius",
    "sourceTag": "source",
    "baseTag": "Thomasius",
    "family": "P"
+  },
+  {
+   "id": "changes-1730",
+   "file": "layers/changes-1730.json",
+   "kind": "variants",
+   "label": "1730 edition",
+   "default": false,
+   "tooltip": "The seventh edition (Halle 1730) against this text: its changes of wording, read on the page images, each dated by the second edition (Halle 1694) where it can be. Red: 1688 words that 1730 drops or changes. Underlined: the 1730 words. The notes, summaries and Quaestio that the later editions add are not in the layer.",
+   "tag": "1730",
+   "otherTag": "1730",
+   "baseTag": "1688",
+   "otherLinkLabel": "1730 page",
+   "otherTitle": "reading of 1730",
+   "otherLater": true
   }
  ],
  "reuse": {

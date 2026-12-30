@@ -215,7 +215,8 @@ if '--write' in sys.argv:
         its = [d for d in items if d['text'] == tid]
         if not its: continue
         P = {'format': 'nle-pass/1', 'edition': ED, 'text': tid, 'date': DATE,
-             'source': ('%s: pairs screened by Claude Sonnet on the sections that reuse it or share the most vocabulary with it (%d sections), kept or rejected by Claude Opus; a pair that repeats a De officio divergence of the same section is left out' % (SRC[k], TOP)) if k == 'DJN88' else
+             'source': ('%s: pairs screened by Claude Sonnet on %d sections (those with a row of the De jure naturae table and the %d that share the most vocabulary with it), kept or rejected by Claude Opus; a pair that repeats a De officio divergence of the same section is left out' % (
+                 SRC[k], len({it['unit'] for f in glob.glob(os.path.join(os.path.dirname(vd.rstrip('/')), 'screen', 'in', 'j*.json')) for it in json.load(open(f))}), TOP)) if k == 'DJN88' else
                        '%s: pairs screened by Claude Sonnet on the sections that reuse it or share the most vocabulary with De officio and Grotius (%d sections), kept or rejected by Claude Opus' % (SRC[k], TOP), 'items': its}
         json.dump(P, open(os.path.join(ROOT, 'editions', ED, 'passes', 'divergences-%s.json' % tid), 'w'), ensure_ascii=False, indent=1)
     print('written')

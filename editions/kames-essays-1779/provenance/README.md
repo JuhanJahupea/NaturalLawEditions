@@ -4,6 +4,6 @@ Converted by `tools/convert_kames.py` from `work/kames/oll/Home_0995.xml (OLL ti
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 687957 | `246351800e74df010850eea56427f11b6149cca7bfbc759b0546011f648c51a8` |
+| `data.json` | 688141 | `8b989e4e1181556082516cb097bd311265d1fb205783144422d3f04963e4cdb0` |
 | `variants.json` | 65937 | `8c0981a7089c71e4ab45044166389b63820ebbfa4ed888a5441f9d1c943b1c34` |
-| `collation.json` | 1042500 | `c0bbff0f3ade5d40eacc4e6cd34bd20e008bb77d6060b3f6ec6924a418b28b30` |
+| `collation.json` | 1045763 | `da5de22310cfdb7c369dddc8e40d58984d7fc4a274a768b45c108221b9ef9b0b` |

@@ -92,6 +92,7 @@ LAYER = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'editions', 'kind': 'v
                         "%d quotations, mean share of words found %.2f (tools/transcription/klt_qc.py). His readings of 1776 were not "
                         "checked: no copy of 1776 was found on archive.org." % (len(older_qc), sum(older_qc.values()) / max(1, len(older_qc))),
          'items': items}
+VERSION = ('1.2', '2026-12-30')   # CHANGELOG.md
 if COL:
     k = CC['kept']; n = CC['counts']
     LAYER['other'] = 'Edinburgh 1758, 1761 and 1776, as Harris reports them; 1758 from the keyed text, 1761 from its OCR'
@@ -103,9 +104,15 @@ if COL:
         "the change is of 1776 or 1792), after 1758 (the OCR does not decide). content names the page of the keyed text; "
         "otherLink opens it on the ECCO film of 1758. Not listed: differences of spelling or word division only (%d), words the "
         "keyed text could not read (%d), and %d places inside a passage that one of Harris's notes reports. %d units of 1792 "
-        "(%d words) were not found in 1758: each is one item, added. tools/transcription/kames_collate.py klt." % (
-            len(COL), 40, n.get('spelling', 0), n.get('gap', 0), k.get("inside an editor's item", 0), n.get('units not found', 0),
-            n.get('words of units not found', 0)))
+        "(%d words) were not found in 1758: each is one item, added. %d places where the keyed text has \"&\" and 1792 \"and\" or "
+        "\"et\" are not differences and are not listed (their ids are left unused). At %s the \"&\" is given in the words of 1758. Claude Opus read a "
+        "sample of %d items on the page images of 1758 (ECCO film): at %d the print reads as the keyed text; at %d the words of 1758 "
+        "lacked an \"&\" (c58.0196, c58.0418; both are right now). The 14 places where the OCR of 1761 read a third wording were "
+        "read on the page images by Claude Sonnet and Claude Opus: at none is there a difference of words. "
+        "tools/transcription/kames_readings.py klt (kames_collate.py klt)." % (
+            max(int(i['id'][4:]) for i in COL), 40, n.get('spelling', 0), n.get('gap', 0), k.get("inside an editor's item", 0),
+            n.get('units not found', 0), n.get('words of units not found', 0), CC['amp']['set aside'],
+            '1 item' if CC['amp']['given'] == 1 else '%d items' % CC['amp']['given'], CC['sample']['read'], CC['sample']['ok'], len(CC['sample']['wrong'])))
 
 dump(LAYER, os.path.join(OUT, 'layers', 'editions.json'))
 
@@ -138,6 +145,7 @@ if os.path.exists(os.path.join(OUT, 'layers', 'glosses.json')):   # made by sys_
     lay.append({'id': 'glosses', 'file': 'layers/glosses.json', 'kind': 'glosses', 'label': 'Translations', 'default': True,
                 'tooltip': 'English translations of the Latin and French in the text and the notes. Dotted underline in the text: hover to read; the list follows each section.'})
 MAN['layers'] = lay
+MAN['version'], MAN['changed'] = VERSION
 with open(p, 'w', encoding='utf-8') as f: json.dump(MAN, f, ensure_ascii=False, indent=1); f.write('\n')
 print('units', len(X.units), dict(collections.Counter(u['div'] for u in X.units)), 'notes', sum(len(u.get('notes', [])) for u in X.units),
       'page breaks', sum(len(u.get('pb', [])) for u in X.units))

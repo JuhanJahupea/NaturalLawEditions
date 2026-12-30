@@ -5,5 +5,5 @@ Converted by `tools/convert_kames_sketches.py` from `work/kames_sketches/oll/Hom
 | File | Bytes | SHA-256 |
 |---|---|---|
 | `data.json` | 3118752 | `d2004c2914875ca03e99658df98e352174b8f6cf862f12064888e11a5e7dad70` |
-| `vars.json` | 128767 | `c61478114c6139847bfd9a8d20d18e1c3f1c6dec0b4f3b07fa06b7f828e1cabf` |
-| `collation.json` | 2131376 | `48d5f00d5604a6717f41932b6e9b644da3bd6c12888bd44dd443bd4b3ade785f` |
+| `vars.json` | 132916 | `2985b67cfe33a16c30c86bf3f79f5b2d73fd046f5d83810457fe58d72e6d63a1` |
+| `collation.json` | 2131860 | `bcba9d6d754d16fcc9726c9c0a4877ddfb2c958d8547fb5e6b7a64ab86cd23ec` |
