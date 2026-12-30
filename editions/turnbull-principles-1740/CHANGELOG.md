@@ -2,6 +2,13 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-30)
+
+- Reuse: 12 rows towards Turnbull's own earlier books (TRIAGE J31, item 12.9). The *Philosophical Enquiry concerning the Connexion betwixt the Doctrines and Miracles of Jesus Christ* (1731; the collection holds the 3rd ed. of 1739): 8 rows, in C4.24.5, C4.24.11 and C4.24.14, from P2.7.2, P2.8.1–3 and P3.4.10. The *Treatise on Ancient Painting* (1740): 4 rows, in M1.1.34, M1.5.4 and C3.2.13, from C7.17, C7.38, C7.39 and C7.43. All are close paraphrases of twelve words or more.
+- How found: `tools/transcription/tel_reuse.py --suggest` (content-word 4-grams, then word alignment, against the eight editions of Turnbull's other works; third texts that both quote left out); every candidate read with both passages by Claude Opus on 2026-12-22 (`work/turnbull_life/reuse/principles_suggested.json`). `tools/transcription/tur_turnbull_rows.py` places the passages in the text and writes the two passes. No error rate was measured: the 12 rows are all the candidates kept.
+- Not compared: the Principles against the 1731 and 1732 printings of the *Enquiry*. Two of the *Enquiry* passages (P2.8.3, P3.4.10) are not in 1731: 1732 adds them (the changes layer of turnbull-miracles-1739, version 1.1).
+- The text is not changed.
+
 ## 1.0 (2026-12-22)
 
 First version. Built by `tools/transcription/tur_data.py`, `tools/transcription/tur_edition.py` and `tools/convert_turnbull.py`.

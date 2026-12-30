@@ -1,0 +1,4531 @@
+{
+ "format": "nle-pass/1",
+ "edition": "sidney-discourses-1698",
+ "text": "filmer-patriarcha-1680",
+ "date": "2026-12-30",
+ "table": {
+  "pass": "editions/sidney-discourses-1698/passes/filmer-patriarcha-1680.json",
+  "steps": {
+   "S": "Shared wording: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/sid_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: quotation, borrowing, shared, phrase or noise; quotation and borrowing kept"
+  },
+  "description": "Sidney's quotations of Filmer's Patriarcha (London 1680), the book the Discourses answer section by section. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Filmer)"
+ },
+ "rows": [
+  {
+   "id": 1000,
+   "unit": "I.2.1",
+   "at": [
+    [
+     "t",
+     1678,
+     1853
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "hath been fostered by all succeeding Papists for good Divinity: The Divines of the Reformed Churches have entertained it, and the Common People every where tenderly embrace it",
+   "source": "hath been fostered by all succeeding Papists for good Divinity. The Divines also of the Reformed Churches have entertained it, and the Common People every where tenderly embrace it",
+   "reason": "Sidney quotes Patriarcha I.1 ('in saying'), on the tenet fostered by Papists and Reformed divines.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.1",
+     "?ed=filmer-patriarcha-1680#I.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.1"
+  },
+  {
+   "id": 1001,
+   "unit": "I.2.2",
+   "at": [
+    [
+     "t",
+     14,
+     100
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "They do not remember that the desire of Liberty was the first cause of the fall of Man",
+   "source": "never remembring That the desire of Liberty was the first Cause of the Fall of Adam",
+   "reason": "Sidney quotes Patriarcha I.1 ('says he'), with 'They do not remember' for 'never remembring' and 'Man' for 'Adam'.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.1",
+     "?ed=filmer-patriarcha-1680#I.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.1"
+  },
+  {
+   "id": 1002,
+   "unit": "I.2.7",
+   "at": [
+    [
+     "t",
+     71,
+     160
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Hayward, Blackwood, Barclay, and others who have bravely vindicated the Right of Kings in",
+   "source": "bravely vindicated the Right of Kings in",
+   "reason": "Sidney paraphrases Patriarcha I.1 ('he consesses') and keeps its words; this part runs from the names Hayward, Blackwood, Barclay. The rest of the sentence is R0047.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.1",
+     "?ed=filmer-patriarcha-1680#I.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.1"
+  },
+  {
+   "id": 1003,
+   "unit": "I.2.7",
+   "at": [
+    [
+     "t",
+     173,
+     335
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "do with one consent admit, as an unquestionable truth, and assent unto the natural Liberty and Equality of Mankind, not so much as once questioning or opposing it",
+   "source": "the Natural Liberty and Equality of Mankind, do with one consent admit it for a Truth unquestionable, not so much as once denying or opposing it",
+   "reason": "Rest of the same paraphrase of Patriarcha I.1; Sidney changes the order of the clauses and ends with 'questioning or opposing it'.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.1",
+     "?ed=filmer-patriarcha-1680#I.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.1"
+  },
+  {
+   "id": 1004,
+   "unit": "I.3.1",
+   "at": [
+    [
+     "t",
+     841,
+     902
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "An Implicit Faith, says he, is given to the meanest Artificer",
+   "source": "An implicite Faith is given to the meanest Artificer",
+   "reason": "Sidney quotes Patriarcha I.1 ('says he'); the quotation begins with 'An Implicit Faith'.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.1",
+     "?ed=filmer-patriarcha-1680#I.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.1"
+  },
+  {
+   "id": 1005,
+   "unit": "I.3.2",
+   "at": [
+    [
+     "t",
+     49,
+     184
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "an implicit Faith, says he, is given to the meanest Artificer in his Craft, much more to a Prince in the profound Secrets of Government",
+   "source": "An implicite Faith is given to the meanest Artificer in his own Craft, how much more is it then due to a Prince in the profound Secrets of Government",
+   "reason": "Sidney quotes Patriarcha I.1 ('says he') in shortened form; the quotation begins with 'an implicit Faith'.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.1",
+     "?ed=filmer-patriarcha-1680#I.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.1"
+  },
+  {
+   "id": 1006,
+   "unit": "I.4.1",
+   "at": [
+    [
+     "t",
+     66,
+     140
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "question or quarrel at the Rights or Liberties of this or any other Nation",
+   "source": "question, or quarrel at the Rights or Liberties of this or any other Nation",
+   "reason": "Sidney quotes Patriarcha I.1 ('our Author, if we will believe him').",
+   "links": [
+    [
+     "Filmer, Patriarcha I.1",
+     "?ed=filmer-patriarcha-1680#I.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.1"
+  },
+  {
+   "id": 1007,
+   "unit": "I.5.1",
+   "at": [
+    [
+     "t",
+     186,
+     277
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "from the Laws of natural Liberty, or any other root than the Grace and Bounty of the Prince",
+   "source": "from the Laws of Natural Liberty, or from the Grace and Bounty of Princes",
+   "reason": "Sidney answers Filmer's sentence in Patriarcha I.1 as Filmer's ('by asserting', 'he denies') and paraphrases it, keeping its words.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.1",
+     "?ed=filmer-patriarcha-1680#I.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.1"
+  },
+  {
+   "id": 1008,
+   "unit": "I.5.1",
+   "at": [
+    [
+     "t",
+     802,
+     875
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "the greatest Liberty in the World is for a People to live under a Monarch",
+   "source": "the greatest Liberty in the World (if it be duely considered) is for a people to live under a Monarch",
+   "reason": "Sidney quotes Filmer's 'assertion' in Patriarcha I.1, leaving out '(if it be duely considered)'.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.1",
+     "?ed=filmer-patriarcha-1680#I.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.1"
+  },
+  {
+   "id": 1009,
+   "unit": "I.5.3",
+   "at": [
+    [
+     "t",
+     1592,
+     2188
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "the relation between King and People is so great, that their well being is reciprocal. If this be true, how came Tarquin to think it good for him to continue King at Rome, when the People would turn him out? or the People to think it good for them to turn him out, when he desired to continue in? Why did the Syracusians destroy the Tyranny of Dionysius, which he was not willing to leave, till he was pulled out by the heels? How could Nero think of burning Rome? Or why did Caligula wish the People had but one Neck, that he might strike it off at one blow, if their Welfare was thus reciprocal",
+   "source": "the relation between King and People is so great, that their well-being is so Reciprocal",
+   "reason": "Sidney turns Filmer's sentence (Patriarcha I.1) against him, citing it with 'That' and paraphrasing the 'unnatural distinction' of Royalists and Patriots just before; the quotation ends with 'reciprocal'.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.1",
+     "?ed=filmer-patriarcha-1680#I.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.1"
+  },
+  {
+   "id": 1010,
+   "unit": "I.5.4",
+   "at": [
+    [
+     "t",
+     106,
+     211
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.2",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "the strength of all that ever he had heard, read, or seen produced for the natural Liberty of the Subject",
+   "source": "the strength of all that ever I have read, or heard produced for the Natural Liberty of the Subject",
+   "reason": "Sidney quotes Patriarcha I.2 ('our Author says'), putting it in the third person.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.2",
+     "?ed=filmer-patriarcha-1680#I.2"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.2"
+  },
+  {
+   "id": 1011,
+   "unit": "I.6.1",
+   "at": [
+    [
+     "t",
+     262,
+     353
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.2",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "by the Law of God, the Power be immediately in the People, God is the Author of a Democracy",
+   "source": "by the Law of God, Power is immediately in the People; hereby he makes God to be the immediate Author of a Democratical Estate",
+   "reason": "Sidney paraphrases Filmer's first observation on Bellarmine (Patriarcha I.2, 'he very wittily concludes') and keeps its words, up to 'Author of a Democracy'.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.2",
+     "?ed=filmer-patriarcha-1680#I.2"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.2"
+  },
+  {
+   "id": 1012,
+   "unit": "I.6.4",
+   "at": [
+    [
+     "t",
+     60,
+     254
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "'tis evident in Scripture God hath ordained Powers; but God hath given them to no particular Person, because by Nature all Men are equal; therefore he hath given Power to the People or Multitude",
+   "source": "That God hath given or ordained Power, is evident by Scripture; But God hath given it to no particular Person, because by Nature all Men are Equal; therefore he hath given Power to the People, or Multitude",
+   "reason": "Sidney quotes Bellarmine's argument in Filmer's English wording (Patriarcha I.3, 'he recites'); the quotation begins with the clause on Scripture.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.3",
+     "?ed=filmer-patriarcha-1680#I.3"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.3"
+  },
+  {
+   "id": 1013,
+   "unit": "I.6.4",
+   "at": [
+    [
+     "t",
+     3656,
+     3717
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Lord Paramount over his Childrens Children to all Generations",
+   "source": "Lord-Paramout over his Childrens Children to all Generations",
+   "reason": "Sidney quotes Filmer's 'Lord Paramount over his Childrens Children' (Patriarcha I.3, 'our Author calls').",
+   "links": [
+    [
+     "Filmer, Patriarcha I.3",
+     "?ed=filmer-patriarcha-1680#I.3"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.3"
+  },
+  {
+   "id": 1014,
+   "unit": "I.11.1",
+   "at": [
+    [
+     "t",
+     2547,
+     2575
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.6",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "Lord or King over his Family",
+   "source": "Lord or King over his Family",
+   "reason": "Sidney answers Filmer's claim in Patriarcha I.6 that Raleigh says Nimrod was by good right 'Lord or King over his Family'.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.6",
+     "?ed=filmer-patriarcha-1680#I.6"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.6"
+  },
+  {
+   "id": 1015,
+   "unit": "I.14.2",
+   "at": [
+    [
+     "t",
+     112,
+     513
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "all Kings are not natural Parents of their Subjects; yet they either are, or are to be reputed the next Heirs to those first Progenitors, who were at first the natural Parents of the whole People, and in their right succeed to the exercise of the Supreme Jurisdiction; and such Heirs are not only Lords of their own Children, but also of their Brethren, and all those that were subject to their Father",
+   "source": "all Kings be not the Natural Parents of their Subjects, yet they all either are, or are to be reputed the next Heirs to those first Progenitors, who were at first the Natural Parents of the whole People, and in their Right succeed to the Exercise of Supreme Jurisdiction; and such Heirs are not only Lords of their own Children, but also of their Brethren, and all others that were subject to their Fathers",
+   "reason": "Sidney quotes Patriarcha I.8 ('says he'); the quotation begins with 'all Kings are not' and ends with 'Father'.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.8",
+     "?ed=filmer-patriarcha-1680#I.8"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.8"
+  },
+  {
+   "id": 1016,
+   "unit": "I.14.2",
+   "at": [
+    [
+     "t",
+     519,
+     684
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "By this means it comes to pass, that many a Child succeeding a King hath the right of a Father over many a grey-headed multitude, and hath the title of Pater Patriae",
+   "source": "by this means it comes to pass, that many a Child, by succeeding a King, hath the Right of a Father over many a Gray-headed Multitude, and hath the Title of Pater Patriae",
+   "reason": "Sidney continues his quotation of Patriarcha I.8 after '&c.'.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.8",
+     "?ed=filmer-patriarcha-1680#I.8"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.8"
+  },
+  {
+   "id": 1017,
+   "unit": "I.17.1",
+   "at": [
+    [
+     "t",
+     30,
+     272
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.9",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "What becomes of the Right of Fatherhood, in case the Crown should escheat for want of an Heir? Whether it doth not escheat to the People? His answer is, 'Tis but the negligence or ignorance of the People, to lose the knowledg of the true Heir",
+   "source": "what becomes of the Right of Fatherhood, in Case the Crown does escheate for want of an Heir? Whether doth it not then Devolve to the People? The Answer is, It is but the Negligence or Ignorance of the People to lose the Knowledge of the true Heir",
+   "reason": "Sidney quotes the question and answer of Patriarcha I.9 ('Our Author's next Inquiry', 'His answer is'), with small changes.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.9",
+     "?ed=filmer-patriarcha-1680#I.9"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.9"
+  },
+  {
+   "id": 1018,
+   "unit": "I.17.1",
+   "at": [
+    [
+     "t",
+     298,
+     404
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.9",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "The Power is not devolved to the Multitude: No; the Kingly Power escheats on independent Heads of Families",
+   "source": "it doth not by any means follow; that for want of Heirs the Supreme Power is devolved to the Multitude, and that they have Power to Rule, and Chose what Rulers they please. No, the Kingly Power escheats in such cases to the Princes and independent Heads of Families",
+   "reason": "Sidney quotes Patriarcha I.9 ('And a little below'), opening with 'The Power is not', a paraphrase of Filmer's 'it doth not ... follow, that ... the Supreme Power is'. He joins it to the later passage in R0062.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.9",
+     "?ed=filmer-patriarcha-1680#I.9"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.9"
+  },
+  {
+   "id": 1019,
+   "unit": "I.17.1",
+   "at": [
+    [
+     "t",
+     406,
+     715
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.9",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "All such prime Heads have Power to consent in the uniting, or conferring their Fatherly Right of Sovereign Authority on whom they please; and he that is so elected, claims not his Power as a Donative from the People, but as being substituted by God, from whom he receives his Royal Charter of Vniversal Father",
+   "source": "All such prime Heads and Fathers have power to consent in the uniting or conferring of their Fatherly Right of Sovereign Authority on whom they please: And he that is so Elected, claims not his Power as a Donative from the People; but as being substituted properly by God, from whom he receives his Royal Charter of an Vniversal Father",
+   "reason": "Sidney goes on quoting Patriarcha I.9 as the words of Filmer. The quotation ends at 'Vniversal Father, &c.'",
+   "links": [
+    [
+     "Filmer, Patriarcha I.9",
+     "?ed=filmer-patriarcha-1680#I.9"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.9"
+  },
+  {
+   "id": 1020,
+   "unit": "I.19.1",
+   "at": [
+    [
+     "t",
+     1403,
+     1868
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.9",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "the dependency of antient Families is oft obscure, and worn out of knowledg; therefore the Wisdom of all or most Princes hath thought fit many times to adopt those for Heads of Families and Princes of Provinces, whose merits, abilities, or fortunes have enobled them, and made them fit and capable of such royal favours: All such prime Heads and Fathers have power to consent to the uniting and conferring of their fatherly right and soveraignty on whom they please",
+   "source": "the dependencie of ancient Families is oft obscure or worn out of Knowledge; therefore the wisdom of All or Most Princes have thought fit to adopt many times those for Heads of Families, and Princes of Provinces, whose Merits, Abilities, or Fortunes, have enobled them, or made them fit and capable of such Regal Favours. All such prime Heads and Fathers have power to consent in the uniting or conferring of their Fatherly Right of Sovereign Authority on whom they please",
+   "reason": "Introduced by 'says he', the quotation from Patriarcha I.9 begins at 'the dependency of antient Families'.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.9",
+     "?ed=filmer-patriarcha-1680#I.9"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.9"
+  },
+  {
+   "id": 1021,
+   "unit": "I.20.3",
+   "at": [
+    [
+     "t",
+     147,
+     335
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.9",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "The Judgments of God, says he, who hath Power to give and take away Kingdoms, are most just; yet the ministry of Men, who execute God's Judgments without Commission, is sinful and damnable",
+   "source": "the Judgment of God, who hath power to give and to take away Kingdoms, is most just: yet the Ministry of men who execute God's Judgments without Commission, is sinful and damnable",
+   "reason": "Introduced by 'says he', the quotation from Patriarcha I.9 begins at 'The Judgments of God'.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.9",
+     "?ed=filmer-patriarcha-1680#I.9"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.9"
+  },
+  {
+   "id": 1022,
+   "unit": "I.20.5",
+   "at": [
+    [
+     "t",
+     128,
+     395
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.10",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "whether the Prince be the supreme Father of his People, or the true Heir of such a Father; or whether he come to the Crown by Vsurpation, or Election of the Nobles or People, or by any other way whatsoever, &c. it is the only Right and Authority of the natural Father",
+   "source": "whether the Prince be the Supreme Father of the People, or but the true Heir of such a Father, or whether he come to the Crown by Usurpation, or by Election of the Nobles, or of the People, or by any other way whatsoever; or whether some Few or a Multitude govern the Commonwealth: yet still the Authority that is in any One, or in Many, or in All these, is the only Right and Natural Authority of a Supreme Father",
+   "reason": "Introduced by 'he plainly says, That', Sidney quotes Patriarcha I.10 with '&c.' for an omission. The quotation ends at 'Authority of the natural Father'.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.10",
+     "?ed=filmer-patriarcha-1680#I.10"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.10"
+  },
+  {
+   "id": 1023,
+   "unit": "I.20.5",
+   "at": [
+    [
+     "t",
+     422,
+     539
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "It skills not which way the King comes by his Power, whether by Election, Donation, Succession, or by any other means",
+   "source": "It skills not which way Kings come by their Power, whether by Election, Donation, Succession, or by any other means",
+   "reason": "Sidney quotes Filmer and names the place: 'In the 3d Chap. Sect. 8.'",
+   "links": [
+    [
+     "Filmer, Patriarcha III.8",
+     "?ed=filmer-patriarcha-1680#III.8"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.8"
+  },
+  {
+   "id": 1024,
+   "unit": "I.20.6",
+   "at": [
+    [
+     "t",
+     105,
+     172
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "I.10",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "enjoins Obedience to Princes, under the terms of, Honour thy Father",
+   "source": "the Law which enjoyns Obedience to Kings, is delivered in the terms of Honour thy Father",
+   "reason": "Introduced by 'he says', Sidney paraphrases Filmer's sentence in Patriarcha I.10 on the Decalogue and keeps its words. 'Honour thy Father' itself is Exodus 20.12.",
+   "links": [
+    [
+     "Filmer, Patriarcha I.10",
+     "?ed=filmer-patriarcha-1680#I.10"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "I.10"
+  },
+  {
+   "id": 1025,
+   "unit": "II.1.3",
+   "at": [
+    [
+     "t",
+     3735,
+     3828
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "not to be natural for one man to be Lord of all the Citizens, since a City consists of Equals",
+   "source": "not to be natural for one man to be Lord of all the Citizens, since a City consists of Equals",
+   "reason": "Sidney gives Aristotle's opinion (Politics 3.16) and names Aristotle, but uses the English words of Filmer's version in Patriarcha II.1, which this chapter answers. This is the same sentence as R0068.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.1",
+     "?ed=filmer-patriarcha-1680#II.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.1"
+  },
+  {
+   "id": 1026,
+   "unit": "II.1.8",
+   "at": [
+    [
+     "t",
+     3123,
+     3236
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "It seems to some, not to be natural for one Man to be Lord of all the Citizens, since the City consists of Equals",
+   "source": "It seems to some not to be natural for one man to be Lord of all the Citizens, since a City consists of Equals",
+   "reason": "Answering 'our Author' on Aristotle, Sidney quotes Filmer's own English version of Aristotle, Politics 3.16, as given in Patriarcha II.1.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.1",
+     "?ed=filmer-patriarcha-1680#II.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.1"
+  },
+  {
+   "id": 1027,
+   "unit": "II.1.12",
+   "at": [
+    [
+     "t",
+     251,
+     362
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "without doubt Moses his History of the Creation guided these Philosophers in finding out this lineal Subjection",
+   "source": "No doubt but Moses's History of the Creation guided these two Philosophers in finding out of this Lineal Subjection",
+   "reason": "Introduced by 'he dos in one page say, That', Sidney quotes Patriarcha II.1. The quotation runs from 'without doubt Moses his' to 'this lineal Subjection'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.1",
+     "?ed=filmer-patriarcha-1680#II.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.1"
+  },
+  {
+   "id": 1028,
+   "unit": "II.1.12",
+   "at": [
+    [
+     "t",
+     394,
+     476
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "the Ignorance of the Creation, occasioned several amongst the Heathen Philosophers",
+   "source": "The Ignorance of the Creation, occasioned several Errors amongst the Heathen Philosophers",
+   "reason": "Introduced by 'in the next affirms, That', Sidney quotes Patriarcha II.1 and leaves out 'Errors'. His 'to think that men met together as herds of Cattel' that follows paraphrases Filmer's separate sentence on Polybius.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.1",
+     "?ed=filmer-patriarcha-1680#II.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.1"
+  },
+  {
+   "id": 1029,
+   "unit": "II.5.1",
+   "at": [
+    [
+     "t",
+     275,
+     446
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "that there is but one and the same Power in all the People of the World; so that no Power can be granted, unless all Men upon the Earth meet, and agree to chuse a Governor",
+   "source": "That there is but one and the same power in All the people of the World; so that no power can be granted, except All the Men upon the Earth meet and agree, to choose a Governour",
+   "reason": "Sidney quotes Filmer's question in Patriarcha II.5 ('he thereupon raises a Question'). The quotation runs on to 'chuse a Governor'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.5",
+     "?ed=filmer-patriarcha-1680#II.5"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.5"
+  },
+  {
+   "id": 1030,
+   "unit": "II.5.4",
+   "at": [
+    [
+     "t",
+     124,
+     410
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "That God gave this Power to the whole Multitude met, and not to every particular Assembly of Men: And expects a proof, That the whole Multitude met, and divided this Power which God gave them in gross, by breaking it into parcels, and by appointing a distinct Power to each Commonwealth",
+   "source": "when God gave it to the whole Multitude only, and not to any particular Assembly of Men. Can they shew, or prove, that ever the whole Multitude met, and divided this power which God gave them in Gross, by breaking into parcels, and by appointing a distinct power to each several Commonwealth",
+   "reason": "Sidney paraphrases and quotes Filmer's question in Patriarcha II.5 as his ('he endeavours', 'expects a proof'). He keeps its words from 'God gave this Power' to 'each Commonwealth'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.5",
+     "?ed=filmer-patriarcha-1680#II.5"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.5"
+  },
+  {
+   "id": 1031,
+   "unit": "II.5.4",
+   "at": [
+    [
+     "t",
+     491,
+     620
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "how there can be an Election of a Magistrate by any Commonwealth, that is not an Vsurpation upon the Privilege of the whole World",
+   "source": "how there can be any Election of a Magistrate by any Commonwealth, but by a meer Usurpation upon the privilege of the whole World",
+   "reason": "Introduced by 'as he says', Sidney quotes Patriarcha II.5 with slight changes.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.5",
+     "?ed=filmer-patriarcha-1680#II.5"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.5"
+  },
+  {
+   "id": 1032,
+   "unit": "II.5.5",
+   "at": [
+    [
+     "t",
+     180,
+     270
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Was a general Meeting of a whole Kingdom, says he; ever known for the Election of a Prince",
+   "source": "Was a General Meeting of a Whole Kingdom ever known for the Election of a Prince",
+   "reason": "Sidney quotes Filmer's question in Patriarcha II.5, with 'says he' inside the quotation.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.5",
+     "?ed=filmer-patriarcha-1680#II.5"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.5"
+  },
+  {
+   "id": 1033,
+   "unit": "II.5.9",
+   "at": [
+    [
+     "t",
+     47,
+     455
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.6",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "men are assembled by a humane Power, that Power that doth assemble them, may also limit the manner of the execution of that Power, &c. But in Assemblies that take their Authority from the Law of Nature, it is not so; for what liberty or freedom is due to any man by the Law of Nature, no inferior Power can alter, limit or diminish: No one man, or multitude of men, can give away the natural Right of another",
+   "source": "Men are Assembled by an Humane Power; that power that doth Assemble them, can also Limit and Direct the manner of the Execution of that Power, and by such Derivative Power, made known by Law or Custom, either the greater part, or two Thirds, or Three parts of Five, or the like, have power to oversway the Liberty of their Opposits. But in Assemblies that take their Authority from the Law of Nature, it cannot be so: for what Freedom or Liberty is due to any Man by the Law of Nature, no Inferiour Power can alter, limit or diminish; no One Man, nor a Multitude, can give away the Natural Right of another",
+   "reason": "Introduced by 'He is graciously pleased to confess, That', Sidney quotes the Patriarcha passage given here as II.6. He drops the clause on derivative power and ends with '&c.'",
+   "links": [
+    [
+     "Filmer, Patriarcha II.6",
+     "?ed=filmer-patriarcha-1680#II.6"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.6"
+  },
+  {
+   "id": 1034,
+   "unit": "II.5.10",
+   "at": [
+    [
+     "t",
+     148,
+     229
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "a Gap is thereby opened for every seditious multitude to raise a new Commonwealth",
+   "source": "a Gap is opened for every petty Factious Multitude, to raise a New Commonwealth",
+   "reason": "Under 'our Author's surmise, That', Sidney paraphrases Patriarcha II.5 and keeps its words ('Factious' becomes 'seditious'). The quotation begins at 'a Gap is thereby opened'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.5",
+     "?ed=filmer-patriarcha-1680#II.5"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.5"
+  },
+  {
+   "id": 1035,
+   "unit": "II.5.11",
+   "at": [
+    [
+     "t",
+     671,
+     714
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.6",
+   "page": "",
+   "inNote": false,
+   "label": "borrowing",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "S",
+   "passage": "take their Authority from the Law of Nature",
+   "source": "take their Authority from the Law of Nature",
+   "reason": "With no mark of quotation, Sidney turns against Filmer the words he quoted in II.5.9 (R0078), from the passage given as Patriarcha II.6.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.6",
+     "?ed=filmer-patriarcha-1680#II.6"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.65,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.6"
+  },
+  {
+   "id": 1036,
+   "unit": "II.5.12",
+   "at": [
+    [
+     "t",
+     921,
+     1151
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "I ask, says he, but one Example out of the History of the whole World; let the Commonwealth be named, wherever the Multitude, or so much as the major part of it, consented either by Voice or Procuration to the Election of a Prince",
+   "source": "I ask but one Example out of the History of the whole World, let the Commonweal be but named, wherever the Multitude, or so much as the Greatest part of it consented, either by Voice or by Procuration, to the Election of a Prince",
+   "reason": "Introduced by 'I ask, says he', Sidney quotes Filmer's challenge in Patriarcha (given as II.7).",
+   "links": [
+    [
+     "Filmer, Patriarcha II.7",
+     "?ed=filmer-patriarcha-1680#II.7"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.7"
+  },
+  {
+   "id": 1037,
+   "unit": "II.5.12",
+   "at": [
+    [
+     "t",
+     1448,
+     1532
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.7",
+   "page": "",
+   "inNote": false,
+   "label": "borrowing",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "S",
+   "passage": "the Ambition of one man, or of many, a faction of Citizens, or the mutiny of an Army",
+   "source": "The Ambition sometimes of One Man, sometimes of Many, or the Faction of a City or Citizens, or the Mutiny of an Army",
+   "reason": "With no mark of quotation, Sidney takes over Filmer's next sentence (Patriarcha, given as II.7) and uses it against him. The shared run begins at 'the Ambition of one man'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.7",
+     "?ed=filmer-patriarcha-1680#II.7"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.7"
+  },
+  {
+   "id": 1038,
+   "unit": "II.6.1",
+   "at": [
+    [
+     "t",
+     138,
+     339
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "the silent acceptation of a Governor by part of the People be an argument of their concurring in the election of him; or by the same reason the tacit consent of the whole Commonwealth may be maintained",
+   "source": "the silent Acceptation of a Governour by part of the People, be an Argument of their Concurring in the Election of him; by the same Reason, the Tacit Assent of the whole Commonwealth may be maintained",
+   "reason": "Opening the chapter, Sidney quotes Filmer's argument (Patriarcha, given as II.7) as the question to be examined.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.7",
+     "?ed=filmer-patriarcha-1680#II.7"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.7"
+  },
+  {
+   "id": 1039,
+   "unit": "II.6.1",
+   "at": [
+    [
+     "t",
+     459,
+     563
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "that a Prince commanding by Succession, Conquest, or Usurpation, may be said to be elected by the People",
+   "source": "that every Prince that comes to a Crown, either by Succession, Conquest, or Vsurpation, may be said to be Elected by the People",
+   "reason": "Sidney paraphrases Filmer's next sentence ('From whence it follows, that every Prince...') to answer it, keeping its words.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.7",
+     "?ed=filmer-patriarcha-1680#II.7"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.7"
+  },
+  {
+   "id": 1040,
+   "unit": "II.6.2",
+   "at": [
+    [
+     "t",
+     880,
+     939
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "Him shalt thou set King over thee whom the Lord shall chuse",
+   "source": "Him shalt thou set King over thee, whom the Lord shall choose",
+   "reason": "Sidney quotes Deut. 17.15 as 'The Text brought by our Author', in Filmer's wording in Patriarcha II.8, which differs from the Authorized Version. The quotation ends at 'chuse'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.8",
+     "?ed=filmer-patriarcha-1680#II.8"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.8"
+  },
+  {
+   "id": 1041,
+   "unit": "II.6.3",
+   "at": [
+    [
+     "t",
+     192,
+     381
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Heaps of Scripture are alledged, says he, concerning the solemn Coronation and Inauguration of Saul, David, Solomon and others, by Nobles, Antients, and People of the Commonwealth of Israel",
+   "source": "Heaps of Scripture (saith he) are alledged, concerning the Solemn Coronation or Inauguration of Saul, David, Solomon and others, by Nobles, Ancients, and the people of the Commonwealth of Israel",
+   "reason": "Introduced by 'says he', Sidney quotes Patriarcha II.8, where Filmer quotes Hooker. The quotation begins at 'Heaps of Scripture are alledged'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.8",
+     "?ed=filmer-patriarcha-1680#II.8"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.8"
+  },
+  {
+   "id": 1042,
+   "unit": "II.6.5",
+   "at": [
+    [
+     "t",
+     108,
+     278
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "As if these Solemnities were a kind of deed, whereby the right of Dominion is given; which strange, untrue, and unnatural Conceits are set abroad by Seedsmen of Rebellion",
+   "source": "as if these Solemnities were a kind of Deed, whereby the Right of Dominion is given; which strange, untrue, and unnatural conceits, are set abroad by Seed-men of Rebellion",
+   "reason": "Sidney quotes Patriarcha II.8 and takes the words for Filmer's addition ('he adds to Hooker's words'). In fact Filmer is quoting Hooker, Laws VIII. The quotation ends at 'Seedsmen of Rebellion'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.8",
+     "?ed=filmer-patriarcha-1680#II.8"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.8"
+  },
+  {
+   "id": 1043,
+   "unit": "II.6.5",
+   "at": [
+    [
+     "t",
+     302,
+     640
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "Unless we will openly proclaim defiance unto all Law, Equity, and Reason, we must say (for there is no remedy) that in Kingdoms hereditary, Birthright giveth a Right unto Soveraign Dominion, &c. Those Solemnities do either serve for an open testification of the Inheritor's Right, or belong to the form of inducing him into the possession",
+   "source": "unless we will openly proclaim Defiance unto all Law, Equity and Reason, we must (for there is no other Remedy) acknowledg, that in Kingdoms Hereditary, Birth-right giveth Right unto Sovereign Dominion, and the Death of the Predecessor, putteth the Successor by Blood in Seisin. Those publick Solemnities before-mentioned, do either serve for an open Testification of the Inheritor's Right, or belong to the Form of inducing of him into possession",
+   "reason": "Introduced by 'a little farther', Sidney quotes Patriarcha II.8 as Filmer's words. Filmer is still quoting Hooker, Laws VIII. The quotation ends at 'him into the possession'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.8",
+     "?ed=filmer-patriarcha-1680#II.8"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.8"
+  },
+  {
+   "id": 1044,
+   "unit": "II.8.1",
+   "at": [
+    [
+     "t",
+     1573,
+     1827
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.9",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "God, saith he, shewed his opinion, viz. that all should be governed by one, when he endowed not only men, but beasts with a natural propensity to Monarchy: Neither can it be doubted, but a natural propensity is referred to God who is the Author of Nature",
+   "source": "God shewed his Opinion, when he endued not only Men, but all Creatures with a Natural Propensity to Monarchy; neither can it be doubted, but a Natural Propensity is to be referred to God, who is Author of Nature",
+   "reason": "Introduced by 'saith he', Sidney quotes Patriarcha II.9, where Filmer quotes Bellarmine. The quotation begins at 'shewed his opinion' and ends at 'the Author of Nature'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.9",
+     "?ed=filmer-patriarcha-1680#II.9"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.9"
+  },
+  {
+   "id": 1045,
+   "unit": "II.9.1",
+   "at": [
+    [
+     "t",
+     81,
+     294
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.9",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "What form of Government, says he, God ordained by his Authority, may be gathered by that Commonwealth which he instituted amongst the Hebrews; which was not Aristocratical, as Calvin saith, but plainly Monarchical",
+   "source": "What Form of Government God confirmed by his Authority, may be gathered by that Commonweal, which he instituted amongst the Hebrews, which was not Aristocratical, (as Calvin saith) but plainly Monarchichal",
+   "reason": "Introduced by 'says he', Sidney quotes Patriarcha II.9, where Filmer quotes Bellarmine. The quotation runs from 'What form of Government' to 'Monarchical'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.9",
+     "?ed=filmer-patriarcha-1680#II.9"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.9"
+  },
+  {
+   "id": 1046,
+   "unit": "II.9.12",
+   "at": [
+    [
+     "t",
+     72,
+     209
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.10",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "the excellency of Monarchy from natural instinct; and then begging the question, says, that God did always govern his People  by Monarchy",
+   "source": "taught us by Natural Instinct, signified to us by the Creation, and confirmed by his own Example the Excellency of Monarchy, why should Bellarmine or We doubt, but that it is Natural? Do we not find, that in every Family, the Government of One Alone, is most Natural? God did always Govern his own People by Monarchy only",
+   "reason": "Sidney sums up Filmer's argument from natural instinct for 'the Excellency of Monarchy', keeping his words. Then, with 'says, that', he quotes 'God did always govern his People by Monarchy'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.10",
+     "?ed=filmer-patriarcha-1680#II.10"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.10"
+  },
+  {
+   "id": 1047,
+   "unit": "II.9.12",
+   "at": [
+    [
+     "t",
+     729,
+     824
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.10",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "even then the Israelites were under the Kingly Government of the Fathers of particular Families",
+   "source": "Even then, the Israelites were under the Kingly Government of the Fathers of particular Families",
+   "reason": "Sidney quotes Filmer's sentence on the Israelites under the Fathers of Families, introduced by 'he hath no other evasion than to say'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.10",
+     "?ed=filmer-patriarcha-1680#II.10"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.10"
+  },
+  {
+   "id": 1048,
+   "unit": "II.9.16",
+   "at": [
+    [
+     "t",
+     76,
+     317
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.10",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "When the People begged a King of Samuel, they were governed by a Kingly power: God out of a special love and care to the house of Israel, did chuse to be their King himself, and did govern them at that time by his Viceroy Samuel and his Sons",
+   "source": "when the People of Israel beg'd a King of Samuel, they were Governed by Kingly Power. God out of a special Love and Care to the House of Israel, did choose to be their King himself, and did govern them at that time by his Viceroy Samuel, and his Sons",
+   "reason": "Sidney quotes Patriarcha (given as II.10) as 'our Author's' terms, and the quotation begins at 'When the People begged'. He then picks up Filmer's word 'begged'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.10",
+     "?ed=filmer-patriarcha-1680#II.10"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.10"
+  },
+  {
+   "id": 1049,
+   "unit": "II.9.17",
+   "at": [
+    [
+     "t",
+     130,
+     201
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.10",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "God out of a special love to the house of Israel chose to be their King",
+   "source": "God out of a special Love and Care to the House of Israel, did choose to be their King",
+   "reason": "Sidney quotes Filmer and grants that 'once he hath happened to be in the right'. He shortens 'Love and Care' and 'did choose'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.10",
+     "?ed=filmer-patriarcha-1680#II.10"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.10"
+  },
+  {
+   "id": 1050,
+   "unit": "II.10.2",
+   "at": [
+    [
+     "t",
+     246,
+     321
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.10",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "that Monarchy is the best Form of Government, and a Popular State the worst",
+   "source": "That Monarchy is the Best Form of Government, and a Popular Estate the Worst",
+   "reason": "Sidney answers Filmer's claim that Aristotle's Ethics calls Monarchy the best form and a Popular State the worst. He quotes Filmer's words and adds 'which I do not find'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.10",
+     "?ed=filmer-patriarcha-1680#II.10"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.10"
+  },
+  {
+   "id": 1051,
+   "unit": "II.15.1",
+   "at": [
+    [
+     "t",
+     83,
+     362
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.12",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Rome became Mistress of the World under the Popular Government: It is not so, says he, for Rome began her Empire under Kings, and did perfect it under Emperors: It did only increase under that popularity: Her greatest exaltation was under Trajan, and longest Peace under Augustus",
+   "source": "the Roman Empire grew all up under this kind of Popular Government, and the City became Mistress of the World. It is not so; for Rome began her Empire under Kings, and did perfect it under Emperours; it did only encrease under that Popularity: Her greatest Exaltation was under Trajan, as her longest Peace had been under Augustus",
+   "reason": "Sidney quotes Filmer, with 'says he', on Rome's empire under Kings and Emperors. The quotation runs on to 'longest Peace under Augustus'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.12",
+     "?ed=filmer-patriarcha-1680#II.12"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.12"
+  },
+  {
+   "id": 1052,
+   "unit": "II.15.1",
+   "at": [
+    [
+     "t",
+     174,
+     242
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "Cn",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "Rome began her Empire under Kings, and did perfect it under Emperors",
+   "source": "Rome began her Empire under Kings, and perfected it under Emperours",
+   "reason": "Sidney quotes Filmer ('says he'); the source matched is the contents entry for section 12, which uses the same words as the text Sidney quotes. In Sidney the quotation runs on from the body of the section to 'longest Peace under Augustus'.",
+   "links": [
+    [
+     "Filmer, Patriarcha Cn",
+     "?ed=filmer-patriarcha-1680#Cn"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "Cn"
+  },
+  {
+   "id": 1053,
+   "unit": "II.15.1",
+   "at": [
+    [
+     "t",
+     174,
+     242
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.0",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Rome began her Empire under Kings, and did perfect it under Emperors",
+   "source": "Rome began her Empire under Kings, and perfected under Emperours",
+   "reason": "Introduced by 'says he', Sidney quotes Filmer. The match found is the summary heading of Patriarcha II.12 in the contents (II.0). Filmer's full sentence is in the text of II.12.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.0",
+     "?ed=filmer-patriarcha-1680#II.0"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.0"
+  },
+  {
+   "id": 1054,
+   "unit": "II.15.8",
+   "at": [
+    [
+     "t",
+     22,
+     191
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.12",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "tho Rome was for a while miraculously upheld in Glory by a greater prudence than its own, yet in a short time, after manifold Alterations, she was ruined by her own hand",
+   "source": "And though Romes Popular Estate for a while was miraculously upheld in Glory by a greater Prudence than her own; yet in a short time, after manifold Alterations, she was ruined by her Own Hands",
+   "reason": "Sidney quotes Filmer, with 'says our Author', from 'tho Rome was for a while' to 'ruined by her own hand'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.12",
+     "?ed=filmer-patriarcha-1680#II.12"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.12"
+  },
+  {
+   "id": 1055,
+   "unit": "II.15.9",
+   "at": [
+    [
+     "t",
+     693,
+     722
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.12",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "Suis & ipsa Roma viribus ruit",
+   "source": "Suis & ipsa Roma viribus ruit",
+   "reason": "Sidney quotes Filmer's citation of Horace (Epodes 16.2) and calls it 'our Author's Citation'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.12",
+     "?ed=filmer-patriarcha-1680#II.12"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.12"
+  },
+  {
+   "id": 1056,
+   "unit": "II.20.1",
+   "at": [
+    [
+     "t",
+     232,
+     295
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.14",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "the Nature of all People is to desire Liberty without restraint",
+   "source": "the Nature of all People is, to desire Liberty without Restraint",
+   "reason": "Sidney quotes Filmer, introduced by 'he now says, that'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.14",
+     "?ed=filmer-patriarcha-1680#II.14"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.14"
+  },
+  {
+   "id": 1057,
+   "unit": "II.21.2",
+   "at": [
+    [
+     "t",
+     1238,
+     1432
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.14",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "each man hath a care of his particular, and thinks basely of the common Good; They look upon approaching Mischiefs as they do upon Thunder, only every man wisheth it may not touch his own Person",
+   "source": "each man hath a Care of his Particular, and thinks basely of the Common Good; they look upon Approaching Mischiefs as they do upon Thunder, only every man wisheth it may not touch his own Person",
+   "reason": "Sidney quotes Filmer's description of the people in popular states, introduced by 'whereas he says'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.14",
+     "?ed=filmer-patriarcha-1680#II.14"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.14"
+  },
+  {
+   "id": 1058,
+   "unit": "II.23.5",
+   "at": [
+    [
+     "t",
+     336,
+     400
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.14",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Wise men would seize upon the State, and take it from the People",
+   "source": "Wise men should seize upon the State, and take it from the People",
+   "reason": "Sidney paraphrases Filmer's sentence, cuts it with '&c.', and quotes its end: 'Wise men would seize upon the State, and take it from the People'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.14",
+     "?ed=filmer-patriarcha-1680#II.14"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.14"
+  },
+  {
+   "id": 1059,
+   "unit": "II.27.1",
+   "at": [
+    [
+     "t",
+     68,
+     553
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.15",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "The Cruelties, says he, of a Tyrant extend ordinarily no farther than some particular men that offend him, and not to the whole Kingdom. It is truly said of his late Majesty King James, A King can never be so notoriously vicious, but he will generally favour Justice, and maintain some order. Even cruel Domitian, Dionysius the Tyrant, and many others are commended in Histories as great observers of Justice, except in particular cases, wherein his inordinate lusts may carry him away",
+   "source": "the Cruelty of such Tyrants extends ordinarily no further then to some Particular Men that offend him, and not to the whole Kingdome: It is truly said by his late Majesty King James, a King can never be so notoriously Vitious, but he will generally favour Justice, and maintain some Order; except in the particulars wherein his inordinate Lust carries him away. Even cruel Domitian, Dionysius the Tyrant, and many others, are commended by Historians for great Observers of Justice",
+   "reason": "Sidney quotes Filmer's passage on tyrants' cruelty and King James, with 'says he'. He moves the 'except' clause to the end.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.15",
+     "?ed=filmer-patriarcha-1680#II.15"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.15"
+  },
+  {
+   "id": 1060,
+   "unit": "II.27.7",
+   "at": [
+    [
+     "t",
+     66,
+     403
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.15",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "the multitude of people and abundance of riches, that are the glory and strength of every Prince: the bodies of his Subjects do him service in War, and their goods supply his wants. Therefore if not out of affection to his people, yet out of natural love unto himself, every Tyrant desires to preserve the lives and goods of his Subjects",
+   "source": "the Multitude of People, and the abundance of their Riches, which are the only Strength and Glory of every Prince: The Bodies of his Subjects do him Service in VVar, and their Goods supply his present wants, therefore if not out of Affection to his people, yet out of Natural Love to Himself, every Tyrant desires to preserve the Lives, and protect the Goods of his Subjects",
+   "reason": "Sidney quotes Filmer's reason why tyrants preserve their subjects, introduced by 'saith he'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.15",
+     "?ed=filmer-patriarcha-1680#II.15"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.15"
+  },
+  {
+   "id": 1061,
+   "unit": "II.28.1",
+   "at": [
+    [
+     "t",
+     303,
+     507
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.15",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "On the contrary in a Popular State, every man knows the publick Good doth not wholly depend upon his Care, but the Commonwealth may be well enough governed by others, tho he only tend his private business",
+   "source": "on the contrary, in a Popular State, every man knows the publick good doth not depend wholly on his Care, but the Common-wealth may well enough be governed by others though he tend only his Private Benefit",
+   "reason": "Sidney quotes Filmer, with 'he adds', and the quotation runs to 'tend his private business' (Filmer has 'Private Benefit').",
+   "links": [
+    [
+     "Filmer, Patriarcha II.15",
+     "?ed=filmer-patriarcha-1680#II.15"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.15"
+  },
+  {
+   "id": 1062,
+   "unit": "II.28.1",
+   "at": [
+    [
+     "t",
+     529,
+     829
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.15",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Nor are they much to be blamed for their Negligence, since it is an even wager their Ignorance may be as great. The Magistrates amongst the people being for the most part annual, do always lay down their Office before they understand it; so as a Prince of a duller understanding must needs excel them",
+   "source": "nor are they much to be blamed for their Negligence, since it is an even Wager, their Ignorance is as great: For Magistrates among the People, being for the most part Annual, do always lay down their Office before they understand it; so that a Prince of a Duller understanding, by Use and Experience must needs excell them",
+   "reason": "Sidney quotes Filmer, with 'a little below', on to 'must needs excel them'. He leaves out 'by Use and Experience', which he quotes in II.29.1.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.15",
+     "?ed=filmer-patriarcha-1680#II.15"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.15"
+  },
+  {
+   "id": 1063,
+   "unit": "II.29.1",
+   "at": [
+    [
+     "t",
+     70,
+     154
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.15",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Tho he were of a duller understanding, by use and experience he must needs excel all",
+   "source": "so that a Prince of a Duller understanding, by Use and Experience must needs excell them",
+   "reason": "Sidney quotes Filmer's clause on a prince of duller understanding, with 'says our Author'. He changes 'excell them' to 'excel all'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.15",
+     "?ed=filmer-patriarcha-1680#II.15"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.15"
+  },
+  {
+   "id": 1064,
+   "unit": "II.29.5",
+   "at": [
+    [
+     "t",
+     308,
+     563
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.15",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "There is no Tyrant so barbarously  wicked, but his own reason and sense will tell him, that tho he be a God, yet he must die like a Man; and that there is not the meanest of his Sabjects, but may find a means to revenge himself of the Injuries offer'd him",
+   "source": "there is no Tyrant so barbarously Wicked, but his own reason and sense will tell him, that though he be a God, yet he must dye like a Man; and that there is not the Meanest of his Subjects but may find a means to revenge himself of the Injustice that is offered him",
+   "reason": "Sidney quotes Filmer, introduced by 'tells us', on to 'Injuries offer'd him' (Filmer has 'Injustice that is offered him').",
+   "links": [
+    [
+     "Filmer, Patriarcha II.15",
+     "?ed=filmer-patriarcha-1680#II.15"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.15"
+  },
+  {
+   "id": 1065,
+   "unit": "II.30.1",
+   "at": [
+    [
+     "t",
+     115,
+     199
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.16",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "if the King, says he, admits the People to be his Companions, he leaves to be a King",
+   "source": "if a King but once admit the People to be his Companions, he leaves to be a King",
+   "reason": "Sidney quotes Filmer, with 'says he': a King who admits the People as companions 'leaves to be a King'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.16",
+     "?ed=filmer-patriarcha-1680#II.16"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.16"
+  },
+  {
+   "id": 1066,
+   "unit": "II.30.18",
+   "at": [
+    [
+     "t",
+     66,
+     171
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.16",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "If a King admit a People to be his companions, he ceaseth to be a King, and the State becomes a Democracy",
+   "source": "if a King but once admit the People to be his Companions, he leaves to be a King, and the State becomes a Democracy",
+   "reason": "Sidney quotes Filmer on a King who admits the People as companions. He writes 'ceaseth' where Filmer has 'leaves'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.16",
+     "?ed=filmer-patriarcha-1680#II.16"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.16"
+  },
+  {
+   "id": 1067,
+   "unit": "II.30.18",
+   "at": [
+    [
+     "t",
+     195,
+     562
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.16",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "If in such Assemblies, the King, Nobility, and People, have equal shares in the Soveraignty, then the King hath but one voice, the Nobility likewise one, and the People one; and then any two of these voices should have power to overrule the third: Thus the Nobility and Commons should have a power to make a Law to bridle the King, which was never seen in any Kingdom",
+   "source": "if in such Assemblies, the King, the Nobility, and People have equal Shares in the Soveraignty, then the King hath but one Voice, the Nobility likewise one, and the People one, and then any two of these Voices should have Power to over-rule the third; thus the Nobility and Commons together should have Power to make a Law to bind the King, which was never yet seen in any Kingdom",
+   "reason": "Sidney quotes Filmer, with 'a little farther', on equal shares in the Soveraignty.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.16",
+     "?ed=filmer-patriarcha-1680#II.16"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.16"
+  },
+  {
+   "id": 1068,
+   "unit": "II.32.1",
+   "at": [
+    [
+     "t",
+     164,
+     1186
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "II.17",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "If it be, says he, unnatural for the multitude to chuse their Governors, or to govern, or to partake in the Government; what can be thought of that damnable Conclusion which is made by too many, that the multitude may correct or depose their Princes if need be? Surely the unnaturalness and injustice of this Position cannot sufficiently be expressed. For admit that a King make a Contract or Paction with his People originally in his Ancestors, or personally at his Coronation (for both these Pactions some dream of, but cannot offer any proof of either) yet by no Law of any Nation can a Contract be thought broken, except first a lawful trial be had by the ordinary Judg of the breakers thereof; or else every man may be both Party and Judg in his own case, which is absurd once to be thought; for then it will lie in the hands of the headless multitude, when they please, to cast off the Yoak of Government that God hath laid upon them, and to judg and punish him, by whom they should be judged and punished themselves",
+   "source": "If it be Unnatural for the Multitude to chuse their Governours, or to Govern, or to partake in the Government, what can be thought of that damnable Conclusion which is made by too many, that the Multitude may Correct, or Depose their Prince, if need be? Surely the Unnaturalness, and Injustice of this Position cannot sufficiently be expressed: For admit that a King make a Contract or Paction with his people, either Originally in his Ancestors, or personally at his Coronation (for both these Pactions some dream of, but cannot offer any proof for either) yet by no Law of any Nation can a Contract be thought broken, except that first a Lawful Tryal be had by the Ordinary Judge of the Breakers thereof, or else every Man may be both Party and Judge in his own case, which is absur'd once to be thought, for then it will lye in the hands of the headless Multitude when they please to cast off the Yoke of Government (that God hath laid upon them) to judge and punish him, by whom they should be Judged and punished themselves",
+   "reason": "Sidney quotes the whole of Filmer's section 17 opening, introduced by 'says he'. The quotation begins with 'If it be'.",
+   "links": [
+    [
+     "Filmer, Patriarcha II.17",
+     "?ed=filmer-patriarcha-1680#II.17"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "II.17"
+  },
+  {
+   "id": 1069,
+   "unit": "III.1.1",
+   "at": [
+    [
+     "t",
+     3815,
+     3882
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "the Father of a family governs it by no other Law than his own Will",
+   "source": "The Father of a Family Governs by no other Law than by his own Will",
+   "reason": "Sidney quotes Filmer, introduced by 'he boldly affirms, That'. The quotation runs to 'his own Will'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.1",
+     "?ed=filmer-patriarcha-1680#III.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.1"
+  },
+  {
+   "id": 1070,
+   "unit": "III.1.1",
+   "at": [
+    [
+     "t",
+     4023,
+     4147
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "a King is always tied by the same Law of Nature to keep this general ground, that the safety of the Kingdom is his chief Law",
+   "source": "a King always tyed by the same Law of Nature to keep this general ground, That the safety of the Kingdom be his Chief Law",
+   "reason": "Sidney quotes Filmer, introduced by 'by saying, That', from 'a King is always tied' to 'his chief Law'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.1",
+     "?ed=filmer-patriarcha-1680#III.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.1"
+  },
+  {
+   "id": 1071,
+   "unit": "III.1.1",
+   "at": [
+    [
+     "t",
+     4198,
+     4512
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.2",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "That it is not right for Kings to do injury, but it is right that they go unpunished by the People if they do; so that in this point it is all one, whether Samuel describe a King or a Tyrant, for patient obedience is due unto both; no remedy in the Text against Tyrants, but crying and praying unto God in that day",
+   "source": "yet not so that it is Right for Kings to do Injury, but it is Right for them to go Unpunished by the People if they do it: So that in this point it is all one, whether Samuel describe a King, or a Tyrant, for Patient Obedience is due to both; no Remedy in the Text against Tyrants, but in Crying and praying unto God in that Day",
+   "reason": "Sidney quotes Filmer, introduced by 'in the next page, by asserting'. The quotation begins with the negation 'it is not'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.2",
+     "?ed=filmer-patriarcha-1680#III.2"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.2"
+  },
+  {
+   "id": 1072,
+   "unit": "III.1.6",
+   "at": [
+    [
+     "t",
+     69,
+     157
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "there is no Nation that allows Children any action or remedy for being unjustly governed",
+   "source": "There is no Nation that allows Children any Action or Remedy for being unjustly Governed",
+   "reason": "Sidney quotes Filmer's assertion and names it 'Our Author's Assertion'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.1",
+     "?ed=filmer-patriarcha-1680#III.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.1"
+  },
+  {
+   "id": 1073,
+   "unit": "III.1.9",
+   "at": [
+    [
+     "t",
+     404,
+     511
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.2",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "all one whether Samuel spoke of a King or a Tyrant, declares that the same patient obedience is due to both",
+   "source": "all one, whether Samuel describe a King, or a Tyrant, for Patient Obedience is due to both",
+   "reason": "Sidney paraphrases Filmer's sentence ('all one, whether Samuel describe a King, or a Tyrant') keeping its words, and ascribes it to 'Our Author'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.2",
+     "?ed=filmer-patriarcha-1680#III.2"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.2"
+  },
+  {
+   "id": 1074,
+   "unit": "III.1.13",
+   "at": [
+    [
+     "t",
+     445,
+     515
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.2",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "a plot or trick of Samuel to keep the Government in himself and Family",
+   "source": "a Plot or Trick of Samuel to keep the Government himself and Family",
+   "reason": "Sidney takes up Filmer's words 'a plot or trick of Samuel' and answers them as Filmer's ('fit only for Filmer, Heylin'). The run goes on to 'himself and Family'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.2",
+     "?ed=filmer-patriarcha-1680#III.2"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.2"
+  },
+  {
+   "id": 1075,
+   "unit": "III.2.1",
+   "at": [
+    [
+     "t",
+     257,
+     441
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.1",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "say, That if practice declare the greatness of Authority, even the best Kings of Israel and Judah were not tied to any Law, but they did whatsoever they pleased in the greatest matters",
+   "source": "if Practice (as saith Sir Walter Raleigh) declare the greatness of Authority, even the best Kings of Judah and Israel were not tyed to any Law; but they did what-soever they pleased, in the greatest matters",
+   "reason": "Sidney quotes Filmer's sentence, which Filmer attributes to Sir Walter Raleigh, and denies that Raleigh would have said it. He has 'Israel and Judah' where Filmer has 'Iudah and Israel'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.1",
+     "?ed=filmer-patriarcha-1680#III.1"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.1"
+  },
+  {
+   "id": 1076,
+   "unit": "III.4.1",
+   "at": [
+    [
+     "t",
+     38,
+     484
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.2",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "That the scope of Samuel was to teach the People a dutiful obedience to their King, even in the things that they think mischievous or inconvenient: For by telling them what the King would do, he indeed instructs them what a Subject must suffer: Yet not so that it is right for Kings to do injury, but it is right for them to go unpunished by the People if they do it; so that in this point it is all one whether Samuel describe a King or a Tyrant",
+   "source": "that the scope of Samuel was to teach the People a dutiful Obedience to their King, even in those things which themselves did esteem Mischievous and Inconvenient; For by telling them what a King would do, he indeed instructs them what a Subject must Suffer; yet not so that it is Right for Kings to do Injury, but it is Right for them to go Unpunished by the People if they do it: So that in this point it is all one, whether Samuel describe a King, or a Tyrant",
+   "reason": "Sidney quotes Filmer, introduced by 'Our Author's next work is to tell us'. Filmer is himself paraphrasing James I's True Law of Free Monarchy.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.2",
+     "?ed=filmer-patriarcha-1680#III.2"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.2"
+  },
+  {
+   "id": 1077,
+   "unit": "III.5.1",
+   "at": [
+    [
+     "t",
+     243,
+     606
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.2",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "The Inconveniences, says he, and Miseries which are reckoned up by Samuel, as belonging unto Kingly Government, were not intolerable, but such as have bin and are still born by the Subjects free consent from their Princes. Nay at this day, and in this Land, many Tenants by their Tenures are tied unto the same subjection, even unto subordinate and inferior Lords",
+   "source": "Inconveniences and Miseries which are reckoned by Samuel as belonging to Kingly Government were not Intollerable, but such as have been born, and are still born, by free Consent of Subjects towards their Princes; Nay at this day, and in this Land, many Tenants by their Tenures and Services are tyed to the same Subjection, even to Subordinate and Inferior Lords",
+   "reason": "Sidney quotes Filmer ('says he'), and Filmer is here quoting Sir W. Raleigh. The quotation begins at 'The Inconveniences'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.2",
+     "?ed=filmer-patriarcha-1680#III.2"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.93,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.2"
+  },
+  {
+   "id": 1078,
+   "unit": "III.6.1",
+   "at": [
+    [
+     "t",
+     304,
+     533
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.2",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "those who will have a King, are bound to allow him Royal maintenance, by providing Revenues for the Crown; since it is for the Honour, Profit and Safety of the People to have their King glorious, powerful, and abounding in Riches",
+   "source": "those who will have a King, are bound to allow him Royal maintenance, by providing Revenues for the CROWN, Since it is both for the Honour, Profit and Safety too of the People to have their King Glorious, Powerful, and abounding in Riches",
+   "reason": "Sidney quotes Filmer's sentence on royal maintenance after 'says, that', and the wording follows Patriarcha closely.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.2",
+     "?ed=filmer-patriarcha-1680#III.2"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.2"
+  },
+  {
+   "id": 1079,
+   "unit": "III.6.4",
+   "at": [
+    [
+     "t",
+     27,
+     451
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.2",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "for the Honor, Profit, and Safety of the People that the King should be glorious, powerful, and abounding in Riches. There is therefore no obligation upon them, and they are to judg whether it be so or not. The Scripture says plainly the contrary: He shall not multiply Silver and Gold, Wives and Horses: he shall not lift up his heart above his Brethren. He shall not therefore be glorious, powerful, or abounding in Riches",
+   "source": "for the Honour, Profit and Safety too of the People to have their King Glorious, Powerful, and abounding in Riches",
+   "reason": "Sidney quotes Filmer ('says our Author') by paraphrasing a sentence he quoted in full at III.6.1. The quotation begins at 'for the Honor, Profit'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.2",
+     "?ed=filmer-patriarcha-1680#III.2"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.93,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.2"
+  },
+  {
+   "id": 1080,
+   "unit": "III.7.1",
+   "at": [
+    [
+     "t",
+     0,
+     455
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.2",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "NOW that Saul was no Tyrant, says our Author, note, that the people asked a King as all Nations had: God answers, and bids Samuel to hear the voice of the People in all things which they spake, and appoint them a King. They did not ask a Tyrant; and to give them a Tyrant when they asked a King, had not bin to hear their voice in all things, but rather when they asked an Egg to have given them a Scorpion; unless we will say that all Nations had Tyrants",
+   "source": "Now that Saul was no Tyrant, we may note that the People asked a King, as All Nations had. God answers, and bids Samuel to hear the Voice of the People, in all things which they spake, and appoint them a King. They did not ask a Tyrant, and to give them a Tyrant, when they asked a King, had not been to hear their Voice in all things, but rather when they asked an Egge, to have given them a Scorpion: Unless we will say, that all Nations had Tyrants",
+   "reason": "Sidney quotes Filmer's argument that Saul was no Tyrant, introduced by 'says our Author'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.2",
+     "?ed=filmer-patriarcha-1680#III.2"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.2"
+  },
+  {
+   "id": 1081,
+   "unit": "III.7.5",
+   "at": [
+    [
+     "t",
+     22,
+     293
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.2",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "whereas the peoples crying argues some tyrannical oppression, we may remember that the peoples Cries are not always an Argument of their living under a Tyrant. No man will say Solomon was a Tyrant, yet all the Congregation complain'd that Solomon made their Yoak grievous",
+   "source": "Whereas the mention of the Peoples Crying unto the Lord, argues they should be under some Tyrannical Oppression; we may remember, that the Peoples Complaints and Cries are not always an Argument of their Living under a Tyrant. No man can say King Solomon was a Tyrant, yet all the Congregation of Israel complain'd that Solomon made their Yoke grievous",
+   "reason": "Sidney quotes Filmer on the people's cries ('says our Author'). The quotation runs from 'whereas the peoples crying' to 'Yoak grievous'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.2",
+     "?ed=filmer-patriarcha-1680#III.2"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.2"
+  },
+  {
+   "id": 1082,
+   "unit": "III.7.8",
+   "at": [
+    [
+     "t",
+     188,
+     336
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.2",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "It is true, says he, Saul lost his Kingdom, but not for being too cruel or tyrannical unto his Subjects, but for being too merciful unto his Enemies",
+   "source": "it is true, Saul lost his Kingdom, but not for being too Cruel or Tyrannical to his Subjects, but by being too Merciful to his Enemies",
+   "reason": "Sidney quotes Filmer on Saul with 'It is true, says he'. The quotation begins at 'It is true' and runs to 'merciful unto his Enemies'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.2",
+     "?ed=filmer-patriarcha-1680#III.2"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.2"
+  },
+  {
+   "id": 1083,
+   "unit": "III.8.1",
+   "at": [
+    [
+     "t",
+     0,
+     219
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "IF any desire the directions of the New Testament, says our Author, he may find our Saviour limiting and distinguishing Royal Power, by giving to Cesar those things that are Cesar's, and to God the things that are God's",
+   "source": "If any desire the direction of the New Testament, he may find our Saviour limiting and distinguishing Royal Power, By giving to Caesar those things that were Caesar's, and to God those things that were God's",
+   "reason": "Sidney quotes Filmer ('says our Author'). The quotation runs on to 'the things that are God's'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.3",
+     "?ed=filmer-patriarcha-1680#III.3"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.3"
+  },
+  {
+   "id": 1084,
+   "unit": "III.8.4",
+   "at": [
+    [
+     "t",
+     1396,
+     1490
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "whether the Fathers mention any reservation of Power to the Laws of the Land, or to the People",
+   "source": "The Fathers mention no Reservation of any Power to the Laws of the Land, or to the People",
+   "reason": "Sidney answers Filmer's sentence 'The Fathers mention no Reservation of any Power...' and keeps its words.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.3",
+     "?ed=filmer-patriarcha-1680#III.3"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.3"
+  },
+  {
+   "id": 1085,
+   "unit": "III.8.5",
+   "at": [
+    [
+     "t",
+     313,
+     463
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "keep the King's Commandments, and not to say, What dost thou? because where the Word of a King is, there is Power, and all that he pleaseth he will do",
+   "source": "keep the King's Commandment, and not to say, What dost Thou? because Where the Word of a King is, there is Power, and All that he pleaseth, he will do",
+   "reason": "Sidney gives Filmer's composite of Eccles. 8:2-4 ('and not to say', 'all that he pleaseth he will do') rather than the Bible's wording, and remarks that 'all these words are not his'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.3",
+     "?ed=filmer-patriarcha-1680#III.3"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.3"
+  },
+  {
+   "id": 1086,
+   "unit": "III.9.1",
+   "at": [
+    [
+     "t",
+     1937,
+     2294
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Omnes sub eo, & ipse sub nullo, sed tantum sub Deo; All are under him, and he under none but God only. If he offend, since no Writ can go out against him, their Remedy is by petitioning him to amend his Faults; which if he will not do, it is punishment enough for him to expect God as an avenger. Let none presume to look into his Deeds, much less to oppose",
+   "source": "Omnes sub Eo, & Ipse sub nullo, nisi tantum sub Deo, &c. All are under him, and he under none, but God only: If he offend, since no Writ can go against him, their Remedy is by Petitioning him to amend his Fault, which if he shall not do, it will be Punishment sufficient for him to expect God as a Revenger: Let none presume to Search into his Deeds, much less to Oppose",
+   "reason": "Sidney quotes Filmer's text of Bracton together with Filmer's English gloss, and calls it 'the words of Bracton with our Author's foolish Inferences'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.3",
+     "?ed=filmer-patriarcha-1680#III.3"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.3"
+  },
+  {
+   "id": 1087,
+   "unit": "III.9.2",
+   "at": [
+    [
+     "t",
+     243,
+     436
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "what the Law of the Land was, nor inquire whether there was a Statute against it, nor whether the Tribute were given by the consent of the People, but upon sight of the superscription concluded",
+   "source": "what the Law of the Land was, or whether there was any Statute against it, nor enquired whether the Tribute were given by Consent of the people, nor advised them to stay their payment till they should grant it; he did no more but look upon the Superscription, and concluded",
+   "reason": "Sidney quotes Filmer on the tribute ('says he'). The paraphrase runs on to 'superscription concluded, &c.'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.3",
+     "?ed=filmer-patriarcha-1680#III.3"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.3"
+  },
+  {
+   "id": 1088,
+   "unit": "III.10.1",
+   "at": [
+    [
+     "t",
+     82,
+     259
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "subjection to the higher Powers, signify the Laws of the Land, or mean the highest Powers, as well Aristocratical and Democratical as Regal, but a Monarch that carries the Sword",
+   "source": "being subject to the Higher Powers, some have strained these words to signifie the Laws of the Land, or else to mean the Highest Power, as well Aristocratical and Democratical, as Regal: It seems S. Paul looked for such Interpretation, and therefore thought fit to be his own Expositor, and to let it be known, that by Power he understood a Monarch that carryed a Sword",
+   "reason": "Sidney paraphrases Filmer on the higher powers ('as he says') and keeps his words, from 'higher Powers' to 'a Monarch that carries the Sword, &c.'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.3",
+     "?ed=filmer-patriarcha-1680#III.3"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.3"
+  },
+  {
+   "id": 1089,
+   "unit": "III.10.1",
+   "at": [
+    [
+     "t",
+     1536,
+     1572
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "Wilt thou not be afraid of the Power",
+   "source": "Wilt thou not be afraid of the Power",
+   "reason": "Sidney ascribes Rom. 13:3 to Filmer ('says he'). Like Filmer he leaves out 'then', which his own citation of the verse in I.20.2 keeps.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.3",
+     "?ed=filmer-patriarcha-1680#III.3"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.3"
+  },
+  {
+   "id": 1090,
+   "unit": "III.11.1",
+   "at": [
+    [
+     "t",
+     218,
+     515
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.3",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "That familiar distinction of the Schoolmen, says he, whereby they subject Kings to the directive, but not to the coactive Power of the Law, is a confession, that Kings are not bound by the positive Laws of any Nation, since the compulsory Power of Laws is that which properly makes Laws to be Laws",
+   "source": "That familiar distinction of the Schoolmen, whereby they Subject Kings to the Directive, but not to the Coactive Power of Laws, is a Confession that Kings are not bound by the Positive Laws of any Nation: Since the Compulsory Power of Laws is that which properly makes Laws to be Laws",
+   "reason": "Sidney quotes Filmer on the Schoolmen's directive and coactive power, with 'says he'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.3",
+     "?ed=filmer-patriarcha-1680#III.3"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.3"
+  },
+  {
+   "id": 1091,
+   "unit": "III.13.1",
+   "at": [
+    [
+     "t",
+     59,
+     146
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "that the first invention of Laws was to bridle or moderate the overgreat Power of Kings",
+   "source": "that the first invention of Laws was to Bridle and moderate the overgreat Power of Kings",
+   "reason": "Sidney quotes the opinion that Filmer introduces ('our Author introduces to say'), in Filmer's words.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.4",
+     "?ed=filmer-patriarcha-1680#III.4"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.4"
+  },
+  {
+   "id": 1092,
+   "unit": "III.13.1",
+   "at": [
+    [
+     "t",
+     900,
+     1228
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.4",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "The truth is, says he, the Original of Laws was for the keeping of the Multitude in order. Popular Estates could not subsist at all without Laws, whereas Kingdoms were govern'd many Ages without them. The People of Athens as soon as they gave over Kings, were forced to give power to Draco first, then to Solon to make them Laws",
+   "source": "the truth is, the Original of Laws was for the keeping of the Multitude in Order: Popular Estates could not Subsist at all without Laws; whereas Kingdoms were Govern'd many Ages without them. The People of Athens, as soon as they gave over Kings, were forced to give Power to Draco first, then to Solon, to make them Laws",
+   "reason": "Sidney quotes Filmer on the origin of laws ('The truth is, says he'). The quotation begins at 'The truth is'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.4",
+     "?ed=filmer-patriarcha-1680#III.4"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.4"
+  },
+  {
+   "id": 1093,
+   "unit": "III.14.1",
+   "at": [
+    [
+     "t",
+     85,
+     364
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.5",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "when Kings were either busied in War, or distracted with publick Cares, so that every private man could not have access unto their Persons, to learn their Wills and Pleasures, then of necessity were Laws invented, that so every particular Subject might find his Prince's Pleasure",
+   "source": "when Kings were either busyed with Wars, or distracted with Publick Cares, so that every private man could not have accesse to their persons, to learn their Wills and Pleasure; then of necessity were Laws invented, that so every particular Subject might find his Prince's Pleasure",
+   "reason": "Sidney quotes Filmer on why laws were invented ('says, that').",
+   "links": [
+    [
+     "Filmer, Patriarcha III.5",
+     "?ed=filmer-patriarcha-1680#III.5"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.5"
+  },
+  {
+   "id": 1094,
+   "unit": "III.15.1",
+   "at": [
+    [
+     "t",
+     22,
+     290
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.6",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "yet will they rule their Subjects by the Law; and a King governing in a settled Kingdom, leaves to be a King, and degenerates into a Tyrant, so soon as he ceases to rule according unto his Laws: Yet where he sees them rigorous or doubtful, he may mitigate or interpret",
+   "source": "yet will they Rule their Subjects by the Law; and a King, governing in a setled Kingdom, leaves to be a King, and degenerates into a Tyrant, so soon as he seems to Rule according to his Laws; yet where he sees the Laws Rigorous or Doubtful, he may mitigate and interpret",
+   "reason": "Sidney quotes Filmer ('says our Author') to 'mitigate or interpret'. He reads 'ceases to rule' where the 1680 print has 'seems to Rule'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.6",
+     "?ed=filmer-patriarcha-1680#III.6"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.6"
+  },
+  {
+   "id": 1095,
+   "unit": "III.15.4",
+   "at": [
+    [
+     "t",
+     50,
+     276
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.6",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "a King do frame all his Actions to be according unto Law, yet he is not bound thereunto, but as his good will, and for good example, or so far forth as the general Law for the safety of the Commonwealth doth naturally bind him",
+   "source": "a King do frame all his Actions to be according to the Laws, yet he is not bound thereto, but at his good Will, and for good Example: Or so far forth as the General Law of the Safety of the Common-Weale doth naturally bind him",
+   "reason": "Sidney quotes 'our Author's next clause' in Filmer's words.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.6",
+     "?ed=filmer-patriarcha-1680#III.6"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.6"
+  },
+  {
+   "id": 1096,
+   "unit": "III.16.1",
+   "at": [
+    [
+     "t",
+     660,
+     1023
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.6",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "By this means, says he, are all Kings, even Tyrants and Conquerors, bound to preserve the Lands, Goods, Liberties and Lives of all their Subjects, not by any municipal Law of the Land, so much as by the natural Law of a Father, which obligeth them to ratify the Acts of their Forefathers and Predecessors in things necessary for the publick good of their Subjects",
+   "source": "By this means are all Kings, even Tyrants and Conquerours, bound to preserve the Lands, Goods, Liberties, and Lives of all their Subjects, not by any Municipial Law of the Land, so much as the Natural Law of a Father, which binds them to ratifie the Acts of their Fore-Fathers and Predecessors, in things necessary for the Publick Good of their Subjects",
+   "reason": "Sidney quotes Filmer ('By this means, says he'). The quotation begins at 'By this means'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.6",
+     "?ed=filmer-patriarcha-1680#III.6"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.6"
+  },
+  {
+   "id": 1097,
+   "unit": "III.16.2",
+   "at": [
+    [
+     "t",
+     88,
+     148
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.6",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "S",
+   "passage": "to preserve the Lands, Goods and Liberties of their Subjects",
+   "source": "to preserve the Lands, Goods, Liberties, and Lives of all their Subjects",
+   "reason": "Sidney answers 'His next words' by repeating Filmer's phrase from the sentence quoted at III.16.1. The run goes on to 'Liberties of their Subjects'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.6",
+     "?ed=filmer-patriarcha-1680#III.6"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.75,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.6"
+  },
+  {
+   "id": 1098,
+   "unit": "III.17.1",
+   "at": [
+    [
+     "t",
+     844,
+     1990
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Others, says he, affirm that although Laws of themselves do not bind Kings, yet the Oaths of Kings at their Coronation tie them to keep all the Laws of their Kingdoms. How far this is true, let us but examine the Oath of the Kings of England at their Coronation, the words whereof are these. Art thou pleased to cause to be administred in all thy judgments, indifferent and upright Justice, and to use discretion with Mercy and Verity? Art thou pleased that our upright Laws and Customs be observed, and dost thou promise that those shall be protected and maintained by thee? &c. To which the King answers in the Affirmative, being first demanded by the Archbishop of Canterbury, Pleaseth it you to confirm and observe the Laws and Customs of the antient times, granted from God by just and devout Kings unto the English Nation, by Oath unto the said People, especially the Laws, Liberties and Customs granted unto the Clergy and Laity by  the famous King Edward? From this he infers, That the King is not to observe all Laws, but such as are upright, because he finds evil Laws mention'd in the Oath of Richard the 2d, which he swears to abolish",
+   "source": "Others there be that affirm, That although Laws of themselves do not bind Kings, yet the Oaths of Kings at their Coronations tye them to keep all the Laws of their Kingdoms. How far this is true, let us but examine the Oath of the Kings of England at their Coronation; the words whereof are these, Art thou pleased to cause to be administred in all thy Iudgments indifferent and upright Justice, and to use Discretion with Mercy and Verity? Art thou pleased that our upright Laws and Customs be observed, and dost thou promise that those shall be protected and maintained by thee? These two are the Articles of the King's Oath, which concern the Laity or Subjects in General; to which the King answers affirmatively. Being first demanded by the Arch-bishop of Canterbury, Pleaseth it you to confirm and observe the Laws and Customs of Ancient Times, granted from God, by just and devout Kings, unto the English Nation, by Oath unto the said People. Especially the Laws, Liberties, and Customs granted unto the Clergy and Laity by the famous King Edward. We may observe, in these words of the Articles of the Oath, that the King is required to observe not all the Laws, but only the Upright, and that with Discretion and Mercy. The Word Upright cannot mean all Laws, because in the Oath of Richard the Second, I find Evil and Unjust Laws mentioned, which the King swears to abolish",
+   "reason": "Sidney quotes Filmer on the coronation oath ('Others, says he'), with an '&c.' omission, then paraphrases the next sentence in Filmer's words down to 'swears to abolish'. The marked end ('That the King is') stops in the middle of that paraphrase.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.7",
+     "?ed=filmer-patriarcha-1680#III.7"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.7"
+  },
+  {
+   "id": 1099,
+   "unit": "III.17.1",
+   "at": [
+    [
+     "t",
+     1992,
+     2966
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Now what Laws are upright and what evil, who shall judg but the King? &c. So that in effect the King doth swear to keep no Laws but such as in his judgment are upright, &c. And if he did strictly swear to observe all Laws, he could not without Perjury give his consent to the repealing or abrogating of any Statute by Act of Parliament, &c. And again, But let it be supposed for Truth, that Kings do swear to observe all Laws of their Kingdoms; yet no man can think it reason, that the Kings should be more bound by their voluntary Oaths than common Persons: Now if a private Person make a Contract, either with Oath or without Oath, he is no farther bound than the equity and justice of the Contract ties him; for a man may have relief against an unreasonable and unjust Promise, if either deceit or error, force or fear induced him thereunto; or if it be hurtful or grievous in the performance, since the Law in many cases gives the King a Prerogative above common persons",
+   "source": "Now what Laws are Upright and what Evil, who shall judge but the King, since he swears to administer Upright Justice with Discretion and Mercy (or as Bracton hath it) aequitatem praecipiat, & misericordiam. So that in effect, the King doth swear to keep no Laws, but such as in His Judgment are Upright, and those not literally always, but according to Equity of his Conscience, join'd with Mercy, which is properly the Office of a Chancellour rather than of a Judge; and if a King did strictly swear to observe all the Laws, he could not without Perjury give his Consent to the Repealing or Abrogating of any Statute by Act of Parliament, which would be very mischievable to the State.But let it be supposed for truth, that Kings do swear to observe all the Laws of their Kingdoms, yet no man can think it reason that Kings should be more bound by their Voluntary Oaths than Common Persons are by theirs. Now if a private person make a Contract, either with Oath or without Oath, he is no further bound than the Equity and Justice of the Contract ties him; for a man may have Relief against an unreasonable and unjust promise, if either Deceit, or Errour, or Force, or Fear induced him thereunto: Or if it be hurtful or grievous in the performance. Since the Laws in many Cases give the King a Prerogative above Common Persons",
+   "reason": "Sidney continues quoting Filmer on the oath, with '&c.' omissions and 'And again'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.7",
+     "?ed=filmer-patriarcha-1680#III.7"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.7"
+  },
+  {
+   "id": 1100,
+   "unit": "III.20.1",
+   "at": [
+    [
+     "t",
+     58,
+     565
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Whether it be a sin to disobey the King, if he command any thing contrary to Law? and as gravely determines, that not only in human Laws, but even in Divine, a thing may be commanded contrary to Law, and yet obedience to such a Command is necessary. The sanctifying of the Sabbath is a divine Law, yet if a Master command his Servant not to go to Church upon a Sabbath day, the best Divines teach us, the Servant must obey, &c. It is not fit to tie the Master to acquaint the Servant with his secret Counsel",
+   "source": "Whether it be a sin for a Subject to disobey the King, if he Command any thing contrary to his Laws? For satisfaction in this point, we must resolve, that not only in Human Laws, but even in Divine, a thing may be commanded contrary to Law, and yet Obedience to such a Command is necessary. The sanctifying of the Sabbath is a Divine Law; yet if a Master Command his Servant not to go to Church upon a Sabbath-day, the Best Divines teach us, That the Servant must obey this Command, though it may be Sinful and Unlawful in the Master; because the Servant hath no Authority or Liberty to Examine and Judge whether his Master Sin or no in so Commanding; for there may be a just Cause for a Master to keep his Servant from Church, as appears Luke 14. 5. yet it is not fit",
+   "reason": "Sidney quotes Filmer's question and answer about the Sabbath, then after '&c.' a later sentence of Filmer's ('It is not fit to tie the Master...'). The source as shown is cut off at 'yet it is not fit'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.7",
+     "?ed=filmer-patriarcha-1680#III.7"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.7"
+  },
+  {
+   "id": 1101,
+   "unit": "III.20.1",
+   "at": [
+    [
+     "t",
+     196,
+     565
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.7",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "but even in Divine, a thing may be commanded contrary to Law, and yet obedience to such a Command is necessary. The sanctifying of the Sabbath is a divine Law, yet if a Master command his Servant not to go to Church upon a Sabbath day, the best Divines teach us, the Servant must obey, &c. It is not fit to tie the Master to acquaint the Servant with his secret Counsel",
+   "source": "must obey this Command, though it may be Sinful and Unlawful in the Master; because the Servant hath no Authority or Liberty to Examine and Judge whether his Master Sin or no in so Commanding; for there may be a just Cause for a Master to keep his Servant from Church, as appears Luke 14. 5. yet it is not fit to tye the Master to acquaint his Servant with his Secret Counsels",
+   "reason": "Sidney quotes Filmer's sentences on the master forbidding church on the Sabbath, cutting part with '&c.', then answers them as Filmer's ('this whole Clause'). The quotation starts before the shown passages and ends at 'Counsel'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.7",
+     "?ed=filmer-patriarcha-1680#III.7"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.93,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.7"
+  },
+  {
+   "id": 1102,
+   "unit": "III.21.2",
+   "at": [
+    [
+     "t",
+     8,
+     518
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "there can be no Laws without a supreme Power to command or make them: In Aristocracies the Noblemen are above the Law; in Democracies the People: By the like reason in a Monarchy, the King must of necessity be above the Law. There can be no Soveraign Majesty in him that is under the Law: that which gives the very being to a King, is the power to give Laws. Without this Power he is but an equivocal King. It skills not how he comes by this Power, whether by Election, Donation, Succession, or any other means",
+   "source": "There can be no Laws without a Supreme Power to command or make them. In all Aristocraties the Nobles are above the Laws, and in all Democraties the People. By the like Reason, in a Monarchy the King must of necessity be above the Laws; there can be no Soveraign Majesty in him that is under them; that which giveth the very Being to a King is the Power to give Laws; without this Power He is but an Equivocal King. It skills not which way Kings come by their Power, whether by Election, Donation, Succession, or by any other means",
+   "reason": "Sidney gives Filmer's point 2 nearly word for word, keeping his numbering, and then says he will 'follow our Author'. The quotation runs to 'any other means'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.8",
+     "?ed=filmer-patriarcha-1680#III.8"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.8"
+  },
+  {
+   "id": 1103,
+   "unit": "III.22.2",
+   "at": [
+    [
+     "t",
+     268,
+     497
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.9",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.94,
+   "status": "match",
+   "step": "S",
+   "passage": "something falls out besides the general rule, then it is fit that what the Lawmaker hath omitted, or where he hath erred by speaking generally, it should be corrected and supplied, as if the Lawmaker were present that ordained it",
+   "source": "something falls out after besides the General Rule: Then it is fit that what the Law-maker hath omitted, or where he hath Erred by speaking Generally, it should be corrected or supplyed, as if the Law-maker himself were Present to Ordain it",
+   "reason": "Sidney quotes Filmer's version of Aristotle ('says our Author ... adds'). This sentence runs from 'something falls out' to 'ordained it'; the quotation continues in R0158.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.9",
+     "?ed=filmer-patriarcha-1680#III.9"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.94,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.9"
+  },
+  {
+   "id": 1104,
+   "unit": "III.22.2",
+   "at": [
+    [
+     "t",
+     499,
+     637
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.9",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "The Governor, whether he be one man or more, ought to be Lord of these things, whereof it was impossible that the Law should speak exactly",
+   "source": "The Governour, whether he be one Man, or more, ought to be Lord over all those things whereof it was impossible the Law should exactly speak",
+   "reason": "This continues Sidney's quotation of Filmer's Aristotle passage: the sentence 'The Governor ... speak exactly', which Sidney then answers ('our Author makes use of them').",
+   "links": [
+    [
+     "Filmer, Patriarcha III.9",
+     "?ed=filmer-patriarcha-1680#III.9"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.93,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.9"
+  },
+  {
+   "id": 1105,
+   "unit": "III.23.1",
+   "at": [
+    [
+     "t",
+     95,
+     178
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.8",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "That a perfect Kingdom is that wherein the King rules all according to his own will",
+   "source": "That a perfect Kingdom is that wherein the King rules all things according to his Own Will",
+   "reason": "Sidney quotes Filmer's version of Aristotle ('our Author ... brings him in saying') and denies that Aristotle says it.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.8",
+     "?ed=filmer-patriarcha-1680#III.8"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.8"
+  },
+  {
+   "id": 1106,
+   "unit": "III.25.1",
+   "at": [
+    [
+     "t",
+     472,
+     778
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.9",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "the first power was the Kingly Power, which was both in this and all other Nations in the world, long before any Laws or any other kind of Government was thought of; from whence we must necessarily infer, that the common Law, or common Customs of this Land were originally the Laws and Commands of the King",
+   "source": "the first Power which we find (as it is confessed by all men) is the Kingly Power, which was both in this and in all other Nations of the World, long before any Laws, or any other kind of Government was thought of; from whence we must necessarily infer, that the Common Law it self, or Common Customs of this Land, were Originally the Laws and Commands of Kings at first unwritten",
+   "reason": "Sidney quotes Filmer ('our Author ... by saying'), starting at 'the first power was' and ending with 'the King' where Filmer has 'Kings at first unwritten'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.9",
+     "?ed=filmer-patriarcha-1680#III.9"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.93,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.9"
+  },
+  {
+   "id": 1107,
+   "unit": "III.25.13",
+   "at": [
+    [
+     "t",
+     1259,
+     1292
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.6",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "S",
+   "passage": "lands, goods, liberties and lives",
+   "source": "Lands, Goods, Liberties, and Lives",
+   "reason": "Sidney gives Filmer's list in Filmer's order and ascribes the point to 'our Author'. The list is short, so it may be his own echo.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.6",
+     "?ed=filmer-patriarcha-1680#III.6"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.6"
+  },
+  {
+   "id": 1108,
+   "unit": "III.26.1",
+   "at": [
+    [
+     "t",
+     311,
+     530
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.9",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "Judges do resort to those principles or Common Law Axioms, whereupon former judgments in cases something alike have bin given by former Judges, who all receive their Authority from the King in his right to give Sentence",
+   "source": "Judges do resort to those Principles, or Common Law Axiomes, whereupon former Judgments, in Cases some-what like, have been delivered by former Judges, who all receive Authority from the King, in his Right and Name to give Sentence",
+   "reason": "Sidney gives Filmer's sentence on judges resorting to Common Law axioms, then rejects it ('I utterly deny'). The quotation runs to 'to give Sentence'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.9",
+     "?ed=filmer-patriarcha-1680#III.9"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.9"
+  },
+  {
+   "id": 1109,
+   "unit": "III.28.1",
+   "at": [
+    [
+     "t",
+     299,
+     349
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.11",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "the King is the Author, Corrector and Moderator of",
+   "source": "the King is the sole immediate Author, Corrector, and Moderator of",
+   "reason": "Sidney answers 'our Author's assertion' and repeats Filmer's words, dropping 'sole immediate' and putting 'both Statute and Common Law' for 'them'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.11",
+     "?ed=filmer-patriarcha-1680#III.11"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.11"
+  },
+  {
+   "id": 1110,
+   "unit": "III.28.1",
+   "at": [
+    [
+     "t",
+     437,
+     540
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.11",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "neither of them can be a diminution of that natural power which Kings have over their People as fathers",
+   "source": "neither of these two kinds of Laws are or can be any Diminution of that Natural Power which Kings have over their People, by right of Father-hood",
+   "reason": "Sidney reports 'what he adds' in Filmer's words, from 'neither of them' to 'as fathers' (Filmer: 'by right of Father-hood').",
+   "links": [
+    [
+     "Filmer, Patriarcha III.11",
+     "?ed=filmer-patriarcha-1680#III.11"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.11"
+  },
+  {
+   "id": 1111,
+   "unit": "III.28.2",
+   "at": [
+    [
+     "t",
+     417,
+     547
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.13",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.88,
+   "status": "match",
+   "step": "S",
+   "passage": "Whether the Parliament in the time of the Saxons were composed of the Nobility and Clergy, or whether the Commons were also called",
+   "source": "whether in such Parliaments, as was in the Saxon's times, the Nobility and Clergy only were of those Assemblies, or whether the Commons were also called",
+   "reason": "Sidney reports Filmer's second point ('Secondly he doubts') in his words; the quotation starts at 'Whether the Parliament'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.13",
+     "?ed=filmer-patriarcha-1680#III.13"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.88,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.13"
+  },
+  {
+   "id": 1112,
+   "unit": "III.28.2",
+   "at": [
+    [
+     "t",
+     644,
+     745
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.13",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.88,
+   "status": "match",
+   "step": "S",
+   "passage": "That Henry the first caused the Commons first to assemble  Knights and Burgesses of their own chusing",
+   "source": "that Henry the First caused the Commons first to be Assembled by Knights and Burgesses of their own Appointment",
+   "reason": "Sidney reports Filmer's third point ('Thirdly') in his words, ending 'their own chusing' (Filmer: 'Appointment').",
+   "links": [
+    [
+     "Filmer, Patriarcha III.13",
+     "?ed=filmer-patriarcha-1680#III.13"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.88,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.13"
+  },
+  {
+   "id": 1113,
+   "unit": "III.28.2",
+   "at": [
+    [
+     "t",
+     842,
+     965
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.13",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.94,
+   "status": "match",
+   "step": "S",
+   "passage": "more for the honour of Parliaments, if a King whose title to the Crown had bin better, had bin the Author of the form of it",
+   "source": "more for the Honour of Parliaments, if a King, whose Title to the Crown had been better, had been Author of the Form of it",
+   "reason": "Sidney quotes Filmer ('but adds, that') almost word for word.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.13",
+     "?ed=filmer-patriarcha-1680#III.13"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.94,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.13"
+  },
+  {
+   "id": 1114,
+   "unit": "III.31.1",
+   "at": [
+    [
+     "t",
+     218,
+     725
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.14",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.98,
+   "status": "match",
+   "step": "S",
+   "passage": "In the former Parliaments, says he, instituted and continued since Henry the first his time, is not to be found the usage of any natural Liberty of the people: For all those Liberties that are claimed in Parliament, are Liberties of Grace from the King, and not the Liberties of Nature to the People: For if the Liberty were natural, it would give power unto the multitude to assemble themselves, when and where they pleased, to bestow the Sovereignty, and by pactions to limit and direct the exercise of it",
+   "source": "in the former Parliaments, instituted and continued since King Henry the First's time, is not to be found the Usage of any Natural Liberty of the People; for all those Liberties that are claimed in Parliament are the liberties of Grace from the King, and not the Liberties of Nature to the People; for if the liberty were Natural, it would give Power to the Multitude to assemble themselves When and Where they please, to bestow Soveraignty, and by Pactions to limit and direct the Exercise of it",
+   "reason": "Sidney quotes Filmer at length and marks it ('I desire our Author's words may be consider'd', 'says he').",
+   "links": [
+    [
+     "Filmer, Patriarcha III.14",
+     "?ed=filmer-patriarcha-1680#III.14"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.98,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.14"
+  },
+  {
+   "id": 1115,
+   "unit": "III.34.1",
+   "at": [
+    [
+     "t",
+     422,
+     538
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.14",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "humbly crave that his Majesty would be pleased to grant their accustomed freedom of speech, and access to his Person",
+   "source": "humbly craves of His Majesty, That He would be pleased to grant them their Accustomed Liberties of freedom of Speech, of access to his Person",
+   "reason": "Sidney reports, as Filmer's argument ('Our Author ... lays great weight upon'), Filmer's account of the Speaker's petition in his words. The quotation runs from 'humbly crave' to 'access to his Person'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.14",
+     "?ed=filmer-patriarcha-1680#III.14"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.14"
+  },
+  {
+   "id": 1116,
+   "unit": "III.38.3",
+   "at": [
+    [
+     "t",
+     560,
+     636
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.14",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.96,
+   "status": "match",
+   "step": "S",
+   "passage": "they who give Authority by Commission, do always retain more than they grant",
+   "source": "they who give Authority by Commission, do always retain more than they grant",
+   "reason": "Sidney quotes Filmer ('as our Author is forced to confess') word for word.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.14",
+     "?ed=filmer-patriarcha-1680#III.14"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.96,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.14"
+  },
+  {
+   "id": 1117,
+   "unit": "III.38.8",
+   "at": [
+    [
+     "t",
+     2514,
+     2673
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.14",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "for the Head to correct, and not to expect the consent of the Members or Parties peccant to be Judges in their own cases; nor is it needful to confine the King",
+   "source": "for the Head to correct, and not to expect the Consent of the Members, or for the Parties peccant to be their own Judges. Nor is it needful to confine the King",
+   "reason": "Sidney quotes Filmer ('It is, says he') with small changes and cuts the rest with '&c.'",
+   "links": [
+    [
+     "Filmer, Patriarcha III.14",
+     "?ed=filmer-patriarcha-1680#III.14"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.14"
+  },
+  {
+   "id": 1118,
+   "unit": "III.44.1",
+   "at": [
+    [
+     "t",
+     1218,
+     1385
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.14",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "S",
+   "passage": "They must only chuse, and trust those whom they chuse, to do what they list; and that is as much liberty as many of us deserve for our irregular Elections of Burgesses",
+   "source": "they must only chuse, and trust those whom they chuse to do what they list; and that is as much liberty as many of us deserve, for our irregular Elections of Burgesses",
+   "reason": "Sidney quotes Filmer ('says our Author') word for word.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.14",
+     "?ed=filmer-patriarcha-1680#III.14"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.97,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.14"
+  },
+  {
+   "id": 1119,
+   "unit": "III.46.1",
+   "at": [
+    [
+     "t",
+     311,
+     653
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.15",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.96,
+   "status": "match",
+   "step": "S",
+   "passage": "all Statutes or Laws are made properly by the King alone, at the Rogation of the People, as his Majesty King James of happy Memory affirms in his true Law of free Monarchy; and as Hooker teaches us, That Laws do not take their constraining power from the quality of such as devise them, but from the power that giveth them the strength of Law",
+   "source": "all Statutes or Laws are made properly by the King alone, at the Rogation of the people, as His Majesty King James, of happy memory, affirms in His true Law of free Monarchy; and as Hooker teacheth us, That Laws do not take their constraining force from the Quality of such as devise them, but from the Power that doth give them the Strength of Laws",
+   "reason": "Sidney quotes Filmer ('Our Author tell us'), including Filmer's citations of King James and Hooker; the quotation ends 'strength of Law'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.15",
+     "?ed=filmer-patriarcha-1680#III.15"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.96,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.15"
+  },
+  {
+   "id": 1120,
+   "unit": "III.46.2",
+   "at": [
+    [
+     "t",
+     44,
+     140
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.15",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "Le Roy le veut is the interpretative phrase pronounced at the passing of every Act of Parliament",
+   "source": "Le Roy le Veult, the King will have it so, is the Interpretive Phrase pronounced at the King's passing of every Act of Parliament",
+   "reason": "Sidney quotes Filmer ('what our Author means by saying'); the quotation begins at 'Le Roy le veut'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.15",
+     "?ed=filmer-patriarcha-1680#III.15"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.93,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.15"
+  },
+  {
+   "id": 1121,
+   "unit": "III.46.2",
+   "at": [
+    [
+     "t",
+     307,
+     665
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Patriarcha (London 1680)",
+   "locus": "III.15",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.96,
+   "status": "match",
+   "step": "S",
+   "passage": "the antient custom for á long time, until the days of Henry the fifth, for the Kings when any  Bill was brought to them that had passed both Houses, to take and pick out what they liked not; and so much as they chose was enacted as a Law: But the custom of the latter Kings hath bin so gracious, as to allow always of the intire Bill as it passed both Houses",
+   "source": "the ancient Custom for a long time, till the days of Henry the Fifth, that the Kings, when any Bill was brought unto them, that had passed both Houses, to take and pick out what they liked not, and so much as they chose was Enacted for a Law: but the Custom of the later Kings hath been so gracious, as to allow always of the entire Bill as it hath passed both Houses",
+   "reason": "Sidney quotes Filmer ('It was, says he'); the quotation runs to 'as it passed both Houses'.",
+   "links": [
+    [
+     "Filmer, Patriarcha III.15",
+     "?ed=filmer-patriarcha-1680#III.15"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.96,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   },
+   "toUnit": "III.15"
+  }
+ ]
+}

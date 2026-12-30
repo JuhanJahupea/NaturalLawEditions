@@ -19,7 +19,9 @@
 #   between Church and State"; set phrases ("the Constitution of England", "the peculiar circumstances of modern Europe", "a hundred
 #   and fifty thousand men", "into a British Constitution", "be the offspring of convention").
 # lp, Letter to Pitt: 10 candidates. Kept 6: Locke, Second Treatise sections 157-158 (App.1.1, five rows across the pages 378-381 of
-#   the 1690 edition), which the Appendix prints as Locke's; the Vindiciae phrase (L.25). Dropped: Tacitus, Annals 6.8 ("Tibi summum
+#   the 1690 edition), which the Appendix prints as Locke's; the Vindiciae phrase (L.25). The Locke rows are found on the keyed text of
+#   1690 (key locke-tcp-1690 below) and written on the collection's edition of 1764, locke-two-treatises-1764: the words of 1764, the
+#   section as locus, the page of 1690 in the row's note (tools/transcription/lok_mackintosh.py). Dropped: Tacitus, Annals 6.8 ("Tibi summum
 #   rerum judicium dii dedere", L.24), which Grotius quotes too and which the collection's Tacitus (Germania, Annals I) does not hold;
 #   "the House of Commons".
 # ds, Discourse: 61 candidates. Kept 16: Cicero, Pro Balbo 15, De inventione 1.3, De re publica 2.70 and 3.33, Tusculanae 4.5,
@@ -66,7 +68,7 @@ TCP = [('burke-reflections-1790', 'K043880.000', 'BUR90', 'Edmund Burke', 'Refle
         'London: printed for J. Dodsley, 1790', '1790'),
        ('burke-letter-member-1791', 'K038710.000', 'BUR91', 'Edmund Burke', 'A Letter from Mr. Burke, to a Member of the National Assembly',
         'Paris and London: J. Dodsley, 1791', '1791'),
-       ('locke-two-treatises-1690', 'A48901', 'LOC90', 'John Locke', 'Two Treatises of Government', 'London: printed for Awnsham Churchill, 1690', '1690'),
+       ('locke-tcp-1690', 'A48901', 'LOC90', 'John Locke', 'Two Treatises of Government', 'London: printed for Awnsham Churchill, 1690', '1690'),
        ('paine-rights-of-man-1791', 'K023278.000', 'PAI91', 'Thomas Paine', "Rights of Man: being an Answer to Mr. Burke's Attack on the French Revolution",
         'London: J. S. Jordan, 1791. 2nd ed.', '1791'),
        ('price-love-of-country-1790', 'N17608', 'PRI90', 'Richard Price', 'A Discourse on the Love of our Country',
@@ -184,7 +186,7 @@ KEEP = {
         (271, 'S4.29', 'n0'), (307, 'S3.11', 't'), (352, 'S5.29', 't')]]
           + [('price-love-of-country-1790', 'p. 30', 'S5.16', 't'), ('price-love-of-country-1790', 'p. 30', 'S5.3', 't'),
              ('mackintosh-letter-pitt-1792', 'L.25', 'S5.21', 't')],
-    'lp': [('locke-two-treatises-1690', 'p. %d' % pg, 'App.1.1', 't') for pg in (378, 379, 380, 381)]
+    'lp': [('locke-tcp-1690', 'p. %d' % pg, 'App.1.1', 't') for pg in (378, 379, 380, 381)]
           + [('mackintosh-vindiciae-1791', 'S5.21', 'L.25', 't')],
     'ds': [('latin', 3067, 'D.44', 't'), ('latin', 4228, 'D.5', 'n0'), ('latin', 6358, 'D.49', 't'), ('latin', 6384, 'D.4', 'n2'),
            ('latin', 7449, 'Lec.1', 't'), ('latin', 8599, 'D.4', 'n0'), ('latin', 16550, 'D.39', 't'), ('latin', 16550, 'D.21', 'n0'),
@@ -204,7 +206,8 @@ START = {('D.41', 't', 'ce principe; que'): ('Le droit des gens est', 'Le Droit 
 LOCUS = {('latin', 16550): ('De legibus', '1.17'), ('latin', 16567): ('De legibus', '1.25'),
          ('justinian', 0): ('Digest', 'D. 1.1.1.3'), ('justinian', 8): ('Digest', 'D. 1.1.9'),
          ('montesquieu-esprit-des-loix-1749', 40): ('', 'Liv. I ch. 3'), ('montesquieu-esprit-des-loix-1749', 90): ('', 'Liv. V ch. 14')}
-OUTID = {'latin': 'cicero-latin', 'justinian': 'digest-latin', 'price-love-of-country-1790': 'price-love-of-country-1789'}
+OUTID = {'latin': 'cicero-latin', 'justinian': 'digest-latin', 'price-love-of-country-1790': 'price-love-of-country-1789',
+         'locke-tcp-1690': 'locke-two-treatises-1764'}
 # Price: the screen runs on the keyed text of the Boston reprint (1790); the rows kept are set on the first edition (London:
 # George Stafford for T. Cadell, 1789), the ECCO film on archive.org: its page and leaf, and its words as read on the page image
 # (Claude Opus, 2026-12-24; work/mackintosh/sfread/out.json, part B). The row's source is the stretch of the reading that holds
@@ -226,7 +229,9 @@ META = {   # text id: (family, row id base, work, name in the reason, link, text
                                    '(Evans-TCP N17608, CC0), cut by printed page by tools/transcription/mvg_reuse.py; saved in work/mackintosh/tcp/, '
                                    'not kept in the repository.',
                                    "Mackintosh's quotations of Price's Discourse on the Love of our Country (1789), set on the first edition.", 'source (Price)'),
-    'locke-two-treatises-1690': ('L', 3000, 'Locke, Two Treatises of Government (London 1690)', "Locke's Second Treatise",
+    # Locke: the rows are made on the keyed text of 1690, then repointed to 1764 (lok_mackintosh.repoint), which sets work, locus,
+    # source, reason, links and note; the table header is lok_mackintosh.TABLE
+    'locke-two-treatises-1764': ('L', 3000, 'Locke, Two Treatises of Government (London 1690)', "Locke's Second Treatise",
                                  'https://github.com/textcreationpartnership/A48901',
                                  'EEBO-TCP A48901: the keyed text of London: Awnsham Churchill, 1690 (CC0), cut by printed page by '
                                  'tools/transcription/mvg_reuse.py; saved in work/mackintosh/tcp/, not kept in the repository.',
@@ -315,6 +320,11 @@ if '--write' in sys.argv:
         R.sort(key=lambda r: (ORDER[r['unit']], r['at'][0][0] != 't', r['at'][0][0], r['at'][0][1]))
         fam, base, work, name, link, layer, desc, sl = META[tid]
         for i, r in enumerate(R): r['id'] = base + i
+        if tid == 'locke-two-treatises-1764':
+            import lok_mackintosh
+            P = lok_mackintosh.write(lok_mackintosh.repoint(R), STEPS); R = P['rows']
+            print(tid, len(R), 'rows', [(r['unit'], r['at'][0][0], r['locus'], r['passage'][:40]) for r in R])
+            continue
         P = {'format': 'nle-pass/1', 'edition': ED, 'text': tid, 'date': '2026-12-23', 'textLayer': layer,
              'table': {'pass': 'editions/%s/passes/%s.json' % (ED, tid), 'steps': STEPS,
                        'description': desc + ' status match: confidence >= 0.5.', 'sourceLabel': sl},

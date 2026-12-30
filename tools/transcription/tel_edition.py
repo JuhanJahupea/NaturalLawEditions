@@ -6,6 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tel_common import EDS, ROOT, LF, SHORTKEY, ia_link, data_path
 
 COR, RS, MIR, CHR, IMP, TD, JUS, PAI = list(EDS)
+VERSIONS = {MIR: ('1.1', '2026-12-30')}   # the version steps (CHANGELOG.md of each edition): 1.1 of the Miracles adds the changes layer
 TR = ("Stewart and Wood's text in the Online Library of Liberty XML (title 2830, Turnbull_1640.xml), with the original page breaks they "
       "mark. Small capitals as capitals. A word divided at a page break is joined, and the break follows it. ")
 LEFT = ("Left out: the editors' introduction, notes and additions in square brackets to Turnbull's notes, and the other pieces of the "
@@ -169,7 +170,8 @@ def build(ed):
         VIEW['volumes'] = {}
     p = os.path.join(ROOT, 'editions', ed, 'edition.json')
     old = json.load(open(p)) if os.path.exists(p) else {}
-    out = {'format': 'nle-edition/1', 'id': ed, 'version': old.get('version', '1.0'), 'changed': old.get('changed', '2026-12-22'),
+    ver, day = VERSIONS.get(ed, (old.get('version', '1.0'), old.get('changed', '2026-12-22')))
+    out = {'format': 'nle-edition/1', 'id': ed, 'version': ver, 'changed': day,
            'author': 'George Turnbull', 'title': info['title'], 'short': info['short'], 'imprint': info['imprint'], 'date': info['date'],
            'lang': 'en', 'witness': INFO[ed]['witness'], 'transcription': INFO[ed]['transcription'],
            'text': 'text.json', 'aliases': {}, 'divisions': div, 'layers': old.get('layers', [])}

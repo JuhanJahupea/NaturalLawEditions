@@ -52,6 +52,11 @@ Options:
 - No divergences: no screen was run. Turnbull quotes Hutcheson with approval; a screen against him is left open (`docs/OPEN_PROBLEMS.md`).
 - Glosses: 842 runs of Latin and Greek found by `tools/transcription/sys_gloss.py --ed turnbull-principles-1740`, translated by Claude Sonnet (`GLOSS_PROMPT_TUR.md`): 803 kept (786 Latin, 17 Greek).
 
+## Step 4b: Turnbull's own earlier books (2026-12-30, version 1.1)
+
+- TRIAGE J31 (item 12.9). The twelve rows that `tools/transcription/tel_reuse.py --suggest` found towards the *Philosophical Enquiry* (turnbull-miracles-1739) and the *Treatise on Ancient Painting* (turnbull-ancient-painting-1740), read by Claude Opus on 2026-12-22, are added as two passes: `passes/turnbull-miracles-1739.json` (8 rows) and `passes/turnbull-ancient-painting-1740.json` (4 rows).
+- Build order: `python3 tools/transcription/tur_turnbull_rows.py` (places each passage in `text.json` and writes the passes), then `python3 tools/transcription/tur_edition.py work/turnbull/data.json` (version 1.1) and `python3 tools/convert_turnbull.py work/turnbull/data.json` (run from `tools/`). The converter's `TEXTS` names the two books and the family T (Turnbull).
+
 ## Checklist
 
 - [x] 0. Witness: base print, scans, Liberty Fund's copy text

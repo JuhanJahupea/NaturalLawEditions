@@ -1,0 +1,226 @@
+{
+ "format": "nle-edition/1",
+ "id": "filmer-patriarcha-1680",
+ "version": "1.0",
+ "changed": "2026-12-30",
+ "author": "Sir Robert Filmer",
+ "title": "Patriarcha: or the Natural Power of Kings",
+ "short": "Patriarcha · 1680",
+ "imprint": "London: printed, and are to be sold by Walter Davis, book-binder, in Amen-Corner, near Pater-noster-row, 1680",
+ "date": "1680",
+ "lang": "en",
+ "witness": {
+  "copy": "The Bodleian Library copy (Wing F922), on the EEBO microfilm (Early English Books 1641-1700, reel 1441:70), archive.org bim_early-english-books-1641-1700_patriarcha-or-the-natu_filmer-sir-robert_1680 (page links).",
+  "contents": "The engraved caption of the frontispiece (a portrait of Charles II); the title page; the copy of a letter from Peter Heylyn to Sir Edward Filmer; the contents; the errata; chapters I–III (pp. 1–141), each opening with the list of its numbered sections.",
+  "note": "The first edition. Two settings of Patriarcha are dated 1680: this one, sold by Walter Davis, and one printed for Richard Chiswell, Matthew Gillyflower and William Henchman, which corrects Davis's erratum and most of his misprints and adds misprints of its own, page for page. The Online Library of Liberty (title 221) gives the Chiswell setting, modernized. Locke and Tyrrell quote the Davis readings (“Sir John Heyward”, “Abram commanded”). The edition of 1685, “corrected according to the Original Manuscript” by Edmund Bohun, is the layer “1685 edition” where it changes the wording (provenance/PLAN.md). The erratum of 1680 is applied (layer Corrections). The print numbers p. 110 “101”, and sections 11 and 14 of chapter III “(12.)” and “(15.)”; the pages and units here follow the true sequence."
+ },
+ "transcription": "The EEBO-TCP keyed text of this copy (TCP A41308, CC0), with its page breaks placed on the leaves of the film. Spelling, capitals, italics and punctuation as keyed; long s as s; line-end hyphens joined; æ as the keyers give it (ae). The Greek the keyers left out read from the scan. Collated word by word with an independent keying of the same sheets (TCP A41310), the OCR of the film and the Online Library of Liberty text; disagreements read on the page images (tools/transcription/fil_qc.py, provenance/PLAN.md).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Let",
+   "label": "Heylyn's letter",
+   "chapterTitle": "The COPY OF A LETTER Written by the Late Learned Dr. PETER HEYLYN, to Sir Edward Filmer, Son of the Worthy Author, concerning this Book and his other Political Discourses.",
+   "unitLabel": "Heylyn's letter",
+   "unitMark": "",
+   "cite": "{prefix}, Heylyn's letter{page}."
+  },
+  {
+   "key": "Cn",
+   "label": "Contents",
+   "chapterTitle": "The Contents",
+   "unitLabel": "Contents",
+   "unitMark": "",
+   "cite": "{prefix}, contents{page}."
+  },
+  {
+   "key": "Err",
+   "label": "Errata",
+   "chapterTitle": "Errata",
+   "unitLabel": "Errata",
+   "unitMark": "",
+   "cite": "{prefix}, errata{page}."
+  },
+  {
+   "key": "I",
+   "label": "Chapter I",
+   "chapterTitle": "CHAP. I. That the first Kings were Fathers of Families.",
+   "unitLabel": "Ch. I § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, ch. I, § {n}{page}.",
+   "citeIntro": "{prefix}, ch. I, list of sections{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "II",
+   "label": "Chapter II",
+   "chapterTitle": "CHAP. II. It is unnatural for the People to Govern, or Chose Governours.",
+   "unitLabel": "Ch. II § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, ch. II, § {n}{page}.",
+   "citeIntro": "{prefix}, ch. II, list of sections{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "III",
+   "label": "Chapter III",
+   "chapterTitle": "CHAP. III Positive Laws do not infringe the Natural and Fatherly Power of Kings.",
+   "unitLabel": "Ch. III § {n}",
+   "unitMark": "§",
+   "cite": "{prefix}, ch. III, § {n}{page}.",
+   "citeIntro": "{prefix}, ch. III, list of sections{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "edition-1685",
+   "file": "layers/edition-1685.json",
+   "kind": "variants",
+   "label": "1685 edition",
+   "default": false,
+   "tooltip": "Edmund Bohun's edition (London 1685), “corrected according to the Original Manuscript”, against this text: its changes of wording and the passages and notes it adds, read on the page images. Red: 1680 words that 1685 drops or changes. Underlined: the 1685 words.",
+   "tag": "1685",
+   "otherTag": "1685",
+   "baseTag": "1680",
+   "otherLinkLabel": "1685 page",
+   "otherTitle": "Patriarcha, or the Natural Power of Kings. By the learned Sir Robert Filmer, Baronet. The second edition, corrected according to the Original Manuscript. London: printed for Ric. Chiswell, 1685",
+   "otherLater": true
+  },
+  {
+   "id": "corrections",
+   "file": "layers/corrections.json",
+   "kind": "variants",
+   "label": "Corrections",
+   "default": false,
+   "tooltip": "What this text changes in the EEBO-TCP keyed text: the erratum of 1680, applied, the Greek read from the scan, and the keyers’ slips corrected on the page images. Green: the words concerned.",
+   "tag": "1680",
+   "otherTag": "TCP",
+   "otherLinkLabel": "",
+   "otherTitle": "TCP reading"
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Bellarmine or Suárez answer a question of Patriarcha and Filmer answers it differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Filmer answers this differently from his source",
+   "sourceTag": "Source",
+   "baseTag": "Filmer",
+   "family": "B"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin and Greek in the text. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "reuse": {
+  "baseTag": "Filmer",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "F",
+    "label": "Filmer, other tracts",
+    "color": "#6a4c93",
+    "dark": "#c2a8e8",
+    "sourceLabel": "Filmer"
+   },
+   {
+    "key": "B",
+    "label": "Bellarmine",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c",
+    "sourceLabel": "source (Bellarmine)"
+   },
+   {
+    "key": "S",
+    "label": "Suárez",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0",
+    "sourceLabel": "source (Suárez)"
+   }
+  ]
+ },
+ "viewer": {
+  "brand": "Filmer, Patriarcha · 1680",
+  "start": "I.1",
+  "searchPlaceholder": "Search, or go to I.3, ch. 2 § 5, letter",
+  "unitsWord": "sections",
+  "chapterWord": "ch.",
+  "unnumberedLabel": "list of sections",
+  "unnumberedTitle": "The list of the sections of the chapter, as the print sets it at the head of the chapter. Each item is also the side title of its section.",
+  "citeUnnumbered": "",
+  "citePrefix": "Filmer, Patriarcha (London 1680)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bim_early-english-books-1641-1700_patriarcha-or-the-natu_filmer-sir-robert_1680/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "P80": {
+    "label": "1680",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_early-english-books-1641-1700_patriarcha-or-the-natu_filmer-sir-robert_1680/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:ch(?:ap(?:ter)?)?\\.?\\s*)?(?:1|i)[\\s.,§]+(\\d+)$",
+    "id": "I.{1}"
+   },
+   {
+    "re": "^ch(?:ap(?:ter)?)?\\.?\\s*(?:1|i)$",
+    "id": "I.0"
+   },
+   {
+    "re": "^(?:ch(?:ap(?:ter)?)?\\.?\\s*)?(?:2|ii)[\\s.,§]+(\\d+)$",
+    "id": "II.{1}"
+   },
+   {
+    "re": "^ch(?:ap(?:ter)?)?\\.?\\s*(?:2|ii)$",
+    "id": "II.0"
+   },
+   {
+    "re": "^(?:ch(?:ap(?:ter)?)?\\.?\\s*)?(?:3|iii)[\\s.,§]+(\\d+)$",
+    "id": "III.{1}"
+   },
+   {
+    "re": "^ch(?:ap(?:ter)?)?\\.?\\s*(?:3|iii)$",
+    "id": "III.0"
+   },
+   {
+    "re": "^let(?:ter)?$|^heylyn$",
+    "id": "Let"
+   },
+   {
+    "re": "^con(?:tents)?$",
+    "id": "Cn"
+   },
+   {
+    "re": "^err(?:ata)?$",
+    "id": "Err"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   }
+  ]
+ }
+}

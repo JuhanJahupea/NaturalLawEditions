@@ -1,0 +1,2142 @@
+{
+ "format": "nle-pass/1",
+ "edition": "locke-two-treatises-1764",
+ "text": "filmer-tracts-1679",
+ "date": "2026-12-30",
+ "table": {
+  "pass": "editions/locke-two-treatises-1764/passes/filmer-tracts-1679.json",
+  "steps": {
+   "S": "Shared wording: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/lok_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: keep or drop",
+   "C": "Citation: Locke names the author and quotes his words; placed by hand (CITE in tools/transcription/lok_reuse.py)"
+  },
+  "description": "Locke's quotations of Filmer's other tracts (the Observations on Aristotle, on Hobbes, Milton and Grotius, the Anarchy, the Directions for Obedience), read against the collected volume of 1679 (texts/filmer-tracts-1679). Locke cites them as \"Observations\" or \"O.\" with the pages of the collection of 1684, which the locus gives. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Filmer)"
+ },
+ "rows": [
+  {
+   "id": 3000,
+   "unit": "I.6",
+   "at": [
+    [
+     "n0",
+     0,
+     179
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Directions for Obedience to Government, p. 70 (1684, p. 158)",
+   "page": "",
+   "inNote": true,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "In grants and gifts that have their original from God or nature, as the power of the father hath, no inferior power of man can limit, nor make any law of prescription against them",
+   "source": "in Grants and Gifts that have their original from God or Nature, as the Power of the Father hath, no Inferiour power of man can limit, nor make any Law of Prescription against them",
+   "reason": "33 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n185/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3001,
+   "unit": "I.7",
+   "at": [
+    [
+     "t",
+     271,
+     445
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 259 (1684, p. 239)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Where first I charge the author, that he hath not given us any definition, or description of monarchy in general; for by the rules of method he should have first defined. And",
+   "source": "Where first, I charge the Author, that he hath not given us any definition or description of Monarchy in General: for by the rules of method he should have first defined, and",
+   "reason": "32 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n280/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3002,
+   "unit": "I.8",
+   "at": [
+    [
+     "t",
+     1189,
+     1392
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 299 (1684, p. 279)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "It is certain, that all laws, privileges, and grants of princes, have no force, but during their life; if they be not ratified by the express consent, or by sufferance of the prince following, especially",
+   "source": "It is certain, that the Laws, Priviledges, and Grants of Princes, have no force but during their life, if they be not ratified by the express consent, or by sufferance of the Prince following, especially",
+   "reason": "32 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n320/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3003,
+   "unit": "I.8",
+   "at": [
+    [
+     "t",
+     2143,
+     2518
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations upon Aristotles Politiques, unnumbered page (1684, page not found)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "was the father, king, and lord over his family; a son, a subject, and a servant or slave, were one and the same thing at first. The father had power to dispose or sell his children or servants; whence we find, that the first reckoning up of goods in scripture, the man-servant and the maid-servant, are numbred among the possessions and substance of the owner, as other goods",
+   "source": "was the Father, King, and Lord over his Family: a Son, a Subject, and a Servant or a Slave, were one and the same thing at first; the Father had power to dispose, or sell his Children or Servants, whence we find, that at the first reckoning up of Goods in Scripture, the Man-servant, and the Maidservant are numbred among the Possessions and Substance of the Owner, as other Goods",
+   "reason": "68 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n109/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3004,
+   "unit": "I.8",
+   "at": [
+    [
+     "t",
+     2545,
+     2925
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Directions for Obedience to Government, p. 67 (1684, p. 155)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "God also hath given to the father a right or liberty, to alien his power over his children to any other; whence we find the sale and gift of children to have much been in use in the beginning of the world, when men had their servants for a possession and an inheritance, as well as other goods; whereupon we find the power of castrating and making eunuchs much in use in old times",
+   "source": "God also hath given to the Father a Right or Liberty to alien his Power over his Children, to any other; whence we find the Sale and gift of Children, to have been much in Use in the beginning of the World, when men had their Servants for a possession and an Inheritance as well as other Goods: whereupon we find the power of Castrating, and making Eunuchs much in Use in old times",
+   "reason": "72 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n182/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3005,
+   "unit": "I.8",
+   "at": [
+    [
+     "t",
+     2953,
+     3030
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Grotius, p. 59 (1684, p. 222, 223)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "is nothing else but the will of him that hath the power of the supreme father",
+   "source": "is nothing else but the Will of him that hath  the Power of the Supreme Father",
+   "reason": "16 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n258/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3006,
+   "unit": "I.8",
+   "at": [
+    [
+     "t",
+     3086,
+     3207
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 265 (1684, p. 244, 245)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "supremacy should be unlimited in Adam, and as large as all the acts of his will; and as in him so in all others that have",
+   "source": "Supremacy should be unlimited in <i>Adam,</i> and as large as all the acts of his will: and as in him, so in all others that have",
+   "reason": "25 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n286/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3007,
+   "unit": "I.14",
+   "at": [
+    [
+     "t",
+     529,
+     988
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Hobbes, p. 1 (1684, p. 165)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "If God created only Adam, and of a piece of him made the woman, and if by generation from them two, as parts of them, all mankind be propagated: if also God gave to Adam not only the dominion over the woman and the children that should issue from them, but also over all the earth to subdue it, and over all the creatures on it, so that as long as Adam lived, no man could claim or enjoy any thing but by donation, assignation or permission from him, I wonder",
+   "source": "IF God created only <i>Adam,</i> and of a Piece of him made the Woman; and if by Generation from them two, as parts of them, all Mankind be propagated: If also God gave to <i>Adam</i> not only the Dominion over the Woman and the Children that should issue from them, but also over the whole Earth to subdue it, and over all the Creatures on it, so that as long as <i>Adam</i> lived no man could claim or enjoy any thing but by Donation, Assignation, or Permission from him; I wonder",
+   "reason": "86 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n200/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3008,
+   "unit": "I.15",
+   "at": [
+    [
+     "t",
+     82,
+     167
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations upon Aristotles Politiques, unnumbered page (1684, page not found)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "A natural freedom of mankind cannot be supposed without the denial of the creation of",
+   "source": "a natural freedom of mankind cannot be supposed without the denial of the Creation of",
+   "reason": "15 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n108/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3009,
+   "unit": "I.16",
+   "at": [
+    [
+     "t",
+     72,
+     429
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 274 (1684, p. 254)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "By the appointment of God, says Sir Robert, as soon as Adam was created, he was monarch of the world, though he had no subjects; for though there could not be actual government till there were subjects, yet by the right of nature it was due to Adam to be governor of his posterity: though not in act, yet at least in habit, Adam was a king from his creation",
+   "source": "by the appointment of God, as soon as <i>Adam</i> was created he was Monarch of the World, though he had no subjects; for though there could not be actual government until there were Subjects, yet by the right of nature it was due to <i>Adam</i> to be Governour of his posterity: though not in <i>act,</i> yet at least in <i>habit, Adam</i> was a King from his Creation",
+   "reason": "55 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n295/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3010,
+   "unit": "I.16",
+   "at": [
+    [
+     "t",
+     1315,
+     1591
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations upon Aristotles Politiques, unnumbered page (1684, page not found)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "being commanded to multiply and people the earth, and to subdue it, and having dominion given him over all creatures, was thereby the monarch of the whole world; none of his posterity had any right to possess any thing but by his grant or permission, or by succession from him",
+   "source": "being commanded to multiply, and People the Earth, and to subdue it, and having Dominion given him over all Creatures, was thereby the Monarch of the whole World; none of his Posterity had any Right to possess any thing, but by his Grant or Permission, or by Succession from him",
+   "reason": "50 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n108/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3011,
+   "unit": "I.18",
+   "at": [
+    [
+     "t",
+     1122,
+     1170
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Grotius, p. 59 (1684, p. 222, 223)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "generatione jus acquiritur parentibus in liberos",
+   "source": "generatione jus acquiritur Parentibus in Liberos",
+   "reason": "6 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n258/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3012,
+   "unit": "I.19",
+   "at": [
+    [
+     "t",
+     741,
+     826
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations upon Aristotles Politiques, unnumbered page (1684, page not found)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "a natural freedom of mankind cannot be supposed without the denial of the creation of",
+   "source": "a natural freedom of mankind cannot be supposed without the denial of the Creation of",
+   "reason": "15 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n108/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3013,
+   "unit": "I.21",
+   "at": [
+    [
+     "t",
+     319,
+     487
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Grotius, p. 46 (1684, p. 210)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "by donation from God, Gen. i. 28. was made the general lord of all things, not without such a private dominion to himself, as without his grant did exclude his children",
+   "source": "by Donation from God,</i> Gen. 1. 28. <i>was made the general Lord of all things, not without such a private Dominion to himself, as (without his Grant) did exclude his Children",
+   "reason": "30 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n245/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3014,
+   "unit": "I.21",
+   "at": [
+    [
+     "t",
+     489,
+     585
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Grotius, p. 46 (1684, p. 210)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "This determination of Mr. Selden, says our author, is consonant to the history of the Bible, and",
+   "source": "This Determination of Mr. <i>Selden's</i> being consonant to the History of the Bible, and",
+   "reason": "12 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n245/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3015,
+   "unit": "I.21",
+   "at": [
+    [
+     "t",
+     686,
+     1159
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations upon Aristotles Politiques, unnumbered page (1684, page not found)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "The first government in the world was monarchical in the father of all flesh, Adam being commanded to multiply and people the earth, and to subdue it, and having dominion given him over all creatures, was thereby the monarch of the whole world: none of his posterity had any right to possess any thing, but by his grant or permission, or by succession from him: The earth, saith the Psalmist, hath he given to the children of men, which shew the title comes from fatherhood",
+   "source": "The first Government in the World was Monarchical, in the Father of all Flesh. <i>Adam</i> being commanded to multiply, and People the Earth, and to subdue it, and having Dominion given him over all Creatures, was thereby the Monarch of the whole World; none of his Posterity had any Right to possess any thing, but by his Grant or Permission, or by Succession from him: <i>the Earth</i> (saith the <i>Psalmist) hath he given to the Children of men:</i> which shews, the Title comes from Fatherhood",
+   "reason": "78 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n108/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3016,
+   "unit": "I.23",
+   "at": [
+    [
+     "t",
+     372,
+     453
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations upon Aristotles Politiques, unnumbered page (1684, page not found)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "dominion given him over all creatures, was thereby the monarch of the whole world",
+   "source": "Dominion given him over all Creatures, was thereby the Monarch of the whole World",
+   "reason": "14 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n108/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3017,
+   "unit": "I.31",
+   "at": [
+    [
+     "t",
+     161,
+     252
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations upon Aristotles Politiques, unnumbered page (1684, page not found)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Psalmist, hath he given to the children of men; which shews the title comes from fatherhood",
+   "source": "Psalmist) hath he given to the Children of men:</i> which shews, the Title comes from Fatherhood",
+   "reason": "16 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n108/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3018,
+   "unit": "I.32",
+   "at": [
+    [
+     "t",
+     405,
+     551
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Grotius, p. 47 (1684, p. 211)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "As for the general community between Noah and his sons, which Mr. Selden will have to be granted to them, ix. Gen. 2. the text doth not warrant it",
+   "source": "As for the general Community between <i>Noah</i> and his Sons, which Mr. <i>Selden</i> will have to be granted to them, <i>Gen.</i> 9. 2. the Text doth not warrant it",
+   "reason": "24 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n246/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3019,
+   "unit": "I.32",
+   "at": [
+    [
+     "t",
+     879,
+     998
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Grotius, p. 47 (1684, p. 211)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "although the sons are there mentioned with Noah in the blessing, yet it may best be understood, with a subordination or",
+   "source": "although the Sons are there mentioned with <i>Noah</i> in the Blessing, yet it may best be understood with a Subordination or",
+   "reason": "20 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n246/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3020,
+   "unit": "I.32",
+   "at": [
+    [
+     "t",
+     1572,
+     1673
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Grotius, p. 47 (1684, p. 211)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "might truly be fulfilled, if the sons, either under or after their father, enjoyed a private dominion",
+   "source": "might truly be fulfilled, if the Sons either under, or after their Father enjoyed a Private Dominion",
+   "reason": "17 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n246/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3021,
+   "unit": "I.35",
+   "at": [
+    [
+     "t",
+     38,
+     543
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Grotius, p. 47 (1684, p. 211)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "it may best be understood with a subordination, or a benediction in succession; for, says he, it is not probable that the private dominion which God gave to Adam, and by his donation, assignation, or cession to his children, was abrogated, and a community of all things instituted between Noah and his sons——Noah was left the sole heir of the world; why should it be thought that God would disinherit him of his birth-right, and make him of all men in the world the only tenant in common with his children",
+   "source": "it may best be understood with a Subordination or a Benediction in Succession, the Blessing might truly be fulfilled, if the Sons either under, or after their Father enjoyed a Private Dominion: it is not probable that the private Dominion which God gave to <i>Adam,</i> and by his Donation, Assignation or Cession to his Children was abrogated, and a Community of all things instituted between <i>Noah</i> and his Sons, at the time of the Flood: <i>Noah</i> was left the sole heir of the World, why should it be thought that God would dis-inherit him of his Birth-right, and make him of all the men in the World, the only Tenant in Common with his Children",
+   "reason": "83 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n246/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3022,
+   "unit": "I.37",
+   "at": [
+    [
+     "t",
+     30,
+     131
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Grotius, p. 47 (1684, p. 211)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "the sole heir of the world; why should it be thought that God would disinherit him of his birth-right",
+   "source": "the sole heir of the World, why should it be thought that God would dis-inherit him of his Birth-right",
+   "reason": "19 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n246/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3023,
+   "unit": "I.38",
+   "at": [
+    [
+     "t",
+     387,
+     414
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Grotius, p. 47 (1684, p. 211)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "dominion over the creatures",
+   "source": "Dominion over the Creatures",
+   "reason": "4 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n246/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3024,
+   "unit": "I.38",
+   "at": [
+    [
+     "t",
+     546,
+     786
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Grotius, p. 47 (1684, p. 211)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "the first blessing gave Adam a dominion over the earth and all creatures; the latter allows Noah liberty to use the living creatures for food: here is no alteration or diminishing of his title to a property of all things, but an enlargement",
+   "source": "The first Blessing gave <i>Adam Dominion</i> over the Earth and all Creatures, the latter allows <i>Noah</i> Liberty to use the living Creatures for Food: here is no Alteration or diminishing  of his Title to a Propriety of all things but an Enlargement",
+   "reason": "38 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n246/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3025,
+   "unit": "I.49",
+   "at": [
+    [
+     "t",
+     65,
+     97
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 264 (1684, p. 244)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "the original grant of government",
+   "source": "the original grant of Government",
+   "reason": "5 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n285/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3026,
+   "unit": "I.49",
+   "at": [
+    [
+     "t",
+     2072,
+     2117
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 264 (1684, p. 244)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "and founded by God himself, in the fatherhood",
+   "source": "and founded by God himself in the fatherhood",
+   "reason": "8 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n285/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3027,
+   "unit": "I.49",
+   "at": [
+    [
+     "t",
+     2806,
+     2875
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 265 (1684, p. 244, 245)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "should be unlimited in Adam, and as large as all the acts of his will",
+   "source": "should be unlimited in <i>Adam,</i> and as large as all the acts of his will",
+   "reason": "14 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n286/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3028,
+   "unit": "I.50",
+   "at": [
+    [
+     "t",
+     777,
+     893
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Directions for Obedience to Government, p. 68 (1684, p. 156)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "every man that is born is so far from being free, that by his very birth he becomes a subject of him that begets him",
+   "source": "Every man that is born, is so far from being Free-born, that by his very Birth he becomes a Subject to him that begets him",
+   "reason": "24 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n183/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3029,
+   "unit": "I.50",
+   "at": [
+    [
+     "t",
+     1151,
+     1296
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Grotius, p. 59 (1684, p. 222, 223)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "this natural dominion of Adam, says he, may be proved out of Grotius himself, who teacheth, that generatione jus acquiritur parentibus in liberos",
+   "source": "This natural Dominion of <i>Adam</i> may be proved out of <i>Grotius</i> himself, who teacheth, that <i>generatione jus acquiritur Parentibus in Liberos",
+   "reason": "19 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n258/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3030,
+   "unit": "I.53",
+   "at": [
+    [
+     "t",
+     1391,
+     1473
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Directions for Obedience to Government, p. 71 (1684, p. 159)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "even the power which God himself exerciseth over mankind is by right of fatherhood",
+   "source": "Even the Power which God himself exerciseth over Mankind is by Right of Fatherhood",
+   "reason": "14 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n186/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3031,
+   "unit": "I.55",
+   "at": [
+    [
+     "t",
+     942,
+     1076
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Hobbes, p. 8 (1684, p. 172)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "We know that God at the creation gave the sovereignty to the man over the woman, as being the nobler and principal agent in generation",
+   "source": "we know that God at the Creation gave the Sovereignty to the man over the Woman, as being the nobler and principal  Agent in Generation",
+   "reason": "25 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n207/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3032,
+   "unit": "I.60",
+   "at": [
+    [
+     "t",
+     321,
+     596
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 274 (1684, p. 254)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Whereas many confess, that government only in the abstract, is the ordinance of God, they are not able to prove any such ordinance in the scripture, but only in the fatherly power; and therefore we find the commandment, that enjoins obedience to superiors, given in the terms",
+   "source": "Whereas many confess that Government only in the <i>abstract</i> is the ordinance of God, they are not able to prove any such ordinance in the Scripture, but only in the fatherly power, and therefore we find the Commandment that enjoyns obedience to superiours, given in the terms",
+   "reason": "42 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n295/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3033,
+   "unit": "I.60",
+   "at": [
+    [
+     "t",
+     677,
+     874
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 274 (1684, p. 254)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "form of the power governing, and the person having the power, are all the ordinances of God. The first father had not only simply power, but power monarchical, as he was father immediately from God",
+   "source": "form of the power of governing,</i> and <i>the person having that power,</i> are all the ordinance of God: the first Father had not only simply power, but power Monarchical, as he was a Father, immediately from God",
+   "reason": "24 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n295/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3034,
+   "unit": "I.62",
+   "at": [
+    [
+     "t",
+     379,
+     418
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Hobbes, p. 8 (1684, p. 172)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "over the woman, as being the nobler and",
+   "source": "over the Woman, as being the nobler and",
+   "reason": "8 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n207/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3035,
+   "unit": "I.63",
+   "at": [
+    [
+     "t",
+     269,
+     362
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Directions for Obedience to Government, p. 70 (1684, p. 158)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "in grants and gifts, that have their original from God and nature, as the power of the father",
+   "source": "in Grants and Gifts that have their original from God or Nature, as the Power of the Father",
+   "reason": "17 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n185/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3036,
+   "unit": "I.63",
+   "at": [
+    [
+     "t",
+     472,
+     528
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Directions for Obedience to Government, p. 70 (1684, p. 158)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "can limit, nor make any law of prescription against them",
+   "source": "can limit, nor make any Law of Prescription against them",
+   "reason": "10 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n185/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3037,
+   "unit": "I.65",
+   "at": [
+    [
+     "t",
+     37,
+     112
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Directions for Obedience to Government, p. 67 (1684, p. 155)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "father a right or liberty to alien his power over his children to any other",
+   "source": "Father a Right or Liberty to alien his Power over his Children, to any other",
+   "reason": "15 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n182/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3038,
+   "unit": "I.73",
+   "at": [
+    [
+     "t",
+     438,
+     474
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Grotius, p. 58 (1684, p. 222)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "natural and private dominion of Adam",
+   "source": "natural and private Dominion of Adam",
+   "reason": "6 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n257/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3039,
+   "unit": "I.73",
+   "at": [
+    [
+     "t",
+     571,
+     619
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations upon Aristotles Politiques, p. 20 (1684, p. 108)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "necessarily depend upon the original of property",
+   "source": "necessarily depend upon the original of Property",
+   "reason": "7 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n135/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3040,
+   "unit": "I.73",
+   "at": [
+    [
+     "t",
+     735,
+     873
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Directions for Obedience to Government, p. 70 (1684, p. 158)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "all power on earth is either derived or usurped from the fatherly power, there being no other original to be found of any power whatsoever",
+   "source": "All Power on Earth is either <i>derived</i> or <i>usurped</i> from the Fatherly power, there being no other original to be found of any Power whatsoever",
+   "reason": "22 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n185/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3041,
+   "unit": "I.74",
+   "at": [
+    [
+     "t",
+     1841,
+     1923
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Directions for Obedience to Government, p. 68 (1684, p. 156)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "every man that is born, by his very birth becomes a subject to him that begets him",
+   "source": "Every man that is born, is so far from being Free-born, that by his very Birth he becomes a Subject to him that begets him",
+   "reason": "17 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n183/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3042,
+   "unit": "I.75",
+   "at": [
+    [
+     "t",
+     1066,
+     1134
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Directions for Obedience to Government, p. 66 (1684, p. 154)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "children had their distinct territories by right of private dominion",
+   "source": "Children had their distinct Territories, by Right of Private Dominion",
+   "reason": "10 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n181/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3043,
+   "unit": "I.76",
+   "at": [
+    [
+     "t",
+     120,
+     326
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Directions for Obedience to Government, p. 66 (1684, p. 154)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "assignation, or some kind of cession before he was dead, had their distinct territories by right of private dominion; Abel had his flocks and pastures for them: Cain had his fields for corn, and the land of",
+   "source": "Assignation, or some kind of Concession (before he was dead, or left any Heir to succeed him) his Children had their distinct Territories, by Right of Private Dominion.</i> Abel <i>had his Flocks, and Pastures for them:</i> Cain <i>had his Fields for Corn, and the Land of",
+   "reason": "34 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n181/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3044,
+   "unit": "I.77",
+   "at": [
+    [
+     "t",
+     1388,
+     2045
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Directions for Obedience to Government, p. 70 (1684, p. 158)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "All power on earth is either derived or usurped from the fatherly power, there being no other original to be found of any power whatsoever: for if there should be granted two sorts of power, without any subordination of one to the other, they would be in perpetual strife which should be supreme, for two supremes cannot agree: if the fatherly power be supreme, then the power grounded on private dominion must be subordinate, and depend on it; and if the power grounded on property be supreme, then the fatherly power must submit to it, and cannot be exercised without the licence of the proprietors, which must quite destroy the frame and course of nature",
+   "source": "All Power on Earth is either <i>derived</i> or <i>usurped</i> from the Fatherly power, there being no other original to be found of any Power whatsoever; for if there should be granted two sorts of power without any subordination of one to the other, they would be in perpetual strife which should be Supreme, for two Supremes cannot agree; if the Fatherly power be supreme, then the power of the People must be subordinate, and depend on it; if the power of the People be supreme, then the Fatherly power must submit to it, and cannot be exercised without the Licence of the People, which must quite destroy the frame  and course of Nature",
+   "reason": "100 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n185/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3045,
+   "unit": "I.77",
+   "at": [
+    [
+     "t",
+     2408,
+     2444
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Grotius, p. 58 (1684, p. 222)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "natural and private dominion of Adam",
+   "source": "natural and private Dominion of Adam",
+   "reason": "6 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n257/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3046,
+   "unit": "I.78",
+   "at": [
+    [
+     "t",
+     392,
+     535
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations upon Aristotles Politiques, unnumbered page (1684, page not found)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "monarch of the whole world, none of his posterity had any right to possess any thing, but by his grant or permission, or by succession from him",
+   "source": "Monarch of the whole World; none of his Posterity had any Right to possess any thing, but by his Grant or Permission, or by Succession from him",
+   "reason": "27 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n108/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3047,
+   "unit": "I.78",
+   "at": [
+    [
+     "t",
+     816,
+     1019
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 273 (1684, p. 253)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "There cannot be any multitude of men whatsoever, but that in it, considered by itself, there is one man amongst them, that in nature hath a right to be the king of all the rest, as being the next heir to",
+   "source": "there cannot be any multitude of men whatsoever, either great, or small, though gathered together from the several corners and remotest regions of the world, but that in the same multitude, considered by it self, there is one man amongst them that in nature hath a right to be the King of all the rest, as being the next Heir to",
+   "reason": "34 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n294/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3048,
+   "unit": "I.78",
+   "at": [
+    [
+     "t",
+     1195,
+     1266
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Directions for Obedience to Government, p. 70 (1684, p. 158)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "All power on earth is either derived or usurped from the fatherly power",
+   "source": "All Power on Earth is either <i>derived</i> or <i>usurped</i> from the Fatherly power",
+   "reason": "10 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n185/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3049,
+   "unit": "I.78",
+   "at": [
+    [
+     "t",
+     1578,
+     1612
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Milton, p. 26 (1684, p. 190)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "This fatherly empire, as it was of",
+   "source": "this Fatherly Empire, as it was of",
+   "reason": "7 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n225/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3050,
+   "unit": "I.104",
+   "at": [
+    [
+     "t",
+     45,
+     483
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 273 (1684, p. 253)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "it is a truth undeniable, that there cannot be any multitude of men whatsoever, either great or small, tho’ gathered together from the several corners and remotest regions of the world, but that in the same multitude, considered by its self, there is one man amongst them, that in nature hath a right to be king of all the rest, as being the next heir to Adam, and all the other subjects to him: every man by nature is a king or a subject",
+   "source": "It is a truth undeniable, that there cannot be any multitude of men whatsoever, either great, or small, though gathered together from the several corners and remotest regions of the world, but that in the same multitude, considered by it self, there is one man amongst them that in nature hath a right to be the King of all the rest, as being the next Heir to <i>Adam,</i> and all the others subject unto him: every man by nature is a King, or a Subject",
+   "reason": "75 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n294/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3051,
+   "unit": "I.111",
+   "at": [
+    [
+     "t",
+     585,
+     948
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 264 (1684, p. 244)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "not only the constitution of power in general, but the limitation of it to one kind, (i. e.) monarchy, and the determination of it to the individual person and line of Adam, are all three ordinances of God; neither Eve nor her children could either limit Adam’s power, or join others with him; and what was given unto Adam was given in his person to his posterity",
+   "source": "not only the constitution of power in general, but the limitation of it to one kind (that is, to Monarchy, or the government of one alone) and the determination of it to the individual person and line of <i>Adam,</i> are all three ordinances of God. Neither <i>Eve</i> nor her Children could either limit <i>Adams</i> power, or joyn others with him in the government; and what was given unto <i>Adam,</i> was given in his person to his posterity",
+   "reason": "54 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n285/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3052,
+   "unit": "I.112",
+   "at": [
+    [
+     "t",
+     727,
+     776
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Directions for Obedience to Government, p. 66 (1684, p. 154)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "distinct territories by right of private dominion",
+   "source": "distinct Territories, by Right of Private Dominion",
+   "reason": "7 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n181/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3053,
+   "unit": "I.116",
+   "at": [
+    [
+     "t",
+     709,
+     854
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Directions for Obedience to Government, p. 70 (1684, p. 158)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "in grants and gifts that have their original from God or nature, no inferior power of man can limit, or make any law of prescription against them",
+   "source": "in Grants and Gifts that have their original from God or Nature, as the Power of the Father hath, no Inferiour power of man can limit, nor make any Law of Prescription against them",
+   "reason": "24 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n185/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3054,
+   "unit": "I.120",
+   "at": [
+    [
+     "t",
+     496,
+     628
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 274 (1684, p. 254)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "power or right of government, but the form of the power of governing, and the person having that power, are all the ordinance of God",
+   "source": "power or right of government,</i> but the <i>form of the power of governing,</i> and <i>the person having that power,</i> are all the ordinance of God",
+   "reason": "22 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n295/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3055,
+   "unit": "I.121",
+   "at": [
+    [
+     "t",
+     419,
+     492
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 273 (1684, p. 253)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "the subjects obedience to the fatherly power must go along, and wait upon",
+   "source": "the Subjects obedience to the fatherly power must go along and wait upon",
+   "reason": "13 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n294/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3056,
+   "unit": "I.139",
+   "at": [
+    [
+     "t",
+     1329,
+     1497
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations concerning the Original of Government: on Grotius, p. 47 (1684, p. 211)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "the world: why should it be thought that God would disinherit him of his birth-right, and make him, of all men in the world, the only tenant in common with his children",
+   "source": "the World, why should it be thought that God would dis-inherit him of his Birth-right, and make him of all the men in the World, the only Tenant in Common with his Children",
+   "reason": "32 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n246/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3057,
+   "unit": "I.140",
+   "at": [
+    [
+     "t",
+     297,
+     434
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 274 (1684, p. 254)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "form of the power governing, and the person having that power, will not be (as he says they are, Observations, 254.) the ordinance of God",
+   "source": "form of the power of governing,</i> and <i>the person having that power,</i> are all the ordinance of God",
+   "reason": "13 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n295/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 3058,
+   "unit": "I.154",
+   "at": [
+    [
+     "t",
+     229,
+     485
+    ]
+   ],
+   "family": "T",
+   "work": "Filmer, political tracts (London 1679)",
+   "locus": "Observations upon Aristotles Politiques, unnumbered page (1684, page not found)",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "too many in these days, who please themselves in running after the opinions of philosophers and poets, to find out such an original of government, as might promise them some title to liberty, to the great scandal of Christianity, and bringing in of atheism",
+   "source": "too many in these dayes, who please themselves in running after the Opinions of <i>Philosophers</i> and <i>Poets,</i> to find out such an Original of Government, as might promise them some title to Liberty, to the great Scandal of Christianity, and bringing in of Atheism",
+   "reason": "40 words of Filmer's tracts in runs of four or more, which Locke quotes.",
+   "links": [
+    [
+     "archive.org, 1679",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n108/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages: Locke quotes the text and names its author or cites it.",
+    "date": "2026-12-30"
+   }
+  }
+ ]
+}

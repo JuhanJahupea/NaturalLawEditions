@@ -1,0 +1,4257 @@
+{
+ "format": "nle-layer/1",
+ "edition": "turnbull-miracles-1739",
+ "layer": "changes-1731-1732",
+ "kind": "variants",
+ "base": "London 1739, the third edition: the sheets of 1732 for pp. 1-86, with a new preface, advertisements, Queries IV-VIII and an appendix",
+ "other": "London 1731, the first edition (archive.org bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731), and London 1732, the second, \"with large Additions\" (archive.org bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1732)",
+ "description": "The readings of the first edition (London 1731) and the second (London 1732) where their words or letters differ from this text, the third edition (London 1739). The card names the print and links to its page. 1739 reissues the 1732 sheets for pp. 1–86 (the OCRs of the two films match line by line), so there 1732 reads as 1739 and the card gives the reading of 1731. The type dates each change: “changed”, “added” or “dropped after 1731” where 1732 first reads as 1739; “added in 1739” for the advertisement to this edition, Queries VII and VIII and the appendix; “changed in 1739” where the title page or the reset preface differ from both earlier prints; “changed in 1732 only” where only 1732 differs. Queries I–VI are new in 1732; the card of Queries IV–VI gives the readings of 1732. Three paragraphs of Part III that 1732 rewrites are one item each (“in another form”). A 1731 note that 1732 takes into the text is one item (Part II, Sect. VIII). Four 1731 notes that 1732 drops are shown under their unit. 1731’s advertisement and summary of contents are shown under the advertisement and the first paragraph. Found by a collation of two OCRs of the 1731 film (archive.org’s and Tesseract’s) with this text, unit by unit and note by note. 81 places were read on crops of the 1731 lines by Claude Sonnet. Claude Opus read a blind sample of 32 places (12 the script took from the OCRs, of which it corrected 1; 8 it set aside as OCR noise, all noise; 12 read by Claude Sonnet, of which it read 11 alike), then 14 places where the readings and the OCRs disagree, and the 32 places that rest on the two OCRs alone (all hold). Claude Sonnet transcribed whole the title pages, prefaces and advertisements of both prints, 1731’s summary of contents, 1731 pp. 41–45 (Part III, Sect. IV, which 1732 rewrites) and p. 58, 1732 pp. 87–88 and the notes of 1731 (32 pages). Not compared: capitals, punctuation, italics, word division and headings. Not read: one word under an ink blot (Part II, Sect. VIII, “knowledge”), and 157 places in the text that the script set aside as OCR noise (of 14 read on the page images, 2 held a change, now in the layer). On 1731 p. 58 nothing is legible after “I am &”. Misprints of 1731 are given as printed (“predidictions”, “pratice”, “absurdam”). Handwritten marks on the title pages are left out. tools/transcription/mir_changes.py.",
+ "items": [
+  {
+   "id": "c31.0001",
+   "unit": "Tit",
+   "placed": true,
+   "type": "changed in 1739",
+   "content": "The title page of 1731: A / PHILOSOPHICAL / ENQUIRY / CONCERNING THE / CONNEXION / BETWIXT THE / Doctrines and Miracles / OF / JESUS CHRIST. / In a Letter to a FRIEND. / Haec mihi cedo; —— & farre litabo PERS. / LONDON: / Printed for R. WILLOCK, at Sir Isaac Newton's / Head near the Royal Exchange in Cornhill. 1731. / [Price One Shilling.] (1731, title page). The title page of 1732: A / PHILOSOPHICAL / ENQUIRY / CONCERNING THE / CONNEXION / BETWEEN THE / Doctrines and Miracles / OF / JESUS CHRIST. / In a Letter to a FRIEND. / BY / GEORGE TURNBULL, A. M. / The Second EDITION, with large Additions. / LONDON: / Printed for R. WILLOCK, at Sir Isaac Newton's / Head near the Royal Exchange in Cornhill. 1732. / [Price One Shilling and Six Pence.] (1732, title page).",
+   "passage": "APhilosophical EnquiryCONCERNING THECONNEXIONBETWEEN THEMIRACLES and DOCTRINESOFJESUS CHRIST.IN WHICHMIRACLES are considered in a new Light; and itis proved that the Works JESUS CHRIST performedto evince the Truth of his Doctrines, are a natural,proper, and full Proof of them, in the strictest andmost philosophical Sense of Proof or Evidence.By GEORGE TURNBULL, LL.D.The THIRD EDITION.To which is added, An APPENDIX.LONDON:Printed for R. WILLOCK, at Sir Isaac Newton’s-Headin Cornhill. MDCCXXXIX.[Price One Shilling and Six-pence.]",
+   "at": [
+    [
+     "t",
+     0,
+     533
+    ]
+   ],
+   "otherPassage": "A / PHILOSOPHICAL / ENQUIRY / CONCERNING THE / CONNEXION / BETWIXT THE / Doctrines and Miracles / OF / JESUS CHRIST. / In a Letter to a FRIEND. / Haec mihi cedo; —— & farre litabo PERS. / LONDON: / Printed for R. WILLOCK, at Sir Isaac Newton's / Head near the Royal Exchange in Cornhill. 1731. / [Price One Shilling.]",
+   "otherPages": "1731, title page; 1732, title page",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n0/mode/1up"
+  },
+  {
+   "id": "c31.0002",
+   "unit": "Adv.1",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added this advertisement (1732, advertisement), and lacks “I”. 1731 has another, listed under this paragraph.",
+   "passage": "UPON reviewing the first Edition of this ENQUIRY, I thought it proper to make some few changes and additions in order to render it a full and compleat demonstration of the Connexion between the Doctrines and Works of JESUS CHRIST: And I have now no more to say upon that subject. As for the other part promised, I only want some short time to put in order for the press, what I have long had by me upon that argument, so the Publick may expect to have it very soon.",
+   "at": [
+    [
+     "t",
+     0,
+     465
+    ]
+   ],
+   "otherPassage": "UPON reviewing the first Edition of this ENQUIRY, I thought it proper to make some few changes and additions in order to render it a full and compleat demonstration of the Connexion between the Doctrines and Works of JESUS CHRIST: and have now no more to say upon that subject. as for the other part promised, I only want some short time to put in order for the press, what I have long had by me upon that argument, so the Publick may expect to have it very soon.",
+   "otherPages": "1732, advertisement",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1732/page/n3/mode/1up"
+  },
+  {
+   "id": "c31.0003",
+   "unit": "Adv.1",
+   "placed": false,
+   "type": "dropped after 1731",
+   "content": "1731 has another advertisement, which 1732 replaced with this one (1731, advertisement).",
+   "otherPassage": "THE Author delay'd the publishing this ENQUIRY for some time, expecting to see a Discourse upon Miracles, promised by the Author of the Grounds and Reasons of the Christian Religion, does not know whether that Discourse is at last published or not; whether a late book entitled, Christianity as old as the Creation, takes any notice of miracles; and is, in one word, an utter stranger to what has been publish'd in England for two years past. There are perhaps needless repetitions in this Enquiry, and some things are perhaps unnecessarily insisted upon too long. But let it be considered, that it was originally wrote to a friend, and that it was thought proper to let it go abroad into the world in it's original shape and form. What errors of the Press may happen, the Author cannot answer for; being at a distance.",
+   "otherPages": "1731, advertisement",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n3/mode/1up"
+  },
+  {
+   "id": "c31.0004",
+   "unit": "Pref.1",
+   "placed": true,
+   "type": "changed in 1739",
+   "content": "1731 and 1732: is (1731, preface; 1732, preface).",
+   "passage": "be",
+   "at": [
+    [
+     "t",
+     24,
+     26
+    ]
+   ],
+   "otherPassage": "is",
+   "otherPages": "1731, preface; 1732, preface",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n2/mode/1up"
+  },
+  {
+   "id": "c31.0005",
+   "unit": "Pref.1",
+   "placed": true,
+   "type": "changed in 1739",
+   "content": "1731 and 1732: prevail'd (1731, preface; 1732, preface).",
+   "passage": "prevailed",
+   "at": [
+    [
+     "t",
+     339,
+     348
+    ]
+   ],
+   "otherPassage": "prevail'd",
+   "otherPages": "1731, preface; 1732, preface",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n2/mode/1up"
+  },
+  {
+   "id": "c31.0006",
+   "unit": "Pref.1",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 and 1732 (1731, preface; 1732, preface).",
+   "passage": "from such",
+   "at": [
+    [
+     "t",
+     539,
+     548
+    ]
+   ],
+   "otherPages": "1731, preface; 1732, preface",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n2/mode/1up"
+  },
+  {
+   "id": "c31.0007",
+   "unit": "Pref.1",
+   "placed": true,
+   "type": "changed in 1739",
+   "content": "1731 and 1732: and (1731, preface; 1732, preface).",
+   "passage": "or",
+   "at": [
+    [
+     "t",
+     712,
+     714
+    ]
+   ],
+   "otherPassage": "and",
+   "otherPages": "1731, preface; 1732, preface",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n2/mode/1up"
+  },
+  {
+   "id": "c31.0008",
+   "unit": "Pref.1",
+   "placed": true,
+   "type": "changed in 1732 only",
+   "content": "1732: this (1732, preface). 1731 reads as 1739.",
+   "passage": "his",
+   "at": [
+    [
+     "t",
+     780,
+     783
+    ]
+   ],
+   "otherPassage": "this",
+   "otherPages": "1732, preface",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1732/page/n2/mode/1up"
+  },
+  {
+   "id": "c31.0009",
+   "unit": "Pref.1",
+   "placed": true,
+   "type": "changed in 1739",
+   "content": "1731: PHILANTHROPOS. Not in 1732 (1731, preface; 1732, preface).",
+   "passage": "for truth is his search and delight",
+   "at": [
+    [
+     "t",
+     792,
+     827
+    ]
+   ],
+   "otherPassage": "PHILANTHROPOS",
+   "otherPages": "1731, preface; 1732, preface",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n2/mode/1up"
+  },
+  {
+   "id": "c31.0010",
+   "unit": "Adv3.1",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the advertisement to this edition is new in 1739.",
+   "passage": "This ENQUIRY, with the APPENDIX, is offered by the Author to the consideration of some late writers against Christianity, to the Moral Philosopher in particular; for he thinks it contains a satisfying answer to all that Author has said about miracles, after many others. He begs leave only to ask them one question, and it is, Whether they think it probable that virtue would be more prevalent and universal in a state where the genuine doctrines of Christianity concerning our duties to GOD, ourselves and our neighbours, and a future life, are believed; or in a state where a future life is not believed, and moral duties are not inculcated or inforced from that belief? If this should be said to be a Query that does not belong to the question about the truth or falshood of the Christian Religion, yet sure it cannot be said to be a Query that does not relate to the happiness of mankind and human society. As for the truth of Christianity, it must come to the plain simple question stated and answered in the following Essay, Whether the doctrine of JESUS CHRIST concerning a future state, which is obviously a strong motive to virtue, be not proved true by the Miracles which CHRIST wrought to prove it, in a way that is strictly philosophical and unexceptionable, at the same time that it is obvious to the meanest capacity; and that it is, must be admitted by all who allow experimental proof to be a good proof, or, in other words, samples to be samples of what they are samples; for the works of CHRIST are proper and adequate samples of his doctrine. The way in which Miracles are considered in this Essay is quite new, tho’ very simple and obvious, and indeed demonstrative; I have not met with it in any defence of Christianity; and I am sure it hath never been adverted to by any writer against Christianity.",
+   "at": [
+    [
+     "t",
+     0,
+     1822
+    ]
+   ]
+  },
+  {
+   "id": "c31.0011",
+   "unit": "Adv3.2",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the advertisement to this edition is new in 1739.",
+   "passage": "I think myself obliged to take notice, that the abridger of this Essay, in the Bibliotheque Raisonneè, has no where mistaken my meaning but in one place, p. 22. But says a noble author, &c. I don’t say that Lord Shaftsbury intended to make an objection against Christianity; I only give his words, and thence I take occasion to expatiate at greater length upon the evidence which CHRIST gave of the truth of his doctrines, and to prove that as power can only be proved by samples, so honesty can only be proved by samples, and therefore that CHRIST gave full proof of his doctrine by giving proper samples of his honest and good intention, as well as of all the power and knowledge he claimed.",
+   "at": [
+    [
+     "t",
+     0,
+     693
+    ]
+   ]
+  },
+  {
+   "id": "c31.0012",
+   "unit": "P1.0.1",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 1). 1732 reads as 1739.",
+   "passage": "every vitious",
+   "at": [
+    [
+     "t",
+     577,
+     590
+    ]
+   ],
+   "otherPages": "1731, p. 1",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n6/mode/1up"
+  },
+  {
+   "id": "c31.0013",
+   "unit": "P1.0.1",
+   "placed": false,
+   "type": "dropped after 1731",
+   "content": "1731 has a summary of the contents before the text (1731, summary of the contents). 1732 and 1739 have none.",
+   "otherPassage": "TRue and genuine Christianity a doctrine beneficial to society; and consequently those who wish well to society ought not to fight against it. What no extraordinary works can prove to be true, or are not proper to prove true. What doctrines are capable of being proved by works. What doctrines of JESUS CHRIST capable of being proved by works. The principal doctrines of Christianity, and their connexion with virtue and the happiness of mankind, delineated. How the works of CHRIST prove these doctrines by being samples or experiments of their truth. That the works of CHRIST are not Disparates with regard to his doctrines. That the works of CHRIST are not arguments ad ignorantiam. That the Connexion betwixt the doctrines of CHRIST and his works is simple and plain, obvious to the meanest capacity. That there is no need in this view of the works of CHRIST, to inquire what a miracle is; or whether these works are miracles. But that in this way of considering the works of CHRIST, all the subtilties about miracles are evited. How the works of CHRIST proving his doctrines, likewise prove his mission. Another way of reasoning from the works of CHRIST, to prove the truth of the religion he taught. What considerations must be taken in, to compleat the force of that other argument: How the former way of considering the works of CHRIST strengthneth this other argument. Some general reflexions upon the religion of JESUS CHRIST. How the being of a GOD and Providence may be proved by testimony, or a mission. The duties of religion natural or revealed the same. The chief end of revelation. These are the chief contents of this Letter.",
+   "otherPages": "1731, summary of the contents",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n4/mode/1up"
+  },
+  {
+   "id": "c31.0014",
+   "unit": "P1.0.4",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: endeavoured (1731, p. 3). 1732 reads as 1739.",
+   "passage": "endeavour’d",
+   "at": [
+    [
+     "t",
+     393,
+     404
+    ]
+   ],
+   "otherPassage": "endeavoured",
+   "otherPages": "1731, p. 3",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n8/mode/1up"
+  },
+  {
+   "id": "c31.0015",
+   "unit": "P1.0.4",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 3). 1732 reads as 1739.",
+   "passage": "Polybius, who was certainly one of the best judges of mankind and matters of government, observes, that the belief of a future state is one of the greatest restraints from villany; and therefore speaking politically makes this remark, (I choose to give it in the words of Casaubon’s translation) “Idcirco mihi videntur veteres nec temere, nec sine gravi causa istas de Diis opiniones, & de poenis apud inferos, in vulgus induxisse. Contra autem qui nunc vivunt temere ac sine ratione illas rejicere. εἰκῇ καὶ ἀλόγως ἐκβάλλειν αὐτά.” Lib. 6",
+   "at": [
+    [
+     "n0",
+     265,
+     804
+    ]
+   ],
+   "otherPages": "1731, p. 3",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n8/mode/1up"
+  },
+  {
+   "id": "c31.0016",
+   "unit": "P1.0.5",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: consider'd (1731, p. 4). 1732 reads as 1739.",
+   "passage": "considered",
+   "at": [
+    [
+     "t",
+     319,
+     329
+    ]
+   ],
+   "otherPassage": "consider'd",
+   "otherPages": "1731, p. 4",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n9/mode/1up"
+  },
+  {
+   "id": "c31.0017",
+   "unit": "P1.0.5",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: connexion (1731, p. 4). 1732 reads as 1739.",
+   "passage": "connection",
+   "at": [
+    [
+     "t",
+     361,
+     371
+    ]
+   ],
+   "otherPassage": "connexion",
+   "otherPages": "1731, p. 4",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n9/mode/1up"
+  },
+  {
+   "id": "c31.0018",
+   "unit": "P1.0.5",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 4). 1732 reads as 1739.",
+   "passage": "no",
+   "at": [
+    [
+     "t",
+     538,
+     540
+    ]
+   ],
+   "otherPages": "1731, p. 4",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n9/mode/1up"
+  },
+  {
+   "id": "c31.0019",
+   "unit": "P1.1.1",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 4). 1732 reads as 1739.",
+   "passage": "a Painter to prove",
+   "at": [
+    [
+     "t",
+     522,
+     540
+    ]
+   ],
+   "otherPages": "1731, p. 4",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n9/mode/1up"
+  },
+  {
+   "id": "c31.0020",
+   "unit": "P1.2.1",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: works (1731, p. 5). 1732 reads as 1739.",
+   "passage": "work",
+   "at": [
+    [
+     "t",
+     396,
+     400
+    ]
+   ],
+   "otherPassage": "works",
+   "otherPages": "1731, p. 5",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n10/mode/1up"
+  },
+  {
+   "id": "c31.0021",
+   "unit": "P1.2.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: wholesome (1731, p. 6). 1732 reads as 1739.",
+   "passage": "wholsome",
+   "at": [
+    [
+     "t",
+     346,
+     354
+    ]
+   ],
+   "otherPassage": "wholesome",
+   "otherPages": "1731, p. 6",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n11/mode/1up"
+  },
+  {
+   "id": "c31.0022",
+   "unit": "P1.4.1",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: reasonings that are plainly solid and accurate (1731, p. 8). 1732 reads as 1739.",
+   "passage": "solid, accurate reasonings",
+   "at": [
+    [
+     "t",
+     199,
+     225
+    ]
+   ],
+   "otherPassage": "reasonings that are plainly solid and accurate",
+   "otherPages": "1731, p. 8",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n13/mode/1up"
+  },
+  {
+   "id": "c31.0023",
+   "unit": "P1.4.1",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 8). 1732 reads as 1739.",
+   "otherPassage": "and",
+   "otherReadings": [
+    [
+     "t",
+     262,
+     "and "
+    ]
+   ],
+   "otherPages": "1731, p. 8",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n13/mode/1up"
+  },
+  {
+   "id": "c31.0024",
+   "unit": "P1.4.1",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 8). 1732 reads as 1739.",
+   "otherPassage": "or",
+   "otherReadings": [
+    [
+     "t",
+     463,
+     "or "
+    ]
+   ],
+   "otherPages": "1731, p. 8",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n13/mode/1up"
+  },
+  {
+   "id": "c31.0025",
+   "unit": "P1.4.2",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the note. 1732 reads as 1739.",
+   "passage": "See Bishop Tillotson’s excellent sermon upon that text, in which that reasoning is set in a clear light.",
+   "at": [
+    [
+     "n1",
+     0,
+     104
+    ]
+   ],
+   "wholeNotes": [
+    1
+   ],
+   "otherPages": "1731, p. 9",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n14/mode/1up"
+  },
+  {
+   "id": "c31.0026",
+   "unit": "P1.4.4",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: gave pretended (1731, p. 10). 1732 reads as 1739.",
+   "passage": "pretended to give",
+   "at": [
+    [
+     "t",
+     45,
+     62
+    ]
+   ],
+   "otherPassage": "gave pretended",
+   "otherPages": "1731, p. 10",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n15/mode/1up"
+  },
+  {
+   "id": "c31.0027",
+   "unit": "P1.4.4",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: true, we should (1731, p. 10). 1732 reads as 1739.",
+   "passage": "sure, we would",
+   "at": [
+    [
+     "t",
+     460,
+     474
+    ]
+   ],
+   "otherPassage": "true, we should",
+   "otherPages": "1731, p. 10",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n15/mode/1up"
+  },
+  {
+   "id": "c31.0028",
+   "unit": "P1.4.5",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: attended to (1731, p. 10). 1732 reads as 1739.",
+   "passage": "noticed",
+   "at": [
+    [
+     "t",
+     205,
+     212
+    ]
+   ],
+   "otherPassage": "attended to",
+   "otherPages": "1731, p. 10",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n15/mode/1up"
+  },
+  {
+   "id": "c31.0029",
+   "unit": "P1.4.5",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: regard (1731, p. 10). 1732 reads as 1739.",
+   "passage": "attention",
+   "at": [
+    [
+     "t",
+     272,
+     281
+    ]
+   ],
+   "otherPassage": "regard",
+   "otherPages": "1731, p. 10",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n15/mode/1up"
+  },
+  {
+   "id": "c31.0030",
+   "unit": "P2.1.2",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 11). 1732 reads as 1739.",
+   "otherPassage": "it",
+   "otherReadings": [
+    [
+     "t",
+     342,
+     "it "
+    ]
+   ],
+   "otherPages": "1731, p. 11",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n16/mode/1up"
+  },
+  {
+   "id": "c31.0031",
+   "unit": "P2.1.3",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 12). 1732 reads as 1739.",
+   "otherPassage": "Thus",
+   "otherReadings": [
+    [
+     "t",
+     239,
+     "Thus "
+    ]
+   ],
+   "otherPages": "1731, p. 12",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n17/mode/1up"
+  },
+  {
+   "id": "c31.0032",
+   "unit": "P2.1.3",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 12). 1732 reads as 1739.",
+   "otherPassage": "thus",
+   "otherReadings": [
+    [
+     "t",
+     596,
+     "thus "
+    ]
+   ],
+   "otherPages": "1731, p. 12",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n17/mode/1up"
+  },
+  {
+   "id": "c31.0033",
+   "unit": "P2.2.1",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: in which the whole of Christianity is comprehended (1731, p. 13). 1732 reads as 1739.",
+   "passage": "of Christianity",
+   "at": [
+    [
+     "t",
+     169,
+     184
+    ]
+   ],
+   "otherPassage": "in which the whole of Christianity is comprehended",
+   "otherPages": "1731, p. 13",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n18/mode/1up"
+  },
+  {
+   "id": "c31.0034",
+   "unit": "P2.3.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: The objections raised by (1731, p. 16). 1732 reads as 1739.",
+   "passage": "All the Objections of",
+   "at": [
+    [
+     "t",
+     181,
+     202
+    ]
+   ],
+   "otherPassage": "The objections raised by",
+   "otherPages": "1731, p. 16",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n21/mode/1up"
+  },
+  {
+   "id": "c31.0035",
+   "unit": "P2.3.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: by (1731, p. 17). 1732 reads as 1739.",
+   "passage": "of",
+   "at": [
+    [
+     "t",
+     577,
+     579
+    ]
+   ],
+   "otherPassage": "by",
+   "otherPages": "1731, p. 17",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n22/mode/1up"
+  },
+  {
+   "id": "c31.0036",
+   "unit": "P2.3.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: conjointly (1731, p. 17). 1732 reads as 1739.",
+   "passage": "were united",
+   "at": [
+    [
+     "t",
+     642,
+     653
+    ]
+   ],
+   "otherPassage": "conjointly",
+   "otherPages": "1731, p. 17",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n22/mode/1up"
+  },
+  {
+   "id": "c31.0037",
+   "unit": "P2.3.3",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 17). 1732 reads as 1739.",
+   "passage": "when it",
+   "at": [
+    [
+     "t",
+     668,
+     675
+    ]
+   ],
+   "otherPages": "1731, p. 17",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n22/mode/1up"
+  },
+  {
+   "id": "c31.0038",
+   "unit": "P2.3.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: parts (1731, p. 17). 1732 reads as 1739.",
+   "passage": "part",
+   "at": [
+    [
+     "t",
+     834,
+     838
+    ]
+   ],
+   "otherPassage": "parts",
+   "otherPages": "1731, p. 17",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n22/mode/1up"
+  },
+  {
+   "id": "c31.0039",
+   "unit": "P2.4.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: instanteously (1731, p. 18). 1732 reads as 1739.",
+   "passage": "instantaneously",
+   "at": [
+    [
+     "t",
+     470,
+     485
+    ]
+   ],
+   "otherPassage": "instanteously",
+   "otherPages": "1731, p. 18",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n23/mode/1up"
+  },
+  {
+   "id": "c31.0040",
+   "unit": "P2.4.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: 12 (1731, p. 18). 1732 reads as 1739.",
+   "passage": "32",
+   "at": [
+    [
+     "n0",
+     164,
+     166
+    ]
+   ],
+   "otherPassage": "12",
+   "otherPages": "1731, p. 18",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n23/mode/1up"
+  },
+  {
+   "id": "c31.0041",
+   "unit": "P2.6.1",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph and its note (1731, p. 20). 1732 reads as 1739.",
+   "passage": "Add to these three, the promise of assistance to all those who being convinced of the truth of our SAVIOUR’s doctrine and pretension; seriously set themselves to reform every evil habit; and to improve daily in virtue and goodness.It was necessary that the Apostles, who were, after our SAVIOUR’s ascension, to preach and promulgate his doctrine, should have an extraordinary  assistance; the gift of tongues; the power of healing diseases; and of raising from the dead. And accordingly we have already seen that all necessary power and assistance was actually given to them. So that the effusion of gifts upon them at Pentecoste; their bold and undaunted perseverance in spight of all opposition; their heroic sufferings; and all the extraordinary works they performed; were an infringible proof and confirmation of our SAVIOUR’s ability to bestow every virtue, every quality, every degree of power: and at the same time of his veracity and faithfulness, that he would not fail to fulfil all that he had promised. And consequently were an indisputable argument of the truth of all his doctrines; of his whole claim. A proper proof in particular of his being able to give the assistance he hath promised to Christians.",
+   "at": [
+    [
+     "t",
+     0,
+     1218
+    ],
+    [
+     "n0",
+     0,
+     125
+    ]
+   ],
+   "wholeNotes": [
+    0
+   ],
+   "otherPages": "1731, p. 20",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n25/mode/1up"
+  },
+  {
+   "id": "c31.0042",
+   "unit": "P2.6.2",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph and its note (1731, p. 20). 1732 reads as 1739.",
+   "passage": "He proffers his spirit to them who ask it. He hath said that if Christians are not remiss and slothful, but give all due pains on their part; that their endeavours shall be successful; that they should feel their irregular appetites and passions weaken apace; and the good ones gain new life and vigour every day. And more especially that they should find proper aid in time of trial; an extraordinary assistance to counterbalance the extraordinary attacks their virtue might suffer in certain circumstances from the side of pleasure and its enchantments; or distress and its terrors. And seeing he accomplished  to the full, what he promised to his Apostles; why should we doubt of his ability, or good-will to do all he undertook? He who did the greater, can he not, will he not, do the less? In short, all the courage, wisdom, sincerity, and steadiness of the Apostles; all their gifts, talents, and works, are, in the nature of things, the fittest Specimens that can possibly be imagined, of our SAVIOUR’s capacity to make good all he promised. And that no distance of time or place could make any difference, or alteration, with regard to his will or power. Samples of power to bestow a certain quality, or blessing, are certainly a proof of power to bestow it.",
+   "at": [
+    [
+     "t",
+     0,
+     1266
+    ],
+    [
+     "n0",
+     0,
+     78
+    ]
+   ],
+   "wholeNotes": [
+    0
+   ],
+   "otherPages": "1731, p. 20",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n25/mode/1up"
+  },
+  {
+   "id": "c31.0043",
+   "unit": "P2.7.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: sea (1731, p. 22). 1732 reads as 1739.",
+   "passage": "swine",
+   "at": [
+    [
+     "t",
+     1326,
+     1331
+    ]
+   ],
+   "otherPassage": "sea",
+   "otherPages": "1731, p. 22",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n27/mode/1up"
+  },
+  {
+   "id": "c31.0044",
+   "unit": "P2.7.2",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 21). 1732 reads as 1739.",
+   "passage": "And I shall be obliged to treat of that affair at more length in the second part of this Enquiry; when I come to consider the facts, and their evidence",
+   "at": [
+    [
+     "n0",
+     186,
+     337
+    ]
+   ],
+   "otherPages": "1731, p. 21",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n26/mode/1up"
+  },
+  {
+   "id": "c31.0045",
+   "unit": "P2.7.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: Matth (1731, p. 22). 1732 reads as 1739.",
+   "passage": "Math",
+   "at": [
+    [
+     "n0",
+     0,
+     4
+    ]
+   ],
+   "otherPassage": "Matth",
+   "otherPages": "1731, p. 22",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n27/mode/1up"
+  },
+  {
+   "id": "c31.0046",
+   "unit": "P2.8.3",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 23). 1732 reads as 1739.",
+   "passage": "In fine, a divine mission can be nothing else, but a certain degree of power or knowledge given of GOD; or ordered by GOD to be exerted for a certain end: such as the “ascertaining the truth of certain doctrines.” And therefore samples or experiments of power and knowledge analogous to the doctrines preached: or to the power and knowledge claimed; and proportioned likewise in quantity or number; are a proper proof of a divine mission; if power or knowledge can in any case be evidenced by samples, or experiments. And sure, as has been said, there can be no other way of shewing power, or knowledge, but by giving certain specimens of it.",
+   "at": [
+    [
+     "t",
+     0,
+     642
+    ]
+   ],
+   "otherPages": "1731, p. 23",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n28/mode/1up"
+  },
+  {
+   "id": "c31.0047",
+   "unit": "P2.8.4",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: make a separate question of the pretended mission; and enquire (1731, p. 23). 1732 reads as 1739.",
+   "passage": "enquire yet more particularly",
+   "at": [
+    [
+     "t",
+     53,
+     82
+    ]
+   ],
+   "otherPassage": "make a separate question of the pretended mission; and enquire",
+   "otherPages": "1731, p. 23",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n28/mode/1up"
+  },
+  {
+   "id": "c31.0048",
+   "unit": "P2.8.4",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 24). 1732 reads as 1739.",
+   "otherPassage": "a plain",
+   "otherReadings": [
+    [
+     "t",
+     383,
+     "a plain "
+    ]
+   ],
+   "otherPages": "1731, p. 24",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n29/mode/1up"
+  },
+  {
+   "id": "c31.0049",
+   "unit": "P2.8.7",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 25). 1732 reads as 1739.",
+   "passage": "In like manner he proffers assistance to the virtuous; and at the same time shewed his ability to confer every good quality when at a distance, as well as when present",
+   "at": [
+    [
+     "t",
+     2031,
+     2198
+    ]
+   ],
+   "otherPages": "1731, p. 25",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n30/mode/1up"
+  },
+  {
+   "id": "c31.0050",
+   "unit": "P2.8.8",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 26). 1732 reads as 1739.",
+   "otherPassage": "the limits of our natural reason, and",
+   "otherReadings": [
+    [
+     "t",
+     235,
+     "the limits of our natural reason, and "
+    ]
+   ],
+   "otherPages": "1731, p. 26",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n31/mode/1up"
+  },
+  {
+   "id": "c31.0051",
+   "unit": "P2.8.8",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: it (1731, p. 26). 1732 reads as 1739.",
+   "passage": "natural reason",
+   "at": [
+    [
+     "t",
+     299,
+     313
+    ]
+   ],
+   "otherPassage": "it",
+   "otherPages": "1731, p. 26",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n31/mode/1up"
+  },
+  {
+   "id": "c31.0052",
+   "unit": "P2.8.9",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: these only (1731, p. 26). 1732 reads as 1739.",
+   "passage": "such",
+   "at": [
+    [
+     "t",
+     346,
+     350
+    ]
+   ],
+   "otherPassage": "these only",
+   "otherPages": "1731, p. 26",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n31/mode/1up"
+  },
+  {
+   "id": "c31.0053",
+   "unit": "P2.8.9",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: common reason tells us (1731, p. 26). 1732 reads as 1739.",
+   "passage": "we all know",
+   "at": [
+    [
+     "t",
+     431,
+     442
+    ]
+   ],
+   "otherPassage": "common reason tells us",
+   "otherPages": "1731, p. 26",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n31/mode/1up"
+  },
+  {
+   "id": "c31.0054",
+   "unit": "P2.8.9",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "Not in the 1731 text: 1731 has these words as a note (1731, p. 26): We must reason concerning the proper credentials, or evidences of testimony, in every case the same way; in this just as in any other. 1732 reads as 1739.",
+   "passage": "We must reason concerning the proper credentials, or evidence of testimony, in every case the same way: in this just as in any other",
+   "at": [
+    [
+     "t",
+     920,
+     1052
+    ]
+   ],
+   "otherPages": "1731, p. 26",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n31/mode/1up",
+   "otherPassage": "We must reason concerning the proper credentials, or evidences of testimony, in every case the same way; in this just as in any other."
+  },
+  {
+   "id": "c31.0055",
+   "unit": "P2.9.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: to (1731, p. 27). 1732 reads as 1739.",
+   "passage": "or",
+   "at": [
+    [
+     "t",
+     541,
+     543
+    ]
+   ],
+   "otherPassage": "to",
+   "otherPages": "1731, p. 27",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n32/mode/1up"
+  },
+  {
+   "id": "c31.0056",
+   "unit": "P2.9.2",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 28). 1732 reads as 1739.",
+   "passage": "That the vitious are to be punished in the life to come; and the virtuous to be assisted in their serious endeavours here; and made perfect in virtue and happiness hereafter",
+   "at": [
+    [
+     "t",
+     829,
+     1002
+    ]
+   ],
+   "otherPages": "1731, p. 28",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n33/mode/1up"
+  },
+  {
+   "id": "c31.0057",
+   "unit": "P2.9.2",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 28). 1732 reads as 1739.",
+   "passage": "There is nothing in the christian doctrine that has not a relation to a future state, as its main end and scope",
+   "at": [
+    [
+     "t",
+     1154,
+     1265
+    ]
+   ],
+   "otherPages": "1731, p. 28",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n33/mode/1up"
+  },
+  {
+   "id": "c31.0058",
+   "unit": "P2.9.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: a (1731, p. 28). 1732 reads as 1739.",
+   "passage": "the",
+   "at": [
+    [
+     "t",
+     1379,
+     1382
+    ]
+   ],
+   "otherPassage": "a",
+   "otherPages": "1731, p. 28",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n33/mode/1up"
+  },
+  {
+   "id": "c31.0059",
+   "unit": "P2.9.2",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the note. 1732 reads as 1739.",
+   "passage": "The Apostles in all their discourses, and the Fathers in all their apologies, insist upon the resurrection as the principal doctrine of Christianity: the great end and purpose of christian preaching.",
+   "at": [
+    [
+     "n2",
+     0,
+     199
+    ]
+   ],
+   "wholeNotes": [
+    2
+   ],
+   "otherPages": "1731, p. 28",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n33/mode/1up"
+  },
+  {
+   "id": "c31.0060",
+   "unit": "P2.9.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: much intrusted in the certain knowledge of (1731, p. 28). 1732 reads as 1739.",
+   "passage": "obliged to know",
+   "at": [
+    [
+     "t",
+     261,
+     276
+    ]
+   ],
+   "otherPassage": "much intrusted in the certain knowledge of",
+   "otherPages": "1731, p. 28",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n33/mode/1up"
+  },
+  {
+   "id": "c31.0061",
+   "unit": "P2.9.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: certainly to determine and define (1731, p. 28). 1732 reads as 1739.",
+   "passage": "to determine",
+   "at": [
+    [
+     "t",
+     537,
+     549
+    ]
+   ],
+   "otherPassage": "certainly to determine and define",
+   "otherPages": "1731, p. 28",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n33/mode/1up"
+  },
+  {
+   "id": "c31.0062",
+   "unit": "P2.9.4",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: spight (1731, p. 29). 1732 reads as 1739.",
+   "passage": "spite",
+   "at": [
+    [
+     "t",
+     362,
+     367
+    ]
+   ],
+   "otherPassage": "spight",
+   "otherPages": "1731, p. 29",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n34/mode/1up"
+  },
+  {
+   "id": "c31.0063",
+   "unit": "P2.9.4",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 29). 1732 reads as 1739.",
+   "passage": "and to assist and prosper our earnest aims in the pursuit and study of virtue",
+   "at": [
+    [
+     "t",
+     569,
+     646
+    ]
+   ],
+   "otherPages": "1731, p. 29",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n34/mode/1up"
+  },
+  {
+   "id": "c31.0064",
+   "unit": "P2.9.4",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: persuade (1731, p. 29). 1732 reads as 1739.",
+   "passage": "perswade",
+   "at": [
+    [
+     "t",
+     779,
+     787
+    ]
+   ],
+   "otherPassage": "persuade",
+   "otherPages": "1731, p. 29",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n34/mode/1up"
+  },
+  {
+   "id": "c31.0065",
+   "unit": "P2.9.6",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: methods (1731, p. 29). 1732 reads as 1739.",
+   "passage": "method",
+   "at": [
+    [
+     "t",
+     137,
+     143
+    ]
+   ],
+   "otherPassage": "methods",
+   "otherPages": "1731, p. 29",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n34/mode/1up"
+  },
+  {
+   "id": "c31.0066",
+   "unit": "P2.9.6",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: curb affection and (1731, p. 30). 1732 reads as 1739.",
+   "passage": "reprove every vitious affection",
+   "at": [
+    [
+     "t",
+     1016,
+     1047
+    ]
+   ],
+   "otherPassage": "curb affection and",
+   "otherPages": "1731, p. 30",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n35/mode/1up"
+  },
+  {
+   "id": "c31.0067",
+   "unit": "P2.10.1",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 30). 1732 reads as 1739.",
+   "otherPassage": "three",
+   "otherReadings": [
+    [
+     "t",
+     162,
+     "three "
+    ]
+   ],
+   "otherPages": "1731, p. 30",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n35/mode/1up"
+  },
+  {
+   "id": "c31.0068",
+   "unit": "P2.10.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: then (1731, p. 31). 1732 reads as 1739.",
+   "passage": "therefore",
+   "at": [
+    [
+     "t",
+     386,
+     395
+    ]
+   ],
+   "otherPassage": "then",
+   "otherPages": "1731, p. 31",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n36/mode/1up"
+  },
+  {
+   "id": "c31.0069",
+   "unit": "P2.10.6",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: asked (1731, p. 33). 1732 reads as 1739.",
+   "passage": "ask’d",
+   "at": [
+    [
+     "t",
+     483,
+     488
+    ]
+   ],
+   "otherPassage": "asked",
+   "otherPages": "1731, p. 33",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n38/mode/1up"
+  },
+  {
+   "id": "c31.0070",
+   "unit": "P2.10.6",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 33). 1732 reads as 1739.",
+   "passage": "some of",
+   "at": [
+    [
+     "t",
+     609,
+     616
+    ]
+   ],
+   "otherPages": "1731, p. 33",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n38/mode/1up"
+  },
+  {
+   "id": "c31.0071",
+   "unit": "P2.10.7",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: absurdam (1731, p. 33). 1732 reads as 1739.",
+   "passage": "absurdum",
+   "at": [
+    [
+     "t",
+     1047,
+     1055
+    ]
+   ],
+   "otherPassage": "absurdam",
+   "otherPages": "1731, p. 33",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n38/mode/1up"
+  },
+  {
+   "id": "c31.0072",
+   "unit": "P2.10.7",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 34). 1732 reads as 1739.",
+   "otherPassage": "unhappily",
+   "otherReadings": [
+    [
+     "t",
+     1228,
+     "unhappily "
+    ]
+   ],
+   "otherPages": "1731, p. 34",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n39/mode/1up"
+  },
+  {
+   "id": "c31.0073",
+   "unit": "P2.10.7",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: suffered (1731, p. 34). 1732 reads as 1739.",
+   "passage": "suffer’d",
+   "at": [
+    [
+     "t",
+     1305,
+     1313
+    ]
+   ],
+   "otherPassage": "suffered",
+   "otherPages": "1731, p. 34",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n39/mode/1up"
+  },
+  {
+   "id": "c31.0074",
+   "unit": "P2.10.7",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: But (1731, p. 34). 1732 reads as 1739.",
+   "passage": "Yet",
+   "at": [
+    [
+     "t",
+     1334,
+     1337
+    ]
+   ],
+   "otherPassage": "But",
+   "otherPages": "1731, p. 34",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n39/mode/1up"
+  },
+  {
+   "id": "c31.0075",
+   "unit": "P2.10.7",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: these (1731, p. 34). 1732 reads as 1739.",
+   "passage": "all",
+   "at": [
+    [
+     "t",
+     1509,
+     1512
+    ]
+   ],
+   "otherPassage": "these",
+   "otherPages": "1731, p. 34",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n39/mode/1up"
+  },
+  {
+   "id": "c31.0076",
+   "unit": "P2.10.7",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 34). 1732 reads as 1739.",
+   "otherPassage": "of the schools",
+   "otherReadings": [
+    [
+     "t",
+     1547,
+     "of the schools "
+    ]
+   ],
+   "otherPages": "1731, p. 34",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n39/mode/1up"
+  },
+  {
+   "id": "c31.0077",
+   "unit": "P2.10.7",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: through (1731, p. 34). 1732 reads as 1739.",
+   "passage": "thro",
+   "at": [
+    [
+     "t",
+     1654,
+     1658
+    ]
+   ],
+   "otherPassage": "through",
+   "otherPages": "1731, p. 34",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n39/mode/1up"
+  },
+  {
+   "id": "c31.0078",
+   "unit": "P2.10.7",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: are soon dispelled (1731, p. 34). 1732 reads as 1739.",
+   "passage": "evanish",
+   "at": [
+    [
+     "t",
+     1675,
+     1682
+    ]
+   ],
+   "otherPassage": "are soon dispelled",
+   "otherPages": "1731, p. 34",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n39/mode/1up"
+  },
+  {
+   "id": "c31.0079",
+   "unit": "P2.10.8",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 34). 1732 reads as 1739.",
+   "passage": "therefore in this way of handling the question concerning the connexion betwixt the works and the doctrines of our SAVIOUR",
+   "at": [
+    [
+     "t",
+     461,
+     583
+    ]
+   ],
+   "otherPages": "1731, p. 34",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n39/mode/1up"
+  },
+  {
+   "id": "c31.0080",
+   "unit": "P2.10.10",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 35). 1732 reads as 1739.",
+   "passage": "Nor would I have dwelt so long upon this argument; had ever the works of our SAVIOUR been considered in this light, by any writer upon the subject that I have seen",
+   "at": [
+    [
+     "t",
+     541,
+     704
+    ]
+   ],
+   "otherPages": "1731, p. 35",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n40/mode/1up"
+  },
+  {
+   "id": "c31.0081",
+   "unit": "P3.1.2",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 36). 1732 reads as 1739.",
+   "passage": "of divine approbation",
+   "at": [
+    [
+     "t",
+     292,
+     313
+    ]
+   ],
+   "otherPages": "1731, p. 36",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n41/mode/1up"
+  },
+  {
+   "id": "c31.0082",
+   "unit": "P3.1.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: what the (1731, p. 37). 1732 reads as 1739.",
+   "passage": "certain",
+   "at": [
+    [
+     "t",
+     193,
+     200
+    ]
+   ],
+   "otherPassage": "what the",
+   "otherPages": "1731, p. 37",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n42/mode/1up"
+  },
+  {
+   "id": "c31.0083",
+   "unit": "P3.1.3",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 37). 1732 reads as 1739.",
+   "otherPassage": "are",
+   "otherReadings": [
+    [
+     "t",
+     236,
+     "are "
+    ]
+   ],
+   "otherPages": "1731, p. 37",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n42/mode/1up"
+  },
+  {
+   "id": "c31.0084",
+   "unit": "P3.1.4",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: works (1731, p. 37). 1732 reads as 1739.",
+   "passage": "proper signs",
+   "at": [
+    [
+     "t",
+     603,
+     615
+    ]
+   ],
+   "otherPassage": "works",
+   "otherPages": "1731, p. 37",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n42/mode/1up"
+  },
+  {
+   "id": "c31.0085",
+   "unit": "P3.1.5",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: one (1731, p. 38). 1732 reads as 1739.",
+   "passage": "disposition",
+   "at": [
+    [
+     "t",
+     203,
+     214
+    ]
+   ],
+   "otherPassage": "one",
+   "otherPages": "1731, p. 38",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n43/mode/1up"
+  },
+  {
+   "id": "c31.0086",
+   "unit": "P3.1.5",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: assurances (1731, p. 38). 1732 reads as 1739.",
+   "passage": "a full view",
+   "at": [
+    [
+     "t",
+     782,
+     793
+    ]
+   ],
+   "otherPassage": "assurances",
+   "otherPages": "1731, p. 38",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n43/mode/1up"
+  },
+  {
+   "id": "c31.0087",
+   "unit": "P3.1.5",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: go (1731, p. 38). 1732 reads as 1739.",
+   "passage": "reaches",
+   "at": [
+    [
+     "t",
+     849,
+     856
+    ]
+   ],
+   "otherPassage": "go",
+   "otherPages": "1731, p. 38",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n43/mode/1up"
+  },
+  {
+   "id": "c31.0088",
+   "unit": "P3.1.5",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: Vol (1731, p. 38). 1732 reads as 1739.",
+   "passage": "Part",
+   "at": [
+    [
+     "n1",
+     32,
+     36
+    ]
+   ],
+   "otherPassage": "Vol",
+   "otherPages": "1731, p. 38",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n43/mode/1up"
+  },
+  {
+   "id": "c31.0089",
+   "unit": "P3.3.3",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 41). 1732 reads as 1739.",
+   "passage": "Tis the full and perfect knowledge of truth, order, and beauty; together with the unchangeable love of it; and power incontroulable to execute his design, that render a being all perfect. And because the whole of things, as far as we can trace it, is an uniform, consistent system, in which truth, harmony, and proportion, are exactly observed; and in which all works towards the general good; justly may we conclude, that the author of it is a GOD of truth and order; infinitely wise and good; as well as almighty. And that the further we are able to pry into his government, by all our searching, the more we shall be charmed with its beauty, goodness, and perfection. And to suppose GOD acting inconsistently, or departing from truth and order: infinite truth and wisdom having recourse to chicanery and fraud; and acting the impostor; is a contradiction in terms. And what can possibly be called acting contrary to truth; or using fraudulent, deceitful measures; if giving all the marks of approbation, favour, and protection, to a lying deceiver, that can be given to a Divine Mission, is not really so",
+   "at": [
+    [
+     "t",
+     128,
+     1235
+    ]
+   ],
+   "otherPages": "1731, p. 41",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n46/mode/1up"
+  },
+  {
+   "id": "c31.0090",
+   "unit": "P3.4.1",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: superior (1731, p. 41). 1732 reads as 1739.",
+   "passage": "superiour",
+   "at": [
+    [
+     "t",
+     31,
+     40
+    ]
+   ],
+   "otherPassage": "superior",
+   "otherPages": "1731, p. 41",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n46/mode/1up"
+  },
+  {
+   "id": "c31.0091",
+   "unit": "P3.4.1",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 41). 1732 reads as 1739.",
+   "otherPassage": "a good preacher, or",
+   "otherReadings": [
+    [
+     "t",
+     160,
+     "a good preacher, or "
+    ]
+   ],
+   "otherPages": "1731, p. 41",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n46/mode/1up"
+  },
+  {
+   "id": "c31.0092",
+   "unit": "P3.4.1",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 41). 1732 reads as 1739.",
+   "otherPassage": "his mission, upon an appeal to GOD for these very signs and evidences of",
+   "otherReadings": [
+    [
+     "t",
+     212,
+     "his mission, upon an appeal to GOD for these very signs and evidences of "
+    ]
+   ],
+   "otherPages": "1731, p. 41",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n46/mode/1up"
+  },
+  {
+   "id": "c31.0093",
+   "unit": "P3.4.1",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: preacher (1731, p. 41). 1732 reads as 1739.",
+   "passage": "extraordinary teacher",
+   "at": [
+    [
+     "t",
+     394,
+     415
+    ]
+   ],
+   "otherPassage": "preacher",
+   "otherPages": "1731, p. 41",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n46/mode/1up"
+  },
+  {
+   "id": "c31.0094",
+   "unit": "P3.4.1",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: we cannot possibly conceive more natural signs of the divine approbation; nor indeed any other way by which GOD can testify his authority and approbation. If the (1731, p. 41). 1732 reads as 1739.",
+   "passage": "therefore if an",
+   "at": [
+    [
+     "t",
+     498,
+     513
+    ]
+   ],
+   "otherPassage": "we cannot possibly conceive more natural signs of the divine approbation; nor indeed any other way by which GOD can testify his authority and approbation. If the",
+   "otherPages": "1731, p. 41",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n46/mode/1up"
+  },
+  {
+   "id": "c31.0095",
+   "unit": "P3.4.1",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: drawn (1731, p. 41). 1732 reads as 1739.",
+   "passage": "fetch’d",
+   "at": [
+    [
+     "t",
+     530,
+     537
+    ]
+   ],
+   "otherPassage": "drawn",
+   "otherPages": "1731, p. 41",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n46/mode/1up"
+  },
+  {
+   "id": "c31.0096",
+   "unit": "P3.4.1",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 41). 1732 reads as 1739.",
+   "otherPassage": "in all times and nations",
+   "otherReadings": [
+    [
+     "t",
+     602,
+     "in all times and nations "
+    ]
+   ],
+   "otherPages": "1731, p. 41",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n46/mode/1up"
+  },
+  {
+   "id": "c31.0097",
+   "unit": "P3.4.1",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, pp. 41–43). 1732 reads as 1739.",
+   "otherPassage": "And indeed if GOD speak, or reveal himself, to mankind; what other way can we suppose or imagine him to do it? By what other evidences or tokens, but by works that demonstrate power superior to the known laws of nature, produced upon an appeal to GOD for his approbation, as signs of his approbation? If the doctrines are not consistent with our natural notions of GOD and virtue; or if the conduct of the preacher is not suitable to the claim of a divine mission; whatever the works are; however extraordinary; we have good reason to conclude there is no mission. And if there is no criterion, no certain mark neither in the doctrines themselves, nor the behaviour of the preacher, by which the falshood of the claim can be known: GOD being always superior to all created agents, can easily refute the daring impudent pretender. And therefore when the conduct of the preacher, and the doctrines themselves are in every respect consistent with our justest notions of GOD and virtue; signs of power superior to the laws of nature, must be held as signs of the divine approbation, to prove which they are produced without any controul. These signs demonstrate the approbation of some being superior to man, and the laws of nature. They are marks or samples of such power. And when the divine mission in such a case is asserted, there is not the least reason to suspect that there is no mission. Nay, when these very signs of supernatural power, which GOD is called upon by the preacher to produce; or allow to be produced, to vouch his approbation; are actually produced: GOD, by these signs, declares, speaks aloud, as it were, his consent. At least it must be said, that he refuses not his approbation; because he does not controul, check, or contradict, the pretender: but on the contrary, allows him to give all the evidences that can possibly be imagined, of the truth of his pretension. And in this case, we may safely argue, That approbation not refused, is given. For it is only the refusal, by thwarting, or opposing the pretender, that can evidence it's not being granted. Signs of the divine approbation being given, which are assignable to GOD, must be assigned to GOD",
+   "otherReadings": [
+    [
+     "t",
+     616,
+     " And indeed if GOD speak, or reveal himself, to mankind; what other way can we suppose or imagine him to do it? By what other evidences or tokens, but by works that demonstrate power superior to the known laws of nature, produced upon an appeal to GOD for his approbation, as signs of his approbation? If the doctrines are not consistent with our natural notions of GOD and virtue; or if the conduct of the preacher is not suitable to the claim of a divine mission; whatever the works are; however extraordinary; we have good reason to conclude there is no mission. And if there is no criterion, no certain mark neither in the doctrines themselves, nor the behaviour of the preacher, by which the falshood of the claim can be known: GOD being always superior to all created agents, can easily refute the daring impudent pretender. And therefore when the conduct of the preacher, and the doctrines themselves are in every respect consistent with our justest notions of GOD and virtue; signs of power superior to the laws of nature, must be held as signs of the divine approbation, to prove which they are produced without any controul. These signs demonstrate the approbation of some being superior to man, and the laws of nature. They are marks or samples of such power. And when the divine mission in such a case is asserted, there is not the least reason to suspect that there is no mission. Nay, when these very signs of supernatural power, which GOD is called upon by the preacher to produce; or allow to be produced, to vouch his approbation; are actually produced: GOD, by these signs, declares, speaks aloud, as it were, his consent. At least it must be said, that he refuses not his approbation; because he does not controul, check, or contradict, the pretender: but on the contrary, allows him to give all the evidences that can possibly be imagined, of the truth of his pretension. And in this case, we may safely argue, That approbation not refused, is given. For it is only the refusal, by thwarting, or opposing the pretender, that can evidence it's not being granted. Signs of the divine approbation being given, which are assignable to GOD, must be assigned to GOD"
+    ]
+   ],
+   "otherPages": "1731, pp. 41–43",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n46/mode/1up"
+  },
+  {
+   "id": "c31.0098",
+   "unit": "P3.4.1",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: ancient (1731, p. 41). 1732 reads as 1739.",
+   "passage": "antient",
+   "at": [
+    [
+     "n0",
+     36,
+     43
+    ]
+   ],
+   "otherPassage": "ancient",
+   "otherPages": "1731, p. 41",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n46/mode/1up"
+  },
+  {
+   "id": "c31.0099",
+   "unit": "P3.4.1",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 41). 1732 reads as 1739.",
+   "passage": "&c",
+   "at": [
+    [
+     "n0",
+     222,
+     224
+    ]
+   ],
+   "otherPages": "1731, p. 41",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n46/mode/1up"
+  },
+  {
+   "id": "c31.0100",
+   "unit": "P3.4.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: what ground can there be (1731, p. 43). 1732 reads as 1739.",
+   "passage": "there can be no ground",
+   "at": [
+    [
+     "t",
+     93,
+     115
+    ]
+   ],
+   "otherPassage": "what ground can there be",
+   "otherPages": "1731, p. 43",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n48/mode/1up"
+  },
+  {
+   "id": "c31.0101",
+   "unit": "P3.4.2",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 43). 1732 reads as 1739.",
+   "passage": "that",
+   "at": [
+    [
+     "t",
+     163,
+     167
+    ]
+   ],
+   "otherPages": "1731, p. 43",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n48/mode/1up"
+  },
+  {
+   "id": "c31.0102",
+   "unit": "P3.4.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: risk (1731, p. 43). 1732 reads as 1739.",
+   "passage": "risque",
+   "at": [
+    [
+     "t",
+     278,
+     284
+    ]
+   ],
+   "otherPassage": "risk",
+   "otherPages": "1731, p. 43",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n48/mode/1up"
+  },
+  {
+   "id": "c31.0103",
+   "unit": "P3.4.2",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 43). 1732 reads as 1739.",
+   "otherPassage": "yet",
+   "otherReadings": [
+    [
+     "t",
+     345,
+     "yet "
+    ]
+   ],
+   "otherPages": "1731, p. 43",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n48/mode/1up"
+  },
+  {
+   "id": "c31.0104",
+   "unit": "P3.4.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: us (1731, p. 43). 1732 reads as 1739.",
+   "passage": "we",
+   "at": [
+    [
+     "t",
+     411,
+     413
+    ]
+   ],
+   "otherPassage": "us",
+   "otherPages": "1731, p. 43",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n48/mode/1up"
+  },
+  {
+   "id": "c31.0105",
+   "unit": "P3.4.2",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 43). 1732 reads as 1739.",
+   "passage": "that he",
+   "at": [
+    [
+     "t",
+     485,
+     492
+    ]
+   ],
+   "otherPages": "1731, p. 43",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n48/mode/1up"
+  },
+  {
+   "id": "c31.0106",
+   "unit": "P3.4.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: himself to (1731, p. 43). 1732 reads as 1739.",
+   "passage": "and ruin",
+   "at": [
+    [
+     "t",
+     511,
+     519
+    ]
+   ],
+   "otherPassage": "himself to",
+   "otherPages": "1731, p. 43",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n48/mode/1up"
+  },
+  {
+   "id": "c31.0107",
+   "unit": "P3.4.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: just (1731, p. 43). 1732 reads as 1739.",
+   "passage": "true",
+   "at": [
+    [
+     "t",
+     553,
+     557
+    ]
+   ],
+   "otherPassage": "just",
+   "otherPages": "1731, p. 43",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n48/mode/1up"
+  },
+  {
+   "id": "c31.0108",
+   "unit": "P3.4.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: is (1731, p. 43). 1732 reads as 1739.",
+   "passage": "to be",
+   "at": [
+    [
+     "t",
+     601,
+     606
+    ]
+   ],
+   "otherPassage": "is",
+   "otherPages": "1731, p. 43",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n48/mode/1up"
+  },
+  {
+   "id": "c31.0109",
+   "unit": "P3.4.2",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 43). 1732 reads as 1739.",
+   "passage": "then",
+   "at": [
+    [
+     "t",
+     647,
+     651
+    ]
+   ],
+   "otherPages": "1731, p. 43",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n48/mode/1up"
+  },
+  {
+   "id": "c31.0110",
+   "unit": "P3.4.2",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 43). 1732 reads as 1739.",
+   "otherPassage": "possibly",
+   "otherReadings": [
+    [
+     "t",
+     687,
+     "possibly "
+    ]
+   ],
+   "otherPages": "1731, p. 43",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n48/mode/1up"
+  },
+  {
+   "id": "c31.0111",
+   "unit": "P3.4.2",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 43). 1732 reads as 1739.",
+   "otherPassage": "really",
+   "otherReadings": [
+    [
+     "t",
+     779,
+     "really "
+    ]
+   ],
+   "otherPages": "1731, p. 43",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n48/mode/1up"
+  },
+  {
+   "id": "c31.0112",
+   "unit": "P3.4.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: performed (1731, p. 43). 1732 reads as 1739.",
+   "passage": "wrought",
+   "at": [
+    [
+     "t",
+     876,
+     883
+    ]
+   ],
+   "otherPassage": "performed",
+   "otherPages": "1731, p. 43",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n48/mode/1up"
+  },
+  {
+   "id": "c31.0113",
+   "unit": "P3.4.2",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 43). 1732 reads as 1739.",
+   "passage": "And thus",
+   "at": [
+    [
+     "t",
+     913,
+     921
+    ]
+   ],
+   "otherPages": "1731, p. 43",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n48/mode/1up"
+  },
+  {
+   "id": "c31.0114",
+   "unit": "P3.4.2",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 43). 1732 reads as 1739.",
+   "otherPassage": "much",
+   "otherReadings": [
+    [
+     "t",
+     935,
+     "much "
+    ]
+   ],
+   "otherPages": "1731, p. 43",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n48/mode/1up"
+  },
+  {
+   "id": "c31.0115",
+   "unit": "P3.4.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: somewhere, in proof of his mission. in this manner (1731, p. 43). 1732 reads as 1739.",
+   "passage": "to prove his mission",
+   "at": [
+    [
+     "t",
+     973,
+     993
+    ]
+   ],
+   "otherPassage": "somewhere, in proof of his mission. in this manner",
+   "otherPages": "1731, p. 43",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n48/mode/1up"
+  },
+  {
+   "id": "c31.0116",
+   "unit": "P3.4.3",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 44). 1732 reads as 1739.",
+   "passage": "And therefore",
+   "at": [
+    [
+     "t",
+     0,
+     13
+    ]
+   ],
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0117",
+   "unit": "P3.4.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: before (1731, p. 44). 1732 reads as 1739.",
+   "passage": "already",
+   "at": [
+    [
+     "t",
+     135,
+     142
+    ]
+   ],
+   "otherPassage": "before",
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0118",
+   "unit": "P3.4.3",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 44). 1732 reads as 1739.",
+   "passage": "in their tendency",
+   "at": [
+    [
+     "t",
+     198,
+     215
+    ]
+   ],
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0119",
+   "unit": "P3.4.3",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 44). 1732 reads as 1739.",
+   "passage": "indisputable",
+   "at": [
+    [
+     "t",
+     236,
+     248
+    ]
+   ],
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0120",
+   "unit": "P3.4.3",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 44). 1732 reads as 1739.",
+   "otherPassage": "and",
+   "otherReadings": [
+    [
+     "t",
+     291,
+     "and "
+    ]
+   ],
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0121",
+   "unit": "P3.4.3",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 44). 1732 reads as 1739.",
+   "passage": "to",
+   "at": [
+    [
+     "t",
+     341,
+     343
+    ]
+   ],
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0122",
+   "unit": "P3.4.3",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 44). 1732 reads as 1739.",
+   "passage": "and are samples of the power claimed and the doctrines asserted",
+   "at": [
+    [
+     "t",
+     364,
+     427
+    ]
+   ],
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0123",
+   "unit": "P3.4.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: think (1731, p. 44). 1732 reads as 1739.",
+   "passage": "rather imagine, that",
+   "at": [
+    [
+     "t",
+     460,
+     480
+    ]
+   ],
+   "otherPassage": "think",
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0124",
+   "unit": "P3.4.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: the teacher (1731, p. 44). 1732 reads as 1739.",
+   "passage": "if the preacher",
+   "at": [
+    [
+     "t",
+     594,
+     609
+    ]
+   ],
+   "otherPassage": "the teacher",
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0125",
+   "unit": "P3.4.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: good intention and generosity (1731, p. 44). 1732 reads as 1739.",
+   "passage": "generosity and benevolence",
+   "at": [
+    [
+     "t",
+     634,
+     660
+    ]
+   ],
+   "otherPassage": "good intention and generosity",
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0126",
+   "unit": "P3.4.3",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 44). 1732 reads as 1739.",
+   "passage": "divine order or",
+   "at": [
+    [
+     "t",
+     704,
+     719
+    ]
+   ],
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0127",
+   "unit": "P3.4.3",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 44). 1732 reads as 1739.",
+   "passage": "no",
+   "at": [
+    [
+     "t",
+     770,
+     772
+    ]
+   ],
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0128",
+   "unit": "P3.4.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: refuse (1731, p. 44). 1732 reads as 1739.",
+   "passage": "reject",
+   "at": [
+    [
+     "t",
+     794,
+     800
+    ]
+   ],
+   "otherPassage": "refuse",
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0129",
+   "unit": "P3.4.3",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 44). 1732 reads as 1739.",
+   "otherPassage": "must",
+   "otherReadings": [
+    [
+     "t",
+     844,
+     "must "
+    ]
+   ],
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0130",
+   "unit": "P3.4.3",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 44). 1732 reads as 1739.",
+   "passage": "deemed",
+   "at": [
+    [
+     "t",
+     937,
+     943
+    ]
+   ],
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0131",
+   "unit": "P3.4.3",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 44). 1732 reads as 1739.",
+   "passage": "if a teacher has all the power and knowledge that is  requisite, in order to the giving us certain information: and at the same time gives sufficient evidence of his honesty and candor; there can be no ground to mistrust him",
+   "at": [
+    [
+     "t",
+     968,
+     1192
+    ]
+   ],
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0132",
+   "unit": "P3.4.4",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 44). 1732 reads as 1739.",
+   "passage": "But further, if the doctrines preached are not consistent with our natural notions of GOD and virtue; or if the conduct of the preacher is not suitable to the claim of a divine mission; whatever the works are, we have good reason to conclude, that there is no mission. In that case the cheat is manifest. Common sense may easily see through the mask, and discern the imposture.",
+   "at": [
+    [
+     "t",
+     0,
+     377
+    ]
+   ],
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0133",
+   "unit": "P3.4.5",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 44). 1732 reads as 1739.",
+   "passage": "And if there is no criterion, no certain mark neither in the doctrines themselves, nor the works, nor the behaviour of the preacher, by which the falshood of the claim can be known: GOD being superior to all created agents, can easily refute and baffle the daring, impudent pretender.And therefore when the conduct of the preacher, and the doctrines themselves are in every respect consistent with our justest notions of GOD and virtue; signs of power superior to the laws of nature, which are samples of the power claimed, and of the doctrines taught; must be held as signs of the divine approbation, to prove which they are produced without any controul. Such works are justly assignable, if not to the immediate hand and operation of GOD himself, at least to his order and mission. Nor can any shadow of reason be alleged why they are not: no circumstance being wanting in them that could render any works more so. At least  it must be said, that in such a case GOD refuses not his approbation, because he does not check or contradict the pretender. And in such circumstances we may safely argue, “That approbation not refused is given”: for it is only the refusal by thwarting or opposing the pretender, that can evidence its not being granted. Nay, when these very signs of supernatural power, which GOD is called upon by the preacher to produce, or allow to be produced, to vouch his authority and mission, are actually produced; GOD, by these signs, if they are likewise samples of the very power claimed, declares, speaks aloud, as it were, his consent and approbation. He gives the properest samples and tokens of it, that we are able to form any notion of.",
+   "at": [
+    [
+     "t",
+     0,
+     1666
+    ]
+   ],
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0134",
+   "unit": "P3.4.6",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 44). 1732 reads as 1739.",
+   "passage": "Because it is by certain supernatural appearances or signs, that the divine mission must be declared and sealed. And to us who know not the boundaries of created power, “Any supernatural effects which have all the characteristicks again and again defined, are as fit and proper signs of the divine mission, as any supernatural signs whatever can be.” They have all the marks and characters of such signs that can be required, or indeed conceived.",
+   "at": [
+    [
+     "t",
+     0,
+     446
+    ]
+   ],
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0135",
+   "unit": "P3.4.7",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 44). 1732 reads as 1739.",
+   "passage": "Such appearances, or works, demonstrate the approbation of some being superior to man, and to the laws of nature. They are marks of such an approbation, because they are marks and samples of such a power. The question therefore is only, whether they are marks of the divine approbation. And they are marks and samples of it, because GOD is appealed to; his mission and approbation is claimed; and the  works are samples of all the power claimed as GOD’s messenger, and of all the doctrines taught.",
+   "at": [
+    [
+     "t",
+     0,
+     497
+    ]
+   ],
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0136",
+   "unit": "P3.4.8",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731 has the paragraph in another form (1731, p. 44): therefore what seems to me of chief account, with regard to the signs of power, when a divine mission is claimed: is, that the signs of power, have a plain connexion with the doctrines taught; and be samples of the power and knowledge claimed as a missionary from GOD. For if there were. 1732 reads as 1739.",
+   "passage": "And a divine mission can only be ascertained by supernatural effects produced upon such an appeal; which are adequate samples of all the power claimed. For in reality, the only thing that can make any difference as to the fitness or unfitness of supernatural effects, produced without any controul or opposition, to vouch the divine approbation, is the relation or affinity, more or less, which they have to the doctrines preached, and the particular kind of power or knowledge claimed by the pretended mission. And therefore this was what always seemed to me of chief account, with regard to the signs of power, when a divine mission is claimed: the only quality indeed that is requisite to render supernatural effects proper proofs and signs of the divine approbation and mission; viz. “That the signs produced to prove a mission, have a plain connexion with the doctrines taught; and be samples of the very power and knowledge claimed as a missionary from GOD.” And I am indeed surprized, that this consideration hath never been called into the reckoning; in making up the proper evidence of a divine mission to teach and confirm certain doctrines.",
+   "at": [
+    [
+     "t",
+     0,
+     1151
+    ]
+   ],
+   "otherPassage": "therefore what seems to me of chief account, with regard to the signs of power, when a divine mission is claimed: is, that the signs of power, have a plain connexion with the doctrines taught; and be samples of the power and knowledge claimed as a missionary from GOD. For if there were.",
+   "otherPages": "1731, p. 44",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0137",
+   "unit": "P3.4.9",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731 has the paragraph in another form (1731, pp. 44–45): not, there would be very good ground to call in question the claim: it being easy to GOD to enable his messenger to give proper samples of the power he claims as his messenger. Thus, for example, if a preacher of the resurrection, should give ever so many proofs of power; but did not raise the dead; would there not be just reason to ask, But why no samples of this power to raise the dead? would it not be natural and reasonable to expect, that he would chiefly give samples and experiments of the very particular power he claimed? For that is the power chiefly in question. 1732 reads as 1739.",
+   "passage": "If the works were not of that kind and nature; one might justly call the claim in question; and ask; “But why no samples of the very power and knowledge claimed? Why signs of all supernatural power, except that particular kind of it, which the very mission  itself specially announces?” Such a defect in the signs offered would indeed be no slight ground of doubt and suspicion: it being easy to GOD to enable his messenger to give proper analogous samples of the power and knowledge he pretends to particularly, as sent by him to teach and confirm certain doctrines: and natural and reasonable to think, that it was the power and knowledge specified by the doctrines, that ought to be particularly exemplified by proper signs and experiments. Thus, for example, if a preacher of the resurrection from the dead, should give ever so many proofs of extraordinary supernatural power; but did not raise the dead; would there not be good reason to ask, But why no samples of this power to raise the dead? would it not be natural and reasonable to expect, that this would be the power he would principally choose, to exemplify by samples and experiments. The reasoning will hold equally good, with regard to any other doctrines that may be taught by a pretended messenger from GOD, and the works he produces to testify the truth of his mission and doctrines.",
+   "at": [
+    [
+     "t",
+     0,
+     1352
+    ]
+   ],
+   "otherPassage": "not, there would be very good ground to call in question the claim: it being easy to GOD to enable his messenger to give proper samples of the power he claims as his messenger. Thus, for example, if a preacher of the resurrection, should give ever so many proofs of power; but did not raise the dead; would there not be just reason to ask, But why no samples of this power to raise the dead? would it not be natural and reasonable to expect, that he would chiefly give samples and experiments of the very particular power he claimed? For that is the power chiefly in question.",
+   "otherPages": "1731, pp. 44–45",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0138",
+   "unit": "P3.4.10",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, pp. 44–45). 1732 reads as 1739.",
+   "passage": "But when the extraordinary works shew all the power and knowledge that is claimed by the mission; all is proved by experiment that is claimed: when the works are samples or experiments of the doctrines themselves, all is confirmed by experiments and samples that is asserted. And consequently the whole claim is sufficiently vouched and exemplified, Or samples of power and knowledge are not a proper evidence of power and knowledge. That is, samples of a certain quality, are not samples of that quality.",
+   "at": [
+    [
+     "t",
+     0,
+     505
+    ]
+   ],
+   "otherPages": "1731, pp. 44–45",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0139",
+   "unit": "P3.4.11",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, pp. 44–45). 1732 reads as 1739.",
+   "passage": "In one word, let any one try with himself, if he can possibly devise any other tokens, or signs, by which GOD can declare his mission and approbation of a preacher, besides supernatural effects produced to testify such a mission upon an appeal to GOD, for these very signs of his mission and approbation, which are signs and samples of all the power and knowledge claimed as a missionary, and of all the doctrines taught as such, and he will soon be convinced, “That such signs are indeed the only language by which GOD can converse, or have any communication with us mortals. The only marks or tokens by which he can manifest his will and authority. That such works are indeed, in the nature of things, proper samples or experiments of the divine approbation; or, that they have all the properties and characters, that can render supernatural effects such experiments or samples. And consequently that, according to the natural order, contexture, and language of things, and our common, natural, and necessary way of reasoning from samples and experiments in every other case, they must be referred to that end, and held as such.” Any thing that is taught us in this manner, concerning the order and connexion of things, is taught us in the very way that we learn every thing we know concerning the order and connexion of things in nature; that is, by specimen or experiment.",
+   "at": [
+    [
+     "t",
+     0,
+     1376
+    ]
+   ],
+   "otherPages": "1731, pp. 44–45",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0140",
+   "unit": "P3.5.1",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731 has the paragraph in another form (1731, pp. 44–45): If therefore the preacher, not only in the general to prove his divine mission, gives samples of great power given unto him of GOD; but also particular samples with regard to all the doctrines he teacheth; and every particular power he claims, as a divine teacher; and all this upon an appeal to GOD that he was indeed sent of him; and had power from him to work with signs to shew the divine mission and approbation; the mission is certainly proved beyond all controversy. Or a mission may be pretended to; and the most natural and likely nay the only signs of it, we can form any notion of, may accompany an impostor without any opposition or controul: That is, a divine mission cannot be proved at all; Or in other words it is impossible for GOD to instruct mankind by a mission; And that is indeed to suppose GOD strangely limited; in consequence of his own government of the world: in consequence too of a government which we can hardly reconcile with our ideas of wisdom, order, and regularity; or with what we know of the divine administration, either in the natural or the moral world. 1732 reads as 1739.",
+   "passage": "When the several branches of this argument are laid together, it shortly amounts to this:If a preacher of doctrines in themselves probable; or at least not inconsistent with our justest ideas of GOD and virtue, to prove his divine mission, not only in the general works samples of extraordinary supernatural power; but also gives particular samples of every doctrine he teaches, and of every particular kind of power or knowledge he claims, as a teacher sent of GOD; and all this upon an appeal to GOD that he was indeed sent of him; and had power from him to work such signs to shew the divine approbation; the mission is certainly proved beyond all controversy. Or a mission may be pretended to; and the most likely signs of it, we can form any notion of, may accompany an impostor without any opposition or controul: That is to say, a divine mission cannot be proved at all; whatever signs of extraordinary power are given to establish and confirm the pretension to it; in so great uncertainty are we about the Regularity or Irregularity of the divine conduct. Or in other words it is to say; That it is impossible for GOD to instruct mankind by a mission; because such are the powers he hath given to created agents; or rather such is his administration, that no certain marks can be given of it. He hath not reserved to himself any sure unquestionable signs and tokens, by  which he can make his will and pleasure known. He allows the proper, natural marks and credentials of his mission to be so abused and prostituted, that in reality we can never be certain, when there is a divine mission, or not; even tho’ all the conceivable signs, samples, or experiments of it are given that can possibly, in the nature of things, be given. And that is indeed to suppose GOD strangely limited; nay embarrassed in consequence of his own government of the world: to suppose a government which we can hardly reconcile with our ideas of wisdom, order, and regularity; or with what we know of the divine providence in the natural or moral world.",
+   "at": [
+    [
+     "t",
+     0,
+     2037
+    ]
+   ],
+   "otherPassage": "If therefore the preacher, not only in the general to prove his divine mission, gives samples of great power given unto him of GOD; but also particular samples with regard to all the doctrines he teacheth; and every particular power he claims, as a divine teacher; and all this upon an appeal to GOD that he was indeed sent of him; and had power from him to work with signs to shew the divine mission and approbation; the mission is certainly proved beyond all controversy. Or a mission may be pretended to; and the most natural and likely nay the only signs of it, we can form any notion of, may accompany an impostor without any opposition or controul: That is, a divine mission cannot be proved at all; Or in other words it is impossible for GOD to instruct mankind by a mission; And that is indeed to suppose GOD strangely limited; in consequence of his own government of the world: in consequence too of a government which we can hardly reconcile with our ideas of wisdom, order, and regularity; or with what we know of the divine administration, either in the natural or the moral world.",
+   "otherPages": "1731, pp. 44–45",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n49/mode/1up"
+  },
+  {
+   "id": "c31.0141",
+   "unit": "P3.5.2",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 45). 1732 reads as 1739.",
+   "passage": "Or to take the argument in another view, it is to say, That when all the power and knowledge that is claimed by the pretended mission, is proved by experiments analogous in kind, and proportioned in quantity and moment; all is not proved that is claimed. That when all the doctrines preached, are shewn to be true by proper and adequate samples and experiments of their truth; all that is taught is not proved. And that therefore there is something more necessary to prove a conclusion, than experiments of that conclusion.",
+   "at": [
+    [
+     "t",
+     0,
+     523
+    ]
+   ],
+   "otherPages": "1731, p. 45",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n50/mode/1up"
+  },
+  {
+   "id": "c31.0142",
+   "unit": "P3.5.3",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 45). 1732 reads as 1739.",
+   "passage": "But to set this reasoning yet, if possible, in a stronger light; let us suppose it possible that GOD may connive at a false pretension to a mission, and suffer it to be vouched by the most proper marks and tokens of a mission, for reasons incomprehensible to us; consistently however with his truth and goodness in the government of the whole. And this may be, is  all that ever was, or indeed can be said in opposition to the former reasoning from the divine veracity. Supposing therefore this possibility, let us see how the argument will stand upon that footing. All that can be meant by such a Possibility, is that for what we know it may not be inconsistent with the good of the whole, to allow such and such credentials to accompany an impostor. And in whatever case it can only be said, for what we know a thing may not be inconsistent; it may be said on the other hand with equal reason; for what we know it may not be consistent. Such a possibility amounts to no more than the not being able to determine repugnance or non-repugnance. But in the nature of the thing, there must be one or other. And therefore when neither the repugnance nor the consistency is capable of proof; the one may be, balances the other may be: and no regard is to be had to either, in judging of what really happens. Thus then in the present case, supposing neither the consistency nor the inconsistency determinable; the argument from real appearances must run thus: “The doctrines are not inconsistent with our justest notions of GOD and virtue, but on the contrary in themselves probable. The conduct of the preacher is in every respect suitable to the pretension of a divine mission. And the works are such in every respect as can possibly be required to vouch a mission; such in every article and circumstance as GOD would produce, or order to be produced, to shew his approbation, in case of a divine mission; according to all the ideas we are able to frame of proper and fit credentials to testify a mission. The works are also  proper and analogous samples of all the power and knowledge claimed by the pretended mission; or necessary to prove the truth of the doctrines taught by the missionary.” And therefore according to all appearances there is indeed a mission; there is all the proof of the mission and of the doctrines that the nature of the thing admits: and more could not possibly be done to vouch and ascertain a mission, or to establish and confirm the doctrines of the missionary. And not to judge according to appearances; or according to the natural tendency and connexion of things; upon the account of a meer may be counterpoised by a contrary may be; would certainly be absurd, and contrary to our way of reasoning in every other case.",
+   "at": [
+    [
+     "t",
+     0,
+     2748
+    ]
+   ],
+   "otherPages": "1731, p. 45",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n50/mode/1up"
+  },
+  {
+   "id": "c31.0143",
+   "unit": "P3.5.4",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 45). 1732 reads as 1739.",
+   "passage": "But perhaps, the comparing this argument with another reasoning somewhat of a kind, may help not a little to clear the matter.That in nature GOD does not multiply causes; but works always in the same uniform way; producing similar effects by similar causes, is a maxim in natural philosophy justly thought to be evident of itself; and to stand in no need of demonstration. Simplicity and uniformity are so inseparable from wisdom according to all our ideas of wisdom and perfect working. And that GOD, to serve any other purpose whatsoever; will not allow the signs and tokens of his approbation to be produced if he does not approve, seems to me as clear; and to stand as little in need of demonstration. For darkness is not more contrary to light, than encouraging and confirming error and falshood  is repugnant to truth and wisdom; if there is any certainty at all in our clearest moral ideas. And what can be called encouraging error and imposture, if giving all the marks and signs of favour, countenance, and protection, to a false pretence, that can be given to a real mission, is not so?",
+   "at": [
+    [
+     "t",
+     0,
+     1096
+    ]
+   ],
+   "otherPages": "1731, p. 45",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n50/mode/1up"
+  },
+  {
+   "id": "c31.0144",
+   "unit": "P3.5.5",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 45). 1732 reads as 1739.",
+   "passage": "But supposing it quite indeterminable, whether GOD may consistently with his wisdom in the government of the whole, multiply causes and produce like effects by very different causes; yet who would doubt, upon the account of that may be; that indeterminableness of consistency or inconsistency; to refer all like effects to the same known familiar cause, which is found to be universal as far as our examination can reach? ’Tis but judging according to appearances; and according to the nature of things, to refer all like appearances to the same known cause. And to conclude otherwise would be to judge contrary to all we see and know; contrary to what nature itself points out to us; and calls upon us, as it were, to conclude.",
+   "at": [
+    [
+     "t",
+     0,
+     728
+    ]
+   ],
+   "otherPages": "1731, p. 45",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n50/mode/1up"
+  },
+  {
+   "id": "c31.0145",
+   "unit": "P3.5.6",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 45). 1732 reads as 1739.",
+   "passage": "In like manner in the other case, supposing the indeterminableness of the consistency, or inconsistency with divine wisdom and truth, of error’s having all the marks of truth; or an impostor’s being honoured with all the marks and credentials of a divine mission: yet it is but judging according to the nature of things, to conclude a divine mission, when all the marks of a divine mission that can be conceiv’d, or desired, concur: and to conclude doctrines true, of the truth of which all the proper and requisite experiments are given, that the nature of  the thing is capable of. And to conclude otherwise would be to judge contrary to all appearances; contrary to the plain language of the facts and experiments; contrary to what the very nature and context of the affair calls, as it were, upon us to conclude.",
+   "at": [
+    [
+     "t",
+     0,
+     816
+    ]
+   ],
+   "otherPages": "1731, p. 45",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n50/mode/1up"
+  },
+  {
+   "id": "c31.0146",
+   "unit": "P3.5.7",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph and its note (1731, p. 45). 1732 reads as 1739.",
+   "passage": "I find the old objection against taking the nature of the doctrines into the consideration, revived by a late author, and great stress laid upon it: viz. “That it involves in a circle.”“Suppose, says that author, one should ask me why I regard a doctrine to day as true, which formerly I considered as indifferent; I would answer, because it is confirmed by miracles? If it is asked, why I take the miracles to be divine, (for such they must be in order to furnish a proof) I think my answer would be suitable to Mr Clarke’s principles, if I should say, because the doctrine is possible, or at least indifferent.”",
+   "at": [
+    [
+     "t",
+     0,
+     613
+    ],
+    [
+     "n0",
+     0,
+     649
+    ]
+   ],
+   "wholeNotes": [
+    0
+   ],
+   "otherPages": "1731, p. 45",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n50/mode/1up"
+  },
+  {
+   "id": "c31.0147",
+   "unit": "P3.5.8",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 45). 1732 reads as 1739.",
+   "passage": "But let any one read what Dr Clarke hath said, and he must be surprized how any one of so distinct, clear an apprehension as that author appears  to be, could possibly mistake Dr Clarke’s reasoning so widely; considering how clearly that excellent author always writes. For what the Doctor says, is to this purpose: That if the doctrine is bad, we may be sure the miracles are not of GOD. But if the doctrine is not bad, but rather good, such however as cannot be proved from principles of reason to be true; then miracles may prove its truth. But how do miracles prove the truth of such a doctrine according to the Doctor? Not because the doctrine is indifferent; which would indeed be reasoning in a circle; but because the doctrine being of itself indifferent; if any one should pretend to a mission to prove its truth; and work miracles to attest his mission; was there indeed no mission such a claim would be controuled; such miracles would be overcome and baffled as the Magicians were by Moses. Miracles then prove an indifferent doctrine to be true, because there is reason to conclude, from the divine veracity, “That if the doctrines are in themselves indifferent, miracles without controul would not attend a false pretension to a mission from GOD for teaching these doctrines.”",
+   "at": [
+    [
+     "t",
+     0,
+     1289
+    ]
+   ],
+   "otherPages": "1731, p. 45",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n50/mode/1up"
+  },
+  {
+   "id": "c31.0148",
+   "unit": "P3.5.9",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 45). 1732 reads as 1739.",
+   "passage": "That is the hinge upon which the Doctor’s argument turns. And is it a circle to say, that a thing is in itself absurd and consequently incapable of being proved by testimony? Or on the other hand to say, a thing is not absurd, and therefore may be proved by testimony? Don’t we reason in that manner every day, about pretended facts or events? we are only at pains to examine the qualities of the testimony offered to prove a thing; when it is in itself possible or not absurd. And is not the reasoning about  doctrines precisely parallel? when it is said, “Such and such doctrines are absurd, their falshood is palpable and evident; and therefore they cannot be proved to be true by any testimony?” Or when it is said, on the other hand, That such and such doctrines are not absurd in themselves, and therefore may be proved to be true by testimony of a certain sort; or attended with such and such qualities; and miracles, or certain works are necessary to render the testimony such as may be relied upon? And why then is one of two reasonings, precisely parallel, condemned as a sophistical circle; and the other constantly admitted without any scruple?",
+   "at": [
+    [
+     "t",
+     0,
+     1156
+    ]
+   ],
+   "otherPages": "1731, p. 45",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n50/mode/1up"
+  },
+  {
+   "id": "c31.0149",
+   "unit": "P3.5.10",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 45). 1732 reads as 1739.",
+   "passage": "In one word; doctrines which are in themselves consistent, that is, not absurd; tho’ they cannot be demonstrated from internal principles, or from the nature of things; may however be proved to be true by proper testimony; by a sort of extrinsick evidence: and what renders a certain extrinsick evidence credible, when a mission from GOD is claimed, is the absurdity of supposing an extrinsick evidence, so and so qualified, to attend an imposture or falshood. And there cannot possibly be any circle in such reasoning, unless in the general it is a circle to say, “There is no reason to call the possibility of the thing in question; and the testimony is unexceptionable; therefore the thing must be true.” A way of reasoning the most common, the most useful; nay, necessary in all our affairs of the greatest concernment in life.",
+   "at": [
+    [
+     "t",
+     0,
+     831
+    ]
+   ],
+   "otherPages": "1731, p. 45",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n50/mode/1up"
+  },
+  {
+   "id": "c31.0150",
+   "unit": "P3.5.11",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 45). 1732 reads as 1739.",
+   "passage": "And as there is no ground to accuse the argument, from miracles, of a circle, when it is  taken upon this footing; so there is none to be sure to charge it with that failure, when the miracles are found to be samples of all the power and knowledge claimed, as a messenger from Heaven to instruct us; or samples and experiments of all the doctrines taught, and of all the authority pretended to as a Divine Teacher. And such I think I have already proved the works of JESUS CHRIST to be, with regard to his doctrine and his pretension.",
+   "at": [
+    [
+     "t",
+     0,
+     534
+    ]
+   ],
+   "otherPages": "1731, p. 45",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n50/mode/1up"
+  },
+  {
+   "id": "c31.0151",
+   "unit": "P3.6.1",
+   "type": "dropped after 1731",
+   "otherPassage": "I would have it observed in this argument: that there is no warrant to apply any of the antient prophecies to Christ, which are not applied to him, by himself or his Apostles.",
+   "otherPages": "1731, p. 46",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n51/mode/1up",
+   "placed": false,
+   "content": "1731 has a note on this page that 1732 and 1739 drop (1731, p. 46)."
+  },
+  {
+   "id": "c31.0152",
+   "unit": "P3.6.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: alledged (1731, p. 46). 1732 reads as 1739.",
+   "passage": "antient",
+   "at": [
+    [
+     "t",
+     40,
+     47
+    ]
+   ],
+   "otherPassage": "alledged",
+   "otherPages": "1731, p. 46",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n51/mode/1up"
+  },
+  {
+   "id": "c31.0153",
+   "unit": "P3.6.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: sufficient (1731, p. 46). 1732 reads as 1739.",
+   "passage": "sufficent",
+   "at": [
+    [
+     "t",
+     666,
+     675
+    ]
+   ],
+   "otherPassage": "sufficient",
+   "otherPages": "1731, p. 46",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n51/mode/1up"
+  },
+  {
+   "id": "c31.0154",
+   "unit": "P3.6.4",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: obscure (1731, p. 47). 1732 reads as 1739.",
+   "passage": "obsure",
+   "at": [
+    [
+     "t",
+     625,
+     631
+    ]
+   ],
+   "otherPassage": "obscure",
+   "otherPages": "1731, p. 47",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n52/mode/1up"
+  },
+  {
+   "id": "c31.0155",
+   "unit": "P3.6.4",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: predidictions (1731, p. 47). 1732 reads as 1739.",
+   "passage": "predictions",
+   "at": [
+    [
+     "t",
+     750,
+     761
+    ]
+   ],
+   "otherPassage": "predidictions",
+   "otherPages": "1731, p. 47",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n52/mode/1up"
+  },
+  {
+   "id": "c31.0156",
+   "unit": "P3.6.4",
+   "type": "dropped after 1731",
+   "otherPassage": "I would likewise have it observed upon this head; that several ways of speaking among the ancient prophets, are only applied in the new testament to Christ in an allusive sense.",
+   "otherPages": "1731, p. 47",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n52/mode/1up",
+   "placed": false,
+   "content": "1731 has a note on this page that 1732 and 1739 drop (1731, p. 47)."
+  },
+  {
+   "id": "c31.0157",
+   "unit": "P3.6.4",
+   "type": "dropped after 1731",
+   "otherPassage": "This is plain from our Saviour's answer to John's message from prison.",
+   "otherPages": "1731, p. 47",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n52/mode/1up",
+   "placed": false,
+   "content": "1731 has a note on this page that 1732 and 1739 drop (1731, p. 47)."
+  },
+  {
+   "id": "c31.0158",
+   "unit": "P3.6.5",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 48). 1732 reads as 1739.",
+   "passage": "neither of which there is any reason to suspect",
+   "at": [
+    [
+     "t",
+     445,
+     492
+    ]
+   ],
+   "otherPages": "1731, p. 48",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n53/mode/1up"
+  },
+  {
+   "id": "c31.0159",
+   "unit": "P3.6.5",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 48). 1732 reads as 1739.",
+   "passage": "samples of all the power and knowledge he pretended to as our Divine Instructor; and consequently the fittest proofs and experiments,  in the nature of things, of his being sent of GOD, with all the power and authority he claimed, to instruct us in the knowledge of these doctrines which he taught: and that is all I have undertaken at present to prove",
+   "at": [
+    [
+     "t",
+     998,
+     1350
+    ]
+   ],
+   "otherPages": "1731, p. 48",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n53/mode/1up"
+  },
+  {
+   "id": "c31.0160",
+   "unit": "P3.6.5",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: questiou (1731, p. 48). 1732 reads as 1739.",
+   "passage": "question",
+   "at": [
+    [
+     "n0",
+     40,
+     48
+    ]
+   ],
+   "otherPassage": "questiou",
+   "otherPages": "1731, p. 48",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n53/mode/1up"
+  },
+  {
+   "id": "c31.0161",
+   "unit": "P3.6.5",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 48). 1732 reads as 1739.",
+   "passage": "No doubt you have seen several excellent treatises upon this subject, occasioned by the Enquiry concerning the Grounds and Reasons, &c. those particularly of the learned and worthy Bishop of Lichfield and Coventry",
+   "at": [
+    [
+     "n0",
+     88,
+     301
+    ]
+   ],
+   "otherPages": "1731, p. 48",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n53/mode/1up"
+  },
+  {
+   "id": "c31.0162",
+   "unit": "P3.7.1",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 49). 1732 reads as 1739.",
+   "otherPassage": "by it's pretended teachers",
+   "otherReadings": [
+    [
+     "t",
+     567,
+     "by it's pretended teachers "
+    ]
+   ],
+   "otherPages": "1731, p. 49",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n54/mode/1up"
+  },
+  {
+   "id": "c31.0163",
+   "unit": "P3.7.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: were (1731, p. 49). 1732 reads as 1739.",
+   "passage": "was",
+   "at": [
+    [
+     "t",
+     127,
+     130
+    ]
+   ],
+   "otherPassage": "were",
+   "otherPages": "1731, p. 49",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n54/mode/1up"
+  },
+  {
+   "id": "c31.0164",
+   "unit": "P3.7.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: pratice (1731, p. 49). 1732 reads as 1739.",
+   "passage": "practice",
+   "at": [
+    [
+     "t",
+     461,
+     469
+    ]
+   ],
+   "otherPassage": "pratice",
+   "otherPages": "1731, p. 49",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n54/mode/1up"
+  },
+  {
+   "id": "c31.0165",
+   "unit": "P3.7.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: for (1731, p. 49). 1732 reads as 1739.",
+   "passage": "and",
+   "at": [
+    [
+     "t",
+     712,
+     715
+    ]
+   ],
+   "otherPassage": "for",
+   "otherPages": "1731, p. 49",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n54/mode/1up"
+  },
+  {
+   "id": "c31.0166",
+   "unit": "P3.7.2",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 49). 1732 reads as 1739.",
+   "passage": "in the nature of things",
+   "at": [
+    [
+     "t",
+     773,
+     796
+    ]
+   ],
+   "otherPages": "1731, p. 49",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n54/mode/1up"
+  },
+  {
+   "id": "c31.0167",
+   "unit": "P3.7.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: But, was I even (1731, p. 49). 1732 reads as 1739.",
+   "passage": "Further, was I",
+   "at": [
+    [
+     "t",
+     86,
+     100
+    ]
+   ],
+   "otherPassage": "But, was I even",
+   "otherPages": "1731, p. 49",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n54/mode/1up"
+  },
+  {
+   "id": "c31.0168",
+   "unit": "P3.7.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: no other doctrine concerning future felicity or misery but this (1731, p. 50). 1732 reads as 1739.",
+   "passage": "a doctrine so consistent; so plausible; so likely of itself (to say no more of it). And so contrary in its tendency, to any end a deceiver can possibly be supposed to have in view",
+   "at": [
+    [
+     "t",
+     524,
+     703
+    ]
+   ],
+   "otherPassage": "no other doctrine concerning future felicity or misery but this",
+   "otherPages": "1731, p. 50",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n55/mode/1up"
+  },
+  {
+   "id": "c31.0169",
+   "unit": "P3.7.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: That there are Beings superior to man, who may know this truth and inform mankind of it, there is no ground to doubt: and if such a (1731, p. 50). 1732 reads as 1739.",
+   "passage": "If such",
+   "at": [
+    [
+     "t",
+     912,
+     919
+    ]
+   ],
+   "otherPassage": "That there are Beings superior to man, who may know this truth and inform mankind of it, there is no ground to doubt: and if such a",
+   "otherPages": "1731, p. 50",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n55/mode/1up"
+  },
+  {
+   "id": "c31.0170",
+   "unit": "P3.7.3",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 50). 1732 reads as 1739.",
+   "otherPassage": "is",
+   "otherReadings": [
+    [
+     "t",
+     1106,
+     "is "
+    ]
+   ],
+   "otherPages": "1731, p. 50",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n55/mode/1up"
+  },
+  {
+   "id": "c31.0171",
+   "unit": "P3.7.3",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 50). 1732 reads as 1739.",
+   "passage": "without any absurdity",
+   "at": [
+    [
+     "t",
+     1197,
+     1218
+    ]
+   ],
+   "otherPages": "1731, p. 50",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n55/mode/1up"
+  },
+  {
+   "id": "c31.0172",
+   "unit": "P3.7.4",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 51). 1732 reads as 1739.",
+   "otherPassage": "love and",
+   "otherReadings": [
+    [
+     "t",
+     229,
+     "love and "
+    ]
+   ],
+   "otherPages": "1731, p. 51",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n56/mode/1up"
+  },
+  {
+   "id": "c31.0173",
+   "unit": "P3.7.4",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 51). 1732 reads as 1739.",
+   "passage": "As soon as we form an idea  of GOD; we must needs draw this conclusion concerning the way to obtain his favour; “That the way to please GOD is not by sacrifices; but by works of justice, charity, and mercy.” To speak in the stile of the sacred writings, or in the words of a pagan poet",
+   "at": [
+    [
+     "t",
+     372,
+     657
+    ]
+   ],
+   "otherPages": "1731, p. 51",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n56/mode/1up"
+  },
+  {
+   "id": "c31.0174",
+   "unit": "P3.7.4",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: Mat. 12 (1731, p. 50). 1732 reads as 1739.",
+   "passage": "Matth. xii",
+   "at": [
+    [
+     "n0",
+     0,
+     10
+    ]
+   ],
+   "otherPassage": "Mat. 12",
+   "otherPages": "1731, p. 50",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n55/mode/1up"
+  },
+  {
+   "id": "c31.0175",
+   "unit": "P3.7.4",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: 6. John 15. 12. James 2. 28. Mat (1731, p. 50). 1732 reads as 1739.",
+   "passage": "vi. John xv. 12. James ii. 28. Matth",
+   "at": [
+    [
+     "n0",
+     25,
+     61
+    ]
+   ],
+   "otherPassage": "6. John 15. 12. James 2. 28. Mat",
+   "otherPages": "1731, p. 50",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n55/mode/1up"
+  },
+  {
+   "id": "c31.0176",
+   "unit": "P3.7.4",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: 2. 11, &c. 3. 6, &c. 1 John 4 (1731, p. 50). 1732 reads as 1739.",
+   "passage": "ii. 11, &c. iii. 6, &c. John iv",
+   "at": [
+    [
+     "n0",
+     80,
+     111
+    ]
+   ],
+   "otherPassage": "2. 11, &c. 3. 6, &c. 1 John 4",
+   "otherPages": "1731, p. 50",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n55/mode/1up"
+  },
+  {
+   "id": "c31.0177",
+   "unit": "P3.7.5",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 51). 1732 reads as 1739.",
+   "passage": "Compositum jus fasque animo, sanctosque recessusMentis, & incoctum generoso pectus honesto.Haec cedo ut admoveam templis & farre litabo.PERS. Sat. ii",
+   "at": [
+    [
+     "t",
+     0,
+     149
+    ]
+   ],
+   "otherPages": "1731, p. 51",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n56/mode/1up"
+  },
+  {
+   "id": "c31.0178",
+   "unit": "P3.7.5",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: there (1731, p. 51). 1732 reads as 1739.",
+   "passage": "that",
+   "at": [
+    [
+     "t",
+     247,
+     251
+    ]
+   ],
+   "otherPassage": "there",
+   "otherPages": "1731, p. 51",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n56/mode/1up"
+  },
+  {
+   "id": "c31.0179",
+   "unit": "P3.7.5",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: it must necessarily be the (1731, p. 51). 1732 reads as 1739.",
+   "passage": "it is reasonable to think, that it must be the main",
+   "at": [
+    [
+     "t",
+     351,
+     402
+    ]
+   ],
+   "otherPassage": "it must necessarily be the",
+   "otherPages": "1731, p. 51",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n56/mode/1up"
+  },
+  {
+   "id": "c31.0180",
+   "unit": "P3.7.5",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: one (1731, p. 51). 1732 reads as 1739.",
+   "passage": "vice",
+   "at": [
+    [
+     "t",
+     712,
+     716
+    ]
+   ],
+   "otherPassage": "one",
+   "otherPages": "1731, p. 51",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n56/mode/1up"
+  },
+  {
+   "id": "c31.0181",
+   "unit": "P3.7.5",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 51). 1732 reads as 1739.",
+   "passage": "And because it is by JESUS CHRIST that immortality is fully ascertained; and the terms of acceptance with GOD, and of eternal happiness, made clear and sure; well may it be said; “That life and immortality are brought to light by his gospel",
+   "at": [
+    [
+     "t",
+     762,
+     1002
+    ]
+   ],
+   "otherPages": "1731, p. 51",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n56/mode/1up"
+  },
+  {
+   "id": "c31.0182",
+   "unit": "P3.7.6",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: brought to light (1731, p. 51). 1732 reads as 1739.",
+   "passage": "set beyond all doubt",
+   "at": [
+    [
+     "t",
+     666,
+     686
+    ]
+   ],
+   "otherPassage": "brought to light",
+   "otherPages": "1731, p. 51",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n56/mode/1up"
+  },
+  {
+   "id": "c31.0183",
+   "unit": "P3.7.7",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: and nothing else was taught for christianity in it's room, who could (1731, pp. 51–52). 1732 reads as 1739.",
+   "passage": "who can",
+   "at": [
+    [
+     "t",
+     70,
+     77
+    ]
+   ],
+   "otherPassage": "and nothing else was taught for christianity in it's room, who could",
+   "otherPages": "1731, pp. 51–52",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n56/mode/1up"
+  },
+  {
+   "id": "c31.0184",
+   "unit": "P3.7.8",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: propagate (1731, p. 52). 1732 reads as 1739.",
+   "passage": "promote",
+   "at": [
+    [
+     "t",
+     338,
+     345
+    ]
+   ],
+   "otherPassage": "propagate",
+   "otherPages": "1731, p. 52",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n57/mode/1up"
+  },
+  {
+   "id": "c31.0185",
+   "unit": "P3.7.10",
+   "type": "dropped after 1731",
+   "otherPassage": "Our duty to GOD and our fellow creatures must result necessarily from our nature and relation to GOD and our fellow creatures; and consequently must be deducible from this relation by reason: nor can any duty possibly arise from this relation; which is not demonstrable by reason.",
+   "otherPages": "1731, p. 53",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n58/mode/1up",
+   "placed": false,
+   "content": "1731 has a note on this page that 1732 and 1739 drop (1731, p. 53)."
+  },
+  {
+   "id": "c31.0186",
+   "unit": "P3.7.11",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: For as to the two rites, or ceremonies of baptism and the supper, they are designed to be kept up among christians, to preserve the memory of JESUS CHRIST, his doctrine and works; particularly his death and resurrection; and as outward signs, by which they may publickly profess their belief of christianity and gratitude to it's divine Author (1731, p. 53). 1732 reads as 1739.",
+   "passage": "Certain motives and inducements to sanctity of life and manners; and means of improving in piety and virtue; together with such gratitude to our SAVIOUR himself,  as such an extraordinary benefactor, well deserves at our hands; are, properly speaking, all that is Revealed. All the duties to GOD, our neighbours, or our selves, CHRIST enjoins, are naturally and essentially obligatory; and demonstrable from our natural relation to GOD and our fellow-creatures. For to love GOD and our neighbour is, according to the doctrine of our SAVIOUR, the whole duty of man: The sum of the commandment: The sum of the Law and the Prophets. That is, the great end and purpose of Revelation, in all its different periods and appearances; and particularly of his Gospel, who, so to speak, came to give the finishing stroke to Revelation, and in that sense to fulfil and perfect the divine law",
+   "at": [
+    [
+     "t",
+     490,
+     1369
+    ]
+   ],
+   "otherPassage": "For as to the two rites, or ceremonies of baptism and the supper, they are designed to be kept up among christians, to preserve the memory of JESUS CHRIST, his doctrine and works; particularly his death and resurrection; and as outward signs, by which they may publickly profess their belief of christianity and gratitude to it's divine Author",
+   "otherPages": "1731, p. 53",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n58/mode/1up"
+  },
+  {
+   "id": "c31.0187",
+   "unit": "P3.7.12",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: true (1731, p. 54). 1732 reads as 1739.",
+   "passage": "truly",
+   "at": [
+    [
+     "t",
+     418,
+     423
+    ]
+   ],
+   "otherPassage": "true",
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0188",
+   "unit": "P3.7.12",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: called (1731, p. 54). 1732 reads as 1739.",
+   "passage": "call’d",
+   "at": [
+    [
+     "t",
+     579,
+     585
+    ]
+   ],
+   "otherPassage": "called",
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0189",
+   "unit": "P3.7.12",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: daily experience it's (1731, p. 54). 1732 reads as 1739.",
+   "passage": "duly experience its",
+   "at": [
+    [
+     "t",
+     740,
+     759
+    ]
+   ],
+   "otherPassage": "daily experience it's",
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0190",
+   "unit": "P3.7.12",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: 3 (1731, p. 54). 1732 reads as 1739.",
+   "passage": "III",
+   "at": [
+    [
+     "n0",
+     27,
+     30
+    ]
+   ],
+   "otherPassage": "3",
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0191",
+   "unit": "P3.7.12",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 54). 1732 reads as 1739.",
+   "otherPassage": "my",
+   "otherReadings": [
+    [
+     "n1",
+     132,
+     "my "
+    ]
+   ],
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0192",
+   "unit": "P3.7.12",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: charmingly (1731, p. 54). 1732 reads as 1739.",
+   "passage": "elegantly",
+   "at": [
+    [
+     "n1",
+     314,
+     323
+    ]
+   ],
+   "otherPassage": "charmingly",
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0193",
+   "unit": "P3.8.1",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 54). 1732 reads as 1739.",
+   "passage": "But that we may have a just idea of the whole of the Christian Religion; let us take a short view of the means recommended to Christians for their improvement in virtue and goodness.In order to become good, and to make progress in virtue, a certain discipline of the mind must be carefully maintained: our life and conduct must be often reviewed and impartially examined. The fancies, the opinions, must be catechized, and often called to a strict account. The excellency of virtue, and the folly and unreasonableness of vice; the shortness and uncertainty of human life; the immortality of our souls, and the certainty of future rewards and punishments; the Divine Providence and perfections; and, in one word, all the great Principles of religion and morality must be often brought to remembrance, duly weighed, and forciby impressed: We must often think seriously upon what is right and becoming in this or t’other circumstance; and what otherwise; and whence the difference proceeds. ’Tis thus only  that the mastership of the passions can be obtained; or the habit of acting rationally and deliberately can be acquired; and that one can arrive at such a force and strength of reason as to have ever at command the sense of duty; a clear and just apprehension of fit and unfit; and to be habitually in a capacity to act in every situation, with ready discerning, the same worthy and reasonable part.",
+   "at": [
+    [
+     "t",
+     0,
+     1403
+    ]
+   ],
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0194",
+   "unit": "P3.8.2",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph and its notes (1731, p. 54). 1732 reads as 1739.",
+   "passage": "This self examination so often inculcated by ancient moralists, as absolutely necessary to the right government of the mind and passions; and living according to the laws of nature and reason, is enjoined upon christians in the strongest manner: Private prayer, or private serious address to GOD, in consequence of meditation upon his infinite excellency and perfect administration, is another exercise recommended to christians, in order to their advancement in virtue. And it has indeed been acknowledged by the wise philosophers to be naturally a proper mean for conquering every unreasonable appetite, and for strengthening and nourishing the rational virtuous disposition.  We christians in our devotions, according to the model set before us in the Lord’s Prayer (as it is commonly called) and the other directions given us, are to acknowledge with thankful hearts the divine bounty and goodness; and to resign with contentment and approbation, to the divine care, all our outward affairs; and to breath earnestly after all these virtuous qualities which only can render happy and acceptable to our Great Creator, and which it is in our own power to obtain, if we are in good earnest about it; to confess our faults and resolve upon more diligence, caution and circumspection in our future conduct; to adore the divine perfections, his benignity and mercy particularly; implore the divine guidance and assistance; and indulge our selves in generous and benevolent wishes towards all our fellow-creatures; even those who may have on any account merited our displeasure.",
+   "at": [
+    [
+     "t",
+     0,
+     1574
+    ],
+    [
+     "n0",
+     0,
+     112
+    ],
+    [
+     "n1",
+     0,
+     598
+    ],
+    [
+     "n2",
+     0,
+     118
+    ],
+    [
+     "n3",
+     0,
+     115
+    ]
+   ],
+   "wholeNotes": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0195",
+   "unit": "P3.8.3",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 54). 1732 reads as 1739.",
+   "passage": "And surely it is not possible but the mind must be better’d and improved by this exercise, if frequently and duly performed. Nothing can contribute more to humanize and sweeten the temper; to correct and subdue all unruly and inordinate passions; and to confirm and invigorate every good and generous affection.",
+   "at": [
+    [
+     "t",
+     0,
+     311
+    ]
+   ],
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0196",
+   "unit": "P3.8.4",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 54). 1732 reads as 1739.",
+   "passage": "But besides these two which Philosophy hath ever recommended in some sort; and Christianity only sets in a better and clearer light; there are other means peculiar to Christianity, which are no less proper and fit, in the nature of  things, to ripen and improve the virtuous habits: such as the assembling our selves together the first day of the week, in commemoration of our SAVIOUR’s resurrection from the dead; the great foundation-stone of our Christian belief; to hear our common faith and common duties explained; profess publickly the sense we have of our obligations to love GOD and all mankind; to do justice, and to delight in charity and mercy; to forgive injuries, and to walk humbly with GOD; that is, to maintain a full resignation of mind to infinitely wise Providence, with regard to all that we can neither foresee nor prevent, by our care and anxiety; and a sincere steady inclination to do what depends upon ourselves wisely and becomingly; to act a reasonable part in every circumstance of life whether prosperous or adverse. In one word, to profess our common faith; and to have the impression of our duties refreshed and enlivened by publick prayer, praise, and instruction. This is the end of christian assemblies: and when the publick worship and teaching are suitable to this design, or according to this rule, the effect must be good. And therefore an excellent author very justly observes, “That it would have rejoiced the heart of a Socrates, or any of the antient moralists, to have seen a publick institution for the instruction of all men in their common duties, and in doctrines that have so strict a connexion with virtue and human happiness.” An institution in every respect perfectly well calculated to civilize men, and render them wiser and better: not to mention other lesser advantages, such as, the rest it gives to the labouring part of the creation, to the lower sort of mankind, as well as to the brute animals.",
+   "at": [
+    [
+     "t",
+     0,
+     1955
+    ]
+   ],
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0197",
+   "unit": "P3.8.5",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 54). 1732 reads as 1739.",
+   "passage": "Baptism is another christian institution, very proper for gaining the same virtuous end. It is a very proper rite for preserving the memory of the facts upon which the Christian Faith is founded; and pointing out emblematically that purity and sanctity which is the chief end of Christianity: and is besides, a chain or link by which Christians are particularly knit together; without any design however to confine human love within more narrow bounds, than nature itself hath marked out to us.",
+   "at": [
+    [
+     "t",
+     0,
+     494
+    ]
+   ],
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0198",
+   "unit": "P3.8.6",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 54). 1732 reads as 1739.",
+   "passage": "And the Eucharist, or Lord’s-Supper, is another christian institution, very wisely adapted to the same purposes; with this additional advantage, that whereas Baptism is administred regularly to the infants of christian parents, while they are not capable of reflexion; the act of communicating in the supper, is an act of reason and judgment: an act of our own free choice, in which he who believes the generous condescension of our SAVIOUR, to suffer death for the good of mankind; while he meditates upon so noble an example of benevolence and goodness, must needs feel all the generous and noble affections work within his breast, in the most improving as well as delightful manner; and form sentiments and resolves that can’t fail to have a happy and lasting influence upon his temper and disposition.",
+   "at": [
+    [
+     "t",
+     0,
+     805
+    ]
+   ],
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0199",
+   "unit": "P3.8.7",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph and its note (1731, p. 54). 1732 reads as 1739.",
+   "passage": "In all these exercises however, it is recommended, and indeed is absolutely necessary that reason preside; and that the mind preserve a certain calmness and sedateness; otherwise contemplation, admiration, and the warm affections which these naturally produce, may run into excess;  and at last destroy the balance in which soundness of mind consists. The caution the excellent philosopher Aristotle gives to young contemplators in Philosophy, is equally necessary in Theology. Too great a warmth of affection is dangerous, and ought to be guarded against. And therefore reason must take care to keep the reins, that it may be able to check and controul, examine and regulate, every action and commotion of the mind.",
+   "at": [
+    [
+     "t",
+     0,
+     716
+    ],
+    [
+     "n0",
+     0,
+     700
+    ]
+   ],
+   "wholeNotes": [
+    0
+   ],
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0200",
+   "unit": "P3.8.8",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph and its note (1731, p. 54). 1732 reads as 1739.",
+   "passage": "But not only are these means naturally fit and proper exercises, under the guidance of a cool and clear judgment, for the cultivating and improving virtue; but besides, it is promised to Christians, that in the diligent use of them, they shall receive the spirit of CHRIST, the spirit of Grace; an extraordinary assistance.",
+   "at": [
+    [
+     "t",
+     0,
+     323
+    ],
+    [
+     "n0",
+     0,
+     84
+    ]
+   ],
+   "wholeNotes": [
+    0
+   ],
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0201",
+   "unit": "P3.8.9",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph and its note (1731, p. 54). 1732 reads as 1739.",
+   "passage": "The excellent bishop Tillotson hath shewn in several of his sermons, that we are to understand by this assistance; by the spirit of GOD, and the seal of the spirit: not any extraordinary revelation from the spirit of GOD to the minds of good men, telling them in particular, that  they are the children of GOD; but strength and firmness of mind, generous principles, sentiments, resolutions and desires influencing the mind and all our conduct. And it is well known, that several of the antient philosophers thought a divine afflatus, or assistance, necessary, in order to one’s arriving to an uncommon pitch of virtue; of fortitude, and publick spirit particularly. Nor can this doctrine of assistance to the virtuous, be charged with any absurdity, meerly because we cannot point out the way how it is conveyed; unless every thing is held for absurd that we cannot fully explain. It is certainly very easy to comprehend what it is for noble, generous sentiments and principles to work within our minds, in a strong active, vigorous manner, in consequence of meditation, and other spiritual exercises; so much may be understood, or rather felt by experience; and as for the extrinsic conveyance, or assistance in this case, we cannot be more in the dark about it, than we are about the original conveyance or impression of our ideas of sense: for all philosophers are agreed, that they are conveyed into, or impressed upon, our minds by GOD himself, or at least by some extrinsic cause independent of us: but how, they pretend not to explain.",
+   "at": [
+    [
+     "t",
+     0,
+     1543
+    ],
+    [
+     "n0",
+     0,
+     205
+    ]
+   ],
+   "wholeNotes": [
+    0
+   ],
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0202",
+   "unit": "P3.8.10",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 54). 1732 reads as 1739.",
+   "passage": "Certain ways of speaking among Christians, about the spirit of GOD and its operations, have been confounded with the genuine doctrine of Christianity about assistance to the virtuous;  and by this means the true doctrine hath suffer’d not a little. But take it by itself as it really stands; as a promise of growth in knowledge, grace, and virtue; a promise of firmness and steadiness in times of trial and assault; to be acquired in the use of means which are naturally fit to replenish the mind with noble sentiments; and to confirm and strengthen the good affections. Take the Christian doctrine in this view, and no objection can possibly be made against it; whatever may be said of certain false notions concerning the divine spirit and its workings; whether the produce of melancholy, or of hypocrisy and spiritual pride. There is nothing in the thing promised, in the fact itself unintelligible: and the assurance of such assistance must needs be, to all who believe it, a strong inducement to the serious pursuit of virtue. It is in the power of all men to be good, if they will but be in earnest about it: the chief difficulties to be overcome arise from evil customs, from contracted vitious habits. But it is not only in our power to conquer these by due diligence and labour; but it is in the power of Christians to do more than others, if they are not remiss in their endeavours; because of the assistance promised to them. And if the virtues of heathens reproach Christians, and cast them at a distance; it is because they are wanting to themselves; and do not give due pains to do honour to their master and his religion. If they did; they should indeed shine as lights in the world; and others seeing their glorious example, would give glory to GOD; and fall in love with a religion which produced such useful members of society; such noble patterns of every good and praise-worthy action. And indeed the lives of heathens ought  to render christians ashamed; and to excite a noble emulation to excel them: and for that reason, What do we more than others? is a question Christians cannot too frequently put to themselves.",
+   "at": [
+    [
+     "t",
+     0,
+     2138
+    ]
+   ],
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0203",
+   "unit": "P3.8.11",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 54). 1732 reads as 1739.",
+   "passage": "I have not entered upon the enquiry, What is precisely meant by the spirit of GOD; the spirit of CHRIST; the HOLY GHOST the comforter; and such like phrases. An assistance is plainly promised to Christians, and that is the main point. And it is enough to our present purpose, to have shewn, that the works of CHRIST are proper samples of his power to impart this promised assistance: and that the proofs he gave of his sincerity and his ability, are more than sufficient to satisfy us, that we may depend upon his word and promise.",
+   "at": [
+    [
+     "t",
+     0,
+     531
+    ]
+   ],
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0204",
+   "unit": "P3.8.12",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 54). 1732 reads as 1739.",
+   "passage": "I likewise forbear enquiring into the meaning of certain ways of speaking, concerning the personal dignity and rank of our SAVIOUR: not that there seems to me any considerable difficulty in the matter; notwithstanding of all the disputes upon that head, when scripture language is attended to, and all foreign scholastic terms are laid aside. But because upon this subject, I could not possibly do more than transcribe from pens I am not able to imitate. His mission and relation to Christians, as our instructor and SAVIOUR, is clearly told. And how his works, together with the indisputable evidences he gave of sincerity, and good generous intention, prove that point; (which must be acknowledged to be of main consequence) we have already seen. One thing however may be added: “That tho’ we know not the various  degrees of created agents, and communicated power; and cannot determine what works GOD only can do: yet greater works than those of JESUS CHRIST, the raising the dead particularly we cannot conceive, unless it is creating: and therefore the works he wrought are as proper samples as could possibly be given of his claim to any order or rank in being whatever it be: and consequently we have sufficient proof of that claim; especially when the evidences of his truth and sincerity are taken into the account; and it is likewise remembred what ground we have shewn there is to believe, That GOD would have controuled and opposed him, if his claim had been false or blasphemous. ’Tis power and knowledge in different degrees, that makes the difference amongst beings; GOD, for example, is supreme, because his power and knowledge is underived and infinite: And power or knowledge of any degree, can only be proved or made known by samples of power and knowledge in that kind and degree.”",
+   "at": [
+    [
+     "t",
+     0,
+     1801
+    ]
+   ],
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0205",
+   "unit": "P3.8.13",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: 1732 added the paragraph (1731, p. 54). 1732 reads as 1739.",
+   "passage": "Thus we see that the rules Christianity gives for the conduct of life are excellent. Whatsoever is noble, generous, or praise-worthy; it is that, we are commanded by JESUS CHRIST to seek after. To give all diligence, to add virtue to virtue, that we may obtain glory, honour, and immortality, is the whole of our christian calling. And how then can we ever induce ourselves to think, a teacher an impostor, who taught so pure and perfect a system of religion and morals, without any allay of folly or superstition; and who had no other end in view, but to make men wiser and better. And  after all, if he is supposed an impostor, our obligation to live according to the very same precepts and rules he gave must be acknowledged; if a rational creature is obliged to act rationally; or if there is any difference between wisdom and folly, reasonable and unreasonable. For virtue is certainly the interest of every particular person, as well as of mankind in general, even when this world only is taken into the account; and much more must it be owned to be so, if any regard ought to be had to another life; to which every thinking person will reckon himself obliged to have regard, if the notion cannot be clearly demonstrated to be a dream without any foundation. And that was never yet pretended.",
+   "at": [
+    [
+     "t",
+     0,
+     1298
+    ]
+   ],
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0206",
+   "unit": "P3.9.1",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 54). 1732 reads as 1739.",
+   "passage": "But because there are some obscure passages even in the gospels; tho’ that is easily accounted for",
+   "at": [
+    [
+     "t",
+     0,
+     98
+    ]
+   ],
+   "otherPages": "1731, p. 54",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n59/mode/1up"
+  },
+  {
+   "id": "c31.0207",
+   "unit": "P3.9.2",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 56). 1732 reads as 1739.",
+   "passage": "If therefore there is any thing obscure and difficult in the sacred writings; let those who have time and leisure endeavour to explain it. And if men of learning  differ in their sentiments; let them not however tear and devour one another on that account as wild beasts: but remember that love is the end of the commandment: and that tho’ one should have the gift of interpretation; nay the gift of working miracles and of prophecying; yet if he hath not charity all is vain and of no value. GOD is love and he that is of GOD is love",
+   "at": [
+    [
+     "t",
+     486,
+     1020
+    ]
+   ],
+   "otherPages": "1731, p. 56",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n61/mode/1up"
+  },
+  {
+   "id": "c31.0208",
+   "unit": "P3.9.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: commons (1731, p. 56). 1732 reads as 1739.",
+   "passage": "common-people",
+   "at": [
+    [
+     "t",
+     1109,
+     1122
+    ]
+   ],
+   "otherPassage": "commons",
+   "otherPages": "1731, p. 56",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n61/mode/1up"
+  },
+  {
+   "id": "c31.0209",
+   "unit": "P3.9.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: commons (1731, p. 56). 1732 reads as 1739.",
+   "passage": "common-people",
+   "at": [
+    [
+     "t",
+     1402,
+     1415
+    ]
+   ],
+   "otherPassage": "commons",
+   "otherPages": "1731, p. 56",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n61/mode/1up"
+  },
+  {
+   "id": "c31.0210",
+   "unit": "P3.9.2",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 56). 1732 reads as 1739.",
+   "otherPassage": "to his contentment",
+   "otherReadings": [
+    [
+     "t",
+     1729,
+     "to his contentment "
+    ]
+   ],
+   "otherPages": "1731, p. 56",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n61/mode/1up"
+  },
+  {
+   "id": "c31.0211",
+   "unit": "P3.9.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: But after all (1731, p. 56). 1732 reads as 1739.",
+   "passage": "And yet",
+   "at": [
+    [
+     "t",
+     1885,
+     1892
+    ]
+   ],
+   "otherPassage": "But after all",
+   "otherPages": "1731, p. 56",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n61/mode/1up"
+  },
+  {
+   "id": "c31.0212",
+   "unit": "P3.9.2",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: commons (1731, p. 56). 1732 reads as 1739.",
+   "passage": "common-people",
+   "at": [
+    [
+     "t",
+     1933,
+     1946
+    ]
+   ],
+   "otherPassage": "commons",
+   "otherPages": "1731, p. 56",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n61/mode/1up"
+  },
+  {
+   "id": "c31.0213",
+   "unit": "P3.9.3",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 57). 1732 reads as 1739.",
+   "otherPassage": "I hope",
+   "otherReadings": [
+    [
+     "t",
+     1004,
+     "I hope "
+    ]
+   ],
+   "otherPages": "1731, p. 57",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n62/mode/1up"
+  },
+  {
+   "id": "c31.0214",
+   "unit": "P3.9.3",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: if I again put him (1731, p. 57). 1732 reads as 1739.",
+   "passage": "to be put",
+   "at": [
+    [
+     "t",
+     1069,
+     1078
+    ]
+   ],
+   "otherPassage": "if I again put him",
+   "otherPages": "1731, p. 57",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n62/mode/1up"
+  },
+  {
+   "id": "c31.0215",
+   "unit": "P3.9.3",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 57). 1732 reads as 1739.",
+   "passage": "Οὐχ ὁρᾷς, ὅτι τὰ πολυχρονιώτατα καὶ σοϕώτατα τῶν ἀνθρωπίνων, πόλεις  καὶ ἔθνη, θεοσεβέστατά ἐστι καὶ αἱ ϕρονιμώταται ἡλικίαι θεῶν ἐπιμελέσταται",
+   "at": [
+    [
+     "t",
+     1336,
+     1479
+    ]
+   ],
+   "otherPages": "1731, p. 57",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n62/mode/1up"
+  },
+  {
+   "id": "c31.0216",
+   "unit": "P3.9.3",
+   "placed": true,
+   "type": "dropped after 1731",
+   "content": "1731 has these words here (1731, p. 57). 1732 reads as 1739.",
+   "otherPassage": "also",
+   "otherReadings": [
+    [
+     "n0",
+     26,
+     "also "
+    ]
+   ],
+   "otherPages": "1731, p. 57",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n62/mode/1up"
+  },
+  {
+   "id": "c31.0217",
+   "unit": "P3.9.4",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731 (1731, p. 57). 1732 reads as 1739.",
+   "passage": "ΞΕΝΟΦΩΝΤΟΣ ΑΠΟΜΝΗΜΟΝΕΥΜΑΤΩΝΚεϕ.δʹ. ιςʹ",
+   "at": [
+    [
+     "t",
+     0,
+     38
+    ]
+   ],
+   "otherPages": "1731, p. 57",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n62/mode/1up"
+  },
+  {
+   "id": "c31.0218",
+   "unit": "P3.9.4",
+   "placed": true,
+   "type": "changed after 1731",
+   "content": "1731: I am & (1731, p. 58); nothing is legible after the ampersand. 1732 reads as 1739.",
+   "passage": "&c",
+   "at": [
+    [
+     "t",
+     567,
+     569
+    ]
+   ],
+   "otherPassage": "&",
+   "otherPages": "1731, p. 58",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1731/page/n63/mode/1up"
+  },
+  {
+   "id": "c31.0219",
+   "unit": "Q.1.1",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: the Queries are new in 1732. 1732 reads as 1739.",
+   "passage": "Whether samples of a certain power, do not prove that power: Or if any thing else is necessary to prove a certain power, besides samples of that power: samples analogous in kind, and approportioned in quantity or moment?And in consequence of this, whether samples of a power to raise the dead, do not prove a power to raise the dead; and whether samples of a power to deliver from all kind of diseases and infirmities, do not prove a power to deliver from all kind of diseases and infirmities; and whether samples of power to confer certain qualities and blessings, do not prove power to confer these qualities and blessings?",
+   "at": [
+    [
+     "t",
+     0,
+     625
+    ]
+   ]
+  },
+  {
+   "id": "c31.0220",
+   "unit": "Q.2.1",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: the Queries are new in 1732. 1732 reads as 1739.",
+   "passage": "Whether the principal, if not all the doctrines of CHRIST are not assertions of his having power to raise the dead, and deliver from miseries; and confer blessings; to deliver from such kind of miseries, and confer such kind of blessings as his works were proper and natural samples or experiments of? And what sample or samples are wanting, to make the evidence of his having any power he claimed by his doctrines, full and compleat?",
+   "at": [
+    [
+     "t",
+     0,
+     434
+    ]
+   ]
+  },
+  {
+   "id": "c31.0221",
+   "unit": "Q.3.1",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: the Queries are new in 1732. 1732 reads as 1739.",
+   "passage": "Whether it is more natural and reasonable to think, that GOD would controul the power of any Being who pretended a mission from him which he had not; and not suffer him to produce all the extraordinary works he appealed to, as signs of the divine mission and approbation? Or that GOD would let one appeal to him for his approbation; and give all the evidences and signs of it, to which he appeals as proofs, without any check or controul; full samples of all the power and knowledge he pretended to as a divine missionary? which of these two conclusions is most consonant to our notions of order and wise administration; our natural conceptions of GOD; and to what we know of the divine government of the natural or moral world?",
+   "at": [
+    [
+     "t",
+     0,
+     728
+    ]
+   ]
+  },
+  {
+   "id": "c31.0222",
+   "unit": "Q.4.1",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: the Queries are new in 1732. 1732 (1732, p. 87) reads as 1739.",
+   "passage": "Whether an uninterrupted course of honesty, goodness, faithfulness, and benevolence, be not sufficient to create trust? And whether there was any thing in the conduct of JESUS CHRIST, that could beget diffidence and mistrust; or any thing wanting to put his honesty, sincerity, and good intention beyond all doubt?",
+   "at": [
+    [
+     "t",
+     0,
+     314
+    ]
+   ],
+   "otherPages": "1732, p. 87",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1732/page/n90/mode/1up"
+  },
+  {
+   "id": "c31.0223",
+   "unit": "Q.5.1",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: the Queries are new in 1732. 1732 (1732, p. 87) “motive” for “motives”; adds “is” after “certain; or what”.",
+   "passage": "Which of the doctrines of our SAVIOUR has not a direct tendency, and powerful influence, to excite and encourage to the practice of piety and virtue; and what is wanting to render the doctrine of our SAVIOUR, a compleat system of religion and morality, in point of precepts, motives or means: what in point of duty, that reason does not demonstrate to be duty; what in point of motive, that is not in itself probable tho’ not certain; or what in respect of means that is not fit and proper in the nature of things, to improve and promote virtue and goodness to the highest degree of perfection human nature is capable of?",
+   "at": [
+    [
+     "t",
+     0,
+     621
+    ]
+   ],
+   "otherPages": "1732, p. 87",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1732/page/n90/mode/1up",
+   "otherPassage": "WHICH of the doctrines of our SAVIOUR has not a direct tendency, and powerful influence, to excite and encourage to the practice of piety and virtue; and what is wanting to render the doctrine of our SAVIOUR, a compleat system of religion and morality, in point of precepts, motive or means: what in point of duty, that reason does not demonstrate to be duty ; what in point of motive, that is not in itself probable tho' not certain ; or what is in respect of means that is not fit and proper, in the nature of things, to improve and promote virtue and goodness, to the highest degree of perfection human nature is capable of?"
+  },
+  {
+   "id": "c31.0224",
+   "unit": "Q.6.1",
+   "placed": true,
+   "type": "added after 1731",
+   "content": "Not in 1731: the Queries are new in 1732. 1732 (1732, pp. 87–88) “public” for “publick”; “divised” for “devised”; “destroy” for “weaken”.",
+   "passage": "Whether therefore abstracting from the truth of Christianity, a better publick doctrine can be devised; whether mankind would live more comfortably and virtuously without the belief of a future state of rewards and punishments, and the other motives Christianity furnisheth to the practice of benevolence and righteousness; and consequently whether it is a kind office to mankind to endeavour to  weaken that belief; or whether it is not the part of a good member of society, and an honest man, to consider well before he publishes to the world his singular notions, whether the promulgating them may not have a bad effect; contribute to lessen the regard to virtue, or at least the restraints from vice?",
+   "at": [
+    [
+     "t",
+     0,
+     704
+    ]
+   ],
+   "otherPages": "1732, pp. 87–88",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1732/page/n90/mode/1up",
+   "otherPassage": "WHETHER therefore abstracting from the truth of Christianity, a better public doctrine can be divised ; whether mankind would live more comfortably and virtuously without the belief of a future state of rewards and punishments, and the other motives Christianity furnisheth to the practice of benevolence and righteousness ; and consequently whether it is a kind office to mankind to endeavour to destroy that belief ; or whether it is not the part of a good member of society, and an honest man, to consider well before he publishes to the world his singular notions, whether the promulgating them may not have a bad effect ; contribute to lessen the regard to virtue ; or at least the restraints from vice ?"
+  },
+  {
+   "id": "c31.0225",
+   "unit": "Q.7.1",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the Query is new in 1739. 1732 ends with Query VI.",
+   "passage": "Whether the works which were performed by JESUS CHRIST, to evince the truth of the doctrines he taught, are not a natural, proper and full proof of their truth in the strictest and most philosophical sense of proof or evidence; since his works bear the same relation to his doctrines, as signs or samples of their truth, that any Experiments in philosophy bear to the conclusions justly inferred from them; or in other words, since they are signs of their truth in the same sense that experiments or samples of gravity or elasticity, for instance, are signs of the reality of these properties?",
+   "at": [
+    [
+     "t",
+     0,
+     593
+    ]
+   ]
+  },
+  {
+   "id": "c31.0226",
+   "unit": "Q.8.1",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the Query is new in 1739. 1732 ends with Query VI.",
+   "passage": "Whether that kind of proof or evidence can be said to be above the reach of any one, upon which even the lowest and most ignorant of mankind daily reason and act in many instances: and whether all degrees of men do not reason and act every day upon the evidence or proof, which signs and samples afford of that quality, natural or moral, of which they are signs and samples?",
+   "at": [
+    [
+     "t",
+     0,
+     374
+    ]
+   ]
+  },
+  {
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: new in 1739.",
+   "id": "c31.0227",
+   "unit": "Q.8.2",
+   "placed": true,
+   "passage": "The evidence therefore, upon which the truth of Christianity depends, is at the same time a strictly philosophical unexceptionable evidence, and an evidence that is obvious to every capacity, nay familiar to every one",
+   "at": [
+    [
+     "t",
+     0,
+     217
+    ]
+   ]
+  },
+  {
+   "type": "added after 1731",
+   "content": "Not in 1731. 1732 ends its Queries with these words (1732, p. 88).",
+   "otherPages": "1732, p. 88",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_a-philosophical-enquiry-_turnbull-george_1732/page/n91/mode/1up",
+   "id": "c31.0228",
+   "unit": "Q.8.2",
+   "placed": true,
+   "passage": "These Queries serve to give a short view of the chief design of this ENQUIRY",
+   "at": [
+    [
+     "t",
+     219,
+     295
+    ]
+   ]
+  },
+  {
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: new in 1739.",
+   "id": "c31.0229",
+   "unit": "Q.8.2",
+   "placed": true,
+   "passage": "and are humbly offered to the serious consideration of all who pretend to be Free-thinkers, that is, accurate, impartial enquirers after truth: for free-thinking, in this only just and true sense of it, is man’s duty and glory",
+   "at": [
+    [
+     "t",
+     297,
+     523
+    ]
+   ]
+  },
+  {
+   "id": "c31.0230",
+   "unit": "App.1",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the appendix is new in 1739.",
+   "passage": "I am satisfied that I have clearly proved that the Miracles of JESUS CHRIST are a proper and full proof of his doctrines in the strictest and most philosophical sense of proof or evidence; and that the preceding ENQUIRY contains as full an answer to all that is said by the Moral Philosopher about Miracles in his first or second volume, as if it had been written on purpose to refute his false reasoning, tho’ it was published several years before that performance appeared. Yet, in order to prevent as much as it lies in my power any one’s being misled by that author, I shall here subjoin a chain of reasoning which appears to me absolutely certain, that necessarily leads to a conclusion about Miracles and the evidence of Christianity diametrically opposite to his.",
+   "at": [
+    [
+     "t",
+     0,
+     770
+    ]
+   ]
+  },
+  {
+   "id": "c31.0231",
+   "unit": "App.2",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the appendix is new in 1739.",
+   "passage": "1. All truths which directly tend to encourage and promote the practice of virtue are moral or divine truths; truths conducive to the purification and  moralizing of our affections and tempers; truths that strongly excite to the imitation of the divine moral perfections, and that by consequence have an immediate tendency to improve our minds to the highest pitch of moral perfection we can attain to; or, in other words, into a likeness to the divine nature: All such truths are moral, religious, or divine, in respect of their tendency.",
+   "at": [
+    [
+     "t",
+     0,
+     539
+    ]
+   ]
+  },
+  {
+   "id": "c31.0232",
+   "unit": "App.3",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the appendix is new in 1739.",
+   "passage": "This seems to be a self-evident proposition, and is indeed acknowledged to be true by the Moral Philosopher.2. To every one who thinks well of human nature and of our Creator, or who is persuaded that man is endowed by his Maker with powers, faculties, dispositions, and affections, that are capable of being improved by our own diligence and application to a very noble pitch of moral perfection; which is the first principle, or rather the basis of natural religion: To every one who is thus persuaded, every proposition concerning the present or future state of mankind and virtue, that is not only consistent with that persuasion, but directly tends to animate, support, perfect, and comfort true virtue, must at first sight appear very probable upon that very account.",
+   "at": [
+    [
+     "t",
+     0,
+     773
+    ]
+   ]
+  },
+  {
+   "id": "c31.0233",
+   "unit": "App.4",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the appendix is new in 1739.",
+   "passage": "Such a consistency and tendency necessarily constitute a very considerable degree of probability. These not only gain the affection of every good mind, and excite an earnest desire that such propositions may be true; but they necessarily dispose every unbiassed understanding to assent to them, in consequence of their agreement with other known truths. In other words, propositions that unite and tally with other known truths by so doing make a coherent system that is wonderfully persuasive as well as pleasing to the mind. Thus, for instance, to one who believes the fundamental principle of natural religion just mentioned, this following doctrine must appear  very probable, on account of its immediate tendency to promote and encourage virtue, and its exact agreement with that principle; namely, “That GOD will graciously forgive the repenting, that is, the reforming sinner, who, forsaking vice, seriously sets himself to make progress in virtue; and that such persons shall be made happy in a future state, in proportion to their advances in true reformation of heart or manners.” This comfortable doctrine, which by no means gives any encouragement to vice, but on the contrary is the strongest inducement to repentance and reformation, so exactly tallies with our natural notions of GOD and of virtue, that at first sight every one who hath just apprehensions of the Deity must be powerfully disposed and inclined to assent to it; they must think it very probable.",
+   "at": [
+    [
+     "t",
+     0,
+     1476
+    ]
+   ]
+  },
+  {
+   "id": "c31.0234",
+   "unit": "App.5",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the appendix is new in 1739.",
+   "passage": "3. Now could this proposition be proved to be true from the consideration of the divine perfections, that is, could it be inferred by necessary consequence from any known truths concerning GOD, it would in that case be a demonstrable truth. It would then be no longer only a probable one; it would be as certain a conclusion as any other in science. So intimately related and strictly connected are all truths, that, I believe, there are no truths concerning GOD’s providence and virtue, that are not in the nature of things capable of demonstration, that is, capable of being inferred by scientifical reasoning from certain other truths. But truths may in the nature of things be capable of demonstration, and yet not be discoverable by certain beings, but be absolutely above their reach in the scientifick way of knowledge. And whether certain truths, as for instance that just mentioned concerning the forgiveness of sins, &c. be capable of scientifick demonstration with respect to us in our present state, or not; yet such truths may be proved to be true  by another kind of evidence distinct from that which is properly called scientifical deduction, when the conclusion is inferred from principles that necessarily imply or involve its truth; but an evidence that is withal unexceptionable and truly philosophical; or by a very satisfactory and absolutely necessary way of reasoning not only in philosophy, but in all affairs of the highest concernment in life.",
+   "at": [
+    [
+     "t",
+     0,
+     1469
+    ]
+   ]
+  },
+  {
+   "id": "c31.0235",
+   "unit": "App.6",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the appendix is new in 1739.",
+   "passage": "4. For if any Philosopher of good reputation should tell one he knew how to reduce by necessary consequences all the motions and appearances of the heavenly bodies to the law of gravity, with many effects of which law every one is familiarly acquainted; would not every one, who is satisfied with regard to the wisdom of the Author of nature, and the simplicity, unity and beauty of all his contrivances and administrations, and who is at the same time convinced of the capacity and integrity of the Philosopher who tells him so, be persuaded of the truth of his assertion, and acquiesce in it with great complacency and assurance upon that very account, in the same manner that one, without understanding the principles of physick, chymistry, painting, architecture, or any other art whatsoever, rests satisfied that he may safely employ one who hath given proper evidences of his skill in the art he professes, and of his integrity in his way of dealing with mankind? Do we not reason, satisfy ourselves, and act with great confidence and assurance of mind every day, in a thousand instances, in that very manner?",
+   "at": [
+    [
+     "t",
+     0,
+     1115
+    ]
+   ]
+  },
+  {
+   "id": "c31.0236",
+   "unit": "App.7",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the appendix is new in 1739.",
+   "passage": "5. And by parity of reason, if any Being gives us a fuller account of GOD’s providence and virtue, with regard to this present state of mankind, or to a succeeding state, than we have yet attained to, or are perhaps able to attain, by the consideration of truths we know in the scientifick way; an account that exactly tallies or makes a coherent system with  the principles of natural religion we already know; provided the Being, who gives us such an account, does at the same time give undoubted evidence of his integrity and good intention, and of his capacity to instruct us in what he pretends to instruct us, in consequence of his larger and fuller knowledge of nature; would we not in such a case have the same evidence for these truths that we have in the case of the Philosopher just mentioned, or that we act upon in the affairs of the greatest importance every day?",
+   "at": [
+    [
+     "t",
+     0,
+     877
+    ]
+   ]
+  },
+  {
+   "id": "c31.0237",
+   "unit": "App.8",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the appendix is new in 1739.",
+   "passage": "6. The argument in such a case must run thus. This Being, who assures us that, having a fuller knowledge of nature than we, he is sure that certain propositions are true, which propositions are very comfortable to virtue, and far from being inconsistent with what we know, are exceedingly agreeable to all we know: This Being having given full evidence of his larger knowledge of nature than we have, and full evidence of his integrity, we can have no reason not to trust to and depend upon the certainty of his information or assertions. He hath proved himself honest and worthy of credit, and capable of instructing us; and therefore not to trust to his informations is to doubt either of his honesty or of his capacity; that is, to doubt of what by the supposition is fully proved: The only question therefore, when such instruction is offered, is, whether the Instructor gave full evidence of his capacity to instruct, and of his integrity? Now what that evidence must be, I think, hath been shewn at full length in the preceding discourse.",
+   "at": [
+    [
+     "t",
+     0,
+     1044
+    ]
+   ]
+  },
+  {
+   "id": "c31.0238",
+   "unit": "App.9",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the appendix is new in 1739.",
+   "passage": "7. There may be therefore an extrinsick evidence or proof that ought to satisfy us, even with regard to truths in their nature capable of demonstration in the scientifick way, or by intrinsick evidence, before we attain to it, or abstracted from it. And whatever belongs to that extrinsick evidence, or tends to make it up, is a part of it, or a step in that kind of reasoning.  Certain works, whether they are called Miracles or not, or however Miracles may be defined, that make up an extrinsick evidence of truths, belong to that kind of evidence, and are as proper steps towards the conclusion in that way as principles, from which a conclusion is intrinsically deduced, are with regard to intrinsick or scientifick evidence. To say works, from which the extrinsick evidence of truths is deduced, have no relation to these truths, is to say, “That the parts that make up a reasoning or an evidence do not belong to it.” And to say there can be no extrinsick evidence of truths is to say, “That a Being, who knows more of nature than we, is not capable of informing us of what we do not know, and of giving us good reason to trust to him.” But what is the proper evidence in such a case? Is it not evidence of honesty and evidence of knowledge sufficient to instruct us? And how can honesty be proved but by evidences, that is, samples of it? Or how can a fuller knowledge of nature be shewn and proved but by full, that is, proportioned samples and signs of that fuller knowledge pretended to? that is, in the same way that any kind or degree of knowledge pretended to is proved, by samples analogous to it and proportioned in quantity or moment.",
+   "at": [
+    [
+     "t",
+     0,
+     1650
+    ]
+   ]
+  },
+  {
+   "id": "c31.0239",
+   "unit": "App.10",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the appendix is new in 1739.",
+   "passage": "8. So that of necessity the question concerning the instruction in the nature of GOD’s providence and a future state, offered to us by JESUS CHRIST, comes to be, “Whether he gave a sufficient extrinsick evidence of the truth of his instructions, sufficient evidence of his goodness and integrity, and sufficient samples of the knowledge necessary to instruct us in these matters?” It comes then directly to this question, “What did his conduct and works prove? Did they prove goodness and sufficient knowledge? Are they full and proper samples of his honesty, and of his sufficient knowledge  to instruct us; samples proportion’d to his claim in kind and moment?”",
+   "at": [
+    [
+     "t",
+     0,
+     663
+    ]
+   ]
+  },
+  {
+   "id": "c31.0240",
+   "unit": "App.11",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the appendix is new in 1739.",
+   "passage": "9. All the reasoning in the Moral Philosopher about Miracles really depends upon admitting this manifest absurdity, “That samples proportioned in kind and moment to a claim of knowledge or power are not proper proofs of that claim.” For if that be false, it must be absurd to say, that Miracles or works can never be a proof of doctrines, since works not only may be samples of knowledge sufficient to instruct in certain truths; but there can be no other proof given of knowledge but by samples, and there can be no other samples given but by works. Let him therefore cease to tell us, that works can never be a proper proof of doctrines, and attempt to shew, if he can, that CHRIST’s Miracles or works were not a proper proof of the knowledge he claimed by pretending to assert the truths he taught: And that he must do, by proving either that his works were not analogous to it in kind, or by proving that they were not proportioned to it in moment; in order to which he must prove, that samples of raising the dead, of delivering from evils of various sorts, and of conferring blessings of many different kinds, bodily and mental, are not analogous proportioned samples of knowledge and power to raise the dead, deliver from misery, and make happy; which is the same attempt precisely, as it would be to prove that samples of skill in an art are not samples of skill in that art.",
+   "at": [
+    [
+     "t",
+     0,
+     1383
+    ]
+   ]
+  },
+  {
+   "id": "c31.0241",
+   "unit": "App.12",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the appendix is new in 1739.",
+   "passage": "10. Let me add to what hath been said, that truths, which are taught us in this manner, are taught us in a supernatural, and yet in a natural way. They are taught us in a supernatural way, because they are taught us by a Being, who hath a fuller, a more comprehensive knowledge of Nature than we. And yet they are taught us in a natural way, for information in truths,  by a Being, of whose capacity of informing us, and integrity, we have no reason to doubt, is a most natural, common, familiar, sure, satisfying and necessary way of receiving information. That is to say, such information is supernatural with respect to its Origin or Author; but natural in respect of the evidences given of its credibility: Evidences by samples being a natural evidence in any proper sense of natural Evidence. And indeed, tho’ our Instructor may be supernatural, yet we cannot be instructed by any other but natural evidence.",
+   "at": [
+    [
+     "t",
+     0,
+     913
+    ]
+   ]
+  },
+  {
+   "id": "c31.0242",
+   "unit": "App.13",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the appendix is new in 1739.",
+   "passage": "If such information be given by a Being authorised, commissioned, or ordered by GOD to instruct us, it is in that case divine information; that is, it is information given us by GOD’s special command and appointment. But the capacity of our Informer to instruct us must be proved by his works, in the same way and manner, whether he pretends to come from GOD or not. And his pretension to come from GOD, depends absolutely for its evidence upon the same evidences of candour, honesty and good intention, necessary to gain our credit, whether he pretends to come from GOD or not. So that with regard to such information, whether the truths of which we are so informed, be capable of demonstration in the scientifick way or not; whether they can or cannot be proved to be true by intrinsic evidence; and whether, the teacher pretends to be commissioned by GOD or not; the only question is, whether he gave sufficient evidences of honesty and of the knowledge pretended to. And there cannot possibly be any reason to discredit an information, if it really be attended with all the proper evidences of knowledge and integrity; that is, with all the proper evidences of the qualities necessary to render an instructor credible and worthy of trust.",
+   "at": [
+    [
+     "t",
+     0,
+     1242
+    ]
+   ]
+  },
+  {
+   "id": "c31.0243",
+   "unit": "App.14",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the appendix is new in 1739.",
+   "passage": "To sum up all therefore, the Moral Philosopher, when he asserts, that Miracles cannot make a Proof  with respect to Doctrines, must assert, that a Being, who knows more of nature than we do, is not capable of informing us concerning several truths that we do not know: or that no works any such pretender to instruct us, may or can produce, can possibly amount to a proof, either of his skill to instruct us or of his integrity. It would be trifling to say, works can never make an intrinsick evidence; for truths capable of intrinsic evidence may be satisfyingly proved to be true by such an external evidence as hath been described, abstractedly from all consideration of their intrinsic evidence: and works in the sense defined, do really make up the intrinsic evidence of the credibility of the information; or the intrinsic reasons of giving credit to, and putting full confidence in our Informer. All I have been asserting is indeed self-evident, namely, “That samples and specimens of doctrines, are proper proofs of doctrines”: and that works, which are samples of the credibility of an information concerning facts or truths, are proper proofs of that credibility, or constitute intrinsick marks and evidences with regard to that credibility. “For if these propositions be true, it necessarily follows, that Miracles may be a proof of Doctrines; and that CHRIST’s Miracles were a full and proper proof of his Doctrines.” In truth, what we are called upon to prove by those gentlemen, who assert, that no Miracles can be a proof of doctrines, are truths no less plain and obvious than that two and two make four; such as that there is no reason not to trust to an informer, that shews himself worthy of trust and qualified to inform us: And that as experiments of elasticity and gravity, prove elasticity and gravity to be real properties or affections of matter; or as specimens and experiments of skill in physick, or any other art, prove skill in that art of which they are specimens, samples or experiments; so specimens, samples  and experiments of power to raise the dead, assist the virtuous and make them happy, prove power to do it.",
+   "at": [
+    [
+     "t",
+     0,
+     2149
+    ]
+   ]
+  },
+  {
+   "id": "c31.0244",
+   "unit": "App.15",
+   "placed": true,
+   "type": "added in 1739",
+   "content": "Not in 1731 or 1732: the appendix is new in 1739.",
+   "passage": "I should not have repeated the same plain simple truths so often, had not certain writers repeated the same objections, over and over again, without so much as giving them a new colouring. And I do declare, that if any one shall convince me of the falsity of any step in the foregoing reasoning, I will return him thanks, tho’ at the same time, such is my opinion of the Christian doctrine, that I can never persuade myself not to wish it true; or not to wish it were universally believed, that it might be universally practised.",
+   "at": [
+    [
+     "t",
+     0,
+     529
+    ]
+   ]
+  }
+ ]
+}

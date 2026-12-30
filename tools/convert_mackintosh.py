@@ -26,9 +26,9 @@ _PRI = ('PRI89', 'price-love-of-country-1789', 'Richard Price', 'A Discourse on 
         'The ECCO film of the first edition on archive.org (bim_eighteenth-century_a-discourse-on-the-love-_price-richard-dd_1789): the '
         'passages of the rows read on the page image. The screen ran on the keyed text of the Boston reprint of 1790 (Evans-TCP N17608, '
         'CC0), saved in work/mackintosh/tcp/ (tools/transcription/mvg_reuse.py), not kept in the repository.', 'P')
-_LOC = ('LOC90', 'locke-two-treatises-1690', 'John Locke', 'Two Treatises of Government', 'London: Awnsham Churchill, 1690', '1690', 'en',
-        'EEBO-TCP A48901: the keyed text (CC0), cut by printed page by tools/transcription/mvg_reuse.py; saved in work/mackintosh/tcp/, '
-        'not kept in the repository.', 'L')
+# Locke: read against the keyed text of 1690 (EEBO-TCP A48901), repointed to the edition of 1764 by tools/transcription/lok_reuse.py
+_LOC = ('LOC64', 'locke-two-treatises-1764', 'John Locke', 'Two Treatises of Government', 'London: A. Millar and others, 1764', '1764', 'en',
+        'The locke-two-treatises-1764 edition of this collection.', 'L')
 _CIC = ('CIC', 'cicero-latin', 'Marcus Tullius Cicero', 'Speeches, rhetorical and philosophical works, letters', 'Perseus Digital Library; The Latin Library',
         '1st c. BC', 'la', 'Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0); De legibus from The Latin Library. Fetched and cut '
         'into sections by tools/transcription/latin_sources.py; not kept in the repository.', 'C')

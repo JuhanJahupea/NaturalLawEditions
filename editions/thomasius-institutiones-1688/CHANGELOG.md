@@ -2,6 +2,15 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.3 (2026-12-30)
+
+- Translation flags checked against the Latin of Halle 1730 (`layers/english.json`). Ahnert translates 1688 but checked it against the seventh edition (Halle 1730); where he follows the later text, a flag may come from that text. Each of the 245 flags was set beside the OCR of two archive.org copies of 1730 (`bub_gb_B63jMMFThlwC`, `bub_gb_H_zZA315MYsC`), aligned with the 1688 text by `tools/transcription/tho_changes.py`. At 224 flags both copies read the 1688 words; 3 stand in Greek, which the OCR does not read. Claude Opus read the other 18 on crops of the 1730 page (`tools/transcription/tho_ahnert.py`, `THO_AHNERT_PROMPT.md`).
+- Ahnert follows 1730 at 4 flags: Diss.37, I.1.29, I.1.120 and I.1.144. Each flag's note now ends with a sentence that gives the 1730 reading. The flags keep their type and severity. Two more (I.1.16 and II.1.148) the reader found doubtful; they are read again in the next round. At 12, 1730 has the same words or the English renders 1688.
+- The layer's `source` now names the two sentences that Ahnert's own notes say the later editions add and that he translates: II.11.86 (his note 124) and II.11.148 (his note 136). The 1730 collation finds both sentences in both copies. The layer's description says how the flags were checked. `en_align_tho.py` carries the new `source` sentence; it is not run, since it would undo the second reading of the flags.
+- How found: the error of the script's judgment (OCR error or change) was measured on 60 controls read on the page with the first round of the changes layer: of 40 places judged OCR errors, 3 are changes (alium/aliam, uti/ut, a 1688 misprint corrected). A flag that "stands" on that judgment can still hide a small change.
+- Not compared: the 1709 German translation, which Ahnert also used.
+- Readers: 2 agents (Claude Opus).
+
 ## 1.2 (2026-12-29)
 
 - New reuse table against Pufendorf, *De jure naturae et gentium*, in the Latin of Amsterdam 1688, which reprints Frankfurt 1684 (`passes/pufendorf-de-jure-naturae-1688.json`): 479 rows (match 442, possible 37) in 365 §§.

@@ -1,0 +1,1561 @@
+{
+ "table": {
+  "pass": "editions/filmer-patriarcha-1680/passes/filmer-tracts-1679.json",
+  "steps": {
+   "S": "Shared wording: word 5-grams with spelling folded, runs of eight words or more (tools/transcription/fil_reuse.py); each run read by Claude Sonnet (keep as verbatim or close paraphrase, or drop as a phrase)"
+  },
+  "description": "Passages of Patriarcha that Filmer's other tracts repeat, as printed in 1679 (texts/filmer-tracts-1679). The tracts were printed in Filmer's lifetime (1648-1653); Patriarcha was written earlier and printed in 1680. status match: confidence >= 0.5.",
+  "sourceLabel": "other tract (1679)",
+  "direction": "derivative"
+ },
+ "rows": [
+  {
+   "id": 9000,
+   "unit": "I.0",
+   "at": [
+    [
+     "t",
+     470,
+     572
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Anarchy of a Limited or Mixed Monarchy (1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 273",
+   "page": "FT79.A.273",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "either Fathers of their People, (8) Or Heirs of such Fathers, or Vsurpers of the Right of such Fathers",
+   "source": "either Fathers of their people, or the Heirs of such Fathers, or Usurpers of the right of such Fathers",
+   "reason": "Filmer's own formula that all kings are fathers of their people, heirs of such fathers, or usurpers of their right.",
+   "links": [
+    [
+     "1679 p. 273",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n294/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Filmer's own formula that all kings are fathers of their people, heirs of such fathers, or usurpers of their right.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9001,
+   "unit": "II.1",
+   "at": [
+    [
+     "t",
+     2653,
+     2920
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Observations upon Aristotles Politiques (1679)",
+   "locus": "Observations upon Aristotles Politiques, p. 3",
+   "page": "FT79.O.3",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "made of Many Houses is a Village, which seems most naturally to be a Colony of Families or foster Brethren of Children and Childrens Children. And therefore at the beginning, Cities were under the Government of Kings, for the eldest in every house is King: And so for",
+   "source": "made of many Houses is a Colony, which seems most naturally to be a Colony of Families, or Foster-bretheren of Children and Childrens children. And therefore at the beginning Cities were, and now Nations, under the Government of Kings; the Eldest in every house is King; and so for",
+   "reason": "The same rendering of Aristotle on the village or colony of families and the first kings, slightly altered.",
+   "links": [
+    [
+     "1679 p. 3",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n118/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same rendering of Aristotle on the village or colony of families and the first kings, slightly altered.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9002,
+   "unit": "II.1",
+   "at": [
+    [
+     "t",
+     2970,
+     3156
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Observations upon Aristotles Politiques (1679)",
+   "locus": "Observations upon Aristotles Politiques, p. 4",
+   "page": "FT79.O.4",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "of his Politiques, cap. 2, He gives the Title of the first and Divinest sort of Government to the Institution of Kings, by Defining Tyranny to be a Digression from the First and Divinest",
+   "source": "of his Politiques, cap. 2. he gives to Monarchy the Title of the\nfirst and divinest sort of Government, defining Tyranny to be a Transgression from the first, and divinest",
+   "reason": "The same report of Politics 4.2 on monarchy as the first and divinest government, with some words changed.",
+   "links": [
+    [
+     "1679 p. 4",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n119/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The same report of Politics 4.2 on monarchy as the first and divinest government, with some words changed.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9003,
+   "unit": "II.1",
+   "at": [
+    [
+     "t",
+     4581,
+     4696
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Anarchy of a Limited or Mixed Monarchy (1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 294",
+   "page": "FT79.A.294",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "well of the Multitude; either by teaching them some New Arts, or by Warring for them, or by Gathering them together",
+   "source": "well of the multitude either by teaching them Arts, or by Warring for them, or by gathering them together",
+   "reason": "The same rendering of Aristotle on the heroical kings and their deserts, with small changes.",
+   "links": [
+    [
+     "1679 p. 294",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n315/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same rendering of Aristotle on the heroical kings and their deserts, with small changes.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9004,
+   "unit": "II.10",
+   "at": [
+    [
+     "t",
+     1262,
+     1434
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Anarchy of a Limited or Mixed Monarchy (1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 273",
+   "page": "FT79.A.273",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "to the Captains, the Judges, and to Every Governour the Chief of the Fathers; so the Elders of Israel are expounded to be the Chief of the Fathers of the Children of Israel",
+   "source": "to the Captains▪ the Iudges, and to every Governour, the CHIEF OF THE FATHERS: and so the Elders of Israel are expounded to be the chief of the Fathers of the Children of Israel",
+   "reason": "The same argument from 2 Chron. 1:2 that the elders of Israel are the chief of the fathers, with a word added.",
+   "links": [
+    [
+     "1679 p. 273",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n294/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same argument from 2 Chron. 1:2 that the elders of Israel are the chief of the fathers, with a word added.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9005,
+   "unit": "II.4",
+   "at": [
+    [
+     "t",
+     1696,
+     1886
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Observations upon Aristotles Politiques (1679)",
+   "locus": "Observations upon Aristotles Politiques, p. 31",
+   "page": "FT79.O.31",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "threw his Son headlong out of the Consistory, publishing the Law Agraria, for the Division of Lands, in the behoof of the people; and afterwards, by his own private Judgment put him to Death",
+   "source": "threw his Son headlong out of the Consistory, publishing the Law Agraria (for the Division of Lands) in the Behoof of the People, and after by his own private Judgment put him to Death",
+   "reason": "The same account of Cassius putting his son to death over the agrarian law, with small changes.",
+   "links": [
+    [
+     "1679 p. 31",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n146/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same account of Cassius putting his son to death over the agrarian law, with small changes.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9006,
+   "unit": "II.4",
+   "at": [
+    [
+     "t",
+     2010,
+     2098
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Observations upon Aristotles Politiques (1679)",
+   "locus": "Observations upon Aristotles Politiques, p. 31",
+   "page": "FT79.O.31",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "his Fatherly Authority, although they would with all their Hearts, have had that Law for",
+   "source": "his Fatherly Authority, although they would with all their Power have had that Law for",
+   "reason": "Continuation of the Cassius example on fatherly authority, with 'Hearts' changed to 'Power'.",
+   "links": [
+    [
+     "1679 p. 31",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n146/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Continuation of the Cassius example on fatherly authority, with 'Hearts' changed to 'Power'.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9007,
+   "unit": "III.10",
+   "at": [
+    [
+     "t",
+     574,
+     680
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 64",
+   "page": "FT79.F.64",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "the Interpretation and Will of our Lord the King is to be expected; since it is his part to interpret, who",
+   "source": "the Interpretation, and Will of Our Lord the King is to be expected, seeing it is his part to interpret; who",
+   "reason": "The same translation of Bracton on the king's interpretation of doubtful points, applied to a charter in the tract.",
+   "links": [
+    [
+     "1679 p. 64",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n79/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The same translation of Bracton on the king's interpretation of doubtful points, applied to a charter in the tract.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9008,
+   "unit": "III.10",
+   "at": [
+    [
+     "t",
+     729,
+     793
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 65",
+   "page": "FT79.F.65",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "S",
+   "passage": "Rex, & non Alius debet Judicare, si Solus ad id sufficere possit",
+   "source": "Rex & non alius debet judicare, si solus ad id sufficere possit",
+   "reason": "The same Latin passage of Bracton with a reworded English gloss, used to show the king is judge.",
+   "links": [
+    [
+     "1679 p. 65",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n80/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.7,
+    "reason": "The same Latin passage of Bracton with a reworded English gloss, used to show the king is judge.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9009,
+   "unit": "III.10",
+   "at": [
+    [
+     "t",
+     1389,
+     1679
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 65",
+   "page": "FT79.F.65",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Jurisdiction be above all the Jurisdictions of our Realm, so as in all manner of Felonies, Trespasses, Contracts, and in all other Actions, Personal, or Real, We have power to yield such Judgments as do appertain without other Process, wheresoever we know the right truth as Judges. Neither",
+   "source": "Iurisdiction be above all the Iurisdictions of Our Realm, so as in all manner of Felonies, Trespasses, Contracts, and in all other actions Personal or Real We have Power to yield, or cause to be yielded, such Iudgments as do appertain without other Process, wheresoever we know the right Truth as Iudges.\nNeither",
+   "reason": "The same translation of Britton on the king's jurisdiction above all others, with a few words added.",
+   "links": [
+    [
+     "1679 p. 65",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n80/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same translation of Britton on the king's jurisdiction above all others, with a few words added.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9010,
+   "unit": "III.10",
+   "at": [
+    [
+     "t",
+     1903,
+     1981
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 65",
+   "page": "FT79.F.65",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "must necessarily be understood of a Jurisdiction remaining in the King's Royal",
+   "source": "must necessarily be understood of a Iurisdiction remaining and left in the King's Royal",
+   "reason": "The same comment after Lambard that the jurisdiction remains in the king's royal person, slightly expanded.",
+   "links": [
+    [
+     "1679 p. 65",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n80/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same comment after Lambard that the jurisdiction remains in the king's royal person, slightly expanded.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9011,
+   "unit": "III.10",
+   "at": [
+    [
+     "t",
+     2403,
+     2505
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 66",
+   "page": "FT79.F.66",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "get Right at home; but if the Right be too heavy for him, then let him go to the King to have it eased",
+   "source": "get Right at home, but if that Right be too Heavy for him, then let him go to the King to have it eased",
+   "reason": "The same translation of King Edgar's law on appeal to the king, with small changes.",
+   "links": [
+    [
+     "1679 p. 66",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n81/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same translation of King Edgar's law on appeal to the king, with small changes.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9012,
+   "unit": "III.11",
+   "at": [
+    [
+     "t",
+     4979,
+     5071
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 53",
+   "page": "FT79.F.53",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "finding that Bogo de Clare was discharged of an Accusation brought against him in Parliament",
+   "source": "finding that Bogo de Clare was discharged of an Accusation brought against him in Parliament",
+   "reason": "The precedent of Bogo de Clare under Edward I, in the same words.",
+   "links": [
+    [
+     "1679 p. 53",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n68/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The precedent of Bogo de Clare under Edward I, in the same words.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9013,
+   "unit": "III.11",
+   "at": [
+    [
+     "t",
+     5137,
+     5529
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 53",
+   "page": "FT79.F.53",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "commanded him nevertheless to appear before Him and His Council, ad faciendum, & recipiendum quod per Regem & ejus Concilium fuerit faciendum; and so proceeded to an Examination of the whole Cause. 8. Edw. 1.Edward the Third, In the Star-Chamber (which was the Ancient Council-Chamber at Westminster) upon the Complaint of Elizabeth Audley, commanded James Audley to appear before Him and His",
+   "source": "commanded him nevertheless to appear before him and his Councel, ad faciendum & recipiendum quod per Regem & ejus Concilium fuerit faciendum, and so proceeded to the Examination of the whole Cause, 8 Edw. 1.\nEdw. 3. In the Star-chamber (which was the ancient Councel-table at Westminster) upon the complaint of Eliz. Audley, commanded Iames Audley to appear before Him and His",
+   "reason": "The precedents of Bogo de Clare and Audley before the council, with small changes.",
+   "links": [
+    [
+     "1679 p. 53",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n68/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The precedents of Bogo de Clare and Audley before the council, with small changes.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9014,
+   "unit": "III.11",
+   "at": [
+    [
+     "t",
+     5688,
+     5875
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 54",
+   "page": "FT79.F.54",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "in a Suit before Him and His Council for the Titles of the Mannors of Seere and S. Laurence, in the Isle of Thenet, in Kent, took order for the Sequestring the Profits till the Right were",
+   "source": "In a Suit before Him and His Councel, For the Titles of the Manors of Serre and St. Lawrence in the Isle of Thanet in Kent, took order for the Sequestring the Profits till the Right were",
+   "reason": "The precedent of Henry V sequestering the profits of the manors in Thanet, in the same words.",
+   "links": [
+    [
+     "1679 p. 54",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n69/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The precedent of Henry V sequestering the profits of the manors in Thanet, in the same words.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9015,
+   "unit": "III.11",
+   "at": [
+    [
+     "t",
+     6010,
+     6143
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 54",
+   "page": "FT79.F.54",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "commanded the Justices of the Bench to stay the Arraignment of one Verney of London, till they had other commandment from Him and His",
+   "source": "commanded the Justices of the Bench to stay the Arraignment of one Verney in London, till they had other Commandment from Him and His",
+   "reason": "The precedent of Verney's arraignment under Henry VI, with 'of London' changed to 'in London'.",
+   "links": [
+    [
+     "1679 p. 54",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n69/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The precedent of Verney's arraignment under Henry VI, with 'of London' changed to 'in London'.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9016,
+   "unit": "III.11",
+   "at": [
+    [
+     "t",
+     6409,
+     6708
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 54",
+   "page": "FT79.F.54",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "in the Star-Chamber, heard the Cause of the Master and Poor Brethren of S. Leonards in York, complaining, that Sir Hugh Hastings, and others, withdrew from them a great part of their living, which consisted chiefly upon the having of a Thrave of Corn of every Plough-Land within the Counties of York",
+   "source": "in the Star-Chamber heard the Cause of the Master and poor Brethren of Saint Leonard's in York, complaining that Sir Hugh Hastings, and others, withdrew from them a great part of their Living, which consisted chiefly upon the having of a Thrave of Corn of every Plow-land within the Counties of York",
+   "reason": "The Star Chamber case of St Leonard's in York under Edward IV, in the same words.",
+   "links": [
+    [
+     "1679 p. 54",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n69/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The Star Chamber case of St Leonard's in York under Edward IV, in the same words.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9017,
+   "unit": "III.11",
+   "at": [
+    [
+     "t",
+     6833,
+     7217
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 54",
+   "page": "FT79.F.54",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "in the Star-Chamber, decreed, That Margery and Florence Becket should Sue no further in their Cause against Alice Radley, widow, for Lands in Wolwich and Plumstead in Kent; for as much as the Matter had been heard first before the Council of King Ed. 4. after that before the President of the Requests of that King, Hen. 7. and then lastly, before the Council of the said King. 1. Hen",
+   "source": "in the Star-Chamber, decreed, that Margery and Florence Becket should sue no further in their cause against Alice Radley Widow, for Lands in Wolwich and Plumsted in Kent, for as much as the matter had been heard first before the Councel of Edw. 4. after that before the President of the Requests of that King Hen. 7. and then lastly before the Councel of the said King, 1 Hen",
+   "reason": "The Star Chamber decree against the Beckets under Henry VII, repeated with a word left out.",
+   "links": [
+    [
+     "1679 p. 54",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n69/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The Star Chamber decree against the Beckets under Henry VII, repeated with a word left out.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9018,
+   "unit": "III.12",
+   "at": [
+    [
+     "t",
+     345,
+     400
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 7",
+   "page": "FT79.F.7",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "S",
+   "passage": "the Presence of the King, Prelates, and Peers Assembled",
+   "source": "the Presence of the King, Prelates and Peers assembled",
+   "reason": "The same English rendering of the Latin definition of the Saxon assembly of king, prelates and peers.",
+   "links": [
+    [
+     "1679 p. 7",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n22/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.8,
+    "reason": "The same English rendering of the Latin definition of the Saxon assembly of king, prelates and peers.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9019,
+   "unit": "III.13",
+   "at": [
+    [
+     "t",
+     1005,
+     1070
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 17",
+   "page": "FT79.F.17",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "to be Assembled by Knights and Burgesses of their own Appointment",
+   "source": "to be assembled by Knights, Citizens, and Burgesses of their own Appointment",
+   "reason": "The same report that Henry I had the Commons assembled by representatives of their own appointment, with 'Citizens' added.",
+   "links": [
+    [
+     "1679 p. 17",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n32/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The same report that Henry I had the Commons assembled by representatives of their own appointment, with 'Citizens' added.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9020,
+   "unit": "III.13",
+   "at": [
+    [
+     "t",
+     1076,
+     1210
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 17",
+   "page": "FT79.F.17",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "before his Time only certain of the Nobility and Prelates of the Realm were called to Consultation about the most Important Affairs of",
+   "source": "before his time only certain of the Nobility were called to Consultation about the most important affairs▪ of",
+   "reason": "The same statement that before Henry I only certain nobles were consulted, with words left out.",
+   "links": [
+    [
+     "1679 p. 17",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n32/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The same statement that before Henry I only certain nobles were consulted, with words left out.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9021,
+   "unit": "III.13",
+   "at": [
+    [
+     "t",
+     2229,
+     2758
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 17",
+   "page": "FT79.F.17",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "did but Vsurp the Kingdom, and therefore, the better to assure himself against Robert his Elder Brother, he flattered the Nobility and People with their Charters; yea, King John, that Confirmed them, had the like respect, for Arthur Duke of Brittain was the undoubted Heir of the Crown, upon whom King John Vsurped, and so to conclude, these Charters had their Original from Kings de facto, but not de jure—the Great Charter had first an obscure Birth by Vsurpation, and was Secondly fostered and shewed to the World by Rebellion",
+   "source": "did but usurp the Kingdom, and therefore the better to assure himself against Robert his elder Brother, he flattered the People with those Charters: yea, King John that confirmed them, had the like Respect: for Arthur D• Britain was the undoubted Heir of the Crown, upon whom John usurped: so these Charters had their original from Kings, de facto, but not de jure: and then afterwards his Conclusion is, that the Great Charter had▪ first an obscure Birth by Usurpation, and was fostered, and shewed to the World by Rebellion",
+   "reason": "The same long quotation of Raleigh on the Great Charter's birth by usurpation, with small changes.",
+   "links": [
+    [
+     "1679 p. 17",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n32/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same long quotation of Raleigh on the Great Charter's birth by usurpation, with small changes.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9022,
+   "unit": "III.14",
+   "at": [
+    [
+     "t",
+     633,
+     687
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Anarchy of a Limited or Mixed Monarchy (1679)",
+   "locus": "The Anarchy of a Limited or Mixed Monarchy, p. 270",
+   "page": "FT79.A.270",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "S",
+   "passage": "both for Time, Place, Persons, and other Circumstances",
+   "source": "both for time, place, persons, and other circumstances",
+   "reason": "The same wording for the point that a superior confines assemblies in time, place and persons.",
+   "links": [
+    [
+     "1679 p. 270",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n291/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "The same wording for the point that a superior confines assemblies in time, place and persons.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9023,
+   "unit": "III.14",
+   "at": [
+    [
+     "t",
+     1073,
+     1236
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 19",
+   "page": "FT79.F.19",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "of ancient Families, that were most wise, to his Parliament, but omited their Sons after their Death, if they were not answerable to their Parents in Understanding",
+   "source": "of ancient Families, that were most wise, to His Parliament; and omitted their Sons after their Death, if they were not answerable to their Parents in Understanding",
+   "reason": "The same statement that Edward I summoned wise barons and omitted unfit sons, with a word changed.",
+   "links": [
+    [
+     "1679 p. 19",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n34/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same statement that Edward I summoned wise barons and omitted unfit sons, with a word changed.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9024,
+   "unit": "III.16",
+   "at": [
+    [
+     "t",
+     1452,
+     1937
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 50",
+   "page": "FT79.F.50",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "made by the King and his Justices only, were received always as Statutes, and are still Printed amongst them.The Statute made for Correction of the 12th Chapter of the Statute of Glocester, was Signed under the Great Seal, and sent to the Justices of the Bench, after the manner of a Writ Patent, with a certain Writ closed, dated by the Kings Hand at Westminster, requiring that they should do, and Execute all and every thing contained in it, although the same do not accord with the",
+   "source": "made by the King and His Iustices only, were received alwayes for Statutes, and are still printed with them.\nAlso the Statute made for the correction of the twelfth Chapter of the Statute of Gloucester, was Signed under the Great Seal, and sent to the Justices of the Bench after the manner of a Writ Patent, with a certain Writ closed, dated by the Kings hand at Westminster, 2 Maii 9 Edw. 1. requiring that they should do and execute all and every thing contained in it, though the same do not accord with the",
+   "reason": "The same evidence on the statutes of Gloucester made by king and justices, with small changes and a date added.",
+   "links": [
+    [
+     "1679 p. 50",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n65/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same evidence on the statutes of Gloucester made by king and justices, with small changes and a date added.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9025,
+   "unit": "III.16",
+   "at": [
+    [
+     "t",
+     2630,
+     2832
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 51",
+   "page": "FT79.F.51",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "the Provisions of Merton, made by the King at an Assembly of the Prelates and Nobility, for the Coronation of the King and his Queen Eleanor, which begins, Provisum est in Curia Domini Regis apud Merton",
+   "source": "The Provisions of Merton made by the King at an Assembly of Prelates, and the greater part of the Earls and Barons, for the Coronation of the King, and his Queen Elinor, are in the form of a Proclamation, and begin Provisum est in Curia domini Regis apud Merton",
+   "reason": "The same account of the Provisions of Merton as a proclamation, reworded in part.",
+   "links": [
+    [
+     "1679 p. 51",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n66/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same account of the Provisions of Merton as a proclamation, reworded in part.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9026,
+   "unit": "III.16",
+   "at": [
+    [
+     "t",
+     6323,
+     6519
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 44",
+   "page": "FT79.F.44",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "The Commons beseech, that whereas a Statute was made in the last Parliament, &c. which was never Assented nor Granted by the Commons, but that which was done therein, was done without their Assent",
+   "source": "The Commons beseech, that whereas a Statute was made in the last Parliament, &c. which was never Assented to, nor Granted by the Commons, but that which was done therein was done without their Assent",
+   "reason": "The same translation of the Commons' petition against the statute on Lollards, with a word added.",
+   "links": [
+    [
+     "1679 p. 44",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n59/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same translation of the Commons' petition against the statute on Lollards, with a word added.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9027,
+   "unit": "III.17",
+   "at": [
+    [
+     "t",
+     304,
+     401
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 51",
+   "page": "FT79.F.51",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "and by the assent of Bishops, Abbots, Priors, Earles, Barons, and all the Commonalty of the Realm",
+   "source": "and by the Assent of Bishops, Abbots, Priors, Earls, Barons, and all the Commonalty of the Realm",
+   "reason": "The same evidence from the preamble of Westminster I, the shared run word for word.",
+   "links": [
+    [
+     "1679 p. 51",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n66/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "The same evidence from the preamble of Westminster I, the shared run word for word.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9028,
+   "unit": "III.17",
+   "at": [
+    [
+     "t",
+     694,
+     1289
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 51",
+   "page": "FT79.F.51",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "The King, for Himself, and by His Council, hath Ordained and Established.In Articuli super Chartas; when the Great Charter was confirmed, at the Request of his Prelates, Earls and Barons, we find these Passages. 1. Nevertheless the King and His Council do not intend by reason of this Statute to diminish the Kings Right, &c. 2. And notwithstanding all these things before-mentioned, or any part of them; both the King and his Council, and all they that were present at the making of this Ordinance, will and intend that the Right and Prerogative of his Crown shall be saved to him in all things",
+   "source": "The King for Himself, and by His Councel, hath Ordained and Established In articulis super Chartas, when the Great Charter was confirmed at the Request of the Prelates, Earls, and Barons, are found these two provisions:\n1. Nevertheless the King and his Councel do not intend by reason of this Statute to diminish the Kings Right.\n2. Notwithstanding all these things before-mentioned, or any part of them, both the King and his Councel, and all they that were present, Will and intend, that the Right and Prerogative of His Crown shall be saved to Him in all things",
+   "reason": "The same evidence from Acton Burnell and Articuli super Chartas, slightly condensed.",
+   "links": [
+    [
+     "1679 p. 51",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n66/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same evidence from Acton Burnell and Articuli super Chartas, slightly condensed.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9029,
+   "unit": "III.17",
+   "at": [
+    [
+     "t",
+     1564,
+     1713
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 52",
+   "page": "FT79.F.52",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "of Escheators hath this Title, At the Parliament of our Soveraign Lord the King, by his Council it was agreed; and also by the King himself commanded",
+   "source": "of Escheators hath this Title, At the Parliament of our Sovereign Lord the King, By His Councel it was agreed, and also by the King himself commanded",
+   "reason": "The title of the Statute of Escheators, cited as the same evidence in the same words.",
+   "links": [
+    [
+     "1679 p. 52",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n67/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The title of the Statute of Escheators, cited as the same evidence in the same words.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9030,
+   "unit": "III.17",
+   "at": [
+    [
+     "t",
+     1823,
+     1983
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 52",
+   "page": "FT79.F.52",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "The Statute made at York, 9. Ed. 3. saith, Whereas the Knights, Citizens, and Burgesses desired our Soveraign Lord the King in his Parliament, by their Petition",
+   "source": "The Statute made at York 9 Edw. 3. goeth thus: Whereas the Knights, Citizens, and Burgesses desired Our Sovereign Lord the King in His Parliament by their Petition",
+   "reason": "The preamble of the Statute of York cited in both, with 'saith' changed to 'goeth thus'.",
+   "links": [
+    [
+     "1679 p. 52",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n67/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The preamble of the Statute of York cited in both, with 'saith' changed to 'goeth thus'.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9031,
+   "unit": "III.17",
+   "at": [
+    [
+     "t",
+     2120,
+     2238
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 52",
+   "page": "FT79.F.52",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "Lord the King desiring the profit of his people by the assent of his Prelates, Earles, Barons, and other Nobles of his",
+   "source": "Lord the King, desiring the profit of His People, By the Assent of His Prelates, Earls, Barons, and other Nobles of His",
+   "reason": "Continuation of the York preamble on the assent of prelates and nobles, in the same words.",
+   "links": [
+    [
+     "1679 p. 52",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n67/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "Continuation of the York preamble on the assent of prelates and nobles, in the same words.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9032,
+   "unit": "III.17",
+   "at": [
+    [
+     "t",
+     2376,
+     2505
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 52",
+   "page": "FT79.F.52",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "the Request of the Commonalty by their Petition made before the King and His Council in Parliament, by the assent of the Prelates",
+   "source": "the request of the Commonalty, by their Petition made before the King and His Councel in Parliament, by the Assent of the Prelates",
+   "reason": "The preamble of 1 Edw. 3 confirming Magna Charta, cited in the same words.",
+   "links": [
+    [
+     "1679 p. 52",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n67/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The preamble of 1 Edw. 3 confirming Magna Charta, cited in the same words.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9033,
+   "unit": "III.17",
+   "at": [
+    [
+     "t",
+     2643,
+     2718
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 53",
+   "page": "FT79.F.53",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "S",
+   "passage": "did mislike, were content thereupon to mend and explain their Petition; the",
+   "source": "did mislike, were content thereupon to amend and explain their Petition: the",
+   "reason": "The same account of the Commons amending a petition the council disliked, 'mend' and 'amend' aside.",
+   "links": [
+    [
+     "1679 p. 53",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n68/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.85,
+    "reason": "The same account of the Commons amending a petition the council disliked, 'mend' and 'amend' aside.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9034,
+   "unit": "III.17",
+   "at": [
+    [
+     "t",
+     2866,
+     3262
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 53",
+   "page": "FT79.F.53",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Him to be discharged of all manner of Articles of the Eyre, &c. Which Petition seemeth to His Council to be prejudicial unto Him, and in Disinherison of His Crown, if it were so generally granted. His said Commons not willing nor desiring to demand things of Him, which should fall in Disinherison of Him or His Crown perpetually, as of Escheators, &c. but of Trespasses, Misprisions, Negligences",
+   "source": "him to be discharged of all manner of Articles of the Eyre &c. which Petition seemeth to his Councel to be prejudicial unto him, and in Disinherison of his Crown if it were so generally granted. His said Commons not willing nor desiring to demand things of Him, or of his Crown perpetually, as of Escheats, &c. But of Trespasses, Misprisions, Negligences",
+   "reason": "The same translation of the Commons' petition on the articles of the eyre, with some words left out.",
+   "links": [
+    [
+     "1679 p. 53",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n68/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same translation of the Commons' petition on the articles of the eyre, with some words left out.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9035,
+   "unit": "III.17",
+   "at": [
+    [
+     "t",
+     3315,
+     3559
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 55",
+   "page": "FT79.F.55",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "an Order or Provision was made by the King's Council, and it was pleaded at the Common Law in Bar to a Writ of Dower. The Plantiffs Attorney could not deny it, and thereupon the Judgment was ideo sine die. It seems in those days an Order of the",
+   "source": "an Order or Provision was made by the Kings Councel, and it was pleaded at the Common Law in Bar to a Writ of Dower; the Plaintifs Atturney could not deny it, and thereupon the Judgment was, ideo sine die. It seems in those days an Order of the",
+   "reason": "The council's order under Henry III pleaded in bar to a writ of dower, in the same words.",
+   "links": [
+    [
+     "1679 p. 55",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n70/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The council's order under Henry III pleaded in bar to a writ of dower, in the same words.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9036,
+   "unit": "III.17",
+   "at": [
+    [
+     "t",
+     3680,
+     4228
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 55",
+   "page": "FT79.F.55",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "that before they would resolve or give Judgment in new Cases, they consulted with the King's Privy Council. In the Case of Adam Brabson, who was assaulted by R. W. in the presence of the Justices of Assize at Westminster, the Judges would have the Advice of the Kings Council: For in a like Case, because R. C. did strike a Juror at Westminster which passed in an Inquest against one of his Friends, It was adjudged by all the Council that his right hand should be cut off, and his Lands and Goods forfeited to the King.Green and Thorp were sent by",
+   "source": "that before they would resolve or give Judgment in new Cases, they consulted with the Kings Privy Councel.\nIn the case of Adam Brabson who was assaulted by R. W. in the Presence of the Justices of Assise at Westminster, the Judges would have the Advice of the Kings Councel: for in a like Case, because R. C. did strike a Juror at Westminster which passed against one of his Friends, It was adjudged by all the Councel that his right hand should be cut off, and his Lands and Goods forfeited to the King.\nGreen and Thorp were sent by",
+   "reason": "The same cases of judges consulting the Privy Council, with a few words left out or changed.",
+   "links": [
+    [
+     "1679 p. 55",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n70/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same cases of judges consulting the Privy Council, with a few words left out or changed.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9037,
+   "unit": "III.17",
+   "at": [
+    [
+     "t",
+     4335,
+     4922
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 55",
+   "page": "FT79.F.55",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "a Word may be amended in a Writ; and it was answered, that a Word may well be amended, although the Statute speak but of a Letter or Syllable.In the Case of Sir Tho. Oghtred, Knight, who brought a Formedon against a poor Man and his Wife; they came and yielded to the Demandant, which seemed suspitious to the Court, whereupon Judgment was stayed; and Thorp said, That in the like Case of Giles Blacket, it was spoken of in Parliament, and we were commanded, that when any like Case should come, we should not go to Judgment without good advice: therefore the Judges Conclusion was, Sues",
+   "source": "a word may be amended in a Writ, and it was answered that a word may be well amended, although the Stat. speaks but of a Letter or Syllable.\nIn the Case of Sir Thomas Ogthred, who brought a Formedon against a poor man and his Wife; they came and yielded to the Demandant, which seemed suspitious to the Court; whereupon Judgment was staid, and Thorp said that in the like case of Giles Blacket it was spoken of in Parliament, and we were commanded that when any like should come we should not go to Judgment without good Advice; therefore the Judges Conclusion was, Sues",
+   "reason": "The same cases on amending a word in a writ and Oghtred's formedon, with small changes.",
+   "links": [
+    [
+     "1679 p. 55",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n70/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same cases on amending a word in a writ and Oghtred's formedon, with small changes.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9038,
+   "unit": "III.17",
+   "at": [
+    [
+     "t",
+     5053,
+     5124
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 56",
+   "page": "FT79.F.56",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "S",
+   "passage": "and as they will have us to do, we will; and otherwise not in this Case",
+   "source": "and as they will have us to do, we will do; and otherwise not in this Case",
+   "reason": "The same translation of the judges' submission to the council, with 'do' added.",
+   "links": [
+    [
+     "1679 p. 56",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n71/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.9,
+    "reason": "The same translation of the judges' submission to the council, with 'do' added.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9039,
+   "unit": "III.18",
+   "at": [
+    [
+     "t",
+     328,
+     2003
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 57",
+   "page": "FT79.F.57",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "should be committed to Prison, for many Treasons and other Crimes. The Lords of the Higher House were doubtful what Answer to give, the Opinion of the Judges was demanded. Their Opinion was, that he ought not to be committed, for that the Commons did not charge him with any particular Offence, but with General Reports and Slanders. This Opinion was allowed.In another Parliament, 31. Hen. 6. (which was prorogued) in the Vacation the Speaker of the House of Commons was condemned in a thousand pound dammages, in an Action of Trespass, and was committed to Prison in Execution for the same. When the Parliament was re-assembled, the Commons made suit to the King and Lords to have their Speaker delivered; the Lords demanded the Opinion of the Judges, whether he might be delivered out of Prison by priviledge of Parliament; upon the Judges answer it was concluded, That the Speaker should still remain in Prison, according to the Law, notwithstanding the priviledge of Parliament, and that he was the Speaker: Which Resolution was declared to the Commons by Moyle, the King's Serjeant at Law; and the Commons were commanded in the Kings Name, by the Bishop of Lincolne, (in the absence of the Arch-bishop of Canterbury, then Chancellour) to chuse another Speaker.In septimo of Hen. 8. a question was moved in Parliament, Whether Spiritual Persons might be convented before Temporal Judges for Criminal Causes. There Sir John Fineux, and the other Judges, delivered their Opinion, That they might and ought to be: and their Opinion was allowed and maintained by the King and Lords, and Dr. Standish, who before had holden it; the same Opinion was delivered from the Bishops",
+   "source": "should be committed to Prison for many Treasons, and other Crimes; the Lords of the higher House were doubtful what Answer to give; the Opinion of the Iudges was demanded, their Opinion was, that he ought not to be committed, for that the Commons did not charge him with any particular Offence, but with general Reports and Slanders: this Opinion was allowed.\n31. Hen. 6. A Parliament being prorogued, in the Vacation the Speaker of the House of Commons was condemned in a thousand Pounds Damages in an Action of Trespass, and committed to Prison in Execution for the same: when the Parliament was re-assembled, the Commons made sute to the King, and Lords, to have their Speaker delivered. The Lords demanded the Opinion of the Judges whether he might be delivered out of Prison by Privilege of Parliament; upon the Judges Answer it was concluded, that the Speaker should remain in Prison according to the Law, notwithstanding the Privilege of Parliament, and that he was Speaker; which Resolution was declared to the Commons by Moyle the Kings Serjeant at Law, and the Commons were commanded in the Kings name by the Bishop of Lincoln (in the absence of the Arch-bishop of Canterbury, then Chancellor) to chuse another Speaker.\n7 Hen. 8. A Question was moved in Parliament, Whether Spiritual Persons might be convented before Temporal Iudges for criminal Causes? there Sir Iohn Fineux and the other Judges delivered their Opinion, that they might and ought to be; and their Opinion allowed and maintained by the King and Lords, and Dr. Standish who before had holden the same Opinion, was delivered from the Bishops",
+   "reason": "The same long series of parliamentary precedents on judges' opinions, with only slight changes.",
+   "links": [
+    [
+     "1679 p. 57",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n72/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same long series of parliamentary precedents on judges' opinions, with only slight changes.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9040,
+   "unit": "III.18",
+   "at": [
+    [
+     "t",
+     2004,
+     2436
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, The Free-holders Grand Inquest (1679)",
+   "locus": "The Free-holders Grand Inquest, p. 57",
+   "page": "FT79.F.57",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "If a Writ of Errour be sued in Parliament upon a Judgment given in the Kings Bench, the Lords of the higher House alone, (without the Commons) are to examine the Errours; the Lords are to proceed according to Law, and for their Judgment therein they are to be informed by the advice and counsel of the Judges, who are to inform them what the Law is, and so to direct them in their Judgment; for the Lords are not to follow their own",
+   "source": "If a Writ of Errour be sued in Parl. upon a Iudgment given by the Iudges in the Kings Bench, the Lords of the higher House alone, (without the Commons) are to examine the Errours. The Lords are to proceed according to the Law, and for their Iudgments therein they are to be informed by the Advice and Councel of the Iudges, who are to inform them what the Law is, and to direct them in their Iudgment; for the Lords are not to follow their own",
+   "reason": "The same rule on writs of error in the House of Lords, with small changes and attributed to Egerton in the tract.",
+   "links": [
+    [
+     "1679 p. 57",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n72/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same rule on writs of error in the House of Lords, with small changes and attributed to Egerton in the tract.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9041,
+   "unit": "III.3",
+   "at": [
+    [
+     "t",
+     3061,
+     3180
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Observations upon Aristotles Politiques (1679)",
+   "locus": "Observations upon Aristotles Politiques, p. ",
+   "page": "FT79.O.u9",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "S",
+   "passage": "Wilt thou not be afraid of the Power? that is, the Ruler that carryeth the Sword, for he is the Minister of God to thee",
+   "source": "Wilt thou not be afraid of the Power? which Power he expounds in the singular number, restraining it to one Person, saying, He is the Minister of God to thee",
+   "reason": "The same reading of Romans 13 that Paul expounds the power as one ruler who bears the sword, reworded.",
+   "links": [
+    [
+     "1679 p. ",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n112/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.6,
+    "reason": "The same reading of Romans 13 that Paul expounds the power as one ruler who bears the sword, reworded.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 9042,
+   "unit": "III.8",
+   "at": [
+    [
+     "t",
+     1788,
+     1954
+    ]
+   ],
+   "family": "F",
+   "work": "Filmer, Observations upon Aristotles Politiques (1679)",
+   "locus": "Observations upon Aristotles Politiques, p. 4",
+   "page": "FT79.O.4",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "saith, That a perfect Kingdom is that wherein the King rules all things according to his Own Will, for he that is called a King according to the Law, makes no kind of",
+   "source": "saith, that\nA perfect Kingdom is that wherein the King rules all things according to his own Will; for he that is called a King according to the Law makes no kind of",
+   "reason": "The same rendering of Aristotle that a perfect kingdom is ruled by the king's own will.",
+   "links": [
+    [
+     "1679 p. 4",
+     "https://archive.org/details/bim_early-english-books-1641-1700_the-free-holders-grand-i_filmer-sir-robert_1679/page/n119/mode/1up"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "The same rendering of Aristotle that a perfect kingdom is ruled by the king's own will.",
+    "date": "2026-12-30"
+   }
+  }
+ ]
+}

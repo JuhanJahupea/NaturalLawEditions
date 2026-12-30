@@ -1,0 +1,125 @@
+{
+ "format": "nle-pass/1",
+ "edition": "sidney-discourses-1698",
+ "text": "seneca-latin",
+ "date": "2026-12-30",
+ "table": {
+  "pass": "editions/sidney-discourses-1698/passes/seneca-latin.json",
+  "steps": {
+   "S": "Shared wording: content-word 4-grams, then word alignment; runs of four words or more (tools/transcription/sid_reuse.py)",
+   "K": "Read by Claude Opus, every candidate: quotation, borrowing, shared, phrase or noise; quotation and borrowing kept"
+  },
+  "description": "Sidney's quotations of Seneca's tragedies. status match: confidence >= 0.5.",
+  "sourceLabel": "source (Seneca)"
+ },
+ "rows": [
+  {
+   "id": 6500,
+   "unit": "I.15.3",
+   "at": [
+    [
+     "t",
+     1866,
+     1958
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Phoenissae",
+   "locus": "654-663",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "S",
+   "passage": "Pro Regno velimPatriam, Penates, conjugem flammis dare:Imperia precio quolibet constant bene",
+   "source": "pro regno velim— Patriam penates coniugem flammis dare",
+   "reason": "Sidney quotes Seneca's Phoenissae ('Senec. Theb.'), the words of Eteocles. His quotation goes on to 'Imperia precio quolibet constant bene', the next line of the play, which falls beyond the source passage shown.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi003.perseus-lat2:654/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.95,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 6501,
+   "unit": "I.19.9",
+   "at": [
+    [
+     "t",
+     2174,
+     2212
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Thyestes",
+   "locus": "286-293",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "Hac spe, minanti fulmen, occurret Jovi",
+   "source": "hac spe minanti fulmen occurret Iovi",
+   "reason": "Sidney quotes Seneca, Thyestes 290 ('it might be said'), as a Latin line in his English text.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi008.perseus-lat2:286/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.93,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 6502,
+   "unit": "II.19.5",
+   "at": [
+    [
+     "t",
+     891,
+     954
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Thyestes",
+   "locus": "215-222",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "S",
+   "passage": "Sanctitas, pietas, fidesPrivata bona sunt: Qua juvat reges eant",
+   "source": "Sanctitas pietas fides privata bona sunt, qua iuvat reges eant",
+   "reason": "Sidney sets a Latin quotation of Seneca, Thyestes 217-218, into his English text, without naming the author.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi008.perseus-lat2:215/"
+    ]
+   ],
+   "review": {
+    "step": "K",
+    "verdict": "keep",
+    "confidence": 0.93,
+    "reason": "Read with both passages by Claude Opus (REUSE_PROMPT_SID.md).",
+    "date": "2026-12-30"
+   }
+  }
+ ]
+}
