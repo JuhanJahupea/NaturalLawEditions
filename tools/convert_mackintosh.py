@@ -67,7 +67,11 @@ def unit_head(s):
     return rec
 
 C1800 = load(sys.argv[3]) if KEY == 'ds' else None
-X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'], C1800['title'] if C1800 else None)
+# the Vindiciae's changes layer (the 1st and 2nd editions) is written by tools/transcription/mvg_vg12.py write, with its marks in data.json
+VG12 = os.path.join(OUT, 'layers', 'changes-1791-1st-2nd.json')
+VG12_TITLE = 'reading of the 1st or 2nd edition (the card names the print)'   # as mvg_vg12.OLD_TITLE
+L12 = load(VG12) if KEY == 'vg' and os.path.exists(VG12) else None
+X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'], C1800['title'] if C1800 else (VG12_TITLE if L12 else None))
 write_text(ED, titles, X.units)
 U = {u['id']: u for u in X.units}
 inputs = [('data.json', DATA)]
@@ -119,6 +123,23 @@ if KEY == 'ds':
                    'tag': '1800', 'otherTag': '1800', 'baseTag': '1799', 'otherLinkLabel': '1800 page', 'otherTitle': C1800['title'],
                    'otherLater': True})
     print('1800 items', len(items), dict(ty))
+
+# ---------- the Vindiciae: the changes of the 1st and 2nd editions (layer written by mvg_vg12.py; its marks are read back here) ----------
+lay = [l for l in lay if l['id'] != 'changes-1791-1st-2nd']
+if L12:
+    inputs.append(('changes-1791-1st-2nd.json', VG12))
+    ids = {it['id'] for it in L12['items']}
+    assert set(X.var_at) <= ids and set(X.older) <= ids and not X.whole, (set(X.var_at) | set(X.older)) - ids
+    for it in L12['items']:
+        assert X.var_at.get(it['id'], []) == it.get('at', []), (it['id'], X.var_at.get(it['id']), it.get('at'))
+        assert X.older.get(it['id'], []) == it.get('otherReadings', []), (it['id'], X.older.get(it['id']), it.get('otherReadings'))
+    lay.insert(0, {'id': 'changes-1791-1st-2nd', 'file': 'layers/changes-1791-1st-2nd.json', 'kind': 'variants',
+                   'label': '1st and 2nd editions', 'default': False,
+                   'tooltip': 'The readings of the first edition (April 1791) and the second (July 1791), read on the page images, and '
+                              'the passages the third (August 1791) adds. Green: the words of the third that the 1st or the 2nd has '
+                              'otherwise or has not; struck through: words of the 1st or the 2nd that the third drops. The card names the print.',
+                   'tag': '3rd ed.', 'otherTag': '1st/2nd ed.', 'otherLinkLabel': 'page of the earlier print', 'otherTitle': VG12_TITLE})
+    print('1st/2nd items', len(L12['items']))
 
 # ---------- reuse tables, provenance, catalogue ----------
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]

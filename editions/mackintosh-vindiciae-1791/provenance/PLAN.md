@@ -102,6 +102,19 @@ The cost of the choice: the text is Winch's keying. Where he departs from the pr
 - `tools/transcription/mvg_gloss_check.py vg`: two glosses (S1.22, S1.45) moved to the corrected words; the check now follows a correction whose string runs past the gloss. All 37 rows stand on their words.
 - `node tools/check_edition.js mackintosh-vindiciae-1791 work/mackintosh/vg/data.json`: OK.
 
+## Step 8: the changes of the 1st and 2nd editions (2026-12-29)
+
+The job of `docs/handoff-open-problems/CHANGES_LAYERS.md` (job 4): one variants layer, `changes-1791-1st-2nd`, for both earlier prints, in the card format of Millar's `changes-1787-1790`. Script: `tools/transcription/mvg_vg12.py` (it imports `mil_collate.py` unchanged).
+
+- Witnesses (archive.org, `work/mackintosh/vg12_ia/`): the 1st, `bim_eighteenth-century_vindici-gallic-defenc_mackintosh-james-sir_1791` (title page "By JAMES MACKINTOSH.", no edition statement; an errata page after the advertisement); the 2nd, `bim_eighteenth-century_vindiciae-gallicae-defe_mackintosh-james-sir_1791` (title page "THE SECOND EDITION, CORRECTED."). Both go page for page with the third to the end of Section V (leaf = page + 3); the third inserts pp. \*203 to \*205, and the notes the 2nd adds push a few pages on by one. Two OCRs of each: archive.org's djvu and Tesseract (`mvg_tess.py`).
+- `mvg_vg12.py cands`: each part of a unit aligned word by word with the four OCRs; 2028 places where an OCR differs. Round 1 (Claude Sonnet, 21 agents, jobs `work/open_problems/readers/vg12_round1.json`): 448 places read on crops of the lines of both prints (`READ_PROMPT_VG12.md`), with a sample of 60 places the script would leave unread; the notes and paragraphs an OCR does not find, the title pages, the advertisements and the last pages read on whole pages (`PASSAGE_PROMPT_VG12.md`).
+- `mvg_vg12.py check`: round 2 (Claude Opus, 15 agents, `vg12_round2.json`): 93 readings and two whole-page copies checked (`CHECK_PROMPT_VG12.md`); 222 places the script had set aside, where an OCR reads other words, read in full (the round-1 sample showed that such places can hold changes).
+- `mvg_vg12.py write`: the reading of each print at each place by rank (checked by Claude Opus, read by Claude Opus, read by Claude Sonnet, both OCRs of the print); `OVERRIDE` holds the coordinator's word on broken type and blots, and places read on the page images (two lines both OCRs lost, a signature, a word in the gutter, a reader's copy of the wrong line). Differences word by word, capitals, accents, punctuation and word division aside; a reader's copy that runs past the place or stops short is cut back. The passages a print lacks, from the passage readings (`ABSENT_TAIL` for the end of Section IV and the end of the note to S2.12). Items: the differences of both prints that meet, and those of one print no more than two words apart, are one item; the type dates each by the 2nd edition. Hand items: the title pages, the errata of the 1st (not applied), the advertisement to the third edition, Section VI, the 1st's "M. Calonne" (S4.30 note). The marks go into `work/mackintosh/vg/data.json` (`mil_collate.mark_data`); `tools/convert_mackintosh.py vg` reads them back and asserts they match the layer. The version step (1.2, 2026-12-29) is in `mvg_vg12.py write`.
+- Fixed inputs: the vocabularies leave out the editions added after the collation (`VA_SKIP`, `VE_EDITIONS`), so that the OCR tokens and the word indices of `work/mackintosh/vg12/cands.json` come out as they did.
+- Build order: `python3 -I tools/transcription/mvg_data.py vg work/mackintosh/vg`; `python3 -I tools/transcription/mvg_vg12.py write`; `python3 tools/convert_mackintosh.py vg work/mackintosh/vg/data.json`. The layer does not change `text.json`.
+- Result: 331 items (CHANGELOG 1.2). Not read: 6 readings the readers could not settle; 1284 places the script set aside as OCR noise.
+- Checks: `node tools/check_edition.js mackintosh-vindiciae-1791 work/mackintosh/vg/data.json http://localhost:8023/`: OK. `node tools/check_links.js`: no failure for this edition. Screenshot of S1.5 with the layer on.
+
 ## Checklist
 
 - [x] 0. Witness: base, Liberty Fund's copy text, two copies of the third edition
@@ -113,3 +126,4 @@ The cost of the choice: the text is Winch's keying. Where he departs from the pr
 - [x] 6. Glosses
 - [x] 7. Changelog, catalogue, checks
 - [x] 8. The French read on both copies; Price on the first edition (version 1.1)
+- [x] 9. The changes of the 1st and 2nd editions (version 1.2)

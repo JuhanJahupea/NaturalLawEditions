@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "mackintosh-vindiciae-1791",
- "version": "1.1",
- "changed": "2026-12-24",
+ "version": "1.2",
+ "changed": "2026-12-29",
  "author": "James Mackintosh",
  "title": "Vindiciae Gallicae. Defence of the French Revolution and its English Admirers, against the Accusations of the Right Hon. Edmund Burke; including some Strictures on the late Production of Mons. de Calonne",
  "short": "Vindiciae Gallicae · 1791",
@@ -109,6 +109,18 @@
   }
  ],
  "layers": [
+  {
+   "id": "changes-1791-1st-2nd",
+   "file": "layers/changes-1791-1st-2nd.json",
+   "kind": "variants",
+   "label": "1st and 2nd editions",
+   "default": false,
+   "tooltip": "The readings of the first edition (April 1791) and the second (July 1791), read on the page images, and the passages the third (August 1791) adds. Green: the words of the third that the 1st or the 2nd has otherwise or has not; struck through: words of the 1st or the 2nd that the third drops. The card names the print.",
+   "tag": "3rd ed.",
+   "otherTag": "1st/2nd ed.",
+   "otherLinkLabel": "page of the earlier print",
+   "otherTitle": "reading of the 1st or 2nd edition (the card names the print)"
+  },
   {
    "id": "glosses",
    "file": "layers/glosses.json",
