@@ -2,6 +2,17 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.7 (2026-12-30)
+
+Built by `tools/transcription/essai_1863.py`, `tools/transcription/essai_data.py` and `tools/convert_vattel_essai_1747.py` (order in `provenance/PLAN.md`, new).
+
+- Layer "1863 reprint", new (`layers/changes-1863.json`): Pradier-Fodéré's reprint of the Essai and the Dissertation in *Le droit des gens* (Paris: Guillaumin, 1863), t. I, pp. 1–46, against this text. 88 items: 54 changed, 13 dropped, 9 added, 3 notes added, 1 note changed, 1 reference moved into a note, 2 paragraphs divided (1863 begins §§ XXVIII and XXXII inside §§ 27 and 31), 2 half-titles, and 3 misprints of 1747 that 1863 corrects (propros, diviendroit, lorqu'elle; the text keeps them). Liberty Fund's English, the edition's English layer, translates the 1863 text, so the layer shows where the source of the English differs from this text. 1863 is not a revision by Vattel: it reprints the Paris text of 1838 (d'Hauterive; Hoffmanns 1835 and 1838), as its avant-propos says.
+- How it was found: the three archive.org scans of 1863 (`ledroitdesgenso01fodgoog`, `bub_gb_hz4YI9IV6_QC`, `bub_gb_2iie98wAuX0C`), their OCR collated with each part of this text, word by word, by script. 999 places where an OCR differs; 288 where an OCR reads other real words. The vote of the three OCRs set aside 196 (spelling, word division, one OCR's error, noise), held 43 changes and left 49 to read. Claude Sonnet read those on crops of two scans (42 places) and the 25 pages of the titles and footnotes; Claude Opus checked.
+- Error measured: Claude Opus read 13 of the 42 places again, blind: the same changes in all 13. It read 10 of the 43 changes the vote held: all 10 are on the page (one, Socrate for Socrates, is spelling and is not listed). Every added or changed note was checked against the OCR text of the notes (two scans or three).
+- Not compared: spelling, accents, capitals, punctuation, italics, the roman paragraph numbers and the styling of references in the notes. Pradier-Fodéré's notes (P. P. F., pp. 38, 45–46) are left out. Not found: changes that all three OCRs misread in the same way. The Dialogue is not in 1863.
+- Base doubts: "présérer" (E.26), "disférens" and "a plupart" (Diss.14) may be misreadings of the 1747 transcription (a long s for an f; a lost capital L). They are listed as 1863 changes, with the doubt in the item. The base was not checked against a copy of 1747.
+- `tools/transcription/essai_data.py` writes the layer's marks into data.json; the converter reads them back and checks them against the layer. The text and the reuse tables are unchanged.
+
 ## 1.6 (2026-12-24)
 
 - Translation flags read a second time (`layers/english.json`): first reading Claude Opus, second reading by a second Claude Opus reader (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 326 flags read, 271 kept, 33 revised (type 7, severity 21, note only 5), 22 dropped (adequate 22). The layer had 326 flags and has 304.

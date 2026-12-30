@@ -2,7 +2,8 @@
 # Usage: python tools/convert_grotius_de_veritate_1724.py <data.json>
 # data.json is built from the page transcription by tools/transcription/ver24_data.py (texts/grotius-de-veritate-1724/).
 # The English layer is written by tools/transcription/en_align_ver.py, after this script. Reuse tables and divergences come from
-# passes (editions/grotius-de-veritate-1724/passes/).
+# passes (editions/grotius-de-veritate-1724/passes/). The marks of the changes layer (layers/changes-1640.json) are written into
+# data.json by tools/transcription/ver24_1640.py write, before this script, and read back here.
 import collections, html, os, re, sys
 from nle import ROOT, Split, dump, load, load_pass, provenance, update_catalogue, write_tables, write_text
 
@@ -34,7 +35,19 @@ def unit_head(s):
     if s.get('margin'): rec['margin'] = s['margin']
     return rec
 
-X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'])
+# the variants layer (tools/transcription/ver24_1640.py write): its marks in data.json (spans v73 and d58) are read back and must be those of
+# its items; the text holds none of them
+OLD_TITLE = 'reading of 1640'
+X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'], OLD_TITLE)
+_vp = os.path.join(OUT, 'layers', 'changes-1640.json')
+if os.path.exists(_vp):
+    _vi = load(_vp)['items']
+    for _it in _vi:
+        assert X.var_at.get(_it['id'], []) == _it.get('at', []), _it['id']
+        assert X.older.get(_it['id'], []) == _it.get('otherReadings', []), _it['id']
+    assert set(X.var_at) | set(X.older) <= {_it['id'] for _it in _vi}
+    print('variants layer: %d items, their marks in data.json as the items give them' % len(_vi))
+else: assert not X.var_at and not X.older
 write_text(ED, titles, X.units)
 
 # ---------- divergences ----------

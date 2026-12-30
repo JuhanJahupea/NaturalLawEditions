@@ -1,0 +1,1979 @@
+{
+ "format": "nle-layer/1",
+ "edition": "vattel-essai-1747",
+ "layer": "changes-1863",
+ "kind": "variants",
+ "base": "Le loisir philosophique, Dresde 1747, pp. 3–94 (the BCU Lausanne copy)",
+ "other": "Vattel, Le droit des gens, ed. P. Pradier-Fodéré (Paris: Guillaumin, 1863), t. I, pp. 1–46, in three scans on archive.org (ledroitdesgenso01fodgoog, bub_gb_hz4YI9IV6_QC, bub_gb_2iie98wAuX0C)",
+ "description": "The reprint of the Essai and the Dissertation in Pradier-Fodéré's edition of Le droit des gens (Paris: Guillaumin, 1863), t. I, pp. 1–46, against this text (Dresde 1747). 1863 is not a text Vattel revised: Vattel died in 1767, and the avant-propos of 1863 says that its text follows the editions of Hoffmanns (1835, 1838) and of d'Hauterive (Paris 1838), whose edition is \"précédée d'un Essai de l'auteur sur le droit naturel\". 1863 reprints that Paris text of 1838. The layer exists because Liberty Fund's English (Hochstrasser, 2008), the edition's English layer, translates the 1863 text: it shows where the source of the English layer differs from this text. The Dialogue is not in 1863. Found by a collation of the three OCRs of 1863 with this text, part by part (text and notes), word by word (tools/transcription/essai_1863.py): where the three OCRs read the same other real words, the script takes them; the other places were read on crops of two scans by Claude Sonnet, and a third of them read again, blind, by Claude Opus. The titles and the footnotes were read on the page images by Claude Sonnet, and each note checked against the OCRs. at: the 1747 words; otherReadings: the 1863 words, after the 1747 words they replace or at the place of an addition; a note at its call, as \"(note: ...)\". Changes no more than two words apart are one item: 88 items (changed in 1863 54; dropped in 1863 13; added in 1863 9; 1747 misprint corrected in 1863 3; note added in 1863 3; half-title in 1863 2; paragraph divided in 1863 2; moved into a note in 1863 1; note changed in 1863 1). Error measured: of 10 changes the script confirmed, read blind by Claude Opus, none was wrong (one, Socrate for Socrates, is spelling and is not listed); of 13 places read by both readers, the two readings give the same changes. Not listed: spelling (213 words of 1747 that two OCRs of 1863 read in a modern spelling, 81 kinds; also fonds and fond, guères and guère, éguillon and aiguillon, Socrates and Socrate), accents, capitals, punctuation, italics, the paragraph numbers in roman figures, and the styling of references in the notes (abbreviations written out, roman for arabic figures, \"Ibid.\" for the page it stands for). 1863 numbers the paragraphs I–XLI: it begins §§ XXVIII and XXXII inside §§ 27 and 31 of 1747, which has no §§ 28 and 32. The notes of Pradier-Fodéré, signed P. P. F. (pp. 38, 45–46), are left out. Not found: changes that all three OCRs misread in the same way, and differences the OCR rules set aside as noise. Three words of the base may be misreadings of the 1747 transcription: présérer (E.26) and disférens (Diss.14), a long s for an f, and \"a plupart\" (Diss.14), where 1863 has \"La plupart\". They are listed as 1863 changes; the base was not checked against a copy of 1747. The misprints of 1747 that 1863 corrects stay in the text (propros, diviendroit, lorqu'elle).",
+ "items": [
+  {
+   "id": "e63.001",
+   "unit": "E.0",
+   "type": "dropped in 1863",
+   "content": "The title of 1863 leaves these words out. Read on the page image by Claude Sonnet; the three OCRs read the same words.",
+   "placed": true,
+   "passage": "TOUS",
+   "at": [
+    [
+     "t",
+     99,
+     103
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 3",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n45/mode/1up"
+  },
+  {
+   "id": "e63.002",
+   "unit": "E.0",
+   "type": "added in 1863",
+   "placed": true,
+   "passage": "",
+   "content": "1863 sets a motto under the title, signed \"L'Auteur\". Its words are those of § 33 (\"quel est le but de ceux qui enseignent le Droit naturel, & la morale ? ...\"). Read on the page image by Claude Sonnet; the three OCRs read the same words.",
+   "otherPassage": "« Quel est le but de ceux qui enseignent le droit naturel et la morale? N'est-ce pas de porter les hommes à l'observation de la justice, à la pratique de la vertu? » L'Auteur.",
+   "otherReadings": [
+    [
+     "t",
+     139,
+     " « Quel est le but de ceux qui enseignent le droit naturel et la morale? N'est-ce pas de porter les hommes à l'observation de la justice, à la pratique de la vertu? » L'Auteur."
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 3",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n45/mode/1up"
+  },
+  {
+   "id": "e63.003",
+   "unit": "E.0",
+   "type": "half-title in 1863",
+   "placed": false,
+   "content": "The half-title of 1863 (p. 1), not in 1747. Read on the page image by Claude Sonnet; the three OCRs read the same words.",
+   "otherPassage": "ESSAI / SUR / LE FONDEMENT DU DROIT NATUREL / ET / Sur le Premier Principe de l'obligation où se trouvent les hommes / d'en observer les lois / PAR M. DE VATTEL / POUR SERVIR D'INTRODUCTION A L'ÉTUDE / DU DROIT DES GENS.",
+   "otherPages": "1863, t. I, p. 1",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n43/mode/1up"
+  },
+  {
+   "id": "e63.004",
+   "unit": "E.1",
+   "type": "added in 1863",
+   "content": "1863 adds these words. Read on the page image by Claude Sonnet and checked by Claude Opus.",
+   "placed": true,
+   "passage": "",
+   "otherPassage": "trois",
+   "otherReadings": [
+    [
+     "t",
+     150,
+     " trois"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 3",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n45/mode/1up"
+  },
+  {
+   "id": "e63.005",
+   "unit": "E.4",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "à",
+   "at": [
+    [
+     "t",
+     421,
+     422
+    ]
+   ],
+   "otherPassage": "de",
+   "otherReadings": [
+    [
+     "t",
+     422,
+     " de"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 4",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n46/mode/1up"
+  },
+  {
+   "id": "e63.006",
+   "unit": "E.4",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "des",
+   "at": [
+    [
+     "t",
+     525,
+     528
+    ]
+   ],
+   "otherPassage": "de ces",
+   "otherReadings": [
+    [
+     "t",
+     528,
+     " de ces"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 4",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n46/mode/1up"
+  },
+  {
+   "id": "e63.007",
+   "unit": "E.4",
+   "type": "added in 1863",
+   "content": "1863 adds these words. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "",
+   "otherPassage": "(§ III)",
+   "otherReadings": [
+    [
+     "t",
+     725,
+     " (§ III)"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 4",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n46/mode/1up"
+  },
+  {
+   "id": "e63.008",
+   "unit": "E.7",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "l'a",
+   "at": [
+    [
+     "t",
+     342,
+     345
+    ]
+   ],
+   "otherPassage": "le",
+   "otherReadings": [
+    [
+     "t",
+     345,
+     " le"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 5",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n47/mode/1up"
+  },
+  {
+   "id": "e63.009",
+   "unit": "E.8",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "les",
+   "at": [
+    [
+     "t",
+     715,
+     718
+    ]
+   ],
+   "otherPassage": "des",
+   "otherReadings": [
+    [
+     "t",
+     718,
+     " des"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 6",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n48/mode/1up"
+  },
+  {
+   "id": "e63.010",
+   "unit": "E.11",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "peut",
+   "at": [
+    [
+     "t",
+     806,
+     810
+    ]
+   ],
+   "otherPassage": "peuvent",
+   "otherReadings": [
+    [
+     "t",
+     810,
+     " peuvent"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 7",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n49/mode/1up"
+  },
+  {
+   "id": "e63.011",
+   "unit": "E.12",
+   "type": "1747 misprint corrected in 1863",
+   "content": "1863 corrects a misprint of 1747. The 1747 print has the misprint \"lorqu\"; the text keeps it. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "lorqu",
+   "at": [
+    [
+     "n0",
+     37,
+     42
+    ]
+   ],
+   "otherPassage": "lorsqu",
+   "otherReadings": [
+    [
+     "n0",
+     42,
+     " lorsqu"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 8",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n50/mode/1up"
+  },
+  {
+   "id": "e63.012",
+   "unit": "E.16",
+   "type": "dropped in 1863",
+   "content": "1863 leaves these words out. 1863 prints this sentence as a note of its own, in § XVII (see there). Read on the page image by Claude Sonnet; the OCRs of two scans or more read the same words.",
+   "placed": true,
+   "passage": "La différence qui se trouve entre les actions libres, par rapport à cettè rectitude, est ce qu'on appelle la moralité des actions",
+   "at": [
+    [
+     "n0",
+     133,
+     262
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 9",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n51/mode/1up"
+  },
+  {
+   "id": "e63.013",
+   "unit": "E.17",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "attributs",
+   "at": [
+    [
+     "t",
+     108,
+     117
+    ]
+   ],
+   "otherPassage": "attributions",
+   "otherReadings": [
+    [
+     "t",
+     117,
+     " attributions"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 9",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n51/mode/1up"
+  },
+  {
+   "id": "e63.014",
+   "unit": "E.17",
+   "type": "note added in 1863",
+   "content": "1863 adds a note here. The second sentence of note (a) of § 16 in 1747, which 1863 prints here as a note of its own. Read on the page image by Claude Sonnet; the OCRs of two scans or more read the same words.",
+   "placed": true,
+   "passage": "",
+   "otherPassage": "(note: La différence qui se trouve entre les actions libres, par rapport à cette rectitude, est ce qu'on appelle la moralité des actions.)",
+   "otherReadings": [
+    [
+     "t",
+     142,
+     " (note: La différence qui se trouve entre les actions libres, par rapport à cette rectitude, est ce qu'on appelle la moralité des actions.)"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 9",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n51/mode/1up"
+  },
+  {
+   "id": "e63.015",
+   "unit": "E.17",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. The three OCRs of 1863 read these words; read on the page image by Claude Opus.",
+   "placed": true,
+   "passage": "&",
+   "at": [
+    [
+     "t",
+     427,
+     428
+    ]
+   ],
+   "otherPassage": "de",
+   "otherReadings": [
+    [
+     "t",
+     428,
+     " de"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 9",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n51/mode/1up"
+  },
+  {
+   "id": "e63.016",
+   "unit": "E.17",
+   "type": "dropped in 1863",
+   "content": "1863 leaves these words out. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "un",
+   "at": [
+    [
+     "t",
+     828,
+     830
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 9",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n51/mode/1up"
+  },
+  {
+   "id": "e63.017",
+   "unit": "E.20",
+   "type": "dropped in 1863",
+   "content": "1863 leaves these words out. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "de nos inclinations",
+   "at": [
+    [
+     "t",
+     62,
+     81
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 10",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n52/mode/1up"
+  },
+  {
+   "id": "e63.018",
+   "unit": "E.21",
+   "type": "dropped in 1863",
+   "content": "1863 leaves these words out. Read on the page image by Claude Sonnet and checked by Claude Opus.",
+   "placed": true,
+   "passage": "Et par là-jentens tout ce qui peut véritablement contribuer à la perfection de notre Ame, à celle de notre Corps & à notre bien-être dans ce monde, mais sur tous, & par préférence à toute autre-chose, ce qui contribuë à la perfection de notre Ame, qui est notre grand & vrai bien. Voilà la vraie Définition de l'utile. C'est donc notre utilité qui est le principe général & primitif de toutes nos déterminations",
+   "at": [
+    [
+     "t",
+     336,
+     747
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 11",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n53/mode/1up"
+  },
+  {
+   "id": "e63.019",
+   "unit": "E.21",
+   "type": "dropped in 1863",
+   "content": "1863 leaves these words out. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "On peut voir ce que nous disons là-dessus, dans la lettre sur les sentimens désintéressés, page .... de ce recueil",
+   "at": [
+    [
+     "t",
+     1833,
+     1947
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 11",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n53/mode/1up"
+  },
+  {
+   "id": "e63.020",
+   "unit": "E.22",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "bien",
+   "at": [
+    [
+     "t",
+     25,
+     29
+    ]
+   ],
+   "otherPassage": "bien-être",
+   "otherReadings": [
+    [
+     "t",
+     29,
+     " bien-être"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 11",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n53/mode/1up"
+  },
+  {
+   "id": "e63.021",
+   "unit": "E.25",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "naître",
+   "at": [
+    [
+     "t",
+     426,
+     432
+    ]
+   ],
+   "otherPassage": "surgir",
+   "otherReadings": [
+    [
+     "t",
+     432,
+     " surgir"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 13",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n55/mode/1up"
+  },
+  {
+   "id": "e63.022",
+   "unit": "E.26",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. The text has \"présérer\" here, which may be a misreading of \"préférer\" in the 1747 transcription (a long s for an f); it was not checked against a copy of 1747. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "présérer",
+   "at": [
+    [
+     "t",
+     480,
+     488
+    ]
+   ],
+   "otherPassage": "préférer",
+   "otherReadings": [
+    [
+     "t",
+     488,
+     " préférer"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 13",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n55/mode/1up"
+  },
+  {
+   "id": "e63.023",
+   "unit": "E.26",
+   "type": "moved into a note in 1863",
+   "content": "1863 moves this reference into a note, called after \"les pensées de M. Gastrell\". Read on the page image by Claude Sonnet; the OCRs of two scans or more read the note.",
+   "placed": true,
+   "passage": "Nouvelles de „la Répub. des Lettres, Avril 1700. „p. 408",
+   "at": [
+    [
+     "t",
+     922,
+     978
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 14",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n56/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     920,
+     " (note: Nouvelles de la République des Lettres, avril 1700, p. 408.)"
+    ]
+   ],
+   "otherPassage": "(note: Nouvelles de la République des Lettres, avril 1700, p. 408.)"
+  },
+  {
+   "id": "e63.024",
+   "unit": "E.27",
+   "type": "paragraph divided in 1863",
+   "content": "1863 begins § XXVIII here. 1747 has no § 28: its numbers run from 27 to 29, and 1863 fills the gap, so that its §§ are numbered as those of 1747 from here on. Liberty Fund's English follows 1863. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "",
+   "otherPassage": "XXVIII",
+   "otherReadings": [
+    [
+     "t",
+     1032,
+     " XXVIII"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 14",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n56/mode/1up"
+  },
+  {
+   "id": "e63.025",
+   "unit": "E.27",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "puni",
+   "at": [
+    [
+     "t",
+     1171,
+     1175
+    ]
+   ],
+   "otherPassage": "punis",
+   "otherReadings": [
+    [
+     "t",
+     1175,
+     " punis"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 14",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n56/mode/1up"
+  },
+  {
+   "id": "e63.026",
+   "unit": "E.27",
+   "type": "added in 1863",
+   "content": "1863 adds these words. Read on the page image by Claude Sonnet and checked by Claude Opus.",
+   "placed": true,
+   "passage": "",
+   "otherPassage": "à la raison, vous dérogez",
+   "otherReadings": [
+    [
+     "t",
+     1758,
+     " à la raison, vous dérogez"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 15",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n57/mode/1up"
+  },
+  {
+   "id": "e63.027",
+   "unit": "E.29",
+   "type": "1747 misprint corrected in 1863",
+   "content": "1863 corrects a misprint of 1747. The 1747 print has the misprint \"propros\"; the text keeps it. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "propros",
+   "at": [
+    [
+     "t",
+     1777,
+     1784
+    ]
+   ],
+   "otherPassage": "propos",
+   "otherReadings": [
+    [
+     "t",
+     1784,
+     " propos"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 16",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n58/mode/1up"
+  },
+  {
+   "id": "e63.028",
+   "unit": "E.29",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "raisonnant",
+   "at": [
+    [
+     "t",
+     3454,
+     3464
+    ]
+   ],
+   "otherPassage": "raisonnent",
+   "otherReadings": [
+    [
+     "t",
+     3464,
+     " raisonnent"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 17",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n59/mode/1up"
+  },
+  {
+   "id": "e63.029",
+   "unit": "E.29",
+   "type": "dropped in 1863",
+   "content": "1863 leaves these words out. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "donc",
+   "at": [
+    [
+     "t",
+     3775,
+     3779
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 17",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n59/mode/1up"
+  },
+  {
+   "id": "e63.030",
+   "unit": "E.29",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. The three OCRs of 1863 read these words; read on the page image by Claude Opus.",
+   "placed": true,
+   "passage": "me",
+   "at": [
+    [
+     "t",
+     4770,
+     4772
+    ]
+   ],
+   "otherPassage": "ne",
+   "otherReadings": [
+    [
+     "t",
+     4772,
+     " ne"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 17",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n59/mode/1up"
+  },
+  {
+   "id": "e63.031",
+   "unit": "E.29",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. Read on the page image by Claude Sonnet and checked by Claude Opus.",
+   "placed": true,
+   "passage": "comme",
+   "at": [
+    [
+     "t",
+     5118,
+     5123
+    ]
+   ],
+   "otherPassage": "comment",
+   "otherReadings": [
+    [
+     "t",
+     5123,
+     " comment"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 17",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n59/mode/1up"
+  },
+  {
+   "id": "e63.032",
+   "unit": "E.29",
+   "type": "dropped in 1863",
+   "content": "1863 leaves these words out. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "& précisément",
+   "at": [
+    [
+     "t",
+     7271,
+     7284
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 19",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n61/mode/1up"
+  },
+  {
+   "id": "e63.033",
+   "unit": "E.29",
+   "type": "added in 1863",
+   "content": "1863 adds these words. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "",
+   "otherPassage": "un",
+   "otherReadings": [
+    [
+     "t",
+     7592,
+     " un"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 19",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n61/mode/1up"
+  },
+  {
+   "id": "e63.034",
+   "unit": "E.29",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. Read on the page image by Claude Sonnet and checked by Claude Opus.",
+   "placed": true,
+   "passage": "leur „( aux hommes ) prescrivît rien làdessus",
+   "at": [
+    [
+     "t",
+     8335,
+     8380
+    ]
+   ],
+   "otherPassage": "prescrivît rien là-dessus (aux hommes)",
+   "otherReadings": [
+    [
+     "t",
+     8380,
+     " prescrivît rien là-dessus (aux hommes)"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 19",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n61/mode/1up"
+  },
+  {
+   "id": "e63.035",
+   "unit": "E.29",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. The three OCRs of 1863 read these words; read on the page image by Claude Opus.",
+   "placed": true,
+   "passage": "seroit",
+   "at": [
+    [
+     "t",
+     8464,
+     8470
+    ]
+   ],
+   "otherPassage": "seraient",
+   "otherReadings": [
+    [
+     "t",
+     8470,
+     " seraient"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 19",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n61/mode/1up"
+  },
+  {
+   "id": "e63.036",
+   "unit": "E.29",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "seroit",
+   "at": [
+    [
+     "t",
+     8511,
+     8517
+    ]
+   ],
+   "otherPassage": "ferait",
+   "otherReadings": [
+    [
+     "t",
+     8517,
+     " ferait"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 19",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n61/mode/1up"
+  },
+  {
+   "id": "e63.037",
+   "unit": "E.29",
+   "type": "note changed in 1863",
+   "content": "Other words in 1863. 1863 rewrites the note: the date goes, and the note says that Barbeyrac was still alive when this was written. Read on the page image by Claude Sonnet; the OCRs of two scans or more read the same words.",
+   "placed": true,
+   "passage": "Ceci a été écrit en 1742",
+   "at": [
+    [
+     "n0",
+     0,
+     24
+    ]
+   ],
+   "otherPassage": "A l'époque où ceci fut écrit, M. Barbeyrac vivait encore.",
+   "otherReadings": [
+    [
+     "n0",
+     24,
+     " A l'époque où ceci fut écrit, M. Barbeyrac vivait encore."
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 15",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n57/mode/1up"
+  },
+  {
+   "id": "e63.038",
+   "unit": "E.30",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "naturelle",
+   "at": [
+    [
+     "t",
+     1770,
+     1779
+    ]
+   ],
+   "otherPassage": "naturelles",
+   "otherReadings": [
+    [
+     "t",
+     1779,
+     " naturelles"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 20",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n62/mode/1up"
+  },
+  {
+   "id": "e63.039",
+   "unit": "E.30",
+   "type": "note added in 1863",
+   "content": "1863 adds a note here. 1863 adds a note naming Barbeyrac's Pufendorf as the source of the quotation. Read on the page image by Claude Sonnet; the OCRs of two scans or more read the same words.",
+   "placed": true,
+   "passage": "",
+   "otherPassage": "(note: Traduction du Droit de la Nature et des Gens, de Puffendorf, l. II, c. iii, § x, not. 6.)",
+   "otherReadings": [
+    [
+     "t",
+     3092,
+     " (note: Traduction du Droit de la Nature et des Gens, de Puffendorf, l. II, c. iii, § x, not. 6.)"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 21",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n63/mode/1up"
+  },
+  {
+   "id": "e63.040",
+   "unit": "E.30",
+   "type": "dropped in 1863",
+   "content": "1863 leaves these words out. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "de l'ordre",
+   "at": [
+    [
+     "t",
+     3312,
+     3322
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 21",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n63/mode/1up"
+  },
+  {
+   "id": "e63.041",
+   "unit": "E.30",
+   "type": "dropped in 1863",
+   "content": "1863 leaves these words out. 1863 leaves out the page: \"Sat. 3, lib. I.\" Read on the page image by Claude Sonnet; the OCRs of two scans or more read the same words.",
+   "placed": true,
+   "passage": "p. 98",
+   "at": [
+    [
+     "n2",
+     16,
+     21
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 22",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n64/mode/1up"
+  },
+  {
+   "id": "e63.042",
+   "unit": "E.31",
+   "type": "dropped in 1863",
+   "content": "1863 leaves these words out. Read on the page image by Claude Sonnet and checked by Claude Opus.",
+   "placed": true,
+   "passage": "se",
+   "at": [
+    [
+     "t",
+     773,
+     775
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 22",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n64/mode/1up"
+  },
+  {
+   "id": "e63.043",
+   "unit": "E.31",
+   "type": "paragraph divided in 1863",
+   "content": "1863 begins § XXXII here. 1747 has no § 32: its numbers run from 31 to 33, and 1863 fills the gap, so that its §§ are numbered as those of 1747 from here on. Liberty Fund's English follows 1863. Read on the page image by Claude Sonnet and checked by Claude Opus.",
+   "placed": true,
+   "passage": "",
+   "otherPassage": "XXXII",
+   "otherReadings": [
+    [
+     "t",
+     793,
+     " XXXII"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 22",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n64/mode/1up"
+  },
+  {
+   "id": "e63.044",
+   "unit": "E.31",
+   "type": "note added in 1863",
+   "content": "1863 adds a note here. 1863 adds a note naming the Anonyme. Read on the page image by Claude Sonnet; the OCRs of two scans or more read the same words.",
+   "placed": true,
+   "passage": "",
+   "otherPassage": "(note: M. de Leibnitz.)",
+   "otherReadings": [
+    [
+     "t",
+     804,
+     " (note: M. de Leibnitz.)"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 22",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n64/mode/1up"
+  },
+  {
+   "id": "e63.045",
+   "unit": "E.31",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. Read on the page image by Claude Sonnet and checked by Claude Opus.",
+   "placed": true,
+   "passage": "le vice",
+   "at": [
+    [
+     "t",
+     1639,
+     1646
+    ]
+   ],
+   "otherPassage": "les vices",
+   "otherReadings": [
+    [
+     "t",
+     1646,
+     " les vices"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 23",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n65/mode/1up"
+  },
+  {
+   "id": "e63.046",
+   "unit": "E.31",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "motifs",
+   "at": [
+    [
+     "t",
+     2034,
+     2040
+    ]
+   ],
+   "otherPassage": "motif",
+   "otherReadings": [
+    [
+     "t",
+     2040,
+     " motif"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 23",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n65/mode/1up"
+  },
+  {
+   "id": "e63.047",
+   "unit": "E.31",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. The three OCRs of 1863 read these words; read on the page image by Claude Opus.",
+   "placed": true,
+   "passage": "du",
+   "at": [
+    [
+     "t",
+     2251,
+     2253
+    ]
+   ],
+   "otherPassage": "de",
+   "otherReadings": [
+    [
+     "t",
+     2253,
+     " de"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 23",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n65/mode/1up"
+  },
+  {
+   "id": "e63.048",
+   "unit": "E.31",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "obligés",
+   "at": [
+    [
+     "t",
+     2653,
+     2660
+    ]
+   ],
+   "otherPassage": "obligé",
+   "otherReadings": [
+    [
+     "t",
+     2660,
+     " obligé"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 23",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n65/mode/1up"
+  },
+  {
+   "id": "e63.049",
+   "unit": "E.31",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. 1863 leaves out the bookseller (P. de Coup). Read on the page image by Claude Sonnet; the OCRs of two scans or more read the same words.",
+   "placed": true,
+   "passage": "quatrieme Edition , à Amsterdam chez P. de Coup",
+   "at": [
+    [
+     "n0",
+     25,
+     72
+    ]
+   ],
+   "otherPassage": "4e édition publiée à Amsterdam, en",
+   "otherReadings": [
+    [
+     "n0",
+     72,
+     " 4e édition publiée à Amsterdam, en"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 22",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n64/mode/1up"
+  },
+  {
+   "id": "e63.050",
+   "unit": "E.33",
+   "type": "dropped in 1863",
+   "content": "1863 leaves these words out. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "&",
+   "at": [
+    [
+     "t",
+     95,
+     96
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 24",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n66/mode/1up"
+  },
+  {
+   "id": "e63.051",
+   "unit": "E.33",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. The three OCRs of 1863 read these words; read on the page image by Claude Opus.",
+   "placed": true,
+   "passage": "le",
+   "at": [
+    [
+     "t",
+     798,
+     800
+    ]
+   ],
+   "otherPassage": "les",
+   "otherReadings": [
+    [
+     "t",
+     800,
+     " les"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 24",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n66/mode/1up"
+  },
+  {
+   "id": "e63.052",
+   "unit": "E.33",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "ont",
+   "at": [
+    [
+     "t",
+     949,
+     952
+    ]
+   ],
+   "otherPassage": "avaient",
+   "otherReadings": [
+    [
+     "t",
+     952,
+     " avaient"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 24",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n66/mode/1up"
+  },
+  {
+   "id": "e63.053",
+   "unit": "E.34",
+   "type": "changed in 1863",
+   "content": "Other words in 1863, and a note after them. 1863 adds a note naming the edition it cites. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "141",
+   "at": [
+    [
+     "t",
+     412,
+     415
+    ]
+   ],
+   "otherPassage": "445 (note: Édition citée Des Devoirs de l'homme et du citoyen, dans laquelle le jugement d'un anonyme (M. de Leibnitz) a été inséré avec des réflexions du traducteur.)",
+   "otherReadings": [
+    [
+     "t",
+     415,
+     " 445 (note: Édition citée Des Devoirs de l'homme et du citoyen, dans laquelle le jugement d'un anonyme (M. de Leibnitz) a été inséré avec des réflexions du traducteur.)"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 25",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n67/mode/1up"
+  },
+  {
+   "id": "e63.054",
+   "unit": "E.34",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. Read on the page image by Claude Sonnet and checked by Claude Opus.",
+   "placed": true,
+   "passage": "aussi trouver",
+   "at": [
+    [
+     "t",
+     885,
+     898
+    ]
+   ],
+   "otherPassage": "trouver aussi",
+   "otherReadings": [
+    [
+     "t",
+     898,
+     " trouver aussi"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 25",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n67/mode/1up"
+  },
+  {
+   "id": "e63.055",
+   "unit": "E.35",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "grand",
+   "at": [
+    [
+     "t",
+     1647,
+     1652
+    ]
+   ],
+   "otherPassage": "grands",
+   "otherReadings": [
+    [
+     "t",
+     1652,
+     " grands"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 26",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n68/mode/1up"
+  },
+  {
+   "id": "e63.056",
+   "unit": "E.38",
+   "type": "added in 1863",
+   "content": "1863 adds these words. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "",
+   "otherPassage": "de",
+   "otherReadings": [
+    [
+     "t",
+     1022,
+     " de"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 28",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n70/mode/1up"
+  },
+  {
+   "id": "e63.057",
+   "unit": "E.39",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. The three OCRs of 1863 read these words; read on the page image by Claude Opus.",
+   "placed": true,
+   "passage": "direz",
+   "at": [
+    [
+     "t",
+     78,
+     83
+    ]
+   ],
+   "otherPassage": "dites",
+   "otherReadings": [
+    [
+     "t",
+     83,
+     " dites"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 29",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n71/mode/1up"
+  },
+  {
+   "id": "e63.058",
+   "unit": "E.39",
+   "type": "1747 misprint corrected in 1863",
+   "content": "1863 corrects a misprint of 1747. The 1747 print has the misprint \"diviendroit\"; the text keeps it. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "diviendroit",
+   "at": [
+    [
+     "t",
+     1426,
+     1437
+    ]
+   ],
+   "otherPassage": "deviendrait",
+   "otherReadings": [
+    [
+     "t",
+     1437,
+     " deviendrait"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 29",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n71/mode/1up"
+  },
+  {
+   "id": "e63.059",
+   "unit": "E.41",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. The three OCRs of 1863 read these words; read on the page image by Claude Opus.",
+   "placed": true,
+   "passage": "par",
+   "at": [
+    [
+     "t",
+     1162,
+     1165
+    ]
+   ],
+   "otherPassage": "pour",
+   "otherReadings": [
+    [
+     "t",
+     1165,
+     " pour"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 32",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n74/mode/1up"
+  },
+  {
+   "id": "e63.060",
+   "unit": "E.41",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "de",
+   "at": [
+    [
+     "t",
+     1317,
+     1319
+    ]
+   ],
+   "otherPassage": "du",
+   "otherReadings": [
+    [
+     "t",
+     1319,
+     " du"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 32",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n74/mode/1up"
+  },
+  {
+   "id": "e63.061",
+   "unit": "E.41",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. 1863 cites verse 9 for verse 8. Read on the page image by Claude Sonnet; the OCRs of two scans or more read the same words.",
+   "placed": true,
+   "passage": "Timoth. 1. 8",
+   "at": [
+    [
+     "n1",
+     0,
+     12
+    ]
+   ],
+   "otherPassage": "Thimoth. i, 9.",
+   "otherReadings": [
+    [
+     "n1",
+     12,
+     " Thimoth. i, 9."
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 32",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n74/mode/1up"
+  },
+  {
+   "id": "e63.062",
+   "unit": "Diss.0",
+   "type": "dropped in 1863",
+   "content": "The title of 1863 leaves these words out. Read on the page image by Claude Sonnet; the three OCRs read the same words.",
+   "placed": true,
+   "passage": "SI",
+   "at": [
+    [
+     "t",
+     33,
+     35
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 35",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n77/mode/1up"
+  },
+  {
+   "id": "e63.063",
+   "unit": "Diss.0",
+   "type": "changed in 1863",
+   "content": "The title of 1863 has other words. Read on the page image by Claude Sonnet; the three OCRs read the same words.",
+   "placed": true,
+   "passage": "PEUT",
+   "at": [
+    [
+     "t",
+     53,
+     57
+    ]
+   ],
+   "otherPassage": "peut-elle",
+   "otherReadings": [
+    [
+     "t",
+     57,
+     " peut-elle"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 35",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n77/mode/1up"
+  },
+  {
+   "id": "e63.064",
+   "unit": "Diss.0",
+   "type": "changed in 1863",
+   "content": "The title of 1863 has other words. Read on the page image by Claude Sonnet; the three OCRs read the same words.",
+   "placed": true,
+   "passage": "SA",
+   "at": [
+    [
+     "t",
+     79,
+     81
+    ]
+   ],
+   "otherPassage": "la",
+   "otherReadings": [
+    [
+     "t",
+     81,
+     " la"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 35",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n77/mode/1up"
+  },
+  {
+   "id": "e63.065",
+   "unit": "Diss.0",
+   "type": "half-title in 1863",
+   "placed": false,
+   "content": "The half-title of 1863 (p. 33), not in 1747. Read on the page image by Claude Sonnet; the three OCRs read the same words (the crop cut the end of \"sans\", which the OCRs of two scans read).",
+   "otherPassage": "DISSERTATION / SUR CETTE QUESTION : / « La loi naturelle peut-elle porter la société à la perfection, sans / le secours des lois politiques? » / PAR M. DE VATTEL",
+   "otherPages": "1863, t. I, p. 33",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n75/mode/1up"
+  },
+  {
+   "id": "e63.066",
+   "unit": "Diss.1",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "il y a deux ou trois années par une Académie",
+   "at": [
+    [
+     "t",
+     27,
+     71
+    ]
+   ],
+   "otherPassage": "en 1742, par l’Académie de Dijon",
+   "otherReadings": [
+    [
+     "t",
+     71,
+     " en 1742, par l’Académie de Dijon"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 35",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n77/mode/1up"
+  },
+  {
+   "id": "e63.067",
+   "unit": "Diss.6",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "soigneusement",
+   "at": [
+    [
+     "t",
+     434,
+     447
+    ]
+   ],
+   "otherPassage": "sérieusement",
+   "otherReadings": [
+    [
+     "t",
+     447,
+     " sérieusement"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 36",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n78/mode/1up"
+  },
+  {
+   "id": "e63.068",
+   "unit": "Diss.7",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "ses",
+   "at": [
+    [
+     "t",
+     574,
+     577
+    ]
+   ],
+   "otherPassage": "les",
+   "otherReadings": [
+    [
+     "t",
+     577,
+     " les"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 37",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n79/mode/1up"
+  },
+  {
+   "id": "e63.069",
+   "unit": "Diss.7",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. 1863 reads \"I, 1\" for \"l. I.\" Read on the page image by Claude Sonnet; the OCRs of two scans or more read the same words.",
+   "placed": true,
+   "passage": "l. I",
+   "at": [
+    [
+     "n0",
+     18,
+     22
+    ]
+   ],
+   "otherPassage": "I, 1.",
+   "otherReadings": [
+    [
+     "n0",
+     22,
+     " I, 1."
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 37",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n79/mode/1up"
+  },
+  {
+   "id": "e63.070",
+   "unit": "Diss.8",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "dès",
+   "at": [
+    [
+     "t",
+     13,
+     16
+    ]
+   ],
+   "otherPassage": "de",
+   "otherReadings": [
+    [
+     "t",
+     16,
+     " de"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 37",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n79/mode/1up"
+  },
+  {
+   "id": "e63.071",
+   "unit": "Diss.9",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "11. tit",
+   "at": [
+    [
+     "n0",
+     11,
+     18
+    ]
+   ],
+   "otherPassage": "liv. I, titre II, § 11",
+   "otherReadings": [
+    [
+     "n0",
+     18,
+     " liv. I, titre II, § 11"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 37",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n79/mode/1up"
+  },
+  {
+   "id": "e63.072",
+   "unit": "Diss.10",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. Read on the page image by Claude Sonnet and checked by Claude Opus.",
+   "placed": true,
+   "passage": "celle ci s'étend",
+   "at": [
+    [
+     "t",
+     362,
+     378
+    ]
+   ],
+   "otherPassage": "celles-ci s’étendent",
+   "otherReadings": [
+    [
+     "t",
+     378,
+     " celles-ci s’étendent"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 38",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n80/mode/1up"
+  },
+  {
+   "id": "e63.073",
+   "unit": "Diss.10",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "elle",
+   "at": [
+    [
+     "t",
+     446,
+     450
+    ]
+   ],
+   "otherPassage": "elles",
+   "otherReadings": [
+    [
+     "t",
+     450,
+     " elles"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 38",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n80/mode/1up"
+  },
+  {
+   "id": "e63.074",
+   "unit": "Diss.11",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "réduire",
+   "at": [
+    [
+     "t",
+     31,
+     38
+    ]
+   ],
+   "otherPassage": "déduire",
+   "otherReadings": [
+    [
+     "t",
+     38,
+     " déduire"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 38",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n80/mode/1up"
+  },
+  {
+   "id": "e63.075",
+   "unit": "Diss.11",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. Read on the page image by Claude Sonnet and checked by Claude Opus.",
+   "placed": true,
+   "passage": "quelques déviations",
+   "at": [
+    [
+     "t",
+     196,
+     215
+    ]
+   ],
+   "otherPassage": "quelque déviation",
+   "otherReadings": [
+    [
+     "t",
+     215,
+     " quelque déviation"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 38",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n80/mode/1up"
+  },
+  {
+   "id": "e63.076",
+   "unit": "Diss.13",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "Dès",
+   "at": [
+    [
+     "t",
+     742,
+     745
+    ]
+   ],
+   "otherPassage": "De",
+   "otherReadings": [
+    [
+     "t",
+     745,
+     " De"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 39",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n81/mode/1up"
+  },
+  {
+   "id": "e63.077",
+   "unit": "Diss.13",
+   "type": "added in 1863",
+   "content": "1863 adds these words. Read on the page image by Claude Sonnet and checked by Claude Opus.",
+   "placed": true,
+   "passage": "",
+   "otherPassage": "et",
+   "otherReadings": [
+    [
+     "t",
+     1169,
+     " et"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 40",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n82/mode/1up"
+  },
+  {
+   "id": "e63.078",
+   "unit": "Diss.13",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. Read on the page image by Claude Sonnet and checked by Claude Opus.",
+   "placed": true,
+   "passage": "concoureront",
+   "at": [
+    [
+     "t",
+     1191,
+     1203
+    ]
+   ],
+   "otherPassage": "concourront",
+   "otherReadings": [
+    [
+     "t",
+     1203,
+     " concourront"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 40",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n82/mode/1up"
+  },
+  {
+   "id": "e63.079",
+   "unit": "Diss.13",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "point",
+   "at": [
+    [
+     "t",
+     1455,
+     1460
+    ]
+   ],
+   "otherPassage": "pas",
+   "otherReadings": [
+    [
+     "t",
+     1460,
+     " pas"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 40",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n82/mode/1up"
+  },
+  {
+   "id": "e63.080",
+   "unit": "Diss.13",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "ou",
+   "at": [
+    [
+     "t",
+     1719,
+     1721
+    ]
+   ],
+   "otherPassage": "et",
+   "otherReadings": [
+    [
+     "t",
+     1721,
+     " et"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 40",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n82/mode/1up"
+  },
+  {
+   "id": "e63.081",
+   "unit": "Diss.14",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. The text has \"disférens\" here, which may be a misreading of \"différens\" in the 1747 transcription (a long s for an f); it was not checked against a copy of 1747. The three OCRs of 1863 read these words; read on the page image by Claude Opus.",
+   "placed": true,
+   "passage": "disférens",
+   "at": [
+    [
+     "t",
+     30,
+     39
+    ]
+   ],
+   "otherPassage": "différents",
+   "otherReadings": [
+    [
+     "t",
+     39,
+     " différents"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 40",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n82/mode/1up"
+  },
+  {
+   "id": "e63.082",
+   "unit": "Diss.14",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. The text has \"a\" here, where 1863 and the sense have \"La\"; the capital may be lost in the 1747 transcription. It was not checked against a copy of 1747. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "a",
+   "at": [
+    [
+     "t",
+     192,
+     193
+    ]
+   ],
+   "otherPassage": "La",
+   "otherReadings": [
+    [
+     "t",
+     193,
+     " La"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 40",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n82/mode/1up"
+  },
+  {
+   "id": "e63.083",
+   "unit": "Diss.14",
+   "type": "added in 1863",
+   "content": "1863 adds these words. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "",
+   "otherPassage": "tout",
+   "otherReadings": [
+    [
+     "t",
+     449,
+     " tout"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 40",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n82/mode/1up"
+  },
+  {
+   "id": "e63.084",
+   "unit": "Diss.14",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. The three OCRs of 1863 read these words; read on the page image by Claude Opus.",
+   "placed": true,
+   "passage": "le",
+   "at": [
+    [
+     "t",
+     859,
+     861
+    ]
+   ],
+   "otherPassage": "les",
+   "otherReadings": [
+    [
+     "t",
+     861,
+     " les"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 40",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n82/mode/1up"
+  },
+  {
+   "id": "e63.085",
+   "unit": "Diss.14",
+   "type": "added in 1863",
+   "content": "1863 adds these words. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "",
+   "otherPassage": "de",
+   "otherReadings": [
+    [
+     "t",
+     1306,
+     " de"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 41",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n83/mode/1up"
+  },
+  {
+   "id": "e63.086",
+   "unit": "Diss.14",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "moyen",
+   "at": [
+    [
+     "t",
+     1803,
+     1808
+    ]
+   ],
+   "otherPassage": "motif",
+   "otherReadings": [
+    [
+     "t",
+     1808,
+     " motif"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 41",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n83/mode/1up"
+  },
+  {
+   "id": "e63.087",
+   "unit": "Diss.15",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. All three OCRs of 1863 read these words.",
+   "placed": true,
+   "passage": "puissent",
+   "at": [
+    [
+     "t",
+     2053,
+     2061
+    ]
+   ],
+   "otherPassage": "pussent",
+   "otherReadings": [
+    [
+     "t",
+     2061,
+     " pussent"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 42",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n84/mode/1up"
+  },
+  {
+   "id": "e63.088",
+   "unit": "Diss.19",
+   "type": "changed in 1863",
+   "content": "Other words in 1863. Read on the page image by Claude Sonnet.",
+   "placed": true,
+   "passage": "celles-là nous suffisent",
+   "at": [
+    [
+     "t",
+     144,
+     168
+    ]
+   ],
+   "otherPassage": "celle-là nous suffise",
+   "otherReadings": [
+    [
+     "t",
+     168,
+     " celle-là nous suffise"
+    ]
+   ],
+   "otherPages": "1863, t. I, p. 44",
+   "otherLink": "https://archive.org/details/ledroitdesgenso01fodgoog/page/n86/mode/1up"
+  }
+ ]
+}
