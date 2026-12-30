@@ -1,0 +1,268 @@
+{
+ "format": "nle-edition/1",
+ "id": "tyrrell-patriarcha-1681",
+ "version": "1.0",
+ "changed": "2026-12-30",
+ "author": "James Tyrrell",
+ "title": "Patriarcha non monarcha. The Patriarch Unmonarch'd: being Observations on a late Treatise and divers other Miscellanies, published under the name of Sir Robert Filmer Baronet. In which the falseness of those opinions that would make Monarchy Jure Divino are laid open: and the true principles of government and property (especially in our kingdom) asserted. By a Lover of Truth and of his Country",
+ "short": "Patriarcha non monarcha · 1681",
+ "imprint": "London: printed for Richard Janeway, in Queens-head-Alley in Pater-Noster-Row, 1681",
+ "date": "1681",
+ "lang": "en",
+ "witness": {
+  "copy": "Early English Books Online film of the 1681 print (Wing T3591, ESTC R12162; EEBO image set 50833), archive.org bim_early-english-books-1641-1700_patriarcha-non-monarchia_tyrrell-sir-james_1681 (page links).",
+  "contents": "The frontispiece (portrait of Charles II, engraved by F. H. Van Houe), the title page, the preface to the reader (signed Philalethes, 6 pp.), chapters I-IV (pp. 1-136, 97-160, 209-260), the errata and the addenda (5 pp.). The print numbers pp. 97-136 twice (chapter IV begins on the second p. 97), jumps from p. 160 to p. 209, and numbers pp. 158 and 159 the wrong way round.",
+  "note": "The text is the EEBO-TCP keyed text of the 1681 print (A64092, CC0), its gaps read on the page images and its keying slips corrected (provenance/PLAN.md, provenance/readings.json). The Online Library of Liberty text (title 2168) and the OCR of the film are the check witnesses. Misprints of the print stay; the errata of the print are a layer and are not applied. Tyrrell's side-notes are notes of their unit (mark “marg.”, or the print's * or †). This is the only edition of the work."
+ },
+ "transcription": "EEBO-TCP A64092 (Text Creation Partnership, Phase 2, CC0): long s as s, line-end hyphens joined, italics as keyed (the preface, set in italic, with its roman words as roman). Each page break of the print placed on its leaf of the film. Collated word by word with the OLL XML and the OCR of the film (tools/transcription/tyr_qc.py); the places where they disagree and the gaps of the keying read on the page images (tools/transcription/tyr_read.py).",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Fr",
+   "label": "Frontispiece",
+   "chapterTitle": "Frontispiece",
+   "unitLabel": "Frontispiece",
+   "unitMark": "",
+   "cite": "{prefix}, frontispiece{page}."
+  },
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "Title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Pref",
+   "label": "Preface",
+   "chapterTitle": "The Preface to the Reader",
+   "unitLabel": "Pref. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, preface, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C1",
+   "label": "Chapter I",
+   "chapterTitle": "Observations upon a Treatise called Patriarcha, and several other Miscellanies, lately published under the name of Sir Robert Filmer Baronet. Chap. I.",
+   "unitLabel": "Ch. I ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. I, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C2",
+   "label": "Chapter II",
+   "chapterTitle": "Chap. II. Observations on the Directions for Obedience in doubtful times, and other places of his Patriarcha, and other Treatises.",
+   "unitLabel": "Ch. II ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. II, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C3",
+   "label": "Chapter III",
+   "chapterTitle": "Chap. III.",
+   "unitLabel": "Ch. III ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. III, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "C4",
+   "label": "Chapter IV",
+   "chapterTitle": "Chap. IV.",
+   "unitLabel": "Ch. IV ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. IV, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Err",
+   "label": "Errata",
+   "chapterTitle": "Errata",
+   "unitLabel": "Errata ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, errata, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "Add",
+   "label": "Addenda",
+   "chapterTitle": "Addenda",
+   "unitLabel": "Addenda ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, addenda, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "corrections",
+   "file": "layers/corrections.json",
+   "kind": "variants",
+   "label": "Corrections",
+   "default": false,
+   "tooltip": "What this text changes in the EEBO-TCP keyed text: the Greek and the illegible letters read on the scans, and slips of the keying corrected. Green: the words concerned.",
+   "tag": "1681",
+   "otherTag": "TCP",
+   "otherLinkLabel": "",
+   "otherTitle": "TCP reading"
+  },
+  {
+   "id": "errata",
+   "file": "layers/errata.json",
+   "kind": "variants",
+   "label": "Errata",
+   "default": false,
+   "tooltip": "The errata printed at the end of the book, not applied. Green: the words the errata correct.",
+   "tag": "1681",
+   "otherTag": "Errata",
+   "otherLinkLabel": "",
+   "otherTitle": "as the errata read"
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Filmer answers a question of Patriarcha non monarcha differently. Shown as notes under the section.",
+   "chip": "≠",
+   "chipTitle": "Tyrrell answers this differently from Filmer",
+   "sourceTag": "Filmer",
+   "baseTag": "Tyrrell",
+   "family": "F"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin, French and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  }
+ ],
+ "viewer": {
+  "brand": "Tyrrell, Patriarcha non monarcha · 1681",
+  "start": "Pref.1",
+  "searchPlaceholder": "Search, or go to ch. 2.5, I 12, pref 3, errata",
+  "unitsWord": "paragraphs",
+  "chapterWord": "ch.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "A unit is a paragraph of the print (a short one joined to the next; a long one cut at a sentence end after a page break).",
+  "citeUnnumbered": "",
+  "citePrefix": "Tyrrell, Patriarcha non monarcha (London 1681)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/bim_early-english-books-1641-1700_patriarcha-non-monarchia_tyrrell-sir-james_1681/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "T81": {
+    "label": "1681",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/bim_early-english-books-1641-1700_patriarcha-non-monarchia_tyrrell-sir-james_1681/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^(?:c(?:h(?:ap(?:ter)?)?)?\\.?\\s*)?(?:1|i)[\\s.,¶]+(\\d+)$",
+    "id": "C1.{1}"
+   },
+   {
+    "re": "^c(?:h(?:ap(?:ter)?)?)?\\.?\\s*(?:1|i)$",
+    "id": "C1.1"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap(?:ter)?)?)?\\.?\\s*)?(?:2|ii)[\\s.,¶]+(\\d+)$",
+    "id": "C2.{1}"
+   },
+   {
+    "re": "^c(?:h(?:ap(?:ter)?)?)?\\.?\\s*(?:2|ii)$",
+    "id": "C2.1"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap(?:ter)?)?)?\\.?\\s*)?(?:3|iii)[\\s.,¶]+(\\d+)$",
+    "id": "C3.{1}"
+   },
+   {
+    "re": "^c(?:h(?:ap(?:ter)?)?)?\\.?\\s*(?:3|iii)$",
+    "id": "C3.1"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap(?:ter)?)?)?\\.?\\s*)?(?:4|iv)[\\s.,¶]+(\\d+)$",
+    "id": "C4.{1}"
+   },
+   {
+    "re": "^c(?:h(?:ap(?:ter)?)?)?\\.?\\s*(?:4|iv)$",
+    "id": "C4.1"
+   },
+   {
+    "re": "^pref(?:ace)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Pref.{1}"
+   },
+   {
+    "re": "^err(?:ata)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Err.{1}"
+   },
+   {
+    "re": "^add(?:enda)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Add.{1}"
+   },
+   {
+    "re": "^err(?:ata)?$",
+    "id": "Err.1"
+   },
+   {
+    "re": "^add(?:enda)?$",
+    "id": "Add.1"
+   },
+   {
+    "re": "^fr(?:ontispiece)?$",
+    "id": "Fr"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   }
+  ]
+ },
+ "reuse": {
+  "baseTag": "Tyrrell",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "G",
+    "label": "Grotius",
+    "color": "#2c4f86",
+    "dark": "#8fb0ea",
+    "sourceLabel": "source (Grotius)"
+   },
+   {
+    "key": "P",
+    "label": "Pufendorf",
+    "color": "#2f6b4f",
+    "dark": "#7cc4a0",
+    "sourceLabel": "source (Pufendorf)"
+   },
+   {
+    "key": "F",
+    "label": "Filmer",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c",
+    "sourceLabel": "source (Filmer)"
+   },
+   {
+    "key": "T",
+    "label": "Filmer, other tracts",
+    "color": "#6a4c93",
+    "dark": "#c2a8e8",
+    "sourceLabel": "source (Filmer)"
+   }
+  ]
+ }
+}

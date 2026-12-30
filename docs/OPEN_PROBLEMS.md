@@ -384,13 +384,13 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Who wrote the appendix on the moral sphere (App.0) is not settled. The appendix cites "Erhardi Weigelii disput. de Duratione" (Leipzig 1652) by name.
 - The preface is cut by page (Praef.1–6): the first readers marked no paragraphs. The English preface is cut at the same page breaks.
 - The English layer is Behme's revision of Oldfather (2009), not Oldfather's text of 1931. The Carnegie volume of 1931 is not in the collection.
-- Hobbes is not in the collection. Pufendorf names *De cive* in the preface (Praef.5) as a debt; no row can point to it.
+- *De cive* is not in the collection; *Leviathan* is (`hobbes-leviathan-1651`, since 2026-12-30). Pufendorf names *De cive* in the preface (Praef.5) as a debt; no row can point to it.
 - The first edition (The Hague 1660, MDZ bsb10565726) is not collated.
 - Divergences: the screen paired 40 §§ with Grotius by vocabulary and the §§ with Grotius reuse rows. Differences in §§ that share no wording with Grotius may be missing.
 
 ## Cumberland, *De legibus naturae* 1672 (version 1.4, 2026-12-28)
 
-- Hobbes is not in the collection. Cumberland argues against him in nearly every chapter; no reuse row and no divergence can point to *De cive* or *Leviathan*.
+- *De cive* is not in the collection. *Leviathan* is (`hobbes-leviathan-1651`, since 2026-12-30), but no pass has run from Cumberland to it: Cumberland argues against Hobbes in nearly every chapter, and no reuse row or divergence points to *Leviathan* yet.
 - The Berkeley copy lacks the Prolegomena; they come from the Michigan copy, a dark Google scan. The two copies are not collated elsewhere. The Dublin 1720 and Lübeck 1683 editions are not collated.
 - 7 marks of doubt are left on 3 pages. In the Latin errata (scan 458), "dele a[?].": the letter after "a" did not print in either copy ("ad"?). 6 in Maxwell's English on pp. 155–156 (scans 363–364), where a tear across the leaf took the words; no other copy of Maxwell is open on archive.org. The other 34 were read on full-resolution crops by Claude Opus (version 1.4). List: `editions/cumberland-de-legibus-1672/provenance/open.json`, `doubt`.
 - The English is aligned by sentence length. Where Maxwell begins a § elsewhere than the Latin (II.12–13, V.51–52, V.57–58, VI.6–7, VIII.11–12, IX.1–2, IX.8), that English goes with the Latin § it translates; II.24, V.20, V.51, V.56, V.58, VI.6, VI.7 and VIII.11 are aligned by hand (version 1.3). 12 groups have Latin only and 20 English only.
@@ -462,6 +462,29 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The filmed copy (Huntington) has the errata corrected in ink. Erratum E3 (II.24.46): under the ink the print seems to read "...quir'd"; the TCP keys "required". Erratum E6 (III.7.10): the erratum names l. 3; the words stand in l. 5. Erratum E1: the TCP keys lowercase "numbers" where the erratum quotes "Numbers".
 - The preface is printed in italic with the names in roman. The edition keeps the TCP's marking of the contrasting letter, so the names show in italics. One reader saw the title page's "Published from an Original Manuscript of the Author." in italic; it stays roman, as keyed. List: `open.json`, `pref`.
 - Livy, whom Sidney quotes most, is not in the collection. Tacitus is there only in the *Germania* and *Annals* I (`tacitus-latin`), which were not screened.
+
+## Tyrrell, *Patriarcha non monarcha* 1681 (version 1.0, 2026-12-30)
+
+- 19 places stay as the TCP text has them: 12 gaps (◊) and 7 words, where the gutter hides the letters or the readers disagree. The readings are in the corrections notes. A better copy of the 1681 print would settle them.
+- Misprints kept with a note: C4.33 ἀβύστατα for ἀσύστατα; the errata's "p. 223" for p. 233. C4.68 "Bertulsh" for Bertulph rests on one uncertain letter (the OLL text reads "Bertulth"). The Greek of *Politics* V.10 (C3.4) takes the reading of the Claude Opus check, which was not sure of every accent.
+- 6 errata are not placed: e001.1, e055.1, e055.2, e069.2, e073.1, e094.3. The reasons are in `layers/errata.json`. The 12 errata the editor placed have no second reader.
+- Filmer: f006 (a tract, p. 60) has no row; no candidate page holds it. C2.8 cites "p. 155", a page no Filmer text has. The screen kept 156 rows of 12 matched words or more without a reader. The divergence comments are Claude Opus judgements, not checked by hand.
+- Pufendorf: C4.27's "Lib. IV. Cap. 7" is read as Lib. VII. Cap. 4. The four translation rows from VII.4.11 and VII.4.14 (step E) were found and read by the editor alone. One sentence renders words of Lund 1672 that the 1684 revision dropped.
+- Hobbes: *Leviathan* is named without a place. *De cive* 5.6 and 6.17 (C4.89) is not in the collection. No row has been run against `hobbes-leviathan-1651`.
+- Cumberland: Tyrrell names no place, and the screen found no shared wording.
+- The citation rows (step C) have one reader, Claude Sonnet.
+
+## Hobbes, *Leviathan* 1651 (version 1.0, 2026-12-30)
+
+- The text is the TCP keying of the Head issue (the Yale copy). Gaps the keyers left are filled from the 1909 reprint where it fits the letters read (283). The reprint modernizes u/v and i/j, so a filled letter may follow its spelling, not the print's.
+- Two press states: at 7 places the Smithsonian copy differs from the filmed Yale copy (pp. 108, 200, 307, 354, 374; lines reset). The keyed copy's reading stands; the other state is listed in `provenance/PLAN.md`. Other copies were not collated.
+- 45 readings on the scans are marked not sure (19 of them Greek), and the engraved title page reading is not sure in two stops. Two margin notes were not found on the scans by either reader (III.33.9, IV.46.11).
+- Seven errata were placed by page and line on the OCR of the film (pp. 100, 139, 206, 234, 268, 276, 285).
+- The 31 margin notes the print marks with an asterisk have no asterisk in the text: the keyers did not key them.
+- The table of chapter 9 has a paragraph a box; the depths of the boxes are not shown.
+- The Bear and Ornaments issues were compared by OCR spelling counts only.
+- Leviathan's answer to Bellarmine's *De summo pontifice* (III.42) and its use of Suárez's *De concursu* (I.8.27) have no rows: neither work is in the collection. Leviathan I.13-16 rework Elements I.14-19 (De Corpore Politico), which is not a source text.
+- Other editions name Hobbes or Leviathan about 680 times (Cumberland 359, Pufendorf DJN 223, Thomasius 14, Heineccius 12, Tyrrell 12); none has rows pointing to this edition yet.
 
 ## Collection
 

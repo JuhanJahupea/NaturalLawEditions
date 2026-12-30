@@ -929,6 +929,32 @@
       "lang": "en",
       "status": "working edition",
       "menu": "Sidney, Discourses 1698"
+    },
+    {
+      "id": "hobbes-leviathan-1651",
+      "path": "editions/hobbes-leviathan-1651/",
+      "author": "Thomas Hobbes",
+      "authorShort": "Hobbes",
+      "title": "Leviathan, or The Matter, Forme, & Power of a Common-wealth Ecclesiasticall and Civill",
+      "short": "Leviathan · 1651",
+      "imprint": "London: printed for Andrew Crooke, at the Green Dragon in St. Pauls Church-yard, 1651. Folio. The first edition, with the head ornament on the title page (Wing H2246)",
+      "date": "1651",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "Hobbes, Leviathan 1651"
+    },
+    {
+      "id": "tyrrell-patriarcha-1681",
+      "path": "editions/tyrrell-patriarcha-1681/",
+      "author": "James Tyrrell",
+      "authorShort": "Tyrrell",
+      "title": "Patriarcha non monarcha. The Patriarch Unmonarch'd: being Observations on a late Treatise and divers other Miscellanies, published under the name of Sir Robert Filmer Baronet. In which the falseness of those opinions that would make Monarchy Jure Divino are laid open: and the true principles of government and property (especially in our kingdom) asserted. By a Lover of Truth and of his Country",
+      "short": "Patriarcha non monarcha · 1681",
+      "imprint": "London: printed for Richard Janeway, in Queens-head-Alley in Pater-Noster-Row, 1681",
+      "date": "1681",
+      "lang": "en",
+      "status": "working edition",
+      "menu": "Tyrrell, Patriarcha non monarcha 1681"
     }
   ],
   "texts": [
@@ -3076,6 +3102,51 @@
       "from": "sidney-discourses-1698",
       "to": "seneca-latin",
       "rows": 3
+    },
+    {
+      "path": "reuse/hobbes-leviathan-1651__hobbes-humane-nature-1684.json",
+      "from": "hobbes-leviathan-1651",
+      "to": "hobbes-humane-nature-1684",
+      "rows": 157
+    },
+    {
+      "path": "reuse/hobbes-leviathan-1651__cicero-latin.json",
+      "from": "hobbes-leviathan-1651",
+      "to": "cicero-latin",
+      "rows": 6
+    },
+    {
+      "path": "reuse/hobbes-leviathan-1651__institutes-latin.json",
+      "from": "hobbes-leviathan-1651",
+      "to": "institutes-latin",
+      "rows": 1
+    },
+    {
+      "path": "reuse/tyrrell-patriarcha-1681__grotius-de-jure-belli-1646.json",
+      "from": "tyrrell-patriarcha-1681",
+      "to": "grotius-de-jure-belli-1646",
+      "rows": 11,
+      "toLayer": "The grotius-de-jure-belli-1646 edition's transcription (editions/grotius-de-jure-belli-1646/text.json)."
+    },
+    {
+      "path": "reuse/tyrrell-patriarcha-1681__pufendorf-de-jure-naturae-1688.json",
+      "from": "tyrrell-patriarcha-1681",
+      "to": "pufendorf-de-jure-naturae-1688",
+      "rows": 6,
+      "toLayer": "The pufendorf-de-jure-naturae-1688 edition's transcription (editions/pufendorf-de-jure-naturae-1688/text.json)."
+    },
+    {
+      "path": "reuse/tyrrell-patriarcha-1681__filmer-patriarcha-1680.json",
+      "from": "tyrrell-patriarcha-1681",
+      "to": "filmer-patriarcha-1680",
+      "rows": 82,
+      "toLayer": "The filmer-patriarcha-1680 edition's transcription (editions/filmer-patriarcha-1680/text.json)."
+    },
+    {
+      "path": "reuse/tyrrell-patriarcha-1681__filmer-tracts-1679.json",
+      "from": "tyrrell-patriarcha-1681",
+      "to": "filmer-tracts-1679",
+      "rows": 166
     }
   ],
   "skeletons": [

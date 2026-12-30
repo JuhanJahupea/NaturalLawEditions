@@ -1,0 +1,197 @@
+{
+ "format": "nle-pass/1",
+ "edition": "hobbes-leviathan-1651",
+ "text": "cicero-latin",
+ "date": "2026-12-30",
+ "textLayer": "Perseus Digital Library (TEI, CC BY-SA 4.0); De legibus from The Latin Library (tools/transcription/latin_sources.py).",
+ "table": {
+  "pass": "editions/hobbes-leviathan-1651/passes/cicero-latin.json",
+  "steps": {
+   "C": "Hobbes's citations of Cicero by name, each read against the candidate places by Claude Sonnet (tools/transcription/hob_cite.py, CITE_PROMPT_HOB.md): his English and the Latin it renders"
+  },
+  "description": "Hobbes's quotations of Cicero in English, where he names the author (Leviathan, 1651).",
+  "sourceLabel": "source"
+ },
+ "rows": [
+  {
+   "id": 12000,
+   "unit": "I.5.7",
+   "at": [
+    [
+     "t",
+     279,
+     356
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De divinatione",
+   "locus": "2.119",
+   "page": "",
+   "inNote": false,
+   "label": "translation",
+   "confidence": 1,
+   "status": "match",
+   "step": "C",
+   "passage": "there can be nothing so absurd, but may be found in the books of Philosophers",
+   "source": "nihil tam absurde dici potest, quod non dicatur ab aliquo philosophorum",
+   "reason": "Hobbes closely renders Cicero's remark that nothing so absurd can be said that some philosopher does not say it.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi053.perseus-lat2:2.119/"
+    ]
+   ],
+   "citation": "Cicero sayth of them somewhere"
+  },
+  {
+   "id": 12001,
+   "unit": "IV.46.11",
+   "at": [
+    [
+     "t",
+     1754,
+     1879
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De divinatione",
+   "locus": "2.119",
+   "page": "",
+   "inNote": false,
+   "label": "translation",
+   "confidence": 1,
+   "status": "match",
+   "step": "C",
+   "passage": "there is nothing so absurd, that the old Philosophers (as Cicero saith, who was one of them) have not some of them maintained",
+   "source": "nihil tam absurde dici potest, quod non dicatur ab aliquo philosophorum",
+   "reason": "This is the same dictum as in C1; Lucullus 36 shares only the phrase about absurdity and says nothing of philosophers.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi053.perseus-lat2:2.119/"
+    ]
+   ],
+   "citation": "as Cicero saith, who was one of them"
+  },
+  {
+   "id": 12002,
+   "unit": "I.16.3",
+   "at": [
+    [
+     "t",
+     698,
+     753
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De oratore",
+   "locus": "2.102",
+   "page": "",
+   "inNote": false,
+   "label": "quotation",
+   "confidence": 1,
+   "status": "match",
+   "step": "C",
+   "passage": "Unus sustineo tres Personas; Mei, Adversarii, & Judicis",
+   "source": "tris personas unus sustineo summa animi aequitate, meam, adversari, iudicis",
+   "reason": "Hobbes quotes the Latin, rearranging the word order and omitting 'summa animi aequitate'.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi037.perseus-lat2:2.102/"
+    ]
+   ],
+   "citation": "Cicero useth it where he saies"
+  },
+  {
+   "id": 12003,
+   "unit": "II.24.5",
+   "at": [
+    [
+     "t",
+     619,
+     822
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Caecina",
+   "locus": "73",
+   "page": "",
+   "inNote": false,
+   "label": "translation",
+   "confidence": 1,
+   "status": "match",
+   "step": "C",
+   "passage": "Let the Civill Law, saith he, be once abandoned, or but negligently guarded, (not to say oppressed,) and there is nothing, that any man can be sure to receive from his Ancestor, or leave to his Children.",
+   "source": "quod si non modo oppressum sed etiam desertum aut neglegentius adservatum erit, nihil est quod quisquam sese habere certum aut a patre accepturum aut relicturum liberis arbitretur.",
+   "reason": "This matches the first quotation; the second ('Take away the Civill Law...') renders Pro Caecina 70 ('hoc sublato...').",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi011.perseus-lat2:73/"
+    ]
+   ],
+   "citation": "even Cicero"
+  },
+  {
+   "id": 12004,
+   "unit": "II.28.21",
+   "at": [
+    [
+     "t",
+     393,
+     497
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Caecina",
+   "locus": "100",
+   "page": "",
+   "inNote": false,
+   "label": "paraphrase",
+   "confidence": 1,
+   "status": "match",
+   "step": "C",
+   "passage": "there was never any such Punishment ordained in the City of Rome; but cals it a refuge of men in danger.",
+   "source": "exsilium enim non supplicium est, sed perfugium portusque supplici. nam quia volunt poenam aliquam subterfugere aut calamitatem, eo solum vertunt, hoc est sedem ac locum mutant. itaque nulla in lege nostra reperietur",
+   "reason": "Cicero says exile is not a punishment but a refuge and that no Roman law imposes it as a penalty.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi011.perseus-lat2:100/"
+    ]
+   ],
+   "citation": "And Cicero sayes"
+  },
+  {
+   "id": 12006,
+   "unit": "II.24.5",
+   "at": [
+    [
+     "t",
+     834,
+     916
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Caecina",
+   "locus": "70",
+   "page": "",
+   "inNote": false,
+   "label": "translation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "C",
+   "passage": "Take away the Civill Law, and no man knows what is his own, and what another mans.",
+   "source": "etenim hoc sublato nihil est qua re exploratum cuiquam possit esse quid suum aut quid alienum sit",
+   "reason": "The second quotation in the place: Cicero's words on the civil law taken away (the reader of C4).",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi0474.phi011.perseus-lat2:70/"
+    ]
+   ],
+   "citation": "And again"
+  }
+ ]
+}
