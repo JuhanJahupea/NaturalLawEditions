@@ -42,7 +42,19 @@ def unit_head(s):
     if s.get('margin'): rec['margin'] = s['margin']
     return rec
 
-X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'])
+# MET44: the changes of 1744 against the first edition (Glasgow 1742), a variants layer written with its marks in data.json by
+# tools/transcription/met_1742.py layer; the marks read back here must be the layer's
+OLD_TITLE = 'reading of 1742' if VOL == 'MET44' else None
+X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'], OLD_TITLE)
+_vp = os.path.join(OUT, 'layers', 'changes-1742.json')
+if VOL == 'MET44' and os.path.exists(_vp):
+    _vi = load(_vp)['items']
+    for _it in _vi:
+        assert X.var_at.get(_it['id'], []) == _it.get('at', []), _it['id']
+        assert X.older.get(_it['id'], []) == _it.get('otherReadings', []), _it['id']
+    assert set(X.var_at) | set(X.older) <= {_it['id'] for _it in _vi}
+    print('variants layer: %d items, %d marked, %d readings of 1742' % (len(_vi), len(X.var_at), len(X.older)))
+else: assert not X.var_at and not X.older
 write_text(ED, titles, X.units)
 
 # ---------- divergences ----------
@@ -74,6 +86,15 @@ entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'author
          'imprint': MAN['imprint'], 'date': MAN['date'], 'lang': MAN['lang'], 'status': 'working edition', 'menu': MENU}
 used = {c['to'] for c in cat_reuse} | {d['text'] for d in div}
 update_catalogue(entry, [t for t in TX if t['id'] in used], cat_reuse)
+if VOL == 'MET44':
+    p = os.path.join(OUT, 'edition.json'); MAN = load(p)
+    lay = [l for l in MAN.get('layers', [])]
+    if os.path.exists(_vp) and not any(l['id'] == 'changes-1742' for l in lay):
+        lay.append({'id': 'changes-1742', 'file': 'layers/changes-1742.json', 'kind': 'variants', 'label': '1742 edition', 'default': False,
+                    'tooltip': 'The changes of the second edition (Glasgow 1744) against the first (Glasgow 1742). Green: words 1744 added or changed. Struck through: the words of 1742 that 1744 changed or dropped.',
+                    'tag': '1744', 'otherTag': '1742', 'otherLinkLabel': '1742 page', 'otherTitle': OLD_TITLE})
+    MAN['layers'] = lay
+    with open(p, 'w', encoding='utf-8') as f: json.dump(MAN, f, ensure_ascii=False, indent=1); f.write('\n')
 print('units', len(X.units), dict(collections.Counter(u['div'] for u in X.units)), 'pb', sum(len(u.get('pb', [])) for u in X.units),
       'margins', sum(1 for u in X.units if u.get('margin')), 'notes', sum(len(u.get('notes', [])) for u in X.units))
 print('divergences', len(div), 'tables', [(c['to'], c['rows']) for c in cat_reuse])

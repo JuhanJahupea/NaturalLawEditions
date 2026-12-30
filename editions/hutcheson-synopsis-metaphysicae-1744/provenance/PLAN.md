@@ -35,6 +35,19 @@ Liberty Fund's copy texts: *Logicae compendium* (Glasgow 1756), amended in a few
 - 6. Glosses of the Greek: LOG78 18, MET44 8, SOC56 3.
 - 7. Changelogs 1.0; catalogue; checks.
 
+## Synopsis: the changes of the first edition (1742), version 1.1 (2026-12-29)
+
+Job 7 of `docs/handoff-open-problems/CHANGES_LAYERS.md`. The layer `changes-1742` gives the changes of 1744 against the first edition (Glasgow 1742, archive.org `bim_eighteenth-century_metaphysicae-synopsis-o_hutcheson-francis_1742`, 97 images, leaf n = p. n−3). Glasgow 1749 is posthumous and is left out. Build order, from the repository root:
+
+1. `python3 tools/transcription/hutlat_data.py MET44 work/hutlat/MET44.json`: data.json from the transcription.
+2. `python3 -I tools/transcription/met_1742.py collate`: the 1744 text against the two OCRs of 1742 (the djvu XML in `work/met42/dl/`, Tesseract in `work/met42/tess.json`); the places in `work/met42/places.json`; the check list of Silverthorne's square brackets.
+3. `python3 -I tools/transcription/met_1742.py read`: round 1, crops in `work/met42/read/`, jobs `work/open_problems/readers/met42_round1.json` (prompt `tools/transcription/READ42_PROMPT_MET.md`): Claude Sonnet reads 281 places, Claude Opus a sample of 63 places the script settles. Outputs in `work/met42/read/out/`.
+4. `python3 -I tools/transcription/met_1742.py round2`: round 2, jobs `work/open_problems/readers/met42_round2.json` (prompt `tools/transcription/CHECK42_PROMPT_MET.md`): Claude Opus checks 135 readings on new crops or whole pages. Outputs in `work/met42/read/out2/`.
+5. `python3 -I tools/transcription/met_1742.py layer`: `layers/changes-1742.json` and its marks in data.json. It prints the measured error and the bracket check.
+6. `python3 tools/convert_hutcheson_latin.py MET44 work/hutlat/MET44.json`: reads the marks back and asserts they match the layer; adds the layer to `edition.json`.
+
+Result: 728 items (404 changed, 185 added, 44 ¶ added, 93 dropped, 2 moved). Error and limits in `CHANGELOG.md` 1.1.
+
 ## Checklist
 
 - [x] 0. Witness: base print, scans, second copy, page count, Liberty Fund's copy text
