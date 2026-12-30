@@ -207,14 +207,14 @@ Cases left open when an edition was finished. None has been worked on since. New
 - (version 1.1) The two copies of 1775 differ in the dedication, a press variant: the film reads "BY HIS MOST OBEDIENT HUMBLE SERVANT", the Google copy "BY HIS LORDSHIP'S MOST OBEDIENT HUMBLE SERVANT". They also differ in the note to I.2 ¶ 6: the film reads "Publico", as 1784; the Google copy reads "Publica". The layer follows the film. No other copy of 1775 was seen.
 - (version 1.1) The note to II.17 ¶ 46 is not on p. 403 of 1775, so the layer takes it as not in 1775. P. 402, where the paragraph begins, was not seen.
 
-## Marcus Aurelius, *The Meditations*, tr. Hutcheson and Moor 1742 (version 1.0, 2026-12-22)
+## Marcus Aurelius, *The Meditations*, tr. Hutcheson and Moor 1742 (version 1.1, 2026-12-30)
 
-- The text is Moore and Silverthorne's (OLL XML), checked against the OCR of the films of 1742, 1749 and 1752. Places where the 1742 film reads otherwise were read on the images when picked: the agreements of two films and 93 of 447 places where the 1742 film alone differs. A slip that the 1742 OCR shares stays.
-- The note marks are the editors' (*, †, ‡ anew on each page of their edition), not 1742's.
-- Errata 1–3 are taken in, as the editors take them in. The note on IX.37 ("Others thus read the text") stands in 1742 only on the errata leaf.
-- Restore or keep: 20 spellings the editors modernized are restored; "their masters" (VIII.37; 1742 "there") is kept as the editors emend it; 1742's misprints that the editors keep stay ("possesss", "apointed", "see the Lord" for "seek"). IX.15 keeps "with out-doors" (1742, 1749; 1752 "without-doors"). The line is a judgement.
-- P. 249 has no OCR: its leaf is placed between its neighbours. The film's catalogue says p. 297 is misnumbered 296 and the pages after it follow; the edition gives the printed numbers, as Liberty Fund does.
-- The printer's advertisement (last leaf) is not in Liberty Fund's edition: it is transcribed from the film.
+- The text is Moore and Silverthorne's (OLL XML), checked against the OCR of the films of 1742, 1749 and 1752. Of the 447 places where the 1742 film alone differs, 292 are settled by script and 154 were read on the film by Claude Sonnet (146 as the text; the other 8 are figures or the crop, erratum 2, and three misprints of 1742 the editors correct); 1 was not found on the film. A slip that the 1742 OCR shares stays.
+- Errata 1 and 2 are taken in, as the editors take them in. What 1742 prints there is given in the description of the layer changes-1749. The editors' note on IX.37, made from erratum 3, is left out.
+- Restore or keep: 20 spellings the editors modernized are restored; their emendations of 1742's misprints are kept ("their masters", VIII.37, 1742 "there"; "of usurpation", Life.39, 1742 "of | of"; "your mother", IX.21, 1742 "you mother"); 1742's misprints that the editors keep stay ("possesss", "apointed", "see the Lord" for "seek"). IX.15 keeps "with out-doors" (1742, 1749; 1752 "without-doors"). The line is a judgement.
+- P. 249 has no OCR on the film: Tesseract read its leaf, and its page breaks stand. The film's catalogue says p. 297 is misnumbered 296 and the pages after it follow; the edition gives the printed numbers, as Liberty Fund does.
+- The printer's advertisement (last leaf) is not in Liberty Fund's edition: it is transcribed from the film and read a second time by Claude Opus.
+- Layer changes-1749: 23 places the readers marked unsure (most where the crop ends at the foot of a page), 4 parts not aligned (XI.30–32, XII.25), the parts under six words and 23 contractions are not compared. Of the 504 settled places of the kinds not read in full, a sample of 52 was read. Glasgow 1764 is not compared. 8 changes rest on Claude Sonnet alone, among them the X.8 note "such" and V.31 note "we" (1752 may restore it). The 6 "don't" that 1749 keeps rest on the OCR.
 - Four gloss source labels were dropped by the merge, where the note names the author in short ("Virg.", "HOR.") or not at all.
 - `tools/link_editions.py` was not run.
 

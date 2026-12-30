@@ -1,8 +1,9 @@
 # Convert Hutcheson and Moor's translation of The Meditations of the Emperor Marcus Aurelius Antoninus (Glasgow 1742) into the
 # collection format (docs/FORMAT.md).
 # Usage: python tools/convert_aurelius.py <data.json>
-# data.json is built from Moore and Silverthorne's text in the Liberty Fund XML by tools/transcription/mam_data.py; edition.json by
-# tools/transcription/mam_edition.py. Reuse tables come from passes (editions/<id>/passes/, written by tools/transcription/mam_reuse.py).
+# data.json is built from Moore and Silverthorne's text in the Liberty Fund XML by tools/transcription/mam_data.py, and the marks of
+# the 1749 layer are written into it by tools/transcription/mam_1749.py write; edition.json by tools/transcription/mam_edition.py.
+# Reuse tables come from passes (editions/<id>/passes/, written by tools/transcription/mam_reuse.py).
 import collections, html, json, os, re, sys
 from nle import ROOT, Split, dump, load, load_pass, provenance, update_catalogue, write_tables, write_text
 
@@ -39,7 +40,19 @@ def unit_head(s):
     if s.get('margin'): rec['margin'] = s['margin']
     return rec
 
-X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'])
+# the variants layer of 1749 (tools/transcription/mam_1749.py write): its marks in data.json (spans v73 and d58) are read back and
+# must be those of its items; the text holds none of them
+OLD_TITLE = 'reading of 1749'
+X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'], OLD_TITLE)
+_vp = os.path.join(OUT, 'layers', 'changes-1749.json')
+if os.path.exists(_vp):
+    _vi = load(_vp)['items']
+    for _it in _vi:
+        assert X.var_at.get(_it['id'], []) == _it.get('at', []), _it['id']
+        assert X.older.get(_it['id'], []) == _it.get('otherReadings', []), _it['id']
+    assert set(X.var_at) | set(X.older) <= {_it['id'] for _it in _vi}
+    print('variants layer: %d items, their marks in data.json as the items give them' % len(_vi))
+else: assert not X.var_at and not X.older
 write_text(ED, titles, X.units)
 
 # ---------- reuse tables, provenance, catalogue ----------
@@ -62,6 +75,12 @@ lay = MAN.get('layers', [])
 if os.path.exists(os.path.join(OUT, 'layers', 'glosses.json')) and not any(l['id'] == 'glosses' for l in lay):   # after sys_gloss.py merge
     lay.append({'id': 'glosses', 'file': 'layers/glosses.json', 'kind': 'glosses', 'label': 'Translations', 'default': True,
                 'tooltip': 'English translations of the Latin and Greek in the notes. Dotted underline in the text: hover to read; the list follows each section.'})
+lay = [l for l in lay if l['id'] != 'changes-1749']
+if os.path.exists(_vp):
+    # the changes of the second edition (Glasgow 1749), from tools/transcription/mam_1749.py write (a variants layer, as Filmer's edition-1685)
+    lay.insert(0, {'id': 'changes-1749', 'file': 'layers/changes-1749.json', 'kind': 'variants', 'label': '1749 edition', 'default': False,
+                   'tooltip': 'The changes of the second edition (Glasgow 1749), revised by the translators, dated by the third (1752): words changed or dropped, and the contractions 1749 writes out. In the colour of a deletion: the 1742 words that 1749 changes or drops; underlined: the words of 1749. Spelling, stops and capitals are not listed.',
+                   'tag': '1749', 'otherTag': '1749', 'baseTag': '1742', 'otherLinkLabel': '1749 page', 'otherTitle': OLD_TITLE, 'otherLater': True})
 if lay: MAN['layers'] = lay
 with open(p, 'w', encoding='utf-8') as f: json.dump(MAN, f, ensure_ascii=False, indent=1); f.write('\n')
 print('units', len(X.units), dict(collections.Counter(u['div'] for u in X.units)), 'pb', sum(len(u.get('pb', [])) for u in X.units),
