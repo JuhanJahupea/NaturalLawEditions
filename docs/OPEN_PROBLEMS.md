@@ -299,7 +299,20 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Incoming links: the later texts of the collection were not searched for the six essays.
 - `tools/link_editions.py` was not run (see the entry below).
 
-## Hutcheson, *Logicae compendium* 1778, *Synopsis metaphysicae* 1744, *De naturali hominum socialitate* 1756 (version 1.0, 2026-12-20)
+## Hutcheson, *Essay on the Passions* 1728 (rank 19, version 1.2, 2026-12-29)
+
+- The variants layer gives the readings of London 1742. Garrett's 437 notes are checked against two copies of 1742 on archive.org, and 15 changes he does not record are added (453 items). 276 notes rest on the OCR of both copies; a sample of 25 read on the page had no error.
+- 99 items rest on Claude Sonnet's reading alone. In a sample of 23 of his agreements Claude Opus found no word error and 2 wrong stops. About 9 wrong stops may remain among the 99.
+- Three marginal titles of 1742 are unread: III.5.2, p. 129 (the letters after "supe" and the stop before "by"); III.6.6, the second "Support against Death." (not found beside the paragraph on pp. 198–199; p. 197 not seen); III.3.3, p. 70 ("Castle-building" and the stop after "Reluctance").
+- The Greek of the paragraph 1742 adds after IV.1.9 (tn281) is not checked. The rest of the three long added passages (tn281, tn303, tn367) is checked by the two OCRs only.
+- tn329: the print has "Signification" without Garrett's comma at the place found. His note may mean another "Signification" near it. Not settled.
+- In tn036 and tn354 Garrett's reading of 1742 repeats his 1728 text. The print differs ("Heats", tn036; "Observer." without the following words, tn354). The items say so.
+- Copy B (the facsimile) has pen commas and worn type. Copy A is followed where the copies differ.
+- pas_data.py drops Hutcheson's bracketed words in Garrett's note 303 as if they were Garrett's. The layer restores them in tn303. pas_data.py is unchanged.
+- The System's rows on the Essay that change in 1742 are not marked (J14). A script can mark them with no readers: a first count finds 3 rows (11000, Pref.16, tn024; 11008, III.1.3, tn079; 11011, IV.6.5, tn405).
+- London 1730 (the 1728 sheets with a new title page) is not compared. Burlamaqui 1747's rows still cite the archive.org text of 1730.
+
+## Hutcheson, *Logicae compendium* 1778, *Synopsis metaphysicae* 1744, *De naturali hominum socialitate* 1756 (version 1.0, 2026-12-20; the *Synopsis* 1.1, 2026-12-29)
 
 - The *Logic* rests on the reprint of 1778 and the oration on the reprint of 1756. Liberty Fund translates the first editions (1756; 1730). No copy of either is open to this session on archive.org; HathiTrust and Google Books are closed. A collation with a first edition would show whether the reprints change the text.
 - The oration's title page is wanting in the copy. The imprint "[Glasguae (Glasgow): R. and A. Foulis], 1756" is supplied.
@@ -307,6 +320,10 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The *Synopsis* units are cut at the side notes by script (`tools/transcription/hutlat_data.py`). Five cuts stand more than 80 characters from the side note's line (scans 60, 95, 101, 106, 115). Three units start after a colon or semicolon (II.2.3, II.4.4, III.5.10).
 - The errata of the *Synopsis* (scan 8) are not applied to the text.
 - 15 marks of doubt remain in the *Synopsis*, where the film's strip of the facing page hides the edge; 3 in the *Logic*, under dark patches. A second copy (the *Synopsis* of 1749, archive.org `synopsismetaphys00hutc_0`) would settle the *Synopsis* places.
+- (2026-12-29, the *Synopsis* 1.1) The changes of 1744 against the first edition (Glasgow 1742) are a variants layer (`layers/changes-1742.json`, 728 items). It was found by a collation of two OCRs of the 1742 film (`tools/transcription/met_1742.py`). Claude Sonnet read 281 places on the images and Claude Opus checked 135 of them. Measured on a Claude Opus sample: the words both OCRs agree on, 20 of 20 right; the additions the collation found, 9 of 20 right as found (in 9, 1742 has 1 to 6 of the words, 32 of 944; in 2, other words in place of a part); places taken as unchanged, 20 of 23 right. 67 additions were not read on the page. Where no reader saw a place, a recast sentence shows as an addition. Not compared: capitals, accents, punctuation, word division, spelling, Greek, the side notes of 1742, headings, the errata.
+- (the *Synopsis* 1.1) Known error: the end of I.4.5, "IV. ALIA est ENTIS Divisio; in FINITUM, et INFINITUM", is marked as added. The OCR of 1742 suggests 1742 has the sentence with FINITUM and INFINITUM the other way round. Six additions carry a card that the OCR of 1742 has other words beside them (I.3.0, I.4.6, I.4.18, II.2.10, III.3.3, III.3.7). A reading round on the 67 unread additions would settle these.
+- (the *Synopsis* 1.1) Where 1742 has a word more than 8 words away, the layer shows a dropped item and an added item, not one change ("haud certam", II.1.1; "Rebusque ipsis temere", I.1.4).
+- (the *Synopsis* 1.1) 1742 p. 38 (II.1.16) may print "diccbantur" for "dicebantur" (a faint letter). The layer gives no change there.
 - On ten dark pages of the *Logic* film archive.org's OCR holds no words, so the shingle check says nothing there. Those pages rest on the two readings alone.
 - `tools/link_editions.py` was not run. Run now, it would also rewrite 26 older tables: it adds `toScore`; it drops 27 `toUnit` links that the passes set, all in the *System*'s tables against the *Inquiry* and the *Essay*; it changes 19 more in five tables (those two, Culverwell against Suárez, DIBP against *De jure praedae*, Thomasius against the *Elementorum*). The dating headers of the two new tables against the *Institutio* are set by the converter.
 

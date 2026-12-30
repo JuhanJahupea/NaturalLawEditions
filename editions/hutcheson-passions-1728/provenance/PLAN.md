@@ -16,7 +16,7 @@ Options:
 
 - Base: Garrett's text in the Online Library of Liberty XML, title 885 (`Hutcheson_0150.xml`, from `oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/885/`), saved in `work/passions/oll/` with the PDF (`0150_LFeBk.pdf`). The XML keeps the pages of 1a (italic numbers in brackets) and of 3 (roman), Hutcheson's notes, his marginal titles, Garrett's notes (arabic numbers, and his additions in double brackets inside Hutcheson's notes), his textual notes (by page and line of his edition: the XML keeps his line numbers every five lines) and the index.
 - Check copy and page links: London 1728 (1a), ECCO film, archive.org `bim_eighteenth-century_an-essay-on-the-nature-a_hutcheson-francis_1728`, 362 leaves, complete; djvu OCR in `work/passions/ecco/`. Leaf (0-based) = p. + 23 to p. 103; the film repeats pp. 104–105, so from p. 104 leaf = p. + 25. Preface: leaf = page − 1 (p. iii = leaf 2).
-- Other copies: `essayonnaturecon00hutciala` (1a, UCLA, a better scan, but pp. 2–3 are missing; OCR in `work/passions/ia/`); `bim_…_1728_0` (236 leaves); 1730: `bim_…_1730`, `bim_…_1730_0`; 1742: `bim_…_1742`, `essayonnaturecon0000hutc`; 1756: `essayonnaturecon1756hutc`. Not collated: the readings of 3 are Garrett's.
+- Other copies: `essayonnaturecon00hutciala` (1a, UCLA, a better scan, but pp. 2–3 are missing; OCR in `work/passions/ia/`); `bim_…_1728_0` (236 leaves); 1730: `bim_…_1730`, `bim_…_1730_0`; 1742: `bim_…_1742`, `essayonnaturecon0000hutc`; 1756: `essayonnaturecon1756hutc`. The two copies of 1742 serve to check Garrett's readings of 3 (step 8).
 - Left out: Garrett's introduction, remarks on the editions, editorial principles, acknowledgments, notes and index.
 
 ## Layers and sources (as planned)
@@ -47,6 +47,20 @@ Options:
 - `CHANGELOG.md` 1.0. Checks: `check_edition` (212 units; 29 rows, 8 divergence items), viewer smoke test without console errors.
 - Cost: 6 agents, $2.10 (divergences $2.02, glosses $0.08). No transcription.
 
+## Step 8: the 1742 changes checked (2026-12-29)
+
+Job 9 of `CHANGES_LAYERS.md`. Version 1.2.
+
+- Witnesses of 3 (London 1742), both on archive.org with djvu OCR: copy A, the ECCO film `bim_eighteenth-century_an-essay-on-the-nature-a_hutcheson-francis_1742` (365 images; `work/passions/e1742_bim/`); copy B, `essayonnaturecon0000hutc`, a facsimile reprint (374 images; `work/passions/e1742_ia/`). The items link to copy A: leaf = p. + 23; p. iii = leaf 2; the title page leaf 0. Copy B leaf = copy A leaf + 4. Where the copies differ, copy A is followed: copy B has pen marks and worn type. London 1730 is the 1728 sheets with a new title page: not compared.
+- Collation (`tools/transcription/pas_1742.py cands`): the 1728 text with Garrett's readings put in, aligned word by word with the body of each copy (`mil_collate.py`). The marginal titles are set aside from the OCR. Words matched: text 0.93 (A), 0.89 (B); notes 0.72, 0.55. 276 of Garrett's 437 notes are confirmed where both OCRs read his words at their place.
+- Round 1 (Claude Sonnet, 14 jobs, `work/open_problems/readers/passions_1742_round1.json`, prompt `tools/transcription/READ_PROMPT_PAS42.md`): 291 places on crops of copy B: Garrett's 161 other notes, 83 candidate changes, the title page, the contents, a sample of 25 confirmed notes and a sample of 20 places set aside as spelling or noise.
+- Round 2 (`pas_1742.py round2`, 13 jobs, `..._round2.json`): Claude Opus checked 94 places (`CHECK_PROMPT_PAS42.md`): 67 right, 22 corrected, 5 unsure. Claude Sonnet read the marginal titles of 1742 on 140 strips (`MARGIN_PROMPT_PAS42.md`).
+- Round 3 (`pas_1742.py round3`, 3 jobs, `..._round3.json`): Claude Opus checked 17 marginal titles that differ from 1728, a sample of 10 that agree, one more title, and 5 doubts of round 2 on both copies (`MARGIN_CHECK_PROMPT_PAS42.md`). The coordinator's rulings on each round are in the constants of `pas_1742.py`.
+- Write (`pas_1742.py write`): 453 items into `work/passions/data.json` (`vars1742`), marked in its HTML with `mil_collate.mark_data`. Garrett's wording stays at the head of each item; a check sentence follows. Fields `checkedBy` and `checkResult`. The converter reads the marks back and asserts that they are those of the items. The layer keeps its id (`editions`) and file; the manifest entry gets `otherLater`, `baseTag` and `otherLinkLabel`.
+- Build order: `python3 -I tools/transcription/pas_data.py work/passions/oll/Hutcheson_0150.xml work/passions`, then `python3 -I tools/transcription/pas_1742.py write`, then `python3 tools/convert_hutcheson_passions_1728.py work/passions/data.json` (from `tools/`). `pas_1742.py write` refuses a `data.json` that already holds the layer.
+- Left open: three marginal titles unread (III.5.2, III.6.6, III.3.3); the Greek of the paragraph after IV.1.9; the rest of the three long added passages checked by OCR only (`CHANGELOG.md` 1.2).
+- Cost: readers about $3.4 (round 1 $1.2, round 2 $1.8, round 3 $0.4), over the $2.0 planned and under twice that.
+
 ## Checklist
 
 - [x] 0. Witness: base text, check copy, scope
@@ -57,3 +71,4 @@ Options:
 - [x] 5. Divergences
 - [x] 6. Glosses
 - [x] 7. Changelog, catalogue, checks, PR
+- [x] 8. The 1742 changes checked against the print

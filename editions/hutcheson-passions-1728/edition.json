@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "hutcheson-passions-1728",
- "version": "1.1",
- "changed": "2026-12-23",
+ "version": "1.2",
+ "changed": "2026-12-29",
  "author": "Francis Hutcheson",
  "title": "An Essay on the Nature and Conduct of the Passions and Affections. With Illustrations on the Moral Sense",
  "short": "An Essay on the Nature and Conduct of the Passions and Affections · 1728",
@@ -12,7 +12,7 @@
  "witness": {
   "copy": "The text of Aaron Garrett's edition: Francis Hutcheson, An Essay on the Nature and Conduct of the Passions and Affections, with Illustrations on the Moral Sense, ed. Garrett (Indianapolis: Liberty Fund, 2002), from the Online Library of Liberty XML (title 885, Hutcheson_0150.xml)",
   "contents": "The title page, the preface (19 units), the contents, Treatise III, the Essay (sections I–VI), and Treatise IV, the Illustrations (introduction and sections I–VI), with Hutcheson's notes and marginal titles. Garrett's introduction, remarks on the editions, notes and index are left out.",
-  "note": "Garrett prints the first edition (London 1728) and gives the readings of the third (London 1742, 'with Additions') in his textual notes, which make the variants layer; the footnotes 1742 adds, which he prints in his text, are items of that layer. Page links go to the ECCO film of 1728 on archive.org (bim_eighteenth-century_an-essay-on-the-nature-a_hutcheson-francis_1728), which also served to check the text (provenance/PLAN.md)."
+  "note": "Garrett prints the first edition (London 1728) and gives the readings of the third (London 1742, 'with Additions') in his textual notes. They make the variants layer, checked against two copies of 1742 on archive.org, with the changes his notes do not record; the footnotes 1742 adds, which he prints in his text, are items of that layer. Page links go to the ECCO film of 1728 on archive.org (bim_eighteenth-century_an-essay-on-the-nature-a_hutcheson-francis_1728), which also served to check the text (provenance/PLAN.md)."
  },
  "transcription": "Garrett's text, with the spelling, punctuation and italics of 1728; small capitals are written as capitals. His notes are removed; Hutcheson's notes keep their marks (* and †). The footnotes Garrett marks as added in 1742 are left out of the text and stand in the variants layer. Hutcheson's marginal titles are the units' marginal summaries. Page breaks are the 1728 pages Garrett marks; two of his marks are corrected from the film (a [265] inside p. 260; [210] for [220]). Two misreadings of the long s in the XML are corrected (flaking: slaking, III.5.5; surca: furca, III.6.2). Three Greek letters wrongly coded in the XML are corrected (a Latin Ḱ for Κ, III.1.1; an unassigned code for ί, III.3.5; ῃ for ὲ in a 1742 reading). A space lost in the XML after 141 italic runs and before 2 small-capital runs is restored. Treatise III and section VI of Treatise IV are divided by Hutcheson's numbered articles; the introduction and sections I–V of Treatise IV, which have no numbers, by paragraphs (a paragraph under 200 characters joins the one before).",
  "text": "text.json",
@@ -80,11 +80,13 @@
    "kind": "variants",
    "label": "1742 edition",
    "default": false,
-   "tooltip": "Readings of the third edition (London 1742), from Garrett's textual notes, and the footnotes 1742 adds. Green: the 1728 words a note speaks of. Not checked against 1742.",
-   "tag": "1728",
+   "tooltip": "The third edition (London 1742) against this text: Garrett's textual notes, each checked against the print, and the changes they do not record, with the footnotes, paragraphs and marginal titles 1742 adds. Red: 1728 words that 1742 drops or changes. Underlined: the 1742 words. The card says how each item was checked and links to its page of 1742.",
+   "tag": "1742",
    "otherTag": "1742",
-   "otherLinkLabel": "",
-   "otherTitle": "reading of 1742"
+   "baseTag": "1728",
+   "otherLinkLabel": "1742 page",
+   "otherTitle": "reading of 1742",
+   "otherLater": true
   },
   {
    "id": "glosses",

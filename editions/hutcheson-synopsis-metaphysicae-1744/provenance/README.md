@@ -4,4 +4,4 @@ Converted by `tools/convert_hutcheson_latin.py` from `texts/hutcheson-synopsis-m
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 313614 | `8904043f55e2436705971833613a4b6a6e26596d74f4b65e87834547c1496286` |
+| `data.json` | 419973 | `74ce091e6e6dfb6edd550d3c3f329c88e709b27376d664aad10b1e27a582b916` |
