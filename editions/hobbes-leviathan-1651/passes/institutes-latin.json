@@ -1,0 +1,42 @@
+{
+ "format": "nle-pass/1",
+ "edition": "hobbes-leviathan-1651",
+ "text": "institutes-latin",
+ "date": "2026-12-30",
+ "textLayer": "The Latin Library (thelatinlibrary.com/justinian.html), cut by paragraph (tools/transcription/justinian_sources.py).",
+ "table": {
+  "pass": "editions/hobbes-leviathan-1651/passes/institutes-latin.json",
+  "steps": {
+   "C": "Hobbes's citations of Justinian, Institutiones by name, each read against the candidate places by Claude Sonnet (tools/transcription/hob_cite.py, CITE_PROMPT_HOB.md): his English and the Latin it renders"
+  },
+  "description": "Hobbes's quotations of Justinian, Institutiones in English, where he names the author (Leviathan, 1651).",
+  "sourceLabel": "source"
+ },
+ "rows": [
+  {
+   "id": 12005,
+   "unit": "II.26.29",
+   "at": [
+    [
+     "t",
+     350,
+     483
+    ]
+   ],
+   "family": "C",
+   "work": "Justinian, Institutiones",
+   "locus": "Inst. 1.2.5",
+   "page": "",
+   "inNote": false,
+   "label": "paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "1. The Edicts, Constitutions, and Epistles of the Prince, that is, of the Emperour; because the whole power of the people was in him.",
+   "source": "Sed et quod principi placuit legis habet vigorem, cum lege regia, quae de imperio eius lata est, populus ei et in eum omne suum imperium et potestatem concessit.",
+   "reason": "The passage lists the kinds of Roman law and gives this ground for the emperor's constitutions; unwritten custom, probably among Hobbes's seven, falls in the next section.",
+   "links": [],
+   "citation": "In the Institutions of Justinian"
+  }
+ ]
+}

@@ -1,0 +1,227 @@
+{
+ "format": "nle-edition/1",
+ "id": "hobbes-leviathan-1651",
+ "version": "1.0",
+ "changed": "2026-12-30",
+ "author": "Thomas Hobbes",
+ "title": "Leviathan, or The Matter, Forme, & Power of a Common-wealth Ecclesiasticall and Civill",
+ "short": "Leviathan · 1651",
+ "imprint": "London: printed for Andrew Crooke, at the Green Dragon in St. Pauls Church-yard, 1651. Folio. The first edition, with the head ornament on the title page (Wing H2246)",
+ "date": "1651",
+ "lang": "en",
+ "witness": {
+  "copy": "The keyed text of the Text Creation Partnership (EEBO-TCP A43998, CC0), from the EEBO film of the Head edition (Wing H2246, ESTC R17253). Page links go to the Smithsonian Libraries copy of the Head edition on archive.org (leviathan00hobba).",
+  "contents": "The engraved title page, the title page, the dedication to Francis Godolphin (Paris, 15/25 April 1651), the contents, the Introduction, Parts I–IV (chapters 1–47, pp. 1–396), A Review, and Conclusion. The errata leaf is applied to the text and listed in the corrections layer.",
+  "note": "Three editions bear the date 1651: the Head (Andrew Crooke, printed by William Wilson), and the Bear and the Ornaments, both printed later with the false date. The Head is the first and the only one Hobbes saw through the press; the Latin Leviathan (Amsterdam 1668) is a different text. The Online Library of Liberty text (title 869) is the Oxford reprint of 1909 of the Head, with its errata corrected and its letters u, v, i, j and its small capitals modernized; it served, with the OCR of two copies of the Head, to check the keyed text (provenance/PLAN.md)."
+ },
+ "transcription": "The TCP text, checked word by word against the OLL text of the 1909 reprint and the OCR of two copies of the Head edition. Where the TCP text disagrees with the OLL text and the OCR of a copy reads with the OLL, or the keyers marked letters as illegible and the OLL reading does not fit, readers looked at the page images. Gaps, unreadable stops, the hyphens of compounds broken at a line end, and the ligatures æ and œ are taken from the OLL text where it fits the letters the keyers read. The misprints of 1651 stay as printed; the 1909 editor's additions are left out. Each change to the TCP text is an item of the corrections layer. The marginal notes of a paragraph are its marginal summary, joined by \" · \"; the asterisks that tie 31 of them to a word are not keyed. Paragraphs are the print's, numbered within their chapter.",
+ "text": "text.json",
+ "aliases": {},
+ "divisions": [
+  {
+   "key": "Fr",
+   "label": "Engraved title page",
+   "chapterTitle": "The engraved title page",
+   "unitLabel": "Engraved title",
+   "unitMark": "",
+   "cite": "{prefix}, engraved title page{page}."
+  },
+  {
+   "key": "Tit",
+   "label": "Title page",
+   "chapterTitle": "The title page",
+   "unitLabel": "Title page",
+   "unitMark": "",
+   "cite": "{prefix}, title page{page}."
+  },
+  {
+   "key": "Ded",
+   "label": "Dedication",
+   "chapterTitle": "TO MY MOST HONOR'D FRIEND Mr FRANCIS GODOLPHIN of Godolphin.",
+   "unitLabel": "Dedication",
+   "unitMark": "",
+   "cite": "{prefix}, dedication{page}."
+  },
+  {
+   "key": "Cn",
+   "label": "Contents",
+   "chapterTitle": "The Contents of the Chapters.",
+   "unitLabel": "Contents",
+   "unitMark": "",
+   "cite": "{prefix}, contents{page}."
+  },
+  {
+   "key": "Intr",
+   "label": "Introduction",
+   "chapterTitle": "THE INTRODUCTION.",
+   "unitLabel": "Intr. ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, Introduction, ¶ {n}{page}.",
+   "railUnits": true
+  },
+  {
+   "key": "I",
+   "label": "Part I. Of Man",
+   "chapters": true,
+   "unitLabel": "{chap}.{n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. {chap}, ¶ {n}{page}."
+  },
+  {
+   "key": "II",
+   "label": "Part II. Of Common-wealth",
+   "chapters": true,
+   "unitLabel": "{chap}.{n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. {chap}, ¶ {n}{page}."
+  },
+  {
+   "key": "III",
+   "label": "Part III. Of a Christian Common-wealth",
+   "chapters": true,
+   "unitLabel": "{chap}.{n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. {chap}, ¶ {n}{page}."
+  },
+  {
+   "key": "IV",
+   "label": "Part IV. Of the Kingdome of Darknesse",
+   "chapters": true,
+   "unitLabel": "{chap}.{n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, ch. {chap}, ¶ {n}{page}."
+  },
+  {
+   "key": "RC",
+   "label": "A Review, and Conclusion",
+   "chapterTitle": "A REVIEW, and CONCLUSION.",
+   "unitLabel": "R&C ¶ {n}",
+   "unitMark": "¶",
+   "cite": "{prefix}, A Review, and Conclusion, ¶ {n}{page}.",
+   "railUnits": true
+  }
+ ],
+ "layers": [
+  {
+   "id": "corrections",
+   "file": "layers/corrections.json",
+   "kind": "variants",
+   "label": "Corrections",
+   "default": false,
+   "tooltip": "What this text changes in the EEBO-TCP keyed text: the errata of 1651, applied; the words read from the page images; the gaps, stops, hyphens and ligatures taken from the 1909 reprint. Green: the words concerned.",
+   "tag": "1651",
+   "otherTag": "TCP",
+   "otherLinkLabel": "",
+   "otherTitle": "TCP reading"
+  },
+  {
+   "id": "glosses",
+   "file": "layers/glosses.json",
+   "kind": "glosses",
+   "label": "Translations",
+   "default": true,
+   "tooltip": "English translations of the Latin and Greek in the text. Dotted underline in the text: hover to read; the list follows each paragraph."
+  }
+ ],
+ "viewer": {
+  "brand": "Hobbes, Leviathan · 1651",
+  "start": "Intr.1",
+  "searchPlaceholder": "Search, or go to 13.9, I.13.9, intr 2, rc 5",
+  "unitsWord": "paragraphs",
+  "chapterWord": "Chap.",
+  "unnumberedLabel": "no number in the print",
+  "unnumberedTitle": "The print numbers no paragraphs. A unit is a paragraph of the print; the number counts the paragraphs of the chapter (13.9 is the ninth paragraph of chapter 13).",
+  "citeUnnumbered": "",
+  "citePrefix": "Hobbes, Leviathan (London 1651)",
+  "citePage": ", p. {printed}",
+  "pageLink": {
+   "url": "https://archive.org/details/leviathan00hobba/page/n{leaf}/mode/1up",
+   "title": "Open the scan of the same page (p. {printed})"
+  },
+  "pageBreak": "<span class=\"pb\" data-pg=\"{vol}:{scan}\"> p. {printed} </span>",
+  "volumes": {
+   "L51": {
+    "label": "London 1651",
+    "pageMark": "",
+    "pageLink": "https://archive.org/details/leviathan00hobba/page/n{leaf}/mode/1up"
+   }
+  },
+  "goto": [
+   {
+    "re": "^fr(?:ont(?:ispiece)?)?$|^engr",
+    "id": "Fr"
+   },
+   {
+    "re": "^tit(?:le)?$",
+    "id": "Tit"
+   },
+   {
+    "re": "^ded(?:ication)?$",
+    "id": "Ded"
+   },
+   {
+    "re": "^(?:cn|contents?)$",
+    "id": "Cn"
+   },
+   {
+    "re": "^intr(?:o(?:duction)?)?\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "Intr.{1}"
+   },
+   {
+    "re": "^(?:rc|r&c|review|conclusion)\\.?\\s*(?:¶\\s*)?(\\d+)$",
+    "id": "RC.{1}"
+   },
+   {
+    "re": "^I[\\s.,]+(?:c(?:h(?:ap)?)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "I.{1}.{2}"
+   },
+   {
+    "re": "^II[\\s.,]+(?:c(?:h(?:ap)?)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "II.{1}.{2}"
+   },
+   {
+    "re": "^III[\\s.,]+(?:c(?:h(?:ap)?)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "III.{1}.{2}"
+   },
+   {
+    "re": "^IV[\\s.,]+(?:c(?:h(?:ap)?)?\\.?\\s*)?(\\d+)[\\s.,¶]+(\\d+)$",
+    "id": "IV.{1}.{2}"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?(16|15|14|13|12|11|10|9|8|7|6|5|4|3|2|1)[\\s.,¶]+(\\d+)$",
+    "id": "I.{1}.{2}"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?(31|30|29|28|27|26|25|24|23|22|21|20|19|18|17)[\\s.,¶]+(\\d+)$",
+    "id": "II.{1}.{2}"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?(43|42|41|40|39|38|37|36|35|34|33|32)[\\s.,¶]+(\\d+)$",
+    "id": "III.{1}.{2}"
+   },
+   {
+    "re": "^(?:c(?:h(?:ap)?)?\\.?\\s*)?(47|46|45|44)[\\s.,¶]+(\\d+)$",
+    "id": "IV.{1}.{2}"
+   }
+  ]
+ },
+ "reuse": {
+  "baseTag": "Hobbes",
+  "sourceLabel": "source",
+  "families": [
+   {
+    "key": "H",
+    "label": "Humane Nature",
+    "color": "#2e5c8a",
+    "dark": "#8fb8e3",
+    "sourceLabel": "parallel (Humane Nature)"
+   },
+   {
+    "key": "C",
+    "label": "Ancient and scholastic",
+    "color": "#8a3b2e",
+    "dark": "#e39a8c"
+   }
+  ]
+ }
+}
