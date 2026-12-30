@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "pufendorf-de-officio-1673",
- "version": "1.5",
- "changed": "2026-12-28",
+ "version": "1.6",
+ "changed": "2026-12-30",
  "author": "Samuel Pufendorf",
  "title": "De officio hominis et civis juxta legem naturalem libri duo",
  "short": "De officio · 1673",
@@ -56,8 +56,32 @@
    "id": "english",
    "file": "layers/english.json",
    "kind": "translation",
+   "lang": "en",
    "label": "English",
    "panelNote": "Andrew Tooke's translation (1691), in its fifth edition (London 1735, the text of the fourth, 1716), edited by Ian Hunter and David Saunders (Liberty Fund, 2003), p. {page}. The 1716 editors revised Tooke from Barbeyrac's French of 1707 and took notes from it. Sentence alignment by machine.",
+   "toggle": false
+  },
+  {
+   "id": "french",
+   "file": "layers/french.json",
+   "kind": "translation",
+   "lang": "fr",
+   "label": "French",
+   "panelNote": "Jean Barbeyrac's translation, Les devoirs de l'homme et du citoyen (first 1707), in the printing of Amsterdam and Leipzig, 1756, p. {page}. Barbeyrac translates a later Latin text than 1673 and moves, adds and joins sections; each of his sections stands with the Latin it translates. Page transcription, not corrected. Sentence alignment by machine; 127 units re-aligned by readers.",
+   "pageLink": {
+    "url": "https://archive.org/details/{item}/page/n{leaf}/mode/1up",
+    "title": "Open the scan of this page of the French ({pageMark}, p. {printed})"
+   },
+   "volumes": {
+    "DEV56T1": {
+     "item": "bub_gb_dDKCHraV9BoC",
+     "pageMark": "t. I"
+    },
+    "DEV56T2": {
+     "item": "bub_gb_unXpgRJJud0C",
+     "pageMark": "t. II"
+    }
+   },
    "toggle": false
   },
   {

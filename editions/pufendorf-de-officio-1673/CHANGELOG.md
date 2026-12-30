@@ -2,6 +2,17 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.6 (2026-12-30)
+
+- New translation layer `layers/french.json`: Barbeyrac's *Les devoirs de l'homme et du citoyen* (first 1707) in the printing of 1756 (texts/pufendorf-devoirs-barbeyrac-1756, DEV56), aligned with the Latin unit by unit and sentence by sentence (`tools/transcription/fr_off.py`). 478 units have French: the 440 §§, the 37 headings and the preface (Praef, his *Préface de l'auteur*). The dedication is not in his French.
+- 1,846 French sentences in 1,601 groups, 1,085 of them one Latin to one French sentence. 30 groups are Latin with no French; 105 are French with no Latin, 71 of them the §§ 3-9 of I.5 that Barbeyrac adds from the *De jure naturae et gentium* (in I.5.2, after Latin § 2). The alignment is by sentence length, as the English layer's; the Latin sentences are those of the English layer.
+- Readers re-aligned 127 units (`provenance/fr_align_readings.json`, `tools/transcription/fr_readers.py`): Claude Sonnet read the 198 units the machine doubted, and Claude Opus checked every unit where the reading changed the machine's groups. 124 units follow the reader as checked, 3 follow the checker. Each such unit names its reader in `alignBy`.
+- Barbeyrac's § order follows a later Latin text (`tools/transcription/off_map.py`): each French § stands with the Latin § it translates. His I.13 § 4, which holds Latin §§ 4-10, is cut at its sub-numbers.
+- 576 notes as printed, with his marks (469 numbered footnotes, 107 lettered marginal notes); his marginal summaries in 430 units. Not aligned.
+- Each unit lists its French pages, each a link to its scan on archive.org (644 pages of the two volumes). The page numbers of the print stand in the French as page breaks.
+- The text is the page transcription, not corrected. The scan of vol. I lacks pp. 78-79: I.2.5 lacks its end and I.2.6 its beginning. Left out, with no unit in the Latin: Barbeyrac's Avertissement, Avis postérieur and Préface du traducteur, Leibniz's *Jugement* with his *Réflexions*, his two *Discours*, the end-of-volume line of vol. I and the title pages of vol. II.
+- The viewer's switch offers Latin, English and French (`?focus=fr`). Edition manifest: the English layer now says `lang: "en"`; the French layer gives `lang`, `label`, `pageLink` and `volumes`.
+
 ## 1.5 (2026-12-28)
 
 - The rows against Barbeyrac's French of the *De iure naturae et gentium* (PUF34) now say whether Lund 1672, the edition *De officio* abridges, already has the passage (`earliest`; `tools/transcription/off_earliest.py`). Barbeyrac translates the Latin of 1688, which reprints Frankfurt 1684. The *De officio* passage is placed in the Latin § the row names by its words, and the place is held against the 1684 changes layer of `pufendorf-de-jure-naturae-1688` (a collation with the OCR of Lund 1672, untuned error 12%).

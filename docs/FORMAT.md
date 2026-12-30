@@ -9,7 +9,7 @@ catalogue.json                  the collection: editions, source texts, reuse ta
 collections.json                groups of editions for browsing: traditions and themes (below)
 index.html                      landing page, built from catalogue.json
 viewer/index.html, app.js       shared viewer: viewer/?ed=<edition id>#<unit id>; reuse list: viewer/?ed=<edition id>&view=list;
-                                the translation as the text: viewer/?ed=<edition id>&focus=en
+                                a translation as the text: viewer/?ed=<edition id>&focus=<lang> (en, fr, ...)
 viewer/compose.js               builds display HTML from a text and its marks
 editions/<edition id>/
   edition.json                  manifest: metadata, version, divisions, layers, viewer settings
@@ -143,7 +143,9 @@ One item per comment shown under a unit. `family` (optional) gives the note the 
 }
 ```
 
-### `kind: "translation"` (`layers/english.json`)
+### `kind: "translation"` (`layers/english.json`, `layers/french.json`, ...)
+
+An edition may have any number of translation layers, one per language. The manifest's entry gives `lang` (ISO 639 code; default `en`) and `label` (the name on the switch and the buttons, such as "English"); a second layer with the same `lang` is ignored. The first translation layer of the manifest is the edition's main one: `tools/check_edition.js` compares it as `en` and `fs`, and the translation flags' layer takes its `flagsLabel`. A manifest entry may also give `pageLink` (`url` and `title`, templates with the fields of a unit's `pages` and of its volume) and `volumes` (the archive.org `item` and a `pageMark` such as "t. I" for each `vol`), so that the printed pages of the translation link to their scans.
 
 `source` names the translation. `units` maps a unit id to:
 
@@ -152,18 +154,22 @@ One item per comment shown under a unit. `family` (optional) gives the note the 
 ```
 
 - `page`: page of the printed translation. `sents`: sentences of the main text. `notes`: footnotes, not aligned.
-- `fr`: sentence spans in the unit's `text`. `align`: groups of `[[French sentence indices], [English sentence indices]]`.
-- `flags`: translation problems. `k` is the index of the alignment group.
-- English sentences may carry the page numbers of the printed translation as `<412>`. The viewer takes them out of the text and shows them as page breaks.
+- `fr`: sentence spans in the unit's `text` (the original's sentences, whatever its language). `align`: groups of `[[original sentence indices], [translation sentence indices]]`. A group with no original sentence is translation with no original; one with no translation sentence is original with no translation.
+- `flags`: translation problems. `k` is the index of the alignment group. `fr`: the words of the original; `en`: the words of the translation.
+- `pages` (optional): the printed pages of the unit's translation with their scans, `[{"vol": "DEV56T1", "scan": 180, "printed": "100", "leaf": 179}]`. The viewer lists them under the unit, each a link to its scan where the layer has a `pageLink`.
+- `alignBy` (optional): who made the unit's `align` where readers replaced the machine's groups, such as "Claude Sonnet, checked by Claude Opus".
+- `margin` (optional): the translation's marginal summary, shown in place of the original's when the translation is the text.
+- Sentences may carry the page numbers of the printed translation as `<412>`. Where the unit has `pages`, any page it lists may stand so, such as `<[xlv]>` for a page printed without its number. The viewer takes them out of the text and shows them as page breaks, linked to the scan where the layer has a `pageLink`.
 
-The viewer's French/English switch (`?focus=en`) shows the translation as the text. Each unit's English is rebuilt with the marks of the original:
-- reuse rows, variants and glosses: a position inside an aligned group of French sentences goes to the same proportion of the group's English, moved to the nearest word boundary. A mark on French sentences with no English is dropped. The ends of a mark are approximate; the sentences it falls in are not.
-- paragraph breaks: at the English sentence that starts nearest the carried-over position.
+The viewer's switch (`?focus=<lang>`) offers the original and each translation, and shows the chosen translation as the text. Each unit's translation is rebuilt with the marks of the original:
+- reuse rows, variants and glosses: a position inside an aligned group of original sentences goes to the same proportion of the group's translation, moved to the nearest word boundary. A mark on original sentences with no translation is dropped. The ends of a mark are approximate; the sentences it falls in are not.
+- paragraph breaks: at the sentence of the translation that starts nearest the carried-over position.
 - cross-references: the target's number, found inside the aligned group.
-- translation problems: their English words, found inside the group, else the nearest in the unit's English, else in its English notes, and marked there.
-- notes: the English notes, not aligned, with no marks but the translation problems found in them. The original's notes follow when they carry marks. When the English has notes of its own, the original's are in a folded box, opened while it holds marks of a layer that is on (reuse rows the filters show, variants, glosses) until the reader opens or folds it.
+- translation problems: their words in the translation, found inside the group, else the nearest in the unit's translation, else in its notes, and marked there.
+- variants: an item's `en` (above) is the English, used in the English layer only; in another translation its marks are carried over like the others.
+- notes: the translation's notes, not aligned, with no marks but the translation problems found in them. The original's notes follow when they carry marks. When the translation has notes of its own, the original's are in a folded box, opened while it holds marks of a layer that is on (reuse rows the filters show, variants, glosses) until the reader opens or folds it.
 
-The reuse cards in the panel add the English sentences aligned with the row's passage. Selected English text opens the French sentences aligned with it.
+In the original, each unit has a button for each translation it has, and the translation problems of all its translations are marked and listed (with the translation's label where the edition has more than one). With a translation as the text, a unit has a button for the original and lists that translation's problems. The reuse cards in the panel add the sentences of the translation shown that are aligned with the row's passage. Selected text in the original offers each translation of the unit; selected text of a translation opens the original sentences aligned with it.
 
 ### `kind: "glosses"` (`layers/glosses.json`)
 
