@@ -131,6 +131,8 @@ One item per change between the base printing and another printing.
 
 The manifest entry of a variants layer names its labels: `tag` (the card's chip), `otherTag` (before each other reading, and in the card), `otherTitle` (the tooltip of an other reading), `otherLinkLabel`, and optionally `baseTag` (the card then shows the base passage under it) and `enTag` (the label of `en.other`). `otherLater: true` says the other printing is the later one: its readings and the items not placed show as additions (underlined, in the colour of an addition), not struck through, and the base passages it changes or drops in the colour of a deletion.
 
+An edition may have several variants layers. Each has its own switch, its own list and its own labels on its cards, marks and other readings. A mark is tied to its layer by its item's id, so item ids are unique across an edition's variants layers. Where two layers mark the same characters, the viewer gives the span both ids in `data-v`, in the order they were placed.
+
 ### `kind: "comments"` (`layers/divergences.json`)
 
 One item per comment shown under a unit. `family` (optional) gives the note the colour of that source family instead of the layer's. `author` (optional) names the author of a part of the source volume (Leibniz's *Jugement*, Barbeyrac's notes) where it is not the text's author.

@@ -8,6 +8,9 @@ let VIEW=['list','skeleton'].includes(QS.get('view'))?QS.get('view'):'text',LTAB
 const SK=[];   // skeleton maps of this edition (catalogue.json skeletons): {to, path, fam, d}
 let TP=null,CAT=null,ED='',BASE='',M=null,V={},RU={},DIVS={},TITLES={},FAMS=[],FAMI={},FN={},FB={},st={};
 const LAYS=[],LAY={},MAN={},GL={};
+// variants layers: any number (VLAYS, in the manifest's order); each item, and each mark through its item's id (data-v), is tied
+// to its own layer (VL: item id -> layer; VIT: item id -> item). LAY.variants is the first, for the code that names one.
+const VLAYS=[],VL={},VIT={};
 const LANG={fr:'French',la:'Latin',grc:'Greek',en:'English',it:'Italian',es:'Spanish',de:'German',nl:'Dutch',pt:'Portuguese',he:'Hebrew'};
 const SEC=[],ROWS=[],byId={},rowsBySec={},CH=[],chOf={},IN={},INROWS=[];
 function save(){try{localStorage.setItem('nle:'+ED,JSON.stringify({src:st.src,pos:st.pos,att:st.att,layers:st.layers,widths:st.widths,fams:st.fams,boff:st.boff,chap:st.chap,sel:st.sel,fold:st.fold,focus:st.focus}))}catch(e){}}
@@ -66,7 +69,7 @@ function build(T,data,tables,incoming){
  const fams=RU.families||[];FAMS=fams.map(f=>[f.key,f.label]);FAMI=Object.fromEntries(fams.map(f=>[f.key,f]));FN=Object.fromEntries(FAMS);famColors(fams);
  const marks={},extra={};
  const mk=(u,kind,p)=>{const m=marks[u]=marks[u]||{reuse:{},vars:{},old:{},gloss:{},flag:{}};return m[kind][p]=m[kind][p]||(kind==='old'?{}:[])};
- const ex=u=>extra[u]=extra[u]||{vars:[],div:[],added:new Set(),gl:[]};
+ const ex=u=>extra[u]=extra[u]||{vars:[],div:[],added:new Map(),gl:[]};
  tables.forEach(tb=>tb.rows.forEach(r=>{const o=rowObj(r,tb);ROWS[r.id]=o;(rowsBySec[r.unit]=rowsBySec[r.unit]||[]).push(o);
   r.at.forEach(([p,a,b])=>mk(r.unit,'reuse',p).push([a,b,r.id]))}));
  // rows of other texts' tables that point into this edition
@@ -78,11 +81,14 @@ function build(T,data,tables,incoming){
   // a derivative table into this edition: this edition is the later text, and the row's edition the earlier one it repeats
   const o=Object.assign(rowObj(r,tb),{from:tb.from,toUnit:u,via,earlier:tb.direction==='derivative'&&tb.to===ED});INROWS.push(o);(IN[u]=IN[u]||[]).push(o)}));
  M.layers.forEach(l=>{const L=data[l.id];LAYS.push(l);if(!LAY[l.kind])LAY[l.kind]=l;
-  if(l.kind==='variants')L.items.forEach(v=>{const e=ex(v.unit);
+  if(l.kind==='variants'){VLAYS.push(l);L.items.forEach(v=>{const e=ex(v.unit);
    // en: the item's English (base: the translation's words for the base text; other: an English of the other reading; by: its translator)
-   e.vars.push({id:v.id,type:v.type,content:v.content,passage:v.passage,otherPassage:v.otherPassage,otherPages:v.otherPages,otherLink:v.otherLink,placed:v.placed,en:v.en,orT:(v.otherReadings||[]).filter(r=>r[0]==='t').map(r=>r[1])});
-   (v.at||[]).forEach(([p,a,b])=>mk(v.unit,'vars',p).push([a,b,v.id]));(v.wholeNotes||[]).forEach(n=>e.added.add(n));
-   (v.otherReadings||[]).forEach(([p,pos,txt])=>{const o=mk(v.unit,'old',p);(o[pos]=o[pos]||[]).push(`<span class="old" data-v="${v.id}" title="${Compose.esc(l.otherTitle)}">${Compose.esc(txt)}</span>`)})});
+   const o={id:v.id,type:v.type,content:v.content,passage:v.passage,otherPassage:v.otherPassage,otherPages:v.otherPages,otherLink:v.otherLink,placed:v.placed,en:v.en,orT:(v.otherReadings||[]).filter(r=>r[0]==='t').map(r=>r[1])};
+   // its layer (l): not enumerable, so that s.vars stays as data.json has it (tools/check_edition.js)
+   Object.defineProperty(o,'l',{value:l,enumerable:false});e.vars.push(o);
+   if(VL[v.id]&&VL[v.id]!==l)console.warn(`variants item ${v.id} in two layers (${VL[v.id].id}, ${l.id}): its marks go to ${l.id}`);VL[v.id]=l;VIT[v.id]=o;
+   (v.at||[]).forEach(([p,a,b])=>mk(v.unit,'vars',p).push([a,b,v.id]));(v.wholeNotes||[]).forEach(n=>{if(!e.added.has(n))e.added.set(n,l)});
+   (v.otherReadings||[]).forEach(([p,pos,txt])=>{const o=mk(v.unit,'old',p);(o[pos]=o[pos]||[]).push(`<span class="old" data-v="${v.id}" title="${Compose.esc(l.otherTitle)}">${Compose.esc(txt)}</span>`)})})}
   if(l.kind==='comments')L.items.forEach(d=>{const o={w:d.locus,wid:d.sourceId,rel:d.relation,sev:d.severity,c:d.comment,lat:d.sourcePassage,vp:d.passage,conf:d.confidence,q:d.question,link:d.links||[]};
    Object.defineProperty(o,'src',{value:d.author||textShort(d.text),enumerable:false});Object.defineProperty(o,'fam',{value:d.family||'',enumerable:false});Object.defineProperty(o,'txt',{value:d.text||'',enumerable:false});ex(d.unit).div.push(o)});
   // glosses: translations of foreign-language passages; left out of ?asbuilt=1, which rebuilds the working edition's HTML
@@ -103,9 +109,10 @@ function build(T,data,tables,incoming){
  const order={},cited={};T.units.forEach((u,i)=>order[u.id]=i);
  T.units.forEach(u=>[...(u.xr||[]),...(u.notes||[]).flatMap(n=>n.xr||[])].forEach(x=>(cited[x[2]]=cited[x[2]]||new Set()).add(u.id)));
  const famOf=id=>ROWS[id].fam;
- T.units.forEach((u,i)=>{const e=extra[u.id]||{vars:[],div:[],added:new Set(),gl:[]};const c=Compose.composeUnit(u,marks[u.id]||{},famOf,V.pageBreak);
+ T.units.forEach((u,i)=>{const e=extra[u.id]||{vars:[],div:[],added:new Map(),gl:[]};const c=Compose.composeUnit(u,vMarks(marks[u.id]||{}),famOf,V.pageBreak);
   const s={id:u.id,i,book:u.div,chap:u.chap,para:u.n,margin:u.margin||'',kind:u.kind,len:(u.text||'').length+(u.notes||[]).reduce((a,n)=>a+(n.text||'').length,0),unnum:!!u.unnumbered,html:c.html,
-   notes:c.notes.map((n,k)=>({mark:n.mark,html:n.html,added:e.added.has(k)})),pages:(u.pages||[]).map(p=>Object.assign({},p,{z:pageLink(p)})),
+   // a note a variants item adds whole: added, and the index of its layer in VLAYS (vl, not enumerable)
+   notes:c.notes.map((n,k)=>{const o={mark:n.mark,html:n.html,added:e.added.has(k)};if(o.added)Object.defineProperty(o,'vl',{value:VLAYS.indexOf(e.added.get(k)),enumerable:false});return o}),pages:(u.pages||[]).map(p=>Object.assign({},p,{z:pageLink(p)})),
    vars:e.vars,citedBy:[...(cited[u.id]||[])].sort((a,b)=>order[a]-order[b])};
   if(e.div.length)s.div=e.div;if(e.gl.length)Object.defineProperty(s,'gl',{value:e.gl,enumerable:false});
   // s.tr: the unit in each translation (s sentences, g groups, p page, f flags, n notes, fs spans in the original, m margin, pg pages)
@@ -121,7 +128,17 @@ function build(T,data,tables,incoming){
  try{const s=JSON.parse(localStorage.getItem('nle:'+ED)||'{}');Object.assign(st,s,{fams:Object.assign(st.fams,s.fams||{}),layers:Object.assign(st.layers,s.layers||{}),boff:s.boff&&typeof s.boff==='object'?s.boff:{}})}catch(e){}
  LAYS.forEach(l=>{if(l.toggle===false)st.layers[l.id]=true});
  if(QS.get('focus'))st.focus=TRL[QS.get('focus')]?QS.get('focus'):'orig'}
-const layerOn=kind=>!!LAY[kind]&&!!st.layers[LAY[kind].id];
+// a layer kind is on when a layer of that kind is on: for variants, any of them
+const vOn=l=>!!l&&!!st.layers[l.id],varOn=v=>vOn(v.l),vLay=v=>v.l||LAY.variants||{};
+const layerOn=kind=>kind==='variants'?VLAYS.some(vOn):!!LAY[kind]&&!!st.layers[LAY[kind].id];
+// the variants marks of a unit's part where two layers mark the same characters: each layer keeps its own mark there, and the span
+// names every item that marks it (data-v "<id> <id>"), in the order they were placed, so the last is the one shown with all layers
+// on, as data.json has it. With one variants layer, and under ?asbuilt=1, the marks go to compose.js as placed.
+function vMerge(L){if(VLAYS.length<2||QS.get('asbuilt')||!L||!L.length)return L;const per=[];
+ L.forEach(([a,b,id])=>{const l=VL[id];for(let k=a;k<b;k++){const m=per[k]=per[k]||new Map();m.delete(l);m.set(l,id)}});
+ const key=per.map(m=>m?[...m.values()].join(' '):''),out=[];let i=0;
+ while(i<key.length){let j=i+1;while(j<key.length&&key[j]===key[i])j++;if(key[i])out.push([i,j,key[i]]);i=j}return out}
+const vMarks=m=>!m.vars||VLAYS.length<2||QS.get('asbuilt')?m:Object.assign({},m,{vars:Object.fromEntries(Object.entries(m.vars).map(([p,L])=>[p,vMerge(L)]))});
 // the text shown: the original, or one of the edition's translation layers by its language (?focus=en, ?focus=fr)
 const TRS=[],TRL={};
 const FOC=()=>TRL[st.focus]?st.focus:'orig';
@@ -181,7 +198,7 @@ function rail(){let h='',last='',lastL='';CH.forEach(c=>{const tp=tpBefore(c.sec
 const incCache={};
 function flatText(s){const d=document.createElement('div');d.innerHTML=s.html;d.querySelectorAll('.old,.pb').forEach(x=>x.remove());d.querySelectorAll('.para').forEach(x=>x.replaceWith(' '));return d.textContent.replace(/\s+/g,' ').trim()}
 function incipit(s){if(incCache[s.id]===undefined){const t=flatText(s).replace(/^\d+\s*\.\s*/,'');incCache[s.id]=t.length>48?t.slice(0,48).replace(/\s\S*$/,'')+' …':t}return incCache[s.id]}
-const secOn=s=>(rowsBySec[s.id]||[]).some(visRow)||(s.div||[]).some(visDiv)||(layerOn('variants')&&(s.vars||[]).length>0);
+const secOn=s=>(rowsBySec[s.id]||[]).some(visRow)||(s.div||[]).some(visDiv)||(s.vars||[]).some(varOn);
 // characters of a unit (text and notes) under the rows the filters show
 function cover(s){const P={};(rowsBySec[s.id]||[]).filter(visRow).forEach(r=>r.at.forEach(([p,a,b])=>(P[p]=P[p]||[]).push([a,b])));let n=0;
  for(const k in P){let e=-1;P[k].sort((x,y)=>x[0]-y[0]).forEach(([a,b])=>{if(b>e){n+=b-Math.max(a,e);e=b}})}return n}
@@ -242,11 +259,12 @@ function skelView(){const c=CH.find(x=>x.key===LCH)||CH.find(x=>x.key===st.chap)
 // render chapter
 function cite(s){const d=DIVS[s.book]||{},pg=s.pages[0];
  return fill(s.chap==='0'&&d.citeIntro||d.cite,{prefix:V.citePrefix,n:s.para,chap:s.chap,unnum:s.unnum?V.citeUnnumbered:'',page:pg?fill(V.citePage,{vol:((V.volumes||{})[pg.vol]||{}).label||pg.vol,printed:pg.printed||'?'}):''})}
-function secHTML(s){const vars=s.vars||[];const unplaced=vars.filter(v=>!v.placed);const LV=LAY.variants||{},LC=LAY.comments||{};
+function secHTML(s){const vars=s.vars||[];const unplaced=vars.filter(v=>!v.placed);const LC=LAY.comments||{};
  // the unit's pages, each a link to its scan where the edition has one
  const pages=s.pages.map(p=>{const t=`${p.vol?esc(((V.volumes||{})[p.vol]||{}).pageMark??p.vol)+' ':''}p. ${esc(p.printed||'s'+p.scan)}`;return p.z?`<a href="${p.z}" title="${esc(fill(V.pageLink&&V.pageLink.title,p))}">${t}</a>`:`<span>${t}</span>`}).join(' ');
  const cb=s.citedBy.length?`<span>cited at ${s.citedBy.map(x=>`<a href="#${x}">${lbl(x)}</a>`).join(', ')}</span>`:'';
- const vt=vars.length?`<span class="vt">${esc(LV.label)}: ${vars.length}</span>`:'';
+ // the unit's items in each variants layer: a count under the unit (data-vl, the layer's index: varMarks shows it while the layer is on)
+ const vt=VLAYS.map((l,i)=>{const n=vars.filter(v=>v.l===l).length;return n?`<span class="vt" data-vl="${i}">${esc(l.label)}: ${n}</span>`:''}).join('');
  const ri=IN[s.id]?`<span class="rin">${rinHTML(s)}</span>`:'';
  // a translation shown as the text (?focus=<lang>): its text, notes, margin and pages
  const F=FOC(),TT=F!=='orig'?TR(s,F):null,EF=!!TT,B=EF?trCompose(s,F):null,FL=tfList(s),TL=F!=='orig'?trLabel(F):'';
@@ -254,8 +272,9 @@ function secHTML(s){const vars=s.vars||[];const unplaced=vars.filter(v=>!v.place
  const gls=(s.gl||[]).length?`<div class="gls">${s.gl.map(g=>`<div class="gli" id="gl-${esc(g.id)}"><span class="gll">${esc(LANG[g.lang]||g.lang)}</span> <i lang="${esc(g.lang)}">${esc(glLead(g.text))}</i> → ${esc(g.translation)}${g.source?` <span class="gsrc">(${esc(g.source)})</span>`:''}${g.note?` <small class="gsrc">${esc(g.note)}</small>`:''}</div>`).join('')}</div>`:'';
  const dvs=(s.div||[]).length?`<div class="dvs">${s.div.map((d,i)=>`<details class="dv ${d.rel}" id="dv-${s.id}-${i}" data-di="${i}" data-fam="${esc(dvFam(d))}"${d.fam?` style="--cmt:var(--f${d.fam})"`:''}><summary><span class="wm">${esc(LC.chip)} ${esc(d.src)}</span><span class="q">${esc(d.q||'')}</span><span>${esc(d.w)}${d.rel==='partly'?' · partly':''}</span></summary><div class="dvb">${esc(d.c)}${d.lat?`<div class="q la"><small>${esc(d.src||LC.sourceTag)}</small>${esc(d.lat)}</div>`:''}${d.vp?`<div class="q fr"><small>${esc(LC.baseTag)}</small>${esc(d.vp)}</div>`:''}<div class="lk">${(d.link||[]).map(([t,u])=>`<a href="${u}">${esc(t)}</a>`).join(' ')}${d.conf?` · confidence ${Number(d.conf).toFixed(2)}`:''}</div></div></details>`).join('')}</div>`:'';
  const tfs=LAY.tflags&&FL.length?`<div class="tfs">${FL.map(f=>`<details class="dv tfd${f.sev>=3?'':' partly'}" data-tfi="${f.id}"><summary><span class="wm">${esc(tfTag(f)+tfType(f.type))}${f.sev>=3?' · major':''}</span><span class="q">${esc(f.fr||'')}</span><span>→ ${f.en?esc(f.en):'(not translated)'}</span></summary><div class="dvb">${esc(f.note||'')} <button class="lnk" data-tfk="${f.id}">Compare the passage</button></div></details>`).join('')}</div>`:'';
- const delLa=v=>v.otherPassage?`<br>${esc(LV.otherTag)}: <i>${esc(v.otherPassage)}</i>`:'',delEn=v=>v.en&&v.en.other?`<br><span lang="en">${esc(LV.enTag||LV.otherTag)}${v.en.by?` (${esc(v.en.by)})`:''}: ${esc(v.en.other).replace(/\n/g,'<br>')}</span>`:'';
- const del=unplaced.map(v=>`<div class="del"><b style="font:12px var(--ui)">${esc(v.type)}</b> · ${esc(v.content)}${F==='en'?delEn(v)+delLa(v):delLa(v)+delEn(v)}${v.otherLink?` · <a href="${v.otherLink}">${esc(LV.otherLinkLabel)}</a>`:''}</div>`).join('');
+ // the items not placed in the text, each with its own layer's tags
+ const delLa=v=>v.otherPassage?`<br>${esc(vLay(v).otherTag)}: <i>${esc(v.otherPassage)}</i>`:'',delEn=v=>{const LV=vLay(v);return v.en&&v.en.other?`<br><span lang="en">${esc(LV.enTag||LV.otherTag)}${v.en.by?` (${esc(v.en.by)})`:''}: ${esc(v.en.other).replace(/\n/g,'<br>')}</span>`:''};
+ const del=unplaced.map(v=>`<div class="del" data-vl="${VLAYS.indexOf(v.l)}"><b style="font:12px var(--ui)">${esc(v.type)}</b> · ${esc(v.content)}${F==='en'?delEn(v)+delLa(v):delLa(v)+delEn(v)}${v.otherLink?` · <a href="${v.otherLink}">${esc(vLay(v).otherLinkLabel)}</a>`:''}</div>`).join('');
  // the section tools: in the original a button for each translation the unit has, in a translation a button for the original
  const tb=F!=='orig'?(EF?`<button data-en="${s.id}" data-tl="${esc(F)}">${esc(ORIG())}</button>`:''):trsOf(s).map(tl=>`<button data-en="${s.id}" data-tl="${esc(tl)}">${esc(trLabel(tl))}</button>`).join('');
  const mg=EF&&TT.m?TT.m:s.margin;
@@ -270,7 +289,7 @@ function trFoot(s,tl){const E=TR(s,tl),L=trLabel(tl),P=E.pg&&E.pg.length&&(TRL[t
 // the units of other editions that reuse a unit, under the filters (applyFilters redraws it)
 function rinHTML(s){const inc=[...new Set((IN[s.id]||[]).filter(visIn).map(r=>r.from+'#'+r.sec))];return inc.length?`reused in ${inc.map(x=>{const [e,u]=x.split('#');return xref(e,u)}).join(', ')}`:''}
 // a unit's notes in the original, with their marks
-const frNotes=s=>s.notes.length?`<div class="notes">${s.notes.map(n=>`<div class="note${n.added?' added':''}"><span class="mk">${esc(n.mark)}</span>${n.html}</div>`).join('')}</div>`:'';
+const frNotes=s=>s.notes.length?`<div class="notes">${s.notes.map(n=>`<div class="note${n.added?' added':''}"${n.added&&n.vl>=0?` data-vl="${n.vl}"`:''}><span class="mk">${esc(n.mark)}</span>${n.html}</div>`).join('')}</div>`:'';
 // headings (kind "heading"): the chapter's title, or a line above it for a book's heading. They are not §§: no meters, unit counts
 // or search hits. One with something to show (a translation, notes, layer items, rows) opens its panel: the heading in full.
 const hdHas=s=>!!(trsOf(s).length||s.notes.length||(s.div||[]).length||(s.gl||[]).length||s.vars.length||rowsBySec[s.id]||IN[s.id]);
@@ -288,7 +307,17 @@ function hdPanel(s){const o=ORIG(),F=FOC(),T=trsOf(s).sort((a,b)=>(b===F)-(a===F
   (s.notes.length?`<h3 class="ph">Notes</h3><div class="notes">${s._u.notes.map(n=>`<div class="note"><span class="mk">${esc(n.mark)}</span>${esc(n.text)}</div>`).join('')}</div>`:'')+
   (s.div||[]).filter(visDiv).map(dvCard).join('')+(layerOn('glosses')?(s.gl||[]).map(g=>glCard(g)).join(''):'')}
 function glLead(t){const w=t.split(/\s+/);return w.length>8?w.slice(0,6).join(' ')+' …':t}
-function layerClasses(){const p=$('page');p.classList.toggle('nogl',!layerOn('glosses'));p.classList.toggle('chg',layerOn('variants'));p.classList.toggle('later',!!(LAY.variants&&LAY.variants.otherLater));p.classList.toggle('nodiv',!layerOn('comments'));p.classList.toggle('noen',!layerOn('translation'));p.classList.toggle('notf',!layerOn('tflags'))}
+// chg: a variants layer is on (index.html shows the marks of the layers on: varMarks); later: the edition has a variants layer whose
+// other print is the later one (each mark of such a layer has the class lt)
+function layerClasses(){const p=$('page');p.classList.toggle('nogl',!layerOn('glosses'));p.classList.toggle('chg',layerOn('variants'));p.classList.toggle('later',VLAYS.some(l=>l.otherLater));p.classList.toggle('nodiv',!layerOn('comments'));p.classList.toggle('noen',!layerOn('translation'));p.classList.toggle('notf',!layerOn('tflags'));varMarks()}
+// the marks of the variants layers in the page, each by its own layer: voff while its layer is off, lt where the layer's other print
+// is the later (otherLater), vl<i> on an other reading for its layer's tag (--old-tag, filters). A span that several layers mark
+// (data-v "<id> <id>") shows the last of them that is on. With two layers or more a mark's title names its layer.
+function varMarks(){if(!VLAYS.length)return;const P=$('page'),multi=VLAYS.length>1;
+ P.querySelectorAll('.var[data-v]').forEach(e=>{const on=e.dataset.v.split(' ').filter(id=>vOn(VL[id])),id=on[on.length-1],l=id&&VL[id];
+  e.classList.toggle('voff',!l);e.classList.toggle('lt',!!l&&!!l.otherLater);if(multi){if(l)e.title=l.label+(VIT[id]&&VIT[id].type?': '+VIT[id].type:'');else e.removeAttribute('title')}});
+ P.querySelectorAll('.old[data-v]').forEach(e=>{const l=VL[e.dataset.v];if(!l)return;e.classList.toggle('voff',!vOn(l));e.classList.toggle('lt',!!l.otherLater);e.classList.add('vl'+VLAYS.indexOf(l))});
+ P.querySelectorAll('.del[data-vl],.foot .vt[data-vl],.note.added[data-vl]').forEach(e=>{const l=VLAYS[e.dataset.vl];if(!l)return;e.classList.toggle('voff',!vOn(l));e.classList.toggle('lt',!!l.otherLater)})}
 function show(chKey,target,keep){const c=CH.find(x=>x.key===chKey)||CH[0];st.chap=c.key;save();
  document.querySelectorAll('.rail a').forEach(a=>a.classList.toggle('on',a.dataset.ch===c.key));
  const d=DIVS[c.book]||{};const t=d.pageTitle||ctitle(c);
@@ -306,7 +335,7 @@ function show(chKey,target,keep){const c=CH.find(x=>x.key===chKey)||CH[0];st.cha
 function applyFilters(){if(VIEW==='list')listView();document.querySelectorAll('#page .u').forEach(u=>{const ids=u.dataset.m.split(',').map(Number).filter(i=>visRow(ROWS[i]));u.classList.toggle('off',!ids.length);u.classList.toggle('multi',new Set(ids.map(i=>ROWS[i].fam)).size>1);u.classList.toggle('poss',ids.length>0&&ids.every(i=>ROWS[i].status!=='match'||ROWS[i].label==='commonplace'));u.classList.toggle('att',ids.length>0&&ids.every(i=>isAtt(ROWS[i])));if(ids.length)u.style.setProperty('--c',`var(--f${ROWS[ids[0]].fam})`)});
  document.querySelectorAll('#page .dots').forEach(b=>b.innerHTML=famDots(byId[b.dataset.s]));
  document.querySelectorAll('#page .foot .rin').forEach(x=>{const c=x.closest('.sec'),s=c&&byId[c.id];if(s)x.innerHTML=rinHTML(s)});
- document.querySelectorAll('#page details.onotes[data-auto]').forEach(d=>{if(!d.dataset.user)d.open=!!d.querySelector('.u:not(.off)')||(layerOn('variants')&&!!d.querySelector('.var,.old,.note.added'))||(layerOn('glosses')&&!!d.querySelector('.gl'))});
+ document.querySelectorAll('#page details.onotes[data-auto]').forEach(d=>{if(!d.dataset.user)d.open=!!d.querySelector('.u:not(.off)')||(layerOn('variants')&&!!d.querySelector('.var:not(.voff),.old:not(.voff),.note.added:not(.voff)'))||(layerOn('glosses')&&!!d.querySelector('.gl'))});
  document.querySelectorAll('#page details.dv[data-di]').forEach(x=>{const s=byId[x.closest('.sec').id],d=s&&(s.div||[])[x.dataset.di];x.hidden=!!d&&!dvPass(d)});
  document.querySelectorAll('#page .dvc').forEach(b=>{const LC=LAY.comments||{};const n=(byId[b.dataset.dv].div||[]).filter(dvPass).length;b.hidden=!n;b.textContent=`${LC.chip||''} ${n}`;b.title=`${LC.chipTitle||''}: ${n}`});meters()}
 // panel
@@ -330,7 +359,7 @@ function dvCard(d){const LC=LAY.comments||{},f=dvFam(d);
 // a variant's card: the base passage (where the layer has a baseTag), the other reading, and the item's English: the translation's
 // words for the base passage, and an English of the other reading with its translator
 const vcut=(t,n)=>t.length>n?t.slice(0,n).replace(/\s+\S*$/,'')+' …':t;
-const varCard=v=>{const LV=LAY.variants||{},E=v.en||{};return `<div class="m" style="--c:var(--add-line)"><div class="mh"${mhAttr(false)}><span class="fam" style="--c:var(--add-line)">${esc(LV.tag)}</span><b>${esc(v.type)}</b>${v.otherLink?`<a href="${v.otherLink}">${esc(LV.otherLinkLabel)}</a>`:''}</div><div class="why" style="color:var(--fg)">${esc(v.content)}</div>${LV.baseTag&&v.passage?`<div class="q"><small>${esc(LV.baseTag)}</small>${esc(vcut(v.passage,600))}</div>`:''}${v.otherPassage?`<div class="q src"><small>${esc(LV.otherTag)}</small>${esc(vcut(v.otherPassage,LV.baseTag?600:1e9))}</div>`:''}${E.base?`<div class="q en" lang="en"><small>${esc(trLabel('en'))}</small>${esc(E.base)}</div>`:''}${E.other?`<div class="q en" lang="en"><small>${esc(LV.enTag||LV.otherTag)}${E.by?`, ${esc(E.by)}`:''}</small>${esc(E.other).replace(/\n/g,'<br>')}</div>`:''}</div>`};
+const varCard=v=>{const LV=vLay(v),E=v.en||{};return `<div class="m" style="--c:var(--add-line)"><div class="mh"${mhAttr(false)}><span class="fam" style="--c:var(--add-line)">${esc(LV.tag)}</span><b>${esc(v.type)}</b>${v.otherLink?`<a href="${v.otherLink}">${esc(LV.otherLinkLabel)}</a>`:''}</div><div class="why" style="color:var(--fg)">${esc(v.content)}</div>${LV.baseTag&&v.passage?`<div class="q"><small>${esc(LV.baseTag)}</small>${esc(vcut(v.passage,600))}</div>`:''}${v.otherPassage?`<div class="q src"><small>${esc(LV.otherTag)}</small>${esc(vcut(v.otherPassage,LV.baseTag?600:1e9))}</div>`:''}${E.base?`<div class="q en" lang="en"><small>${esc(trLabel('en'))}</small>${esc(E.base)}</div>`:''}${E.other?`<div class="q en" lang="en"><small>${esc(LV.enTag||LV.otherTag)}${E.by?`, ${esc(E.by)}`:''}</small>${esc(E.other).replace(/\n/g,'<br>')}</div>`:''}</div>`};
 const glCard=(g,hl,fold)=>`<div class="m${hl?' hl':''}${fold?' fold':''}"><div class="mh"${mhAttr(fold)}><b>${esc(LANG[g.lang]||g.lang)}</b>${g.source?`<span>${esc(g.source)}</span>`:''}</div><div class="q"><small>${esc(LANG[g.lang]||g.lang)}</small><i lang="${esc(g.lang)}">${esc(g.text)}</i></div><div class="q src"><small>English</small>${esc(g.translation)}</div>${g.note?`<div class="why">${esc(g.note)}</div>`:''}</div>`;
 // fold or unfold every card in the panel
 const foldBar=n=>n>1?`<div class="pfold"><button class="lnk" data-fold="1">Fold all</button> · <button class="lnk" data-fold="0">Unfold all</button></div>`:'';
@@ -340,7 +369,7 @@ function select(sid,ids,gid,glAll){const s=byId[sid];if(!s)return;st.sel=sid;sav
  const rs=(focus?all.filter(r=>(ids||[]).includes(r.id)):all).sort((a,b)=>b.conf-a.conf);
  const hidden=focus?0:(rowsBySec[sid]||[]).length-rs.length;
  const more=focus&&all.length>rs.length?`<p><button class="btn" data-all="${sid}">All ${all.length} sources for this section</button></p>`:'';
- const vars=layerOn('variants')?(s.vars||[]).map(varCard).join(''):'';
+ const vs=(s.vars||[]).filter(varOn),vars=vs.map(varCard).join('');
  const ins=focus?[]:(IN[sid]||[]).filter(visIn);
  const insE=ins.filter(r=>r.earlier),insL=ins.filter(r=>!r.earlier);
  const inH=(insE.length?`<h3 class="ph">Taken from an earlier edition</h3>`+rowsTable('ine:'+sid,insE,['thence','label','conf','theirsE']):'')+
@@ -354,7 +383,7 @@ function select(sid,ids,gid,glAll){const s=byId[sid];if(!s)return;st.sel=sid;sav
  const span=at=>Math.min(...(at||[]).map(([,a,b])=>b-a)),gFirst=g&&(!rs.length||span(g.at)<=Math.min(...rs.map(r=>span(r.at))));
  // a heading: its text, translation, notes and layer items above its rows
  const H=s.kind==='heading',rh=(g||H)&&rs.length?'<h3 class="ph">Reuse</h3>':'';
- panel(`<h2>${H?esc(hdName(s)):lbl(s.id)}</h2><div class="sub">${H?'Heading':esc(s.margin)}</div>${H&&!focus?hdPanel(s):''}${foldBar(rs.length+gs.length+(focus?0:layerOn('variants')?(s.vars||[]).length:0))}${gFirst?gh:''}${rs.length?rh+cards:g||H?'':'<p class="empty">No source shown for this section with the current filters.</p>'}${more}${hidden?`<p class="empty">${hidden} more hidden by filters (possible matches, commonplaces, attributed rows, or a source or layer switched off).</p>`:''}${g&&!gFirst?gh:''}${focus?'':vars}${inH}`);
+ panel(`<h2>${H?esc(hdName(s)):lbl(s.id)}</h2><div class="sub">${H?'Heading':esc(s.margin)}</div>${H&&!focus?hdPanel(s):''}${foldBar(rs.length+gs.length+(focus?0:vs.length))}${gFirst?gh:''}${rs.length?rh+cards:g||H?'':'<p class="empty">No source shown for this section with the current filters.</p>'}${more}${hidden?`<p class="empty">${hidden} more hidden by filters (possible matches, commonplaces, attributed rows, or a source or layer switched off).</p>`:''}${g&&!gFirst?gh:''}${focus?'':vars}${inH}`);
  if(narrowP()&&(ids||g))$('panel').dataset.open='true'}
 function panel(h){$('panel').innerHTML=`<button class="btn only-narrow" data-close style="float:right">Close</button>${h}${verLine()}`;$('panel').scrollTop=0}
 // the edition's version, at the foot of every panel
@@ -384,10 +413,10 @@ const COLS={
  tftype:{label:'Problem',key:r=>[-(r.f.sev||0),r.f.type],html:r=>esc(tfTag(r.f)+r.f.type)+(r.f.sev>=3?' · major':r.f.sev?` · ${r.f.sev}`:'')},
  tftext:{label:'French → English',key:r=>r.f.fr,html:r=>`<i>${esc(r.f.fr)}</i>${r.f.en?` → “${esc(r.f.en)}”`:' → (not translated)'}. <span class="pas">${esc(r.f.note)}</span>`},
 };
-// the items of the layers other than reuse, one list per kind, for the list view
-function layerItems(inCh){const out={comments:[],variants:[],translation:[],glosses:[]};let k=0;
+// the items of the layers other than reuse, one list per kind (variants: one per layer, by its id), for the list view
+function layerItems(inCh){const out={comments:[],variants:{},translation:[],glosses:[]};VLAYS.forEach(l=>out.variants[l.id]=[]);let k=0;
  SEC.forEach(s=>{if(!inCh(s.id))return;(s.div||[]).filter(visDiv).forEach(d=>out.comments.push({id:k++,sec:s.id,d}));
-  if(layerOn('variants'))(s.vars||[]).forEach(v=>out.variants.push({id:k++,sec:s.id,v}));
+  (s.vars||[]).forEach(v=>{if(varOn(v))out.variants[v.l.id].push({id:k++,sec:s.id,v})});
   if(layerOn('tflags'))trsOf(s).forEach(tl=>TR(s,tl).f.forEach(f=>out.translation.push({id:k++,sec:s.id,f})));
   if(layerOn('glosses'))(s.gl||[]).forEach(g=>out.glosses.push({id:k++,sec:s.id,g}))});
  return out}
@@ -418,11 +447,12 @@ function listView(){const C=CH.find(c=>c.key===LCH);if(!C)LCH='';
  const T=[['out','Sources used',out.length,`${out.length} of ${all.length} rows`,()=>heritage(out)+(HSEL?`<p class="lsub">${outS.length} rows of ${esc(textShort(HSEL))} only. <button class="lnk" data-hsel="${esc(HSEL)}">Show all sources</button></p>`:'')+rowsTable('list:out',outS,['unit','source','label','conf','passage'])]];
  if(INROWS.length)T.push(['in','Reused in other editions',inc.length,`${inc.length} of ${inA.length} rows`,()=>rowsTable('list:in',inc,['here','there','label','conf','theirs'])]);
  if(layerOn('comments'))T.push(['dv',(LAY.comments||{}).label||'Divergences',I.comments.length,`${I.comments.length} items`,()=>rowsTable('list:dv',I.comments,['iunit','dvsrc','dvrel','dvtext'])]);
- if(layerOn('variants'))T.push(['var',(LAY.variants||{}).label||'Variants',I.variants.length,`${I.variants.length} items`,()=>rowsTable('list:var',I.variants,['iunit','vtype','vtext'])]);
+ // a tab for each variants layer that is on: var for the first, var-<layer id> for the others
+ VLAYS.forEach((l,i)=>{if(!vOn(l))return;const V_=I.variants[l.id],t=i?'var-'+l.id:'var';T.push([t,l.label||'Variants',V_.length,`${V_.length} items`,()=>rowsTable('list:'+t,V_,['iunit','vtype','vtext'])])});
  if(layerOn('glosses'))T.push(['gl',(LAY.glosses||{}).label||'Translations',I.glosses.length,`${I.glosses.length} passages`,()=>rowsTable('list:gl',I.glosses,['iunit','gllang','gltext'])]);
  if(layerOn('tflags'))T.push(['tf',LAY.tflags.label,I.translation.length,`${I.translation.length} places`,()=>rowsTable('list:tf',I.translation,['iunit','tftype','tftext'])]);
  const cur=T.find(t=>t[0]===LTAB)||T[0];
- const tabs=T.length>1?`<div class="seg ltabs" role="group">${T.map(t=>`<button data-ltab="${t[0]}" aria-pressed="${t===cur}">${esc(t[1])} (${t[2]})</button>`).join('')}</div>`:'';
+ const tabs=T.length>1?`<div class="seg ltabs" role="group">${T.map(t=>`<button data-ltab="${esc(t[0])}" aria-pressed="${t===cur}">${esc(t[1])} (${t[2]})</button>`).join('')}</div>`:'';
  const sel=`<select id="lch" class="edsel lch" aria-label="Chapter"><option value="">All chapters</option>${CH.map(c=>`<option value="${esc(c.key)}"${c.key===LCH?' selected':''}>${esc(chLabel(c))}</option>`).join('')}</select>`;
  $('page').innerHTML=`<div class="chead">${esc(M.short)}</div><h1 class="ctitle">${C?esc(ctitle(C)):'All items, as a list'}</h1><div class="lbar">${sel}${tabs}</div><p class="lsub">${cur[3]} shown${C?' in this chapter':''}. The filters in the top bar apply: switch a layer on to list its items. Click a row to see it on the right, a column head to sort, a unit to read it. The contents list picks a chapter.</p>`+cur[4]();
  $('lch').onchange=e=>{LCH=e.target.value;viewChrome();listView()};
@@ -492,7 +522,7 @@ function itemPanel(tab,x){const read=u=>`<a href="#${u}">Read ${esc(lbl(u))} in 
  if(tab==='list:out')h=`<h2>${lbl(x.sec)}</h2><div class="sub">${read(x.sec)}</div>${rowHTML(x,false)}`;
  else if(tab==='list:in')h=`<h2>${lbl(x.toUnit)}</h2><div class="sub">Reused in ${xref(x.from,x.sec)} · ${read(x.toUnit)}</div>${rowHTML(x,false)}`;
  else if(tab==='list:dv')h=`<h2>${lbl(x.sec)}</h2><div class="sub">${read(x.sec)}</div>${dvCard(x.d)}`;
- else if(tab==='list:var')h=`<h2>${lbl(x.sec)}</h2><div class="sub">${read(x.sec)}</div>${varCard(x.v)}`;
+ else if(tab==='list:var'||tab.startsWith('list:var-'))h=`<h2>${lbl(x.sec)}</h2><div class="sub">${read(x.sec)}</div>${varCard(x.v)}`;
  else if(tab==='list:gl')h=`<h2>${lbl(x.sec)}</h2><div class="sub">${read(x.sec)}</div>${glCard(x.g)}`;
  if(h===undefined)return;panel(h);$('panel').dataset.open='true'}
 function resort(th){const tb=th.closest('table'),id=tb.dataset.t,t=TBL[id],c=th.dataset.sort;if(t.sort===c)t.dir=-t.dir;else{t.sort=c;t.dir=1}tb.outerHTML=rowsTable(id,t.rows,t.cols)}
@@ -580,10 +610,10 @@ function trCompose(s,tl){const ck=tl+'|'+s.id;if(trCache[ck])return trCache[ck];
  const old={},hasEn=v=>EV&&v&&v.en&&v.en.other&&v.placed!==false;
  const sp=(X,h)=>/[\w(“‘"']/.test(text[X]||'')?h.replace(/<\/span>$/,' </span>'):h;
  Object.entries((mk.old||{}).t||{}).forEach(([p,h])=>{const X=snapA(mapX(Number(p),false));h.forEach(x=>{if(!hasEn(VI[(x.match(/data-v="([^"]*)"/)||[])[1]]))(old[X]=old[X]||[]).push(sp(X,x))})});
- const LV=LAY.variants||{};(s.vars||[]).filter(hasEn).forEach(v=>{const r=vAt[v.id];
+ (s.vars||[]).filter(hasEn).forEach(v=>{const r=vAt[v.id],LV=vLay(v);
   const X=v.id in vEnd?vEnd[v.id]:v.orT.length?snapA(mapX(v.orT[0],false)):r?snapB(mapX(r[r.length-1][1],true)):null;if(X===null)return;
   (old[X]=old[X]||[]).push(sp(X,`<span class="old" data-v="${esc(v.id)}" title="${esc((LV.enTag||LV.otherTag||'')+(v.en.by?', '+v.en.by:''))}">${esc(' '+v.en.other)}</span>`))});
- const c=Compose.composeUnit({text,i:[],xr,para,notes:[],pb:pb.map(([at,pg])=>[at,tl,0,pg])},{reuse:{t:mapR((mk.reuse||{}).t)},vars:{t:vM},gloss:{t:mapR((mk.gloss||{}).t)},flag:{t:flag},old:{t:old}},id=>ROWS[id].fam,`<span class="pb pbe"${E.pg&&TRL[tl].l.pageLink?' data-tp="{vol}|{printed}"':''} title="Page of the ${esc(TLB)} edition">p. {printed}</span>`);
+ const c=Compose.composeUnit({text,i:[],xr,para,notes:[],pb:pb.map(([at,pg])=>[at,tl,0,pg])},{reuse:{t:mapR((mk.reuse||{}).t)},vars:{t:vMerge(vM)},gloss:{t:mapR((mk.gloss||{}).t)},flag:{t:flag},old:{t:old}},id=>ROWS[id].fam,`<span class="pb pbe"${E.pg&&TRL[tl].l.pageLink?' data-tp="{vol}|{printed}"':''} title="Page of the ${esc(TLB)} edition">p. {printed}</span>`);
  // notes: the translation's notes, not aligned; the original's notes after them when they carry marks
  // the original's notes, under the translation's notes, open when a layer that is on marks them (applyFilters)
  const inN=k=>Object.entries(mk[k]||{}).some(([p,v])=>p!=='t'&&Object.keys(v).length),marked=['reuse','vars','gloss','old'].some(inN)||s.notes.some(n=>n.added);
@@ -731,8 +761,9 @@ const KORD={comments:0,tflags:1,variants:2,glosses:3};
 let LHAS=null;
 function layHas(){if(LHAS)return LHAS;const R=[...ROWS,...INROWS].filter(r=>r&&r.status!=='rejected'),fam=new Set([...ROWS.filter(Boolean).map(r=>r.fam),...SEC.flatMap(s=>(s.div||[]).map(dvFam))]);
  return LHAS={pos:R.some(r=>!(r.status==='match'&&r.label!=='commonplace')),att:R.some(isAtt),fam:f=>fam.has(f),
-  kind:{comments:SEC.some(s=>(s.div||[]).length),variants:SEC.some(s=>(s.vars||[]).length),glosses:SEC.some(s=>(s.gl||[]).length),tflags:TF.length>0}}}
-function layPop(){const H=layHas(),RL=LAYS.filter(l=>l.kind==='reuse'&&l.toggle!==false&&H.fam(l.family)),OL=LAYS.filter(l=>l.kind!=='reuse'&&l.toggle!==false&&l.kind!=='translation'&&H.kind[l.kind]!==false).sort((a,b)=>(KORD[a.kind]??3)-(KORD[b.kind]??3)),hasRows=ROWS.length>0;
+  kind:{comments:SEC.some(s=>(s.div||[]).length),variants:SEC.some(s=>(s.vars||[]).length),glosses:SEC.some(s=>(s.gl||[]).length),tflags:TF.length>0},
+  vl:Object.fromEntries(VLAYS.map(l=>[l.id,SEC.some(s=>(s.vars||[]).some(v=>v.l===l))]))}}
+function layPop(){const H=layHas(),RL=LAYS.filter(l=>l.kind==='reuse'&&l.toggle!==false&&H.fam(l.family)),OL=LAYS.filter(l=>l.kind!=='reuse'&&l.toggle!==false&&l.kind!=='translation'&&H.kind[l.kind]!==false&&(l.kind!=='variants'||H.vl[l.id])).sort((a,b)=>(KORD[a.kind]??3)-(KORD[b.kind]??3)),hasRows=ROWS.length>0;
  const cb=(attrs,on,label,tip,cls)=>`<label class="tg${cls?' '+cls:''}"${tip?` title="${esc(tip)}"`:''}><input type="checkbox" ${attrs}${on?' checked':''}> ${label}</label>`;
  const sub=[H.pos?cb('id="tPos"',st.pos,'<span class="dash">Possible matches</span>','Rows the judge rated below 0.5, and commonplaces'):'',
   H.att?cb('id="tAtt"',st.att!==false,'<span class="dotu">Attributed</span>','Rows where the author names the source for the passage: attributed quotations and paraphrases, and citations. Untick to see only unattributed reuse.'):'',
@@ -758,7 +789,9 @@ function setOpt(k,show){UI.hide=UI.hide.filter(x=>x!==k);if(!show)UI.hide.push(k
 function openHeritage(){LTAB='out';HSEL='';HOPEN=true;document.querySelectorAll('.srcpop').forEach(x=>x.hidden=true);document.body.classList.remove('popopen');$('srcBtn').setAttribute('aria-expanded','false');
  if(VIEW!=='list'){setView('list');edInfo()}else listView();$('read').scrollTop=0}
 function filters(){const hasRows=ROWS.length>0;$('srcW').hidden=!hasRows&&!LAY.comments;
- const LV=LAY.variants;if(LV)document.documentElement.style.setProperty('--old-tag',JSON.stringify((LV.otherTag||'')+' '));
+ // the tag before an other reading: the first variants layer's otherTag, and each layer's on its own readings (class vl<i>, varMarks)
+ const LV=VLAYS[0];if(LV){document.documentElement.style.setProperty('--old-tag',JSON.stringify((LV.otherTag||'')+' '));
+  const vs=document.createElement('style');vs.textContent=VLAYS.map((l,i)=>`.old.vl${i}{--old-tag:${JSON.stringify((l.otherTag||'')+' ')}}`).join('\n');document.head.appendChild(vs)}
  if(LAY.comments&&LAY.comments.family)document.documentElement.style.setProperty('--cmt',`var(--f${LAY.comments.family})`);
  srcPop();layPop();optPop();
  const pops=[['srcW','srcBtn','srcPop'],['layW','layBtn','layPop'],['optW','optBtn','optPop']];
