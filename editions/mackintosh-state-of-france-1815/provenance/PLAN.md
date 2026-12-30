@@ -66,6 +66,18 @@ The triage job J09 (`work/open_problems/TRIAGE.md`). No change to the text; the 
 - The collation (`mvg_collate.py sf`) read the OCR lines with the pattern `<LINE>` and so missed the notes, which the OCR marks `<LINE x-struct="caption">`. With every line read, both notes align with both copies (133 and 135, 50 and 64 shared 4-grams); no place in them where both copies agree against the text. The run proposes 2 places, both in the text and read before: "pains-taking" (the OCR reads "taking" after the page break) and "THE ARMY!" in small capitals.
 - `node tools/check_edition.js mackintosh-state-of-france-1815 work/mackintosh/sf/data.json`: OK.
 
+## Step 8: the Miscellaneous Works (1846) as a layer (2026-12-30)
+
+Job 22 of `docs/handoff-open-problems/CHANGES_LAYERS.md`: the text Liberty Fund prints, against this one.
+
+- `tools/transcription/mkw_1846.py collate sf`: Winch's keyed text of 1846 (div 045; div 046, his appendix, is the end of the article, which 1846 leaves out) aligned with this text word by word, as for the Discourse (`editions/mackintosh-discourse-1799/provenance/PLAN.md`, step 8). 48 places.
+- The OCR of the 1846 scan (`miscellaneouswor03mackuoft`, vol. III, pp. 185 to 202) confirms every place. Each paragraph 1846 leaves out is one item: the extracts from Birkbeck's *Notes on a Journey through France* and the comment on them (F.3 to F.9, with "to return" of F.10 a separate item), and the end of the article (F.32 to F.38).
+- Check by Claude Opus on crops of the 1846 pages (the round of the Discourse): a sample of 9 items, none wrong; the slip of Winch's at F.29 (the print reads "they"); the misprint "desposed" (F.14). Both ends of the cuts read on the page images: p. 186 reads "of high value." and then "But whatever may have been the benefits conferred"; p. 202 ends with "regular government." and blank paper, and the next leaf is the half-title of "On the Right of Parliamentary Suffrage".
+- Result: 44 items (14 changed, 20 dropped, 10 added). Left out: the misprint "desposed" (F.14) and the slip "then" (F.29). The editor's note of 1846 ("From the Edinburgh Review ... — ED.") stays out.
+- `mkw_1846.py write sf` writes the layer, its marks in `data.json` and the version; `tools/convert_mackintosh.py` reads the marks back and asserts they match the layer.
+- Build order: `mvg_data.py sf work/mackintosh/sf`; `mvg_qc.py sf`; `mvg_edition.py sf work/mackintosh/sf/data.json`; `mkw_1846.py write sf`; `tools/convert_mackintosh.py sf work/mackintosh/sf/data.json`.
+- `node tools/check_edition.js mackintosh-state-of-france-1815 work/mackintosh/sf/data.json`: OK. `node tools/check_links.js`: OK. Screenshot of F.15 with the layer on, no page errors.
+
 ## Checklist
 
 - [x] 0. Witness: base debate (Review, Works), two copies of the Review
@@ -76,3 +88,4 @@ The triage job J09 (`work/open_problems/TRIAGE.md`). No change to the text; the 
 - [x] 5. Slips reading
 - [x] 6. Glosses
 - [x] 7. Changelog, catalogue, checks
+- [x] 8. The Miscellaneous Works (1846): the layer "1846 Works" (version 1.1)

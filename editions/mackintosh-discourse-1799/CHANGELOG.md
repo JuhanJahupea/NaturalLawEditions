@@ -2,6 +2,14 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-30)
+
+Built by `tools/transcription/mvg_data.py`, `mvg_1800.py`, `mvg_edition.py`, `mkw_1846.py`, `mvg_reuse.py` and `tools/convert_mackintosh.py`.
+
+- Layer "1846 Works", new: the *Miscellaneous Works* (1846), edited by Mackintosh's son, against this text. 114 items (66 changed, 27 dropped, 20 added, 1 note added): the son's changes of wording, the references he moves into notes or rewrites, and the words and sentences he leaves out. Found by a collation of Winch's keyed text of 1846 with this text, by script (`tools/transcription/mkw_1846.py`). The OCR of the 1846 scan confirms 94 items. The 22 places it does not settle were read on the page images by Claude Opus, and a sample of 19 confirmed items checked the same way, none wrong. Not compared: spelling, word division, capitals, punctuation, accents, italics and paragraphs, the editor's notes of 1846, and the extracts from the lectures, which the Works do not print.
+- Text: D.13 reads "If learning in this progress towards", as both copies of 1799 print it (read by Claude Opus); the keyed reprint of 1828 has "If this progress of learning towards". Corrections now 116.
+- Layer "1800 edition": the D.13 change is left out, since 1799 reads as 1800: 190 changes of wording. The punctuation of the two notes at the foot of p. 37 and the semicolon after "Shipley's Works" were read on the film by Claude Opus, as the layer has them.
+
 ## 1.1 (2026-12-24)
 
 Built by `tools/transcription/mvg_data.py`, `mvg_1800.py`, `mvg_edition.py`, `mvg_reuse.py` and `tools/convert_mackintosh.py`.
