@@ -44,7 +44,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The alignment is by machine. Dorrington leaves out clauses and lists of Bible references (S.37, S.41, S.46, S.77, Epitome entries 17, 22, 51, 70); their Latin has no English.
 - 279 translation flags, read twice (Claude Sonnet, then Claude Opus, 2026-12-24): 163 kept, 71 revised, 45 dropped. 234 remain. The 38 omission flags and the 27 of severity 3 of the first reading were checked against the alignment; 35 omission flags and 16 of severity 3 remain. Three flags of severity 3 mark English that reverses the Latin (S.54, S.77, S.79). The 1703 print has the same words.
 
-## Mackintosh, *Vindiciae Gallicae* 1791, *Letter to Pitt* 1792, *Discourse* 1799, *State of France* 1815 (versions 1.1, 1.1, 1.1 and 1.0, 2026-12-24)
+## Mackintosh, *Vindiciae Gallicae* 1791, *Letter to Pitt* 1792, *Discourse* 1799, *State of France* 1815 (versions 1.2, 1.1, 1.1 and 1.0, 2026-12-29)
 
 - One Liberty Fund volume is four editions, one per writing (reasons in `editions/mackintosh-vindiciae-1791/provenance/PLAN.md`). Winch's introduction and chronologies, which tie the four together, are not in the collection.
 - The Discourse is the second edition (1799), not the text Liberty Fund prints: that is the *Miscellaneous Works* (1846), revised by Mackintosh's son. The layer "1800 edition" gives the third edition as read on its one copy, the ECCO film: 191 changes of wording and 17 additions. Not checked on the image: the punctuation of the two notes at the foot of p. 37 (Winch's note 13). Unsure: a semicolon or a comma after "Shipley's Works" (note 19), and three marks in the Greek of note 23 (a comma after "ουν", the grave of "τὼν", no breathing on "ετι").
@@ -55,6 +55,10 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The Montesquieu rows give book, chapter and the page of the Geneva text of 1749, which stands in for 1748.
 - The 85 glosses were not checked by hand. 11 source labels were dropped by the merge (Vindiciae 4, Discourse 7).
 - Writers Mackintosh quotes who are not in the collection: Calonne, Lally-Tolendal, Mounier, Mirabeau, Rousseau's *Contrat social*, Helvétius, Paine, Milton's *Defensio*, Bacon, Lucan. Paine and Burke's *Letter to a Member of the National Assembly* were screened from ECCO-TCP, and no rows were kept.
+- The Vindiciae's layer "1st and 2nd editions" (331 items) rests on a collation of two OCRs of each print. Not read: 6 readings the readers could not settle (S1.39 in the 2nd; S1.50, S2.5, S2.7, S3.20 and S5.6 in the 1st) and 1284 places the script took for OCR noise. A sample of 30 such places held 1 change. Capitals, accents, punctuation, italics and word division are not compared. 10 readings with broken, turned or blotted letters are not listed.
+- S4.30, the note marked †: all three prints set "Calonne, p. 383." as a note of its own, marked *, at the foot of p. 249. text.json joins it to the note marked †. The variants layer says so. text.json is unchanged. A candidate for a separate note in mvg_data.py.
+- The 1st edition's errata (16 entries) are one item of the layer, not applied. Two places are judgements: "Jacobites" (S1.44) is blotted in this copy, and its width fits; "nummis" (S5.20) has a blot over one letter.
+- 7 items "dropped in the 3rd edition" are single words that the 3rd lacks and the 1st and 2nd have ("But it may urged", S4.7; "of which he is member", S4.2; also S1.8, S1.61, S2.10, S5.1, S5.28). They may be misprints of the 3rd or slips of Winch's XML. They were not checked on the base film.
 - `tools/link_editions.py` was not run.
 
 ## Kames, *Principles of Equity* 1778 (version 1.2, 2026-12-29)
