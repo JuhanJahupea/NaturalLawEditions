@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "grotius-de-veritate-1724",
- "version": "1.1",
- "changed": "2026-12-28",
+ "version": "1.2",
+ "changed": "2026-12-30",
  "author": "Hugo Grotius",
  "title": "De veritate religionis christianae. Editio adcuratior, quam tertium recensuit, notulisque illustravit Joannes Clericus",
  "short": "De veritate religionis christianae · 1724",
@@ -289,6 +289,18 @@
    "label": "Translations",
    "default": true,
    "tooltip": "English translations of the Greek in the Latin. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "changes-1640",
+   "file": "layers/changes-1640.json",
+   "kind": "variants",
+   "label": "1640 edition",
+   "default": false,
+   "tooltip": "The readings of Grotius's own last edition (Paris 1640) where Le Clerc's text of 1724 differs, in Grotius's text and annotations. Green: words 1724 adds or changes. Struck through: words of 1640 that 1724 changes or drops.",
+   "tag": "1724",
+   "otherTag": "1640",
+   "otherLinkLabel": "1640 page",
+   "otherTitle": "reading of 1640"
   }
  ]
 }

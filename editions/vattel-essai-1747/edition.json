@@ -1,8 +1,8 @@
 {
   "format": "nle-edition/1",
   "id": "vattel-essai-1747",
-  "version": "1.6",
-  "changed": "2026-12-24",
+  "version": "1.7",
+  "changed": "2026-12-30",
   "author": "Emer de Vattel",
   "title": "Essai sur le fondement du droit naturel; Dissertation sur cette question: Si la loi naturelle peut porter la société à sa perfection, sans le secours des loix politiques; Dialogue entre le Prince de ******* & son Confident, sur quelques parties essentielles de l'Administration publique",
   "short": "Essai, Dissertation, Dialogue · 1747–1765",
@@ -69,6 +69,20 @@
       "label": "English",
       "panelNote": "Liberty Fund (2008), p. {page}: Hochstrasser's translation of the Essai and the Dissertation, made from the 1863 reprint; Goodwin's of the Dialogue. Sentence alignment by machine.",
       "toggle": false
+    },
+    {
+      "id": "changes-1863",
+      "file": "layers/changes-1863.json",
+      "kind": "variants",
+      "label": "1863 reprint",
+      "default": false,
+      "tooltip": "Pradier-Fodéré's reprint (Paris 1863), which Liberty Fund's English translates, against this text (1747): its changes of wording and the notes it adds, read on the page images. Red: 1747 words that 1863 drops or changes. Underlined: the 1863 words.",
+      "tag": "1863",
+      "otherTag": "1863",
+      "baseTag": "1747",
+      "otherLinkLabel": "1863 page",
+      "otherTitle": "1863 reading",
+      "otherLater": true
     },
     {
       "id": "glosses",

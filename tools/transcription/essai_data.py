@@ -147,3 +147,8 @@ for s in secs:
     s['notes'] = [{'mark': n['mark'], 'html': re.sub(r'\s+', ' ', esc(reading(n['raw']))).strip()} for n in s['notes']]
 json.dump({'sections': secs, 'rows': [], 'titles': TITLES}, open(OUT, 'w'), ensure_ascii=False, indent=1)
 print(len(secs), 'sections', sum(len(s['notes']) for s in secs), 'notes', sum(len(s['html']) for s in secs), 'chars')
+# the marks of the changes layer of 1863 (tools/transcription/essai_1863.py write), once the layer is built
+if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'editions', 'vattel-essai-1747', 'layers', 'changes-1863.json')):
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import essai_1863
+    print(essai_1863.mark(OUT))

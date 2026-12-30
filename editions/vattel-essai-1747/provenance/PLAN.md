@@ -1,0 +1,23 @@
+# Plan: Vattel, *Essai sur le fondement du droit naturel*, *Dissertation* (Dresde 1747) and *Dialogue* (La Haye 1765)
+
+The edition holds the three early essays Liberty Fund prints with *The Law of Nations* (2008). Sources, copies and the transcription method are in `README.md` of `texts/vattel-loisir-1747/` and `texts/vattel-amusemens-1765/`; the versions are in `CHANGELOG.md`. This file gives the build order. It was written at version 1.7 (2026-12-30); the steps before the 1863 layer are given as the scripts now run them.
+
+## Build order
+
+1. Text. `python3 tools/transcription/essai_data.py texts/vattel-loisir-1747/LOI47.json work/essai1863/data.json texts/vattel-amusemens-1765/AMU65.json` builds data.json from the page transcriptions. Once `layers/changes-1863.json` exists, the same run writes the marks of that layer into data.json (step 3).
+2. Layers built before 1.7, each by its own scripts, from files in `passes/` and `work/`: the divergences (`passes/divergences-*.json`, `tools/transcription/essai_div*.py`), the English (`tools/transcription/en_extract_essai.py`, `en_align_essai.py`; the second reading of the flags, `flags_second.py`, stands in the layer only: see `README.md`), the glosses (`layers/glosses.json`).
+3. The 1863 reprint (`layers/changes-1863.json`), by `tools/transcription/essai_1863.py`, from the repo root's `tools/transcription/` folder with `python3 -I`:
+   - `streams`: the djvu XML of the three archive.org scans of *Le droit des gens*, ed. Pradier-Fodéré (Paris: Guillaumin, 1863), t. I, pp. 1–46 (`ledroitdesgenso01fodgoog`, `bub_gb_hz4YI9IV6_QC`, `bub_gb_2iie98wAuX0C`; each download in its own folder under `work/essai1863/`), cut into the body text and the footnotes of each page.
+   - `collate`: each part of the 1747 text (text and notes) aligned word by word with each OCR; the places where an OCR has other words (`work/essai1863/places.json`).
+   - `judge`: a vote of the three OCRs at each place: the same (spelling, word division, an OCR error), a change all OCRs read, or a place to read (`work/essai1863/votes.json`).
+   - `batches`: crops of the places to read, from two scans, and the page images of the titles and the footnotes, with the jobs file `work/open_problems/readers/essai_1863_round1.json`. Readers: Claude Sonnet (prompts `tools/transcription/READ_PROMPT_E63.md` and `PAGES_PROMPT_E63.md`); Claude Opus reads a third of the places again, blind, and a sample of the changes the vote confirmed. Outputs in `work/essai1863/read/out/`.
+   - `write`: the layer from the votes and the readings. The 1747 words in `at`; the 1863 words in `otherReadings`; the notes by their place on the page, checked against the OCR text of the notes.
+   - Then step 1 again, which marks data.json (`essai_1863.mark`, using `mil_collate.mark_data` on the Essai and the Dissertation; the Dialogue is not in 1863).
+4. Convert. `cd tools && python3 convert_vattel_essai_1747.py ../work/essai1863/data.json` writes `text.json`, the divergences layer, the reuse tables, `provenance/README.md` and the catalogue entry. It reads the marks of the 1863 layer back from data.json and asserts that they are those of the layer's items. It keeps the fields that `tools/link_editions.py` and `tools/source_dating.py` add to the reuse tables and the catalogue.
+5. Check. `node tools/check_edition.js vattel-essai-1747 work/essai1863/data.json http://localhost:<port>/` and `node tools/check_links.js http://localhost:<port>/`, with a server at the repo root.
+
+## The 1863 layer (version 1.7)
+
+- Why: Liberty Fund's English (Hochstrasser) translates the Essai and the Dissertation from the 1863 reprint, not from 1747. 1863 reprints the Paris text of 1838 (d'Hauterive; Hoffmanns 1835 and 1838), as its avant-propos says. It is not a revision by Vattel. The layer shows where the source of the English layer differs from the base.
+- Results: 88 items. The collation found 999 places where an OCR differs from 1747, most of them OCR errors. At 288 an OCR reads other real words. The vote set aside 196 (spelling, word division or one OCR's error, 187; noise, 9), held 43 changes that all three OCRs read, and left 49 to read. Claude Sonnet read them on crops, as 42 places; Claude Opus read 13 of these again, blind, with the same changes in all 13. Claude Opus also read 10 of the 43 changes: all are on the page (one, Socrate for Socrates, is spelling and is not listed). 25 pages were read whole for the titles and the notes.
+- Not compared: spelling, accents, capitals, punctuation, italics, the roman paragraph numbers, the styling of references in the notes. Pradier-Fodéré's notes (P. P. F.) are left out. The text is not changed: the misprints of 1747 that 1863 corrects stay.

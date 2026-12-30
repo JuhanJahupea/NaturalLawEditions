@@ -2,6 +2,21 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-30)
+
+A changes layer against Grotius's own last edition, Paris 1640 (`tools/transcription/ver24_1640.py`).
+
+- Layer `changes-1640` (variants, off by default): 285 items in Grotius's text (Books I–VI) and his annotations. 207 changed, 23 added and 25 dropped words; 15 moved passages; 15 marks of doubt of 1724 with what 1640 reads there. Le Clerc's notes and his additions to Grotius's notes, his dedication, addresses and two books, the Addenda to Book III, the printer's address and the testimonies have no 1640 counterpart and are left out. Grotius's dedication to Bignon is not in the 1640 copy. The Analysis is not compared.
+- How found: the 1640 scan (Naples copy, archive.org bub_gb_N_rOpPIeLwUC) read by two OCRs, its djvu text and Tesseract, and collated with the 1724 text as letters only, spelling set aside. Claude Sonnet read 552 places on crops of the page images. Claude Opus read 90 places again on new crops (74 cut or missing in round 1, 15 read again, 1 mark), checked 40 of Claude Sonnet's readings and read the Greek at 79 places. Where both OCRs read the same real word against 1724 and no reader read the place, the layer takes their words (30 items).
+- Moved: 7 passages of the annotations that 1640 prints in its Addenda at the end of the annotations; 8 Greek passages that 1640 prints in the annotations and 1724 apart, in the Loca praetermissa.
+- Marks of doubt: what 1640 reads at the 14 marks in Grotius's text and annotations and at "præcipuæ" stands in each mark's item, as evidence only. 1640 is another print and does not settle the reading of 1724; text.json is unchanged. 1640 reads tanquam, potuit, ἐφ, σύραγγας, Βαιτυλίων, Resurgent, III., Germanorum, est, Habet, Hebraeas, Hexaëmeron, ἀδρανέσιν, IƆCII. (for "[DCXIII?]") and praecipuae. The Latin marks rest on Claude Sonnet's readings, except "I[?]I." (Claude Opus); the Greek marks on Claude Opus's.
+- Error measured: Claude Opus checked 40 of Claude Sonnet's readings, all in the text: 39 right, 1 corrected in capitals only. No word was wrong. Of 40 places the script took as OCR noise, read as a control, 2 hid a word difference; of 20 places where both OCRs agree with 1724, none did.
+- Greek: a pilot of 26 places and a random sample of 53 of the other 529, read by Claude Opus on crops. In the sample 22 of 53 places have a word-level difference (39 of 1,055 words, 3.7%). Accents and breathings were not compared.
+- Not compared: the other 476 Greek places; the wording of the Addenda, word for word; 2,024 places the script set aside as OCR noise; 1,208 places neither OCR reads well enough; spelling, abbreviations, chapter and verse figures, punctuation, capitals and accents; Grotius's marginal summaries, which 1640 prints in the margin and 1724 as sentences of the text. The 1640 page numbers are counted from the running heads; some may be a page or two off.
+- Misprints of 1724 stay as printed and stand as differences ("discipliua", "Pilatio", "rominibus").
+- Glosses: the 23 runs of Greek that the transcription had cut at the old marks of doubt or at line ends were joined and translated again by Claude Sonnet. They replace 58 glosses; 437 glosses in all.
+- Converter: reads the layer's marks back from data.json and checks them against the items.
+
 ## 1.1 (2026-12-28)
 
 Readings settled on the scan's original page images (`tools/transcription/ver24_doubts.py`).

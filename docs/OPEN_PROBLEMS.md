@@ -275,14 +275,19 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Scripture, the Fathers, the councils, canon law and the scholastics Bellarmine cites are not in the collection. Barclay's *De potestate papae* (1609), which the *Tractatus* quotes paragraph by paragraph, is not in the collection either.
 - `tools/link_editions.py` was not run (see the entry below). The `dating` headers of the two tables against *De laicis* were set by `tools/source_dating.py` alone.
 
-## Grotius, *De veritate religionis christianae*, ed. Le Clerc 1724 (version 1.1, 2026-12-28)
+## Grotius, *De veritate religionis christianae*, ed. Le Clerc 1724 (version 1.2, 2026-12-30)
 
 - The Naples copy lacks pp. 242 and 260. Their text comes from the London reprint of 1755, which prints Le Clerc's preface of 1724; its notes carry the numbers the 1724 opening would give them, inferred. Two blotted words of the 1755 copy are read from the Leipzig edition of 1726 and marked "[?]". A second copy of 1724 would settle both pages.
 - The English layer is the London printing of 1829 from the Christian Classics Ethereal Library. Liberty Fund prints Clarke's text of 1743. The two were compared only in sample passages.
 - The dedication "Veritatis et virtutis amantibus", the Analysis, the addenda to the notes, the printer's address and the Loca praetermissa have no English. Clarke's dedication to Tenison and his preface have no Latin.
-- 16 marks of doubt remain in 16 places (scans 23, 24, 25, 31, 81, 86, 124, 159, 160, 167, 189, 209, 234, 244, 274, 407): words read from the sense under a blot or worn type, letters not read, a numeral, and two letters that did not print. "præcipuæ" (scan 16) may be "præcipua". They are blots and faint or broken sorts of the Naples copy; a second copy of 1724 could settle them.
-- Many glosses of the Greek are runs cut at the old marks of doubt (for example g1 and g2, g133 and g134, g350 and g351). `jbp_gloss.py batches` on the new text would join them; only the joined runs need a new translation. Six translations and 47 notes were revised by hand in 1.1 (Claude Opus) and have no second reading.
-- Grotius's own edition (Paris 1640) is not transcribed. Readings of Grotius's text are not checked against it.
+- 16 marks of doubt remain in 16 places (scans 23, 24, 25, 31, 81, 86, 124, 159, 160, 167, 189, 209, 234, 244, 274, 407): words read from the sense under a blot or worn type, letters not read, a numeral, and two letters that did not print. "præcipuæ" (scan 16) may be "præcipua". They are blots and faint or broken sorts of the Naples copy; a second copy of 1724 could settle them. What 1640 reads at the 14 marks in Grotius's parts and at "præcipuæ" stands in the changes layer, as evidence only. The Latin ones rest on Claude Sonnet's readings and were not checked; "[DCXIII?]" reads "IƆCII." (DCII) in 1640.
+- The 23 Greek runs cut at the old marks of doubt or at line ends were joined in 1.2 and translated again by Claude Sonnet (58 glosses replaced). These 23 translations, and the six translations and 47 notes revised in 1.1 by Claude Opus, have no second reading.
+- The changes layer against Paris 1640 compares words only. Claude Opus checked 40 of Claude Sonnet's readings, all in the text: no word wrong. The readings in the annotations were not checked (the check batches c02–c07 were not run). The 30 items taken from both OCRs were not read on the page.
+- Greek of the annotations against 1640: 476 of the 529 places outside the pilot are not compared. In a random sample of 53, 22 places had a word-level difference (39 of 1,055 words, 3.7%). Accents and breathings were not compared. Reading the rest with Claude Opus would cost about $22.
+- The Addenda of 1640 (leaves 614–616) stand in the changes layer as 7 moved passages. Their wording is not compared word for word with the 1724 notes.
+- 2,024 places that the 1640 collation set aside as OCR noise were not read; a control of 40 found 2 word differences, so about 100 may be missing. 1,208 places that neither OCR reads were not compared.
+- The changes layer shows readings of 1724 that may be transcription errors, not checked on the 1724 images: "hominibu" (IV.4), "discipliua" (I.16 n12), "iu ea" (I.16 n50), "vbscuro" (I.16 n4), "everiére" (I.16 n63), "aprasset" (I.16 n113), "scribitut" (II.2 n0), "Saerdos" (III.16 n0), "prenum" (V.8 n1), "debinc" (I.7 n8), "tandemque" (I.16 n7). "mu- tare" (III.16 n24) is a line-end hyphen the transcription left unjoined.
+- 1640 misnumbers pp. 421–429 as 411–419 and pp. 520–529 as 510–519. The layer gives the printed number where the running heads show it; a few numbers next to these runs may be off by up to ten pages (leaf 453 is given p. 408, the print likely 418). The page links go to the right leaf.
 - `tools/link_editions.py` was not run (see the entry below). The `dating` header of the table against *De iure belli ac pacis* was set by `tools/source_dating.py` alone.
 
 ## Thomasius, six essays on church and state, 1697–1725 (version 1.0, 2026-12-22; *An haeresis* 1.1, 2026-12-30)
@@ -505,6 +510,16 @@ Cases left open when an edition was finished. None has been worked on since. New
 - III.155 n6 (Greek, Plutarch) is present in 1758, p. 127. The reader was not sure whether 1758 reads σῇ or τῇ, and ἡμῶν or ἡμῖν. Not an item.
 - 11 continuations of notes the first items give as added are marked whole because no OCR of 1758 has them. No reader looked for them: Prelim.6 n1, I.50 n2, I.154 n3, I.242 n1, II.58 n1, II.64 n1, III.150 n1, III.155 n4, IV.101 n3, IV.124 n1, IV.125 n1.
 - `tools/convert_vattel_1773.py` was not run: the working edition is outside this repository. `tools/transcription/vat_1758.py mark` writes the record into its data.json. It was tested on stand-ins made from the viewer, in both numberings of the notes.
+
+## Vattel, *Essai sur le fondement du droit naturel* and *Dissertation* 1747, *Dialogue* 1765 (version 1.7, 2026-12-30)
+
+- The layer "1863 reprint" compares 1747 with Pradier-Fodéré's reprint (Paris 1863), the text Liberty Fund's English translates. 1863 reprints the Paris text of 1838 (d'Hauterive; Hoffmanns 1835 and 1838). Whether Vattel revised the Essai after 1747 is not known, nor which print first made the changes. The texts of 1838 and the prints between 1747 and 1838 were not compared.
+- Three words of the base may be slips of the 1747 transcription: "présérer" (E.26), "disférens" (Diss.14) and "a plupart" (Diss.14; 1863 "La plupart"). The layer lists them as 1863 changes. They were not checked against a page image of 1747, because the PDF is not in `work/`. The Essai was compared with the Zürich copy, so "présérer" may be as printed.
+- E.29, the note on Wolff: 1863 prints "p. ," with no figure where 1747 has "p. 1." (two OCRs; the third reads "p. I,"). Not an item.
+- Not found: changes that all three OCRs misread in the same way. Not read: the 187 places the vote took for spelling or one OCR's error, 9 places taken for noise and 1 at the edge of a part. Punctuation is not compared, so an addition can sit before a comma that 1863 drops ("talens et, leurs travaux", Diss.13).
+- Pradier-Fodéré's notes (P. P. F., pp. 38, 45–46) are left out of the layer.
+- `tools/check_edition.js` reports 30 page mismatches and 5 HTML mismatches in Dial units (Dial.21, 26, 34, 44 and 48 open with a paragraph mark). They predate 1.7. `tools/check_all.sh` builds the data without the Amusemens, so it has no Dial units.
+- `tools/link_editions.py` was not run.
 
 ## Collection
 

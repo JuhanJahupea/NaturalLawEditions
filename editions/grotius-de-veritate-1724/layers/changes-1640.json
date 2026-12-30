@@ -1,0 +1,6485 @@
+{
+ "format": "nle-layer/1",
+ "edition": "grotius-de-veritate-1724",
+ "layer": "changes-1640",
+ "kind": "variants",
+ "base": "The Hague: Vaillant and Prevost, 1724, Le Clerc's third recension (\"Editio adcuratior\")",
+ "other": "Paris: Sébastien Cramoisy, 1640, the last edition Grotius saw, the first with his annotations (archive.org bub_gb_N_rOpPIeLwUC)",
+ "description": "The readings of Grotius's own last edition (Paris: Sébastien Cramoisy, 1640; Naples copy, archive.org bub_gb_N_rOpPIeLwUC) where Le Clerc's edition of 1724 (this text) differs, in Grotius's text (Books I–VI) and his annotations. Le Clerc's notes (signed \"Clericus\" or \"Idem\", and his additions inside or at the end of Grotius's notes), his dedication, addresses to the reader and two books, the Addenda to Book III, the printer's address and the testimonies have no 1640 counterpart and are left out; so is Grotius's dedication to Bignon, which the 1640 copy lacks. The Analysis is not compared, except at the mark \"præcipuæ\". Green: the words 1724 adds or changes. Struck through: the words of 1640 that 1724 changes or drops. Found by tools/transcription/ver24_1640.py: two OCRs of the 1640 scan (its djvu text and a Tesseract reading) collated with this text as letters only, the spelling of both prints set aside (long s, u and v, i and j, ae and æ, accents, and the common Latin variants). Where both OCRs read the same real word against 1724, the layer takes their words (30 items, not read on the page). Where they disagree, where a difference is long, and at the marks of doubt, Claude Sonnet read the 1640 page images (552 places, one crop each). Claude Opus read 90 places on new crops (74 that round 1 found cut or not in the image, or that the corrected leaves added; 15 read again) and checked 40 of Claude Sonnet's readings in the text: 39 right, 1 corrected in capitals only, so no word wrong. Of 40 places the script set aside as OCR noise, read as a control, 2 hide a word difference (5%); of 20 places where both OCRs agree with 1724, none does. Greek: Claude Opus read the Greek on crops at 79 places, a pilot of 26 and a random sample of 53 of the other 529. In the sample 22 of 53 places have a word-level difference (39 words of 1,055 in 1724, 3.7%); in the pilot 8 of 26. Accents and breathings are not compared. The other 476 Greek places are not compared. Items: 207 changed, 23 added and 25 dropped (words only: spelling, abbreviations, chapter and verse figures, punctuation, capitals and accents are not compared); 15 moved (7 passages that 1640 prints in its Addenda at the end of the annotations, their wording not compared word by word; 8 Greek passages that 1640 prints in its annotations and 1724 apart, in the Loca praetermissa); 15 marks of doubt in 1724, each with what 1640 reads there, as evidence only: 1640 is another print and does not settle the reading of 1724. Misprints of 1724 stay as printed and stand as differences. Not compared: the 476 Greek places outside the sample; the wording of the Addenda; 2,024 places the script set aside as OCR noise; 1,208 places that neither OCR reads well enough; Grotius's summaries, which 1640 prints in the margin and 1724 as sentences of the text (3 found). Pages: the 1640 numbers, counted from its running heads; the print misnumbers some pages, and the number given is the printed one where the heads show it.",
+ "items": [
+  {
+   "id": "c40.0001",
+   "unit": "Anal",
+   "placed": true,
+   "type": "mark of doubt in 1724",
+   "content": "1724 marks a doubt here (\"præcipuæ\"). 1640 reads \"praecipuae\" (1640, unnumbered page; read by Claude Sonnet). Evidence only: 1640 is another print and does not settle the reading of 1724.",
+   "passage": "præcipuæ",
+   "at": [
+    [
+     "t",
+     5072,
+     5080
+    ]
+   ],
+   "otherPassage": "praecipuae",
+   "otherPages": "1640, unnumbered page",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n13/mode/1up"
+  },
+  {
+   "id": "c40.0002",
+   "unit": "I.1",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: tum (1640, p. 2).",
+   "passage": "cum",
+   "at": [
+    [
+     "t",
+     475,
+     478
+    ]
+   ],
+   "otherPassage": "tum",
+   "otherReadings": [
+    [
+     "t",
+     475,
+     "tum "
+    ]
+   ],
+   "otherPages": "1640, p. 2",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n19/mode/1up"
+  },
+  {
+   "id": "c40.0003",
+   "unit": "I.1",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 2).",
+   "passage": "Philippus",
+   "at": [
+    [
+     "t",
+     512,
+     521
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 2",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n19/mode/1up"
+  },
+  {
+   "id": "c40.0004",
+   "unit": "I.1",
+   "placed": true,
+   "type": "mark of doubt in 1724",
+   "content": "1724 marks a doubt here (\"[tanquam?]\"). 1640 reads \"tanquam\" (1640, p. 3; read by Claude Sonnet). Evidence only: 1640 is another print and does not settle the reading of 1724.",
+   "passage": "[tanquam?]",
+   "at": [
+    [
+     "t",
+     1870,
+     1880
+    ]
+   ],
+   "otherPassage": "tanquam",
+   "otherPages": "1640, p. 3",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n20/mode/1up"
+  },
+  {
+   "id": "c40.0005",
+   "unit": "I.2",
+   "placed": true,
+   "type": "mark of doubt in 1724",
+   "content": "1724 marks a doubt here (\"[potuit?]\"). 1640 reads \"potuit\" (1640, p. 5; read by Claude Sonnet). Evidence only: 1640 is another print and does not settle the reading of 1724.",
+   "passage": "[potuit?]",
+   "at": [
+    [
+     "t",
+     336,
+     345
+    ]
+   ],
+   "otherPassage": "potuit",
+   "otherPages": "1640, p. 5",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n22/mode/1up"
+  },
+  {
+   "id": "c40.0006",
+   "unit": "I.7",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: eam (1640, p. 12).",
+   "passage": "ea",
+   "at": [
+    [
+     "t",
+     669,
+     671
+    ]
+   ],
+   "otherPassage": "eam",
+   "otherReadings": [
+    [
+     "t",
+     669,
+     "eam "
+    ]
+   ],
+   "otherPages": "1640, p. 12",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n29/mode/1up"
+  },
+  {
+   "id": "c40.0007",
+   "unit": "I.7",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: materiæ (1640, p. 219).",
+   "passage": "materia",
+   "at": [
+    [
+     "n1",
+     89,
+     96
+    ]
+   ],
+   "otherPassage": "materiæ",
+   "otherReadings": [
+    [
+     "n1",
+     89,
+     "materiæ "
+    ]
+   ],
+   "otherPages": "1640, p. 219",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n238/mode/1up"
+  },
+  {
+   "id": "c40.0008",
+   "unit": "I.7",
+   "placed": true,
+   "type": "mark of doubt in 1724",
+   "content": "1724 marks a doubt here (\"[?]φ\"). 1640 reads \"ἐφ\" (1640, p. 219; read by Claude Opus). Evidence only: 1640 is another print and does not settle the reading of 1724.",
+   "passage": "[?]φ",
+   "at": [
+    [
+     "n1",
+     455,
+     459
+    ]
+   ],
+   "otherPassage": "ἐφ",
+   "otherPages": "1640, p. 219",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n238/mode/1up"
+  },
+  {
+   "id": "c40.0009",
+   "unit": "I.7",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: aqua (1640, p. 220).",
+   "passage": "terra",
+   "at": [
+    [
+     "n1",
+     732,
+     737
+    ]
+   ],
+   "otherPassage": "aqua",
+   "otherReadings": [
+    [
+     "n1",
+     732,
+     "aqua "
+    ]
+   ],
+   "otherPages": "1640, p. 220",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n239/mode/1up"
+  },
+  {
+   "id": "c40.0010",
+   "unit": "I.7",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: eae ipsae genere quae (1640, p. 220).",
+   "passage": "ea ipsa",
+   "at": [
+    [
+     "n1",
+     941,
+     948
+    ]
+   ],
+   "otherPassage": "eae ipsae genere quae",
+   "otherReadings": [
+    [
+     "n1",
+     941,
+     "eae ipsae genere quae "
+    ]
+   ],
+   "otherPages": "1640, p. 220",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n239/mode/1up"
+  },
+  {
+   "id": "c40.0011",
+   "unit": "I.7",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (2 words; 1640, p. 220).",
+   "passage": "quæ huic",
+   "at": [
+    [
+     "n1",
+     966,
+     974
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 220",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n239/mode/1up"
+  },
+  {
+   "id": "c40.0012",
+   "unit": "I.7",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: alias (1640, p. 221).",
+   "passage": "aliis",
+   "at": [
+    [
+     "n8",
+     623,
+     628
+    ]
+   ],
+   "otherPassage": "alias",
+   "otherReadings": [
+    [
+     "n8",
+     623,
+     "alias "
+    ]
+   ],
+   "otherPages": "1640, p. 221",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n240/mode/1up"
+  },
+  {
+   "id": "c40.0013",
+   "unit": "I.7",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Quà (1640, p. 221).",
+   "passage": "Quo",
+   "at": [
+    [
+     "n8",
+     661,
+     664
+    ]
+   ],
+   "otherPassage": "Quà",
+   "otherReadings": [
+    [
+     "n8",
+     661,
+     "Quà "
+    ]
+   ],
+   "otherPages": "1640, p. 221",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n240/mode/1up"
+  },
+  {
+   "id": "c40.0014",
+   "unit": "I.7",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: idem (1640, p. 222; both OCRs, not read on the page).",
+   "passage": "Item",
+   "at": [
+    [
+     "n8",
+     1103,
+     1107
+    ]
+   ],
+   "otherPassage": "idem",
+   "otherReadings": [
+    [
+     "n8",
+     1103,
+     "idem "
+    ]
+   ],
+   "otherPages": "1640, p. 222",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n241/mode/1up"
+  },
+  {
+   "id": "c40.0015",
+   "unit": "I.7",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: varias (1640, p. 222; both OCRs, not read on the page).",
+   "passage": "variat",
+   "at": [
+    [
+     "n8",
+     1124,
+     1130
+    ]
+   ],
+   "otherPassage": "varias",
+   "otherReadings": [
+    [
+     "n8",
+     1124,
+     "varias "
+    ]
+   ],
+   "otherPages": "1640, p. 222",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n241/mode/1up"
+  },
+  {
+   "id": "c40.0016",
+   "unit": "I.7",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: dehinc (1640, p. 223).",
+   "passage": "debinc",
+   "at": [
+    [
+     "n8",
+     1956,
+     1962
+    ]
+   ],
+   "otherPassage": "dehinc",
+   "otherReadings": [
+    [
+     "n8",
+     1956,
+     "dehinc "
+    ]
+   ],
+   "otherPages": "1640, p. 223",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n242/mode/1up"
+  },
+  {
+   "id": "c40.0017",
+   "unit": "I.7",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: sicut (1640, p. 224).",
+   "passage": "sicubi",
+   "at": [
+    [
+     "n8",
+     2149,
+     2155
+    ]
+   ],
+   "otherPassage": "sicut",
+   "otherReadings": [
+    [
+     "n8",
+     2149,
+     "sicut "
+    ]
+   ],
+   "otherPages": "1640, p. 224",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n243/mode/1up"
+  },
+  {
+   "id": "c40.0018",
+   "unit": "I.7",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ἐγίγνοιτό (1640, p. 226).",
+   "passage": "ἐγίγνοντό",
+   "at": [
+    [
+     "n8",
+     3892,
+     3901
+    ]
+   ],
+   "otherPassage": "ἐγίγνοιτό",
+   "otherReadings": [
+    [
+     "n8",
+     3892,
+     "ἐγίγνοιτό "
+    ]
+   ],
+   "otherPages": "1640, p. 226",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n245/mode/1up"
+  },
+  {
+   "id": "c40.0019",
+   "unit": "I.7",
+   "placed": true,
+   "type": "moved after 1640",
+   "content": "1640 prints these words in its Addenda at the end of the annotations (1640, p. 580), not in this note. Their wording is not compared word by word.",
+   "passage": "Idem Aristoteles Topicorum I. c. XI. Ἔστι δὲ … [151 words] … quæ dicentur, si prius disputantium momenta recte expenderimus",
+   "otherPassage": "",
+   "otherPages": "1640, p. 580",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n615/mode/1up"
+  },
+  {
+   "id": "c40.0020",
+   "unit": "I.9",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: aliquod (1640, p. 18; both OCRs, not read on the page).",
+   "passage": "aliquid",
+   "at": [
+    [
+     "t",
+     224,
+     231
+    ]
+   ],
+   "otherPassage": "aliquod",
+   "otherReadings": [
+    [
+     "t",
+     224,
+     "aliquod "
+    ]
+   ],
+   "otherPages": "1640, p. 18",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n35/mode/1up"
+  },
+  {
+   "id": "c40.0021",
+   "unit": "I.9",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: aliquod (1640, p. 18; both OCRs, not read on the page).",
+   "passage": "aliquid",
+   "at": [
+    [
+     "t",
+     254,
+     261
+    ]
+   ],
+   "otherPassage": "aliquod",
+   "otherReadings": [
+    [
+     "t",
+     254,
+     "aliquod "
+    ]
+   ],
+   "otherPages": "1640, p. 18",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n35/mode/1up"
+  },
+  {
+   "id": "c40.0022",
+   "unit": "I.11",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: tum (1640, p. 19).",
+   "passage": "cum",
+   "at": [
+    [
+     "t",
+     72,
+     75
+    ]
+   ],
+   "otherPassage": "tum",
+   "otherReadings": [
+    [
+     "t",
+     72,
+     "tum "
+    ]
+   ],
+   "otherPages": "1640, p. 19",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n36/mode/1up"
+  },
+  {
+   "id": "c40.0023",
+   "unit": "I.11",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: tum (1640, p. 20).",
+   "passage": "cum",
+   "at": [
+    [
+     "t",
+     800,
+     803
+    ]
+   ],
+   "otherPassage": "tum",
+   "otherReadings": [
+    [
+     "t",
+     800,
+     "tum "
+    ]
+   ],
+   "otherPages": "1640, p. 20",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n37/mode/1up"
+  },
+  {
+   "id": "c40.0024",
+   "unit": "I.13",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: omniscius (1640, p. 22).",
+   "passage": "",
+   "otherPassage": "omniscius",
+   "otherReadings": [
+    [
+     "t",
+     325,
+     "omniscius "
+    ]
+   ],
+   "otherPages": "1640, p. 22",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n39/mode/1up"
+  },
+  {
+   "id": "c40.0025",
+   "unit": "I.14",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: tum (1640, p. 23).",
+   "passage": "cum",
+   "at": [
+    [
+     "t",
+     897,
+     900
+    ]
+   ],
+   "otherPassage": "tum",
+   "otherReadings": [
+    [
+     "t",
+     897,
+     "tum "
+    ]
+   ],
+   "otherPages": "1640, p. 23",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n40/mode/1up"
+  },
+  {
+   "id": "c40.0026",
+   "unit": "I.14",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: liberos (1640, p. 228).",
+   "passage": "",
+   "otherPassage": "liberos",
+   "otherReadings": [
+    [
+     "n0",
+     1352,
+     "liberos "
+    ]
+   ],
+   "otherPages": "1640, p. 228",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n247/mode/1up"
+  },
+  {
+   "id": "c40.0027",
+   "unit": "I.15",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (3 words; 1640, p. 229).",
+   "passage": "æquum erat, ut",
+   "at": [
+    [
+     "n0",
+     377,
+     391
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 229",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n248/mode/1up"
+  },
+  {
+   "id": "c40.0028",
+   "unit": "I.15",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: γλαπτὰς (1640, p. 230).",
+   "passage": "γραπτῆς",
+   "at": [
+    [
+     "n0",
+     557,
+     564
+    ]
+   ],
+   "otherPassage": "γλαπτὰς",
+   "otherReadings": [
+    [
+     "n0",
+     557,
+     "γλαπτὰς "
+    ]
+   ],
+   "otherPages": "1640, p. 230",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n249/mode/1up"
+  },
+  {
+   "id": "c40.0029",
+   "unit": "I.15",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: quae (1640, p. 230).",
+   "passage": "qua",
+   "at": [
+    [
+     "n0",
+     1017,
+     1020
+    ]
+   ],
+   "otherPassage": "quae",
+   "otherReadings": [
+    [
+     "n0",
+     1017,
+     "quae "
+    ]
+   ],
+   "otherPages": "1640, p. 230",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n249/mode/1up"
+  },
+  {
+   "id": "c40.0030",
+   "unit": "I.15",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Phoenicas (1640, p. 230).",
+   "passage": "Phœnices",
+   "at": [
+    [
+     "n0",
+     1034,
+     1042
+    ]
+   ],
+   "otherPassage": "Phoenicas",
+   "otherReadings": [
+    [
+     "n0",
+     1034,
+     "Phoenicas "
+    ]
+   ],
+   "otherPages": "1640, p. 230",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n249/mode/1up"
+  },
+  {
+   "id": "c40.0031",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Hieronymus (1640, p. 28; both OCRs, not read on the page).",
+   "passage": "Hiromus",
+   "at": [
+    [
+     "t",
+     2778,
+     2785
+    ]
+   ],
+   "otherPassage": "Hieronymus",
+   "otherReadings": [
+    [
+     "t",
+     2778,
+     "Hieronymus "
+    ]
+   ],
+   "otherPages": "1640, p. 28",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n45/mode/1up"
+  },
+  {
+   "id": "c40.0032",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: eam (1640, p. 235).",
+   "passage": "Deam",
+   "at": [
+    [
+     "n0",
+     3183,
+     3187
+    ]
+   ],
+   "otherPassage": "eam",
+   "otherReadings": [
+    [
+     "n0",
+     3183,
+     "eam "
+    ]
+   ],
+   "otherPages": "1640, p. 235",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n254/mode/1up"
+  },
+  {
+   "id": "c40.0033",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Quae (1640, p. 238).",
+   "passage": "Qua",
+   "at": [
+    [
+     "n0",
+     5052,
+     5055
+    ]
+   ],
+   "otherPassage": "Quae",
+   "otherReadings": [
+    [
+     "n0",
+     5052,
+     "Quae "
+    ]
+   ],
+   "otherPages": "1640, p. 238",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n257/mode/1up"
+  },
+  {
+   "id": "c40.0034",
+   "unit": "I.16",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: ὡς (1640, p. 238).",
+   "passage": "",
+   "otherPassage": "ὡς",
+   "otherReadings": [
+    [
+     "n0",
+     5468,
+     "ὡς "
+    ]
+   ],
+   "otherPages": "1640, p. 238",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n257/mode/1up"
+  },
+  {
+   "id": "c40.0035",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: קול־פי־יה (1640, p. 239).",
+   "passage": "קל־פי־יה",
+   "at": [
+    [
+     "n0",
+     5941,
+     5949
+    ]
+   ],
+   "otherPassage": "קול־פי־יה",
+   "otherReadings": [
+    [
+     "n0",
+     5941,
+     "קול־פי־יה "
+    ]
+   ],
+   "otherPages": "1640, p. 239",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n258/mode/1up"
+  },
+  {
+   "id": "c40.0036",
+   "unit": "I.16",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: μὲν (1640, p. 239).",
+   "passage": "",
+   "otherPassage": "μὲν",
+   "otherReadings": [
+    [
+     "n1",
+     280,
+     "μὲν "
+    ]
+   ],
+   "otherPages": "1640, p. 239",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n258/mode/1up"
+  },
+  {
+   "id": "c40.0037",
+   "unit": "I.16",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: τὰ (1640, p. 240).",
+   "passage": "",
+   "otherPassage": "τὰ",
+   "otherReadings": [
+    [
+     "n2",
+     71,
+     "τὰ "
+    ]
+   ],
+   "otherPages": "1640, p. 240",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n259/mode/1up"
+  },
+  {
+   "id": "c40.0038",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: universae (1640, p. 243).",
+   "passage": "universa",
+   "at": [
+    [
+     "n2",
+     367,
+     375
+    ]
+   ],
+   "otherPassage": "universae",
+   "otherReadings": [
+    [
+     "n2",
+     367,
+     "universae "
+    ]
+   ],
+   "otherPages": "1640, p. 243",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n262/mode/1up"
+  },
+  {
+   "id": "c40.0039",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: inque (1640, p. 244).",
+   "passage": "neque",
+   "at": [
+    [
+     "n2",
+     1167,
+     1172
+    ]
+   ],
+   "otherPassage": "inque",
+   "otherReadings": [
+    [
+     "n2",
+     1167,
+     "inque "
+    ]
+   ],
+   "otherPages": "1640, p. 244",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n263/mode/1up"
+  },
+  {
+   "id": "c40.0040",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: coetu (1640, p. 245).",
+   "passage": "coitu",
+   "at": [
+    [
+     "n2",
+     2126,
+     2131
+    ]
+   ],
+   "otherPassage": "coetu",
+   "otherReadings": [
+    [
+     "n2",
+     2126,
+     "coetu "
+    ]
+   ],
+   "otherPages": "1640, p. 245",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n264/mode/1up"
+  },
+  {
+   "id": "c40.0041",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: obscuro (1640, p. 248).",
+   "passage": "vbscuro",
+   "at": [
+    [
+     "n4",
+     621,
+     628
+    ]
+   ],
+   "otherPassage": "obscuro",
+   "otherReadings": [
+    [
+     "n4",
+     621,
+     "obscuro "
+    ]
+   ],
+   "otherPages": "1640, p. 248",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n267/mode/1up"
+  },
+  {
+   "id": "c40.0042",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: latipatens (1640, p. 250).",
+   "passage": "latiparens",
+   "at": [
+    [
+     "n4",
+     1594,
+     1604
+    ]
+   ],
+   "otherPassage": "latipatens",
+   "otherReadings": [
+    [
+     "n4",
+     1594,
+     "latipatens "
+    ]
+   ],
+   "otherPages": "1640, p. 250",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n269/mode/1up"
+  },
+  {
+   "id": "c40.0043",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: solumque (1640, p. 250).",
+   "passage": "salumque",
+   "at": [
+    [
+     "n4",
+     1952,
+     1960
+    ]
+   ],
+   "otherPassage": "solumque",
+   "otherReadings": [
+    [
+     "n4",
+     1952,
+     "solumque "
+    ]
+   ],
+   "otherPages": "1640, p. 250",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n269/mode/1up"
+  },
+  {
+   "id": "c40.0044",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: hic (1640, p. 255).",
+   "passage": "his",
+   "at": [
+    [
+     "n5",
+     1334,
+     1337
+    ]
+   ],
+   "otherPassage": "hic",
+   "otherReadings": [
+    [
+     "n5",
+     1334,
+     "hic "
+    ]
+   ],
+   "otherPages": "1640, p. 255",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n274/mode/1up"
+  },
+  {
+   "id": "c40.0045",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: faecis (1640, p. 258).",
+   "passage": "facis",
+   "at": [
+    [
+     "n5",
+     3135,
+     3140
+    ]
+   ],
+   "otherPassage": "faecis",
+   "otherReadings": [
+    [
+     "n5",
+     3135,
+     "faecis "
+    ]
+   ],
+   "otherPages": "1640, p. 258",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n277/mode/1up"
+  },
+  {
+   "id": "c40.0046",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: reliquis (1640, p. 259; both OCRs, not read on the page).",
+   "passage": "reliquit",
+   "at": [
+    [
+     "n5",
+     4241,
+     4249
+    ]
+   ],
+   "otherPassage": "reliquis",
+   "otherReadings": [
+    [
+     "n5",
+     4241,
+     "reliquis "
+    ]
+   ],
+   "otherPages": "1640, p. 259",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n278/mode/1up"
+  },
+  {
+   "id": "c40.0047",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: eandemque (1640, p. 263).",
+   "passage": "tandemque",
+   "at": [
+    [
+     "n7",
+     1585,
+     1594
+    ]
+   ],
+   "otherPassage": "eandemque",
+   "otherReadings": [
+    [
+     "n7",
+     1585,
+     "eandemque "
+    ]
+   ],
+   "otherPages": "1640, p. 263",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n282/mode/1up"
+  },
+  {
+   "id": "c40.0048",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: disciplina (1640, p. 267).",
+   "passage": "discipliua",
+   "at": [
+    [
+     "n12",
+     10,
+     20
+    ]
+   ],
+   "otherPassage": "disciplina",
+   "otherReadings": [
+    [
+     "n12",
+     10,
+     "disciplina "
+    ]
+   ],
+   "otherPages": "1640, p. 267",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n300/mode/1up"
+  },
+  {
+   "id": "c40.0049",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: γένεσθε (1640, p. 273).",
+   "passage": "γένοισθε",
+   "at": [
+    [
+     "n20",
+     57,
+     65
+    ]
+   ],
+   "otherPassage": "γένεσθε",
+   "otherReadings": [
+    [
+     "n20",
+     57,
+     "γένεσθε "
+    ]
+   ],
+   "otherPages": "1640, p. 273",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n292/mode/1up"
+  },
+  {
+   "id": "c40.0050",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: v. ex (1640, p. 275).",
+   "passage": "eo",
+   "at": [
+    [
+     "n22",
+     898,
+     900
+    ]
+   ],
+   "otherPassage": "v. ex",
+   "otherReadings": [
+    [
+     "n22",
+     898,
+     "v. ex "
+    ]
+   ],
+   "otherPages": "1640, p. 275",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n308/mode/1up"
+  },
+  {
+   "id": "c40.0051",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Summae (1640, p. 275).",
+   "passage": "Summa",
+   "at": [
+    [
+     "n22",
+     920,
+     925
+    ]
+   ],
+   "otherPassage": "Summae",
+   "otherReadings": [
+    [
+     "n22",
+     920,
+     "Summae "
+    ]
+   ],
+   "otherPages": "1640, p. 275",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n308/mode/1up"
+  },
+  {
+   "id": "c40.0052",
+   "unit": "I.16",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: P (1640, p. 277).",
+   "passage": "",
+   "otherPassage": "P",
+   "otherReadings": [
+    [
+     "n30",
+     26,
+     "P "
+    ]
+   ],
+   "otherPages": "1640, p. 277",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n310/mode/1up"
+  },
+  {
+   "id": "c40.0053",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Addit (1640, p. 277; both OCRs, not read on the page).",
+   "passage": "Addidit",
+   "at": [
+    [
+     "n30",
+     91,
+     98
+    ]
+   ],
+   "otherPassage": "Addit",
+   "otherReadings": [
+    [
+     "n30",
+     91,
+     "Addit "
+    ]
+   ],
+   "otherPages": "1640, p. 277",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n310/mode/1up"
+  },
+  {
+   "id": "c40.0054",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: optimae (1640, p. 279).",
+   "passage": "optima",
+   "at": [
+    [
+     "n33",
+     1108,
+     1114
+    ]
+   ],
+   "otherPassage": "optimae",
+   "otherReadings": [
+    [
+     "n33",
+     1108,
+     "optimae "
+    ]
+   ],
+   "otherPages": "1640, p. 279",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n312/mode/1up"
+  },
+  {
+   "id": "c40.0055",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: rationabilem (1640, p. 281; both OCRs, not read on the page).",
+   "passage": "rationalem",
+   "at": [
+    [
+     "n35",
+     625,
+     635
+    ]
+   ],
+   "otherPassage": "rationabilem",
+   "otherReadings": [
+    [
+     "n35",
+     625,
+     "rationabilem "
+    ]
+   ],
+   "otherPages": "1640, p. 281",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n314/mode/1up"
+  },
+  {
+   "id": "c40.0056",
+   "unit": "I.16",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: olim (1640, p. 282).",
+   "passage": "",
+   "otherPassage": "olim",
+   "otherReadings": [
+    [
+     "n40",
+     7,
+     "olim "
+    ]
+   ],
+   "otherPages": "1640, p. 282",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n315/mode/1up"
+  },
+  {
+   "id": "c40.0057",
+   "unit": "I.16",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 282).",
+   "passage": "olim",
+   "at": [
+    [
+     "n40",
+     13,
+     17
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 282",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n315/mode/1up"
+  },
+  {
+   "id": "c40.0058",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: veri (1640, p. 284).",
+   "passage": "viri",
+   "at": [
+    [
+     "n43",
+     660,
+     664
+    ]
+   ],
+   "otherPassage": "veri",
+   "otherReadings": [
+    [
+     "n43",
+     660,
+     "veri "
+    ]
+   ],
+   "otherPages": "1640, p. 284",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n317/mode/1up"
+  },
+  {
+   "id": "c40.0059",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ἐπὶ (1640, p. 288).",
+   "passage": "ἐπ'",
+   "at": [
+    [
+     "n50",
+     368,
+     371
+    ]
+   ],
+   "otherPassage": "ἐπὶ",
+   "otherReadings": [
+    [
+     "n50",
+     368,
+     "ἐπὶ "
+    ]
+   ],
+   "otherPages": "1640, p. 288",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n321/mode/1up"
+  },
+  {
+   "id": "c40.0060",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Ἀρμενίοις (1640, p. 288).",
+   "passage": "Ἀρμενίης",
+   "at": [
+    [
+     "n50",
+     372,
+     380
+    ]
+   ],
+   "otherPassage": "Ἀρμενίοις",
+   "otherReadings": [
+    [
+     "n50",
+     372,
+     "Ἀρμενίοις "
+    ]
+   ],
+   "otherPages": "1640, p. 288",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n321/mode/1up"
+  },
+  {
+   "id": "c40.0061",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ἀνάπλεε (1640, p. 288).",
+   "passage": "ἀνέπλεε",
+   "at": [
+    [
+     "n50",
+     381,
+     388
+    ]
+   ],
+   "otherPassage": "ἀνάπλεε",
+   "otherReadings": [
+    [
+     "n50",
+     381,
+     "ἀνάπλεε "
+    ]
+   ],
+   "otherPages": "1640, p. 288",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n321/mode/1up"
+  },
+  {
+   "id": "c40.0062",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ὦν (1640, p. 288).",
+   "passage": "ὕων",
+   "at": [
+    [
+     "n50",
+     455,
+     458
+    ]
+   ],
+   "otherPassage": "ὦν",
+   "otherReadings": [
+    [
+     "n50",
+     455,
+     "ὦν "
+    ]
+   ],
+   "otherPages": "1640, p. 288",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n321/mode/1up"
+  },
+  {
+   "id": "c40.0063",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ποιούμενος (1640, p. 289).",
+   "passage": "ποιέμενος",
+   "at": [
+    [
+     "n50",
+     495,
+     504
+    ]
+   ],
+   "otherPassage": "ποιούμενος",
+   "otherReadings": [
+    [
+     "n50",
+     495,
+     "ποιούμενος "
+    ]
+   ],
+   "otherPages": "1640, p. 289",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n322/mode/1up"
+  },
+  {
+   "id": "c40.0064",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ἐκδῦσαν (1640, p. 289).",
+   "passage": "ἐκδῦσαι",
+   "at": [
+    [
+     "n50",
+     535,
+     542
+    ]
+   ],
+   "otherPassage": "ἐκδῦσαν",
+   "otherReadings": [
+    [
+     "n50",
+     535,
+     "ἐκδῦσαν "
+    ]
+   ],
+   "otherPages": "1640, p. 289",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n322/mode/1up"
+  },
+  {
+   "id": "c40.0065",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ὅκῃ (1640, p. 289).",
+   "passage": "ὅπῃ",
+   "at": [
+    [
+     "n50",
+     598,
+     601
+    ]
+   ],
+   "otherPassage": "ὅκῃ",
+   "otherReadings": [
+    [
+     "n50",
+     598,
+     "ὅκῃ "
+    ]
+   ],
+   "otherPages": "1640, p. 289",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n322/mode/1up"
+  },
+  {
+   "id": "c40.0066",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: κατορμίσονται (1640, p. 289).",
+   "passage": "καθορμίσονται",
+   "at": [
+    [
+     "n50",
+     602,
+     615
+    ]
+   ],
+   "otherPassage": "κατορμίσονται",
+   "otherReadings": [
+    [
+     "n50",
+     602,
+     "κατορμίσονται "
+    ]
+   ],
+   "otherPages": "1640, p. 289",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n322/mode/1up"
+  },
+  {
+   "id": "c40.0067",
+   "unit": "I.16",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 289).",
+   "passage": "σονται",
+   "at": [
+    [
+     "n50",
+     617,
+     623
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 289",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n322/mode/1up"
+  },
+  {
+   "id": "c40.0068",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ὀπίσω (1640, p. 289).",
+   "passage": "ἐπίσω",
+   "at": [
+    [
+     "n50",
+     644,
+     649
+    ]
+   ],
+   "otherPassage": "ὀπίσω",
+   "otherReadings": [
+    [
+     "n50",
+     644,
+     "ὀπίσω "
+    ]
+   ],
+   "otherPages": "1640, p. 289",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n322/mode/1up"
+  },
+  {
+   "id": "c40.0069",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ἐπὶ (1640, p. 289).",
+   "passage": "ἐπ'",
+   "at": [
+    [
+     "n50",
+     666,
+     669
+    ]
+   ],
+   "otherPassage": "ἐπὶ",
+   "otherReadings": [
+    [
+     "n50",
+     666,
+     "ἐπὶ "
+    ]
+   ],
+   "otherPages": "1640, p. 289",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n322/mode/1up"
+  },
+  {
+   "id": "c40.0070",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: αὐτῇσι (1640, p. 289).",
+   "passage": "αὐτῇσιν",
+   "at": [
+    [
+     "n50",
+     670,
+     677
+    ]
+   ],
+   "otherPassage": "αὐτῇσι",
+   "otherReadings": [
+    [
+     "n50",
+     670,
+     "αὐτῇσι "
+    ]
+   ],
+   "otherPages": "1640, p. 289",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n322/mode/1up"
+  },
+  {
+   "id": "c40.0071",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: τρίτῃσι (1640, p. 289).",
+   "passage": "τρίτῃσιν",
+   "at": [
+    [
+     "n50",
+     697,
+     705
+    ]
+   ],
+   "otherPassage": "τρίτῃσι",
+   "otherReadings": [
+    [
+     "n50",
+     697,
+     "τρίτῃσι "
+    ]
+   ],
+   "otherPages": "1640, p. 289",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n322/mode/1up"
+  },
+  {
+   "id": "c40.0072",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ἐντύχες (1640, p. 289).",
+   "passage": "ἐνετύχες",
+   "at": [
+    [
+     "n50",
+     706,
+     714
+    ]
+   ],
+   "otherPassage": "ἐντύχες",
+   "otherReadings": [
+    [
+     "n50",
+     706,
+     "ἐντύχες "
+    ]
+   ],
+   "otherPages": "1640, p. 289",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n322/mode/1up"
+  },
+  {
+   "id": "c40.0073",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: τοῖσι (1640, p. 289).",
+   "passage": "τοῖσιν",
+   "at": [
+    [
+     "n50",
+     847,
+     853
+    ]
+   ],
+   "otherPassage": "τοῖσι",
+   "otherReadings": [
+    [
+     "n50",
+     847,
+     "τοῖσι "
+    ]
+   ],
+   "otherPages": "1640, p. 289",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n322/mode/1up"
+  },
+  {
+   "id": "c40.0074",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ἐπιχωρίοισι (1640, p. 289).",
+   "passage": "ἐπιχαρίοισι",
+   "at": [
+    [
+     "n50",
+     854,
+     865
+    ]
+   ],
+   "otherPassage": "ἐπιχωρίοισι",
+   "otherReadings": [
+    [
+     "n50",
+     854,
+     "ἐπιχωρίοισι "
+    ]
+   ],
+   "otherPages": "1640, p. 289",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n322/mode/1up"
+  },
+  {
+   "id": "c40.0075",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: παρείχετο (1640, p. 289).",
+   "passage": "παρίχετο",
+   "at": [
+    [
+     "n50",
+     866,
+     874
+    ]
+   ],
+   "otherPassage": "παρείχετο",
+   "otherReadings": [
+    [
+     "n50",
+     866,
+     "παρείχετο "
+    ]
+   ],
+   "otherPages": "1640, p. 289",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n322/mode/1up"
+  },
+  {
+   "id": "c40.0076",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: in eo (1640, p. 292).",
+   "passage": "iu ea",
+   "at": [
+    [
+     "n50",
+     3972,
+     3977
+    ]
+   ],
+   "otherPassage": "in eo",
+   "otherReadings": [
+    [
+     "n50",
+     3972,
+     "in eo "
+    ]
+   ],
+   "otherPages": "1640, p. 292",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n325/mode/1up"
+  },
+  {
+   "id": "c40.0077",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: uni (1640, p. 292).",
+   "passage": "unà",
+   "at": [
+    [
+     "n50",
+     3983,
+     3986
+    ]
+   ],
+   "otherPassage": "uni",
+   "otherReadings": [
+    [
+     "n50",
+     3983,
+     "uni "
+    ]
+   ],
+   "otherPages": "1640, p. 292",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n325/mode/1up"
+  },
+  {
+   "id": "c40.0078",
+   "unit": "I.16",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: reptilibus (1640, p. 292).",
+   "passage": "",
+   "otherPassage": "reptilibus",
+   "otherReadings": [
+    [
+     "n50",
+     4003,
+     "reptilibus "
+    ]
+   ],
+   "otherPages": "1640, p. 292",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n325/mode/1up"
+  },
+  {
+   "id": "c40.0079",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: μόνον (1640, p. 295).",
+   "passage": "μοῦνον",
+   "at": [
+    [
+     "n52",
+     1903,
+     1909
+    ]
+   ],
+   "otherPassage": "μόνον",
+   "otherReadings": [
+    [
+     "n52",
+     1903,
+     "μόνον "
+    ]
+   ],
+   "otherPages": "1640, p. 295",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n328/mode/1up"
+  },
+  {
+   "id": "c40.0080",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: quod (1640, p. 297; both OCRs, not read on the page).",
+   "passage": "quem",
+   "at": [
+    [
+     "n52",
+     4123,
+     4127
+    ]
+   ],
+   "otherPassage": "quod",
+   "otherReadings": [
+    [
+     "n52",
+     4123,
+     "quod "
+    ]
+   ],
+   "otherPages": "1640, p. 297",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n330/mode/1up"
+  },
+  {
+   "id": "c40.0081",
+   "unit": "I.16",
+   "placed": true,
+   "type": "moved after 1640",
+   "content": "1640 prints these words in its Addenda at the end of the annotations (1640, p. 580), not in this note. Their wording is not compared word by word.",
+   "passage": "Minyada (quam Milyada",
+   "otherPassage": "",
+   "otherPages": "1640, p. 580",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n615/mode/1up"
+  },
+  {
+   "id": "c40.0082",
+   "unit": "I.16",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 301).",
+   "passage": "arca",
+   "at": [
+    [
+     "n58",
+     681,
+     685
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 301",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n334/mode/1up"
+  },
+  {
+   "id": "c40.0083",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Hammo (1640, p. 301).",
+   "passage": "Hammon",
+   "at": [
+    [
+     "n61",
+     0,
+     6
+    ]
+   ],
+   "otherPassage": "Hammo",
+   "otherReadings": [
+    [
+     "n61",
+     0,
+     "Hammo "
+    ]
+   ],
+   "otherPages": "1640, p. 301",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n334/mode/1up"
+  },
+  {
+   "id": "c40.0084",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Μεσρεί (1640, p. 304).",
+   "passage": "Μεσορὴ",
+   "at": [
+    [
+     "n62",
+     2105,
+     2111
+    ]
+   ],
+   "otherPassage": "Μεσρεί",
+   "otherReadings": [
+    [
+     "n62",
+     2105,
+     "Μεσρεί "
+    ]
+   ],
+   "otherPages": "1640, p. 304",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n337/mode/1up"
+  },
+  {
+   "id": "c40.0085",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Augustinus (1640, p. 305; both OCRs, not read on the page).",
+   "passage": "Augustinum",
+   "at": [
+    [
+     "n62",
+     2654,
+     2664
+    ]
+   ],
+   "otherPassage": "Augustinus",
+   "otherReadings": [
+    [
+     "n62",
+     2654,
+     "Augustinus "
+    ]
+   ],
+   "otherPages": "1640, p. 305",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n338/mode/1up"
+  },
+  {
+   "id": "c40.0086",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: historicis (1640, p. 306).",
+   "passage": "historiis",
+   "at": [
+    [
+     "n62",
+     3356,
+     3365
+    ]
+   ],
+   "otherPassage": "historicis",
+   "otherReadings": [
+    [
+     "n62",
+     3356,
+     "historicis "
+    ]
+   ],
+   "otherPages": "1640, p. 306",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n339/mode/1up"
+  },
+  {
+   "id": "c40.0087",
+   "unit": "I.16",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 306).",
+   "passage": "apud",
+   "at": [
+    [
+     "n62",
+     3424,
+     3428
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 306",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n339/mode/1up"
+  },
+  {
+   "id": "c40.0088",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Strabo Libro (1640, p. 307; both OCRs, not read on the page).",
+   "passage": "lib",
+   "at": [
+    [
+     "n62",
+     4391,
+     4394
+    ]
+   ],
+   "otherPassage": "Strabo Libro",
+   "otherReadings": [
+    [
+     "n62",
+     4391,
+     "Strabo Libro "
+    ]
+   ],
+   "otherPages": "1640, p. 307",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n340/mode/1up"
+  },
+  {
+   "id": "c40.0089",
+   "unit": "I.16",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: Syris (1640, p. 307).",
+   "passage": "",
+   "otherPassage": "Syris",
+   "otherReadings": [
+    [
+     "n62",
+     4674,
+     "Syris "
+    ]
+   ],
+   "otherPages": "1640, p. 307",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n340/mode/1up"
+  },
+  {
+   "id": "c40.0090",
+   "unit": "I.16",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 307).",
+   "passage": "Et",
+   "at": [
+    [
+     "n62",
+     4848,
+     4850
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 307",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n340/mode/1up"
+  },
+  {
+   "id": "c40.0091",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ספר[?] (1640, p. 310).",
+   "passage": "ספרים",
+   "at": [
+    [
+     "n62",
+     6987,
+     6992
+    ]
+   ],
+   "otherPassage": "ספר[?]",
+   "otherReadings": [
+    [
+     "n62",
+     6987,
+     "ספר[?] "
+    ]
+   ],
+   "otherPages": "1640, p. 310",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n343/mode/1up"
+  },
+  {
+   "id": "c40.0092",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Metamorphoseos (1640, p. 310).",
+   "passage": "Metamorphoseon",
+   "at": [
+    [
+     "n63",
+     58,
+     72
+    ]
+   ],
+   "otherPassage": "Metamorphoseos",
+   "otherReadings": [
+    [
+     "n63",
+     58,
+     "Metamorphoseos "
+    ]
+   ],
+   "otherPages": "1640, p. 310",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n343/mode/1up"
+  },
+  {
+   "id": "c40.0093",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: evertere (1640, p. 311).",
+   "passage": "everiére",
+   "at": [
+    [
+     "n63",
+     810,
+     818
+    ]
+   ],
+   "otherPassage": "evertere",
+   "otherReadings": [
+    [
+     "n63",
+     810,
+     "evertere "
+    ]
+   ],
+   "otherPages": "1640, p. 311",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n344/mode/1up"
+  },
+  {
+   "id": "c40.0094",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: περιοικούντων (1640, p. 313).",
+   "passage": "οἰκούντων",
+   "at": [
+    [
+     "n64",
+     162,
+     171
+    ]
+   ],
+   "otherPassage": "περιοικούντων",
+   "otherReadings": [
+    [
+     "n64",
+     162,
+     "περιοικούντων "
+    ]
+   ],
+   "otherPages": "1640, p. 313",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n346/mode/1up"
+  },
+  {
+   "id": "c40.0095",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Μοσαάδα (1640, p. 313).",
+   "passage": "Μασάδα",
+   "at": [
+    [
+     "n65",
+     176,
+     182
+    ]
+   ],
+   "otherPassage": "Μοσαάδα",
+   "otherReadings": [
+    [
+     "n65",
+     176,
+     "Μοσαάδα "
+    ]
+   ],
+   "otherPages": "1640, p. 313",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n346/mode/1up"
+  },
+  {
+   "id": "c40.0096",
+   "unit": "I.16",
+   "placed": true,
+   "type": "mark of doubt in 1724",
+   "content": "1724 marks a doubt here (\"σύρ[?]γγας\"). 1640 reads \"σύραγγας\" (1640, p. 313; read by Claude Opus). Evidence only: 1640 is another print and does not settle the reading of 1724.",
+   "passage": "σύρ[?]γγας",
+   "at": [
+    [
+     "n65",
+     188,
+     198
+    ]
+   ],
+   "otherPassage": "σύραγγας",
+   "otherPages": "1640, p. 313",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n346/mode/1up"
+  },
+  {
+   "id": "c40.0097",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: atra (1640, p. 314).",
+   "passage": "aëra",
+   "at": [
+    [
+     "n66",
+     298,
+     302
+    ]
+   ],
+   "otherPassage": "atra",
+   "otherReadings": [
+    [
+     "n66",
+     298,
+     "atra "
+    ]
+   ],
+   "otherPages": "1640, p. 314",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n347/mode/1up"
+  },
+  {
+   "id": "c40.0098",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ποιεῦντες (1640, p. 316).",
+   "passage": "ποιοῦντες",
+   "at": [
+    [
+     "n69",
+     500,
+     509
+    ]
+   ],
+   "otherPassage": "ποιεῦντες",
+   "otherReadings": [
+    [
+     "n69",
+     500,
+     "ποιεῦντες "
+    ]
+   ],
+   "otherPages": "1640, p. 316",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n349/mode/1up"
+  },
+  {
+   "id": "c40.0099",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: possim (1640, p. 316).",
+   "passage": "possum",
+   "at": [
+    [
+     "n69",
+     1025,
+     1031
+    ]
+   ],
+   "otherPassage": "possim",
+   "otherReadings": [
+    [
+     "n69",
+     1025,
+     "possim "
+    ]
+   ],
+   "otherPages": "1640, p. 316",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n349/mode/1up"
+  },
+  {
+   "id": "c40.0100",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ψωλοὺς (1640, p. 317).",
+   "passage": "ψωλὲς",
+   "at": [
+    [
+     "n69",
+     1810,
+     1815
+    ]
+   ],
+   "otherPassage": "ψωλοὺς",
+   "otherReadings": [
+    [
+     "n69",
+     1810,
+     "ψωλοὺς "
+    ]
+   ],
+   "otherPages": "1640, p. 317",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n350/mode/1up"
+  },
+  {
+   "id": "c40.0101",
+   "unit": "I.16",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: decimo (1640, p. 323; both OCRs, not read on the page).",
+   "passage": "",
+   "otherPassage": "decimo",
+   "otherReadings": [
+    [
+     "n76",
+     1505,
+     "decimo "
+    ]
+   ],
+   "otherPages": "1640, p. 323",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n356/mode/1up"
+  },
+  {
+   "id": "c40.0102",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: πληθήσαντες (1640, p. 325).",
+   "passage": "πληθύσαντες",
+   "at": [
+    [
+     "n81",
+     559,
+     570
+    ]
+   ],
+   "otherPassage": "πληθήσαντες",
+   "otherReadings": [
+    [
+     "n81",
+     559,
+     "πληθήσαντες "
+    ]
+   ],
+   "otherPages": "1640, p. 325",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n358/mode/1up"
+  },
+  {
+   "id": "c40.0103",
+   "unit": "I.16",
+   "placed": true,
+   "type": "mark of doubt in 1724",
+   "content": "1724 marks a doubt here (\"Βαιτυλί[?]ν\"). 1640 reads \"Βαιτυλίων\" (1640, p. 326; read by Claude Opus). Evidence only: 1640 is another print and does not settle the reading of 1724.",
+   "passage": "Βαιτυλί[?]ν",
+   "at": [
+    [
+     "n82",
+     314,
+     325
+    ]
+   ],
+   "otherPassage": "Βαιτυλίων",
+   "otherPages": "1640, p. 326",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n359/mode/1up"
+  },
+  {
+   "id": "c40.0104",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: historiis (1640, p. 330).",
+   "passage": "historicis",
+   "at": [
+    [
+     "n87",
+     127,
+     137
+    ]
+   ],
+   "otherPassage": "historiis",
+   "otherReadings": [
+    [
+     "n87",
+     127,
+     "historiis "
+    ]
+   ],
+   "otherPages": "1640, p. 330",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n363/mode/1up"
+  },
+  {
+   "id": "c40.0105",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ἐξέπεσαν (1640, p. 330).",
+   "passage": "ἐξέπεσεν",
+   "at": [
+    [
+     "n87",
+     322,
+     330
+    ]
+   ],
+   "otherPassage": "ἐξέπεσαν",
+   "otherReadings": [
+    [
+     "n87",
+     322,
+     "ἐξέπεσαν "
+    ]
+   ],
+   "otherPages": "1640, p. 330",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n363/mode/1up"
+  },
+  {
+   "id": "c40.0106",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Is (1640, p. 332).",
+   "passage": "In",
+   "at": [
+    [
+     "n93",
+     18,
+     20
+    ]
+   ],
+   "otherPassage": "Is",
+   "otherReadings": [
+    [
+     "n93",
+     18,
+     "Is "
+    ]
+   ],
+   "otherPages": "1640, p. 332",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n365/mode/1up"
+  },
+  {
+   "id": "c40.0107",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: iis (1640, p. 332).",
+   "passage": "diis",
+   "at": [
+    [
+     "n93",
+     39,
+     43
+    ]
+   ],
+   "otherPassage": "iis",
+   "otherReadings": [
+    [
+     "n93",
+     39,
+     "iis "
+    ]
+   ],
+   "otherPages": "1640, p. 332",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n365/mode/1up"
+  },
+  {
+   "id": "c40.0108",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: contra (1640, p. 335; both OCRs, not read on the page).",
+   "passage": "juxta",
+   "at": [
+    [
+     "n96",
+     31,
+     36
+    ]
+   ],
+   "otherPassage": "contra",
+   "otherReadings": [
+    [
+     "n96",
+     31,
+     "contra "
+    ]
+   ],
+   "otherPages": "1640, p. 335",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n368/mode/1up"
+  },
+  {
+   "id": "c40.0109",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: potestatem (1640, p. 335).",
+   "passage": "potentiam",
+   "at": [
+    [
+     "n97",
+     561,
+     570
+    ]
+   ],
+   "otherPassage": "potestatem",
+   "otherReadings": [
+    [
+     "n97",
+     561,
+     "potestatem "
+    ]
+   ],
+   "otherPages": "1640, p. 335",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n368/mode/1up"
+  },
+  {
+   "id": "c40.0110",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ante (1640, p. 340; both OCRs, not read on the page).",
+   "passage": "post",
+   "at": [
+    [
+     "n103",
+     358,
+     362
+    ]
+   ],
+   "otherPassage": "ante",
+   "otherReadings": [
+    [
+     "n103",
+     358,
+     "ante "
+    ]
+   ],
+   "otherPages": "1640, p. 340",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n373/mode/1up"
+  },
+  {
+   "id": "c40.0111",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Et (1640, p. 342).",
+   "passage": "Germ",
+   "at": [
+    [
+     "n106",
+     16,
+     20
+    ]
+   ],
+   "otherPassage": "Et",
+   "otherReadings": [
+    [
+     "n106",
+     16,
+     "Et "
+    ]
+   ],
+   "otherPages": "1640, p. 342",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n375/mode/1up"
+  },
+  {
+   "id": "c40.0112",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Maccab. cap (1640, p. 343).",
+   "passage": "I Macchab",
+   "at": [
+    [
+     "n112",
+     61,
+     70
+    ]
+   ],
+   "otherPassage": "Maccab. cap",
+   "otherReadings": [
+    [
+     "n112",
+     61,
+     "Maccab. cap "
+    ]
+   ],
+   "otherPages": "1640, p. 343",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n376/mode/1up"
+  },
+  {
+   "id": "c40.0113",
+   "unit": "I.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: aptasset (1640, p. 345).",
+   "passage": "aprasset",
+   "at": [
+    [
+     "n113",
+     1370,
+     1378
+    ]
+   ],
+   "otherPassage": "aptasset",
+   "otherReadings": [
+    [
+     "n113",
+     1370,
+     "aptasset "
+    ]
+   ],
+   "otherPages": "1640, p. 345",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n378/mode/1up"
+  },
+  {
+   "id": "c40.0114",
+   "unit": "I.17",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Ieremia (1640, p. 346).",
+   "passage": "Esaia",
+   "at": [
+    [
+     "n2",
+     58,
+     63
+    ]
+   ],
+   "otherPassage": "Ieremia",
+   "otherReadings": [
+    [
+     "n2",
+     58,
+     "Ieremia "
+    ]
+   ],
+   "otherPages": "1640, p. 346",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n379/mode/1up"
+  },
+  {
+   "id": "c40.0115",
+   "unit": "I.23",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: potestatis (1640, p. 43; both OCRs, not read on the page).",
+   "passage": "potentiæ",
+   "at": [
+    [
+     "t",
+     1731,
+     1739
+    ]
+   ],
+   "otherPassage": "potestatis",
+   "otherReadings": [
+    [
+     "t",
+     1731,
+     "potestatis "
+    ]
+   ],
+   "otherPages": "1640, p. 43",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n60/mode/1up"
+  },
+  {
+   "id": "c40.0116",
+   "unit": "I.24",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: natura mortalis (1640, p. 359).",
+   "passage": "naturæ mortali",
+   "at": [
+    [
+     "n0",
+     159,
+     173
+    ]
+   ],
+   "otherPassage": "natura mortalis",
+   "otherReadings": [
+    [
+     "n0",
+     159,
+     "natura mortalis "
+    ]
+   ],
+   "otherPages": "1640, p. 359",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n392/mode/1up"
+  },
+  {
+   "id": "c40.0117",
+   "unit": "II.2",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: scribitur (1640, p. 363).",
+   "passage": "scribitut",
+   "at": [
+    [
+     "n0",
+     40,
+     49
+    ]
+   ],
+   "otherPassage": "scribitur",
+   "otherReadings": [
+    [
+     "n0",
+     40,
+     "scribitur "
+    ]
+   ],
+   "otherPages": "1640, p. 363",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n396/mode/1up"
+  },
+  {
+   "id": "c40.0118",
+   "unit": "II.2",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Pilato (1640, p. 364).",
+   "passage": "Pilatio",
+   "at": [
+    [
+     "n1",
+     789,
+     796
+    ]
+   ],
+   "otherPassage": "Pilato",
+   "otherReadings": [
+    [
+     "n1",
+     789,
+     "Pilato "
+    ]
+   ],
+   "otherPages": "1640, p. 364",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n397/mode/1up"
+  },
+  {
+   "id": "c40.0119",
+   "unit": "II.2",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (8 words; 1640, p. 365).",
+   "passage": "Jesum Hierosolymis occisum agnoscit Benjaminus Tudelensis in Itinerario",
+   "at": [
+    [
+     "n3",
+     58,
+     129
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 365",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n398/mode/1up"
+  },
+  {
+   "id": "c40.0120",
+   "unit": "II.5",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: fatentur (1640, p. 367).",
+   "passage": "fateantur",
+   "at": [
+    [
+     "n2",
+     41,
+     50
+    ]
+   ],
+   "otherPassage": "fatentur",
+   "otherReadings": [
+    [
+     "n2",
+     41,
+     "fatentur "
+    ]
+   ],
+   "otherPages": "1640, p. 367",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n400/mode/1up"
+  },
+  {
+   "id": "c40.0121",
+   "unit": "II.5",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: agnoscit (1640, p. 367).",
+   "passage": "agnovit",
+   "at": [
+    [
+     "n5",
+     16,
+     23
+    ]
+   ],
+   "otherPassage": "agnoscit",
+   "otherReadings": [
+    [
+     "n5",
+     16,
+     "agnoscit "
+    ]
+   ],
+   "otherPages": "1640, p. 367",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n400/mode/1up"
+  },
+  {
+   "id": "c40.0122",
+   "unit": "II.6",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ita (1640, p. 52).",
+   "passage": "ista",
+   "at": [
+    [
+     "t",
+     349,
+     353
+    ]
+   ],
+   "otherPassage": "ita",
+   "otherReadings": [
+    [
+     "t",
+     349,
+     "ita "
+    ]
+   ],
+   "otherPages": "1640, p. 52",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n69/mode/1up"
+  },
+  {
+   "id": "c40.0123",
+   "unit": "II.6",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: crediderunt. Si non credidissent veram, imò (1640, p. 54).",
+   "passage": "crederunt",
+   "at": [
+    [
+     "t",
+     2419,
+     2428
+    ]
+   ],
+   "otherPassage": "crediderunt. Si non credidissent veram, imò",
+   "otherReadings": [
+    [
+     "t",
+     2419,
+     "crediderunt. Si non credidissent veram, imò "
+    ]
+   ],
+   "otherPages": "1640, p. 54",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n71/mode/1up"
+  },
+  {
+   "id": "c40.0124",
+   "unit": "II.6",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Rursum (1640, p. 55; both OCRs, not read on the page).",
+   "passage": "Rursus",
+   "at": [
+    [
+     "t",
+     3129,
+     3135
+    ]
+   ],
+   "otherPassage": "Rursum",
+   "otherReadings": [
+    [
+     "t",
+     3129,
+     "Rursum "
+    ]
+   ],
+   "otherPages": "1640, p. 55",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n72/mode/1up"
+  },
+  {
+   "id": "c40.0125",
+   "unit": "II.6",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: Timoth. II. (1640, p. 370).",
+   "passage": "",
+   "otherPassage": "Timoth. II.",
+   "otherReadings": [
+    [
+     "n4",
+     287,
+     "Timoth. II. "
+    ]
+   ],
+   "otherPages": "1640, p. 370",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n403/mode/1up"
+  },
+  {
+   "id": "c40.0126",
+   "unit": "II.7",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ἀδύνατον (1640, p. 370).",
+   "passage": "ἐδύνατον",
+   "at": [
+    [
+     "n0",
+     145,
+     153
+    ]
+   ],
+   "otherPassage": "ἀδύνατον",
+   "otherReadings": [
+    [
+     "n0",
+     145,
+     "ἀδύνατον "
+    ]
+   ],
+   "otherPages": "1640, p. 370",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n403/mode/1up"
+  },
+  {
+   "id": "c40.0127",
+   "unit": "II.7",
+   "placed": true,
+   "type": "mark of doubt in 1724",
+   "content": "1724 marks a doubt here (\"Re[?]urgent\"). 1640 reads \"Resurgent\" (1640, p. 371; read by Claude Sonnet). Evidence only: 1640 is another print and does not settle the reading of 1724.",
+   "passage": "Re[?]urgent",
+   "at": [
+    [
+     "n0",
+     947,
+     958
+    ]
+   ],
+   "otherPassage": "Resurgent",
+   "otherPages": "1640, p. 371",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n404/mode/1up"
+  },
+  {
+   "id": "c40.0128",
+   "unit": "II.8",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: tum (1640, p. 58).",
+   "passage": "cum",
+   "at": [
+    [
+     "t",
+     249,
+     252
+    ]
+   ],
+   "otherPassage": "tum",
+   "otherReadings": [
+    [
+     "t",
+     249,
+     "tum "
+    ]
+   ],
+   "otherPages": "1640, p. 58",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n75/mode/1up"
+  },
+  {
+   "id": "c40.0129",
+   "unit": "II.9",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: proiicerent (1640, p. 59).",
+   "passage": "projecerint",
+   "at": [
+    [
+     "t",
+     602,
+     613
+    ]
+   ],
+   "otherPassage": "proiicerent",
+   "otherReadings": [
+    [
+     "t",
+     602,
+     "proiicerent "
+    ]
+   ],
+   "otherPages": "1640, p. 59",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n76/mode/1up"
+  },
+  {
+   "id": "c40.0130",
+   "unit": "II.9",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 60).",
+   "passage": "de",
+   "at": [
+    [
+     "t",
+     1010,
+     1012
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 60",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n77/mode/1up"
+  },
+  {
+   "id": "c40.0131",
+   "unit": "II.9",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: censum (1640, p. 61).",
+   "passage": "sensum",
+   "at": [
+    [
+     "t",
+     1996,
+     2002
+    ]
+   ],
+   "otherPassage": "censum",
+   "otherReadings": [
+    [
+     "t",
+     1996,
+     "censum "
+    ]
+   ],
+   "otherPages": "1640, p. 61",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n78/mode/1up"
+  },
+  {
+   "id": "c40.0132",
+   "unit": "II.9",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: proiicerent (1640, p. 373).",
+   "passage": "projecerint",
+   "at": [
+    [
+     "n1",
+     59,
+     70
+    ]
+   ],
+   "otherPassage": "proiicerent",
+   "otherReadings": [
+    [
+     "n1",
+     59,
+     "proiicerent "
+    ]
+   ],
+   "otherPages": "1640, p. 373",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n406/mode/1up"
+  },
+  {
+   "id": "c40.0133",
+   "unit": "II.9",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Lucae (1640, p. 373).",
+   "passage": "Lucas",
+   "at": [
+    [
+     "n1",
+     89,
+     94
+    ]
+   ],
+   "otherPassage": "Lucae",
+   "otherReadings": [
+    [
+     "n1",
+     89,
+     "Lucae "
+    ]
+   ],
+   "otherPages": "1640, p. 373",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n406/mode/1up"
+  },
+  {
+   "id": "c40.0134",
+   "unit": "II.9",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: eisdem (1640, p. 373).",
+   "passage": "iisdem",
+   "at": [
+    [
+     "n1",
+     265,
+     271
+    ]
+   ],
+   "otherPassage": "eisdem",
+   "otherReadings": [
+    [
+     "n1",
+     265,
+     "eisdem "
+    ]
+   ],
+   "otherPages": "1640, p. 373",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n406/mode/1up"
+  },
+  {
+   "id": "c40.0135",
+   "unit": "II.9",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 373).",
+   "passage": "ex",
+   "at": [
+    [
+     "n3",
+     3,
+     5
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 373",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n406/mode/1up"
+  },
+  {
+   "id": "c40.0136",
+   "unit": "II.9",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: scitis (1640, p. 374).",
+   "passage": "sciatis",
+   "at": [
+    [
+     "n3",
+     160,
+     167
+    ]
+   ],
+   "otherPassage": "scitis",
+   "otherReadings": [
+    [
+     "n3",
+     160,
+     "scitis "
+    ]
+   ],
+   "otherPages": "1640, p. 374",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n407/mode/1up"
+  },
+  {
+   "id": "c40.0137",
+   "unit": "II.10",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: aliquid (1640, p. 64; both OCRs, not read on the page).",
+   "passage": "aliud",
+   "at": [
+    [
+     "t",
+     1612,
+     1617
+    ]
+   ],
+   "otherPassage": "aliquid",
+   "otherReadings": [
+    [
+     "t",
+     1612,
+     "aliquid "
+    ]
+   ],
+   "otherPages": "1640, p. 64",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n81/mode/1up"
+  },
+  {
+   "id": "c40.0138",
+   "unit": "II.10",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ubi (1640, p. 378; both OCRs, not read on the page).",
+   "passage": "qui",
+   "at": [
+    [
+     "n1",
+     678,
+     681
+    ]
+   ],
+   "otherPassage": "ubi",
+   "otherReadings": [
+    [
+     "n1",
+     678,
+     "ubi "
+    ]
+   ],
+   "otherPages": "1640, p. 378",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n413/mode/1up"
+  },
+  {
+   "id": "c40.0139",
+   "unit": "II.10",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: primo (1640, p. 379; both OCRs, not read on the page).",
+   "passage": "primum",
+   "at": [
+    [
+     "n2",
+     919,
+     925
+    ]
+   ],
+   "otherPassage": "primo",
+   "otherReadings": [
+    [
+     "n2",
+     919,
+     "primo "
+    ]
+   ],
+   "otherPages": "1640, p. 379",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n412/mode/1up"
+  },
+  {
+   "id": "c40.0140",
+   "unit": "II.11",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: tum (1640, p. 65).",
+   "passage": "cum",
+   "at": [
+    [
+     "t",
+     137,
+     140
+    ]
+   ],
+   "otherPassage": "tum",
+   "otherReadings": [
+    [
+     "t",
+     137,
+     "tum "
+    ]
+   ],
+   "otherPages": "1640, p. 65",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n82/mode/1up"
+  },
+  {
+   "id": "c40.0141",
+   "unit": "II.11",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: tum (1640, p. 67).",
+   "passage": "cum",
+   "at": [
+    [
+     "t",
+     2218,
+     2221
+    ]
+   ],
+   "otherPassage": "tum",
+   "otherReadings": [
+    [
+     "t",
+     2218,
+     "tum "
+    ]
+   ],
+   "otherPages": "1640, p. 67",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n84/mode/1up"
+  },
+  {
+   "id": "c40.0142",
+   "unit": "II.11",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: II. (1640, p. 384).",
+   "passage": "",
+   "otherPassage": "II.",
+   "otherReadings": [
+    [
+     "n9",
+     45,
+     "II. "
+    ]
+   ],
+   "otherPages": "1640, p. 384",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n419/mode/1up"
+  },
+  {
+   "id": "c40.0143",
+   "unit": "II.11",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 384).",
+   "passage": "II",
+   "at": [
+    [
+     "n9",
+     50,
+     52
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 384",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n419/mode/1up"
+  },
+  {
+   "id": "c40.0144",
+   "unit": "II.11",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: tum (1640, p. 386).",
+   "passage": "cum",
+   "at": [
+    [
+     "n20",
+     14,
+     17
+    ]
+   ],
+   "otherPassage": "tum",
+   "otherReadings": [
+    [
+     "n20",
+     14,
+     "tum "
+    ]
+   ],
+   "otherPages": "1640, p. 386",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n421/mode/1up"
+  },
+  {
+   "id": "c40.0145",
+   "unit": "II.12",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: eos (1640, p. 392).",
+   "passage": "eis",
+   "at": [
+    [
+     "n11",
+     228,
+     231
+    ]
+   ],
+   "otherPassage": "eos",
+   "otherReadings": [
+    [
+     "n11",
+     228,
+     "eos "
+    ]
+   ],
+   "otherPages": "1640, p. 392",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n427/mode/1up"
+  },
+  {
+   "id": "c40.0146",
+   "unit": "II.14",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 400).",
+   "passage": "ac",
+   "at": [
+    [
+     "n12",
+     81,
+     83
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 400",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n435/mode/1up"
+  },
+  {
+   "id": "c40.0147",
+   "unit": "II.16",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: hoc (1640, p. 402; both OCRs, not read on the page).",
+   "passage": "",
+   "otherPassage": "hoc",
+   "otherReadings": [
+    [
+     "n11",
+     91,
+     "hoc "
+    ]
+   ],
+   "otherPages": "1640, p. 402",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n437/mode/1up"
+  },
+  {
+   "id": "c40.0148",
+   "unit": "II.17",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Quod (1640, p. 77; both OCRs, not read on the page).",
+   "passage": "Quid",
+   "at": [
+    [
+     "t",
+     880,
+     884
+    ]
+   ],
+   "otherPassage": "Quod",
+   "otherReadings": [
+    [
+     "t",
+     880,
+     "Quod "
+    ]
+   ],
+   "otherPages": "1640, p. 77",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n94/mode/1up"
+  },
+  {
+   "id": "c40.0149",
+   "unit": "II.18",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: in (1640, p. 79).",
+   "passage": "",
+   "otherPassage": "in",
+   "otherReadings": [
+    [
+     "t",
+     1194,
+     "in "
+    ]
+   ],
+   "otherPages": "1640, p. 79",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n96/mode/1up"
+  },
+  {
+   "id": "c40.0150",
+   "unit": "II.18",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 79).",
+   "passage": "in",
+   "at": [
+    [
+     "t",
+     1201,
+     1203
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 79",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n96/mode/1up"
+  },
+  {
+   "id": "c40.0151",
+   "unit": "II.18",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: quaedam provênit (1640, p. 404).",
+   "passage": "quadam prevenit",
+   "at": [
+    [
+     "n6",
+     542,
+     557
+    ]
+   ],
+   "otherPassage": "quaedam provênit",
+   "otherReadings": [
+    [
+     "n6",
+     542,
+     "quaedam provênit "
+    ]
+   ],
+   "otherPages": "1640, p. 404",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n439/mode/1up"
+  },
+  {
+   "id": "c40.0152",
+   "unit": "II.18",
+   "placed": true,
+   "type": "mark of doubt in 1724",
+   "content": "1724 marks a doubt here (\"I[?]I.\"). 1640 reads \"III.\" (1640, p. 408; read by Claude Opus). Evidence only: 1640 is another print and does not settle the reading of 1724.",
+   "passage": "I[?]I",
+   "at": [
+    [
+     "n23",
+     46,
+     51
+    ]
+   ],
+   "otherPassage": "III.",
+   "otherPages": "1640, p. 408",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n443/mode/1up"
+  },
+  {
+   "id": "c40.0153",
+   "unit": "II.18",
+   "placed": true,
+   "type": "moved after 1640",
+   "content": "1640 prints these words in its Addenda at the end of the annotations (1640, p. 581), not in this note. Their wording is not compared word by word.",
+   "passage": "etiam nunc monstratur",
+   "otherPassage": "",
+   "otherPages": "1640, p. 581",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n616/mode/1up"
+  },
+  {
+   "id": "c40.0154",
+   "unit": "II.18",
+   "placed": true,
+   "type": "mark of doubt in 1724",
+   "content": "1724 marks a doubt here (\"[Germanorum?]\"). 1640 reads \"Germanorum\" (1640, p. 411; read by Claude Sonnet). Evidence only: 1640 is another print and does not settle the reading of 1724.",
+   "passage": "[Germanorum?]",
+   "at": [
+    [
+     "n35",
+     608,
+     621
+    ]
+   ],
+   "otherPassage": "Germanorum",
+   "otherPages": "1640, p. 411",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n446/mode/1up"
+  },
+  {
+   "id": "c40.0155",
+   "unit": "II.18",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Phrygas (1640, p. 413).",
+   "passage": "Phrygia",
+   "at": [
+    [
+     "n36",
+     1326,
+     1333
+    ]
+   ],
+   "otherPassage": "Phrygas",
+   "otherReadings": [
+    [
+     "n36",
+     1326,
+     "Phrygas "
+    ]
+   ],
+   "otherPages": "1640, p. 413",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n448/mode/1up"
+  },
+  {
+   "id": "c40.0156",
+   "unit": "II.18",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ἀπολαύοισιν (1640, p. 414).",
+   "passage": "ἀπολαύουσιν",
+   "at": [
+    [
+     "n36",
+     2057,
+     2068
+    ]
+   ],
+   "otherPassage": "ἀπολαύοισιν",
+   "otherReadings": [
+    [
+     "n36",
+     2057,
+     "ἀπολαύοισιν "
+    ]
+   ],
+   "otherPages": "1640, p. 414",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n449/mode/1up"
+  },
+  {
+   "id": "c40.0157",
+   "unit": "II.18",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: τὴν (1640, p. 415).",
+   "passage": "",
+   "otherPassage": "τὴν",
+   "otherReadings": [
+    [
+     "n36",
+     3571,
+     "τὴν "
+    ]
+   ],
+   "otherPages": "1640, p. 415",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n450/mode/1up"
+  },
+  {
+   "id": "c40.0158",
+   "unit": "II.18",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: τῆς (1640, p. 415).",
+   "passage": "τ'",
+   "at": [
+    [
+     "n36",
+     3672,
+     3674
+    ]
+   ],
+   "otherPassage": "τῆς",
+   "otherReadings": [
+    [
+     "n36",
+     3672,
+     "τῆς "
+    ]
+   ],
+   "otherPages": "1640, p. 415",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n450/mode/1up"
+  },
+  {
+   "id": "c40.0159",
+   "unit": "II.18",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ἐμπιστευθείσης (1640, p. 415).",
+   "passage": "ἐμπιστωθείσης",
+   "at": [
+    [
+     "n36",
+     3675,
+     3688
+    ]
+   ],
+   "otherPassage": "ἐμπιστευθείσης",
+   "otherReadings": [
+    [
+     "n36",
+     3675,
+     "ἐμπιστευθείσης "
+    ]
+   ],
+   "otherPages": "1640, p. 415",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n450/mode/1up"
+  },
+  {
+   "id": "c40.0160",
+   "unit": "II.18",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: τὸν (1640, p. 415).",
+   "passage": "τῶν",
+   "at": [
+    [
+     "n36",
+     3714,
+     3717
+    ]
+   ],
+   "otherPassage": "τὸν",
+   "otherReadings": [
+    [
+     "n36",
+     3714,
+     "τὸν "
+    ]
+   ],
+   "otherPages": "1640, p. 415",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n450/mode/1up"
+  },
+  {
+   "id": "c40.0161",
+   "unit": "II.18",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ὅρον (1640, p. 415).",
+   "passage": "ὅρων",
+   "at": [
+    [
+     "n36",
+     3718,
+     3722
+    ]
+   ],
+   "otherPassage": "ὅρον",
+   "otherReadings": [
+    [
+     "n36",
+     3718,
+     "ὅρον "
+    ]
+   ],
+   "otherPages": "1640, p. 415",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n450/mode/1up"
+  },
+  {
+   "id": "c40.0162",
+   "unit": "II.19",
+   "placed": true,
+   "type": "mark of doubt in 1724",
+   "content": "1724 marks a doubt here (\"[est?]\"). 1640 reads \"est\" (1640, p. 86; read by Claude Sonnet). Evidence only: 1640 is another print and does not settle the reading of 1724.",
+   "passage": "[est?]",
+   "at": [
+    [
+     "t",
+     1973,
+     1979
+    ]
+   ],
+   "otherPassage": "est",
+   "otherPages": "1640, p. 86",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n103/mode/1up"
+  },
+  {
+   "id": "c40.0163",
+   "unit": "II.19",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: parêre (1640, p. 88).",
+   "passage": "patere",
+   "at": [
+    [
+     "t",
+     4095,
+     4101
+    ]
+   ],
+   "otherPassage": "parêre",
+   "otherReadings": [
+    [
+     "t",
+     4095,
+     "parêre "
+    ]
+   ],
+   "otherPages": "1640, p. 88",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n105/mode/1up"
+  },
+  {
+   "id": "c40.0164",
+   "unit": "II.19",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: aliter (1640, p. 408).",
+   "passage": "",
+   "otherPassage": "aliter",
+   "otherReadings": [
+    [
+     "n3",
+     8,
+     "aliter "
+    ]
+   ],
+   "otherPages": "1640, p. 408",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n453/mode/1up"
+  },
+  {
+   "id": "c40.0165",
+   "unit": "II.19",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 408).",
+   "passage": "aliter",
+   "at": [
+    [
+     "n3",
+     13,
+     19
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 408",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n453/mode/1up"
+  },
+  {
+   "id": "c40.0166",
+   "unit": "III.5",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: sequetur (1640, p. 95).",
+   "passage": "sequitur",
+   "at": [
+    [
+     "t",
+     231,
+     239
+    ]
+   ],
+   "otherPassage": "sequetur",
+   "otherReadings": [
+    [
+     "t",
+     231,
+     "sequetur "
+    ]
+   ],
+   "otherPages": "1640, p. 95",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n112/mode/1up"
+  },
+  {
+   "id": "c40.0167",
+   "unit": "III.6",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ipsis (1640, p. 98).",
+   "passage": "ipsius",
+   "at": [
+    [
+     "t",
+     1023,
+     1029
+    ]
+   ],
+   "otherPassage": "ipsis",
+   "otherReadings": [
+    [
+     "t",
+     1023,
+     "ipsis "
+    ]
+   ],
+   "otherPages": "1640, p. 98",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n115/mode/1up"
+  },
+  {
+   "id": "c40.0168",
+   "unit": "III.6",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 412).",
+   "passage": "nissima",
+   "at": [
+    [
+     "n0",
+     36,
+     43
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 412",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n457/mode/1up"
+  },
+  {
+   "id": "c40.0169",
+   "unit": "III.12",
+   "placed": true,
+   "type": "mark of doubt in 1724",
+   "content": "1724 marks a doubt here (\"[Habet?]\"). 1640 reads \"Habet\" (1640, p. 418; read by Claude Sonnet). Evidence only: 1640 is another print and does not settle the reading of 1724.",
+   "passage": "[Habet?]",
+   "at": [
+    [
+     "n2",
+     84,
+     92
+    ]
+   ],
+   "otherPassage": "Habet",
+   "otherPages": "1640, p. 418",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n463/mode/1up"
+  },
+  {
+   "id": "c40.0170",
+   "unit": "III.12",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: legibus (1640, p. 418).",
+   "passage": "leges",
+   "at": [
+    [
+     "n4",
+     15,
+     20
+    ]
+   ],
+   "otherPassage": "legibus",
+   "otherReadings": [
+    [
+     "n4",
+     15,
+     "legibus "
+    ]
+   ],
+   "otherPages": "1640, p. 418",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n463/mode/1up"
+  },
+  {
+   "id": "c40.0171",
+   "unit": "III.13",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: tum (1640, p. 419).",
+   "passage": "cum",
+   "at": [
+    [
+     "n0",
+     51,
+     54
+    ]
+   ],
+   "otherPassage": "tum",
+   "otherReadings": [
+    [
+     "n0",
+     51,
+     "tum "
+    ]
+   ],
+   "otherPages": "1640, p. 419",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n464/mode/1up"
+  },
+  {
+   "id": "c40.0172",
+   "unit": "III.13",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: dicit (1640, p. 420; both OCRs, not read on the page).",
+   "passage": "docet",
+   "at": [
+    [
+     "n6",
+     130,
+     135
+    ]
+   ],
+   "otherPassage": "dicit",
+   "otherReadings": [
+    [
+     "n6",
+     130,
+     "dicit "
+    ]
+   ],
+   "otherPages": "1640, p. 420",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n465/mode/1up"
+  },
+  {
+   "id": "c40.0173",
+   "unit": "III.14",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: confirmant (1640, p. 110).",
+   "passage": "confirmat",
+   "at": [
+    [
+     "t",
+     326,
+     335
+    ]
+   ],
+   "otherPassage": "confirmant",
+   "otherReadings": [
+    [
+     "t",
+     326,
+     "confirmant "
+    ]
+   ],
+   "otherPages": "1640, p. 110",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n127/mode/1up"
+  },
+  {
+   "id": "c40.0174",
+   "unit": "III.14",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: magna (1640, p. 421; both OCRs, not read on the page).",
+   "passage": "maxima",
+   "at": [
+    [
+     "n0",
+     331,
+     337
+    ]
+   ],
+   "otherPassage": "magna",
+   "otherReadings": [
+    [
+     "n0",
+     331,
+     "magna "
+    ]
+   ],
+   "otherPages": "1640, p. 421",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n466/mode/1up"
+  },
+  {
+   "id": "c40.0175",
+   "unit": "III.15",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Christianum (1640, p. 113; both OCRs, not read on the page).",
+   "passage": "Christianorum",
+   "at": [
+    [
+     "t",
+     2033,
+     2046
+    ]
+   ],
+   "otherPassage": "Christianum",
+   "otherReadings": [
+    [
+     "t",
+     2033,
+     "Christianum "
+    ]
+   ],
+   "otherPages": "1640, p. 113",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n130/mode/1up"
+  },
+  {
+   "id": "c40.0176",
+   "unit": "III.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: attigimus (1640, p. 117).",
+   "passage": "attulimus",
+   "at": [
+    [
+     "t",
+     1159,
+     1168
+    ]
+   ],
+   "otherPassage": "attigimus",
+   "otherReadings": [
+    [
+     "t",
+     1159,
+     "attigimus "
+    ]
+   ],
+   "otherPages": "1640, p. 117",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n134/mode/1up"
+  },
+  {
+   "id": "c40.0177",
+   "unit": "III.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: summam (1640, p. 118).",
+   "passage": "summum",
+   "at": [
+    [
+     "t",
+     2601,
+     2607
+    ]
+   ],
+   "otherPassage": "summam",
+   "otherReadings": [
+    [
+     "t",
+     2601,
+     "summam "
+    ]
+   ],
+   "otherPages": "1640, p. 118",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n135/mode/1up"
+  },
+  {
+   "id": "c40.0178",
+   "unit": "III.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: putatur (1640, p. 438).",
+   "passage": "computatur",
+   "at": [
+    [
+     "n0",
+     2781,
+     2791
+    ]
+   ],
+   "otherPassage": "putatur",
+   "otherReadings": [
+    [
+     "n0",
+     2781,
+     "putatur "
+    ]
+   ],
+   "otherPages": "1640, p. 438",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n473/mode/1up"
+  },
+  {
+   "id": "c40.0179",
+   "unit": "III.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Sacerdos (1640, p. 438).",
+   "passage": "Saerdos",
+   "at": [
+    [
+     "n0",
+     3314,
+     3321
+    ]
+   ],
+   "otherPassage": "Sacerdos",
+   "otherReadings": [
+    [
+     "n0",
+     3314,
+     "Sacerdos "
+    ]
+   ],
+   "otherPages": "1640, p. 438",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n473/mode/1up"
+  },
+  {
+   "id": "c40.0180",
+   "unit": "III.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: tum (1640, p. 448).",
+   "passage": "cum",
+   "at": [
+    [
+     "n1",
+     3102,
+     3105
+    ]
+   ],
+   "otherPassage": "tum",
+   "otherReadings": [
+    [
+     "n1",
+     3102,
+     "tum "
+    ]
+   ],
+   "otherPages": "1640, p. 448",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n483/mode/1up"
+  },
+  {
+   "id": "c40.0181",
+   "unit": "III.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: tum (1640, p. 453).",
+   "passage": "cum",
+   "at": [
+    [
+     "n1",
+     5672,
+     5675
+    ]
+   ],
+   "otherPassage": "tum",
+   "otherReadings": [
+    [
+     "n1",
+     5672,
+     "tum "
+    ]
+   ],
+   "otherPages": "1640, p. 453",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n488/mode/1up"
+  },
+  {
+   "id": "c40.0182",
+   "unit": "III.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: tum (1640, p. 453).",
+   "passage": "cum",
+   "at": [
+    [
+     "n1",
+     5775,
+     5778
+    ]
+   ],
+   "otherPassage": "tum",
+   "otherReadings": [
+    [
+     "n1",
+     5775,
+     "tum "
+    ]
+   ],
+   "otherPages": "1640, p. 453",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n488/mode/1up"
+  },
+  {
+   "id": "c40.0183",
+   "unit": "III.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: liberis (1640, p. 454).",
+   "passage": "libris",
+   "at": [
+    [
+     "n1",
+     6537,
+     6543
+    ]
+   ],
+   "otherPassage": "liberis",
+   "otherReadings": [
+    [
+     "n1",
+     6537,
+     "liberis "
+    ]
+   ],
+   "otherPages": "1640, p. 454",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n489/mode/1up"
+  },
+  {
+   "id": "c40.0184",
+   "unit": "III.16",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (7 words; 1640, p. 455).",
+   "passage": "Berosus non minus, quam Hebræi libri, meminerat",
+   "at": [
+    [
+     "n2",
+     28,
+     75
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 455",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n490/mode/1up"
+  },
+  {
+   "id": "c40.0185",
+   "unit": "III.16",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: ac (1640, p. 456).",
+   "passage": "",
+   "otherPassage": "ac",
+   "otherReadings": [
+    [
+     "n2",
+     238,
+     "ac "
+    ]
+   ],
+   "otherPages": "1640, p. 456",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n491/mode/1up"
+  },
+  {
+   "id": "c40.0186",
+   "unit": "III.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Nabonnidum (1640, p. 458).",
+   "passage": "Nabannidachum",
+   "at": [
+    [
+     "n2",
+     2129,
+     2142
+    ]
+   ],
+   "otherPassage": "Nabonnidum",
+   "otherReadings": [
+    [
+     "n2",
+     2129,
+     "Nabonnidum "
+    ]
+   ],
+   "otherPages": "1640, p. 458",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n493/mode/1up"
+  },
+  {
+   "id": "c40.0187",
+   "unit": "III.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: LI (1640, p. 459).",
+   "passage": "II",
+   "at": [
+    [
+     "n2",
+     2872,
+     2874
+    ]
+   ],
+   "otherPassage": "LI",
+   "otherReadings": [
+    [
+     "n2",
+     2872,
+     "LI "
+    ]
+   ],
+   "otherPages": "1640, p. 459",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n494/mode/1up"
+  },
+  {
+   "id": "c40.0188",
+   "unit": "III.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: numero (1640, p. 463).",
+   "passage": "nam multò",
+   "at": [
+    [
+     "n16",
+     33,
+     42
+    ]
+   ],
+   "otherPassage": "numero",
+   "otherReadings": [
+    [
+     "n16",
+     33,
+     "numero "
+    ]
+   ],
+   "otherPages": "1640, p. 463",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n498/mode/1up"
+  },
+  {
+   "id": "c40.0189",
+   "unit": "III.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ut (1640, p. 463).",
+   "passage": "ac veluti",
+   "at": [
+    [
+     "n16",
+     57,
+     66
+    ]
+   ],
+   "otherPassage": "ut",
+   "otherReadings": [
+    [
+     "n16",
+     57,
+     "ut "
+    ]
+   ],
+   "otherPages": "1640, p. 463",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n498/mode/1up"
+  },
+  {
+   "id": "c40.0190",
+   "unit": "III.16",
+   "placed": true,
+   "type": "mark of doubt in 1724",
+   "content": "1724 marks a doubt here (\"[Hebræas?]\"). 1640 reads \"Hebraeas\" (1640, p. 465; read by Claude Sonnet). Evidence only: 1640 is another print and does not settle the reading of 1724.",
+   "passage": "[Hebræas?]",
+   "at": [
+    [
+     "n23",
+     6,
+     16
+    ]
+   ],
+   "otherPassage": "Hebraeas",
+   "otherPages": "1640, p. 465",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n500/mode/1up"
+  },
+  {
+   "id": "c40.0191",
+   "unit": "IV.1",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: contineat (1640, p. 121).",
+   "passage": "continet",
+   "at": [
+    [
+     "t",
+     469,
+     477
+    ]
+   ],
+   "otherPassage": "contineat",
+   "otherReadings": [
+    [
+     "t",
+     469,
+     "contineat "
+    ]
+   ],
+   "otherPages": "1640, p. 121",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n138/mode/1up"
+  },
+  {
+   "id": "c40.0192",
+   "unit": "IV.1",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: soleant (1640, p. 122).",
+   "passage": "solent",
+   "at": [
+    [
+     "t",
+     729,
+     735
+    ]
+   ],
+   "otherPassage": "soleant",
+   "otherReadings": [
+    [
+     "t",
+     729,
+     "soleant "
+    ]
+   ],
+   "otherPages": "1640, p. 122",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n139/mode/1up"
+  },
+  {
+   "id": "c40.0193",
+   "unit": "IV.1",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 122).",
+   "passage": "credimus",
+   "at": [
+    [
+     "t",
+     762,
+     770
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 122",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n139/mode/1up"
+  },
+  {
+   "id": "c40.0194",
+   "unit": "IV.2",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ratio exigit (1640, p. 123).",
+   "passage": "rationem exigere",
+   "at": [
+    [
+     "t",
+     431,
+     447
+    ]
+   ],
+   "otherPassage": "ratio exigit",
+   "otherReadings": [
+    [
+     "t",
+     431,
+     "ratio exigit "
+    ]
+   ],
+   "otherPages": "1640, p. 123",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n140/mode/1up"
+  },
+  {
+   "id": "c40.0195",
+   "unit": "IV.2",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Si (1640, p. 469).",
+   "passage": "Sic",
+   "at": [
+    [
+     "n0",
+     2133,
+     2136
+    ]
+   ],
+   "otherPassage": "Si",
+   "otherReadings": [
+    [
+     "n0",
+     2133,
+     "Si "
+    ]
+   ],
+   "otherPages": "1640, p. 469",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n504/mode/1up"
+  },
+  {
+   "id": "c40.0196",
+   "unit": "IV.4",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: hominibus (1640, p. 127).",
+   "passage": "hominibu",
+   "at": [
+    [
+     "t",
+     400,
+     408
+    ]
+   ],
+   "otherPassage": "hominibus",
+   "otherReadings": [
+    [
+     "t",
+     400,
+     "hominibus "
+    ]
+   ],
+   "otherPages": "1640, p. 127",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n144/mode/1up"
+  },
+  {
+   "id": "c40.0197",
+   "unit": "IV.5",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ne (1640, p. 127).",
+   "passage": "nec",
+   "at": [
+    [
+     "t",
+     90,
+     93
+    ]
+   ],
+   "otherPassage": "ne",
+   "otherReadings": [
+    [
+     "t",
+     90,
+     "ne "
+    ]
+   ],
+   "otherPages": "1640, p. 127",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n144/mode/1up"
+  },
+  {
+   "id": "c40.0198",
+   "unit": "IV.6",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ἄλλοι (1640, p. 472).",
+   "passage": "ἄλλα",
+   "at": [
+    [
+     "n0",
+     142,
+     146
+    ]
+   ],
+   "otherPassage": "ἄλλοι",
+   "otherReadings": [
+    [
+     "n0",
+     142,
+     "ἄλλοι "
+    ]
+   ],
+   "otherPages": "1640, p. 472",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n507/mode/1up"
+  },
+  {
+   "id": "c40.0199",
+   "unit": "IV.6",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: leones (1640, p. 472).",
+   "passage": "",
+   "otherPassage": "leones",
+   "otherReadings": [
+    [
+     "n0",
+     221,
+     "leones "
+    ]
+   ],
+   "otherPages": "1640, p. 472",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n507/mode/1up"
+  },
+  {
+   "id": "c40.0200",
+   "unit": "IV.6",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 472).",
+   "passage": "leones",
+   "at": [
+    [
+     "n0",
+     228,
+     234
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 472",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n507/mode/1up"
+  },
+  {
+   "id": "c40.0201",
+   "unit": "IV.6",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: terrestria (1640, p. 472).",
+   "passage": "",
+   "otherPassage": "terrestria",
+   "otherReadings": [
+    [
+     "n0",
+     256,
+     "terrestria "
+    ]
+   ],
+   "otherPages": "1640, p. 472",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n507/mode/1up"
+  },
+  {
+   "id": "c40.0202",
+   "unit": "IV.6",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 472).",
+   "passage": "terrestria",
+   "at": [
+    [
+     "n0",
+     266,
+     276
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 472",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n507/mode/1up"
+  },
+  {
+   "id": "c40.0203",
+   "unit": "IV.6",
+   "placed": true,
+   "type": "mark of doubt in 1724",
+   "content": "1724 marks a doubt here (\"[Hexaëmeron?]\"). 1640 reads \"Hexaëmeron\" (1640, p. 473; read by Claude Sonnet). Evidence only: 1640 is another print and does not settle the reading of 1724.",
+   "passage": "[Hexaëmeron?]",
+   "at": [
+    [
+     "n1",
+     586,
+     599
+    ]
+   ],
+   "otherPassage": "Hexaëmeron",
+   "otherPages": "1640, p. 473",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n508/mode/1up"
+  },
+  {
+   "id": "c40.0204",
+   "unit": "IV.6",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: est (1640, p. 474).",
+   "passage": "sit",
+   "at": [
+    [
+     "n1",
+     1432,
+     1435
+    ]
+   ],
+   "otherPassage": "est",
+   "otherReadings": [
+    [
+     "n1",
+     1432,
+     "est "
+    ]
+   ],
+   "otherPages": "1640, p. 474",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n509/mode/1up"
+  },
+  {
+   "id": "c40.0205",
+   "unit": "IV.8",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: οὖν (1640, p. 476).",
+   "passage": "οὖκ",
+   "at": [
+    [
+     "n2",
+     95,
+     98
+    ]
+   ],
+   "otherPassage": "οὖν",
+   "otherReadings": [
+    [
+     "n2",
+     95,
+     "οὖν "
+    ]
+   ],
+   "otherPages": "1640, p. 476",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n511/mode/1up"
+  },
+  {
+   "id": "c40.0206",
+   "unit": "IV.8",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: τῆς (1640, p. 476).",
+   "passage": "τῶν",
+   "at": [
+    [
+     "n2",
+     121,
+     124
+    ]
+   ],
+   "otherPassage": "τῆς",
+   "otherReadings": [
+    [
+     "n2",
+     121,
+     "τῆς "
+    ]
+   ],
+   "otherPages": "1640, p. 476",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n511/mode/1up"
+  },
+  {
+   "id": "c40.0207",
+   "unit": "IV.8",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: πολυφράδμονος (1640, p. 476).",
+   "passage": "πελυφράδμονος",
+   "at": [
+    [
+     "n3",
+     105,
+     118
+    ]
+   ],
+   "otherPassage": "πολυφράδμονος",
+   "otherReadings": [
+    [
+     "n3",
+     105,
+     "πολυφράδμονος "
+    ]
+   ],
+   "otherPages": "1640, p. 476",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n511/mode/1up"
+  },
+  {
+   "id": "c40.0208",
+   "unit": "IV.9",
+   "placed": true,
+   "type": "mark of doubt in 1724",
+   "content": "1724 marks a doubt here (\"[ἀδεξίβιν?]\"). 1640 reads \"ἀδρανέσιν\" (1640, p. 483; read by Claude Opus). Evidence only: 1640 is another print and does not settle the reading of 1724.",
+   "passage": "[ἀδεξίβιν?]",
+   "at": [
+    [
+     "n7",
+     1083,
+     1094
+    ]
+   ],
+   "otherPassage": "ἀδρανέσιν",
+   "otherPages": "1640, p. 483",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n518/mode/1up"
+  },
+  {
+   "id": "c40.0209",
+   "unit": "IV.11",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 139).",
+   "passage": "ex",
+   "at": [
+    [
+     "t",
+     1980,
+     1982
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 139",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n158/mode/1up"
+  },
+  {
+   "id": "c40.0210",
+   "unit": "IV.12",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Perseus (1640, p. 487).",
+   "passage": "Persius",
+   "at": [
+    [
+     "n0",
+     500,
+     507
+    ]
+   ],
+   "otherPassage": "Perseus",
+   "otherReadings": [
+    [
+     "n0",
+     500,
+     "Perseus "
+    ]
+   ],
+   "otherPages": "1640, p. 487",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n522/mode/1up"
+  },
+  {
+   "id": "c40.0211",
+   "unit": "IV.12",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: non (1640, p. 488; both OCRs, not read on the page).",
+   "passage": "",
+   "otherPassage": "non",
+   "otherReadings": [
+    [
+     "n0",
+     1440,
+     "non "
+    ]
+   ],
+   "otherPages": "1640, p. 488",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n523/mode/1up"
+  },
+  {
+   "id": "c40.0212",
+   "unit": "IV.12",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: quicum ipsi (1640, p. 489).",
+   "passage": "cui cum ipso",
+   "at": [
+    [
+     "n0",
+     1760,
+     1772
+    ]
+   ],
+   "otherPassage": "quicum ipsi",
+   "otherReadings": [
+    [
+     "n0",
+     1760,
+     "quicum ipsi "
+    ]
+   ],
+   "otherPages": "1640, p. 489",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n524/mode/1up"
+  },
+  {
+   "id": "c40.0213",
+   "unit": "IV.12",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: μεθ' (1640, p. 490).",
+   "passage": "με",
+   "at": [
+    [
+     "n0",
+     2782,
+     2784
+    ]
+   ],
+   "otherPassage": "μεθ'",
+   "otherReadings": [
+    [
+     "n0",
+     2782,
+     "μεθ' "
+    ]
+   ],
+   "otherPages": "1640, p. 490",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n525/mode/1up"
+  },
+  {
+   "id": "c40.0214",
+   "unit": "IV.12",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: eáque (1640, p. 490).",
+   "passage": "eamque",
+   "at": [
+    [
+     "n0",
+     3086,
+     3092
+    ]
+   ],
+   "otherPassage": "eáque",
+   "otherReadings": [
+    [
+     "n0",
+     3086,
+     "eáque "
+    ]
+   ],
+   "otherPages": "1640, p. 490",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n525/mode/1up"
+  },
+  {
+   "id": "c40.0215",
+   "unit": "IV.12",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: castissima (1640, p. 490).",
+   "passage": "castissime",
+   "at": [
+    [
+     "n0",
+     3098,
+     3108
+    ]
+   ],
+   "otherPassage": "castissima",
+   "otherReadings": [
+    [
+     "n0",
+     3098,
+     "castissima "
+    ]
+   ],
+   "otherPages": "1640, p. 490",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n525/mode/1up"
+  },
+  {
+   "id": "c40.0216",
+   "unit": "IV.12",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: diis (1640, p. 491).",
+   "passage": "iis",
+   "at": [
+    [
+     "n0",
+     3534,
+     3537
+    ]
+   ],
+   "otherPassage": "diis",
+   "otherReadings": [
+    [
+     "n0",
+     3534,
+     "diis "
+    ]
+   ],
+   "otherPages": "1640, p. 491",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n526/mode/1up"
+  },
+  {
+   "id": "c40.0217",
+   "unit": "IV.12",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: oratione tertia (1640, p. 491).",
+   "passage": "orat",
+   "at": [
+    [
+     "n0",
+     4443,
+     4447
+    ]
+   ],
+   "otherPassage": "oratione tertia",
+   "otherReadings": [
+    [
+     "n0",
+     4443,
+     "oratione tertia "
+    ]
+   ],
+   "otherPages": "1640, p. 491",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n526/mode/1up"
+  },
+  {
+   "id": "c40.0218",
+   "unit": "IV.12",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: vitae (1640, p. 496).",
+   "passage": "vita",
+   "at": [
+    [
+     "n8",
+     298,
+     302
+    ]
+   ],
+   "otherPassage": "vitae",
+   "otherReadings": [
+    [
+     "n8",
+     298,
+     "vitae "
+    ]
+   ],
+   "otherPages": "1640, p. 496",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n531/mode/1up"
+  },
+  {
+   "id": "c40.0219",
+   "unit": "IV.12",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: afferantur (1640, p. 498).",
+   "passage": "auferantur",
+   "at": [
+    [
+     "n11",
+     292,
+     302
+    ]
+   ],
+   "otherPassage": "afferantur",
+   "otherReadings": [
+    [
+     "n11",
+     292,
+     "afferantur "
+    ]
+   ],
+   "otherPages": "1640, p. 498",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n533/mode/1up"
+  },
+  {
+   "id": "c40.0220",
+   "unit": "V.5",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: novum (1640, p. 148).",
+   "passage": "novorum",
+   "at": [
+    [
+     "t",
+     488,
+     495
+    ]
+   ],
+   "otherPassage": "novum",
+   "otherReadings": [
+    [
+     "t",
+     488,
+     "novum "
+    ]
+   ],
+   "otherPages": "1640, p. 148",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n167/mode/1up"
+  },
+  {
+   "id": "c40.0221",
+   "unit": "V.5",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: coli (1640, p. 148).",
+   "passage": "colere",
+   "at": [
+    [
+     "t",
+     915,
+     921
+    ]
+   ],
+   "otherPassage": "coli",
+   "otherReadings": [
+    [
+     "t",
+     915,
+     "coli "
+    ]
+   ],
+   "otherPages": "1640, p. 148",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n167/mode/1up"
+  },
+  {
+   "id": "c40.0222",
+   "unit": "V.6",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: externa (1640, p. 505).",
+   "passage": "æterna",
+   "at": [
+    [
+     "n9",
+     47,
+     53
+    ]
+   ],
+   "otherPassage": "externa",
+   "otherReadings": [
+    [
+     "n9",
+     47,
+     "externa "
+    ]
+   ],
+   "otherPages": "1640, p. 505",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n540/mode/1up"
+  },
+  {
+   "id": "c40.0223",
+   "unit": "V.7",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ob (1640, p. 153; both OCRs, not read on the page).",
+   "passage": "ad",
+   "at": [
+    [
+     "t",
+     1961,
+     1963
+    ]
+   ],
+   "otherPassage": "ob",
+   "otherReadings": [
+    [
+     "t",
+     1961,
+     "ob "
+    ]
+   ],
+   "otherPages": "1640, p. 153",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n172/mode/1up"
+  },
+  {
+   "id": "c40.0224",
+   "unit": "V.7",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: aut unquam (1640, p. 154).",
+   "passage": "",
+   "otherPassage": "aut unquam",
+   "otherReadings": [
+    [
+     "t",
+     2885,
+     "aut unquam "
+    ]
+   ],
+   "otherPages": "1640, p. 154",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n173/mode/1up"
+  },
+  {
+   "id": "c40.0225",
+   "unit": "V.7",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: sufficiant (1640, p. 155).",
+   "passage": "sufficiunt",
+   "at": [
+    [
+     "t",
+     3812,
+     3822
+    ]
+   ],
+   "otherPassage": "sufficiant",
+   "otherReadings": [
+    [
+     "t",
+     3812,
+     "sufficiant "
+    ]
+   ],
+   "otherPages": "1640, p. 155",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n174/mode/1up"
+  },
+  {
+   "id": "c40.0226",
+   "unit": "V.8",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: quamvis (1640, p. 158; both OCRs, not read on the page).",
+   "passage": "quarumvis",
+   "at": [
+    [
+     "t",
+     2376,
+     2385
+    ]
+   ],
+   "otherPassage": "quamvis",
+   "otherReadings": [
+    [
+     "t",
+     2376,
+     "quamvis "
+    ]
+   ],
+   "otherPages": "1640, p. 158",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n177/mode/1up"
+  },
+  {
+   "id": "c40.0227",
+   "unit": "V.8",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: qui (1640, p. 161).",
+   "passage": "quibus",
+   "at": [
+    [
+     "t",
+     5445,
+     5451
+    ]
+   ],
+   "otherPassage": "qui",
+   "otherReadings": [
+    [
+     "t",
+     5445,
+     "qui "
+    ]
+   ],
+   "otherPages": "1640, p. 161",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n180/mode/1up"
+  },
+  {
+   "id": "c40.0228",
+   "unit": "V.8",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ritè possint (1640, p. 161).",
+   "passage": "fas sit",
+   "at": [
+    [
+     "t",
+     5465,
+     5472
+    ]
+   ],
+   "otherPassage": "ritè possint",
+   "otherReadings": [
+    [
+     "t",
+     5465,
+     "ritè possint "
+    ]
+   ],
+   "otherPages": "1640, p. 161",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n180/mode/1up"
+  },
+  {
+   "id": "c40.0229",
+   "unit": "V.8",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: acceptando ostendisse carum sibi esse (1640, p. 509).",
+   "passage": "",
+   "otherPassage": "acceptando ostendisse carum sibi esse",
+   "otherReadings": [
+    [
+     "n0",
+     752,
+     "acceptando ostendisse carum sibi esse "
+    ]
+   ],
+   "otherPages": "1640, p. 509",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n544/mode/1up"
+  },
+  {
+   "id": "c40.0230",
+   "unit": "V.8",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: pronum (1640, p. 510).",
+   "passage": "prenum",
+   "at": [
+    [
+     "n1",
+     586,
+     592
+    ]
+   ],
+   "otherPassage": "pronum",
+   "otherReadings": [
+    [
+     "n1",
+     586,
+     "pronum "
+    ]
+   ],
+   "otherPages": "1640, p. 510",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n545/mode/1up"
+  },
+  {
+   "id": "c40.0231",
+   "unit": "V.8",
+   "placed": true,
+   "type": "mark of doubt in 1724",
+   "content": "1724 marks a doubt here (\"[DCXIII?]\"). 1640 reads \"IƆCII.\" (1640, p. 510; read by Claude Sonnet). Evidence only: 1640 is another print and does not settle the reading of 1724.",
+   "passage": "[DCXIII?]",
+   "at": [
+    [
+     "n4",
+     128,
+     137
+    ]
+   ],
+   "otherPassage": "IƆCII.",
+   "otherPages": "1640, p. 510",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n545/mode/1up"
+  },
+  {
+   "id": "c40.0232",
+   "unit": "V.9",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: odiosa (1640, p. 519).",
+   "passage": "otiosa",
+   "at": [
+    [
+     "n2",
+     4073,
+     4079
+    ]
+   ],
+   "otherPassage": "odiosa",
+   "otherReadings": [
+    [
+     "n2",
+     4073,
+     "odiosa "
+    ]
+   ],
+   "otherPages": "1640, p. 519",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n554/mode/1up"
+  },
+  {
+   "id": "c40.0233",
+   "unit": "V.9",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: fias (1640, p. 510).",
+   "passage": "sis",
+   "at": [
+    [
+     "n2",
+     4503,
+     4506
+    ]
+   ],
+   "otherPassage": "fias",
+   "otherReadings": [
+    [
+     "n2",
+     4503,
+     "fias "
+    ]
+   ],
+   "otherPages": "1640, p. 510",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n555/mode/1up"
+  },
+  {
+   "id": "c40.0234",
+   "unit": "V.9",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: iustitiae (1640, p. 511).",
+   "passage": "lætitiæ",
+   "at": [
+    [
+     "n2",
+     5932,
+     5939
+    ]
+   ],
+   "otherPassage": "iustitiae",
+   "otherReadings": [
+    [
+     "n2",
+     5932,
+     "iustitiae "
+    ]
+   ],
+   "otherPages": "1640, p. 511",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n556/mode/1up"
+  },
+  {
+   "id": "c40.0235",
+   "unit": "V.9",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: eos (1640, p. 512).",
+   "passage": "eas",
+   "at": [
+    [
+     "n4",
+     338,
+     341
+    ]
+   ],
+   "otherPassage": "eos",
+   "otherReadings": [
+    [
+     "n4",
+     338,
+     "eos "
+    ]
+   ],
+   "otherPages": "1640, p. 512",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n557/mode/1up"
+  },
+  {
+   "id": "c40.0236",
+   "unit": "V.11",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: in (1640, p. 514; both OCRs, not read on the page).",
+   "passage": "ad",
+   "at": [
+    [
+     "n2",
+     55,
+     57
+    ]
+   ],
+   "otherPassage": "in",
+   "otherReadings": [
+    [
+     "n2",
+     55,
+     "in "
+    ]
+   ],
+   "otherPages": "1640, p. 514",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n559/mode/1up"
+  },
+  {
+   "id": "c40.0237",
+   "unit": "V.14",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: perscripta (1640, p. 517).",
+   "passage": "præscripta",
+   "at": [
+    [
+     "n5",
+     444,
+     454
+    ]
+   ],
+   "otherPassage": "perscripta",
+   "otherReadings": [
+    [
+     "n5",
+     444,
+     "perscripta "
+    ]
+   ],
+   "otherPages": "1640, p. 517",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n562/mode/1up"
+  },
+  {
+   "id": "c40.0238",
+   "unit": "V.14",
+   "placed": true,
+   "type": "moved after 1640",
+   "content": "1640 prints these words in its Addenda at the end of the annotations (1640, p. 581), not in this note. Their wording is not compared word by word.",
+   "passage": "Messiam in Templum secundum sensit Rabbi Akiba, multique alii, teste Rabbino Salomone",
+   "otherPassage": "",
+   "otherPages": "1640, p. 581",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n616/mode/1up"
+  },
+  {
+   "id": "c40.0239",
+   "unit": "V.14",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: illum (1640, p. 518).",
+   "passage": "illud",
+   "at": [
+    [
+     "n9",
+     36,
+     41
+    ]
+   ],
+   "otherPassage": "illum",
+   "otherReadings": [
+    [
+     "n9",
+     36,
+     "illum "
+    ]
+   ],
+   "otherPages": "1640, p. 518",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n563/mode/1up"
+  },
+  {
+   "id": "c40.0240",
+   "unit": "V.14",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: immutatum (1640, p. 519).",
+   "passage": "innovatum",
+   "at": [
+    [
+     "n10",
+     24,
+     33
+    ]
+   ],
+   "otherPassage": "immutatum",
+   "otherReadings": [
+    [
+     "n10",
+     24,
+     "immutatum "
+    ]
+   ],
+   "otherPages": "1640, p. 519",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n564/mode/1up"
+  },
+  {
+   "id": "c40.0241",
+   "unit": "V.14",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: videri (1640, p. 519).",
+   "passage": "appellari",
+   "at": [
+    [
+     "n10",
+     69,
+     78
+    ]
+   ],
+   "otherPassage": "videri",
+   "otherReadings": [
+    [
+     "n10",
+     69,
+     "videri "
+    ]
+   ],
+   "otherPages": "1640, p. 519",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n564/mode/1up"
+  },
+  {
+   "id": "c40.0242",
+   "unit": "V.16",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: ejus (1640, p. 175; both OCRs, not read on the page).",
+   "passage": "",
+   "otherPassage": "ejus",
+   "otherReadings": [
+    [
+     "t",
+     1294,
+     "ejus "
+    ]
+   ],
+   "otherPages": "1640, p. 175",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n194/mode/1up"
+  },
+  {
+   "id": "c40.0243",
+   "unit": "V.16",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: recepit (1640, p. 534).",
+   "passage": "recipit",
+   "at": [
+    [
+     "n13",
+     150,
+     157
+    ]
+   ],
+   "otherPassage": "recepit",
+   "otherReadings": [
+    [
+     "n13",
+     150,
+     "recepit "
+    ]
+   ],
+   "otherPages": "1640, p. 534",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n569/mode/1up"
+  },
+  {
+   "id": "c40.0244",
+   "unit": "V.17",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ipsum (1640, p. 536).",
+   "passage": "ipsorum",
+   "at": [
+    [
+     "n13",
+     4,
+     11
+    ]
+   ],
+   "otherPassage": "ipsum",
+   "otherReadings": [
+    [
+     "n13",
+     4,
+     "ipsum "
+    ]
+   ],
+   "otherPages": "1640, p. 536",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n571/mode/1up"
+  },
+  {
+   "id": "c40.0245",
+   "unit": "V.18",
+   "placed": true,
+   "type": "moved after 1640",
+   "content": "1640 prints these words in its Addenda at the end of the annotations (1640, p. 581), not in this note. Their wording is not compared word by word.",
+   "passage": "ubi de Rege. Messiæ res fore cœlestes ait liber Cabalisticus Nezaël Israël",
+   "otherPassage": "",
+   "otherPages": "1640, p. 581",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n616/mode/1up"
+  },
+  {
+   "id": "c40.0246",
+   "unit": "V.18",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Micheas (1640, p. 538).",
+   "passage": "Michææ",
+   "at": [
+    [
+     "n9",
+     57,
+     63
+    ]
+   ],
+   "otherPassage": "Micheas",
+   "otherReadings": [
+    [
+     "n9",
+     57,
+     "Micheas "
+    ]
+   ],
+   "otherPages": "1640, p. 538",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n573/mode/1up"
+  },
+  {
+   "id": "c40.0247",
+   "unit": "V.19",
+   "placed": true,
+   "type": "moved after 1640",
+   "content": "1640 prints these words in its Addenda at the end of the annotations (1640, p. 581), not in this note. Their wording is not compared word by word.",
+   "passage": "de quo agit Esaias, deprecaturus erat Deum pro Ethnicis, quod Judæi non faciunt",
+   "otherPassage": "",
+   "otherPages": "1640, p. 581",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n616/mode/1up"
+  },
+  {
+   "id": "c40.0248",
+   "unit": "V.20",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: egerunt (1640, p. 541).",
+   "passage": "adegerunt",
+   "at": [
+    [
+     "n3",
+     48,
+     57
+    ]
+   ],
+   "otherPassage": "egerunt",
+   "otherReadings": [
+    [
+     "n3",
+     48,
+     "egerunt "
+    ]
+   ],
+   "otherPages": "1640, p. 541",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n576/mode/1up"
+  },
+  {
+   "id": "c40.0249",
+   "unit": "V.20",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: ad (1640, p. 544).",
+   "passage": "ab",
+   "at": [
+    [
+     "n19",
+     58,
+     60
+    ]
+   ],
+   "otherPassage": "ad",
+   "otherReadings": [
+    [
+     "n19",
+     58,
+     "ad "
+    ]
+   ],
+   "otherPages": "1640, p. 544",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n579/mode/1up"
+  },
+  {
+   "id": "c40.0250",
+   "unit": "V.21",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: nominibus (1640, p. 190).",
+   "passage": "rominibus",
+   "at": [
+    [
+     "t",
+     667,
+     676
+    ]
+   ],
+   "otherPassage": "nominibus",
+   "otherReadings": [
+    [
+     "t",
+     667,
+     "nominibus "
+    ]
+   ],
+   "otherPages": "1640, p. 190",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n209/mode/1up"
+  },
+  {
+   "id": "c40.0251",
+   "unit": "V.21",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: quod (1640, p. 545).",
+   "passage": "quo",
+   "at": [
+    [
+     "n0",
+     925,
+     928
+    ]
+   ],
+   "otherPassage": "quod",
+   "otherReadings": [
+    [
+     "n0",
+     925,
+     "quod "
+    ]
+   ],
+   "otherPages": "1640, p. 545",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n580/mode/1up"
+  },
+  {
+   "id": "c40.0252",
+   "unit": "V.21",
+   "placed": true,
+   "type": "moved after 1640",
+   "content": "1640 prints these words in its Addenda at the end of the annotations (1640, p. 581), not in this note. Their wording is not compared word by word.",
+   "passage": "in Deo non obstare unitati, ait liber dictus Schep-tal",
+   "otherPassage": "",
+   "otherPages": "1640, p. 581",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n616/mode/1up"
+  },
+  {
+   "id": "c40.0253",
+   "unit": "V.21",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: rabthi (1640, p. 549).",
+   "passage": "Rabbathi",
+   "at": [
+    [
+     "n10",
+     118,
+     126
+    ]
+   ],
+   "otherPassage": "rabthi",
+   "otherReadings": [
+    [
+     "n10",
+     118,
+     "rabthi "
+    ]
+   ],
+   "otherPages": "1640, p. 549",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n584/mode/1up"
+  },
+  {
+   "id": "c40.0254",
+   "unit": "V.22",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Apostolis. (1640, p. 551).",
+   "passage": "Apostolo",
+   "at": [
+    [
+     "n7",
+     139,
+     147
+    ]
+   ],
+   "otherPassage": "Apostolis.",
+   "otherReadings": [
+    [
+     "n7",
+     139,
+     "Apostolis. "
+    ]
+   ],
+   "otherPages": "1640, p. 551",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n586/mode/1up"
+  },
+  {
+   "id": "c40.0255",
+   "unit": "VI.1",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Viventium (1640, p. 554; both OCRs, not read on the page).",
+   "passage": "Juventium",
+   "at": [
+    [
+     "n3",
+     94,
+     103
+    ]
+   ],
+   "otherPassage": "Viventium",
+   "otherReadings": [
+    [
+     "n3",
+     94,
+     "Viventium "
+    ]
+   ],
+   "otherPages": "1640, p. 554",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n589/mode/1up"
+  },
+  {
+   "id": "c40.0256",
+   "unit": "VI.1",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: adolescentiae (1640, p. 556).",
+   "passage": "adolescentia",
+   "at": [
+    [
+     "n3",
+     1526,
+     1538
+    ]
+   ],
+   "otherPassage": "adolescentiae",
+   "otherReadings": [
+    [
+     "n3",
+     1526,
+     "adolescentiae "
+    ]
+   ],
+   "otherPages": "1640, p. 556",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n591/mode/1up"
+  },
+  {
+   "id": "c40.0257",
+   "unit": "VI.1",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: contingit (1640, p. 556).",
+   "passage": "contigit",
+   "at": [
+    [
+     "n3",
+     1586,
+     1594
+    ]
+   ],
+   "otherPassage": "contingit",
+   "otherReadings": [
+    [
+     "n3",
+     1586,
+     "contingit "
+    ]
+   ],
+   "otherPages": "1640, p. 556",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n591/mode/1up"
+  },
+  {
+   "id": "c40.0258",
+   "unit": "VI.1",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: theologia (1640, p. 560).",
+   "passage": "theologiæ",
+   "at": [
+    [
+     "n5",
+     3379,
+     3388
+    ]
+   ],
+   "otherPassage": "theologia",
+   "otherReadings": [
+    [
+     "n5",
+     3379,
+     "theologia "
+    ]
+   ],
+   "otherPages": "1640, p. 560",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n595/mode/1up"
+  },
+  {
+   "id": "c40.0259",
+   "unit": "VI.1",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: talis (1640, p. 560).",
+   "passage": "talem",
+   "at": [
+    [
+     "n5",
+     3411,
+     3416
+    ]
+   ],
+   "otherPassage": "talis",
+   "otherReadings": [
+    [
+     "n5",
+     3411,
+     "talis "
+    ]
+   ],
+   "otherPages": "1640, p. 560",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n595/mode/1up"
+  },
+  {
+   "id": "c40.0260",
+   "unit": "VI.2",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 198).",
+   "passage": "indicium",
+   "at": [
+    [
+     "t",
+     216,
+     224
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 198",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n217/mode/1up"
+  },
+  {
+   "id": "c40.0261",
+   "unit": "VI.3",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: tum (1640, p. 199).",
+   "passage": "cum",
+   "at": [
+    [
+     "t",
+     679,
+     682
+    ]
+   ],
+   "otherPassage": "tum",
+   "otherReadings": [
+    [
+     "t",
+     679,
+     "tum "
+    ]
+   ],
+   "otherPages": "1640, p. 199",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n218/mode/1up"
+  },
+  {
+   "id": "c40.0262",
+   "unit": "VI.3",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: tum (1640, p. 564).",
+   "passage": "cum",
+   "at": [
+    [
+     "n5",
+     7,
+     10
+    ]
+   ],
+   "otherPassage": "tum",
+   "otherReadings": [
+    [
+     "n5",
+     7,
+     "tum "
+    ]
+   ],
+   "otherPages": "1640, p. 564",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n599/mode/1up"
+  },
+  {
+   "id": "c40.0263",
+   "unit": "VI.7",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: Vide (1640, p. 566).",
+   "passage": "",
+   "otherPassage": "Vide",
+   "otherReadings": [
+    [
+     "n3",
+     56,
+     "Vide "
+    ]
+   ],
+   "otherPages": "1640, p. 566",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n601/mode/1up"
+  },
+  {
+   "id": "c40.0264",
+   "unit": "VI.8",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Et (1640, p. 205).",
+   "passage": "At",
+   "at": [
+    [
+     "t",
+     697,
+     699
+    ]
+   ],
+   "otherPassage": "Et",
+   "otherReadings": [
+    [
+     "t",
+     697,
+     "Et "
+    ]
+   ],
+   "otherPages": "1640, p. 205",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n224/mode/1up"
+  },
+  {
+   "id": "c40.0265",
+   "unit": "VI.8",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: scripsere (1640, p. 567).",
+   "passage": "scripserunt",
+   "at": [
+    [
+     "n5",
+     58,
+     69
+    ]
+   ],
+   "otherPassage": "scripsere",
+   "otherReadings": [
+    [
+     "n5",
+     58,
+     "scripsere "
+    ]
+   ],
+   "otherPages": "1640, p. 567",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n602/mode/1up"
+  },
+  {
+   "id": "c40.0266",
+   "unit": "VI.10",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: historiae (1640, p. 568).",
+   "passage": "historia",
+   "at": [
+    [
+     "n0",
+     27,
+     35
+    ]
+   ],
+   "otherPassage": "historiae",
+   "otherReadings": [
+    [
+     "n0",
+     27,
+     "historiae "
+    ]
+   ],
+   "otherPages": "1640, p. 568",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n603/mode/1up"
+  },
+  {
+   "id": "c40.0267",
+   "unit": "VI.10",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: navi (1640, p. 568).",
+   "passage": "nave",
+   "at": [
+    [
+     "n2",
+     11,
+     15
+    ]
+   ],
+   "otherPassage": "navi",
+   "otherReadings": [
+    [
+     "n2",
+     11,
+     "navi "
+    ]
+   ],
+   "otherPages": "1640, p. 568",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n603/mode/1up"
+  },
+  {
+   "id": "c40.0268",
+   "unit": "VI.11",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: sint (1640, p. 210).",
+   "passage": "sunt",
+   "at": [
+    [
+     "t",
+     2864,
+     2868
+    ]
+   ],
+   "otherPassage": "sint",
+   "otherReadings": [
+    [
+     "t",
+     2864,
+     "sint "
+    ]
+   ],
+   "otherPages": "1640, p. 210",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n229/mode/1up"
+  },
+  {
+   "id": "c40.0269",
+   "unit": "VI.11",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: intelligunt (1640, p. 212).",
+   "passage": "intelligant",
+   "at": [
+    [
+     "t",
+     4014,
+     4025
+    ]
+   ],
+   "otherPassage": "intelligunt",
+   "otherReadings": [
+    [
+     "t",
+     4014,
+     "intelligunt "
+    ]
+   ],
+   "otherPages": "1640, p. 212",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n231/mode/1up"
+  },
+  {
+   "id": "c40.0270",
+   "unit": "VI.11",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: nos (1640, p. 576).",
+   "passage": "ipsos",
+   "at": [
+    [
+     "n52",
+     23,
+     28
+    ]
+   ],
+   "otherPassage": "nos",
+   "otherReadings": [
+    [
+     "n52",
+     23,
+     "nos "
+    ]
+   ],
+   "otherPages": "1640, p. 576",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n611/mode/1up"
+  },
+  {
+   "id": "c40.0271",
+   "unit": "VI.11",
+   "placed": true,
+   "type": "dropped after 1640",
+   "content": "1640 has here: ut (1640, p. 579).",
+   "passage": "",
+   "otherPassage": "ut",
+   "otherReadings": [
+    [
+     "n67",
+     32,
+     "ut "
+    ]
+   ],
+   "otherPages": "1640, p. 579",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n614/mode/1up"
+  },
+  {
+   "id": "c40.0272",
+   "unit": "VI.11",
+   "placed": true,
+   "type": "added after 1640",
+   "content": "Not in 1640 (1 word; 1640, p. 579).",
+   "passage": "hominum",
+   "at": [
+    [
+     "n67",
+     61,
+     68
+    ]
+   ],
+   "otherPassage": "",
+   "otherPages": "1640, p. 579",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n614/mode/1up"
+  },
+  {
+   "id": "c40.0273",
+   "unit": "Loca.1",
+   "placed": true,
+   "type": "moved after 1640",
+   "content": "1640 prints this Greek in its place, in the annotation to I.16 note 3 (1640, pp. 240–243). 1724 prints it apart, after the notes. Its words are compared only in the sample of the Greek.",
+   "passage": "Κατὰ γὰρ τὴν ἐξ ἀρχῆς τῶν ὅλων σύστασιν … [472 words] … ἐκ τῆς γῆς συνέβαινε ζωογονεῖσθαι παντοίας φύσεις ἐμψύχων.",
+   "otherPassage": "",
+   "otherPages": "1640, pp. 240–243",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n259/mode/1up"
+  },
+  {
+   "id": "c40.0274",
+   "unit": "Loca.2",
+   "placed": true,
+   "type": "moved after 1640",
+   "content": "1640 prints this Greek in its place, in the annotation to III.16 note 1 (1640, pp. 422–423). 1724 prints it apart, after the notes. Its words are compared only in the sample of the Greek.",
+   "passage": "Μετὰ δὲ ταῦτα πολλῷ χρόνῳ ὕστερον τῶν ἐγχωρίων … [79 words] … στρατεύσας ἐπὶ Ἰουδαίοις ἐπόρθησε τὴν νῦν Σαμαρεῖτιν καλουμένην.",
+   "otherPassage": "",
+   "otherPages": "1640, pp. 422–423",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n467/mode/1up"
+  },
+  {
+   "id": "c40.0275",
+   "unit": "Loca.3",
+   "placed": true,
+   "type": "moved after 1640",
+   "content": "1640 prints this Greek in its place, in the annotation to III.16 note 1 (1640, pp. 434–437). 1724 prints it apart, after the notes. Its words are compared only in the sample of the Greek.",
+   "passage": "Ἀβιβάλου τελευτήσαντος, ὁ υἱὸς αὐτοῦ Εἵρωμος ἐβασίλευσεν. οὗτος … [370 words] … αὐτοῦ φυγοῦσα ἐν τῇ Λιβύῃ πόλιν ᾠκοδόμησε Καρχηδόνα.",
+   "otherPassage": "",
+   "otherPages": "1640, pp. 434–437",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n469/mode/1up"
+  },
+  {
+   "id": "c40.0276",
+   "unit": "Loca.3",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: πεποίηκεν (1640, p. 434).",
+   "passage": "πεποίηκε",
+   "at": [
+    [
+     "t",
+     139,
+     147
+    ]
+   ],
+   "otherPassage": "πεποίηκεν",
+   "otherReadings": [
+    [
+     "t",
+     139,
+     "πεποίηκεν "
+    ]
+   ],
+   "otherPages": "1640, p. 434",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n469/mode/1up"
+  },
+  {
+   "id": "c40.0277",
+   "unit": "Loca.4",
+   "placed": true,
+   "type": "moved after 1640",
+   "content": "1640 prints this Greek in its place, in the annotation to III.16 note 1 (1640, pp. 440–441). 1724 prints it apart, after the notes. Its words are compared only in the sample of the Greek.",
+   "passage": "Καὶ Ἐλουλαῖος ὄνομα ἐβασίλευσεν ἔτη τριάκοντα ἕξ. οὗτος … [106 words] … ἔτεσι πέντε γενόμενον ἐκαρτέρησαν, πίνοντες ἐκ φρεάτων ὀρυκτῶν.",
+   "otherPassage": "",
+   "otherPages": "1640, pp. 440–441",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n475/mode/1up"
+  },
+  {
+   "id": "c40.0278",
+   "unit": "Loca.5",
+   "placed": true,
+   "type": "moved after 1640",
+   "content": "1640 prints this Greek in its place, in the annotation to III.16 note 2 (1640, pp. 443–445). 1724 prints it apart, after the notes. Its words are compared only in the sample of the Greek.",
+   "passage": "Ἀκούσας δὲ ὁ πατὴρ αὐτοῦ Ναβοπολλάσαρος ὅτι ὁ … [331 words] … ἀρρωστίαν, μετηλλάξατο τὸν βίον, βεβασιλευκὼς ἔτη τεσσαράκοντα τρία.",
+   "otherPassage": "",
+   "otherPages": "1640, pp. 443–445",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n478/mode/1up"
+  },
+  {
+   "id": "c40.0279",
+   "unit": "Loca.5",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: Ναβοπαλλάσαρος (1640, p. 443).",
+   "passage": "Ναβοπολλάσαρος",
+   "at": [
+    [
+     "t",
+     36,
+     50
+    ]
+   ],
+   "otherPassage": "Ναβοπαλλάσαρος",
+   "otherReadings": [
+    [
+     "t",
+     36,
+     "Ναβοπαλλάσαρος "
+    ]
+   ],
+   "otherPages": "1640, p. 443",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n478/mode/1up"
+  },
+  {
+   "id": "c40.0280",
+   "unit": "Loca.5",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: τῆς (1640, p. 445).",
+   "passage": "τῶν",
+   "at": [
+    [
+     "t",
+     1578,
+     1581
+    ]
+   ],
+   "otherPassage": "τῆς",
+   "otherReadings": [
+    [
+     "t",
+     1578,
+     "τῆς "
+    ]
+   ],
+   "otherPages": "1640, p. 445",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n480/mode/1up"
+  },
+  {
+   "id": "c40.0281",
+   "unit": "Loca.5",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: προσκατεσκεύακε (1640, p. 445).",
+   "passage": "προσκατεσκεύασε",
+   "at": [
+    [
+     "t",
+     1732,
+     1747
+    ]
+   ],
+   "otherPassage": "προσκατεσκεύακε",
+   "otherReadings": [
+    [
+     "t",
+     1732,
+     "προσκατεσκεύακε "
+    ]
+   ],
+   "otherPages": "1640, p. 445",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n480/mode/1up"
+  },
+  {
+   "id": "c40.0282",
+   "unit": "Loca.6",
+   "placed": true,
+   "type": "moved after 1640",
+   "content": "1640 prints this Greek in its place, in the annotation to III.16 note 2 (1640, pp. 448–449). 1724 prints it apart, after the notes. Its words are compared only in the sample of the Greek.",
+   "passage": "Μεγασθένης δὲ φησι Ναβουχοδρόσορον Ἡρακλέος ἀλκιμώτερον γεγονότα ἐπί … [125 words] … τέλεος ἀμείνονος κυρῆσαι. ὁ μὲν θεσπίσας παραχρῆμα ἠφανίσθη.",
+   "otherPassage": "",
+   "otherPages": "1640, pp. 448–449",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n483/mode/1up"
+  },
+  {
+   "id": "c40.0283",
+   "unit": "Loca.6",
+   "placed": true,
+   "type": "changed after 1640",
+   "content": "1640: πολιήτας (1640, p. 449).",
+   "passage": "πολίτας",
+   "at": [
+    [
+     "t",
+     633,
+     640
+    ]
+   ],
+   "otherPassage": "πολιήτας",
+   "otherReadings": [
+    [
+     "t",
+     633,
+     "πολιήτας "
+    ]
+   ],
+   "otherPages": "1640, p. 449",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n484/mode/1up"
+  },
+  {
+   "id": "c40.0284",
+   "unit": "Loca.7",
+   "placed": true,
+   "type": "moved after 1640",
+   "content": "1640 prints this Greek in its place, in the annotation to III.16 note 2 (1640, pp. 451–454). 1724 prints it apart, after the notes. Its words are compared only in the sample of the Greek.",
+   "passage": "Λέγεται δὲ πάντα μὲν ἐξ ἀρχῆς ὕδωρ εἶναι, … [169 words] … ἐβασίλευσεν ἔτη εἴκοσιν· ἐπὶ τούτου Κῦρος Περσῶν ἐδυνάστευσεν.",
+   "otherPassage": "",
+   "otherPages": "1640, pp. 451–454",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n486/mode/1up"
+  },
+  {
+   "id": "c40.0285",
+   "unit": "Loca.8",
+   "placed": true,
+   "type": "moved after 1640",
+   "content": "1640 prints this Greek in its place, in the annotation to III.16 note 3 (1640, pp. 455–456). 1724 prints it apart, after the notes. Its words are compared only in the sample of the Greek.",
+   "passage": "Τῆς δὲ βασιλείας κύριος ἐγένετο ὁ υἱὸς αὐτοῦ … [208 words] … βίον. Libri VI. de Veritate Religionis Christianæ FINIS.",
+   "otherPassage": "",
+   "otherPages": "1640, pp. 455–456",
+   "otherLink": "https://archive.org/details/bub_gb_N_rOpPIeLwUC/page/n490/mode/1up"
+  }
+ ]
+}
