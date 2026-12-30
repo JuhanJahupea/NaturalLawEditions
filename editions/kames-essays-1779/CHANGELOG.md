@@ -2,6 +2,18 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-30)
+
+- Variants layer: the collation is now run by `tools/transcription/kames_readings.py km`, with `kames_collate.build` wrapped. The changes come after the numbering, so the ids stay.
+- Third readings of 1758: Claude Sonnet and Claude Opus read on the page images the 38 places where the OCR of 1758 read words of neither 1751 nor 1779. At 20 there is no difference of words: the OCR misread the print, or its words were set against other words of the page. At the other 18, 1758 has its own words.
+  - 10 items give them in content, with the page of 1758. 7 of these are dated anew, "in 1779": c51.0237, c51.0454, c51.1253 and c51.1755, c51.2080 (from "in 1758"); c51.1190 and c51.1535 (from "after 1751"). c51.1790, c51.1958 and c51.1322 keep their date.
+  - 4 new items, c51.t01 to c51.t04, type "1758 only": a word of 1758 where 1751 and 1779 agree ("cases" for "instances", "example" for "instance", "he" for "we", "have" for "has"). Each links its page of 1758.
+  - Dates now: 897 in 1758, 982 in 1779, 359 after 1751. 2242 items.
+- Sample of the collation: Claude Opus read 50 items on the page images of 1751 (the ECCO film); six were read in a second round on the whole page. At all 50 the print reads as the keyed text: error 0 of 50.
+- The layer's link label is now "page of the earlier print": the items c51.t link a page of 1758.
+- Not compared: 1758 with 1779 in the 135 units that 1751 lacks (28798 words). The 359 items the OCR of 1758 does not decide were not read.
+- The text does not change. No unit id is retired.
+
 ## 1.1 (2026-12-24)
 
 - Variants layer: a collation of the keyed text of 1751 (ECCO-TCP K059833.000) with 1779, unit by unit (`tools/transcription/kames_collate.py km`). 2238 items, c51.0001 to c51.2238, beside Moran's 23: 1450 changed, 485 dropped, 246 added, 47 notes added, 10 notes dropped. Each is dated by the OCR of 1758 (the ECCO film): 902 in 1758, 975 in 1779 (1758 reads as 1751), 361 after 1751 (the OCR does not decide). 157 are not placed: 124 stand inside a paragraph that one of Moran's notes marks and are listed under their unit; the others are passages of more than 40 words. 135 units of 1779 were not found in 1751; each is one item, added. Not listed: differences of spelling or word division only (133).

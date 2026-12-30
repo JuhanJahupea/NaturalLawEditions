@@ -4,4 +4,4 @@ Converted by `tools/convert_thomasius_institutiones_1688.py` from `texts/thomasi
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 2094124 | `b999b77191e00e0c8a54ae486dfbcbe499ab02a13d9fe6bbd67f80bd2e651876` |
+| `data.json` | 2201639 | `2c538e922823391d81a1b77a5e9734675022d9fbaf884afb6b7605adb95d1ffa` |

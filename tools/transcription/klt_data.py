@@ -114,9 +114,11 @@ FIX = [
 # A screen of all the line ends of the 1792 OCR, the lines of the notes among them (kames_collate.py, compounds), found two more:
 # "new-comers" (T3.11) and "land-rent" (T14.24), joined by Harris; 1758 and 1761 print both in mid-line with the hyphen, and 1792
 # prints "land-rent" in mid-line in T14.21. Hyphened compounds that 1761 prints as two words ("admiral court") stay: 1792 prints
-# "admiral-court" in mid-line.
+# "admiral-court" in mid-line. So does "land-rent" in T14.23, which Harris joins as "landrent": 1792 divides it at a line end,
+# 1758 (ECCO-TCP) and 1761 print "land rent" in mid-line (1761 read on the page image by Claude Opus, kames_screens.py misc M9).
 LINE_END = [('T6.2', 'to be withheld from', 'to be with-held from'), ('T6.6', 'of their birth-right.', 'of their birthright.'),
-            ('T3.11', 'open to newcomers,', 'open to new-comers,'), ('T14.24', 'as the landrent in', 'as the land-rent in')]
+            ('T3.11', 'open to newcomers,', 'open to new-comers,'), ('T14.24', 'as the landrent in', 'as the land-rent in'),
+            ('T14.23', 'and the landrent of', 'and the land-rent of')]
 # Harris gives Kames's cross-references with the pages of his own edition. The heads of the appendix numbers take back the pages of
 # 1792, read in the page images of the 1792 film (leaves 474 to 502); the note "See p. 20" of Tract VIII is in FIX.
 APP_REF = {'1': ('p. 33.', 'p. 39.'), '2': ('p. 76.', 'p. 113.'), '3': ('p. 110.', 'p. 171.'), '4': ('p. 115.', 'p. 179.'),
@@ -411,6 +413,12 @@ for i, pg in enumerate(order):
     if pg in leaf_of: continue
     a = next((leaf_of[q] + (i - j) for j, q in reversed(list(enumerate(order[:i]))) if q in leaf_of), None)
     leaf_of[pg] = a; report['pages placed between neighbours'].append((pg, a))
+# Pages placed between their neighbours and read on the page image of the 1792 film by Claude Opus (kames_screens.py misc, M6):
+# p. 318 has the head "318 LAW-TRACTS." and six lines, from "liberty to set forth his case in his own words;".
+READ_LEAF = {'318': 335}
+for pg, lf in READ_LEAF.items(): assert leaf_of[pg] == lf, (pg, leaf_of[pg])
+report['pages placed between neighbours'] = [x for x in report['pages placed between neighbours'] if x[0] not in READ_LEAF]
+report['pages placed between neighbours and read on the page image'] = sorted(READ_LEAF.items())
 LO = min(v for v in leaf_of.values() if v is not None)
 report['pages placed'] = len(leaf_of)
 report['pages with a weak OCR match'] = low

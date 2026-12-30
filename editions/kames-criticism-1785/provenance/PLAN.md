@@ -96,7 +96,7 @@ Jones notes some readings of 1762 in his numbered notes (about 17, many of them 
 - Page links: the leaf of a page of 1762 is taken from the page heads of the film's OCR; archive.org's page numbers are off by four to six leaves on most of vol. I and by two on vol. II.
 - Compounds (`kames_collate.compounds`): every compound that the 1785 OCR shows divided at a line end (the lines of the notes included) was compared with the form 1762 prints in mid-line. Four differ and take the form of 1762 (LINE_END in `kec_data.py`): "Whitsun-week" (C1.6), "over-rate" (C18.s2.20), "fairy-land" (C24.29), "sign-post" (C25.1). "semi-pause" (C18.s4.12) stays: nine glosses of the unit stand after it. The others agree with 1762 or are not in 1762 in mid-line; they stay as Jones prints them.
 - Index: `kec_data.py` links each page number that follows a volume ("i.", "ii.") to the unit in which that page of 1785 begins (1890 links); `citedBy` lists the index letters that cite a unit (588 units).
-- Pending (prepared, not run): readings on page images by reader agents, listed in `work/open_problems/readers/kames_jobs.md` (built by `python3 -I tools/transcription/kames_screens.py batches`; prompt `tools/transcription/KAMES_READ_PROMPT.md`). The resume note is `work/open_problems/RESUME_kames.md`. Here: a sample of 50 items on the 1762 film (`sample_kec_*`) and the five readings of step 5 on both 1785 copies (misc M1 to M5).
+- Pending (prepared, not run; run in step 9): readings on page images by reader agents, listed in `work/open_problems/readers/kames_jobs.md` (built by `python3 -I tools/transcription/kames_screens.py batches`; prompt `tools/transcription/KAMES_READ_PROMPT.md`). The resume note is `work/open_problems/RESUME_kames.md`. Here: a sample of 50 items on the 1762 film (`sample_kec_*`) and the five readings of step 5 on both 1785 copies (misc M1 to M5).
 
 ## Step 8: dating the changes, 1763 to 1769 (2026-12-29)
 
@@ -110,6 +110,15 @@ Jones notes some readings of 1762 in his numbered notes (about 17, many of them 
 - Sample read (2026-12-29, 4 Claude Opus agents, outputs `work/open_problems/readers/out/kec_dating_1_opus.json` to `_4`): all 72 crops opened. At 68 of the 71 crops where the script decided, the print reads as it found; at 3 the print has a third wording (c62.2114, c62.2198, c62.1820); none reads the reverse. One date moved (c62.2995, after 1765 to after 1769). The 515 items that no print decides were not put to readers (cost above the budget).
 - Build order: `kec_data.py`, then `kec_dating.py write`, then `tools/convert_kames_criticism.py work/kames_criticism/data.json`.
 
+## Step 9: the reader round (2026-12-30)
+
+- The readers: `python3 -I tools/transcription/kames_screens.py batches` wrote the first round (jobs `work/open_problems/readers/kames_jobs.md`, prompt `tools/transcription/KAMES_READ_PROMPT.md`, outputs `work/open_problems/readers/out/<batch>_<sonnet|opus>.json`). `python3 -I tools/transcription/kames_round2.py` wrote the second round for the places the first could not see, on whole pages where a crop missed (batch `work/open_problems/readers/kames_round2.json`, prompt `tools/transcription/KAMES_READ2_PROMPT.md`, one Claude Opus agent, output `out/kames_round2_opus.json`).
+- `python3 -I tools/transcription/kames_readings.py <key>` takes the place of `kames_collate.py <key>`. It wraps `kames_collate.build` and changes the items after they are numbered, so the ids stay. `kames_collate.py` reads no word for a standalone "&" of the keyed text: an item "added" whose words are "and" or "et", where the keyed text has "&" between the words either side, is set aside, and its id is left unused. otherPassage and otherReadings are given with the "&". The sample is written into `collation.json` ("sample", "amp") for the layer's description.
+- `kames_readings.py kec` runs `kec_dating.py write` with the wrapped build. 3 items set aside by the "&" (c62.5277, c62.5283, c62.5431). 6869 items.
+- Sample (`sample_kec_1`, `_2`, Claude Opus): 50 items on the 1762 film. 48 read as the keyed text; 2 not seen. Round 2: c62.3834 as the keyed text; c62.4795 not seen (the page image given was p. 459, not p. 461). Error 0 of 49 seen.
+- Readings decided on the page image (misc M1 to M5, Claude Opus, both 1785 copies): all five read as the text. FIX in `kec_data.py` does not change.
+- Build order: `kec_data.py`, then `python3 -I tools/transcription/kames_readings.py kec`, then `tools/convert_kames_criticism.py work/kames_criticism/data.json`.
+
 ## Checklist
 
 - [x] 0. Witness: base, Liberty Fund's copy text, the 1785 copies, 1762
@@ -122,6 +131,6 @@ Jones notes some readings of 1762 in his numbered notes (about 17, many of them 
 - [x] 7. Gloss translations (Claude Sonnet); merge into `layers/glosses.json`
 - [x] 8. Checks after the corrections; changelog 1.0
 - [x] 9. Collation of the keyed first edition, as items of the variants layer
-- [ ] 10. Reader checks of the collation and the screens (prepared)
+- [x] 10. Reader checks: the sample of the collation and the five readings on the page image (step 9)
 - [x] 11. Dating of the changes by 1765 and 1769 (`kec_dating.py`)
 - [x] 12. Claude Opus sample of the dating on crops (56 items)

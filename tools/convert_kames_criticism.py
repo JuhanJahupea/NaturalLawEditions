@@ -34,7 +34,7 @@ X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'], OLD_TITLE)
 write_text(ED, titles, X.units)
 
 # ---------- variants: the readings of 1762 from the keyed text, dated by 1765 and 1769 (tools/transcription/kec_dating.py write) ----------
-VERSION = ('1.2', '2026-12-29')   # CHANGELOG.md
+VERSION = ('1.3', '2026-12-30')   # CHANGELOG.md
 COL, CC = collation(X, DATA, 'c62')
 editor_ids(X, [], 'c62')
 if COL:
@@ -57,13 +57,17 @@ if COL:
                             "wording; none reads the reverse. Their readings are in content (read on the page image). otherLink opens the item's page in the earliest print "
                             "read that has the words of 1785 (otherPages), else the page of 1762 on the ECCO film. %d differences where "
                             "two OCRs of 1762 read as 1785 are not changes (slips of the keyed text, or headings it sets apart from the "
-                            "text) and are not listed. Not listed: differences of "
+                            "text) and are not listed. %d places where the keyed text has \"&\" and 1785 \"and\" are not differences "
+                            "and are not listed (their ids are left unused). Claude Opus read a sample of %d items of the collation on the page images of 1762 "
+                            "(ECCO film): at all %d seen the print reads as the keyed text (%s not seen). Not listed: differences of "
                             "spelling or word division only (%d) and words the keyed text could not read (%d). %d units of 1785 (%d words) "
                             "were not found in 1762: each is one item, added. The title pages, the contents and the index were not "
                             "compared. Jones's notes on the first edition are not taken in; each place they name has items of the "
-                            "collation (tools/transcription/kames_collate.py --jones). tools/transcription/kec_dating.py write." % (
+                            "collation (tools/transcription/kames_collate.py --jones). tools/transcription/kames_readings.py kec (kec_dating.py write)." % (
                                 40, when['in 1763 or 1765'], when['in 1769'], when['after 1769'], when['after 1765'],
                                 when['in 1763, 1765 or 1769'], when['after 1762'], len(CC.get('slips', [])),
+                                CC['amp']['set aside'], CC['sample']['read'], CC['sample']['seen'],
+                                ', '.join(sorted(CC['sample']['not seen'])),
                                 n.get('spelling', 0), n.get('gap', 0), n.get('units not found', 0), n.get('words of units not found', 0)),
              'items': COL}
     dump(LAYER, os.path.join(OUT, 'layers', 'editions.json'))

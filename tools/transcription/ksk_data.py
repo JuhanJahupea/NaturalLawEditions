@@ -510,6 +510,14 @@ for v in IA:
     report['%s pages with a weak OCR match' % v] = low
     steps = [(a[1], LEAF[a], b[1], LEAF[b]) for a, b in zip(order, order[1:]) if LEAF.get(a) is not None and LEAF.get(b) is not None and LEAF[b] - LEAF[a] != 1]
     report['%s leaf steps other than 1' % v] = steps
+# Pages placed between their neighbours and read on the page images of the scan (the John Carter Brown copy) by Claude Opus
+# (kames_screens.py misc, M7 and M8): vol. II p. 439 has one line of text ("The encouragement given to foreign", catchword "linen-")
+# and the end of the note from p. 438; vol. IV p. 446 is the blank verso after p. 445, without a number.
+READ_LEAF = {('V2', '439'): 454, ('V4', '446'): 461}
+for (v, pg), lf in READ_LEAF.items():
+    assert LEAF[(v, pg)] == lf, (v, pg, LEAF[(v, pg)])
+    report['%s pages placed between neighbours' % v] = [x for x in report['%s pages placed between neighbours' % v] if x[0] != pg]
+    report['pages placed between neighbours and read on the page image'].append((v, pg, lf))
 
 
 def title_leaf(v, words_, lo, hi):
@@ -830,11 +838,33 @@ for v, ident in IA74.items():
         if x['pageNumber'] and x['pageNumber'] not in P74.get(v, {}): P74.setdefault(v, {})[x['pageNumber']] = x['leafNum']
 
 
+# archive.org's page numbers of the ECCO film of 1774 are two leaves short on vol. I pp. 93-213: the page heads that the OCR reads
+# (kames_collate.djvu_heads, kept where two pages within six leaves agree) move a page that lies within four leaves of them.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from kames_collate import film_heads
+H74 = {v: sorted((int(p), l) for l, p in film_heads(ident).items()) for v, ident in IA74.items()}
+
+
+def leaf74(v, pg):
+    est = P74.get(v, {}).get(pg)
+    if est is None or not pg.isdigit(): return est
+    p = int(pg); hs = H74[v]
+    at = [l for q, l in hs if q == p and abs(l - est) <= 4]
+    if at: return at[0]
+    lo = [(q, l) for q, l in hs if q < p and p - q <= 15 and abs(l - est) <= 4 + p - q]
+    hi = [(q, l) for q, l in hs if q > p and q - p <= 15 and abs(l - est) <= 4 + q - p]
+    if lo and hi:
+        (q1, l1), (q2, l2) = max(lo), min(hi)
+        if l1 - q1 == l2 - q2 and abs(p + l1 - q1 - est) <= 4: return p + l1 - q1
+    return est
+
+
 def other_page(ref):
     if not ref: return {}
     v, pg = ref.split(':')
     out = {'otherPages': '1774, vol. %s, p. %s' % ('I' if v == '1' else 'II', pg)}
-    lf = P74.get(v, {}).get(pg)
+    lf = leaf74(v, pg)
+    if lf is not None and lf != P74.get(v, {}).get(pg): report['1774 leaf moved by the page heads'].append((ref, P74[v][pg], lf))
     if lf is not None: out['otherLink'] = 'https://archive.org/details/%s/page/n%d/mode/1up' % (IA74[v], lf)
     else: report['1774 page without a leaf'].append(ref)
     return out
@@ -962,6 +992,58 @@ for it in VITEMS:
         if not it['whole']: report['with note: no note in the passage'].append(it['id'])
 ids = [it['id'] for it in VITEMS]
 assert len(ids) == len(set(ids)), [k for k, v in collections.Counter(ids).items() if v > 1]
+
+# Harris's items read on the page images of the Edinburgh prints of 1774 (ECCO film) and 1778 (ECCO film) by Claude Opus
+# (tools/transcription/kames_screens.py harris, kames_round2.py; open problems 7.2). Harris's note stays as he wrote it; what the
+# pages show is added to content. Pages are of vol. I of 1774 and of the volume of 1778 named, unless said otherwise.
+HREAD = {
+    'Int~1': '1778 has the whole paragraph. 1774 has its middle in another form, in the third person, in the Preface (p. vi): '
+             '"Above thirty years ago, he began to collect materials for a natural history of man".',
+    'I4~14': 'Not in 1774 (p. 110); in 1778 (vol. I pp. 203-205).',
+    'I4~27': '1774 (p. 147) prints these words, with "so far as". 1778 (vol. I p. 275) has the reading of 1788.',
+    'I4~34': '1774 (p. 155) prints the sentence ("Winckelman"). 1778 (vol. I p. 296) has it not: it was dropped in 1778.',
+    'I5~5': 'Not in 1774 (p. 236); in 1778 (vol. I p. 330).',
+    'I5~13': 'Not here in 1774 (p. 270); in 1778 (vol. I p. 397). 1774 has the passage on the Caribbeans in Sketch III.2 '
+             '(vol. II p. 335; item III2~16.1).',
+    'I6~9': 'The passage is not in 1774 (p. 213) and is in 1778 (vol. II pp. 82-83). The earlier words stand in 1774 (pp. 213-214), '
+            'with "but a few hands" for Harris\'s "but few hands".',
+    'I6~11': 'In 1778 (vol. II pp. 86-87). 1774 has not "In peaceable times ... first visible in monarchy", but has the last part in '
+             'an earlier form (pp. 213-214: "In a monarchy, government employs but a few hands ..."). The note holds for the first '
+             'part only.',
+    'I7~1': 'This sentence is not new in 1778: 1774 prints it on p. 332, after the sentence on the Russians and strong liquors. 1778 '
+            '(vol. II pp. 109-110) moved it here.',
+    'II1~1': 'Not in 1774 (pp. 357-358); in 1778 (vol. II pp. 158-159).',
+    'II1~2': 'This paragraph is in neither 1774 (pp. 359-360) nor 1778 (vol. II pp. 162-164). It was added in 1788.',
+    'II1~11': 'In 1778 (vol. II p. 192). 1774 (p. 375) prints the earlier words with "the conduct of man" and "member of a social '
+              'state" for Harris\'s "men" and "member of society".',
+    'II1~17': 'Only the sentences on Bentivoglio ("Bentivoglio having governed Bologna ... whom the Lord loveth he chasteneth") are '
+              'new in 1788: neither 1774 (pp. 381-382) nor 1778 (vol. II p. 205) has them. Both have the first sentence in an '
+              'earlier form, without "But nature provides a remedy", and the two sentences on the French.',
+    'II5~1': '1774 (p. 425) has the earlier words. 1778 (vol. II pp. 287-288) has the passage, with small differences of pointing.',
+    'II7~7': '1774 (p. 450) has the earlier words. 1778 (vol. II p. 337) has the passage.',
+    'II8~3': 'Not in 1774 (p. 465); in 1778 (vol. II p. 364).',
+    'II8~8': 'This paragraph is in 1774 (pp. 475-476) and in 1778 (vol. II pp. 382-383); 1774 reads "the duty on soap". It was not '
+             'added in 1788.',
+    'II11~1': '1774 prints the earlier words on vol. II pp. 60-61, not 62-63. 1778 (vol. III p. 117) has the passage.',
+    'III2~7': 'Not in 1774 (vol. II p. 278); in 1778 (vol. IV p. 66).',
+    'III2~14': 'Not in 1774 (vol. II p. 333); in 1778 (vol. IV pp. 162-163), with "Bozman".',
+    'III2~16.1': '1774 (vol. II p. 335) prints the passage on the Caribbeans after the anecdote of Whidah. 1778 (vol. IV p. 163) has '
+                 'it not here: 1778 moved it to Sketch I.5 (vol. I p. 397; item I5~13).',
+    'III2~17': 'The note is in 1774 (vol. II p. 347) and not in 1778 (vol. IV p. 186).',
+    'III3~1': 'Not in 1774 (vol. II p. 352); in 1778 (vol. IV p. 194).',
+    'III3~2': '1774 (vol. II pp. 360-361) prints the paragraph as Harris quotes it, with small differences ("the sense of Deity", '
+              '"the truly self-existent being"). 1778 (vol. IV pp. 207-208) has the paragraph of 1788.',
+    'III3~20': '1774 (vol. II p. 419) has the earlier words ("forc\'d"). 1778 (vol. IV pp. 314-315) has the passage.',
+    'III3~34': '1774 (vol. II p. 464) prints "any notion of persecution", not "perfection". 1778 (vol. IV p. 403) has the paragraph '
+               'of 1788.',
+    'I5~n20': 'Not in 1774 (pp. 278-279); in 1778 (vol. I p. 418).',
+    'III2~n48': 'Not in 1774 (vol. II p. 254); in 1778 (vol. IV p. 23).',
+    'III3~n60': 'Not in 1774 (vol. II pp. 458-459); in 1778 (vol. IV pp. 393-394).',
+}
+assert set(HREAD) <= set(ids), sorted(set(HREAD) - set(ids))
+for it in VITEMS:
+    if it['id'] in HREAD: it['content'] += ' Read on the page images: ' + HREAD[it['id']]
+report['Harris items read on the page images'] = len(HREAD)
 
 # a passage that runs over two units: an item for each unit
 extra = []

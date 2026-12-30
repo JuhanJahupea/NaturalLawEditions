@@ -6,12 +6,12 @@ Rank 11 of `docs/NLEC_PLAN.md`, series no. 32. Edition id `thomasius-institution
 
 Choice: the first edition, *Christiani Thomasii Institutiones jurisprudentiae divinae, in positiones succinctè contractae, in quibus hypotheses illustris Pufendorffii circa doctrinam juris naturalis apodicticè demonstrantur & corroborantur, praecepta vero juris divini positivi universalis primùm à jure naturali distinctè secernuntur, & perspicuè explicantur. His praemissa est Dissertatio prooemialis & magnam partem apologetica* (Frankfurt and Leipzig: Moritz Georg Weidmann, 1688), octavo. The plan's "Leipzig 1688" is corrected: the imprint reads "Francofurti & Lipsiae".
 
-Editions in Thomasius's lifetime: 1688 (the first; Liber I appeared first, Libri II and III followed, each with its own title page and dedication), Halle 1694, 1702, 1710, 1717, 1720, 1730 (the seventh, "Institutionum jurisprudentiae divinae libri tres", reprinted by Scientia, Aalen, 1963 and 1994). From 1694 the text carries Thomasius's revisions (Ahnert's notes name some: I.1.3–5 and 11–20 expanded, I.2.127–130 removed, the end of I.3.53 changed, II.1.165–173 removed).
+Editions: 1688 (the first; Liber I appeared first, Libri II and III followed, each with its own title page and dedication), Halle 1694, 1702, 1710, 1717, 1720 in Thomasius's lifetime, and 1730 (the seventh, posthumous, "Institutionum jurisprudentiae divinae libri tres", reprinted by Scientia, Aalen, 1963 and 1994). From 1694 the text carries Thomasius's revisions (Ahnert's notes name some: I.1.3–5 and 11–20 expanded, I.2.127–130 removed, the end of I.3.53 changed, II.1.165–173 removed).
 
 Options:
 
 1. 1688. Chosen. It is the text of the controversy with Alberti that the dissertation answers, and the text Ahnert translates (Liberty Fund 2011: "The translation of the Institutes is based on the 1688 Leipzig Latin edition", checked against 1730 and the German of 1709). The English then aligns with the Latin.
-2. 1730, the seventh edition, the last in Thomasius's lifetime. Not chosen as base: the English follows 1688, and the later changes are few and named in Ahnert's notes. Scans for a later collation: MDZ `bsb10008031` (1730), `bsb11068047` (1694), `bsb10008030` (1702).
+2. 1730, the seventh edition, posthumous (Thomasius died in 1728). Not chosen as base: the English follows 1688, and the later changes are given as the 1730 layer (1.4). Scans for a later collation: MDZ `bsb10008031` (1730), `bsb11068047` (1694), `bsb10008030` (1702).
 
 ## Witness
 
@@ -82,5 +82,12 @@ Not in the table: the reuse readers of version 1.2 (22 agents: Claude Sonnet 16,
 - Collation of 1730 (both archive.org copies, ABBYY OCR) with 1688: `python3 -I tools/transcription/tho_changes.py collate` (work/tho_changes/collate.json; downloads in work/tho1694/, work/tho1730a/, work/tho1730b/).
 - Flags: `python3 -I tools/transcription/tho_ahnert.py prep` (18 items, Claude Opus, `THO_AHNERT_PROMPT.md`), then `apply --write`: it adds the reader's sentence to each flag where Ahnert follows 1730 (sure), and the notes 124 and 136 to the layer's `source`. It edits `layers/english.json` in place and can be run again. Do not run `en_align_tho.py`.
 - Round 2: `tho_ahnert.py prep2` (the two doubtful flags, I.1.16 and II.1.148, on whole 1730 pages).
-- Build order for this edition: `export_tr.py`, `tho88_data.py work/tho/tho88_data.json`, `convert_thomasius_institutiones_1688.py work/tho/tho88_data.json`, `tho_ahnert.py apply --write`.
+- Build order (1.3; replaced by the order below).
 
+## The 1730 changes, DJN divergences and citations by name (2026-12-30, version 1.4)
+
+- Changes layer: `python3 -I tools/transcription/tho_changes.py collate`; `prep` (round 1, 805 places, 33 batches, Claude Sonnet, `THO_CHANGES_READ_PROMPT.md`); `prep2` (round 2: k00-k10 Claude Opus check, `THO_CHANGES_CHECK_PROMPT.md`; d00-d33 Claude Sonnet dating and new readings, `THO_CHANGES_DATE_PROMPT.md`); `layer 2026-12-30 --write` (writes `layers/changes-1730.json` and the marks in work/tho/tho88_data.json). The converter reads the marks back and asserts they match the layer. Readings and crops: work/tho_changes/read1/, read2/ (git does not track work/).
+- DJN divergences: `tho_div.py screen work/tho_div_djn/screen --djn`, `verify work/tho_div_djn/screen work/tho_div_djn/verify --djn`, `write work/tho_div_djn/verify 2026-12-30 --djn --write` (passes/divergences-pufendorf-de-jure-naturae-1688.json). Prompts `LEAN_DIV_SCREEN_PROMPT_THO_DJN.md`, `LEAN_DIV_VERIFY_PROMPT_THO_DJN.md`.
+- Citations by name: `tho_mentions.py prep` (Claude Sonnet, `THO_MENTIONS_PROMPT.md`), `prep2` (Claude Opus, `THO_MENTIONS_CHECK_PROMPT.md`), `write 2026-12-30 --write` (passes/additions.json, step M, ids 9800+).
+- Translation flags: `tho_ahnert.py apply --write` reads round 1 (work/tho_ahnert/out) and round 2 (out2).
+- Build order for this edition: `export_tr.py`, `tho88_data.py work/tho/tho88_data.json`, `tho_changes.py layer <date> --write`, `convert_thomasius_institutiones_1688.py work/tho/tho88_data.json`, `tho_ahnert.py apply --write`. Do not run `en_align_tho.py`. `tho88_data.py` rewrites data.json without the marks, so `tho_changes.py layer` must follow it.

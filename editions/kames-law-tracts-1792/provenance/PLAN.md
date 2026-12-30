@@ -108,7 +108,18 @@ The main session had the 3 batches translated by Claude Sonnet (`work/kames_trac
 - Page links: the leaf of a page of 1758 is taken from the page heads of the film's OCR (`djvu_heads`), as archive.org's page_numbers.json is off by two to six leaves on parts of some films.
 - Compounds (`kames_collate.compounds`): every compound of 1792 that the 1792 OCR shows divided at a line end (the lines of the notes included), with the form 1758 prints in mid-line at the place, and 1761 by its OCR. Four differ and take the form of 1758 and 1761 (LINE_END in `klt_data.py`): "with-held" (T6.2), "birthright" (T6.6), "new-comers" (T3.11), "land-rent" (T14.24). Kept: "market-cross" (T7.35, note; 1758 divides it at a line end too), "jury-trial" (T7.59), "paterfamilias" (T3.18; the reuse row and the gloss stand on it), "admiral-court" (1792 prints it in mid-line; 1761 has "admiral court"). T14.23 "landrent": not in 1758; the 1761 OCR reads "land rent" in mid-line; to be read on the image (misc M9).
 - The 1792 contents (film leaves 14-15) stay out: Liberty Fund prints its own contents, not those of 1792.
-- Pending (prepared, not run): readings on page images by reader agents, listed in `work/open_problems/readers/kames_jobs.md` (built by `python3 -I tools/transcription/kames_screens.py batches`; prompt `tools/transcription/KAMES_READ_PROMPT.md`). The resume note is `work/open_problems/RESUME_kames.md`. Here: the readings of 1761 that differ from both 1758 and 1792 (14 places, `third_*`), a sample of 50 items on the 1758 film (`sample_klt_*`), page 318 on the leaves 334-336 (misc M6), and T14.23 (misc M9).
+- Pending (prepared, not run; run in the next step): readings on page images by reader agents, listed in `work/open_problems/readers/kames_jobs.md` (built by `python3 -I tools/transcription/kames_screens.py batches`; prompt `tools/transcription/KAMES_READ_PROMPT.md`). The resume note is `work/open_problems/RESUME_kames.md`. Here: the readings of 1761 that differ from both 1758 and 1792 (14 places, `third_*`), a sample of 50 items on the 1758 film (`sample_klt_*`), page 318 on the leaves 334-336 (misc M6), and T14.23 (misc M9).
+
+## Step 9: the reader round (2026-12-30)
+
+- The readers: `python3 -I tools/transcription/kames_screens.py batches` wrote the first round (jobs `work/open_problems/readers/kames_jobs.md`, prompt `tools/transcription/KAMES_READ_PROMPT.md`, outputs `work/open_problems/readers/out/<batch>_<sonnet|opus>.json`). `python3 -I tools/transcription/kames_round2.py` wrote the second round for the places the first could not see, on whole pages where a crop missed (batch `work/open_problems/readers/kames_round2.json`, prompt `tools/transcription/KAMES_READ2_PROMPT.md`, one Claude Opus agent, output `out/kames_round2_opus.json`).
+- `python3 -I tools/transcription/kames_readings.py <key>` takes the place of `kames_collate.py <key>`. It wraps `kames_collate.build` and changes the items after they are numbered, so the ids stay. `kames_collate.py` reads no word for a standalone "&" of the keyed text: an item "added" whose words are "and" or "et", where the keyed text has "&" between the words either side, is set aside, and its id is left unused. otherPassage and otherReadings are given with the "&". The sample is written into `collation.json` ("sample", "amp") for the layer's description.
+- `kames_readings.py klt`: 16 items set aside by the "&" (c58.0058, c58.0059, c58.0076, c58.0078, c58.0193, c58.0195, c58.0196, c58.0312, c58.0313, c58.0592, c58.0913, c58.1205, c58.1829, c58.2138, c58.2139, c58.2141). At c58.0418 the "&" is given. 2181 items.
+- Third readings (`third_1`, `third_2`, Claude Sonnet, then Claude Opus): at all 14 places of 1761 both readers read the words of the text (at t-klt-03 the frame holds the note mark "†"). No date changes.
+- Sample (`sample_klt_1`, `_2`, Claude Opus; round 2 for 3 not seen): 50 items on the 1758 film. 48 as the keyed text; 2 wrong by the "&" (c58.0196, c58.0418), right now. Error 2 of 50 (4%) before the fix, 0 of 50 after.
+- P. 318 (misc M6): leaf 335, as placed between its neighbours. `READ_LEAF` in `klt_data.py` asserts it.
+- T14.23 (misc M9): 1761 prints "land rent" in mid-line, as 1758 does; it also reads "to" for "till" (item c58.2114, "changed after 1761"). "landrent" becomes "land-rent" (LINE_END in `klt_data.py`). The word stands after c58.2114, the one item of the unit; no gloss, reuse row or pass stands on T14.23.
+- Build order: `python3 -I tools/transcription/klt_data.py work/kames_tracts`, then `python3 -I tools/transcription/kames_readings.py klt`, then `python3 tools/convert_kames_tracts.py work/kames_tracts/data.json`.
 
 ## Checklist
 
@@ -121,4 +132,4 @@ The main session had the 3 batches translated by Claude Sonnet (`work/kames_trac
 - [x] 6. Glosses (212)
 - [x] 7. Changelog, catalogue, checks (`check_edition`, `check_links`, screenshots); PR by the main session
 - [x] 8. Collation of 1758 (items c58), dated by 1761; compounds at a line end
-- [ ] 9. Reader checks: third readings of 1761, sample of 50, p. 318, T14.23
+- [x] 9. Reader checks: third readings of 1761, sample of 50, p. 318, T14.23 (step 9)

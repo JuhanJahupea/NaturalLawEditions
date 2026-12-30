@@ -63,7 +63,17 @@ The cost of the choice: no 1779 page breaks (the XML has none), and no 1779 copy
 - `tools/transcription/kames_collate.py km` aligns each unit of 1779 with the keyed text of 1751 (ECCO-TCP K059833.000) and writes the differences as items c51 into `work/kames/data.json` and `work/kames/collation.json`; `tools/convert_kames.py` adds them to the variants layer after Moran's items (`tools/kames_collation.py`). An item inside a paragraph that one of Moran's notes marks is not placed but listed under its unit (124). Differences of spelling or word division only (133) are set aside.
 - Dating: each place is looked up in the djvu OCR of 1758 (the ECCO film). 1758 reads as 1779: "in 1758"; as 1751: "in 1779"; not decided: "after 1751". 2238 items: 902 in 1758, 975 in 1779, 361 after 1751.
 - Page links: the leaf of a page of 1751 is taken from the page heads of the film's OCR, then from archive.org's page numbers.
-- Pending (prepared, not run): readings on page images by reader agents, listed in `work/open_problems/readers/kames_jobs.md` (built by `python3 -I tools/transcription/kames_screens.py batches`; prompt `tools/transcription/KAMES_READ_PROMPT.md`). The resume note is `work/open_problems/RESUME_kames.md`. Here: the readings of 1758 that differ from both 1751 and 1779 (38 places, `third_*`) and a sample of 50 items on the 1751 film (`sample_km_*`).
+- Pending (prepared, not run; run in the next step): readings on page images by reader agents, listed in `work/open_problems/readers/kames_jobs.md` (built by `python3 -I tools/transcription/kames_screens.py batches`; prompt `tools/transcription/KAMES_READ_PROMPT.md`). The resume note is `work/open_problems/RESUME_kames.md`. Here: the readings of 1758 that differ from both 1751 and 1779 (38 places, `third_*`) and a sample of 50 items on the 1751 film (`sample_km_*`).
+
+## Step 8: the reader round (2026-12-30)
+
+- The readers: `python3 -I tools/transcription/kames_screens.py batches` wrote the first round (jobs `work/open_problems/readers/kames_jobs.md`, prompt `tools/transcription/KAMES_READ_PROMPT.md`, outputs `work/open_problems/readers/out/<batch>_<sonnet|opus>.json`). `python3 -I tools/transcription/kames_round2.py` wrote the second round for the places the first could not see, on whole pages where a crop missed (batch `work/open_problems/readers/kames_round2.json`, prompt `tools/transcription/KAMES_READ2_PROMPT.md`, one Claude Opus agent, output `out/kames_round2_opus.json`).
+- `python3 -I tools/transcription/kames_readings.py <key>` takes the place of `kames_collate.py <key>`. It wraps `kames_collate.build` and changes the items after they are numbered, so the ids stay. `kames_collate.py` reads no word for a standalone "&" of the keyed text: an item "added" whose words are "and" or "et", where the keyed text has "&" between the words either side, is set aside, and its id is left unused. otherPassage and otherReadings are given with the "&". The sample is written into `collation.json` ("sample", "amp") for the layer's description.
+- `kames_readings.py km`: no item is set aside by the "&".
+- Third readings (`third_1`, `third_2`, Claude Sonnet, then Claude Opus): 38 places of 1758. At 20 no difference of words (the OCR misread the print, or its words were set against other words of the page). At 18, 1758 has its own words: THIRD in `kames_readings.py` gives them in the content of 10 items, 7 of them dated anew "in 1779"; NEW gives 4 new items, c51.t01 to c51.t04, type "1758 only", placed on the 1779 word, linked to the page of 1758. An item inside a paragraph that one of Moran's notes marks would be listed under its unit, as `kames_collate.build` does; none of the four is.
+- Sample (`sample_km_1`, `_2`, Claude Opus; round 2 for 6 not seen or missed by the crop): 50 items on the 1751 film, all as the keyed text. Error 0 of 50.
+- Not compared: 1758 with 1779 in the 135 units 1751 lacks.
+- Build order: `km_data.py`, `km_variants.py`, then `python3 -I tools/transcription/kames_readings.py km`, then `python3 tools/convert_kames.py work/kames/data.json work/kames/variants.json`.
 
 ## Checklist
 
@@ -76,4 +86,4 @@ The cost of the choice: no 1779 page breaks (the XML has none), and no 1779 copy
 - [x] 6. Glosses
 - [x] 7. Changelog, catalogue, checks, PR
 - [x] 8. Collation of the keyed first edition, as items of the variants layer
-- [ ] 9. Reader checks of the collation and the screens (prepared)
+- [x] 9. Reader checks: third readings of 1758, sample of 50 (step 8)

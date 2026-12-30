@@ -63,6 +63,8 @@ for v in V['items']:
         if v.get(k): it[k] = v[k]
     if older: it['otherReadings'] = older
     items.append(it)
+VERSION = ('1.2', '2026-12-30')   # CHANGELOG.md
+HREAD = sum(1 for v in V['items'] if 'Read on the page images: ' in v['content'] and '+' not in v['id'])   # tools/transcription/ksk_data.py HREAD
 COL, CC = collation(X, DATA, 'c74')   # the readings of 1774 from the keyed text and the OCR (tools/transcription/kames_collate.py ksk)
 known = {v['id'] for v in V['items']} | {i['id'] for i in COL}
 assert set(X.var_at) <= known and set(X.older) <= known and set(X.whole) <= known
@@ -81,7 +83,8 @@ LAYER = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'editions', 'kind': 'v
                         "quotes, otherPages its page in 1774 with a link to the ECCO film of that edition. Items on a title or on the "
                         "order of the sketches are not placed. %d quotations of 1774 of eight words or more were compared with the "
                         "keyed text of the Dublin reprint of 1774-75 (ECCO-TCP K059867.001-.004): %.2f to %.2f of their words agree "
-                        "(tools/transcription/ksk_data.py). Harris's explanatory notes are left out." % (len(tcp), min(tcp), max(tcp))}
+                        "(tools/transcription/ksk_data.py). Claude Opus read on the page images of 1774 and 1778 the %d items that the OCR of "
+                        "those prints did not confirm: what the pages show is in content (Read on the page images). Harris's explanatory notes are left out." % (len(tcp), min(tcp), max(tcp), HREAD)}
 if COL:
     k = CC['kept']; n = CC['counts']
     LAYER['other'] = 'Edinburgh 1774 and 1778, as Harris reports them; 1774 from the keyed text of the Dublin reprint and the OCR of two Edinburgh copies, 1778 from its OCR'
@@ -95,9 +98,14 @@ if COL:
         "reads as 1774), after 1774 (the OCR does not decide). content names the page of the keyed text; otherLink opens the "
         "Edinburgh page where the OCR places the words, else the Dublin page. Not listed: differences of spelling or word division "
         "only (%d), words the keyed text could not read (%d), and %d places inside a passage that one of Harris's notes reports. %d "
-        "units of 1788 (%d words) were not found in 1774: each is one item, added. tools/transcription/kames_collate.py ksk." % (
+        "units of 1788 (%d words) were not found in 1774: each is one item, added.%s Claude Opus read a sample of %d items on the page images of the Edinburgh print of 1774 (ECCO film): "
+        "at all %d the words are as the keyed text; at %d of them the Dublin reprint has other stops or spelling (commas; \"though\" "
+        "for \"tho'\"). tools/transcription/kames_readings.py ksk (kames_collate.py ksk)." % (
             len(COL), 40, k.get('the reprint only', 0), n.get('spelling', 0), n.get('gap', 0), k.get("inside an editor's item", 0),
-            n.get('units not found', 0), n.get('words of units not found', 0)))
+            n.get('units not found', 0), n.get('words of units not found', 0),
+            ' At %d items the "&" of the keyed text is given in the words of 1774.' % CC['amp']['given'] if CC['amp']['given'] else '',
+            CC['sample']['read'],
+            CC['sample']['ok'], len(CC['sample']['form'])))
 LAYER['items'] = items
 dump(LAYER, os.path.join(OUT, 'layers', 'editions.json'))
 
@@ -141,6 +149,7 @@ if os.path.exists(os.path.join(OUT, 'layers', 'glosses.json')):
     lay.append({'id': 'glosses', 'file': 'layers/glosses.json', 'kind': 'glosses', 'label': 'Translations', 'default': True,
                 'tooltip': 'English translations of the Latin, French and Italian in the text and the notes. Dotted underline in the text: hover to read; the list follows each section.'})
 MAN['layers'] = lay
+MAN['version'], MAN['changed'] = VERSION
 with open(p, 'w', encoding='utf-8') as f: json.dump(MAN, f, ensure_ascii=False, indent=1); f.write('\n')
 print('units', len(X.units), dict(collections.Counter(u['div'] for u in X.units)), 'pb', sum(len(u.get('pb', [])) for u in X.units),
       'notes', sum(len(u.get('notes', [])) for u in X.units))

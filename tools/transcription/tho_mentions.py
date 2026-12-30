@@ -177,8 +177,75 @@ def prep2(per=10):
     print('rows', len(out), dict(st), 'none (no row)', sum(len(r.get('none', [])) for r in R.values()), 'batches', len(jobs))
 
 
+STEP_M = ("Thomasius's mentions of Grotius or Pufendorf by name that no other row covers (work/tho/reuse/gold.json): for each, candidate "
+          "passages ranked by the rare word stems they share with the text around the mention, read by Claude Sonnet, who proposed a row "
+          "or none (tools/transcription/tho_mentions.py, THO_MENTIONS_PROMPT.md); every row then read by Claude Opus against the text of "
+          "the place, the candidate's whole section or the section the first reader named (THO_MENTIONS_CHECK_PROMPT.md); its verdict "
+          "decides, and it gives the passages")
+
+
+def write(date, do_write=False):
+    """The rows the Claude Opus check keeps (work/tho_mentions/out2/) become rows of step M in passes/additions.json (ids 9800 + n,
+    in the order of the Institutiones). Both passages are placed in the texts (merge_find.find); a row whose passage is not found is
+    left out. status: match from confidence 0.5, as in the passes."""
+    import glob
+    from merge_find import find
+    items = {x['id']: x for x in json.load(open(os.path.join(OUT, 'items2.json'), encoding='utf-8'))}
+    V = {}
+    for f in sorted(glob.glob(os.path.join(OUT, 'out2', 'n*.json'))):
+        for v in json.load(open(f, encoding='utf-8'))['items']: V[v['id']] = v
+    assert set(V) == set(items), (len(V), len(items))
+    T = json.load(open(os.path.join(ROOT, 'editions', ED, 'text.json'), encoding='utf-8'))['units']
+    U = {u['id']: u for u in T}; order = {u['id']: i for i, u in enumerate(T)}
+    TX = {}
+    def src(tid):
+        if tid not in TX: TX[tid] = {u['id']: u for u in json.load(open(os.path.join(ROOT, 'editions', tid, 'text.json'), encoding='utf-8'))['units']}
+        return TX[tid]
+    WORK_ = {}
+    for tid in [t for v in SRC.values() for t, _ in v]:
+        P = json.load(open(os.path.join(ROOT, 'editions', ED, 'passes', tid + '.json'), encoding='utf-8'))
+        WORK_[tid] = P['rows'][0]['work']
+    rows = []; st = collections.Counter()
+    for nid, v in sorted(V.items()):
+        x = items[nid]
+        if v.get('verdict') != 'keep': st['dropped by the check'] += 1; continue
+        k = 'abc'.index(v['source_id'][len(nid):]) if v.get('source_id', '').startswith(nid) else -1
+        if not 0 <= k < len(x['cands']): st['source not given'] += 1; continue
+        c = x['cands'][k]; tid = c['text']; su = src(tid)[c['unit']]
+        t = U[x['unit']]['text']; a = find(t, v['passage']); b = find(su.get('text', ''), v['source'])
+        if not a: st['passage not found'] += 1; print('  passage not found', nid, x['unit'], v['passage'][:80]); continue
+        if not b: st['source not found'] += 1; print('  source not found', nid, c['unit'], v['source'][:80]); continue
+        conf = round(float(v['confidence']), 2)
+        locus = to = c['unit']
+        if su.get('kind') == 'heading':   # a chapter cited whole: the row points to its first § (the viewer shows no heading unit)
+            locus = c['unit'].rsplit('.', 1)[0]
+            to = next(k for k, x in src(tid).items() if x.get('kind') != 'heading' and k.startswith(locus + '.'))
+        rows.append({'table': tid, 'id': 0, 'unit': x['unit'], 'at': [['t', a[0], a[1]]], 'family': 'G' if tid.startswith('grotius') else 'P',
+                     'work': WORK_[tid], 'locus': locus, 'page': '', 'inNote': False, 'label': v['label'], 'confidence': conf,
+                     'status': 'match' if conf >= 0.5 else 'possible', 'step': 'M', 'passage': t[a[0]:a[1]], 'source': su['text'][b[0]:b[1]],
+                     'toUnit': to, 'reason': v['reason'].strip(), 'links': [],
+                     'review': {'step': 'M', 'verdict': 'keep', 'confidence': conf, 'reason': v['reason'].strip(), 'date': date},
+                     'firstReading': {k2: x['row'].get(k2) for k2 in ('locus', 'label', 'confidence') if k2 in x['row']}})
+        st['kept'] += 1
+    rows.sort(key=lambda r: (order[r['unit']], r['at'][0][1]))
+    for n, r in enumerate(rows): r['id'] = 9800 + n
+    # two rows on the same words of the same table: the first is kept
+    seen = set(); out = []
+    for r in rows:
+        key = (r['table'], r['unit'], r['at'][0][1], r['at'][0][2], r['toUnit'])
+        if key in seen: st['repeated'] += 1; continue
+        seen.add(key); out.append(r)
+    print(dict(st), 'rows', len(out), dict(collections.Counter(r['table'] for r in out)), dict(collections.Counter(r['label'] for r in out)))
+    if do_write:
+        path = os.path.join(ROOT, 'editions', ED, 'passes', 'additions.json')
+        with open(path, 'w', encoding='utf-8') as f:
+            json.dump({'format': 'nle-pass/1', 'edition': ED, 'date': date, 'steps': {'M': STEP_M}, 'rows': out}, f, ensure_ascii=False, indent=1); f.write('\n')
+        print('written', path)
+
+
 if __name__ == '__main__':
     mode = sys.argv[1] if len(sys.argv) > 1 else ''
     if mode == 'prep': prep()
     elif mode == 'prep2': prep2()
+    elif mode == 'write': write(sys.argv[2], '--write' in sys.argv)
     else: sys.exit('usage: tho_mentions.py prep | prep2 | write <date> [--write]')
