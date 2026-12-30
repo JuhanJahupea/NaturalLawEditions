@@ -4,9 +4,10 @@
 # (sections, titles) and <out>/report.json.
 # The text is Glasgow 1742, the first edition (editions/aurelius-meditations-1742/provenance/PLAN.md). Kept: the title page, the
 # Introduction with the life of the emperor, Books I-XII by article, the errata, the Maxims of the Stoics, Gataker's Apology, with the
-# translators' footnotes (*, †, ‡, §, **, ... and the letters of the Maxims). Left out: the editors' introduction, note on the text,
+# translators' footnotes, with the marks 1742 prints (*, †, §, **, ... and the letters of the Maxims; provenance/marks-1742.json, read
+# on the page images, since 1.1; MAM_EDMARKS=1 keeps the editors' marks). Left out: the editors' introduction, note on the text,
 # acknowledgments, endnotes (arabic numbers), their footnote on the errata and their bracketed page references in the errata, the
-# bibliography and the index. The translators' own square brackets (words not in the Greek) are kept.
+# note to IX.37 they made from the third erratum, the bibliography and the index. The translators' own square brackets (words not in the Greek) are kept.
 # The 1742 page breaks are the editors' <pb ed="1741"> (sic). Each page is placed on its leaf of the ECCO film by the OCR (word
 # pairs shared with the leaf). Pages without a number: the title page, the errata leaf and the advertisement, named in brackets.
 # The advertisement on the last leaf is not in the XML: it is read from the film (ADV below).
@@ -64,7 +65,6 @@ FIX = [
     ('IX.28', 'somehow', 'some how'),
     ('X.8', 'same jaw and', 'same jaws and'),
     ('X.10', 'the behavior of', 'the behaviour of'),
-    ('IX.37', '“Nay towards the Gods, too, behave with &amp;”', '“Nay toward the Gods, too, behave with,”'),   # the note made from the third erratum: its words
     ('X.8', 'themselves; selves; as', 'themselves; as'),
     # found by the slips readings (provenance/PLAN.md, step 7), read on the 1742 page image
     ('VIII.3', 'Alexander, Caius Pompey', 'Alexander, Caius, Pompey'),
@@ -192,6 +192,9 @@ def parse():
             body_t = html.unescape(re.sub(r'<[^>]+>', '', inner))
             if re.search(r'Eds\.\s*$', body_t.strip()):
                 report['editors’ footnote dropped'].append(body_t.strip()[:80]); continue
+            if 'target="e0003"' in inner:   # IX.37 "Others thus read the text": the editors' note, made from the third erratum. 1742
+                # prints these words only in the errata (p. 223, "note. line ult."); pp. 223-24 have no such note and no call for it
+                report['the editors’ note made from the third erratum, dropped'].append(body_t.strip()[:80]); continue
             if not re.fullmatch(r'[*†‡§]+|[a-z]', lab): report['note with an odd label'].append(lab)
             inner = re.sub(r'<label[^>]*>.*?</label>', '', inner, count=1, flags=re.S)
             n = {'mark': lab, 'paras': [], 'cur': None}
@@ -204,7 +207,7 @@ def parse():
             toks[k:k] = TOK.findall(inner) + ['<!--endnote-->']
             continue
         if tag == 'ref':
-            if at.get('target') in ('e0001', 'e0002', 'e0003'):   # the editors' link to an erratum they took in: its words stay
+            if at.get('target') in ('e0001', 'e0002'):   # the editors' link to an erratum they took in: its words stay
                 j = k
                 while not toks[j].startswith('</ref'): j += 1
                 del toks[j]; report['erratum taken in by the editors (their link dropped, the words kept)'].append(at['target']); continue
@@ -306,6 +309,22 @@ paras, heads = parse()
 paras.append(Para(('Adv', '0'), UNNUM['Adv']))   # the advertisement, from the film
 paras[-1].items = [('raw', ADV)]
 report['advertisement read from the film (leaf 311)'].append(1)
+# the note marks 1742 prints (provenance/marks-1742.json, read on the page images: tools/transcription/mam_j23.py marks), page by
+# page in the order of the calls, in place of the editors' marks (anew on each page of their edition)
+MK = os.path.join(ROOT, 'editions', 'aurelius-meditations-1742', 'provenance', 'marks-1742.json')
+if os.path.exists(MK) and not os.environ.get('MAM_EDMARKS'):
+    MARKS = json.load(open(MK, encoding='utf-8'))['pages']; seen_mk = collections.Counter()
+    for p in paras:
+        pg = p.start
+        for it in p.items:
+            if it[0] == 'pb': pg = it[1]
+            elif it[0] == 'note':
+                n = p.notes[it[1]]; k = seen_mk[pg]; seen_mk[pg] += 1
+                m = MARKS[pg][k]
+                if m != n['mark']: report['note mark of 1742 for the editors\' mark'].append((pg, n['mark'], m))
+                else: report['note mark of 1742 as the editors\''].append(pg)
+                n['mark'] = m
+    assert dict(seen_mk) == {pg: len(v) for pg, v in MARKS.items()}, 'the notes of a page and the marks read differ in number'
 L, HEAD = leaves(); LP = [pairs(w) for w in L]
 # the words of each page, from the text and the notes
 pagew = collections.OrderedDict()

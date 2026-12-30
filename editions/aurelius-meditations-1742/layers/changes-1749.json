@@ -1,0 +1,2712 @@
+{
+ "format": "nle-layer/1",
+ "edition": "aurelius-meditations-1742",
+ "layer": "changes-1749",
+ "kind": "variants",
+ "base": "Glasgow 1742, the first edition, as this edition reads it (Moore and Silverthorne’s text, checked against the film)",
+ "other": "Glasgow 1749, the second edition, two volumes (the ECCO film, archive.org bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1 and bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2; the Google copy, meditationsempe00gatagoog and meditationsempe02gatagoog)",
+ "description": "The second edition (Glasgow: R. and A. Foulis, 1749, two volumes), revised by the translators, against this text, and dated by the third (Glasgow 1752). 1749 was collated by script (tools/transcription/mam_1749.py) with the OCR of two copies: the ECCO film (archive.org bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1 and bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2) and the Google copy (meditationsempe00gatagoog, meditationsempe02gatagoog; for volume 1 also meditationsempe01gatagoog). Where the OCRs could not settle a place, it was read on crops of the page images: Claude Sonnet read 344 places (137, then 207); Claude Opus read 30 places the script had settled (24 as OCR errors, 6 as contractions written out) and, again, 63 of Claude Sonnet's places. Every contraction of 1742 was also looked up in the OCR of the 1749 copies. Listed: 92 contractions written out (don’t 74, won’t 6, can’t 4, you’ll 4, what’s 1, there’s 1, ’tis 1, t’other 1), 12 words changed and 3 dropped. 1749 keeps 93 contractions (’tis 76, don’t 6, you’ll 3, what’s 2, there’s 2, it’s 2, ’twas 1, won’t 1); 23 are not established (’tis 20, don’t 3), where the OCR of the 1749 copies is garbled or not found. A change is given as the words that differ. Pages are those of the film, else of the Google copy. Not listed: spelling (denied for denyed, vicious for vitious), elisions written out (formed for form’d), word division (thyself for thy self), stops, capitals, italics and figures; HOR. for HORACE. and et for & (V.27); two misprints of 1749 (“for-with” for “forthwith”, V.2; “reasonabla”, Apol.4); VIII.37, where 1749 prints “there masters” as 1742 does (this text keeps the editors’ “their”). 1752 (the film, archive.org bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1752, and the Google copy meditationsempe03gatagoog) dates each item by script: 1752 reads as 1749 at 101; 1752 not found by the script at 6. Measured error. Of the 661 places the script settled as OCR errors, the readers read all 157 of three kinds (one 1749 copy reads otherwise, or 1749 is garbled, where 1752 reads the text; the copies read the text a little way off) and a random sample of 52 of the other 504. In the kinds read in full 2 hide a change (IX.27, “those” for “these”; the note to X.8, “such” for “these”). In the sample: 40 the same, 4 spelling, 1 a misprint of 1749, 6 unsure, and 1 next to a contraction the collation missed (VII.16), which the look-up of the contractions finds. Claude Opus read 63 of Claude Sonnet's places again: the two give the same answer at 61 (4 unsure in both); at the other 2 they read the same words and differ on figures that the item left out. Not compared: the 23 places the readers marked unsure (I.3, II.2 note 1, III.12, IV.46, V.13, V.19, VII.75, IX.1, IX.39, X.8, X.9 note 2, X.11 note 1, X.11 note 4, X.12, XI.3, XI.12 note 1, XI.18, XI.25, XI.25, XII.1, XII.27, Max.2.2, Apol.5 note 4), most of them where the crop ends at the foot of a page; there the OCR of the copies shows only the notes, the running head and the catchword, or the words of this text. The 4 parts the script could not align (XI.30, XI.31 and XI.32, the verse lines, and XII.25); the parts under six words; the title page; the errata leaf and the advertisement (1749 has neither). Glasgow 1764, the fourth edition, is not compared. Not checked by hand. Errata of 1742. 1742 prints four errata on its last leaf. This text takes in the first two, as Moore and Silverthorne do: I.7 “arguing”, where 1742 prints “confirming”, and IX.30 “who perhaps”, where 1742 prints “perhaps”. 1749 prints both as corrected (its OCR). The third gives the words of a note on IX.37 (“Others thus read the text”) that no page of 1742 prints; this text leaves it out, and so does 1749. The fourth (numbers for the small letters of the note to X.8) 1749 carries out: it is an item here.",
+ "items": [
+  {
+   "id": "c49.0001",
+   "unit": "Life.1",
+   "placed": true,
+   "otherPages": "1749, vol. 1, p. 4",
+   "type": "changed in 1749",
+   "content": "1749: “for himself alone”. 1752 reads as 1749. Read on the page by Claude Opus.",
+   "passage": "only for himself",
+   "at": [
+    [
+     "t",
+     449,
+     465
+    ]
+   ],
+   "otherPassage": "for himself alone",
+   "otherReadings": [
+    [
+     "t",
+     465,
+     "for himself alone"
+    ]
+   ],
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n3/mode/1up"
+  },
+  {
+   "id": "c49.0002",
+   "unit": "Life.8",
+   "placed": true,
+   "otherPages": "1749, vol. 1, p. 11",
+   "type": "dropped in 1749",
+   "content": "1749 drops “his being”. 1752 reads as 1749. Read on the page by Claude Opus.",
+   "passage": "his being",
+   "at": [
+    [
+     "t",
+     232,
+     241
+    ]
+   ],
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n10/mode/1up"
+  },
+  {
+   "id": "c49.0003",
+   "unit": "IV.11",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     0,
+     5
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     5,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 146",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n145/mode/1up"
+  },
+  {
+   "id": "c49.0004",
+   "unit": "IV.17",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     0,
+     5
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     5,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 148",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n147/mode/1up"
+  },
+  {
+   "id": "c49.0005",
+   "unit": "IV.22",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     0,
+     5
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     5,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 152",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n151/mode/1up"
+  },
+  {
+   "id": "c49.0006",
+   "unit": "IV.26",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     46,
+     51
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     51,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 154",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n153/mode/1up"
+  },
+  {
+   "id": "c49.0007",
+   "unit": "IV.50",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     563,
+     568
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     568,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 171",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n170/mode/1up"
+  },
+  {
+   "id": "c49.0008",
+   "unit": "V.1",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. Read on the page by Claude Opus.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     495,
+     500
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     500,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 173",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n172/mode/1up"
+  },
+  {
+   "id": "c49.0009",
+   "unit": "V.1",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Will not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Won’t",
+   "at": [
+    [
+     "t",
+     735,
+     740
+    ]
+   ],
+   "otherPassage": "Will not",
+   "otherReadings": [
+    [
+     "t",
+     740,
+     "Will not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 174",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n173/mode/1up"
+  },
+  {
+   "id": "c49.0010",
+   "unit": "V.1",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     1073,
+     1078
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     1078,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 174",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n173/mode/1up"
+  },
+  {
+   "id": "c49.0011",
+   "unit": "V.1",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     1561,
+     1566
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     1566,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 175",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n174/mode/1up"
+  },
+  {
+   "id": "c49.0012",
+   "unit": "V.3",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     201,
+     206
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     206,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 176",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n175/mode/1up"
+  },
+  {
+   "id": "c49.0013",
+   "unit": "V.5",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “cannot”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "can’t",
+   "at": [
+    [
+     "t",
+     109,
+     114
+    ]
+   ],
+   "otherPassage": "cannot",
+   "otherReadings": [
+    [
+     "t",
+     114,
+     "cannot"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 177",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n176/mode/1up"
+  },
+  {
+   "id": "c49.0014",
+   "unit": "V.5",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 not found by the script. Read on the page by Claude Opus.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     457,
+     462
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     462,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 177",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n176/mode/1up"
+  },
+  {
+   "id": "c49.0015",
+   "unit": "V.6",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. Read on the page by Claude Opus.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     611,
+     616
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     616,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 179",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n178/mode/1up"
+  },
+  {
+   "id": "c49.0016",
+   "unit": "V.6",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     1314,
+     1319
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     1319,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 180",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n179/mode/1up"
+  },
+  {
+   "id": "c49.0017",
+   "unit": "V.8",
+   "placed": true,
+   "otherPages": "1749, vol. 1, p. 182",
+   "type": "changed in 1749",
+   "content": "1749: “an”. 1752 reads as 1749. Read on the page by Claude Sonnet.",
+   "passage": "a",
+   "at": [
+    [
+     "t",
+     1017,
+     1018
+    ]
+   ],
+   "otherPassage": "an",
+   "otherReadings": [
+    [
+     "t",
+     1018,
+     "an"
+    ]
+   ],
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n181/mode/1up"
+  },
+  {
+   "id": "c49.0018",
+   "unit": "V.9",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     0,
+     5
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     5,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 184",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n183/mode/1up"
+  },
+  {
+   "id": "c49.0019",
+   "unit": "V.9",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     308,
+     313
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     313,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 184",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n183/mode/1up"
+  },
+  {
+   "id": "c49.0020",
+   "unit": "V.15",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     82,
+     87
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     87,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 191",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n190/mode/1up"
+  },
+  {
+   "id": "c49.0021",
+   "unit": "V.15",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “cannot”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "can’t",
+   "at": [
+    [
+     "t",
+     124,
+     129
+    ]
+   ],
+   "otherPassage": "cannot",
+   "otherReadings": [
+    [
+     "t",
+     129,
+     "cannot"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 191",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n190/mode/1up"
+  },
+  {
+   "id": "c49.0022",
+   "unit": "V.17",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "n0",
+     856,
+     861
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "n0",
+     861,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 194",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n193/mode/1up"
+  },
+  {
+   "id": "c49.0023",
+   "unit": "V.24",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “you will”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "you’ll",
+   "at": [
+    [
+     "n0",
+     11,
+     17
+    ]
+   ],
+   "otherPassage": "you will",
+   "otherReadings": [
+    [
+     "n0",
+     17,
+     "you will"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 199",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n198/mode/1up"
+  },
+  {
+   "id": "c49.0024",
+   "unit": "V.31",
+   "placed": true,
+   "otherPages": "1749 (Google copy), vol. 1, p. 204",
+   "type": "dropped in 1749",
+   "content": "1749 drops “we”. 1752 not found by the script. Read on the page by Claude Sonnet.",
+   "passage": "we",
+   "at": [
+    [
+     "n0",
+     94,
+     96
+    ]
+   ],
+   "otherLink": "https://archive.org/details/meditationsempe00gatagoog/page/n211/mode/1up"
+  },
+  {
+   "id": "c49.0025",
+   "unit": "V.36",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     0,
+     5
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     5,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 208",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n207/mode/1up"
+  },
+  {
+   "id": "c49.0026",
+   "unit": "V.36",
+   "placed": true,
+   "otherPages": "1749, vol. 1, p. 209",
+   "type": "changed in 1749",
+   "content": "1749: “sort”. 1752 reads as 1749. Read on the page by Claude Opus.",
+   "passage": "sorts",
+   "at": [
+    [
+     "t",
+     178,
+     183
+    ]
+   ],
+   "otherPassage": "sort",
+   "otherReadings": [
+    [
+     "t",
+     183,
+     "sort"
+    ]
+   ],
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n208/mode/1up"
+  },
+  {
+   "id": "c49.0027",
+   "unit": "V.36",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     200,
+     205
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     205,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 209",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n208/mode/1up"
+  },
+  {
+   "id": "c49.0028",
+   "unit": "V.36",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     824,
+     829
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     829,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 210",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n209/mode/1up"
+  },
+  {
+   "id": "c49.0029",
+   "unit": "VI.16",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Will not”. 1752 reads as 1749. Read on the page by Claude Opus.",
+   "passage": "Won’t",
+   "at": [
+    [
+     "t",
+     1269,
+     1274
+    ]
+   ],
+   "otherPassage": "Will not",
+   "otherReadings": [
+    [
+     "t",
+     1274,
+     "Will not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 223",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n222/mode/1up"
+  },
+  {
+   "id": "c49.0030",
+   "unit": "VI.16",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     1322,
+     1327
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     1327,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 223",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n222/mode/1up"
+  },
+  {
+   "id": "c49.0031",
+   "unit": "VI.16",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “you will”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "you’ll",
+   "at": [
+    [
+     "t",
+     1329,
+     1335
+    ]
+   ],
+   "otherPassage": "you will",
+   "otherReadings": [
+    [
+     "t",
+     1335,
+     "you will"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 223",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n222/mode/1up"
+  },
+  {
+   "id": "c49.0032",
+   "unit": "VI.22",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     62,
+     67
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     67,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 225",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n226/mode/1up"
+  },
+  {
+   "id": "c49.0033",
+   "unit": "VI.27",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     411,
+     416
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     416,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 228",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n229/mode/1up"
+  },
+  {
+   "id": "c49.0034",
+   "unit": "VI.30",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     14,
+     19
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     19,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 228",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n229/mode/1up"
+  },
+  {
+   "id": "c49.0035",
+   "unit": "VI.35",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     0,
+     5
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     5,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 233",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n234/mode/1up"
+  },
+  {
+   "id": "c49.0036",
+   "unit": "VI.35",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “cannot”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "can’t",
+   "at": [
+    [
+     "t",
+     147,
+     152
+    ]
+   ],
+   "otherPassage": "cannot",
+   "otherReadings": [
+    [
+     "t",
+     152,
+     "cannot"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 233",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n234/mode/1up"
+  },
+  {
+   "id": "c49.0037",
+   "unit": "VI.36",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     571,
+     576
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     576,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 234",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n235/mode/1up"
+  },
+  {
+   "id": "c49.0038",
+   "unit": "VI.42",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “what is”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "what’s",
+   "at": [
+    [
+     "t",
+     370,
+     376
+    ]
+   ],
+   "otherPassage": "what is",
+   "otherReadings": [
+    [
+     "t",
+     376,
+     "what is"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 237",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n238/mode/1up"
+  },
+  {
+   "id": "c49.0039",
+   "unit": "VI.42",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     799,
+     804
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     804,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 238",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n239/mode/1up"
+  },
+  {
+   "id": "c49.0040",
+   "unit": "VI.47",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     774,
+     779
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     779,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 242",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n243/mode/1up"
+  },
+  {
+   "id": "c49.0041",
+   "unit": "VI.50",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     502,
+     507
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     507,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 1, p. 245",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_1/page/n246/mode/1up"
+  },
+  {
+   "id": "c49.0042",
+   "unit": "VII.1",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “you will”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "you’ll",
+   "at": [
+    [
+     "t",
+     137,
+     143
+    ]
+   ],
+   "otherPassage": "you will",
+   "otherReadings": [
+    [
+     "t",
+     143,
+     "you will"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 249",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n2/mode/1up"
+  },
+  {
+   "id": "c49.0043",
+   "unit": "VII.7",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     0,
+     5
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     5,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 253",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n6/mode/1up"
+  },
+  {
+   "id": "c49.0044",
+   "unit": "VII.13",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     339,
+     344
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     344,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 255",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n8/mode/1up"
+  },
+  {
+   "id": "c49.0045",
+   "unit": "VII.16",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     634,
+     639
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     639,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 257",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n10/mode/1up"
+  },
+  {
+   "id": "c49.0046",
+   "unit": "VII.16",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. Read on the page by Claude Sonnet.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     738,
+     743
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     743,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 257",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n10/mode/1up"
+  },
+  {
+   "id": "c49.0047",
+   "unit": "VII.18",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     291,
+     296
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     296,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 258",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n11/mode/1up"
+  },
+  {
+   "id": "c49.0048",
+   "unit": "VII.26",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     313,
+     318
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     318,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 264",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n17/mode/1up"
+  },
+  {
+   "id": "c49.0049",
+   "unit": "VII.43",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. Read on the page by Claude Sonnet.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     0,
+     5
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     5,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 269",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n22/mode/1up"
+  },
+  {
+   "id": "c49.0050",
+   "unit": "VII.55",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     0,
+     5
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     5,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 275",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n28/mode/1up"
+  },
+  {
+   "id": "c49.0051",
+   "unit": "VII.58",
+   "placed": true,
+   "otherPages": "1749, vol. 2, p. 278",
+   "type": "changed in 1749",
+   "content": "1749: “those”. 1752 reads as 1749. Read on the page by Claude Sonnet.",
+   "passage": "these",
+   "at": [
+    [
+     "t",
+     222,
+     227
+    ]
+   ],
+   "otherPassage": "those",
+   "otherReadings": [
+    [
+     "t",
+     227,
+     "those"
+    ]
+   ],
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n31/mode/1up"
+  },
+  {
+   "id": "c49.0052",
+   "unit": "VII.64",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “there is”. 1752 reads as 1749. The 1749 OCR of one copy reads it so.",
+   "passage": "there’s",
+   "at": [
+    [
+     "t",
+     31,
+     38
+    ]
+   ],
+   "otherPassage": "there is",
+   "otherReadings": [
+    [
+     "t",
+     38,
+     "there is"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 281",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n34/mode/1up"
+  },
+  {
+   "id": "c49.0053",
+   "unit": "VII.64",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     382,
+     387
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     387,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 281",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n34/mode/1up"
+  },
+  {
+   "id": "c49.0054",
+   "unit": "VII.64",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     470,
+     475
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     475,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 281",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n34/mode/1up"
+  },
+  {
+   "id": "c49.0055",
+   "unit": "VII.71",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     25,
+     30
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     30,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 286",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n39/mode/1up"
+  },
+  {
+   "id": "c49.0056",
+   "unit": "VIII.7",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     823,
+     828
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     828,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 294",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n47/mode/1up"
+  },
+  {
+   "id": "c49.0057",
+   "unit": "VIII.18",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. Read on the page by Claude Sonnet.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     208,
+     213
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     213,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 299",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n52/mode/1up"
+  },
+  {
+   "id": "c49.0058",
+   "unit": "VIII.21",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     282,
+     287
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     287,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 301",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n54/mode/1up"
+  },
+  {
+   "id": "c49.0059",
+   "unit": "VIII.36",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     0,
+     5
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     5,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 309",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n62/mode/1up"
+  },
+  {
+   "id": "c49.0060",
+   "unit": "VIII.36",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “You will”. 1752 reads as 1749. Read on the page by Claude Opus.",
+   "passage": "You’ll",
+   "at": [
+    [
+     "t",
+     286,
+     292
+    ]
+   ],
+   "otherPassage": "You will",
+   "otherReadings": [
+    [
+     "t",
+     292,
+     "You will"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 309",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n62/mode/1up"
+  },
+  {
+   "id": "c49.0061",
+   "unit": "VIII.44",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     86,
+     91
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     91,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 313",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n66/mode/1up"
+  },
+  {
+   "id": "c49.0062",
+   "unit": "VIII.50",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. Read on the page by Claude Opus.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     96,
+     101
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     101,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 317",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n70/mode/1up"
+  },
+  {
+   "id": "c49.0063",
+   "unit": "VIII.54",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. Read on the page by Claude Opus.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     0,
+     5
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     5,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 321",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n74/mode/1up"
+  },
+  {
+   "id": "c49.0064",
+   "unit": "VIII.58",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     255,
+     260
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     260,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 324",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n77/mode/1up"
+  },
+  {
+   "id": "c49.0065",
+   "unit": "IX.3",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     0,
+     5
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     5,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 330",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n83/mode/1up"
+  },
+  {
+   "id": "c49.0066",
+   "unit": "IX.9",
+   "placed": true,
+   "otherPages": "1749, vol. 2, p. 334",
+   "type": "changed in 1749",
+   "content": "1749: “earthly”. 1752 reads as 1749. Read on the page by Claude Opus.",
+   "passage": "earthy",
+   "at": [
+    [
+     "t",
+     121,
+     127
+    ]
+   ],
+   "otherPassage": "earthly",
+   "otherReadings": [
+    [
+     "t",
+     127,
+     "earthly"
+    ]
+   ],
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n87/mode/1up"
+  },
+  {
+   "id": "c49.0067",
+   "unit": "IX.27",
+   "placed": true,
+   "otherPages": "1749, vol. 2, p. 344",
+   "type": "changed in 1749",
+   "content": "1749: “those”. 1752 reads as 1749. Read on the page by Claude Opus.",
+   "passage": "these",
+   "at": [
+    [
+     "t",
+     421,
+     426
+    ]
+   ],
+   "otherPassage": "those",
+   "otherReadings": [
+    [
+     "t",
+     426,
+     "those"
+    ]
+   ],
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n97/mode/1up"
+  },
+  {
+   "id": "c49.0068",
+   "unit": "IX.29",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCR of one copy reads it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     355,
+     360
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     360,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 347",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n100/mode/1up"
+  },
+  {
+   "id": "c49.0069",
+   "unit": "IX.29",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     413,
+     418
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     418,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 347",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n100/mode/1up"
+  },
+  {
+   "id": "c49.0070",
+   "unit": "IX.29",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     1118,
+     1123
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     1123,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 348",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n101/mode/1up"
+  },
+  {
+   "id": "c49.0071",
+   "unit": "IX.40",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     159,
+     164
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     164,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 354",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n107/mode/1up"
+  },
+  {
+   "id": "c49.0072",
+   "unit": "IX.40",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. Read on the page by Claude Sonnet.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     769,
+     774
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     774,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 355",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n108/mode/1up"
+  },
+  {
+   "id": "c49.0073",
+   "unit": "IX.42",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     141,
+     146
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     146,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 357",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n110/mode/1up"
+  },
+  {
+   "id": "c49.0074",
+   "unit": "X.1",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "n1",
+     302,
+     307
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "n1",
+     307,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 363",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n116/mode/1up"
+  },
+  {
+   "id": "c49.0075",
+   "unit": "X.1",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "n1",
+     337,
+     342
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "n1",
+     342,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 363",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n116/mode/1up"
+  },
+  {
+   "id": "c49.0076",
+   "unit": "X.1",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "n1",
+     558,
+     563
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "n1",
+     563,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 363",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n116/mode/1up"
+  },
+  {
+   "id": "c49.0077",
+   "unit": "X.2",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “will not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "won’t",
+   "at": [
+    [
+     "t",
+     159,
+     164
+    ]
+   ],
+   "otherPassage": "will not",
+   "otherReadings": [
+    [
+     "t",
+     164,
+     "will not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 364",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n117/mode/1up"
+  },
+  {
+   "id": "c49.0078",
+   "unit": "X.2",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “will not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "won’t",
+   "at": [
+    [
+     "t",
+     343,
+     348
+    ]
+   ],
+   "otherPassage": "will not",
+   "otherReadings": [
+    [
+     "t",
+     348,
+     "will not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 364",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n117/mode/1up"
+  },
+  {
+   "id": "c49.0079",
+   "unit": "X.2",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “it is”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "’tis",
+   "at": [
+    [
+     "t",
+     383,
+     387
+    ]
+   ],
+   "otherPassage": "it is",
+   "otherReadings": [
+    [
+     "t",
+     387,
+     "it is"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 365",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n118/mode/1up"
+  },
+  {
+   "id": "c49.0080",
+   "unit": "X.3",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     230,
+     235
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     235,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 365",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n118/mode/1up"
+  },
+  {
+   "id": "c49.0081",
+   "unit": "X.6",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “cannot”. 1752 not found by the script. The 1749 OCRs read it so.",
+   "passage": "can’t",
+   "at": [
+    [
+     "t",
+     627,
+     632
+    ]
+   ],
+   "otherPassage": "cannot",
+   "otherReadings": [
+    [
+     "t",
+     632,
+     "cannot"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 367",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n120/mode/1up"
+  },
+  {
+   "id": "c49.0082",
+   "unit": "X.6",
+   "placed": true,
+   "otherPages": "1749, vol. 2, p. 368",
+   "type": "changed in 1749",
+   "content": "1749: “glide”. 1752 reads as 1749. Read on the page by Claude Sonnet.",
+   "passage": "run",
+   "at": [
+    [
+     "t",
+     1159,
+     1162
+    ]
+   ],
+   "otherPassage": "glide",
+   "otherReadings": [
+    [
+     "t",
+     1162,
+     "glide"
+    ]
+   ],
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n121/mode/1up"
+  },
+  {
+   "id": "c49.0083",
+   "unit": "X.7",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     1315,
+     1320
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     1320,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 370",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n123/mode/1up"
+  },
+  {
+   "id": "c49.0084",
+   "unit": "X.8",
+   "placed": true,
+   "otherPages": "1749, vol. 2, p. 374",
+   "type": "changed in 1749",
+   "content": "1749: “such”. 1752 reads as 1749. Read on the page by Claude Sonnet.",
+   "passage": "these",
+   "at": [
+    [
+     "n2",
+     514,
+     519
+    ]
+   ],
+   "otherPassage": "such",
+   "otherReadings": [
+    [
+     "n2",
+     519,
+     "such"
+    ]
+   ],
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n127/mode/1up"
+  },
+  {
+   "id": "c49.0085",
+   "unit": "X.8",
+   "type": "changed in 1749",
+   "placed": true,
+   "content": "The references by small letters, (a) to (f), are numbers in 1749, (1) to (6), as the fourth erratum of 1742 asks (“read numbers for these references by the small letters”). 1752 not found by the script. Read on the page at (a), (b), (c) and (e) by Claude Opus and Claude Sonnet; (d) and (f) not read.",
+   "passage": "(a) (b) (c) (d) (e) (f)",
+   "at": [
+    [
+     "n3",
+     73,
+     74
+    ],
+    [
+     "n3",
+     125,
+     126
+    ],
+    [
+     "n3",
+     170,
+     171
+    ],
+    [
+     "n3",
+     223,
+     224
+    ],
+    [
+     "n3",
+     295,
+     296
+    ],
+    [
+     "n3",
+     341,
+     342
+    ]
+   ],
+   "otherPassage": "(1) (2) (3) (4) (5) (6)",
+   "otherReadings": [
+    [
+     "n3",
+     74,
+     "1"
+    ],
+    [
+     "n3",
+     126,
+     "2"
+    ],
+    [
+     "n3",
+     171,
+     "3"
+    ],
+    [
+     "n3",
+     224,
+     "4"
+    ],
+    [
+     "n3",
+     296,
+     "5"
+    ],
+    [
+     "n3",
+     342,
+     "6"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 374",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n127/mode/1up"
+  },
+  {
+   "id": "c49.0086",
+   "unit": "X.8",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     2058,
+     2063
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     2063,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 373",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n126/mode/1up"
+  },
+  {
+   "id": "c49.0087",
+   "unit": "X.21",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 not found by the script. Read on the page by Claude Sonnet.",
+   "passage": "don’t",
+   "at": [
+    [
+     "n2",
+     401,
+     406
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "n2",
+     406,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 384",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n137/mode/1up"
+  },
+  {
+   "id": "c49.0088",
+   "unit": "X.33",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. Read on the page by Claude Sonnet.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     179,
+     184
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     184,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 393",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n146/mode/1up"
+  },
+  {
+   "id": "c49.0089",
+   "unit": "X.33",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. Read on the page by Claude Sonnet.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     1340,
+     1345
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     1345,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 394",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n147/mode/1up"
+  },
+  {
+   "id": "c49.0090",
+   "unit": "X.34",
+   "placed": true,
+   "otherPages": "1749, vol. 2, p. 396",
+   "type": "changed in 1749",
+   "content": "1749: “tide”. 1752 reads as 1749. Read on the page by Claude Sonnet.",
+   "passage": "time",
+   "at": [
+    [
+     "t",
+     249,
+     253
+    ]
+   ],
+   "otherPassage": "tide",
+   "otherReadings": [
+    [
+     "t",
+     253,
+     "tide"
+    ]
+   ],
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n149/mode/1up"
+  },
+  {
+   "id": "c49.0091",
+   "unit": "X.36",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. Read on the page by Claude Opus.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     912,
+     917
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     917,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 399",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n152/mode/1up"
+  },
+  {
+   "id": "c49.0092",
+   "unit": "X.36",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     1091,
+     1096
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     1096,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 399",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n152/mode/1up"
+  },
+  {
+   "id": "c49.0093",
+   "unit": "XI.11",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     91,
+     96
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     96,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 413",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n166/mode/1up"
+  },
+  {
+   "id": "c49.0094",
+   "unit": "XI.13",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Will not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Won’t",
+   "at": [
+    [
+     "t",
+     557,
+     562
+    ]
+   ],
+   "otherPassage": "Will not",
+   "otherReadings": [
+    [
+     "t",
+     562,
+     "Will not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 415",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n168/mode/1up"
+  },
+  {
+   "id": "c49.0095",
+   "unit": "XI.18",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Do not”. 1752 reads as 1749. Read on the page by Claude Sonnet.",
+   "passage": "Don’t",
+   "at": [
+    [
+     "t",
+     2496,
+     2501
+    ]
+   ],
+   "otherPassage": "Do not",
+   "otherReadings": [
+    [
+     "t",
+     2501,
+     "Do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 423",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n176/mode/1up"
+  },
+  {
+   "id": "c49.0096",
+   "unit": "XI.18",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. Read on the page by Claude Sonnet.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     2707,
+     2712
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     2712,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 423",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n176/mode/1up"
+  },
+  {
+   "id": "c49.0097",
+   "unit": "XI.39",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     184,
+     189
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     189,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 433",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n186/mode/1up"
+  },
+  {
+   "id": "c49.0098",
+   "unit": "XII.1",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCR of one copy reads it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     75,
+     80
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     80,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 434",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n187/mode/1up"
+  },
+  {
+   "id": "c49.0099",
+   "unit": "XII.1",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “the other”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "t’other",
+   "at": [
+    [
+     "t",
+     1271,
+     1278
+    ]
+   ],
+   "otherPassage": "the other",
+   "otherReadings": [
+    [
+     "t",
+     1278,
+     "the other"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 435",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n188/mode/1up"
+  },
+  {
+   "id": "c49.0100",
+   "unit": "XII.9",
+   "placed": true,
+   "otherPages": "1749, vol. 2, p. 442",
+   "type": "changed in 1749",
+   "content": "1749: “adventures”. 1752 reads as 1749. Read on the page by Claude Sonnet.",
+   "passage": "adventurers",
+   "at": [
+    [
+     "t",
+     56,
+     67
+    ]
+   ],
+   "otherPassage": "adventures",
+   "otherReadings": [
+    [
+     "t",
+     67,
+     "adventures"
+    ]
+   ],
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n195/mode/1up"
+  },
+  {
+   "id": "c49.0101",
+   "unit": "XII.12",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     144,
+     149
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     149,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 443",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n196/mode/1up"
+  },
+  {
+   "id": "c49.0102",
+   "unit": "XII.17",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. Read on the page by Claude Opus.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     17,
+     22
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     22,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 445",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n198/mode/1up"
+  },
+  {
+   "id": "c49.0103",
+   "unit": "XII.17",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     43,
+     48
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     48,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 446",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n199/mode/1up"
+  },
+  {
+   "id": "c49.0104",
+   "unit": "XII.19",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “Will not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "Won’t",
+   "at": [
+    [
+     "t",
+     0,
+     5
+    ]
+   ],
+   "otherPassage": "Will not",
+   "otherReadings": [
+    [
+     "t",
+     5,
+     "Will not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 446",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n199/mode/1up"
+  },
+  {
+   "id": "c49.0105",
+   "unit": "XII.27",
+   "placed": true,
+   "otherPages": "1749, vol. 2, p. 453",
+   "type": "dropped in 1749",
+   "content": "1749 drops “or pleasure”. 1752 not found by the script. Read on the page by Claude Sonnet.",
+   "passage": "or pleasure",
+   "at": [
+    [
+     "n1",
+     174,
+     185
+    ]
+   ],
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n206/mode/1up"
+  },
+  {
+   "id": "c49.0106",
+   "unit": "Max.1.1",
+   "placed": true,
+   "otherPages": "1749, vol. 2, p. 461",
+   "type": "changed in 1749",
+   "content": "1749: “which”. 1752 reads as 1749. Read on the page by Claude Opus.",
+   "passage": "that",
+   "at": [
+    [
+     "n0",
+     121,
+     125
+    ]
+   ],
+   "otherPassage": "which",
+   "otherReadings": [
+    [
+     "n0",
+     125,
+     "which"
+    ]
+   ],
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n214/mode/1up"
+  },
+  {
+   "id": "c49.0107",
+   "unit": "Apol.4",
+   "type": "contraction written out in 1749",
+   "placed": true,
+   "content": "1749: “do not”. 1752 reads as 1749. The 1749 OCRs read it so.",
+   "passage": "don’t",
+   "at": [
+    [
+     "t",
+     334,
+     339
+    ]
+   ],
+   "otherPassage": "do not",
+   "otherReadings": [
+    [
+     "t",
+     339,
+     "do not"
+    ]
+   ],
+   "otherPages": "1749, vol. 2, p. 475",
+   "otherLink": "https://archive.org/details/bim_eighteenth-century_the-meditations-of-the-e_marcus-aurelius-emperor_1749_2/page/n228/mode/1up"
+  }
+ ]
+}

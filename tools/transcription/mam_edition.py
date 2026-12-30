@@ -1,5 +1,5 @@
 # mam_edition.py <data.json>: write editions/aurelius-meditations-1742/edition.json for Hutcheson and Moor's translation of the
-# Meditations (Glasgow 1742): the fixed fields below, the divisions and the go-to patterns. An existing file keeps its version, date,
+# Meditations (Glasgow 1742): the fixed fields below, the divisions and the go-to patterns. An existing file keeps its
 # layers and reuse block. data.json comes from tools/transcription/mam_data.py.
 import sys, os, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -68,7 +68,8 @@ goto += [{'re': '^(?:life|intr(?:o(?:duction)?)?)\\.?\\s*(?:¶\\s*)?(\\d+)$', 'i
          {'re': '^apol(?:ogy)?\\.?\\s*(?:¶\\s*)?(\\d+)$', 'id': 'Apol.{1}'},
          {'re': '^tit(?:le)?$', 'id': 'Tit'}, {'re': '^err(?:ata)?$', 'id': 'Err'}, {'re': '^adv(?:ertisement)?$', 'id': 'Adv'}]
 VIEW['goto'] = goto
-out = {'format': 'nle-edition/1', 'id': ED, 'version': old.get('version', '1.0'), 'changed': old.get('changed', '2026-12-22')}
+VERSION, CHANGED = '1.1', '2026-12-30'   # 1.1: the editors' note to IX.37 left out; the open problems of J23 (CHANGELOG.md)
+out = {'format': 'nle-edition/1', 'id': ED, 'version': VERSION, 'changed': CHANGED}
 out.update({k: E[k] for k in ('author', 'title', 'short', 'imprint', 'date', 'lang', 'witness', 'transcription')})
 out.update({'text': 'text.json', 'aliases': {}, 'divisions': div, 'layers': old.get('layers', [])})
 if 'reuse' in old: out['reuse'] = old['reuse']
