@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "delolme-constitution-1784",
- "version": "1.0",
- "changed": "2026-12-22",
+ "version": "1.1",
+ "changed": "2026-12-30",
  "author": "Jean Louis De Lolme",
  "title": "The Constitution of England, or an Account of the English Government; in which it is compared, both with the Republican Form of Government, and the other Monarchies in Europe. The fourth edition, corrected and enlarged",
  "short": "The Constitution of England · 1784",
@@ -99,7 +99,19 @@
    "kind": "glosses",
    "label": "Translations",
    "default": true,
-   "tooltip": "English translations of the Latin and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+   "tooltip": "English translations of the Latin, Greek and French in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "changes-1775",
+   "file": "layers/changes-1775.json",
+   "kind": "variants",
+   "label": "1775 edition",
+   "default": false,
+   "tooltip": "The readings of the first English edition (London 1775), read on the page images, each dated by the editions of 1777 and 1781. Green: the 1784 words that 1775 has otherwise or has not; struck through: words of 1775 that 1784 drops. Passages and the dedication of 1775 that 1784 drops are listed under their paragraph.",
+   "tag": "1784",
+   "otherTag": "1775",
+   "otherLinkLabel": "page of 1775",
+   "otherTitle": "reading of 1775"
   }
  ],
  "reuse": {

@@ -6,8 +6,9 @@ Rank 36 of `docs/NLEC_PLAN.md`, series no. 26. Liberty Fund prints: Jean Louis D
 |---|---|---|---|
 | DLC84 | *The Constitution of England, or an Account of the English Government*, the fourth edition, corrected and enlarged | London: G. Robinson and J. Murray, 1784 | archive.org `constitutioneng06lolmgoog` (New York Public Library, Google scan; page links), `constitutioneng05lolmgoog` (Bodleian, Google scan), `bim_eighteenth-century_the-constitution-of-engl_de-lolme-jean-louis_1784` (ECCO film); djvu OCR of all three |
 | (not used) | *Constitution de l'Angleterre* | Amsterdam: E. van Harrevelt, 1771 | archive.org `constitutiondel02lolmgoog` (Bodleian, Google scan, OCR text only) |
-| (not used) | *The Constitution of England*, 1st English ed. | London: T. Spilsbury, 1775 | archive.org `constitutioneng07lolmgoog`; ECCO film `bim_eighteenth-century_constitution-de-langle_de-lolme-jean-louis_1775` (English despite its name) |
-| (not used) | the same, 3rd ed. | London 1781 | ECCO film `bim_eighteenth-century_the-constitution-of-engl_de-lolme-jean-louis_1781` |
+| layer `changes-1775` | *The Constitution of England*, 1st English ed. | London: T. Spilsbury, 1775 | archive.org `constitutioneng07lolmgoog`; ECCO film `bim_eighteenth-century_constitution-de-langle_de-lolme-jean-louis_1775` (English despite its name) |
+| dating of `changes-1775` | the same, "A new edition" | London: G. Kearsley, 1777 | ECCO film `bim_eighteenth-century_the-constitution-of-engl_de-lolme-jean-louis_1777`; archive.org `constitutionofe00lolmiala` |
+| dating of `changes-1775` | the same, 3rd ed. | London 1781 | ECCO film `bim_eighteenth-century_the-constitution-of-engl_de-lolme-jean-louis_1781` |
 
 No ECCO-TCP text of any edition is listed in `work/tcp/TCP.csv`.
 
@@ -113,6 +114,27 @@ The cost of the choice: the French original of 1771 stays outside the collection
 - `node tools/check_links.js`: no problem in this edition (one missing changelog in another edition).
 - The viewer, with Playwright: II.16 ¶ 4 and I.10 ¶ 3 with their glosses (`work/delolme/shotg1.png`, `shotg2.png`). No console errors.
 
+## Step 9: the 1775 edition (2026-12-30)
+
+The variants layer "1775 edition" (`layers/changes-1775.json`), `tools/transcription/dlc_1775.py`. Downloads: the djvu OCR of the five prints of 1775, 1777 and 1781 in `work/delolme/ed/ia/`, page images in `work/delolme/ed/img/`.
+
+- Collation (`dlc_1775.py stats`): each part (text, each note) aligned with the OCR of both copies of 1775 and of the prints of 1777 and 1781 (`mil_collate.align`). About 9,500 differences are OCR confusions by rule. 1,373 places where both OCRs of 1775 (or one of them and one of 1777) read the same words, other than this text's; 30 of them are long and go to the readers with the 186 places where the OCRs differ; 6 set aside because a copy of 1784 reads as 1775. 249 parts that neither OCR of 1775 has; 7 stretches of 1775 that no part takes (one a heading).
+- Round 1 (`dlc_1775.py cands`; `work/open_problems/readers/dlc_1775_round1.json`, `dlc_1775_opus1.json`): Claude Sonnet read 216 places on crops of both copies, the stretches, 16 short notes on whole pages, and the front matter; it translated the French (`GLOSS_FR_PROMPT_DLC.md`). Claude Opus read a blind sample of 36 places the script confirms, and "sailed" in four copies (`SAILED_PROMPT_DLC.md`). Prompt: `tools/transcription/READ_1775_PROMPT_DLC.md`.
+- Round 2 (`dlc_1775.py round2`; `dlc_1775_opus2.json`): Claude Opus read 73 items on crops and whole pages: 10 places the crops did not show, 11 Claude Sonnet readings no OCR supports, 6 of those that read as 1784, 14 places at a part's edge, 30 places where 1775 lacks only short words, the note of II.17 ¶ 46 and the 1775 note to I.3 ¶ 8.
+- Write step (`dlc_1775.py write`): two places round 2 could not place (II.18 ¶ 6 and ¶ 22) read from the images of pp. 413–414 and 421–422 of the Google copy (`HAND` in the script). The readings by priority: the write step, Claude Opus (round 2, round 1), Claude Sonnet, the script. Each item dated by the OCR of 1777 (two copies) and 1781. Page numbers from the running heads of the film where they hold, else of the Google copy; links to the Google copy. 1,709 items (CHANGELOG 1.1).
+- `dlc_1775.py write` writes the marks into `work/delolme/data.json` (`mil_collate.mark_data`) and flags the notes 1775 lacks entire as "added"; `tools/convert_delolme.py` reads both back and asserts they match the layer.
+- Glosses: `tools/transcription/dlc_glossfix.py`, after the `sys_gloss.py` merge, restores the gloss sources the merge drops (checked against De Lolme's short citation forms) and adds the 5 French glosses.
+- Checks: `node tools/check_edition.js delolme-constitution-1784 work/delolme/data.json http://localhost:8047/`: OK. `node tools/check_links.js`: no problem in this edition. The viewer with the layer on, II.18 ¶ 16–23 (`work/delolme/shot1775.png`): no console errors.
+
+Build order:
+
+1. `python3 -I tools/transcription/dlc_data.py work/delolme` (data.json without marks)
+2. `python3 -I tools/transcription/dlc_1775.py write` (the layer and its marks in data.json; the readings in `work/delolme/ed/read/out/` and `read2/out/`)
+3. `python3 -I tools/transcription/sys_gloss.py merge work/delolme/gloss 2026-12-22 --ed delolme-constitution-1784`
+4. `python3 -I tools/transcription/dlc_glossfix.py`
+5. `python3 -I tools/transcription/dlc_edition.py work/delolme/data.json` (version 1.1, 2026-12-30)
+6. `cd tools && python3 convert_delolme.py ../work/delolme/data.json`
+
 ## Checklist
 
 - [x] 0. Witness: base, Liberty Fund's copy text, three copies of 1784
@@ -124,4 +146,5 @@ The cost of the choice: the French original of 1771 stays outside the collection
 - [x] 6. Two readings for slips; 6 more corrected
 - [x] 7. Glosses
 - [x] 8. Changelog, catalogue, checks
-- [ ] 9. PR (the main session)
+- [x] 9. The 1775 edition: variants layer, French glosses, gloss sources (version 1.1)
+- [ ] 10. PR (the main session)

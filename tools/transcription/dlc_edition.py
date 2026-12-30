@@ -1,6 +1,6 @@
 # dlc_edition.py <data.json>: write editions/delolme-constitution-1784/edition.json for De Lolme's The Constitution of England
 # (the fourth edition, London 1784): the fixed fields below, the divisions and the go-to patterns. An existing file keeps its
-# version, date, layers and reuse block. data.json comes from tools/transcription/dlc_data.py.
+# layers and reuse block; the version and date are VERSION below. data.json comes from tools/transcription/dlc_data.py.
 import sys, os, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT
@@ -68,7 +68,8 @@ goto += [{'re': '^adv(?:ertisement)?\\.?\\s*(?:¶\\s*)?(\\d+)$', 'id': 'Adv.{1}'
          {'re': '^int(?:r(?:o(?:duction)?)?)?\\.?\\s*(?:¶\\s*)?(\\d+)$', 'id': 'Int.{1}'},
          {'re': '^tit(?:le)?$', 'id': 'Tit'}, {'re': '^ded(?:ication)?$', 'id': 'Ded'}, {'re': '^cont(?:ents)?$', 'id': 'Cn'}]
 VIEW['goto'] = goto
-out = {'format': 'nle-edition/1', 'id': ED, 'version': old.get('version', '1.0'), 'changed': old.get('changed', '2026-12-22')}
+VERSION = ('1.1', '2026-12-30')   # 1.1: the variants layer changes-1775 and the French glosses (CHANGELOG.md)
+out = {'format': 'nle-edition/1', 'id': ED, 'version': VERSION[0], 'changed': VERSION[1]}
 out.update({k: E[k] for k in ('author', 'title', 'short', 'imprint', 'date', 'lang', 'witness', 'transcription')})
 out.update({'text': 'text.json', 'aliases': {}, 'divisions': div, 'layers': old.get('layers', [])})
 if 'reuse' in old: out['reuse'] = old['reuse']
