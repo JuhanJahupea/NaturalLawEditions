@@ -2,6 +2,12 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-30)
+
+Built by `tools/transcription/mvg_data.py`, `mvg_edition.py`, `mkw_1846.py` and `tools/convert_mackintosh.py`.
+
+- Layer "1846 Works", new: the *Miscellaneous Works* (1846), edited by Mackintosh's son, against this text. 44 items (14 changed, 20 dropped, 10 added). The 14 paragraphs 1846 leaves out are one item each: the extracts from Birkbeck and the comment on them (F.3 to F.9), and the end of the article (F.32 to F.38). Found by a collation of Winch's keyed text of 1846 with this text, by script (`tools/transcription/mkw_1846.py`). The OCR of the 1846 scan confirms every item. A sample of 9 items and both ends of the cuts were checked on the page images by Claude Opus, none wrong. Left out: a misprint of 1846 ("desposed", F.14) and a slip of Winch's ("then", F.29). Not compared: spelling, word division, capitals, punctuation, accents, italics and paragraphs, and the editor's note of 1846.
+
 ## 1.0 (2026-12-23)
 
 First version. Built by `tools/transcription/mvg_data.py`, `mvg_collate.py`, `mvg_edition.py` and `tools/convert_mackintosh.py`.

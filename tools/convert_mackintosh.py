@@ -71,7 +71,24 @@ C1800 = load(sys.argv[3]) if KEY == 'ds' else None
 VG12 = os.path.join(OUT, 'layers', 'changes-1791-1st-2nd.json')
 VG12_TITLE = 'reading of the 1st or 2nd edition (the card names the print)'   # as mvg_vg12.OLD_TITLE
 L12 = load(VG12) if KEY == 'vg' and os.path.exists(VG12) else None
-X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'], C1800['title'] if C1800 else (VG12_TITLE if L12 else None))
+# the layer "1846 edition" of ds and sf (the Miscellaneous Works, 1846) is written by tools/transcription/mkw_1846.py write, with its
+# marks in data.json; its d58 spans carry its own title, read here as the other layer's for the split. For ds, the third argument
+# is then work/mackintosh/w1846/ds_changes1800.json (the 1800 items as mkw_1846.py leaves them).
+L46F = os.path.join(OUT, 'layers', 'edition-1846.json'); T46 = '1846 reading'   # as mkw_1846.TITLE
+L46 = load(L46F) if KEY in ('ds', 'sf') and os.path.exists(L46F) else None
+SEC = D['sections']; ids46 = set()
+if L46:
+    ids46 = {it['id'] for it in L46['items']}; SEC = json.loads(json.dumps(SEC))
+    for s in SEC:
+        for o in [s] + s['notes']:
+            for m in re.finditer(r'<span class="d58" data-v="([^"]*)" title="([^"]*)"', o['html']):
+                assert (m.group(2) == T46) == (m.group(1) in ids46), m.group(0)
+            if C1800: o['html'] = o['html'].replace('title="%s"' % T46, 'title="%s"' % C1800['title'])
+X = Split(SEC, unit_head, MAN['viewer']['pageBreak'], C1800['title'] if C1800 else (VG12_TITLE if L12 else (T46 if L46 else None)))
+chars = lambda segs: sorted((p, q) for p, a, b in segs for q in range(a, b))
+cover46 = collections.defaultdict(set)   # where both layers mark the same words the viewer shows the later layer's mark (1846)
+for it in (L46['items'] if L46 else []):
+    for p, a, b in it.get('at', []): cover46[(it['unit'], p)].update(range(a, b))
 write_text(ED, titles, X.units)
 U = {u['id']: u for u in X.units}
 inputs = [('data.json', DATA)]
@@ -80,12 +97,14 @@ inputs = [('data.json', DATA)]
 lay = [l for l in MAN.get('layers', []) if l['id'] != 'edition-1800']
 if KEY == 'ds':
     inputs.append(('changes1800.json', sys.argv[3])); items = []
-    ids = {it['id'] for it in C1800['items']}
+    ids = {it['id'] for it in C1800['items']} | ids46
     assert set(X.var_at) <= ids and set(X.older) <= ids and not X.whole, (set(X.var_at) | set(X.older)) - ids
     for v in C1800['items']:
         u = U[v['unit']]; t = u['text'] if v['part'] == 't' else u['notes'][int(v['part'][1:])]['text']
-        at = X.var_at.get(v['id'], []); old = X.older.get(v['id'], [])
-        assert at == ([[v['part']] + v['at']] if v['at'] else []), (v['id'], at)
+        full = [[v['part']] + v['at']] if v['at'] else []; old = X.older.get(v['id'], [])
+        at = X.var_at.get(v['id'], [])
+        assert chars(at) == [c for c in chars(full) if c[1] not in cover46[(v['unit'], c[0])]], (v['id'], at)
+        at = full
         assert old == ([[v['part'], v['pos'], v['reading']]] if v['reading'] is not None else []), (v['id'], old)
         it = {'id': v['id'], 'unit': v['unit'], 'type': v['type'], 'content': v['content'], 'placed': True,
               'passage': ' '.join(t[a:b] for p, a, b in at)}
@@ -115,7 +134,8 @@ if KEY == 'ds':
                          "tools/transcription/mvg_ds1800.py, mvg_1800.py." % (
                              C1800['film'], n['confirmed by both OCRs'], n['checked by Claude Opus'], n['changes kept'],
                              sum(ty[k] for k in ('changed in 1800', 'added in 1800', 'dropped in 1800')), ty['changed in 1800'],
-                             ty['added in 1800'], ty['dropped in 1800'], n['additions'], ty['note added in 1800'], ty['passage added in 1800']),
+                             ty['added in 1800'], ty['dropped in 1800'], n['additions'], ty['note added in 1800'], ty['passage added in 1800'])
+                         + ((' ' + n['note']) if n.get('note') else ''),
           'items': items}, os.path.join(OUT, 'layers', 'edition-1800.json'))
     lay.insert(0, {'id': 'edition-1800', 'file': 'layers/edition-1800.json', 'kind': 'variants', 'label': '1800 edition', 'default': False,
                    'tooltip': "The third edition (1800) against this text (1799): its changes of wording, and the notes and passages it "
@@ -140,6 +160,23 @@ if L12:
                               'otherwise or has not; struck through: words of the 1st or the 2nd that the third drops. The card names the print.',
                    'tag': '3rd ed.', 'otherTag': '1st/2nd ed.', 'otherLinkLabel': 'page of the earlier print', 'otherTitle': VG12_TITLE})
     print('1st/2nd items', len(L12['items']))
+
+# ---------- the Miscellaneous Works (1846): the son's text against ds and sf (layer written by mkw_1846.py; its marks are read back here) ----------
+lay = [l for l in lay if l['id'] != 'edition-1846']
+if L46:
+    inputs.append(('edition-1846.json', L46F))
+    if not C1800: assert set(X.var_at) <= ids46 and set(X.older) <= ids46 and not X.whole, (set(X.var_at) | set(X.older)) - ids46
+    for it in L46['items']:
+        assert chars(X.var_at.get(it['id'], [])) == chars(it.get('at', [])), (it['id'], X.var_at.get(it['id']), it.get('at'))
+        assert X.older.get(it['id'], []) == it.get('otherReadings', []), (it['id'], X.older.get(it['id']), it.get('otherReadings'))
+    k = next((i + 1 for i, l in enumerate(lay) if l['id'] == 'edition-1800'), 0)
+    lay.insert(k, {'id': 'edition-1846', 'file': 'layers/edition-1846.json', 'kind': 'variants', 'label': '1846 Works', 'default': False,
+                   'tooltip': "The Miscellaneous Works (1846), edited by Mackintosh's son, against this text: the son's changes of wording, "
+                              "the references he moves into notes and the passages he leaves out. Red: words of this text that 1846 drops "
+                              "or changes. Underlined: the 1846 words.",
+                   'tag': '1846', 'otherTag': '1846', 'baseTag': {'ds': '1799', 'sf': '1815'}[KEY], 'otherLinkLabel': '1846 page',
+                   'otherTitle': T46, 'otherLater': True})
+    print('1846 items', len(L46['items']), dict(collections.Counter(i['type'] for i in L46['items'])))
 
 # ---------- reuse tables, provenance, catalogue ----------
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]

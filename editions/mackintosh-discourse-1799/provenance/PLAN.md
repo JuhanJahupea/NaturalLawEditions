@@ -87,6 +87,22 @@ The triage job J09 (`work/open_problems/TRIAGE.md`): the layer "1800 edition" he
 - Reuse: the Montesquieu rows give the page of the Geneva text of 1749 and link to it (`mvg_reuse.py`, read by leaf from the djvu.xml); the D.41 row keeps the whole quotation (START in `mvg_reuse.py`). 16 rows.
 - `node tools/check_edition.js mackintosh-discourse-1799 work/mackintosh/ds/data.json`: OK. Screenshot of D.1 with the layer on, no page errors.
 
+## Step 8: the Miscellaneous Works (1846) as a layer (2026-12-30)
+
+Job 22 of `docs/handoff-open-problems/CHANGES_LAYERS.md`: the text Liberty Fund prints, against this one.
+
+- `tools/transcription/mkw_1846.py collate ds`: Winch's keyed text of 1846 (`work/mackintosh/oll/Mackintosh_1301.xml`, div 043), less his own notes and his additions in square brackets, aligned with this text word by word; each note with the note of Winch's that shares most of its words. Differences no more than two words apart are one place. Spelling and word division (`kames_collate.spell`, -ise and -ize, connexion, embassadors, hazard) are set aside, but two Latin pairs that it would take for spellings (coortam and creatam, finitima and finitimi) count as words. 118 places.
+- The OCR of the 1846 scan (`miscellaneouswor01mackuoft`, vol. I, pp. 341 to 387) is aligned with each part. At each place it reads Winch's words (confirmed), this text's words (Winch's slip), or neither. The page images come from the item's JPEG zip: its page server answers 404.
+- Check by Claude Opus on crops of the 1846 pages (`tools/transcription/CHECK_PROMPT_MKW46.md`; `work/mackintosh/w1846/check/`; 3 agents, 59 crops for both editions): the 22 places the OCR does not settle, a sample of 19 confirmed items (none wrong), Winch's slips, D.13 on both copies of 1799, and three places of the layer "1800 edition" on the film. Three answers are taken from the reader's own note (OVERRIDE in `mkw_1846.py`): D.35 (no "IV."; the † there is the mark of the note of D.34), D.36 ("Burke, Works, vol. iii. p. 134."), D.37 ("—12 Mod. Rep. 482."). Where the reader reads neither offered reading, the item keeps only the words that differ.
+- The note "† C. Licinius Calvus." after "A celebrated ancient orator" (D.24, p. 368), which Winch replaces with his own, read on the page image by Claude Opus. 1846 drops the reference "Frag. C. Licin. Calvi." after the verses of D.25.
+- Result: 114 items (66 changed, 27 dropped, 20 added, 1 note added). Left out: 3 slips of Winch's (D.6 note, an accent of the Greek; D.14 note, "In"; D.32 note, "p. 248"), and 2 places where 1846 writes "et" for "&". Kept as 1846 prints them: "leaning" (D.13) and "descent" (D.27). The extracts from the lectures are not in the Works.
+- Text: D.13 corrected to "If learning in this progress towards", the reading of both copies of 1799 (read by Claude Opus) and of 1800. The keyed reprint of 1828, the ECCO film of 1799 and 1846 read "If this progress of learning towards". The QC of 1799 did not list it. FIX in `mkw_1846.py`, applied to `data.json` after `mvg_data.py` (and after `mvg_1800.py make`, which reads the uncorrected text). Corrections now 116. The ECCO film's title page has no edition statement, and here it reads with 1828 and 1846: it may be the first edition (not collated).
+- The layer "1800 edition": the change D1800~089 ("this progress of learning" to "learning in this progress") is now no change. `mkw_1846.py write ds` leaves it out of `work/mackintosh/w1846/ds_changes1800.json`, which the converter takes: 190 changes, 80 checked by Claude Opus.
+- The layer's open points, read on the film by Claude Opus: the two notes at the foot of p. 37 (Winch's note 13) agree with the layer word for word and stop for stop (the print repeats the opening quotation mark before "HUMANI", a running quote); a semicolon after "Shipley's Works" (note 19), as the layer has it; the Greek of note 23 as the layer has it, but the reader was not sure of three marks (the comma after "ουν" is faint, the accent of "τὼν" may be a worn circumflex, a stray mark stands between "αυτην" and "ακριβειαν").
+- `mkw_1846.py write ds` writes the layer, its marks in `data.json` (the 1846 spans with the title "1846 reading") and the version. `tools/convert_mackintosh.py` reads the marks back and asserts they match both layers.
+- Build order: `mvg_data.py ds work/mackintosh/ds`; `mvg_1800.py make`; `mvg_data.py ds work/mackintosh/ds`; `mvg_qc.py ds`; `mvg_edition.py ds work/mackintosh/ds/data.json`; `mkw_1846.py write ds`; `tools/convert_mackintosh.py ds work/mackintosh/ds/data.json work/mackintosh/w1846/ds_changes1800.json`; `mvg_reuse.py ds --write`; the converter again; `mvg_gloss_check.py ds`.
+- `node tools/check_edition.js mackintosh-discourse-1799 work/mackintosh/ds/data.json`: OK. `node tools/check_links.js`: OK. Screenshots of D.24 and D.21 with the layers on, no page errors.
+
 ## Checklist
 
 - [x] 0. Witness: base debate (1799, 1800, 1846), two copies of 1799
@@ -98,3 +114,4 @@ The triage job J09 (`work/open_problems/TRIAGE.md`): the layer "1800 edition" he
 - [x] 6. Glosses
 - [x] 7. Changelog, catalogue, checks
 - [x] 8. The third edition read on the page images: the layer "1800 edition" (version 1.1)
+- [x] 9. The Miscellaneous Works (1846): the layer "1846 Works" (version 1.2)

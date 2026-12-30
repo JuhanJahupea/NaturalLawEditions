@@ -4,5 +4,6 @@ Converted by `tools/convert_mackintosh.py` from `work/mackintosh/oll/Mackintosh_
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 189005 | `e9b8e1e18152a70299174c4c531231c49598957c23a2c579121229687a9a284d` |
-| `changes1800.json` | 141174 | `017879ac24589da0b077b49238d7ba0c657b76dc9bbdddf3ef8394701c9b8849` |
+| `data.json` | 201791 | `c135056eb0c36dd8561d79c569c33a2b65309e6dd016690ab983e3c89e1a7e53` |
+| `changes1800.json` | 141029 | `e0a15a80b9e1056ac18ecda92c320f95b3b57c3a2021ff1a3a6ea6895fe31f4a` |
+| `edition-1846.json` | 61961 | `359fcabae5984920a397d0012b6ecf1eaf051d83dd1c85f2dcae8ad438c0b20d` |

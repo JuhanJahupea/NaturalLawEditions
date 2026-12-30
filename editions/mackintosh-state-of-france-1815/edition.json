@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "mackintosh-state-of-france-1815",
- "version": "1.0",
- "changed": "2026-12-23",
+ "version": "1.1",
+ "changed": "2026-12-30",
  "author": "James Mackintosh",
  "title": "On the State of France in 1815",
  "short": "On the State of France · 1815",
@@ -28,7 +28,22 @@
    "railUnits": true
   }
  ],
- "layers": [],
+ "layers": [
+  {
+   "id": "edition-1846",
+   "file": "layers/edition-1846.json",
+   "kind": "variants",
+   "label": "1846 Works",
+   "default": false,
+   "tooltip": "The Miscellaneous Works (1846), edited by Mackintosh's son, against this text: the son's changes of wording, the references he moves into notes and the passages he leaves out. Red: words of this text that 1846 drops or changes. Underlined: the 1846 words.",
+   "tag": "1846",
+   "otherTag": "1846",
+   "baseTag": "1815",
+   "otherLinkLabel": "1846 page",
+   "otherTitle": "1846 reading",
+   "otherLater": true
+  }
+ ],
  "viewer": {
   "brand": "Mackintosh, On the State of France · 1815",
   "start": "F.1",
