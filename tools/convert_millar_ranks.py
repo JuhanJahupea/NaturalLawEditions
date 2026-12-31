@@ -29,11 +29,11 @@ def unit_head(s):
     rec['pages'] = [{k: p[k] for k in ('vol', 'scan', 'printed', 'leaf') if k in p} for p in s['pages']]
     return rec
 
-# the variants layer (tools/transcription/mro_r79.py write): its marks in data.json (spans v73 and d58) are read back and must be those of
-# its items; the text holds none of them
-OLD_TITLE = 'reading of 1779'
+# the variants layer (tools/transcription/mro_r71.py write, with the 1779 items of mro_r79.py): its marks in data.json (spans v73
+# and d58) are read back and must be those of its items; the text holds none of them
+OLD_TITLE = 'reading of 1771, 1773 or 1779 (the card names the print)'
 X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'], OLD_TITLE)
-_vp = os.path.join(OUT, 'layers', 'changes-1779.json')
+_vp = os.path.join(OUT, 'layers', 'changes-1771-1779.json')
 if os.path.exists(_vp):
     _vi = load(_vp)['items']
     for _it in _vi:
@@ -71,11 +71,15 @@ lay = [l for l in MAN.get('layers', [])]
 if os.path.exists(os.path.join(OUT, 'layers', 'glosses.json')) and not any(l['id'] == 'glosses' for l in lay):
     lay.append({'id': 'glosses', 'file': 'layers/glosses.json', 'kind': 'glosses', 'label': 'Translations', 'default': True,
                 'tooltip': 'English translations of the Latin, French and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section.'})
-if os.path.exists(os.path.join(OUT, 'layers', 'changes-1779.json')) and not any(l['id'] == 'changes-1779' for l in lay):
-    # the readings of 1779, from tools/transcription/mro_r79.py write (a variants layer, as Vattel's changes-1773)
-    lay.append({'id': 'changes-1779', 'file': 'layers/changes-1779.json', 'kind': 'variants', 'label': '1779 edition', 'default': False,
-                'tooltip': 'The readings of the third edition (London 1779), the last Millar revised, read on the page images. Green: the 1806 words that 1779 has otherwise or has not; struck through: words of 1779 that 1806 drops.',
-                'tag': '1806', 'otherTag': '1779', 'otherLinkLabel': '1779 page', 'otherTitle': 'reading of 1779'})
+lay = [l for l in lay if l['id'] != 'changes-1779']   # 1.1: the 1779 items are in changes-1771-1779 now
+if os.path.exists(os.path.join(OUT, 'layers', 'changes-1771-1779.json')) and not any(l['id'] == 'changes-1771-1779' for l in lay):
+    # the readings of 1771, 1773 and 1779, from tools/transcription/mro_r71.py write (a variants layer, as the Historical View's
+    # changes-1787-1790)
+    lay.append({'id': 'changes-1771-1779', 'file': 'layers/changes-1771-1779.json', 'kind': 'variants', 'label': '1771, 1773 and 1779 editions',
+                'default': False,
+                'tooltip': 'The readings of the first three editions (London 1771, 1773 and 1779), where they differ from 1806; each card names the print and its page. Green: the 1806 words that an earlier print has otherwise or has not; struck through: words of an earlier print that 1806 drops.',
+                'tag': '1806', 'otherTag': '1771/1773/1779', 'otherLinkLabel': 'page of the earlier print',
+                'otherTitle': OLD_TITLE})
 MAN['layers'] = lay
 with open(p, 'w', encoding='utf-8') as f: json.dump(MAN, f, ensure_ascii=False, indent=1); f.write('\n')
 print('units', len(X.units), dict(collections.Counter(u['div'] for u in X.units)), 'pb', sum(len(u.get('pb', [])) for u in X.units),

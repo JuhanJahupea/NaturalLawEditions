@@ -1,7 +1,8 @@
 # The readings of London 1779 (the third edition, Millar's last revision) where they differ from the text of millar-ranks-1806.
 # Usage: python3 -I tools/transcription/mro_r79.py cands   the collation and the batches for the first reading
 #        python3 -I tools/transcription/mro_r79.py check   after the first reading: the batch for the check
-#        python3 -I tools/transcription/mro_r79.py write   after the readings: editions/millar-ranks-1806/layers/edition-1779.json
+#        python3 -I tools/transcription/mro_r79.py write   after the readings: since 1.2 (2026-12-31) the same as mro_r71.py write, which
+#                                                          writes the layer changes-1771-1779 with the items of 1779 (layer_items)
 # Witnesses (work/millar_ranks/ia/): A the ECCO film of London 1779; B the film of its reissue of 1781 (the same setting, another
 # copy); C and D the two copies of 1806 (Mumbai, Google). Each part of a unit of the Ranks (the Introduction and chapters I-VI; the
 # text and each note) is aligned word by word with the body of each witness (mil_collate.py: s and f one letter, accents dropped).
@@ -323,7 +324,8 @@ def cmd_round3():
     print('round 3 items', len(items), 'with pages', sum(1 for i in items if i.get('pages')))
 
 
-# ---------- the layer: editions/millar-ranks-1806/layers/changes-1779.json (2026-12-28)
+# ---------- the items of the layer: editions/millar-ranks-1806/layers/changes-1779.json (2026-12-28); since 1.2 (2026-12-31) items
+# of changes-1771-1779 (mro_r71.py write)
 # The final reading of each place: round 1 (r79/out, with R1FIX), as its check corrected it (r79n/check_out); round 2 (r79n/out)
 # for the places read again or new, as round 3 corrected it (r79n/round3/out; r509 of round 1 too). A reading the check left
 # unsure gives nothing. Where the letters of 1779 at the place differ from the text (capitals, accents, long s, punctuation and word
@@ -369,11 +371,14 @@ def final_places():
     return out, lost
 
 
-def cmd_write():
+def layer_items(Ws=None):
+    """The items of the 1779 readings (ids c79.NNNN), as the layer changes-1779 of version 1.1 held them; since 1.2 (2026-12-31)
+    they are items of the layer changes-1771-1779, which tools/transcription/mro_r71.py write builds and writes. Returns (items,
+    report): report holds the counts the command printed."""
     places, lost = final_places()
     TX = json.load(open(os.path.join(ED, 'text.json'), encoding='utf-8'))
     U = {u['id']: u for u in TX['units']}
-    V = mc.vocabulary(); Ws = load_witnesses(V)
+    if Ws is None: V = mc.vocabulary(); Ws = load_witnesses(V)
     pn = Ws['A'].page_numbers(); off = mc.leaf_offset(Ws['A'], Ws['B'])
     als = {}
 
@@ -432,28 +437,28 @@ def cmd_write():
     assert not over, over
     for n, it in enumerate(items, 1):
         it['id'] = 'c79.%04d' % n; it.pop('_order'); it.pop('_k')
-    import collections as co
-    L = {'format': 'nle-layer/1', 'edition': 'millar-ranks-1806', 'layer': 'changes-1779', 'kind': 'variants',
-         'base': 'Edinburgh 1806, the fourth edition (Garrett 2006)',
-         'other': 'London 1779, the third edition, read on the ECCO film (archive.org %s) and its reissue of 1781 (%s)' % (ITEM['A'], ITEM['B']),
-         'description': ('The readings of London 1779, Millar\'s last revision, where its words or letters differ from this text: the 1806 printer '
-                         'made the spelling modern (superiour, houshold, cloathing, connexion, intitled) and changed some words. Found by a collation '
-                         'of the OCR of the 1779 film and of its 1781 reissue (the same setting) with this text, unit by unit and note by note; '
-                         'places where the OCR differs by one to three words and the difference is not an OCR confusion by rule were read on the page '
-                         'images by Claude Sonnet and checked by Claude Opus (every reading that differs from the OCR, a sample of the others); '
-                         'nine places the rules had set aside as OCR noise were read on the images by Claude Opus, and seven of them hold a reading. '
-                         'Not compared: capitals, accents, punctuation, italics and word division. Not found: differences of more than three words, '
-                         'and places where neither film\'s OCR differs from the text. Misprints of either print stay as printed. '
-                         'tools/transcription/mro_r79.py.'),
-         'items': items}
-    os.makedirs(os.path.join(ED, 'layers'), exist_ok=True)
-    with open(os.path.join(ED, 'layers', 'changes-1779.json'), 'w', encoding='utf-8') as f:
-        json.dump(L, f, ensure_ascii=False, indent=1); f.write('\n')
-    # the marks in work/millar_ranks/data.json, for tools/check_edition.js (run after mro_data.py, before convert_millar_ranks.py)
-    PBT = json.load(open(os.path.join(ED, 'edition.json'), encoding='utf-8'))['viewer']['pageBreak']
-    mc.mark_data(os.path.join(W, 'data.json'), items, OLD_TITLE, PBT)
-    print('places', len(places), 'readings not usable', len(lost), lost[:20], 'offsets moved', bad)
-    print('items', len(items), co.Counter(i['type'] for i in items), 'without a page', sum(1 for i in items if 'p.' not in i['otherPages']))
+    report = 'places %d, readings not usable %d %s, offsets moved %s; items %d %s, without a page %d' % (
+        len(places), len(lost), lost[:20], bad, len(items), dict(collections.Counter(i['type'] for i in items)),
+        sum(1 for i in items if 'p.' not in i['otherPages']))
+    return items, report
+
+
+# The description of the 1779 readings in the layer of 1.1 (changes-1779); the layer changes-1771-1779 of 1.2 takes it up.
+DESC79 = ('The readings of London 1779, Millar\'s last revision, where its words or letters differ from this text: the 1806 printer '
+          'made the spelling modern (superiour, houshold, cloathing, connexion, intitled) and changed some words. Found by a collation '
+          'of the OCR of the 1779 film and of its 1781 reissue (the same setting) with this text, unit by unit and note by note; '
+          'places where the OCR differs by one to three words and the difference is not an OCR confusion by rule were read on the page '
+          'images by Claude Sonnet and checked by Claude Opus (every reading that differs from the OCR, a sample of the others); '
+          'nine places the rules had set aside as OCR noise were read on the images by Claude Opus, and seven of them hold a reading. '
+          'Not compared: capitals, accents, punctuation, italics and word division. Not found: differences of more than three words, '
+          'and places where neither film\'s OCR differs from the text. Misprints of either print stay as printed. '
+          'tools/transcription/mro_r79.py.')
+
+
+def cmd_write():
+    """Since 1.2 the 1779 items are written with those of 1771 and 1773: tools/transcription/mro_r71.py write."""
+    import mro_r71
+    mro_r71.cmd_write()
 
 
 if __name__ == '__main__':
