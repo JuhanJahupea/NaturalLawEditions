@@ -1,0 +1,1546 @@
+{
+ "format": "nle-layer/1",
+ "edition": "bellarmine-de-laicis-1620",
+ "layer": "changes-1588",
+ "kind": "variants",
+ "base": "Paris: Billaine, 1620 (Disputationes, tom. II)",
+ "other": "Ingolstadt: Sartorius, 1588, Primi tomi pars altera, coll. 628–694 (archive.org ARes14206)",
+ "description": "The differences between Ingolstadt 1588 (tom. I pars altera, “Editio secunda” on its title page), which Bellarmine revised for Venice 1599, and this text (Paris 1620): its other words, the words it lacks and the words it has more. A script collated two OCRs of the print (archive.org’s and Tesseract’s) with the text (tools/transcription/bel_changes.py) and read on crops of the page images the places where the OCRs did not read as the text. In a first round Claude Sonnet read the places the OCRs did not settle, and Claude Opus read afresh every passage one print has more or less, a third of the other places and a sample of the rest. In a second round Claude Opus read the 39 places where both OCRs read the same other words. In a third round Claude Opus read the 101 places not read before that the script had taken for OCR errors where both OCRs read the same difference, and a sample of 15 of the other places taken for OCR errors. Where both models read, Claude Opus’s reading is taken. Each reading is compared with the text by one rule, whatever the reader marked. Measured: at the places Claude Opus read where both OCRs read other words (46), the OCRs’ differences were exactly Claude Opus’s at 11 and no difference at 27. Claude Sonnet and Claude Opus agree at 73 of the 73 places both read. Of the places the script took for OCR errors where both OCRs read the same difference, 16 of 102 show a difference (now items). Of the other places taken for OCR errors, Claude Opus read a sample of 24, and 2 showed a difference (now items). Not read: 782 such places. At the sample’s rate about 65 of them hold a difference that is not in this layer. 67 items: 47 changed after 1588, 12 dropped after 1588, 8 added after 1588. at: the words of this text; otherReadings: the words of the print, before the words of this text that replace them. Differences no more than two words apart are one item. Not items: spelling (u and v, i and j, ae and e, doubled letters, a tilde for m or n), capitals, accents, punctuation, word division, abbreviations (a word written short and the same word in full), the form of a reference (B. and beatus, c. and capite, Cor. and Corinth.) and of a number (figures, roman numerals, words), the number or mark of a reference that one print gives and the other not, a letter or word a reader could not make out, and a misprint that makes no Latin word (one letter wrong or turned, or a syllable set twice or once for twice). The print’s words are given as the readers copied them. Each item links to the page on archive.org.",
+ "items": [
+  {
+   "id": "c88.0001",
+   "unit": "II.7",
+   "type": "changed after 1588",
+   "content": "1588: “eam quinq; argumentis refellemus” for “etiam quinque argumentis refellimus” (col. 631). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "ipsius ver bis in Babyl. Captiuitate c. de Baptismo, occasio nem sumpserunt Anabaptistæ. Nos etiam quinque argumentis refellimus: nam tot etiam sunt aduersariorum fundamenta. Prim[?] ex Scripturis. Secundo, ex exemplis Sanctorum Tertio, ex fine, seu necessitate. Quarto, ex caussa ef ficiente. Quinto ex origine",
+   "at": [
+    [
+     "t",
+     382,
+     417
+    ]
+   ],
+   "otherPassage": "ipsius verbis in Babyl. Captiuitate, cap. de Baptismo, occasionem sumpserunt Anabaptistæ. Nos eam quinq; argumentis refellemus; nam tot etiam sunt aduersariorum fundamenta. Primò, ex Scripturis. Secundò, ex exẽplis Sanctorũ. Tertiò, ex fine seu necessitate. Quartò, ex caussa efficiente. Quintò, ex origine",
+   "otherReadings": [
+    [
+     "t",
+     382,
+     "eam quinq; argumentis refellemus "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 631",
+   "otherLink": "https://archive.org/details/ARes14206/page/n336/mode/1up"
+  },
+  {
+   "id": "c88.0002",
+   "unit": "III.2",
+   "type": "changed after 1588",
+   "content": "1588: “erit” for “erat” (col. 632). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "illo tempore, dicit: In diebus illis non erat Rex in Israel, sed vnusquisque, quod",
+   "at": [
+    [
+     "t",
+     213,
+     217
+    ]
+   ],
+   "otherPassage": "illo tẽpore, dicit: In diebus illis nõ erit Rex in Israël, sed vnusquisq;, quod",
+   "otherReadings": [
+    [
+     "t",
+     213,
+     "erit "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 632",
+   "otherLink": "https://archive.org/details/ARes14206/page/n336/mode/1up"
+  },
+  {
+   "id": "c88.0003",
+   "unit": "III.3",
+   "type": "dropped after 1588",
+   "content": "1588: “quem” (col. 632). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "terram, apprehendite disciplinam, secundum Hæbreum נשקו בר osculamini filiũ, in eodem Psalmo Sciptura vocat Messiam; itẽ Ps",
+   "otherPassage": "terram, apprehendite disciplinam; secũdum Hebræum נשקו בר osculamini filium, quem in eodem Psalmo Scriptura vocat Messiam; item Psal.",
+   "otherReadings": [
+    [
+     "t",
+     405,
+     "quem "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 632",
+   "otherLink": "https://archive.org/details/ARes14206/page/n336/mode/1up"
+  },
+  {
+   "id": "c88.0004",
+   "unit": "III.4",
+   "type": "dropped after 1588",
+   "content": "1588: “&” (col. 632; col. 633). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "esse. 1. Petr. 2. Deum timete, Regem honorificate Sed respondent, ex his testimoniis probari oportere",
+   "otherPassage": "esse. & 1. Petr. 2. Deum timete, Regem honorificate. SED respondent, ex his testimoniis probari, oportere",
+   "otherReadings": [
+    [
+     "t",
+     708,
+     "& "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 632; col. 633",
+   "otherLink": "https://archive.org/details/ARes14206/page/n336/mode/1up"
+  },
+  {
+   "id": "c88.0005",
+   "unit": "III.8",
+   "type": "added after 1588",
+   "content": "1588 has not “testimoniũ scripturæ superiori capite contra sententiã nostram allatum” (col. 633). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "Ad Primum ergo testimoniũ scripturæ superiori capite contra sententiã nostram allatum dicendum est, Christum eo loco de",
+   "at": [
+    [
+     "t",
+     15,
+     85
+    ]
+   ],
+   "otherPassage": "Ad PRIMVM ergo dicendũ est, Christum eo loco de",
+   "otherPages": "Ingolstadt 1588, col. 633",
+   "otherLink": "https://archive.org/details/ARes14206/page/n337/mode/1up"
+  },
+  {
+   "id": "c88.0006",
+   "unit": "III.11",
+   "type": "changed after 1588",
+   "content": "1588: “nullus” for “huius” (col. 634). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Dei, qui vnus verꝰ est Dominus huius enim est titulus maior: nam verus",
+   "at": [
+    [
+     "t",
+     441,
+     446
+    ]
+   ],
+   "otherPassage": "Dei, qui vnus verus est Dominus, nullus enim est titulus maior; nam verus",
+   "otherReadings": [
+    [
+     "t",
+     441,
+     "nullus "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 634",
+   "otherLink": "https://archive.org/details/ARes14206/page/n337/mode/1up"
+  },
+  {
+   "id": "c88.0007",
+   "unit": "IV.1",
+   "type": "added after 1588",
+   "content": "1588 has not “&” (col. 634). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "sanctorum Principũ, vt Melchisedech Regis Salem & Iosephi Patriarchæ qui toti Ægypto vtilissimè pręfuit",
+   "at": [
+    [
+     "t",
+     195,
+     196
+    ]
+   ],
+   "otherPassage": "sanctorum Principum, vt Melchisedech Regis Salem, Iosephi Patriarchæ, qui toti Ægypto vtilissimè præfuit",
+   "otherPages": "Ingolstadt 1588, col. 634",
+   "otherLink": "https://archive.org/details/ARes14206/page/n337/mode/1up"
+  },
+  {
+   "id": "c88.0008",
+   "unit": "IV.5",
+   "type": "changed after 1588",
+   "content": "1588: “Solomone” for “Salomone” (col. 635). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "e[?] tiam Principes mali plus prosunt sæpe, quàm ob[?] sint, vt patet de Saüle, Salomone, & alijs",
+   "at": [
+    [
+     "t",
+     297,
+     305
+    ]
+   ],
+   "otherPassage": "etiam Principes mali plus prosunt sæpe, quàm obsint, vt patet de Saule, Solomone, & aliis",
+   "otherReadings": [
+    [
+     "t",
+     297,
+     "Solomone "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 635",
+   "otherLink": "https://archive.org/details/ARes14206/page/n338/mode/1up"
+  },
+  {
+   "id": "c88.0009",
+   "unit": "V.1",
+   "type": "dropped after 1588",
+   "content": "1588: “sibi” (col. 636). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "à natura ita instructa, vt possint singula sufficere, homo autem tam multis",
+   "otherPassage": "à natura ita instructa, vt possint sibi singula sufficere, homo autem tam multis",
+   "otherReadings": [
+    [
+     "t",
+     252,
+     "sibi "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 636",
+   "otherLink": "https://archive.org/details/ARes14206/page/n338/mode/1up"
+  },
+  {
+   "id": "c88.0010",
+   "unit": "V.1",
+   "type": "changed after 1588",
+   "content": "1588: “hominem” for “hominũ” (col. 636). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "adeo longum, vt sit impossibile sibi vnum hominũ sufficere ad om[?] nia, præsertim cum",
+   "at": [
+    [
+     "t",
+     810,
+     816
+    ]
+   ],
+   "otherPassage": "adeò longum, vt sit impossibile sibi vnum hominem sufficere ad omnia, praesertim cùm",
+   "otherReadings": [
+    [
+     "t",
+     810,
+     "hominem "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 636",
+   "otherLink": "https://archive.org/details/ARes14206/page/n338/mode/1up"
+  },
+  {
+   "id": "c88.0011",
+   "unit": "VI.2",
+   "type": "changed after 1588",
+   "content": "1588: “est” for “esse” (col. 638). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Deo; namconsequitur necessario naturam hominis proinde esse ab illo, qui fecit naturã hominis",
+   "at": [
+    [
+     "t",
+     241,
+     245
+    ]
+   ],
+   "otherPassage": "Deo; nam cõsequitur necessariò naturam hominis, proinde est ab illo, qui fecit naturã hominis",
+   "otherReadings": [
+    [
+     "t",
+     241,
+     "est "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 638",
+   "otherLink": "https://archive.org/details/ARes14206/page/n339/mode/1up"
+  },
+  {
+   "id": "c88.0012",
+   "unit": "VI.10",
+   "type": "changed after 1588",
+   "content": "1588: “seruient” for “seruierit” (col. 640). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "gens autem, & regnum, quod non seruierit Nabuchodonosor regi Babylonis, & quicumque non",
+   "at": [
+    [
+     "t",
+     313,
+     322
+    ]
+   ],
+   "otherPassage": "gens autem, & regnum, quod non seruient Nabuchodonosor regi Babylonis, & quicunq; non",
+   "otherReadings": [
+    [
+     "t",
+     313,
+     "seruient "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 640",
+   "otherLink": "https://archive.org/details/ARes14206/page/n340/mode/1up"
+  },
+  {
+   "id": "c88.0013",
+   "unit": "VI.11",
+   "type": "changed after 1588",
+   "content": "1588: “tum, vt” for “vt tum” (col. 640). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "& tamẽ Deus Monarchiam eis donauit vt tum mercedem redderet bonis eorum operibus moralibus, vt",
+   "at": [
+    [
+     "t",
+     434,
+     440
+    ]
+   ],
+   "otherPassage": "& tamen Deus Monarchiam eis donauit, tum, vt mercedem redderet bonis eorũ operibus moralibus, vt",
+   "otherReadings": [
+    [
+     "t",
+     434,
+     "tum, vt "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 640",
+   "otherLink": "https://archive.org/details/ARes14206/page/n340/mode/1up"
+  },
+  {
+   "id": "c88.0014",
+   "unit": "VII.3",
+   "type": "changed after 1588",
+   "content": "1588: “fuissent nati” for “nati fuissent” (col. 641). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "ætatũ disparitatem; nõ enim nati fuissent homines perfecti in illo statu, sed",
+   "at": [
+    [
+     "t",
+     276,
+     289
+    ]
+   ],
+   "otherPassage": "ætatum disparitatem; nõ enim fuissent nati homines perfecti in illo statu, sed",
+   "otherReadings": [
+    [
+     "t",
+     276,
+     "fuissent nati "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 641",
+   "otherLink": "https://archive.org/details/ARes14206/page/n341/mode/1up"
+  },
+  {
+   "id": "c88.0015",
+   "unit": "VII.6",
+   "type": "changed after 1588",
+   "content": "1588: “dum” for “cum” (col. 641). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "commodum magistratꝰ, sicut è contrario Princeps politicus, cum regit populum, non suam, sed populi",
+   "at": [
+    [
+     "t",
+     480,
+     483
+    ]
+   ],
+   "otherPassage": "commodum magistratus; sicut è contrario Princeps politicus, dum regit populum, nõ suam, sed populi",
+   "otherReadings": [
+    [
+     "t",
+     480,
+     "dum "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 641",
+   "otherLink": "https://archive.org/details/ARes14206/page/n341/mode/1up"
+  },
+  {
+   "id": "c88.0016",
+   "unit": "VII.7",
+   "type": "changed after 1588",
+   "content": "1588: “dilectionis” for “electionis” (col. 642). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "hanc seruitutem significatam, quæ cuiusdam conditionis est potius, quàm electionis Ad TERTIVM fateor, Cain primum ædificasse",
+   "at": [
+    [
+     "t",
+     748,
+     758
+    ]
+   ],
+   "otherPassage": "hanc seruitutem significatam, quae cuiusdam conditionis est potiùs, quàm dilectionis. Ad TERTIVM fateor, Cain primùm aedificasse",
+   "otherReadings": [
+    [
+     "t",
+     748,
+     "dilectionis "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 642",
+   "otherLink": "https://archive.org/details/ARes14206/page/n341/mode/1up"
+  },
+  {
+   "id": "c88.0017",
+   "unit": "VIII.2",
+   "type": "changed after 1588",
+   "content": "1588: “conferret” for “confert” (col. 643). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "ratione, quia non est dominium, nisi à Deo Deus autem nullo modo confert dominia",
+   "at": [
+    [
+     "t",
+     499,
+     506
+    ]
+   ],
+   "otherPassage": "ratione, quia nõ est dominium, nisi à Deo, Deus autem nullo modo conferret dominia",
+   "otherReadings": [
+    [
+     "t",
+     499,
+     "conferret "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 643",
+   "otherLink": "https://archive.org/details/ARes14206/page/n342/mode/1up"
+  },
+  {
+   "id": "c88.0018",
+   "unit": "VIII.4",
+   "type": "changed after 1588",
+   "content": "1588: “ipse &” for “& ipse” (col. 643). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Vespasiano vel patri vel filio suauissimis Imperatoribus, & ipse Domitiano crudelissimo, & ne per singulos",
+   "at": [
+    [
+     "t",
+     503,
+     509
+    ]
+   ],
+   "otherPassage": "Vespasiano vel patri vel filio suauissimis Imperatoribus, ipse & Domitiano crudelissimo, & ne per singulos",
+   "otherReadings": [
+    [
+     "t",
+     503,
+     "ipse & "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 643",
+   "otherLink": "https://archive.org/details/ARes14206/page/n342/mode/1up"
+  },
+  {
+   "id": "c88.0019",
+   "unit": "VIII.7",
+   "type": "changed after 1588",
+   "content": "1588: “quo” for “quod” (col. 644). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "victoriam hostibus eorũ, sed non propterea eo ipso quod peccant, ius regni amiserunt. Ad TERTIVM",
+   "at": [
+    [
+     "t",
+     168,
+     172
+    ]
+   ],
+   "otherPassage": "victoriam hostibus eorum, sed non propterea eo ipso, quo peccant, ius regni amiserunt. Ad TERTIVM",
+   "otherReadings": [
+    [
+     "t",
+     168,
+     "quo "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 644",
+   "otherLink": "https://archive.org/details/ARes14206/page/n342/mode/1up"
+  },
+  {
+   "id": "c88.0020",
+   "unit": "IX.3",
+   "type": "changed after 1588",
+   "content": "1588: “diuinam” for “dominã” (col. 645). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "præuaricari grauissimã legem ciuilẽ, quàm leuissimam dominã. vt illã de non mentiendo officiosè; at",
+   "at": [
+    [
+     "t",
+     544,
+     550
+    ]
+   ],
+   "otherPassage": "præuaricari grauissimam legem ciuilem, quàm leuissimam diuinam, vt illam de nõ mentiendo officiosè; at",
+   "otherReadings": [
+    [
+     "t",
+     544,
+     "diuinam "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 645",
+   "otherLink": "https://archive.org/details/ARes14206/page/n343/mode/1up"
+  },
+  {
+   "id": "c88.0021",
+   "unit": "X.2",
+   "type": "dropped after 1588",
+   "content": "1588: “est” (col. 646). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "quando Princeps est sapiens, & populus exiguus: tamen absolutè necesse est, populum",
+   "otherPassage": "quando Princeps est sapiens, & populus est exiguus; tamen absolutè necesse est, populum",
+   "otherReadings": [
+    [
+     "t",
+     845,
+     "est "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 646",
+   "otherLink": "https://archive.org/details/ARes14206/page/n343/mode/1up"
+  },
+  {
+   "id": "c88.0022",
+   "unit": "X.3",
+   "type": "changed after 1588",
+   "content": "1588: “3” for “1” (col. 646). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Aristot. libro 1. polit. c. 11. Et probatur Primo, quia facilius est inuenire vnum vel duos",
+   "at": [
+    [
+     "t",
+     140,
+     141
+    ]
+   ],
+   "otherPassage": "Aristot. lib. 3. polit. cap. 11. Et probatur Primo, quia facilius est inuenire vnum vel duos",
+   "otherReadings": [
+    [
+     "t",
+     140,
+     "3 "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 646",
+   "otherLink": "https://archive.org/details/ARes14206/page/n343/mode/1up"
+  },
+  {
+   "id": "c88.0023",
+   "unit": "XI.2",
+   "type": "changed after 1588",
+   "content": "1588: “Probatur Primo, obligatio vel est essentia, vel ꝓpria passio” for “Probant Primo, vis obligatiua est de essentia legis, vt dictum est li. 4. de Pontifice, c. 16. & obligare est effectꝰ necessariꝰ” (col. 648). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "videre, si diuina esset quomodo obligaret Probant Primo, vis obligatiua est de essentia legis, vt dictum est li. 4. de Pontifice, c. 16. & obligare est effectꝰ necessariꝰ legis, ergo omnis lex & à",
+   "at": [
+    [
+     "t",
+     0,
+     128
+    ]
+   ],
+   "otherPassage": "videre, si diuina esset, quomodo obligaret. Probatur Primo, obligatio vel est essentia, vel ꝓpria passio legis, ergo omnis lex & à",
+   "otherReadings": [
+    [
+     "t",
+     0,
+     "Probatur Primo, obligatio vel est essentia, vel ꝓpria passio "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 648",
+   "otherLink": "https://archive.org/details/ARes14206/page/n344/mode/1up"
+  },
+  {
+   "id": "c88.0024",
+   "unit": "XI.6",
+   "type": "changed after 1588",
+   "content": "1588: “obligat” for “obligamur” (col. 649). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "peccati, superfluæ sunt leges. nam æquè obligamur ante legem acpost legem ad id fugiendum, quod natura",
+   "at": [
+    [
+     "t",
+     113,
+     122
+    ]
+   ],
+   "otherPassage": "peccati, superfluae sunt leges. nam aequè obligat ante legem ac post legem ad id fugiendum, quod natura",
+   "otherReadings": [
+    [
+     "t",
+     113,
+     "obligat "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 649",
+   "otherLink": "https://archive.org/details/ARes14206/page/n345/mode/1up"
+  },
+  {
+   "id": "c88.0025",
+   "unit": "XI.7",
+   "type": "changed after 1588",
+   "content": "1588: “positiua” for “posita” (col. 650). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "QVARTO, lex diuina posita ideo obligat ad peccatum, quia constituit",
+   "at": [
+    [
+     "t",
+     19,
+     25
+    ]
+   ],
+   "otherPassage": "QVARTO, lex diuina positiua ideo obligat adpeccatum, quia constituit",
+   "otherReadings": [
+    [
+     "t",
+     19,
+     "positiua "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 650",
+   "otherLink": "https://archive.org/details/ARes14206/page/n345/mode/1up"
+  },
+  {
+   "id": "c88.0026",
+   "unit": "XI.7",
+   "type": "changed after 1588",
+   "content": "1588: “antea” for “ante” (col. 650). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "actum, quem præcipit in genere virtutis cum ante non esset: nam si Iudæus non ex contemptu, sed ex",
+   "at": [
+    [
+     "t",
+     113,
+     117
+    ]
+   ],
+   "otherPassage": "actum, quẽ præcipit in genere virtutis, cùm antea non esset; nam si Iudæus non ex contemptu, sed ex",
+   "otherReadings": [
+    [
+     "t",
+     113,
+     "antea "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 650",
+   "otherLink": "https://archive.org/details/ARes14206/page/n345/mode/1up"
+  },
+  {
+   "id": "c88.0027",
+   "unit": "XI.7",
+   "type": "added after 1588",
+   "content": "1588 has not “formaliter” (col. 650). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "sine dubio peccasset, non autẽ peccasset formaliter contra obedientiam, quia non ex contemptu",
+   "at": [
+    [
+     "t",
+     278,
+     288
+    ]
+   ],
+   "otherPassage": "sine dubio peccasset, non aũt peccasset contra obediẽtiam, quia non ex contẽptu",
+   "otherPages": "Ingolstadt 1588, col. 650",
+   "otherLink": "https://archive.org/details/ARes14206/page/n345/mode/1up"
+  },
+  {
+   "id": "c88.0028",
+   "unit": "XI.14",
+   "type": "added after 1588",
+   "content": "1588 has not “& tamẽ lex politica similiter perimpossibile extaret aliqua, illa” (col. 652). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "rerũ natura, & tamẽ lex politica similiter perimpossibile extaret aliqua, illa obligaret in conscientia & eius pręuaricatio",
+   "at": [
+    [
+     "t",
+     603,
+     668
+    ]
+   ],
+   "otherPassage": "rerum natura, lex politica obligaret in conscientia, & eius praeuaricatio",
+   "otherPages": "Ingolstadt 1588, col. 652",
+   "otherLink": "https://archive.org/details/ARes14206/page/n346/mode/1up"
+  },
+  {
+   "id": "c88.0029",
+   "unit": "XI.16",
+   "type": "added after 1588",
+   "content": "1588 has not “lex” (col. 652). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "statuta est; in tali enim casu lex desinit esse lex, & proinde etiam",
+   "at": [
+    [
+     "t",
+     188,
+     191
+    ]
+   ],
+   "otherPassage": "statuta est; in tali enim casu desinit esse lex, & proinde etiã",
+   "otherPages": "Ingolstadt 1588, col. 652",
+   "otherLink": "https://archive.org/details/ARes14206/page/n346/mode/1up"
+  },
+  {
+   "id": "c88.0030",
+   "unit": "XI.16",
+   "type": "dropped after 1588",
+   "content": "1588: “&” (col. 652). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "obligare. Vide quæ diximus in lib de Pontifice præterea Ioannẽ Driedonem in 3. lib de",
+   "otherPassage": "obligare. Vide quae diximus in lib. 4. de Pontifice; & praeterea Ioannem Driedonem in 3. lib. de",
+   "otherReadings": [
+    [
+     "t",
+     278,
+     "& "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 652",
+   "otherLink": "https://archive.org/details/ARes14206/page/n346/mode/1up"
+  },
+  {
+   "id": "c88.0031",
+   "unit": "XI.16",
+   "type": "changed after 1588",
+   "content": "1588: “quodlibeto” for “quod libero” (col. 652). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "in 3. lib de libertate Christiana; Adrianum quod libero Franciscum Victoriam in relectione de potestate",
+   "at": [
+    [
+     "t",
+     348,
+     359
+    ]
+   ],
+   "otherPassage": "in 3. lib. de libertate Christiana; Adrianum quodlibeto 6. Franciscum Victoriam in relectione de potestate",
+   "otherReadings": [
+    [
+     "t",
+     348,
+     "quodlibeto "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 652",
+   "otherLink": "https://archive.org/details/ARes14206/page/n346/mode/1up"
+  },
+  {
+   "id": "c88.0032",
+   "unit": "XII.3",
+   "type": "added after 1588",
+   "content": "1588 has not “ea” (col. 653). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "me cędis? Quo exemplo docuit, quemadmodum ea præcepta intelligenda sint",
+   "at": [
+    [
+     "t",
+     513,
+     515
+    ]
+   ],
+   "otherPassage": "me cædis? Quo exemplo docuit, quemadmodum præcepta intelligenda sint.",
+   "otherPages": "Ingolstadt 1588, col. 653",
+   "otherLink": "https://archive.org/details/ARes14206/page/n347/mode/1up"
+  },
+  {
+   "id": "c88.0033",
+   "unit": "XIII.4",
+   "type": "changed after 1588",
+   "content": "1588: “corpus inficere” for “inficere corpus” (col. 654). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "vel arbori, & medicus amputat membra quæ totum inficere corpus possent",
+   "at": [
+    [
+     "t",
+     396,
+     411
+    ]
+   ],
+   "otherPassage": "vel arbori, & medicus amputat membra, quae totum corpus inficere possent.",
+   "otherReadings": [
+    [
+     "t",
+     396,
+     "corpus inficere "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 654",
+   "otherLink": "https://archive.org/details/ARes14206/page/n347/mode/1up"
+  },
+  {
+   "id": "c88.0034",
+   "unit": "XIV.4",
+   "type": "changed after 1588",
+   "content": "1588: “militibus” for “mulieribus” (col. 656). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "conuenire inter se, quod absurdissimum fuisset Respondet aliter Erasmus, hæc dici mulieribus non vt ea seruantes bene viuerent, sed",
+   "at": [
+    [
+     "t",
+     368,
+     378
+    ]
+   ],
+   "otherPassage": "conuenire inter se, quod absurdissimum fuisset. Respondet aliter Erasmus, hæc dici militibus, non vt ea seruãtes bene viuerent, sed",
+   "otherReadings": [
+    [
+     "t",
+     368,
+     "militibus "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 656",
+   "otherLink": "https://archive.org/details/ARes14206/page/n348/mode/1up"
+  },
+  {
+   "id": "c88.0035",
+   "unit": "XIV.6",
+   "type": "changed after 1588",
+   "content": "1588: “esse opus” for “opus esse” (col. 657). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "non habenti, ei qui habet duas opus esse consilij & supererogationis, alioqui nou vocaret turbas",
+   "at": [
+    [
+     "t",
+     415,
+     424
+    ]
+   ],
+   "otherPassage": "non habenti, ei qui habet duas, esse opus consilij, & supererogationis, alioqui non vocaret turbas",
+   "otherReadings": [
+    [
+     "t",
+     415,
+     "esse opus "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 657",
+   "otherLink": "https://archive.org/details/ARes14206/page/n349/mode/1up"
+  },
+  {
+   "id": "c88.0036",
+   "unit": "XIV.12",
+   "type": "changed after 1588",
+   "content": "1588: “generibus suppliciorum” for “suppliciorum generibus” (col. 658). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "internis hostibus pacis, eos necando variis suppliciorum generibus, ergo etiam licebit bello",
+   "at": [
+    [
+     "t",
+     105,
+     127
+    ]
+   ],
+   "otherPassage": "internis hostibus pacis, eos necando variis generibus suppliciorum, ergo etiam licebit bello",
+   "otherReadings": [
+    [
+     "t",
+     105,
+     "generibus suppliciorum "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 658",
+   "otherLink": "https://archive.org/details/ARes14206/page/n349/mode/1up"
+  },
+  {
+   "id": "c88.0037",
+   "unit": "XIV.17",
+   "type": "changed after 1588",
+   "content": "1588: “præliantur” for “prædicantur” (col. 659). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "At vero Christi milites, inquit, securi prædicantur prælia Domini sui nequaquam metuẽtes, aut",
+   "at": [
+    [
+     "t",
+     257,
+     268
+    ]
+   ],
+   "otherPassage": "At verò Christi milites, inquit, securi præliantur prælia Domini sui, nequaquam metuentes, aut",
+   "otherReadings": [
+    [
+     "t",
+     257,
+     "præliantur "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 659",
+   "otherLink": "https://archive.org/details/ARes14206/page/n350/mode/1up"
+  },
+  {
+   "id": "c88.0038",
+   "unit": "XIV.17",
+   "type": "dropped after 1588",
+   "content": "1588: “nece” (col. 659). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "de hostium cæde peccatum, aut de sua periculum, quandoquidem mors pro Christo vel",
+   "otherPassage": "de hostium caede peccatum, aut de sua nece periculum, quandoquidem mors proChristo vel",
+   "otherReadings": [
+    [
+     "t",
+     349,
+     "nece "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 659",
+   "otherLink": "https://archive.org/details/ARes14206/page/n350/mode/1up"
+  },
+  {
+   "id": "c88.0039",
+   "unit": "XIV.37",
+   "type": "changed after 1588",
+   "content": "1588: “pugnare” for “repugnare” (col. 663). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "Christianus sum, mihi repugnare non licet Respondeo, non satis fideliter verba S. Martini Erasmus",
+   "at": [
+    [
+     "t",
+     162,
+     171
+    ]
+   ],
+   "otherPassage": "Christianus sum, mihi pugnare non licet. RESPONDEO, non satis fideliter verba S. Martini Erasmus",
+   "otherReadings": [
+    [
+     "t",
+     162,
+     "pugnare "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 663",
+   "otherLink": "https://archive.org/details/ARes14206/page/n352/mode/1up"
+  },
+  {
+   "id": "c88.0040",
+   "unit": "XIV.38",
+   "type": "added after 1588",
+   "content": "1588 has not “205. ulias” (col. 664). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "pulset auctoris. Et eidem Bonifacio scribit epist. 205. ulias Alij pro vobis orando pugnant contra",
+   "at": [
+    [
+     "t",
+     753,
+     763
+    ]
+   ],
+   "otherPassage": "pulset auctoris. Et eidem Bonifacio scribit epistola 207. Alij pro vobis orando pugnant contra",
+   "otherPages": "Ingolstadt 1588, col. 664",
+   "otherLink": "https://archive.org/details/ARes14206/page/n352/mode/1up"
+  },
+  {
+   "id": "c88.0041",
+   "unit": "XV.2",
+   "type": "changed after 1588",
+   "content": "1588: “solùm” for “solam” (col. 665). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "offensiuum; nam defendere se vnicuiq; licet nõ solam principi, sed etiam priuato; at indicere",
+   "at": [
+    [
+     "t",
+     531,
+     536
+    ]
+   ],
+   "otherPassage": "offensiuum; nam defendere se vnicuique licet, non solùm principi, sed etiam priuato, at indicere",
+   "otherReadings": [
+    [
+     "t",
+     531,
+     "solùm "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 665",
+   "otherLink": "https://archive.org/details/ARes14206/page/n353/mode/1up"
+  },
+  {
+   "id": "c88.0042",
+   "unit": "XV.11",
+   "type": "changed after 1588",
+   "content": "1588: “esse proditorem” for “proditorem esse” (col. 667). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "infertur, vt cum dicunt aliquem proditorem esse vel hostem, etiamsi cõtrarium nouerint esse",
+   "at": [
+    [
+     "t",
+     593,
+     608
+    ]
+   ],
+   "otherPassage": "infertur, vt cùm dicunt aliquem esse proditorem vel hostem, etiamsi contrarium nouerint esse",
+   "otherReadings": [
+    [
+     "t",
+     593,
+     "esse proditorem "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 667",
+   "otherLink": "https://archive.org/details/ARes14206/page/n354/mode/1up"
+  },
+  {
+   "id": "c88.0043",
+   "unit": "XV.13",
+   "type": "changed after 1588",
+   "content": "1588: “dicitur” for “dicunt” (col. 668). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "de tregua, & pace, vbi sic dicunt Innouamus, vt Presbyteri, Monachi, conuersi, peregrini",
+   "at": [
+    [
+     "t",
+     137,
+     143
+    ]
+   ],
+   "otherPassage": "de tregua, & pace, vbi sic dicitur; Innouamus, vt Presbyteri, Monachi, conuersi, peregrini",
+   "otherReadings": [
+    [
+     "t",
+     137,
+     "dicitur "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 668",
+   "otherLink": "https://archive.org/details/ARes14206/page/n354/mode/1up"
+  },
+  {
+   "id": "c88.0044",
+   "unit": "XV.14",
+   "type": "changed after 1588",
+   "content": "1588: “accidens occidãtur” for “occidens accidantur” (col. 668). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "possunt, nisi forte casu & per occidens accidantur: vt cum miles iaculatur in",
+   "at": [
+    [
+     "t",
+     203,
+     222
+    ]
+   ],
+   "otherPassage": "possunt, nisi fortè casu & per accidens occidãtur; vt cùm miles iaculatur in",
+   "otherReadings": [
+    [
+     "t",
+     203,
+     "accidens occidãtur "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 668",
+   "otherLink": "https://archive.org/details/ARes14206/page/n354/mode/1up"
+  },
+  {
+   "id": "c88.0045",
+   "unit": "XVIII.4",
+   "type": "added after 1588",
+   "content": "1588 has not “Rex” (col. 673). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "& templa idolorum destruendo: sicut seruiuit Rex Iosias, talia & ipse faciendo: sicut",
+   "at": [
+    [
+     "t",
+     324,
+     327
+    ]
+   ],
+   "otherPassage": "& templa idolorum destruendo: sicut seruiuit Iosias, talia & ipse faciendo: sicut",
+   "otherPages": "Ingolstadt 1588, col. 673",
+   "otherLink": "https://archive.org/details/ARes14206/page/n357/mode/1up"
+  },
+  {
+   "id": "c88.0046",
+   "unit": "XVIII.13",
+   "type": "changed after 1588",
+   "content": "1588: “vera non est” for “nõ est vera” (col. 675). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "omnium periculosissima: nam fides nõ est vera nisi vna Ephes.4. Vna fides, ergo",
+   "at": [
+    [
+     "t",
+     184,
+     195
+    ]
+   ],
+   "otherPassage": "omnium periculosissima; nam fides vera non est, nisi vna, Ephes. 4. Vna fides, ergo",
+   "otherReadings": [
+    [
+     "t",
+     184,
+     "vera non est "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 675",
+   "otherLink": "https://archive.org/details/ARes14206/page/n358/mode/1up"
+  },
+  {
+   "id": "c88.0047",
+   "unit": "XVIII.13",
+   "type": "changed after 1588",
+   "content": "1588: “sequenti” for “secunda” (col. 675). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "fidei se adiunxerunt. argumenta soluentur in secunda quæstione",
+   "at": [
+    [
+     "t",
+     607,
+     614
+    ]
+   ],
+   "otherPassage": "fidei se adiunxerunt.argumenta soluentur in sequenti Quaestione.",
+   "otherReadings": [
+    [
+     "t",
+     607,
+     "sequenti "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 675",
+   "otherLink": "https://archive.org/details/ARes14206/page/n358/mode/1up"
+  },
+  {
+   "id": "c88.0048",
+   "unit": "XIX.4",
+   "type": "changed after 1588",
+   "content": "1588: “illam fidem” for “fidem illam” (col. 676). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "si in Symbolo nobiscum cõuenirent: nã præter fidem illam requiritur subiectio ad legitimum caput Ecclesiæ",
+   "at": [
+    [
+     "t",
+     161,
+     172
+    ]
+   ],
+   "otherPassage": "si in Symbolo nobiscum conuenirent; nam præter illam fidem requiritur subiectio ad legitimũ caput Ecclesiæ",
+   "otherReadings": [
+    [
+     "t",
+     161,
+     "illam fidem "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 676",
+   "otherLink": "https://archive.org/details/ARes14206/page/n358/mode/1up"
+  },
+  {
+   "id": "c88.0049",
+   "unit": "XIX.6",
+   "type": "changed after 1588",
+   "content": "1588: “omnia alia” for “alia omnia” (col. 676). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "non solum fidei Symbolum, sed etiã alia omnia dogmata fidei; licet minuta videantur, inuiolata",
+   "at": [
+    [
+     "t",
+     75,
+     85
+    ]
+   ],
+   "otherPassage": "non solùm fidei Symbolum, sed etiam omnia alia dogmata fidei, licet minuta videantur, inuiolata",
+   "otherReadings": [
+    [
+     "t",
+     75,
+     "omnia alia "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 676",
+   "otherLink": "https://archive.org/details/ARes14206/page/n358/mode/1up"
+  },
+  {
+   "id": "c88.0050",
+   "unit": "XIX.11",
+   "type": "changed after 1588",
+   "content": "1588: “vel” for “&” (col. 678). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "deducit eos, qui hostiliter insectãtur Catholicos & Lutheranos, non esse de Ecclesia, sed",
+   "at": [
+    [
+     "t",
+     280,
+     281
+    ]
+   ],
+   "otherPassage": "deducit eos, qui hostiliter insectantur Catholicos, vel Lutheranos, nõ esse de Ecclesia, sed",
+   "otherReadings": [
+    [
+     "t",
+     280,
+     "vel "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 678",
+   "otherLink": "https://archive.org/details/ARes14206/page/n359/mode/1up"
+  },
+  {
+   "id": "c88.0051",
+   "unit": "XX.7",
+   "type": "changed after 1588",
+   "content": "1588: “exstent” for “essent” (col. 680). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "argumentum huius rei, quod nulli ferè essent libri veterum hęreticorum: quomodo enim euanerunt",
+   "at": [
+    [
+     "t",
+     55,
+     61
+    ]
+   ],
+   "otherPassage": "argumentum huius rei, quòd nulli ferè exstent libri veterum hæreticorum. quomodo enim euanuerunt",
+   "otherReadings": [
+    [
+     "t",
+     55,
+     "exstent "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 680",
+   "otherLink": "https://archive.org/details/ARes14206/page/n360/mode/1up"
+  },
+  {
+   "id": "c88.0052",
+   "unit": "XX.11",
+   "type": "changed after 1588",
+   "content": "1588: “viua” for “vna” (col. 681). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "Deniq; experientia idem docet: nam Ioannes Vviclefus vna voce paucissimos peruertit; docuit enim solùm in",
+   "at": [
+    [
+     "t",
+     659,
+     662
+    ]
+   ],
+   "otherPassage": "DENIQVE, experientia idem docet; nam Ioannes VViclefus viua voce paucissimos peruertit; docuit enim solùm in",
+   "otherReadings": [
+    [
+     "t",
+     659,
+     "viua "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 681",
+   "otherLink": "https://archive.org/details/ARes14206/page/n361/mode/1up"
+  },
+  {
+   "id": "c88.0053",
+   "unit": "XX.18",
+   "type": "dropped after 1588",
+   "content": "1588: “illi” (col. 682). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "libros permitti, quia hæreses illæ sunt extinctæ, & libri prosunt propter antiquitatem. Argumentum Secundum. ex",
+   "otherPassage": "libros permitti, quia haereses illae sunt extinctae, & libri illi prosunt propter antiquitatem. Argumentum SECVNDVM. ex",
+   "otherReadings": [
+    [
+     "t",
+     121,
+     "illi "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 682",
+   "otherLink": "https://archive.org/details/ARes14206/page/n361/mode/1up"
+  },
+  {
+   "id": "c88.0054",
+   "unit": "XX.18",
+   "type": "changed after 1588",
+   "content": "1588: “interpretetur” for “interpretatur” (col. 682). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Si quis futura prædicat vel Scripturas interpretatur aut verbo, aut scripto, nolite reijcere",
+   "at": [
+    [
+     "t",
+     329,
+     342
+    ]
+   ],
+   "otherPassage": "Si quis futura prædicat, vel Scripturas interpretetur, aut verbo, aut scripto, nolite reiicere",
+   "otherReadings": [
+    [
+     "t",
+     329,
+     "interpretetur "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 682",
+   "otherLink": "https://archive.org/details/ARes14206/page/n361/mode/1up"
+  },
+  {
+   "id": "c88.0055",
+   "unit": "XXI.10",
+   "type": "changed after 1588",
+   "content": "1588: “quia hoc decere” for “quod hoc docere” (col. 686). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "hoc non mereri putaret, sed tũ quod hoc docere Ecclesiæ mansuetudinem existimabat, tum",
+   "at": [
+    [
+     "t",
+     251,
+     266
+    ]
+   ],
+   "otherPassage": "hoc non mereri putaret, sed tum quia hoc decere Ecclesiæ mansuetudinem existimabat, tum",
+   "otherReadings": [
+    [
+     "t",
+     251,
+     "quia hoc decere "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 686",
+   "otherLink": "https://archive.org/details/ARes14206/page/n363/mode/1up"
+  },
+  {
+   "id": "c88.0056",
+   "unit": "XXI.12",
+   "type": "dropped after 1588",
+   "content": "1588: “quia” (col. 686). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Videtis, inquit, à Mose, & Phinee & Helia, & Machario similia esse facta, ab omnibus",
+   "otherPassage": "Videtis, inquit, à Mose, & Phinee, & Helia, & Machario similia esse facta, quia ab omnibus",
+   "otherReadings": [
+    [
+     "t",
+     827,
+     "quia "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 686",
+   "otherLink": "https://archive.org/details/ARes14206/page/n363/mode/1up"
+  },
+  {
+   "id": "c88.0057",
+   "unit": "XXII.1",
+   "type": "changed after 1588",
+   "content": "1588: “videtur” for “videretur” (col. 688). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "huc nullum combussit hereticum: ergo non videretur esse voluntas Spiritus, vt comburantur. Respondeo",
+   "at": [
+    [
+     "t",
+     189,
+     198
+    ]
+   ],
+   "otherPassage": "huc nullum combussit hæreticum; ergo non videtur esse voluntas spiritus, vt comburantur.",
+   "otherReadings": [
+    [
+     "t",
+     189,
+     "videtur "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 688",
+   "otherLink": "https://archive.org/details/ARes14206/page/n364/mode/1up"
+  },
+  {
+   "id": "c88.0058",
+   "unit": "XXII.3",
+   "type": "changed after 1588",
+   "content": "1588: “Antoninus” for “Antonius” (col. 689). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "socios conuertisset. Scribit rem totam B Antonius 3. par. tit cap. 1. §. 4. historiæ",
+   "at": [
+    [
+     "t",
+     309,
+     317
+    ]
+   ],
+   "otherPassage": "socios conuertisset. Scribit rem totam B. Antoninus 3. parte, tit. 19. cap. 1. parag . 4. historiæ",
+   "otherReadings": [
+    [
+     "t",
+     309,
+     "Antoninus "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 689",
+   "otherLink": "https://archive.org/details/ARes14206/page/n365/mode/1up"
+  },
+  {
+   "id": "c88.0059",
+   "unit": "XXII.6",
+   "type": "dropped after 1588",
+   "content": "1588: “suas” (col. 689). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "ex Isa. 2. Conflabunt gladios suos in vomeres, & lanceas in falces. Respondeo, non est ad",
+   "otherPassage": "ex Isa. 2. Conflabunt gladios suos in vomeres, & lanceas suas in falces. RESPONDEO, non est ad",
+   "otherReadings": [
+    [
+     "t",
+     77,
+     "suas "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 689",
+   "otherLink": "https://archive.org/details/ARes14206/page/n365/mode/1up"
+  },
+  {
+   "id": "c88.0060",
+   "unit": "XXII.7",
+   "type": "dropped after 1588",
+   "content": "1588: “enim” (col. 690). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "neq; nocebunt in omni Ecclesia; tametsi hæretici videntur Ecclesiæ nocere, tamen re",
+   "otherPassage": "neque nocebunt in omni Ecclesia; tametsi enim hæretici videntur Ecclesiæ nocere, tamen re",
+   "otherReadings": [
+    [
+     "t",
+     656,
+     "enim "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 690",
+   "otherLink": "https://archive.org/details/ARes14206/page/n365/mode/1up"
+  },
+  {
+   "id": "c88.0061",
+   "unit": "XXII.11",
+   "type": "changed after 1588",
+   "content": "1588: “comburere” for “comburi” (col. 691). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Argumentum Nonum. Luc. 11. Discipulis cupientibus comburi Samaritas, Dominus ait: Nescitis cuius spiritus",
+   "at": [
+    [
+     "t",
+     50,
+     57
+    ]
+   ],
+   "otherPassage": "Argumentum Nonum. Lucæ 11. Discipulis cupientibus comburere Samaritas, Dominus ait: Nescitis cuius spiritus",
+   "otherReadings": [
+    [
+     "t",
+     50,
+     "comburere "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 691",
+   "otherLink": "https://archive.org/details/ARes14206/page/n366/mode/1up"
+  },
+  {
+   "id": "c88.0062",
+   "unit": "XXII.11",
+   "type": "changed after 1588",
+   "content": "1588: “1” for “2” (col. 691). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "tradidit fornicarium Satanæ in interitum carnis Cor. 5. vt omittam Mosen, Phinees, Heliam, Matthiam, & alios",
+   "at": [
+    [
+     "t",
+     849,
+     850
+    ]
+   ],
+   "otherPassage": "tradidit fornicarium Satanae in interitum carnis. 1. Corinth. 5. vt omittam Mosem, Phinees, Heliam, Mathathiam, & alios",
+   "otherReadings": [
+    [
+     "t",
+     849,
+     "1 "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 691",
+   "otherLink": "https://archive.org/details/ARes14206/page/n366/mode/1up"
+  },
+  {
+   "id": "c88.0063",
+   "unit": "XXII.14",
+   "type": "changed after 1588",
+   "content": "1588: “possunt” for “potest” (col. 692). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "procul dubio extirpãdi: si autem non potest quia vel non sunt satis noti",
+   "at": [
+    [
+     "t",
+     386,
+     392
+    ]
+   ],
+   "otherPassage": "procul dubio extirpandi: si autem non possunt, quia vel non sunt satis noti",
+   "otherReadings": [
+    [
+     "t",
+     386,
+     "possunt "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 692",
+   "otherLink": "https://archive.org/details/ARes14206/page/n366/mode/1up"
+  },
+  {
+   "id": "c88.0064",
+   "unit": "XXII.14",
+   "type": "dropped after 1588",
+   "content": "1588: “ex” (col. 692). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "& periculum est ne si eos bello aggrediamur plures ex nobis cadant, quàm illis, tunc quiescendum est. Ita respondet August. li. 3. contra epist. Parmen. c. 2. hunc locum explicans sibi à Donatistis obiectũ. Neq; aliud Chrysostomus docet, vt patet ex his verbis: Dominus, inquit, prohibet",
+   "otherPassage": "& periculum est ne si eos bello aggrediamur, plures ex nobis ʔadant quàm ex illis, tunc quiescendum est. Ita respondet Augustinus lib. 3. contra epistolam Parmen. cap. 2. hunc locum explicans sibi à Donatistis obiectum. Neque aliud Chrysostomus docet, vt patet ex his verbis: Dominus, inquit, prohibet",
+   "otherReadings": [
+    [
+     "t",
+     580,
+     "ex "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 692",
+   "otherLink": "https://archive.org/details/ARes14206/page/n366/mode/1up"
+  },
+  {
+   "id": "c88.0065",
+   "unit": "XXII.15",
+   "type": "dropped after 1588",
+   "content": "1588: “qui” (col. 692). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "cuius rei figuram habemus in Dauid quousque vixit, nũquam occidi voluit Semei, qui",
+   "otherPassage": "cuius rei figuram habemus in Dauid, qui quousq; vixit, nunquam occidi voluit Semei, qui",
+   "otherReadings": [
+    [
+     "t",
+     471,
+     "qui "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 692",
+   "otherLink": "https://archive.org/details/ARes14206/page/n366/mode/1up"
+  },
+  {
+   "id": "c88.0066",
+   "unit": "XXII.15",
+   "type": "changed after 1588",
+   "content": "1588: “tamen” for “tantũ” (col. 692). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "dixerat, sed tantũ in morte præcepit Salomoni, vt ipse peccatum illud non relinqueret inultum. 3. Reg",
+   "at": [
+    [
+     "t",
+     542,
+     547
+    ]
+   ],
+   "otherPassage": "dixerat, sed tamen in morte præcepit Salomoni, vt ipse peccatum illud non relinqueret inultum, 3. Reg.",
+   "otherReadings": [
+    [
+     "t",
+     542,
+     "tamen "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 692",
+   "otherLink": "https://archive.org/details/ARes14206/page/n366/mode/1up"
+  },
+  {
+   "id": "c88.0067",
+   "unit": "XXII.22",
+   "type": "changed after 1588",
+   "content": "1588: “exigit” for “erigit” (col. 694). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "impedit, quin homines male agentes puniantur immò potius erigit vt puniãtur: nam si liberum est credere, & non credere, ergo potuit credere &",
+   "at": [
+    [
+     "t",
+     758,
+     764
+    ]
+   ],
+   "otherPassage": "impedit, quin homines malè agentes puniantur, im̃ò potius exigit vt puniantur; nam si liberũ est credere, & non credere, ergo potuit credere &",
+   "otherReadings": [
+    [
+     "t",
+     758,
+     "exigit "
+    ]
+   ],
+   "otherPages": "Ingolstadt 1588, col. 694",
+   "otherLink": "https://archive.org/details/ARes14206/page/n367/mode/1up"
+  }
+ ]
+}

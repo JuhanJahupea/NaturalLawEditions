@@ -27,7 +27,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The 26 glosses were not checked by hand. Six sources abbreviated in the text ("HOR.", "JUV.") were put back after the merge by `hoc_gloss.py`.
 - `tools/link_editions.py` was not run.
 
-## Suárez, *De legibus* 1612, *Defensio fidei* 1613, *De triplici virtute* 1621 (versions 1.2, 1.3, 1.3, 2026-12-23)
+## Suárez, *De legibus* 1612, *Defensio fidei* 1613, *De triplici virtute* 1621 (versions 1.3, 1.4, 2026-12-24; 1.5, 2026-12-31)
 
 - The English layer is the Carnegie translation (1944) as Liberty Fund prints it (OLL XML, ed. Pink 2015, with his silent corrections). The Lyon print of *De triplici virtute* is the Latin base; Carnegie translated the Coimbra print of the same year. A difference between the two prints can show as a translation flag.
 - The alignment is by machine. 30 groups drawn at random were right. *De legibus* II.6.19–24 and II.14.18–19, where Carnegie divides and joins §§, are aligned across each run. Lect.3 of *De triplici virtute* has no English: the translation leaves it out.
@@ -278,17 +278,21 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Bayle's sources (Augustine's letters, the Fathers, Maimbourg, the controversy of the 1680s) are not in the collection. Locke's *Epistola de tolerantia* (1689) is not in the collection either.
 - `tools/link_editions.py` was not run (see the entry below). The `dating` headers of the two Barbeyrac tables were set by `tools/source_dating.py` alone.
 
-## Bellarmine, *De laicis* 1620 and *Tractatus de potestate summi pontificis* 1610 (version 1.0, 2026-12-22)
+## Bellarmine, *De laicis* 1620 and *Tractatus de potestate summi pontificis* 1610 (versions 1.2 and 1.1, 2026-12-31)
 
 - *De officio primario summi pontificis* (the memorandum to Clement VIII) is not done. Liberty Fund prints it from Le Bachelet's *Auctarium Bellarminianum* (Paris 1913). No scan is on archive.org; Gallica and HathiTrust refuse this session.
-- *De laicis* rests on Paris 1620. It lacks the passages Bellarmine added by hand in 1608 to his copy of Venice 1599 (APUG 1363–1366). Tutino's English carries them. Four are flagged as additions (III.8, XI.11, XX.18, XXII.19). Shorter handwritten changes she does not mark are not found.
-- Letters lost at the cut edge of the Paris scan were supplied from Ingolstadt 1588 where the visible letters agree (87 corrections). Bellarmine revised the text after 1588; a supplied letter rests on that agreement. 34 marks of doubt remain.
+- *De laicis* rests on Paris 1620. It lacks the passages Bellarmine added by hand in 1608 to his copy of Venice 1599 (APUG 1363–1366). Tutino's English carries them. Four are flagged as additions (III.8, XI.11, XX.18, XXII.19); `changes-1870` gives them as added by Bellarmine in 1608. Shorter handwritten changes are not marked as such: where Vivès differs, `changes-1870` gives the item as changed, added or dropped in Vivès.
+- Letters lost at the cut edge of the Paris scan were supplied from Ingolstadt 1588 (87 corrections). No other copy of Paris 1620 tom. II is on archive.org. Checked against Venice 1599 (`bub_gb_qJrRFGGyVPcC`): 37 confirmed by both OCRs, 38 by Claude Opus's reading, 5 differ in spelling, 6 not matched, 1 not found. They stay as supplied. The 34 marks of doubt are supplied as Venice 1599 prints the place (1.2).
 - The archive.org OCR of the Paris copy is very poor (shingle median 0.19). The *De laicis* pages rest on the two readings.
 - The Hebrew of coll. 507–508 is set left to right in the print. The transcription reverses it. The print's order is not kept.
-- English alignment: the unit boundaries were moved by machine to the English paragraph starts. Known misalignments: *Tractatus* III.13; *De laicis* XIX.3, XXII.14, XXII.21. Tutino translates the Vivès text (Paris 1870–1874), not the prints of 1610 and 1620; the two were not compared.
-- Reuse: 11 rows of the *Tractatus* against *De laicis* are verses of Scripture both works quote. They were set to possible by hand (`review.edit`). The incoming rows from Suárez and Grotius hold more such verses, left as the second reader marked them (most possible).
+- English alignment: the unit boundaries were moved by machine to the English paragraph starts. The four known misalignments (*Tractatus* III.13; *De laicis* XIX.3, XXII.14, XXII.21) are set by hand (1.2, 1.1); others may remain. Tutino translates the Vivès text; where Vivès differs from 1610 and 1620, the `changes-1870` layers give its reading.
+- Reuse: 11 rows of the *Tractatus* against *De laicis* are verses of Scripture both works quote, set to possible by hand. Claude Sonnet read the 18 match rows of the incoming tables (`tools/transcription/bel_j25.py rows`): Suárez *De triplici virtute* rows 9001 and 9004 share only a verse and are set to possible (Suárez 1.5); the other 16 share a Father, a pope or a council. The 7 Grotius 1646 match rows (against *De laicis* and the *Tractatus*) rest on no verse alone and are not edited. The *De triplici virtute* table against the *Tractatus* (4 rows, all possible) was not read.
 - Scripture, the Fathers, the councils, canon law and the scholastics Bellarmine cites are not in the collection. Barclay's *De potestate papae* (1609), which the *Tractatus* quotes paragraph by paragraph, is not in the collection either.
 - `tools/link_editions.py` was not run (see the entry below). The `dating` headers of the two tables against *De laicis* were set by `tools/source_dating.py` alone.
+- Changes layers (2026-12-31): *De laicis* `changes-1588` (67 items) and `changes-1870` (86), the *Tractatus* `changes-1870` (142). 782 places of 1588 that the collation took for OCR errors are not read. A sample of 24 held 2 differences: about 65 differences of 1588 are not in the layer. Not compared: spelling, abbreviations, the form of numbers and references, misprints that make no Latin word, Greek and Hebrew, the chapter titles, the 1588 gutter notes and Vivès's footnotes.
+- `ARes14206`, the 1588 print of `changes-1588`, reads "Editio secunda. Primi Tomi pars altera" on its title page. Version 1.0 and the PLAN called it the first print; corrected in 1.2. The first edition of the tome was not looked for.
+- The paragraphs restored in 1.2 and 1.1 (*De laicis* II.6, XXI.17; *Tractatus* XLI.3) were not searched for reuse. No table has rows on them.
+- One mark of doubt remains in the *Tractatus*: XXI.1 "prop[?]er".
 
 ## Grotius, *De veritate religionis christianae*, ed. Le Clerc 1724 (version 1.2, 2026-12-30)
 

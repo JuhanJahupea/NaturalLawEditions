@@ -13,6 +13,10 @@
 #    of the Venice edition of 1599; she sets them in italics with a note. De laicis of 1620 lacks them: each is flagged
 #    ("addition") at its first words.
 #  - page: the page of the Liberty Fund edition where the English unit starts.
+#  - START: four unit boundaries the alignment set wrong, fixed by hand (2026-12-30, OPEN_PROBLEMS 23.6): the English sentence
+#    each of these units begins with, read against the Latin. Where the alignment of such a unit then gives one short Latin
+#    sentence many English ones, the unit is one group.
+#  - The sentence on the second reading of the flags (flags_second.py) at the end of the layer's description is kept.
 import collections, html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from praedae_align import align, tidy, la_sentences, en_sentences
@@ -30,6 +34,11 @@ ADD = {   # note id: (the first words of the passage in italics, its last words,
     'lf1607_footnote_nt130': ('These passages demonstrate sufficiently what we want', 'scorn the majesty of God', 'APUG 1364, cols. 473–74'),
     'lf1607_footnote_nt230': ('In addition, we have nothing of Pelagius under his name', 'taste of the Pelagian heresy', 'APUG 1364, col. 496'),
     'lf1607_footnote_nt274': ('which St. Jerome approves more in our version', 'as did St. Athanasius, according to him', 'APUG 1364, col. 504')}
+START = {   # (volume, unit): the first words of its first English sentence
+    ('POT10', 'III.13'): 'I reply that Christ did not come to destroy the law',
+    ('LAI20', 'XIX.3'): 'Cassander says that it is sufficient',
+    ('LAI20', 'XXII.14'): 'Therefore this is a general parable',
+    ('LAI20', 'XXII.21'): 'But it is not against the mildness of the Church'}
 seen = []
 def note(m):
     if m.group(1) in ADD: seen.append(m.group(1)); return '\x02%s\x02' % m.group(1)
@@ -123,6 +132,14 @@ for d, paras in secs.items():
             e1, e0 = anchors(' '.join(E[j:j + 2])), anchors(' '.join(E[max(0, j - 2):j]))
             return len(a1 & e1) - len(a1 & e0) + len(a0 & e0) - len(a0 & e1) + 0.5 * (EP[j] != EP[j - 1]) - 0.2 * abs(j - b0)
         if cand: start[k] = max(cand, key=lambda j: (score(j), -abs(j - b0)))
+    for k, u in enumerate(U):
+        w = START.get((VOL, u['id']))
+        if not w: continue
+        js = [j for j, s in enumerate(E) if s.startswith(w)]
+        assert len(js) == 1, (u['id'], w, js)
+        prev = max([start[q] for q in range(k) if start[q] is not None] + [-1]); nxt = min([start[q] for q in range(k + 1, len(U)) if start[q] is not None] + [len(E)])
+        assert prev < js[0] < nxt, (u['id'], prev, js[0], nxt)
+        start[k] = js[0]; st['boundaries set by hand'] += 1
     bounds = [s for s in start if s is not None] + [len(E)]
     q = 0
     for k, u in enumerate(U):
@@ -130,6 +147,8 @@ for d, paras in secs.items():
         q += 1; e0, e1 = start[k], bounds[q]
         S = E[e0:e1]; Fu = FR[u['id']]
         g = tidy(align([y - x for x, y in Fu], [len(s) for s in S], C, FA=[anchors(u['text'][x:y]) for x, y in Fu], EA=[anchors(x) for x in S]))
+        if (VOL, u['id']) in START and any(len(b1) > 2 and sum(Fu[i][1] - Fu[i][0] for i in a1) < 20 for a1, b1 in g):
+            g = [[list(range(len(Fu))), list(range(len(S)))]]   # a word ("Respondeo.") given many English sentences: one group
         st['English starts a paragraph'] += EP[e0] != EP[e0 - 1] if e0 else 1
         layer[u['id']] = {'page': PG[EP[e0]], 'sents': S, 'notes': [], 'fr': [[x, y] for x, y in Fu], 'align': g, 'flags': []}
         st['units'] += 1; st['groups'] += len(g); st['1-1'] += sum(1 for a1, b1 in g if len(a1) == 1 and len(b1) == 1)
@@ -149,7 +168,8 @@ for nid, d in adds.items():
                 "to his copy of the Venice edition of 1599 (%s); the Liberty Fund edition sets it in italics, from \u201c%s\u201d to \u201c%s\u201d." % (where, first, last)})
     st['additions flagged'] += 1
 p = os.path.join(ROOT, 'editions', ED, 'layers', 'english.json')
-old = json.load(open(p))['units'] if os.path.exists(p) else {}
+OLD = json.load(open(p)) if os.path.exists(p) else {}
+old = OLD.get('units', {})
 for k, u in layer.items():
     o = old.get(k)
     if o and o.get('flags') and o['sents'] == u['sents'] and o['fr'] == u['fr']:
@@ -164,6 +184,8 @@ L = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'english', 'kind': 'transl
                     'fr: spans of the Latin sentences in the unit text. align: groups [[Latin sentence indices], [English sentence indices]], '
                     'by sentence length, first per chapter (to divide the English among the units), then within each unit. flags: translation problems.',
      'units': layer}
+i = OLD.get('description', '').find(' Second reading of the flags (')
+if i >= 0: L['description'] += OLD['description'][i:]
 os.makedirs(os.path.dirname(p), exist_ok=True)
 with open(p, 'w', encoding='utf-8') as f: json.dump(L, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')
 E = json.load(open(os.path.join(ROOT, 'editions', ED, 'edition.json')))

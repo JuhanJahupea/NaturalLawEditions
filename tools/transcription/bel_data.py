@@ -7,11 +7,17 @@
 #    ("XI.3"); a paragraph under 300 characters is joined to the next one (the last to the one before). POT10 also has Tit (the
 #    title page), Imp (the imprimaturs), Praef (the preface), S1-S6 (the testimonies of the authors of Italy, France, Spain,
 #    Germany, England and Scotland, and of the councils), Epil (the epilogue) and Ind (the index of chapters), with paragraph
-#    units as the chapters have them (Tit, Imp and Ind are one unit each).
+#    units as the chapters have them (Tit, Imp and Ind are one unit each). Until 2026-12-30 the join of a short last paragraph
+#    wrote over the paragraph before the one it joined: De laicis lost II.6 and XXI.17, the Tractatus XLI.3, and the unit
+#    after each repeated the start of the text of the one before.
 #  - Titles: a chapter's heading without "CAPVT n." or "Cap. n." (its italic title); the heading lines are not in the text.
 #  - Left out: LAI20's book heading ("LIBER TERTIVS, DE LAICIS SIVE SAECVLARIBVS", the edition's title) and the colophon after
 #    chapter XXII ("Finis secundae Controversiae generalis. Laus Deo Virginique Matri Mariae"); POT10's half-title, "FINIS." and
 #    the errata list (scan 284), whose sixteen corrections are applied (ERRATA).
+#  - LAI20's 34 marks of doubt ("[?]", most at the cut edge of a right-hand column) are supplied as Venice 1599 prints the place
+#    (tools/transcription/bel_j25.py FIX, read by Claude Opus; 2026-12-30): a line-end hyphen, letters or a stop.
+#  - POT10 divides two words at a page end without a hyphen, as the catchword shows ("conſan" / "guini-", p. 218; "Triden" /
+#    "tinum,", p. 244; read on the images, 2026-12-31): they are joined as a line-end hyphen is (PAGEJOIN).
 #  - Reading text: long s as s, line-end hyphens joined, italics kept, catchwords and direction lines dropped; tildes, e caudata,
 #    "q;", accents, capitals and the paragraph sign ¶ (POT10's quotations of Barclay) as printed.
 #  - Page breaks: LAI20 by the pair of columns of a page ("coll. 505-506"), POT10 by page, the front matter by its scan in
@@ -52,12 +58,15 @@ ERRLINE = {('11', 'Mediolanenſis'): 22, ('11', 'Origene'): 23, ('17', '§ q.'):
            ('230', 'errant'): 1, ('106', 'in perſona'): 15}
 # misprinted page and column numbers: the page break gives the right number (the page file keeps the print's)
 TRUE = {'LAI20': {281: '527-528'}, 'POT10': {188: '184', 266: '262'}}
+# words divided at a page end without a hyphen (the catchword gives the rest): scan, the last word of the page
+PAGEJOIN = {'POT10': {222: 'conſan', 248: 'Triden'}}.get(VOL, {})
 def pages():
     f = os.path.join(ROOT, 'texts', TID, VOL + '.json')
     if os.path.exists(f): P = json.load(open(f))['pages']
     else: P = [json.load(open(WORK + '/tr/%s/s%04d.json' % (VOL, s))) for s in CONF['scans'] if os.path.exists(WORK + '/tr/%s/s%04d.json' % (VOL, s))]
     return sorted([p for p in P if p.get('kind') != 'other'], key=lambda p: int(p['scan']))
-blocks = collections.OrderedDict(); titles = {}; problems = []; nerr = 0
+blocks = collections.OrderedDict(); titles = {}; problems = []; nerr = 0; nfix = 0
+from bel_j25 import FIX   # the 34 marks of doubt of LAI20, supplied from Venice 1599 (2026-12-30)
 def put(key, text, s, printed):
     x = blocks.setdefault(key, {'raw': [], 'pages': []})
     if not x['pages'] or x['pages'][-1]['scan'] != s:
@@ -80,6 +89,17 @@ for p in pages():
             if len(hits) == 1:
                 L[hits[0]] = re.sub(rx, lambda m: b0, L[hits[0]], count=1); body = '\n'.join(L); nerr += 1
             else: problems.append('scan %d (p. %s): erratum %r found %d times' % (s, pa, a0, len(hits)))
+    if s in PAGEJOIN:
+        L = body.rstrip('\n').split('\n'); assert L[-1].rstrip().endswith(PAGEJOIN[s]), (s, L[-1])
+        L[-1] = L[-1].rstrip() + '-'; body = '\n'.join(L)
+    if VOL == 'LAI20':   # the marks of doubt at the cut edge, read in Venice 1599 (tools/transcription/bel_j25.py FIX, OPEN_PROBLEMS 23.3)
+        L = body.split('\n')
+        for fs, old, new, _ in FIX:
+            if fs != s: continue
+            hits = [i for i, ln in enumerate(L) if ln == old]
+            assert len(hits) == 1, (s, old, len(hits))
+            L[hits[0]] = new; nfix += 1
+        body = '\n'.join(L)
     for ln in body.split('\n'):
         st = ln.strip()
         m = re.match(r'<<([A-Z]+)(?: (\d+))?>>$', st)
@@ -166,7 +186,7 @@ for k, x in blocks.items():
     for q in parts:
         if merged and plain_len(merged[-1]) < MIN: merged[-1] = merged[-1] + ' ' + q
         else: merged.append(q)
-    if len(merged) > 1 and plain_len(merged[-1]) < MIN: merged[-2] = merged[-2] + ' ' + merged.pop()
+    if len(merged) > 1 and plain_len(merged[-1]) < MIN: last = merged.pop(); merged[-1] = merged[-1] + ' ' + last
     pos = 0; prev = dict(first)
     for n, q in enumerate(merged, 1):
         pbs = [(mm.group(1), int(mm.group(2)), mm.group(3)) for mm in PBRX.finditer(q)]
@@ -184,6 +204,7 @@ for x in secs:
 ids = [x['id'] for x in secs]; dup = sorted({i for i in ids if ids.count(i) > 1})
 json.dump({'sections': secs, 'rows': [], 'titles': titles, 'problems': problems}, open(OUT, 'w'), ensure_ascii=False, indent=1)
 print(len(secs), 'units', dict(collections.Counter(x['book'] for x in secs)), 'duplicates', dup)
-print('errata applied', nerr, 'titles', len(titles))
+print('errata applied', nerr, 'doubts supplied', nfix, 'titles', len(titles))
+if VOL == 'LAI20': assert nfix == len(FIX), nfix
 L = sorted(plain_len(x['html']) for x in secs); print('length min/median/max', L[0], L[len(L) // 2], L[-1])
 print('problems:', len(problems)); [print(' ', m) for m in problems[:60]]

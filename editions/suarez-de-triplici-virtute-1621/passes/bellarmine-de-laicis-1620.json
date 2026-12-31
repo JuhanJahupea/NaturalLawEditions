@@ -62,9 +62,9 @@
    "locus": "XIV.20",
    "page": "",
    "inNote": false,
-   "label": "loose paraphrase",
-   "confidence": 0.5,
-   "status": "match",
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
    "step": "S",
    "passage": "Matth. 5. Si quis te percusserit in dexteram maxillam, præbe",
    "source": "Matth. 5. Si quis te percusserit in vnam maxillam, præbe",
@@ -76,7 +76,8 @@
     "verdict": "keep",
     "confidence": 0.5,
     "reason": "Same objection and reply as De laicis XIV: Matt 5 and Rom 12, with the Greek ekdikountes read as vengeance, not defence.",
-    "date": "2026-12-22"
+    "date": "2026-12-22",
+    "edit": "Set to possible (2026-12-31, tools/transcription/bel_j25.py, read by Claude Sonnet): a verse of Scripture both works quote (Matthew 5:39), not a reuse of De laicis."
    }
   },
   {
@@ -158,9 +159,9 @@
    "locus": "XV.11",
    "page": "",
    "inNote": false,
-   "label": "close paraphrase",
-   "confidence": 0.6,
-   "status": "match",
+   "label": "commonplace",
+   "confidence": 0.4,
+   "status": "possible",
    "step": "S",
    "passage": "Baptista Luc. 3. docuit: Neminem concutiatis, & contenti estote stipendiis vestris",
    "source": "Baptista Luc. 3. Neminem concutiatis, nulli calumniam faciatis, contenti estote stipendijs vestris",
@@ -172,7 +173,8 @@
     "verdict": "keep",
     "confidence": 0.6,
     "reason": "Luke 3:14 cited as Bellarmine does, on the soldier's duty not to harm.",
-    "date": "2026-12-22"
+    "date": "2026-12-22",
+    "edit": "Set to possible (2026-12-31, tools/transcription/bel_j25.py, read by Claude Sonnet): a verse of Scripture both works quote (Luke 3:14), not a reuse of De laicis."
    }
   }
  ]
