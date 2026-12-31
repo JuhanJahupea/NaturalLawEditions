@@ -198,6 +198,15 @@ FIX = [
      'CONCLUSION.<span class="para"></span>'),
 ]
 
+# Moore's quotation marks (TRIAGE J13, 2026-12-31): each “ and ” of his text was read on the film (tools/transcription/tob_quotes.py);
+# the verdicts are in editions/turnbull-observations-1742/provenance/quotes.json. The marks 1742 does not print ("Moore") are
+# dropped, as his other changes are (FIX). A single mark that 1742 prints double ("double") is set double. Marks not settled stay.
+MOORE_QM = collections.defaultdict(list)
+_qp = os.path.join(ROOT, 'editions', 'turnbull-observations-1742', 'provenance', 'quotes.json')
+if os.path.exists(_qp):
+    for _q in json.load(open(_qp, encoding='utf-8'))['marks']:
+        if _q['verdict'] in ('Moore', 'double'): MOORE_QM[_q['unit']].append(_q)
+
 TOK = re.compile(r'<!--.*?-->|<[^>]+>|[^<]+', re.S)
 
 
@@ -730,6 +739,26 @@ for u in units:
         if k == u['id']:
             n = nrecs[i]; assert n['html'].count(old) == 1, (k, i, old); n['html'] = n['html'].replace(old, new)
             report['slip of the XML corrected from the print'].append(('%s n%d' % (k, i), old, new))
+    # Moore's quotation marks (TRIAGE J13): the marks the film shows 1742 does not print are dropped. Each is named by its
+    # place among the marks of its kind in the unit's text or note (provenance/quotes.json, tools/transcription/tob_quotes.py).
+    # The drops come first, the last of each kind first; then the single marks set double (their index is among the single marks).
+    for q in sorted(MOORE_QM.get(u['id'], []), key=lambda q: (q['verdict'] == 'double', -q['k'])):
+        n = None if q['part'] == 't' else nrecs[int(q['part'][1:])]
+        hh = h if n is None else n['html']
+        at = [i for i, c in enumerate(hh) if c == q['mark']]; assert len(at) > q['k'], (u['id'], q)
+        i = at[q['k']]
+        def plain(x): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', re.sub(r'<span class="pb"[^>]*>[^<]*</span>', '', x))).replace('“', '').replace('”', ''))
+        pb_, pa_ = plain(hh[max(0, i - 300):i]).rstrip(), plain(hh[i + 1:i + 300]).lstrip()
+        assert pb_.endswith(plain(q['before']).rstrip()[-10:]) and pa_.startswith(plain(q['after']).lstrip()[:10]), (u['id'], q, pb_[-30:], pa_[:30])
+        if q['verdict'] == 'double':
+            hh = hh[:i] + {'‘': '“', '’': '”'}[q['mark']] + hh[i + 1:]
+            report["single quotation mark set double, as 1742 prints it"].append((u['id'], q['part'], q['mark'], q['context']))
+        else:
+            j = i + 2 if hh[i - 1:i] == ' ' and hh[i + 1:i + 2] == ' ' else i + 1   # a mark between two spaces takes one space with it
+            hh = hh[:i] + hh[j:]
+            report["Moore's quotation mark dropped"].append((u['id'], q['part'], q['mark'], q['context']))
+        if n is None: h = hh
+        else: n['html'] = hh
     rec = {'id': u['id'], 'book': u['book'], 'chap': u['chap'], 'para': u['para'], 'kind': u['kind'], 'html': h, 'notes': nrecs,
            'pages': pages, 'margin': '', 'citedBy': []}
     sections.append(rec)

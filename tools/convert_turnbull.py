@@ -47,6 +47,16 @@ div, div_sources = [], []
 for t in TEXTS:
     P = load_pass(ED, 'divergences-' + t[1])
     if P: div += P['items']; div_sources.append(P['source'])
+fdiv = os.path.join(OUT, 'layers', 'divergences.json')
+if div:   # 1.2 (TRIAGE J33): the divergences from Hutcheson's Inquiry and Essay (tools/transcription/tur_div.py)
+    order = {u['id']: i for i, u in enumerate(X.units)}
+    div.sort(key=lambda d: (order[d['unit']], -d['severity']))
+    dump({'format': 'nle-layer/1', 'edition': ED, 'layer': 'divergences', 'kind': 'comments',
+          'description': "Places where Hutcheson answers the question of a paragraph and Turnbull answers it differently. Sources: %s. "
+                         "relation: diverges or partly. severity: 3 incompatible answers, 2 different ground or a condition that changes cases, 1 a qualification. "
+                         "Machine judgements, not checked by hand." % '; '.join(div_sources),
+          'items': div}, fdiv)
+elif os.path.exists(fdiv): os.remove(fdiv)
 
 # ---------- reuse tables, provenance, catalogue ----------
 TX = [dict({'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]}, **(t[8] if len(t) > 8 else {}))
@@ -67,6 +77,12 @@ MAN['reuse'] = {'baseTag': 'Turnbull', 'sourceLabel': 'source', 'families': [
     {'key': 'H', 'label': 'Hutcheson', 'color': '#7a5c1e', 'dark': '#d9b871', 'sourceLabel': 'source (Hutcheson)'},
     {'key': 'C', 'label': 'Cicero', 'color': '#8a3b2e', 'dark': '#e39a8c'}, {'key': 'S', 'label': 'Seneca', 'color': '#2f6b4f', 'dark': '#7cc4a0'},
     {'key': 'T', 'label': 'Turnbull', 'color': '#5b4a8a', 'dark': '#b9a8e8', 'sourceLabel': 'source (Turnbull)'}]}
+lay = [l for l in MAN.get('layers', []) if l['id'] != 'divergences']
+if div:
+    lay.append({'id': 'divergences', 'file': 'layers/divergences.json', 'kind': 'comments', 'label': 'Divergences', 'default': True,
+                'tooltip': "Places where Turnbull answers a question of Hutcheson's Inquiry or Essay on the Passions differently. Shown as notes under the paragraph.",
+                'chip': '≠', 'chipTitle': 'Turnbull answers this differently from Hutcheson', 'sourceTag': 'Hutcheson', 'baseTag': 'Turnbull', 'family': 'H'})
+MAN['layers'] = lay
 with open(p, 'w', encoding='utf-8') as f: json.dump(MAN, f, ensure_ascii=False, indent=1); f.write('\n')
 print('units', len(X.units), dict(collections.Counter(u['div'] for u in X.units)), 'pb', sum(len(u.get('pb', [])) for u in X.units),
       'notes', sum(len(u.get('notes', [])) for u in X.units))

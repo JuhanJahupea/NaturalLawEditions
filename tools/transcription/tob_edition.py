@@ -21,7 +21,8 @@ E = {'id': ED, 'author': 'George Turnbull',
                              'education (pp. 11–80); Part II, his letter concerning liberal education (pp. 81–171); Part III, An Essay '
                              'on Liberal Education, chapters I–V (pp. 175–460), and the Conclusion, concerning travelling (pp. 461–464).',
                  'note': "The text is Terrence O. Moore's (Liberty Fund, 2003): London 1742 with the errata taken in. Moore supplies "
-                         "quotation marks that Turnbull left open; the XML does not mark them, and they stand. The 1742 page breaks "
+                         "quotation marks that Turnbull left open. Each of his double marks was read on the film (provenance/quotes.json); "
+                         "the 64 that 1742 does not print are left out, and one doubtful mark stands. The 1742 page breaks "
                          "are placed from the OCR of the film, the page numbers of the contents read from the film. Turnbull's notes "
                          "carry the marks of the print (*, †, ‡ …, anew on each page). Left out: Moore's introduction, editorial note, "
                          "notes and bracketed additions, his bibliography and index; the errata list, catchwords, signatures and "
@@ -73,7 +74,8 @@ goto = [{'re': '^(?:p(?:art)?\\.?\\s*)?(?:3|III)[\\s.,]+(?:c(?:hap)?\\.?\\s*)?([
         {'re': '^ded(?:ication)?\\.?\\s*(?:¶\\s*)?(\\d+)$', 'id': 'Ded.{1}'},
         {'re': '^tit(?:le)?$', 'id': 'Tit'}]
 VIEW['goto'] = goto
-out = {'format': 'nle-edition/1', 'id': ED, 'version': old.get('version', '1.0'), 'changed': '2026-12-23'}   # the date of the last entry of CHANGELOG.md
+VERSION, CHANGED = '1.1', '2026-12-31'   # 1.1: Moore's quotation marks read on the film, those 1742 lacks left out (CHANGELOG.md)
+out = {'format': 'nle-edition/1', 'id': ED, 'version': VERSION, 'changed': CHANGED}
 out.update({k: E[k] for k in ('author', 'title', 'short', 'imprint', 'date', 'lang', 'witness', 'transcription')})
 out.update({'text': 'text.json', 'aliases': {}, 'divisions': div, 'layers': old.get('layers', [])})
 if 'reuse' in old: out['reuse'] = old['reuse']

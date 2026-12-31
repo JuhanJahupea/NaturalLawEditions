@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "turnbull-principles-1740",
- "version": "1.1",
- "changed": "2026-12-30",
+ "version": "1.2",
+ "changed": "2026-12-31",
  "author": "George Turnbull",
  "title": "The Principles of Moral and Christian Philosophy. Vol. I: The Principles of Moral Philosophy. An Enquiry into the Wise and Good Government of the Moral World. Vol. II: Christian Philosophy: or, the Christian Doctrine concerning God, Providence, Virtue, and a Future State",
  "short": "Principles of Moral and Christian Philosophy · 1740",
@@ -14,7 +14,7 @@
   "contents": "Vol. I: the title, the dedication to the Earl of Stanhope, the epistle dedicatory, the preface (pp. i–xv), Part I (introduction and chapters I–IX, pp. 1–273), Part II (introduction and chapters I–IV, pp. 275–395), the conclusion with twelve corolaries (pp. 396–457), the contents, the advertisement. Vol. II: the general title, the title of Christian Philosophy, the preface (pp. vi–xi), the introduction and sections I–IV (pp. 1–490), the contents.",
   "note": "The text is Alexander Broadie's (Liberty Fund, 2005): London 1740 with the errata taken in, manifest misprints corrected and the spelling kept. Turnbull's notes are lettered as Broadie letters them (a, b, … anew on each page of his edition). Left out: Broadie's introduction, notes and additions to Turnbull's notes; the errata list, the publisher's list of books, catchwords, signatures and running heads."
  },
- "transcription": "Alexander Broadie's text in the Online Library of Liberty XML (titles 1342 and 1822), with the 1740 page breaks he marks. Small capitals as capitals. Checked word by word against the OCR of the films (tools/transcription/tur_qc.py).",
+ "transcription": "Alexander Broadie's text in the Online Library of Liberty XML (titles 1342 and 1822), with the 1740 page breaks he marks. Small capitals as capitals. Checked word by word against the OCR of the films (tools/transcription/tur_qc.py). The heads of the contents as 1740 prints them (\"CHAP. I.\", \"SECT. I.\"), read on the films (tools/transcription/tur_heads.py).",
  "text": "text.json",
  "aliases": {},
  "divisions": [
@@ -201,6 +201,19 @@
    "label": "Translations",
    "default": true,
    "tooltip": "English translations of the Latin and Greek in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "divergences",
+   "file": "layers/divergences.json",
+   "kind": "comments",
+   "label": "Divergences",
+   "default": true,
+   "tooltip": "Places where Turnbull answers a question of Hutcheson's Inquiry or Essay on the Passions differently. Shown as notes under the paragraph.",
+   "chip": "≠",
+   "chipTitle": "Turnbull answers this differently from Hutcheson",
+   "sourceTag": "Hutcheson",
+   "baseTag": "Turnbull",
+   "family": "H"
   }
  ],
  "reuse": {

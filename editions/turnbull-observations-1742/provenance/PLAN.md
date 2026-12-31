@@ -38,7 +38,7 @@ Cost of option 2: the 1742 page breaks are placed from the OCR of the film, and 
 - The contents. The XML gives Liberty Fund's page numbers. The 1742 numbers were read on leaves 6–24 of the film and put in their place (`CN_PAGES`): 91 numbers. Three items have no page number in 1742 and Moore adds one: the last item of Part II, the last item of chapter II and the Conclusion. These are left out.
 - Errata. The errata on the last leaf of the contents list 17 corrections. Moore takes them all in: p. 48 harmonies, analogies; p. 101 introspection; p. 109 of that; p. 120 inequalities (the print repeats "irregularities"); p. 160 question; p. 201 immediately; p. 266 upon an article; p. 331 into; p. 348 genial; p. 366 them; p. 390 when; p. 395 distribution; p. 418 Grecian; p. 438 Gataker; p. 446 to be able, to know. The erratum of p. 367 concerns the layout only. These stay.
 - Moore's brackets in the text. "country[’s] speech" (p. 257) is Moore's: the print reads "country speech", which is restored. The two other bracketed passages (pp. 381, 385–386) are Turnbull's: the print has the brackets.
-- Quotation marks. Moore says he supplies the quotation marks Turnbull left open. The XML does not mark them. They stay as Moore prints them.
+- Quotation marks. Moore says he supplies the quotation marks Turnbull left open. The XML does not mark them. They stay as Moore prints them. (Changed in step 9: the marks 1742 does not print are left out.)
 - `FIX` in `tob_data.py` restores the print in 28 places, and `NFIX` in one note (22 more in step 6, 52 in all):
   - the title page and the half-titles as 1742 sets them (Moore runs lines together, prints "Part I" for "PART FIRST." and puts the authors of the mottoes after a dash);
   - "country speech" (above) and "Cicero, in fine, run through" (p. 311; Moore prints "runs");
@@ -51,7 +51,7 @@ Cost of option 2: the 1742 page breaks are placed from the OCR of the film, and 
 - `tools/transcription/tob_qc.py` aligns each unit, text and notes, with the OCR of its own leaves of the film and the next leaf. Long s is read as f in the OCR; the text is folded the same way. 0.924 of the words match. All 401 units with text align.
 - Places where the OCR reads other words than the text: a place counts when three equal words stand on each side, the OCR word is a word of the collection's English texts (20 times or more), and it is not a known OCR confusion. 218 places. All were read on the images (`tools/transcription/tob_sheet.py`, contact sheets of 16 crops). One is a reading of the print that Moore changed: "run" (P3.3.26), restored. The others are OCR misreadings, or errata that Moore took in.
 - Runs of four words or more found in no OCR: 200. All are OCR garble of verse, Greek, small type or a damaged line.
-- Quotation marks. Moore says he supplies the marks Turnbull left open, and the XML does not mark his additions. The OCR rarely reads a mark: of 252 marks in the text, 52 have a mark beside them in the OCR, 179 have none, 21 stand where the alignment fails. A sample was read on the film: of 16 opening marks, 12 are in the print and 4 are Moore's (P1.65, P1.66, P3.1.29, P3.3.18); of 13 closing marks, 9 are in the print and 4 are Moore's (P1.33, P1.43, P3.5.26, the note of P3.4.23); 3 crops could not be read. Moore's marks stay, as in the text Liberty Fund prints. They are not told apart in the edition.
+- Quotation marks. Moore says he supplies the marks Turnbull left open, and the XML does not mark his additions. The OCR rarely reads a mark: of 252 marks in the text, 52 have a mark beside them in the OCR, 179 have none, 21 stand where the alignment fails. A sample was read on the film: of 16 opening marks, 12 are in the print and 4 are Moore's (P1.65, P1.66, P3.1.29, P3.3.18); of 13 closing marks, 9 are in the print and 4 are Moore's (P1.33, P1.43, P3.5.26, the note of P3.4.23); 3 crops could not be read. Moore's marks stay, as in the text Liberty Fund prints. They are not told apart in the edition. (Changed in step 9.)
 - Word-division screen (`tools/transcription/tob_slips.py`): each word of the text against a vocabulary made of the OCR and the collection's English editions. 37 words that split into two, 6 pairs that join into one, 337 unknown words (Latin, names, spellings of 1742). Read: three split words, corrected in `FIX` (above). The rest stand.
 
 ## Step 3: build (2026-12-22)
@@ -101,6 +101,14 @@ Cost of option 2: the 1742 page breaks are placed from the OCR of the film, and 
 - QC run again on the corrected text: 0.924 of the words match; 224 places, the 6 new ones read on the film (OCR misreadings, and the erratum "introspection").
 - Screenshots: `work/turnbull_obs/shot_P3.1.11_glosses.png` (Horace with its gloss and reference), `work/turnbull_obs/shot_P2.6_greek.png`.
 
+## Step 9: Moore's quotation marks (2026-12-31, version 1.1)
+
+- TRIAGE J13, item 11.1. `tools/transcription/tob_quotes.py` places each of the 252 double marks on its leaf by the djvu OCR (the word after an opening mark, the word before a closing mark). The OCR reads 54 itself; 11 of them were read on the film as a sample. 209 crops of the line, with the word in a light band, were read by Claude Sonnet (`QUOTES_PROMPT_TOB.md`; 9 batches). 57 leaves not on disk were fetched from archive.org for the crops and deleted afterwards.
+- `tob_quotes.py recrop` checks each placement by script: the leaf must be the leaf of the edition's page breaks, and the sixteen words around the mark must stand in the OCR at the place. 241 of 252 pass. Of the 11 that fail, one was read as present; the other 10 were cut again (5 on the line, 5 as the page in two halves). It adds the two single marks of P1.40, which the first reading of the closing mark there showed.
+- `tob_quotes.py check` sends the 69 marks not read as present and the two single marks to Claude Opus (3 batches). `tob_quotes.py apply` writes `provenance/quotes.json`: 188 print, 63 Moore (46 opening, 17 closing), 1 unclear, and for P1.40 one single mark Moore's and one printed double. The 43 marks the OCR reads outside the sample are "print" by the OCR.
+- `tob_data.py` (`MOORE_QM`) drops the Moore marks and sets the double mark, each named by its index among the marks of its kind in its unit's text or note in version 1.0, with its context checked.
+- Build order: `cp editions/turnbull-observations-1742/text.json <scratch>/tob_old.json`; `python3 tools/transcription/tob_data.py work/turnbull_obs`; `python3 tools/transcription/tob_edition.py work/turnbull_obs/data.json` (version 1.1); `python3 convert_turnbull_obs.py ../work/turnbull_obs/data.json` (run from `tools/`); `python3 tools/transcription/turnbull_migrate.py turnbull-observations-1742 <scratch>/tob_old.json --write` (2 reuse rows and 14 glosses move with the text); the converter again. Do not run `tob_quotes.py prep` again after the drops: the indices count the marks of version 1.0.
+
 ## Checklist
 
 - [x] 0. Base
@@ -112,3 +120,4 @@ Cost of option 2: the 1742 page breaks are placed from the OCR of the film, and 
 - [x] 6. Slips read and checked against the film
 - [x] 7. Glosses
 - [x] 8. Checks again, CHANGELOG 1.0 completed
+- [x] 9. Moore's quotation marks read on the film; version 1.1

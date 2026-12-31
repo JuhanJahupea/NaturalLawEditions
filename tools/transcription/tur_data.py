@@ -81,6 +81,16 @@ FIX = [('M1.1.1', 'intervening restraint', 'interveening restraint'), ('M1.1.11'
        ('C3.6.26', 'see through and', 'see thorough and'), ('C3.6.30', 'specious solicitations', 'specious sollicitations'),
        ('C3.6.30', 'to compleate the', 'to compleat the'), ('C3.6.35', 'the inconveniences and', 'the inconveniencies and'),
        ('C4.6.3', 'reason of that constitution', 'reason of their constitution'), ('C4.6.3', 'different turns to', 'different views to')]
+# The heads of the contents as 1740 prints them (TRIAGE J33, item 21.4, 2026-12-31): Broadie sets "CHAPTER I.", "SECTION I." and
+# "PART I Introduction."; 1740 has "CHAP. I.", "SECT. I." and "PART I." over "INTRODUCTION.", on two lines. Read on the film
+# (tools/transcription/tur_heads.py: Claude Sonnet; the head of Part II checked by Claude Opus). INTRODUCTION. of vol. II and the
+# CONCLUSION. stand as 1740 prints them.
+HEADS = [('CnA.1', 'PART I <i>Introduction.</i>', 'PART I.<span class="para"></span>INTRODUCTION.'),
+         ('CnA.36', 'PART II <i>Introduction.</i>', 'PART II.<span class="para"></span>INTRODUCTION.')]
+HEADS += [(k, 'CHAPTER %s. ' % n, 'CHAP. %s. ' % n) for k, n in (('CnA.5', 'I'), ('CnA.10', 'II'), ('CnA.13', 'III'), ('CnA.17', 'IV'),
+          ('CnA.20', 'V'), ('CnA.22', 'VI'), ('CnA.26', 'VII'), ('CnA.27', 'VIII'), ('CnA.29', 'IX'), ('CnA.36', 'I'), ('CnA.37', 'II'),
+          ('CnA.40', 'III'), ('CnA.43', 'IV'))]
+HEADS += [(k, 'SECTION %s. ' % n, 'SECT. %s. ' % n) for k, n in (('CnB.1', 'I'), ('CnB.17', 'II'), ('CnB.31', 'III'), ('CnB.45', 'IV'))]
 MINB = {'CnA': 1000, 'CnB': 1000}
 UNNUM = {'TitA', 'Ded', 'TitB', 'TitC', 'CnA', 'CnB', 'Adv'}   # pages without a number: placed by the OCR
 
@@ -417,11 +427,15 @@ for u in units:
     for k, old, new in FIX:
         if k == u['id']:
             assert h.count(old) == 1, (k, old); h = h.replace(old, new); report['slip of the XML corrected from the print'].append((k, old, new))
+    for k, old, new in HEADS:
+        if k == u['id']:
+            assert h.count(old) == 1, (k, old); h = h.replace(old, new); report['head of the contents set as 1740 prints it'].append((k, old, new))
     rec = {'id': u['id'], 'book': u['book'], 'chap': u['chap'], 'para': u['para'], 'kind': u['kind'], 'html': h, 'notes': nrecs,
            'pages': pages, 'margin': ' · '.join(margins), 'citedBy': []}
     sections.append(rec)
 
 assert len(report['slip of the XML corrected from the print']) == len(FIX)
+assert len(report['head of the contents set as 1740 prints it']) == len(HEADS)
 ids = [s['id'] for s in sections]
 dup = [k for k, v in collections.Counter(ids).items() if v > 1]
 assert not dup, dup
