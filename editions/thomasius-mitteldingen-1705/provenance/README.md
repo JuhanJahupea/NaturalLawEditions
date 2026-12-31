@@ -4,4 +4,4 @@ Converted by `tools/convert_thomasius_essays.py` from `texts/thomasius-mitteldin
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 234061 | `4790753bb1ea4a05d6d7f59641d9d338d8edc764d882e3025871438c09ef1ed3` |
+| `data.json` | 234053 | `342c7d52f03482a5c4125c3a2fcf5cf5bc345e0627870dfa8828ada76b41bef1` |

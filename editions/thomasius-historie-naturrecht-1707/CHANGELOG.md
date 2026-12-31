@@ -2,6 +2,14 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-31)
+
+- Corrections to the transcription (open problem 25.7): 2 words that the transcription gave in "I" are the Fraktur capital and now take "J": Jtalien twice, in S.19 (scans 37 and 38). They are recorded in `tools/transcription/thoess_fix.py`; the page file and text.json are rebuilt. Each correction keeps the length of its unit, so no span of a layer, pass or table moves. No row's passage or source holds a corrected word (`thoess_fix.py --check`).
+- How found: `tools/transcription/thoess_ij.py` lists every word in "I" in the four Fraktur essays: 70 places on 60 scans. Claude Opus read each on a crop of the page image (`tools/transcription/IJ_PROMPT_THOESS.md`) and named its face: Fraktur, roman, italic or a decorated initial. "I" becomes "J" only where the image shows the Fraktur capital, by the transcription rule ("J" for the one I/J capital of Fraktur). Roman and italic capitals and misprints stay as printed.
+- The crop of scan 37 began a line below the word, and Claude Opus could not read it. A crop cut again a line higher was read in the same job; that reading is not Claude Opus's.
+- Error measured: 2 of the 11 words in "I" in this essay were the Fraktur capital; 9 are roman and stay. Across the four Fraktur essays, 11 of 70. 10 of Claude Opus's readings, in four essays, were read again on the crops; all 10 agree.
+- Not compared: words in "J" (a "J" where the print has a roman I) were not listed or read. Nothing else in the text changed.
+
 ## 1.0 (2026-12-22)
 
 First version. Built by `tools/transcription/thoess_data.py` and `tools/convert_thomasius_essays.py`.

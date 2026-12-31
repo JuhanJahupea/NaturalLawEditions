@@ -4,4 +4,4 @@ Converted by `tools/convert_thomasius_essays.py` from `texts/thomasius-kirchenge
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 54132 | `f0ca4b4a389b0d5356c16447e23dbd41e55ba8112fedcb211bf43c1296a1eb37` |
+| `data.json` | 54132 | `762f1580c8bdb3dab93f30bf98a3e140a49b8dd7f570c888ec2fafe25b7d6ef9` |
