@@ -31,7 +31,8 @@ E = {'id': ED, 'author': 'George Turnbull',
                          "list, the publisher's list of books, catchwords, signatures and running heads."},
      'transcription': "Alexander Broadie's text in the Online Library of Liberty XML (titles 1342 and 1822), with the 1740 page breaks "
                       "he marks. Small capitals as capitals. Checked word by word against the OCR of the films "
-                      "(tools/transcription/tur_qc.py)."}
+                      "(tools/transcription/tur_qc.py). The heads of the contents as 1740 prints them (\"CHAP. I.\", \"SECT. I.\"), read on "
+                      "the films (tools/transcription/tur_heads.py)."}
 VIEW = {'brand': 'Turnbull, Principles of Moral and Christian Philosophy · 1740', 'start': 'M1.0.1',
         'searchPlaceholder': 'Search, or go to I.3 ¶ 2, II.1, concl 4, C2.4',
         'unitsWord': 'paragraphs', 'chapterWord': 'chap.', 'unnumberedLabel': 'no number in the print',
@@ -87,7 +88,7 @@ goto += [{'re': '^concl(?:usion)?\\.?\\s*(?:¶\\s*)?(\\d+)$', 'id': 'MC.0.{1}'},
          {'re': '^C([1-4])[\\s.,]+(\\d+)[\\s.,¶]+(\\d+)$', 'id': 'C{1}.{2}.{3}'}, {'re': '^C([1-4])[\\s.,]+(\\d+)$', 'id': 'C{1}.{2}.1'},
          {'re': '^tit(?:le)?$', 'id': 'TitA'}]
 VIEW['goto'] = goto
-VERSION, CHANGED = '1.1', '2026-12-30'   # 1.1: the rows towards Turnbull's own earlier books (CHANGELOG.md)
+VERSION, CHANGED = '1.2', '2026-12-31'   # 1.1: the rows towards Turnbull's own earlier books; 1.2: the heads of the contents, divergences from Hutcheson (CHANGELOG.md)
 out = {'format': 'nle-edition/1', 'id': ED, 'version': VERSION, 'changed': CHANGED}
 out.update({k: E[k] for k in ('author', 'title', 'short', 'imprint', 'date', 'lang', 'witness', 'transcription')})
 out.update({'text': 'text.json', 'aliases': {}, 'divisions': div, 'layers': old.get('layers', [])})

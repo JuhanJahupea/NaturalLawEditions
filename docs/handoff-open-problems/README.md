@@ -27,7 +27,8 @@ The work on `docs/OPEN_PROBLEMS.md` stopped here at the user's request. This fol
 | J16 (scripts) | Heineccius: cross-references linked | 1.3 | this PR |
 | J09 | Mackintosh: Vindiciae, Letter, Discourse (the 1800 layer), State of France | 1.1, 1.1, 1.1, 1.0 | #111 |
 | 27.1 (step 1) | Hutcheson, System: the 1755 print transcribed and checked (`texts/hutcheson-system-1755/`) | edition unchanged | this PR |
-| J28, J36 | Pufendorf, Einleitung: the 1683 and 1684 changes layer (204 items), the Errata of 1682 as a corrections layer (69 items), 20 corrections, 1,242 translation flags (2026-12-30) | 1.1 | this PR |
+| J13, J33 | Turnbull: the *Observations*' quotation marks read on the film (63 of Moore's left out); the *Principles*' contents heads as 1740 prints them and 5 divergences from Hutcheson (2026-12-31) | 1.1, 1.2 | this PR |
+| J28, J36 | Pufendorf, Einleitung: the 1683 and 1684 changes layer (204 items), the Errata of 1682 as a corrections layer (69 items), 20 corrections, 1,242 translation flags (2026-12-30) | 1.1 | #134 |
 
 ## Stopped, with reader rounds prepared
 
@@ -44,7 +45,7 @@ The reader jobs below were written to files in `work/`. In a new container, rebu
 
 ## Not started
 
-J01, J02, J04, J08, J12, J13, J14, J18, J21, J23–J27, J30–J35 (see `TRIAGE.md`, "Jobs"). J12 was held until the De statu 1706 work was done; it is done now. J14 and J21 wait for the System re-base. J01, J02, J08 and J35 touch many editions and should run alone. The errata of J26 and J28 become corrections layers (`DECISIONS.md`). J18 takes the 1708 translator's notes (22.8).
+J01, J02, J04, J08, J12, J14, J18, J21, J23–J27, J30–J32, J34, J35 (see `TRIAGE.md`, "Jobs"). J12 was held until the De statu 1706 work was done; it is done now. J14 and J21 wait for the System re-base. J01, J02, J08 and J35 touch many editions and should run alone. The errata of J26 and J28 become corrections layers (`DECISIONS.md`). J18 takes the 1708 translator's notes (22.8).
 
 ## Things to know
 

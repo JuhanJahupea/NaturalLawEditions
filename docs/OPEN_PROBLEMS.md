@@ -131,9 +131,9 @@ Cases left open when an edition was finished. None has been worked on since. New
 - No divergence screen was run.
 - No reuse table. The texts Pufendorf names (Tacitus, Caesar, Conring, Hippolithus a Lapide, the Golden Bull, the Peace of Osnabrück, Leopold I's capitulation) are not in the collection. Carmichael's *Supplementa* (II.8.12) and Thomasius's *Von den Mitteldingen* (H.1.3, H.1.10) name the book without shared wording; their editions have no rows for it.
 
-## Turnbull, *Observations upon Liberal Education* 1742 (version 1.0, 2026-12-23)
+## Turnbull, *Observations upon Liberal Education* 1742 (version 1.1, 2026-12-31)
 
-- Quotation marks. Moore supplies the marks Turnbull left open, and the XML does not mark them. A sample read on the film found 8 of 29 marks to be Moore's: opening marks at P1.65, P1.66, P3.1.29 and P3.3.18; closing marks at P1.33, P1.43, P3.5.26 and in the note of P3.4.23. They stay and are not told apart. A full pass on the images is open.
+- Quotation marks (version 1.1). Each of Moore's double marks was read on the film, and the 63 that 1742 does not print are left out. One stays, not settled: P3.5.26, after "putamus?", on a stained page. The 43 marks the OCR reads itself, outside its sample of 11, were not read on the film. The 140 marks Claude Sonnet read as present were not read a second time. The single marks were read only in P1.40. The 23 other pairs were not read, and the OCR suggests that 1742 sometimes prints a double mark where Moore has a single one (P3.3.16).
 - One copy of 1742 was found online, the ECCO film. Faint places were read on it alone.
 - "found" (P1.98, "must not the instruments and utensils be found and in good condition") stays: 1742 prints an f with its crossbar, though the sense wants "sound".
 - Quotations stay as Turnbull prints them, where they differ from their sources: Pope's "Verse and sculpture bore" has no "The" in 1742, and 1742 prints "on art" where Pope has "to art".
@@ -242,14 +242,14 @@ Cases left open when an edition was finished. None has been worked on since. New
 - No reuse table: the writers Fordyce names (Butler, Clarke, Wollaston) are not in the collection.
 - `tools/link_editions.py` was not run (see the entry below).
 
-## Turnbull, *Principles of Moral and Christian Philosophy* 1740 (version 1.1, 2026-12-30)
+## Turnbull, *Principles of Moral and Christian Philosophy* 1740 (version 1.2, 2026-12-31)
 
 - The text is Broadie's (OLL XML), not a new transcription. It was checked against the OCR of two copies of each volume; only places where both OCRs agree against it were read on the images. A slip that the OCR of either copy shares stays.
 - Restore or keep: a change of wording or spelling with no erratum behind it is restored from the print (37); a manifest misprint Broadie corrects is kept. The line between the two is a judgement ("does it follows", "an infinity wise", "carry one" kept).
 - No errata leaf of vol. 2 was found in either film.
-- The contents headings read "Chapter" where 1740 prints "CHAP.".
 - Long paragraphs are not split: C4.6.3 has 26,689 characters.
-- No divergence screen against Hutcheson was run.
+- Divergences from Hutcheson (version 1.2): 5 places, all "partly". Two have a confidence of 0.45 (M1.1.23, M1.5.22). Only the 44 paragraphs with candidates were screened. Only the 32 pairs the screen found to treat the same question were verified; the other 39 were not read again. The Hutcheson texts were read as they stood on 2026-12-31.
+- The heads of the contents were read by one reader. Only the head of Part II was read a second time.
 - The 12 rows towards Turnbull's *Miracles* (8) and *Ancient Painting* (4) (version 1.1) are all the candidates Claude Opus kept. No error rate was measured.
 - `tools/link_editions.py` was not run (see the entry below).
 
