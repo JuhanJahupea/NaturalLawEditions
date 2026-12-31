@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "bellarmine-de-laicis-1620",
- "version": "1.1",
- "changed": "2026-12-24",
+ "version": "1.2",
+ "changed": "2026-12-31",
  "author": "Robert Bellarmine",
  "title": "De laicis sive saecularibus (Disputationes de controversiis christianae fidei, tom. II, controversia generalis II, liber III)",
  "short": "De laicis · 1620",
@@ -225,6 +225,33 @@
    "label": "English",
    "panelNote": "Robert Bellarmine, On Temporal and Spiritual Authority, edited and translated by Stefania Tutino (Indianapolis: Liberty Fund, 2012), from the Online Library of Liberty, p. {page}. Tutino translates the Vivès edition (Paris 1870–1874). Her introduction and notes are left out. Sentence alignment by machine. Four passages Bellarmine added by hand to his copy of 1599, which the Latin of 1620 lacks, are flagged.",
    "toggle": false
+  },
+  {
+   "id": "changes-1588",
+   "file": "layers/changes-1588.json",
+   "kind": "variants",
+   "label": "1588 edition",
+   "default": false,
+   "tooltip": "Ingolstadt 1588 (“Editio secunda”), against this text (Paris 1620, which follows Bellarmine’s revision for Venice 1599): the words changed, added or dropped after 1588, read on the page images. Green: words of 1620 that 1588 has otherwise or has not. Struck through: 1588 words that 1620 drops or changes.",
+   "tag": "1620",
+   "otherTag": "1588",
+   "baseTag": "1620",
+   "otherLinkLabel": "1588 column",
+   "otherTitle": "reading of 1588"
+  },
+  {
+   "id": "changes-1870",
+   "file": "layers/changes-1870.json",
+   "kind": "variants",
+   "label": "Vivès 1870",
+   "default": false,
+   "tooltip": "The Opera omnia (Paris: Vivès, 1870), the text the English translation follows, against this text: its other words, the words it lacks and the passages it has more, read on the page images. Red: words of this text that Vivès lacks or changes. Underlined: the Vivès words.",
+   "tag": "Vivès",
+   "otherTag": "Vivès",
+   "baseTag": "1620",
+   "otherLinkLabel": "Vivès page",
+   "otherTitle": "reading of Vivès 1870",
+   "otherLater": true
   },
   {
    "id": "glosses",

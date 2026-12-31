@@ -1,6 +1,6 @@
 # bel_edition.py <VOL> <data.json>: write editions/<id>/edition.json for Bellarmine's De laicis (LAI20) or his Tractatus de
 # potestate summi pontificis (POT10): the fixed fields below, the divisions and the go-to patterns from the chapter titles of
-# data.json (tools/transcription/bel_data.py). An existing file keeps its version, date and layers.
+# data.json (tools/transcription/bel_data.py), and the version below. An existing file keeps its layers and reuse header.
 import sys, os, json, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT
@@ -68,11 +68,14 @@ if VOL == 'POT10':
     add('Epil', 'Epilogus', 'Epilogus', 'Epil. ¶ {n}', '¶', '{prefix}, epilogus, ¶ {n}{page}.')
     add('Ind', 'Index', 'Index capitum huius operis', 'Index', '', '{prefix}, index of chapters{page}.', False)
 E['viewer']['goto'] = goto
-out = {'format': 'nle-edition/1', 'id': ED, 'version': old.get('version', '1.0'), 'changed': old.get('changed', '2026-12-22')}
+# the version and its date (docs/FORMAT.md: MINOR for any change to the text, its layers or its tables). LAI20 1.2 and POT10 1.1:
+# the changes layers (tools/transcription/bel_changes.py) and the text corrections of 2026-12-30 and 2026-12-31.
+VERSION = {'LAI20': ('1.2', '2026-12-31'), 'POT10': ('1.1', '2026-12-31')}[VOL]
+out = {'format': 'nle-edition/1', 'id': ED, 'version': VERSION[0], 'changed': VERSION[1]}
 out.update({k: E[k] for k in ('author', 'title', 'short', 'imprint', 'date', 'lang', 'witness', 'transcription')})
 out.update({'text': 'text.json', 'aliases': {}, 'divisions': div, 'layers': old.get('layers', [])})
-if 'reuse' in old: out['reuse'] = old['reuse']
 out['viewer'] = E['viewer']
+if 'reuse' in old: out['reuse'] = old['reuse']   # written by tools/convert_bellarmine.py
 os.makedirs(os.path.dirname(p), exist_ok=True)
 with open(p, 'w', encoding='utf-8') as f: json.dump(out, f, ensure_ascii=False, indent=1); f.write('\n')
 print(p, len(div), 'divisions', len(goto), 'go-to patterns')

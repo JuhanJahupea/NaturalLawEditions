@@ -1,0 +1,2014 @@
+{
+ "format": "nle-layer/1",
+ "edition": "bellarmine-de-laicis-1620",
+ "layer": "changes-1870",
+ "kind": "variants",
+ "base": "Paris: Billaine, 1620 (Disputationes, tom. II)",
+ "other": "Opera omnia, ed. J. Fèvre, t. III (Paris: Vivès, 1870), pp. 4–48 (archive.org operaomnia03bell_0)",
+ "description": "The differences between the Opera omnia, ed. Fèvre, t. III (Paris: Vivès, 1870), Liberty Fund’s copy text, which prints the passages Bellarmine added by hand in 1608, and this text (Paris 1620): its other words, the words it lacks and the words it has more. A script collated two OCRs of the print (archive.org’s and Tesseract’s) with the text (tools/transcription/bel_changes.py) and read on crops of the page images the places where the OCRs did not read as the text. In a first round Claude Sonnet read the places the OCRs did not settle, and Claude Opus read afresh every passage one print has more or less, a third of the other places and a sample of the rest. In a second round Claude Opus read the 49 places where both OCRs read the same other words. In a third round Claude Opus read the 8 places not read before that the script had taken for OCR errors where both OCRs read the same difference, and a sample of 15 of the other places taken for OCR errors. In a fourth round Claude Opus read the 15 places taken for OCR errors that no round had read. Where both models read, Claude Opus’s reading is taken. Each reading is compared with the text by one rule, whatever the reader marked. Measured: at the places Claude Opus read where both OCRs read other words (57), the OCRs’ differences were exactly Claude Opus’s at 34 and no difference at 7. Claude Sonnet and Claude Opus agree at 12 of the 12 places both read. Of the places the script took for OCR errors where both OCRs read the same difference, 6 of 9 show a difference (now items). The other 38 places taken for OCR errors are all read, and 6 showed a difference (now items); 2 of the 24 read in the first three rounds as a sample did. 86 items: 65 changed in Vivès, 9 added in Vivès, 8 dropped in Vivès, 4 added by Bellarmine in 1608. at: the words of this text; otherReadings: the words of the print, after the words of this text they replace. Differences no more than two words apart are one item. Not items: spelling (u and v, i and j, ae and e, doubled letters, a tilde for m or n), capitals, accents, punctuation, word division, abbreviations (a word written short and the same word in full), the form of a reference (B. and beatus, c. and capite, Cor. and Corinth.) and of a number (figures, roman numerals, words), the number or mark of a reference that one print gives and the other not, a letter or word a reader could not make out, and a misprint that makes no Latin word (one letter wrong or turned, or a syllable set twice or once for twice). The print’s words are given as the readers copied them. Each item links to the page on archive.org. The four passages Bellarmine added by hand in 1608 that Tutino sets in italic are items of the type “added by Bellarmine in 1608”.",
+ "items": [
+  {
+   "id": "v70.0001",
+   "unit": "II.4",
+   "type": "dropped in Vivès",
+   "content": "Vivès has not “à” (p. 6). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "efficiente: nam ista potestas non est à Deo introducta, sed ab hominibus tyrannicè",
+   "at": [
+    [
+     "t",
+     268,
+     269
+    ]
+   ],
+   "otherPassage": "efficiente; nam ista potestas non est Deo introducta, sed ab hominibus tyrannice",
+   "otherPages": "Vivès 1870, t. III, p. 6",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n11/mode/1up"
+  },
+  {
+   "id": "v70.0002",
+   "unit": "II.6",
+   "type": "changed in Vivès",
+   "content": "Vivès: “irrationabilibus” for “irrationalibus dominari non hominem homini, sed” (p. 6). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Deus nisi irrationalibus dominari non hominem homini, sed hominem pecori; inde primi iusti, pastores magis",
+   "at": [
+    [
+     "t",
+     122,
+     169
+    ]
+   ],
+   "otherPassage": "Deus nisi irrationabilibus dominari, non hominem pecori. Inde primi justi, pastores magis",
+   "otherReadings": [
+    [
+     "t",
+     169,
+     " irrationabilibus"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 6",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n11/mode/1up"
+  },
+  {
+   "id": "v70.0003",
+   "unit": "II.7",
+   "type": "changed in Vivès",
+   "content": "Vivès: “eam quinque argumentis refellemus” for “etiam quinque argumentis refellimus” (p. 6). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Baptismo, occasio nem sumpserunt Anabaptistæ. Nos etiam quinque argumentis refellimus: nam tot etiam",
+   "at": [
+    [
+     "t",
+     382,
+     417
+    ]
+   ],
+   "otherPassage": "Baptismo, occasionem sumpserunt Anabaptistæ. Nos eam quinque argumentis refellemus; nam tot etiam",
+   "otherReadings": [
+    [
+     "t",
+     417,
+     " eam quinque argumentis refellemus"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 6",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n11/mode/1up"
+  },
+  {
+   "id": "v70.0004",
+   "unit": "III.3",
+   "type": "added in Vivès",
+   "content": "Vivès: “quem” (p. 7). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "apprehendite disciplinam, secundum Hæbreum נשקו בר osculamini filiũ in eodem Psalmo Sciptura vocat Messiam",
+   "otherPassage": "apprehendite disciplinam ; secundum Hebræum נשקו בר osculamini filium, quem in eodem Psalmo Scriptura vocat Messiam",
+   "otherReadings": [
+    [
+     "t",
+     404,
+     " quem"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 7",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n12/mode/1up"
+  },
+  {
+   "id": "v70.0005",
+   "unit": "III.3",
+   "type": "dropped in Vivès",
+   "content": "Vivès has not “&” (p. 7). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "sepulchra Apostolorum, & Martyrum, & Ecclesias ditauerunt, & protexerunt",
+   "at": [
+    [
+     "t",
+     874,
+     875
+    ]
+   ],
+   "otherPassage": "sepulchra Apostolorum et Martyrum, et Ecclesias ditaverunt, protexerunt",
+   "otherPages": "Vivès 1870, t. III, p. 7",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n12/mode/1up"
+  },
+  {
+   "id": "v70.0006",
+   "unit": "III.8",
+   "type": "changed in Vivès",
+   "content": "Vivès: “locum scripturæ superiore capite contra” for “testimoniũ scripturæ superiori capite contra sententiã nostram” (p. 7). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Ad Primum ergo testimoniũ scripturæ superiori capite contra sententiã nostram",
+   "at": [
+    [
+     "t",
+     15,
+     77
+    ]
+   ],
+   "otherPassage": "Ad Primum ergo locum Scripturæ, superiore capite contra allatum",
+   "otherReadings": [
+    [
+     "t",
+     77,
+     " locum scripturæ superiore capite contra"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 7",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n12/mode/1up"
+  },
+  {
+   "id": "v70.0007",
+   "unit": "III.8",
+   "type": "added by Bellarmine in 1608",
+   "content": "Vivès: “quamvis autem Christus de se proprie dixerit : Ergo liberi sunt filii, recte tamen ex hoc loco colligitur, Ecclesiasticos debere esse liberos a tributis, quia filius Regis ita liber est, ut propter eum etiam familia ejus libera sit, ut supra diximus in libro de Clericis cap. 25” (a passage Bellarmine added by hand in 1608 to his copy of Venice 1599, printed after his death; Tutino sets it in italic) (p. 8). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "Cui tributum, inquit, tributum, &c Ad Secundum, eo loco Christus instituit",
+   "otherPassage": "Cui tributum, inquit, tributum etc. quamvis autem Christus de se proprie dixerit : Ergo liberi sunt filii, recte tamen ex hoc loco colligitur, Ecclesiasticos debere esse liberos a tributis, quia filius Regis ita liber est, ut propter eum etiam familia ejus libera sit, ut supra diximus in libro de Clericis cap. 25. Ad Secundum, eo loco Christus instituit",
+   "otherReadings": [
+    [
+     "t",
+     365,
+     " quamvis autem Christus de se proprie dixerit : Ergo liberi sunt filii, recte tamen ex hoc loco colligitur, Ecclesiasticos debere esse liberos a tributis, quia filius Regis ita liber est, ut propter eum etiam familia ejus libera sit, ut supra diximus in libro de Clericis cap. 25"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 8",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n13/mode/1up"
+  },
+  {
+   "id": "v70.0008",
+   "unit": "III.11",
+   "type": "changed in Vivès",
+   "content": "Vivès: “nullus” for “huius” (p. 8). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Dei, qui vnus verꝰ est Dominus huius enim est titulus maior: nam verus",
+   "at": [
+    [
+     "t",
+     441,
+     446
+    ]
+   ],
+   "otherPassage": "Dei, qui unus verus est Dominus, nullus enim est titulus major. Nam verus",
+   "otherReadings": [
+    [
+     "t",
+     446,
+     " nullus"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 8",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n13/mode/1up"
+  },
+  {
+   "id": "v70.0009",
+   "unit": "III.11",
+   "type": "changed in Vivès",
+   "content": "Vivès: “duas habet” for “habet duas” (p. 8). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "est titulus maior: nam verus Dominus habet duas conditiones, quæ nulli creaturæ cõueniunt. Vna",
+   "at": [
+    [
+     "t",
+     489,
+     499
+    ]
+   ],
+   "otherPassage": "est titulus major. Nam verus Dominus duas habet conditiones, quae nulli creaturae conveniunt. Una",
+   "otherReadings": [
+    [
+     "t",
+     499,
+     " duas habet"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 8",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n13/mode/1up"
+  },
+  {
+   "id": "v70.0010",
+   "unit": "IV.1",
+   "type": "dropped in Vivès",
+   "content": "Vivès has not “&” (p. 8). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "exempla sanctorum Principũ, vt Melchisedech Regis Salem, & Iosephi Patriarchæ qui toti Ægypto vtilissimè pręfuit",
+   "at": [
+    [
+     "t",
+     195,
+     196
+    ]
+   ],
+   "otherPassage": "exempla sanctorum Principum, ut Melchisedech Regis Salem, Josephi Patriarchæ, qui toti Ægypto utilissime præfuit",
+   "otherPages": "Vivès 1870, t. III, p. 8",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n13/mode/1up"
+  },
+  {
+   "id": "v70.0011",
+   "unit": "IV.4",
+   "type": "changed in Vivès",
+   "content": "Vivès: “eum” for “cum” (p. 9). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "vita Constantini Eusebius refert, in itinere cum corporeis oculis vidisse supra solem signũ",
+   "at": [
+    [
+     "t",
+     755,
+     758
+    ]
+   ],
+   "otherPassage": "vita Constantini Eusebius refert, in itinere eum corporeis oculis vidisse supra solem signum",
+   "otherReadings": [
+    [
+     "t",
+     758,
+     " eum"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 9",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n14/mode/1up"
+  },
+  {
+   "id": "v70.0012",
+   "unit": "IV.4",
+   "type": "changed in Vivès",
+   "content": "Vivès: “Joviani” for “Iouiniani” (p. 9). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "fuisse, Alia plurima exẽpla addi possent Iouiniani Gratiani, Theodosij iunioris & senioris, Caroli",
+   "at": [
+    [
+     "t",
+     1108,
+     1117
+    ]
+   ],
+   "otherPassage": "fuisse. Alia plurima exempla addi possent Joviani, Gratiani, Theodosii junioris et senioris, Caroli",
+   "otherReadings": [
+    [
+     "t",
+     1117,
+     " Joviani"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 9",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n14/mode/1up"
+  },
+  {
+   "id": "v70.0013",
+   "unit": "V.1",
+   "type": "changed in Vivès",
+   "content": "Vivès: “sociabile” for “sociale” (p. 9). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "enim natura est, vt sit animal sociale nam bruta quidẽ sunt à natura",
+   "at": [
+    [
+     "t",
+     187,
+     194
+    ]
+   ],
+   "otherPassage": "enim natura est, ut sit animal sociabile ; nam bruta quidem sunt a natura",
+   "otherReadings": [
+    [
+     "t",
+     194,
+     " sociabile"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 9",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n14/mode/1up"
+  },
+  {
+   "id": "v70.0014",
+   "unit": "V.1",
+   "type": "added in Vivès",
+   "content": "Vivès: “sibi” (p. 9). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "à natura ita instructa, vt possint singula sufficere, homo autem tam multis",
+   "otherPassage": "a natura ita instructa, ut possint sibi singula sufficere, homo autem tam multis",
+   "otherReadings": [
+    [
+     "t",
+     251,
+     " sibi"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 9",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n14/mode/1up"
+  },
+  {
+   "id": "v70.0015",
+   "unit": "VI.8",
+   "type": "changed in Vivès",
+   "content": "Vivès: “virgo” for “virga” (p. 11). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "c.29.nec desunt scripturarũ testimonia: Nã sa sic legimus: Assur virga furoris mei",
+   "at": [
+    [
+     "t",
+     195,
+     200
+    ]
+   ],
+   "otherPassage": "cap. 29, nec desunt scripturarum testimonia. Nam Isaiæ X. sic legimus: Assur virgo furoris mei",
+   "otherReadings": [
+    [
+     "t",
+     200,
+     " virgo"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 11",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n16/mode/1up"
+  },
+  {
+   "id": "v70.0016",
+   "unit": "VI.9",
+   "type": "dropped in Vivès",
+   "content": "Vivès has not “&” (p. 12). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "dorsa Regum vertam. Ego ante te ibo, & gloriosos terræ humiliabo, &c.propter",
+   "at": [
+    [
+     "t",
+     152,
+     153
+    ]
+   ],
+   "otherPassage": "et dorsa regum vertam. Ego ante te ibo, gloriosos terræ humiliabo etc. propter",
+   "otherPages": "Vivès 1870, t. III, p. 12",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n17/mode/1up"
+  },
+  {
+   "id": "v70.0017",
+   "unit": "VI.11",
+   "type": "changed in Vivès",
+   "content": "Vivès: “tum, ut” for “vt tum” (p. 12). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "& tamẽ Deus Monarchiam eis donauit vt tum mercedem redderet bonis eorum operibus moralibus",
+   "at": [
+    [
+     "t",
+     434,
+     440
+    ]
+   ],
+   "otherPassage": "et tamen Deus Monarchiam eis donavit, tum, ut mercedem redderet bonis eorum operibus moralibus",
+   "otherReadings": [
+    [
+     "t",
+     440,
+     " tum, ut"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 12",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n17/mode/1up"
+  },
+  {
+   "id": "v70.0018",
+   "unit": "VII.3",
+   "type": "changed in Vivès",
+   "content": "Vivès: “fuissent nati” for “nati fuissent” (p. 13). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "quæ sequitur ætatũ disparitatem; nõ enim nati fuissent homines perfecti in illo statu",
+   "at": [
+    [
+     "t",
+     276,
+     289
+    ]
+   ],
+   "otherPassage": "quæ sequitur ætatum disparitatem; non enim fuissent nati homines perfecti in illo statu",
+   "otherReadings": [
+    [
+     "t",
+     289,
+     " fuissent nati"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 13",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n18/mode/1up"
+  },
+  {
+   "id": "v70.0019",
+   "unit": "VII.6",
+   "type": "changed in Vivès",
+   "content": "Vivès: “dum” for “cum” (p. 13). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "magistratꝰ, sicut è contrario Princeps politicus cum regit populum, non suam, sed populi",
+   "at": [
+    [
+     "t",
+     480,
+     483
+    ]
+   ],
+   "otherPassage": "magistratus ; sicut e contrario Princeps politicus, dum regit populum, non suam, sed populi",
+   "otherReadings": [
+    [
+     "t",
+     483,
+     " dum"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 13",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n18/mode/1up"
+  },
+  {
+   "id": "v70.0020",
+   "unit": "VII.8",
+   "type": "changed in Vivès",
+   "content": "Vivès: “quod” for “inde” (p. 13). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Neque obstat quod August. ibidem dicit inde primi iusti, pastores, magis pecorũ, quàm",
+   "at": [
+    [
+     "t",
+     478,
+     482
+    ]
+   ],
+   "otherPassage": "Neque obstat quod Augustinus ibidem dicit, quod primi justi, pastores, magis pecorum, quam",
+   "otherReadings": [
+    [
+     "t",
+     482,
+     " quod"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 13",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n18/mode/1up"
+  },
+  {
+   "id": "v70.0021",
+   "unit": "VIII.2",
+   "type": "changed in Vivès",
+   "content": "Vivès: “conferret” for “confert” (p. 14). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "à Deo, Deus autem nullo modo confert dominia improbis, tum quia hostes eius",
+   "at": [
+    [
+     "t",
+     499,
+     506
+    ]
+   ],
+   "otherPassage": "a Deo, Deus autem nullo modo conferret dominia improbis, tum quia hostes ejus",
+   "otherReadings": [
+    [
+     "t",
+     506,
+     " conferret"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 14",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n19/mode/1up"
+  },
+  {
+   "id": "v70.0022",
+   "unit": "VIII.4",
+   "type": "changed in Vivès",
+   "content": "Vivès: “ipse et” for “& ipse” (p. 14). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "vel patri vel filio suauissimis Imperatoribus & ipse Domitiano crudelissimo, & ne per singulos",
+   "at": [
+    [
+     "t",
+     503,
+     509
+    ]
+   ],
+   "otherPassage": "vel patri, vel filio, suavissimis Imperatoribus, ipse et Domitiano crudelissimo, et ne per singulos",
+   "otherReadings": [
+    [
+     "t",
+     509,
+     " ipse et"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 14",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n19/mode/1up"
+  },
+  {
+   "id": "v70.0023",
+   "unit": "VIII.7",
+   "type": "changed in Vivès",
+   "content": "Vivès: “ejus” for “sua” (p. 15). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "vt eis abutantur, sed velut beneficẽtia sua inuitati cõuertantur à peccatis suis, vt",
+   "at": [
+    [
+     "t",
+     489,
+     492
+    ]
+   ],
+   "otherPassage": "ut eis abutantur, sed vel ut beneficentia ejus invitati convertantur a peccatis suis, ut",
+   "otherReadings": [
+    [
+     "t",
+     492,
+     " ejus"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 15",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n20/mode/1up"
+  },
+  {
+   "id": "v70.0024",
+   "unit": "IX.3",
+   "type": "changed in Vivès",
+   "content": "Vivès: “divinam” for “dominã” (p. 16). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "præuaricari grauissimã legem ciuilẽ, quàm leuissimam dominã vt illã de non mentiendo officiosè",
+   "at": [
+    [
+     "t",
+     544,
+     550
+    ]
+   ],
+   "otherPassage": "gravissimam legem civilem, quam levissimam divinam, ut illam de non mentiendo officiose",
+   "otherReadings": [
+    [
+     "t",
+     550,
+     " divinam"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 16",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n21/mode/1up"
+  },
+  {
+   "id": "v70.0025",
+   "unit": "X.1",
+   "type": "added in Vivès",
+   "content": "Vivès: “Contra hos errores prima haec erit propositio” (p. 16). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "Prima propositio. LICET Christiano Principi leges condere, Probatur",
+   "otherPassage": "Prima Propositio. Contra hos errores prima haec erit propositio : « Licet Christiano Principi leges condere. » Probatur",
+   "otherReadings": [
+    [
+     "t",
+     0,
+     " Contra hos errores prima haec erit propositio"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 16",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n21/mode/1up"
+  },
+  {
+   "id": "v70.0026",
+   "unit": "X.2",
+   "type": "changed in Vivès",
+   "content": "Vivès: “qua” for “quæ” (p. 16). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "habere regulam aliquam actionũ suarum humanarum quæ dirigantur in commercijs, & cõsuetudine cum",
+   "at": [
+    [
+     "t",
+     221,
+     224
+    ]
+   ],
+   "otherPassage": "habere regulam aliquam actionum suarum humanarum, qua dirigantur in commerciis, et consuetudine cum",
+   "otherReadings": [
+    [
+     "t",
+     224,
+     " qua"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 16",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n21/mode/1up"
+  },
+  {
+   "id": "v70.0027",
+   "unit": "X.2",
+   "type": "changed in Vivès",
+   "content": "Vivès: “cœlestibus” for “cœlibusest” (p. 16). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "tractat solũ de rebus diuinis & cœlibusest vt notum est: lex autem diuina",
+   "at": [
+    [
+     "t",
+     471,
+     481
+    ]
+   ],
+   "otherPassage": "tractat solum de rebus divinis et cœlestibus, ut notum est: lex autem divina",
+   "otherReadings": [
+    [
+     "t",
+     481,
+     " cœlestibus"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 16",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n21/mode/1up"
+  },
+  {
+   "id": "v70.0028",
+   "unit": "XI.2",
+   "type": "changed in Vivès",
+   "content": "Vivès: “Probatur” for “Probant” (p. 18). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "videre, si diuina esset quomodo obligaret Probant Primo, vis obligatiua est de essentia",
+   "at": [
+    [
+     "t",
+     0,
+     7
+    ]
+   ],
+   "otherPassage": "videre, si divina esset, quomodo obligaret. Probatur primo: vis obligativa est de essentia",
+   "otherReadings": [
+    [
+     "t",
+     7,
+     " Probatur"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 18",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n23/mode/1up"
+  },
+  {
+   "id": "v70.0029",
+   "unit": "XI.3",
+   "type": "changed in Vivès",
+   "content": "Vivès: “qui” for “quæ” (p. 18). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "& participatio quædã legis æternæ Dei quæ est prima & summa regula: &",
+   "at": [
+    [
+     "t",
+     421,
+     424
+    ]
+   ],
+   "otherPassage": "et participatio quaedam legis aeternae Dei, qui est prima et summa regula ; et",
+   "otherReadings": [
+    [
+     "t",
+     424,
+     " qui"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 18",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n23/mode/1up"
+  },
+  {
+   "id": "v70.0030",
+   "unit": "XI.6",
+   "type": "changed in Vivès",
+   "content": "Vivès: “solius” for “solui” (p. 19). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "ego soluam, nam parum prodest meum solui tributum Regi, neque ad me pertinet",
+   "at": [
+    [
+     "t",
+     1076,
+     1081
+    ]
+   ],
+   "otherPassage": "ego solvam; nam parum prodest meum solius tributum Regi, neque ad me pertinet",
+   "otherReadings": [
+    [
+     "t",
+     1081,
+     " solius"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 19",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n24/mode/1up"
+  },
+  {
+   "id": "v70.0031",
+   "unit": "XI.7",
+   "type": "changed in Vivès",
+   "content": "Vivès: “positiva” for “posita” (p. 19). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "QVARTO, lex diuina posita ideo obligat ad peccatum, quia constituit",
+   "at": [
+    [
+     "t",
+     19,
+     25
+    ]
+   ],
+   "otherPassage": "Quarto, lex divina positiva ideo obligat ad peccatum, quia constituit",
+   "otherReadings": [
+    [
+     "t",
+     25,
+     " positiva"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 19",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n24/mode/1up"
+  },
+  {
+   "id": "v70.0032",
+   "unit": "XI.8",
+   "type": "changed in Vivès",
+   "content": "Vivès: “istae” for “illæ” (p. 19). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "lex Pontificis & eius Legati. At illæ obligant eodem modo, & solum differũt",
+   "at": [
+    [
+     "t",
+     106,
+     110
+    ]
+   ],
+   "otherPassage": "lex Pontificis et ejus Legati. At istae obligant eodem modo, et solum differunt",
+   "otherReadings": [
+    [
+     "t",
+     110,
+     " istae"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 19",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n24/mode/1up"
+  },
+  {
+   "id": "v70.0033",
+   "unit": "XI.11",
+   "type": "added by Bellarmine in 1608",
+   "content": "Vivès: “Haec loca satis demonstrant quod volumus : Nam si Principes a Deo potestatem habent imperandi, certe qui eis non parent, non solum … Denique si Principes, Dei ministri sunt et eis propter Deum parendum est, profecto majestatem Dei laedunt, qui Principum mandata contemnunt” (a passage Bellarmine added by hand in 1608 to his copy of Venice 1599, printed after his death; Tutino sets it in italic) (p. 20). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "id est, non solum timore pœnæ Ad argumenta in contrarium",
+   "otherPassage": "id est, non solum timore poenae. Haec loca satis demonstrant quod volumus : Nam si Principes a Deo potestatem habent imperandi, certe qui eis non parent, non solum Principes , sed etiam Deum offendunt ; et si qui Principi resistunt , Dei ordinationi resistunt ; certe peccant in conscientia, non secus ac si divinas leges praevaricarentur : et si qui resistunt, damnationem sibi acquirunt, certe culpam ea paena dignam incurrunt. Et si necessitate subditi sint privati Principibus non solum propter iram sed etiam propter conscientiam, quomodo non peccant in conscientia qui eis non obediunt? Denique si Principes, Dei ministri sunt et eis propter Deum parendum est, profecto majestatem Dei laedunt, qui Principum mandata contemnunt. Ad argumenta in contrarium.",
+   "otherReadings": [
+    [
+     "t",
+     899,
+     " Haec loca satis demonstrant quod volumus : Nam si Principes a Deo potestatem habent imperandi, certe qui eis non parent, non solum Principes , sed etiam Deum offendunt ; et si qui Principi resistunt , Dei ordinationi resistunt ; certe peccant in conscientia, non secus ac si divinas leges praevaricarentur : et si qui resistunt, damnationem sibi acquirunt, certe culpam ea paena dignam incurrunt. Et si necessitate subditi sint privati Principibus non solum propter iram sed etiam propter conscientiam, quomodo non peccant in conscientia qui eis non obediunt? Denique si Principes, Dei ministri sunt et eis propter Deum parendum est, profecto majestatem Dei laedunt, qui Principum mandata contemnunt"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 20",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n25/mode/1up"
+  },
+  {
+   "id": "v70.0034",
+   "unit": "XI.12",
+   "type": "changed in Vivès",
+   "content": "Vivès: “etsi ista” for “et si ita” (p. 20). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "obligare in consciẽtia; nam et si ita regula dirigat actus exteriores, tamen quia",
+   "at": [
+    [
+     "t",
+     275,
+     284
+    ]
+   ],
+   "otherPassage": "obligare in conscientia: nam etsi ista regula dirigat actus exteriores, tamen quia",
+   "otherReadings": [
+    [
+     "t",
+     284,
+     " etsi ista"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 20",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n25/mode/1up"
+  },
+  {
+   "id": "v70.0035",
+   "unit": "XI.15",
+   "type": "changed in Vivès",
+   "content": "Vivès: “At” for “Ad” (p. 20). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "uaricatorem pœna spiritualis aut æterna damnatio Ad SEXTVM dico, non esse absurdum, idem",
+   "at": [
+    [
+     "t",
+     0,
+     2
+    ]
+   ],
+   "otherPassage": "praevaricatorem poena spiritualis aut aeterna damnatio. At sextum dico, non esse absurdum, idem",
+   "otherReadings": [
+    [
+     "t",
+     2,
+     " At"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 20",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n25/mode/1up"
+  },
+  {
+   "id": "v70.0036",
+   "unit": "XI.16",
+   "type": "added in Vivès",
+   "content": "Vivès: “quia lex” (p. 20). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "humana nõ obliget ad peccatum, sed humana minus firmiter statuta est; in",
+   "otherPassage": "humana non obliget ad peccatum, sed quia lex humana minus firmiter statuta est; in",
+   "otherReadings": [
+    [
+     "t",
+     134,
+     " quia lex"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 20",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n25/mode/1up"
+  },
+  {
+   "id": "v70.0037",
+   "unit": "XI.16",
+   "type": "dropped in Vivès",
+   "content": "Vivès has not “lex” (p. 20). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "statuta est; in tali enim casu lex desinit esse lex, & proinde etiam",
+   "at": [
+    [
+     "t",
+     188,
+     191
+    ]
+   ],
+   "otherPassage": "statuta est ; in tali enim casu desinit esse lex, et proinde etiam",
+   "otherPages": "Vivès 1870, t. III, p. 20",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n25/mode/1up"
+  },
+  {
+   "id": "v70.0038",
+   "unit": "XI.16",
+   "type": "changed in Vivès",
+   "content": "Vivès: “quodlib” for “quod libero” (p. 20). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "lib de libertate Christiana; Adrianum quod libero Franciscum Victoriam in relectione de potestate",
+   "at": [
+    [
+     "t",
+     348,
+     359
+    ]
+   ],
+   "otherPassage": "lib. de libertate Christiana; Adrianum quodlib. 6. Franciscum Victoriam in relectione de potestate",
+   "otherReadings": [
+    [
+     "t",
+     359,
+     " quodlib"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 20",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n25/mode/1up"
+  },
+  {
+   "id": "v70.0039",
+   "unit": "XII.3",
+   "type": "dropped in Vivès",
+   "content": "Vivès has not “ea” (p. 21). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "me cędis? Quo exemplo docuit, quemadmodum ea præcepta intelligenda sint",
+   "at": [
+    [
+     "t",
+     513,
+     515
+    ]
+   ],
+   "otherPassage": "me cœdis? Quo exemplo docuit, quemadmodum præcepta intelligenda sint",
+   "otherPages": "Vivès 1870, t. III, p. 21",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n26/mode/1up"
+  },
+  {
+   "id": "v70.0040",
+   "unit": "XIII.4",
+   "type": "changed in Vivès",
+   "content": "Vivès: “corpus inficere” for “inficere corpus” (p. 22). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "& medicus amputat membra, quæ totum inficere corpus possent",
+   "at": [
+    [
+     "t",
+     396,
+     411
+    ]
+   ],
+   "otherPassage": "et medicus amputat membra, quæ totum corpus inficere possent",
+   "otherReadings": [
+    [
+     "t",
+     411,
+     " corpus inficere"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 22",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n27/mode/1up"
+  },
+  {
+   "id": "v70.0041",
+   "unit": "XIII.6",
+   "type": "dropped in Vivès",
+   "content": "Vivès has not “spes” (p. 22). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "ad bonum finem, nimirum, vel quia spes est emendandum hac pœna malefactorem, vel",
+   "at": [
+    [
+     "t",
+     648,
+     652
+    ]
+   ],
+   "otherPassage": "ad bonum finem, nimirum, vel quia est emendandum hac pœna malefactorem, vel",
+   "otherPages": "Vivès 1870, t. III, p. 22",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n27/mode/1up"
+  },
+  {
+   "id": "v70.0042",
+   "unit": "XIV.1",
+   "type": "changed in Vivès",
+   "content": "Vivès: “Testamenti” for “instrumenti” (p. 23). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Mosem, Iosue, Dauidem, & cæteros veteris instrumenti Patres qui bella gesserunt, tanquam impios",
+   "at": [
+    [
+     "t",
+     441,
+     452
+    ]
+   ],
+   "otherPassage": "Mosem, Josue, Davidem, et cæteros veteris Testamenti Patres, qui bella gesserunt, tamquam impios",
+   "otherReadings": [
+    [
+     "t",
+     452,
+     " Testamenti"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 23",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n28/mode/1up"
+  },
+  {
+   "id": "v70.0043",
+   "unit": "XIV.4",
+   "type": "changed in Vivès",
+   "content": "Vivès: “militibus” for “mulieribus” (p. 23). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "fuisset. Respondet aliter Erasmus, hæc dici mulieribus non vt ea seruantes bene viuerent",
+   "at": [
+    [
+     "t",
+     368,
+     378
+    ]
+   ],
+   "otherPassage": "fuisset. Respondet aliter Erasmus, hæc dici militibus, non ut ea servantes bene viverent",
+   "otherReadings": [
+    [
+     "t",
+     378,
+     " militibus"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 23",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n28/mode/1up"
+  },
+  {
+   "id": "v70.0044",
+   "unit": "XIV.6",
+   "type": "changed in Vivès",
+   "content": "Vivès: “esse opus” for “opus esse” (p. 23). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "non habenti, ei qui habet duas opus esse consilij, & supererogationis, alioqui nou vocaret",
+   "at": [
+    [
+     "t",
+     415,
+     424
+    ]
+   ],
+   "otherPassage": "non habenti, ei qui habet duas, esse opus consilii, et supererogationis, alioqui non vocaret",
+   "otherReadings": [
+    [
+     "t",
+     424,
+     " esse opus"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 23",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n28/mode/1up"
+  },
+  {
+   "id": "v70.0045",
+   "unit": "XIV.12",
+   "type": "changed in Vivès",
+   "content": "Vivès: “generibus suppliciorum” for “suppliciorum generibus” (p. 24). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "internis hostibus pacis, eos necando variis suppliciorum generibus, ergo etiam licebit bello",
+   "at": [
+    [
+     "t",
+     105,
+     127
+    ]
+   ],
+   "otherPassage": "internis hostibus pacis, eos necando variis generibus suppliciorum, ergo etiam licebit bello",
+   "otherReadings": [
+    [
+     "t",
+     127,
+     " generibus suppliciorum"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 24",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n29/mode/1up"
+  },
+  {
+   "id": "v70.0046",
+   "unit": "XIV.16",
+   "type": "changed in Vivès",
+   "content": "Vivès: “bellis” for “bellicis” (p. 25). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "ad Gennadium; Sicut, inquit: excellentiã vestrã hostib. bellicis in hac vita Dominus victoriarum fecit",
+   "at": [
+    [
+     "t",
+     86,
+     94
+    ]
+   ],
+   "otherPassage": "ad Gennadium: « Sicut, inquit, excellentiam vestram hostilibus bellis in hac vita Dominus victoriarum fecit",
+   "otherReadings": [
+    [
+     "t",
+     94,
+     " bellis"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 25",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n30/mode/1up"
+  },
+  {
+   "id": "v70.0047",
+   "unit": "XIV.17",
+   "type": "added in Vivès",
+   "content": "Vivès: “nece” (p. 25). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "hostium cæde peccatum, aut de sua periculum, quandoquidem mors pro Christo vel",
+   "otherPassage": "hostium cæde peccatum, aut de sua nece periculum, quandoquidem mors pro Christo vel",
+   "otherReadings": [
+    [
+     "t",
+     348,
+     " nece"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 25",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n30/mode/1up"
+  },
+  {
+   "id": "v70.0048",
+   "unit": "XIV.18",
+   "type": "added in Vivès",
+   "content": "Vivès: “est” (p. 25). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Primo Scripturas, ac primũ Deut. 32. Mea vltio, & ego retribuam, Et Rom",
+   "otherPassage": "Primo Scripturas, ac primum Deut. XXXII: Mea est ultio, et ego retribuam. Et Rom.",
+   "otherReadings": [
+    [
+     "t",
+     61,
+     " est"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 25",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n30/mode/1up"
+  },
+  {
+   "id": "v70.0049",
+   "unit": "XIV.26",
+   "type": "changed in Vivès",
+   "content": "Vivès: “domino” for “diuino” (p. 26). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "respondet: Credimus nẽ, inquit, humanum Sacramentum diuino superinduci licere ? & in alium Dominum",
+   "at": [
+    [
+     "t",
+     249,
+     255
+    ]
+   ],
+   "otherPassage": "« Credimus ne, inquit, humanum Sacramentum domino superinduci licere ? et in alium Dominum",
+   "otherReadings": [
+    [
+     "t",
+     255,
+     " domino"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 26",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n31/mode/1up"
+  },
+  {
+   "id": "v70.0050",
+   "unit": "XIV.30",
+   "type": "changed in Vivès",
+   "content": "Vivès: “hæc” for “hoc” (p. 27). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Præter hoc obiicit Erasmus aliquot alios Patres, ac",
+   "at": [
+    [
+     "t",
+     7,
+     10
+    ]
+   ],
+   "otherPassage": "Præter hæc objicit Erasmus aliquot alios Patres, ac",
+   "otherReadings": [
+    [
+     "t",
+     10,
+     " hæc"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 27",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n32/mode/1up"
+  },
+  {
+   "id": "v70.0051",
+   "unit": "XIV.37",
+   "type": "changed in Vivès",
+   "content": "Vivès: “pugnare” for “repugnare” (p. 28). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "militaturus accipiat, ego Christianus sum, mihi repugnare non licet. Respondeo, non satis fideliter",
+   "at": [
+    [
+     "t",
+     162,
+     171
+    ]
+   ],
+   "otherPassage": "militaturus accipiat, ego Christianus sum, mihi pugnare non licet. Respondeo, non satis fideliter",
+   "otherReadings": [
+    [
+     "t",
+     171,
+     " pugnare"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 28",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n33/mode/1up"
+  },
+  {
+   "id": "v70.0052",
+   "unit": "XIV.37",
+   "type": "changed in Vivès",
+   "content": "Vivès: “cui” for “qui” (p. 28). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "sæculo renunciare, sed quia tribunus militum qui ipse contubernalis erat, promiserat se etiam",
+   "at": [
+    [
+     "t",
+     754,
+     757
+    ]
+   ],
+   "otherPassage": "saeculo renuntiare, sed quia tribunus militum, cui ipse contubernalis erat, promiserat se etiam",
+   "otherReadings": [
+    [
+     "t",
+     757,
+     " cui"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 28",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n33/mode/1up"
+  },
+  {
+   "id": "v70.0053",
+   "unit": "XIV.38",
+   "type": "changed in Vivès",
+   "content": "Vivès: “non” for “nũ” (p. 28). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "orationum, vt Apostolus docet ad Eph nũ ergo ferro & armis Christiani pugnare",
+   "at": [
+    [
+     "t",
+     160,
+     162
+    ]
+   ],
+   "otherPassage": "orationum, ut Apostolus docet ad Ephes. VI. non ergo ferro et armis Christiani pugnare",
+   "otherReadings": [
+    [
+     "t",
+     162,
+     " non"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 28",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n33/mode/1up"
+  },
+  {
+   "id": "v70.0054",
+   "unit": "XV.1",
+   "type": "changed in Vivès",
+   "content": "Vivès: “ei” for “eis” (p. 28). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "quod illos accusent, & ideo licet eis bello iniurias publicas propulsare",
+   "at": [
+    [
+     "t",
+     785,
+     788
+    ]
+   ],
+   "otherPassage": "quod illos accusent, et ideo licet ei bello injurias publicas propulsare",
+   "otherReadings": [
+    [
+     "t",
+     788,
+     " ei"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 28",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n33/mode/1up"
+  },
+  {
+   "id": "v70.0055",
+   "unit": "XV.4",
+   "type": "changed in Vivès",
+   "content": "Vivès: “cui” for “qui” (p. 29). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "iubente bellare, ciuicæ pacis ordinem seruans qui quod iubetur, vel non esse contra",
+   "at": [
+    [
+     "t",
+     1121,
+     1124
+    ]
+   ],
+   "otherPassage": "jubente bellare, civicae pacis ordinem servans, cui quod jubetur, vel non esse contra",
+   "otherReadings": [
+    [
+     "t",
+     1124,
+     " cui"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 29",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n34/mode/1up"
+  },
+  {
+   "id": "v70.0056",
+   "unit": "XV.11",
+   "type": "changed in Vivès",
+   "content": "Vivès: “esse proditorem” for “proditorem esse” (p. 30). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "calumnia infertur, vt cum dicunt aliquem proditorem esse vel hostem, etiamsi cõtrarium",
+   "at": [
+    [
+     "t",
+     593,
+     608
+    ]
+   ],
+   "otherPassage": "calumnia infertur, ut cum dicunt aliquem esse proditorem vel hostem, etiamsi contrarium",
+   "otherReadings": [
+    [
+     "t",
+     608,
+     " esse proditorem"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 30",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n35/mode/1up"
+  },
+  {
+   "id": "v70.0057",
+   "unit": "XV.13",
+   "type": "changed in Vivès",
+   "content": "Vivès: “dicitur” for “dicunt” (p. 31). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "de tregua, & pace, vbi sic dicunt Innouamus, vt Presbyteri, Monachi, conuersi, peregrini",
+   "at": [
+    [
+     "t",
+     137,
+     143
+    ]
+   ],
+   "otherPassage": "de tregua, et pace, ubi sic dicitur: « Innovamus, ut Presbyteri, Monachi, conversi, peregrini",
+   "otherReadings": [
+    [
+     "t",
+     143,
+     " dicitur"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 31",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n36/mode/1up"
+  },
+  {
+   "id": "v70.0058",
+   "unit": "XVI.3",
+   "type": "dropped in Vivès",
+   "content": "Vivès has not “Dei” (p. 31). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "Turcam puniãtur, tamen nõ est volũtas Dei vt Turcæ non resistamus, immo voluntas",
+   "at": [
+    [
+     "t",
+     395,
+     398
+    ]
+   ],
+   "otherPassage": "Turcam puniantur , tamen non est voluntas ut Turcae non resistamus ; imo voluntas",
+   "otherPages": "Vivès 1870, t. III, p. 31",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n36/mode/1up"
+  },
+  {
+   "id": "v70.0059",
+   "unit": "XVIII.4",
+   "type": "changed in Vivès",
+   "content": "Vivès: “et” for “ei” (p. 33). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "quia Rex est, quia homo est ei seruit viuendo fideliter, quia verò etiam",
+   "at": [
+    [
+     "t",
+     105,
+     107
+    ]
+   ],
+   "otherPassage": "quia Rex est; quia homo est, et servit vivendo fideliter; quia vero etiam",
+   "otherReadings": [
+    [
+     "t",
+     107,
+     " et"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 33",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n38/mode/1up"
+  },
+  {
+   "id": "v70.0060",
+   "unit": "XVIII.7",
+   "type": "changed in Vivès",
+   "content": "Vivès: “ac” for “&” (p. 34). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "libertatẽ credẽdi, quam aliqui Principes permiserant & iussit omnes credere eo modo, quo",
+   "at": [
+    [
+     "t",
+     185,
+     186
+    ]
+   ],
+   "otherPassage": "Principes permiserant, ac jussit omnes credere eo modo, quo",
+   "otherReadings": [
+    [
+     "t",
+     186,
+     " ac"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 34",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n39/mode/1up"
+  },
+  {
+   "id": "v70.0061",
+   "unit": "XVIII.13",
+   "type": "changed in Vivès",
+   "content": "Vivès: “vera non est” for “nõ est vera” (p. 35). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "in re omnium periculosissima: nam fides nõ est vera nisi vna Ephes",
+   "at": [
+    [
+     "t",
+     184,
+     195
+    ]
+   ],
+   "otherPassage": "in re omnium periculosissima; nam fides vera non est nisi una, Ephes.",
+   "otherReadings": [
+    [
+     "t",
+     195,
+     " vera non est"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 35",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n40/mode/1up"
+  },
+  {
+   "id": "v70.0062",
+   "unit": "XVIII.13",
+   "type": "changed in Vivès",
+   "content": "Vivès: “sequenti” for “secunda” (p. 35). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "fidei se adiunxerunt. argumenta soluentur in secunda quæstione",
+   "at": [
+    [
+     "t",
+     607,
+     614
+    ]
+   ],
+   "otherPassage": "fidei se adjunxerunt. Argumenta solventur in sequenti Quæstione",
+   "otherReadings": [
+    [
+     "t",
+     614,
+     " sequenti"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 35",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n40/mode/1up"
+  },
+  {
+   "id": "v70.0063",
+   "unit": "XIX.4",
+   "type": "changed in Vivès",
+   "content": "Vivès: “illam fidem” for “fidem illam” (p. 36). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "in Symbolo nobiscum cõuenirent: nã præter fidem illam requiritur subiectio ad legitimum caput Ecclesiæ",
+   "at": [
+    [
+     "t",
+     161,
+     172
+    ]
+   ],
+   "otherPassage": "in Symbolo nobiscum convenirent; nam præter illam fidem requiritur subjectio ad legitimum caput Ecclesiæ",
+   "otherReadings": [
+    [
+     "t",
+     172,
+     " illam fidem"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 36",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n41/mode/1up"
+  },
+  {
+   "id": "v70.0064",
+   "unit": "XIX.6",
+   "type": "changed in Vivès",
+   "content": "Vivès: “omnia alia” for “alia omnia” (p. 36). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "non solum fidei Symbolum, sed etiã alia omnia dogmata fidei; licet minuta videantur, inuiolata",
+   "at": [
+    [
+     "t",
+     75,
+     85
+    ]
+   ],
+   "otherPassage": "non solum fidei Symbolum, sed etiam omnia alia dogmata fidei, licet minuta videantur, inviolata",
+   "otherReadings": [
+    [
+     "t",
+     85,
+     " omnia alia"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 36",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n41/mode/1up"
+  },
+  {
+   "id": "v70.0065",
+   "unit": "XIX.8",
+   "type": "changed in Vivès",
+   "content": "Vivès: “Papa eis” for “eis Papa” (p. 36). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "episto. ad Euphemianum, petenti hæretico, vt eis Papa condescẽderet, id est, aliquid remitteret de",
+   "at": [
+    [
+     "t",
+     65,
+     73
+    ]
+   ],
+   "otherPassage": "epistola ad Euphemianum, petenti haeretico, ut Papa eis condescenderet, id est, aliquid remitteret de",
+   "otherReadings": [
+    [
+     "t",
+     73,
+     " Papa eis"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 36",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n41/mode/1up"
+  },
+  {
+   "id": "v70.0066",
+   "unit": "XIX.10",
+   "type": "changed in Vivès",
+   "content": "Vivès: “opinio ista” for “ista opinio” (p. 37). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Sexto ista opinio Cassandri noua est, & ab",
+   "at": [
+    [
+     "t",
+     7,
+     18
+    ]
+   ],
+   "otherPassage": "Sexto, opinio ista Cassandri nova est, et ab",
+   "otherReadings": [
+    [
+     "t",
+     18,
+     " opinio ista"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 37",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n42/mode/1up"
+  },
+  {
+   "id": "v70.0067",
+   "unit": "XX.7",
+   "type": "changed in Vivès",
+   "content": "Vivès: “exstent” for “essent” (p. 38). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "argumentum huius rei, quod nulli ferè essent libri veterum hęreticorum: quomodo enim euanerunt",
+   "at": [
+    [
+     "t",
+     55,
+     61
+    ]
+   ],
+   "otherPassage": "argumentum hujus rei, quod nulli fere exstent libri veterum hæreticorum; quomodo enim evanuerunt",
+   "otherReadings": [
+    [
+     "t",
+     61,
+     " exstent"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 38",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n43/mode/1up"
+  },
+  {
+   "id": "v70.0068",
+   "unit": "XX.11",
+   "type": "changed in Vivès",
+   "content": "Vivès: “viva” for “vna” (p. 39). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Deniq; experientia idem docet: nam Ioannes Vviclefus vna voce paucissimos peruertit; docuit enim solùm",
+   "at": [
+    [
+     "t",
+     659,
+     662
+    ]
+   ],
+   "otherPassage": "Denique, experientia idem docet; nam Joannes Wiclefus viva voce paucissimos pervertit; docuit enim solum",
+   "otherReadings": [
+    [
+     "t",
+     662,
+     " viva"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 39",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n44/mode/1up"
+  },
+  {
+   "id": "v70.0069",
+   "unit": "XX.14",
+   "type": "changed in Vivès",
+   "content": "Vivès: “consilium turpitudine actoris fœdaretur” for “Concilium turpitudine actoris fœdatur” (p. 39). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "possent, vt optimum Concilium turpitudine actoris fœdatur electus est vir quidam grauissimus, qui",
+   "at": [
+    [
+     "t",
+     366,
+     403
+    ]
+   ],
+   "otherPassage": "possent, ut optimum consilium turpitudine actoris fœdaretur, electus est vir quidam gravissimus, qui",
+   "otherReadings": [
+    [
+     "t",
+     403,
+     " consilium turpitudine actoris fœdaretur"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 39",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n44/mode/1up"
+  },
+  {
+   "id": "v70.0070",
+   "unit": "XX.18",
+   "type": "added by Bellarmine in 1608",
+   "content": "Vivès: “Adde quod Pelagii nihil habemus sub nomine Pelagii, sed sub nomine S. Hieronymi , qualia sunt commentaria brevia in omnes epistolas B. Pauli, Symbolum falso inscriptum ad Damasum, et epistola quaedam ad Demetriadem, quae hebetur in IV. tomo ubi sunt etiam alia Pelagii haeresim sapientia” (a passage Bellarmine added by hand in 1608 to his copy of Venice 1599, printed after his death; Tutino sets it in italic) (p. 40). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "extinctæ, & libri prosunt propter antiquitatem Argumentum Secundum. ex Paulo, qui 1. Thess. 5. dicit",
+   "otherPassage": "sunt propter antiquitatem. Adde quod Pelagii nihil habemus sub nomine Pelagii, sed sub nomine S. Hieronymi , qualia sunt commentaria brevia in omnes epistolas B. Pauli, Symbolum falso inscriptum ad Damasum, et epistola quaedam ad Demetriadem, quae hebetur in IV. tomo ubi sunt etiam alia Pelagii haeresim sapientia. Argumentum Secundum: ex Paulo, qui I. Thessal. V. dicit",
+   "otherReadings": [
+    [
+     "t",
+     150,
+     " Adde quod Pelagii nihil habemus sub nomine Pelagii, sed sub nomine S. Hieronymi , qualia sunt commentaria brevia in omnes epistolas B. Pauli, Symbolum falso inscriptum ad Damasum, et epistola quaedam ad Demetriadem, quae hebetur in IV. tomo ubi sunt etiam alia Pelagii haeresim sapientia"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 40",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n45/mode/1up"
+  },
+  {
+   "id": "v70.0071",
+   "unit": "XXI.5",
+   "type": "changed in Vivès",
+   "content": "Vivès: “de templo” for “templum” (p. 41). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Christus Ioa. 2. flagello coegit negotiatores egredi templum Petrus Act. 5. Ananiam, & Saphiram, quia",
+   "at": [
+    [
+     "t",
+     1081,
+     1088
+    ]
+   ],
+   "otherPassage": "Christus Joan. II. flagello coegit negotiatores egredi de templo. Petrus Actor. V. Ananiam, et Saphiram, quia",
+   "otherReadings": [
+    [
+     "t",
+     1088,
+     " de templo"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 41",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n46/mode/1up"
+  },
+  {
+   "id": "v70.0072",
+   "unit": "XXI.7",
+   "type": "changed in Vivès",
+   "content": "Vivès: “induciis” for “iudiciis, ac” (p. 42). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "eiecit, concessis trium mensium ad conuersionem iudiciis, ac deinde Michael Imperator apud eundem Paulum",
+   "at": [
+    [
+     "t",
+     613,
+     625
+    ]
+   ],
+   "otherPassage": "ejecit, concessis trium mensium ad conversionem induciis; deinde Michael Imperator apud eumdem Paulum",
+   "otherReadings": [
+    [
+     "t",
+     625,
+     " induciis"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 42",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n47/mode/1up"
+  },
+  {
+   "id": "v70.0073",
+   "unit": "XXI.10",
+   "type": "changed in Vivès",
+   "content": "Vivès: “quia hoc dedecere” for “quod hoc docere” (p. 42). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "hoc non mereri putaret, sed tũ quod hoc docere Ecclesiæ mansuetudinem existimabat, tum etiam quia",
+   "at": [
+    [
+     "t",
+     251,
+     266
+    ]
+   ],
+   "otherPassage": "hoc non mereri putaret, sed tum quia hoc dedecere Ecclesiae mansuetudinem existimabat, tum etiam quia",
+   "otherReadings": [
+    [
+     "t",
+     266,
+     " quia hoc dedecere"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 42",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n47/mode/1up"
+  },
+  {
+   "id": "v70.0074",
+   "unit": "XXI.12",
+   "type": "added in Vivès",
+   "content": "Vivès: “quia” (p. 43). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Helia, & Machario similia esse facta ab omnibus vnius Dei vindicta processit",
+   "otherPassage": "Elia, et Machario similia esse facta, quia ab omnibus unius Dei vindicta processit",
+   "otherReadings": [
+    [
+     "t",
+     826,
+     " quia"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 43",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n48/mode/1up"
+  },
+  {
+   "id": "v70.0075",
+   "unit": "XXI.13",
+   "type": "changed in Vivès",
+   "content": "Vivès: “qui” for “quod” (p. 43). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "ei, qui malè agit: mirabantur aliqui quod non modo patienter, sed etiam læti",
+   "at": [
+    [
+     "t",
+     414,
+     418
+    ]
+   ],
+   "otherPassage": "ei, qui male agit. Mirabantur aliqui, qui non modo patienter, sed etiam laeti",
+   "otherReadings": [
+    [
+     "t",
+     418,
+     " qui"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 43",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n48/mode/1up"
+  },
+  {
+   "id": "v70.0076",
+   "unit": "XXII.1",
+   "type": "changed in Vivès",
+   "content": "Vivès: “videtur” for “videretur” (p. 44). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "huc nullum combussit hereticum: ergo non videretur esse voluntas Spiritus, vt comburantur. Respondeo",
+   "at": [
+    [
+     "t",
+     189,
+     198
+    ]
+   ],
+   "otherPassage": "usque huc nullum combussit hæreticum; » ergo non videtur esse voluntas spiritus, ut comburantur.",
+   "otherReadings": [
+    [
+     "t",
+     198,
+     " videtur"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 44",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n49/mode/1up"
+  },
+  {
+   "id": "v70.0077",
+   "unit": "XXII.6",
+   "type": "added in Vivès",
+   "content": "Vivès: “suas” (p. 44). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "gladios suos in vomeres, & lanceas in falces. Respondeo, non est ad",
+   "otherPassage": "gladios suos in vomeres, et lanceas suas in falces. Respondeo, non est ad",
+   "otherReadings": [
+    [
+     "t",
+     76,
+     " suas"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 44",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n49/mode/1up"
+  },
+  {
+   "id": "v70.0078",
+   "unit": "XXII.7",
+   "type": "added in Vivès",
+   "content": "Vivès: “enim” (p. 45). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "neq; nocebunt in omni Ecclesia; tametsi hæretici videntur Ecclesiæ nocere, tamen re",
+   "otherPassage": "neque nocebunt in omni Ecclesia ; tametsi enim haeretici videntur Ecclesiae nocere, tamen re",
+   "otherReadings": [
+    [
+     "t",
+     655,
+     " enim"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 45",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n50/mode/1up"
+  },
+  {
+   "id": "v70.0079",
+   "unit": "XXII.11",
+   "type": "changed in Vivès",
+   "content": "Vivès: “comburere” for “comburi” (p. 45). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Argumentum Nonum. Luc. 11. Discipulis cupientibus comburi Samaritas, Dominus ait: Nescitis cuius spiritus",
+   "at": [
+    [
+     "t",
+     50,
+     57
+    ]
+   ],
+   "otherPassage": "Argumentum Nonum. Luc. XI. Discipulis cupientibus comburere Samaritas, Dominus ait: Nescitis cujus spiritus",
+   "otherReadings": [
+    [
+     "t",
+     57,
+     " comburere"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 45",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n50/mode/1up"
+  },
+  {
+   "id": "v70.0080",
+   "unit": "XXII.14",
+   "type": "changed in Vivès",
+   "content": "Vivès: “possunt” for “potest” (p. 46). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "procul dubio extirpãdi: si autem non potest quia vel non sunt satis noti",
+   "at": [
+    [
+     "t",
+     386,
+     392
+    ]
+   ],
+   "otherPassage": "procul dubio extirpandi: si autem non possunt, quia vel non sunt satis noti",
+   "otherReadings": [
+    [
+     "t",
+     392,
+     " possunt"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 46",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n51/mode/1up"
+  },
+  {
+   "id": "v70.0081",
+   "unit": "XXII.15",
+   "type": "changed in Vivès",
+   "content": "Vivès: “tamen” for “tantũ” (p. 46). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "Semei, qui sibi male dixerat, sed tantũ in morte præcepit Salomoni, vt ipse",
+   "at": [
+    [
+     "t",
+     542,
+     547
+    ]
+   ],
+   "otherPassage": "Semei, qui sibi maledixerat, sed tamen in morte præcepit Salomoni, ut ipse",
+   "otherReadings": [
+    [
+     "t",
+     547,
+     " tamen"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 46",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n51/mode/1up"
+  },
+  {
+   "id": "v70.0082",
+   "unit": "XXII.19",
+   "type": "changed in Vivès",
+   "content": "Vivès: “quibusdam” for “penè omnibus” (p. 47). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "olim in Græcis & in Latinis penè omnibus non habebatur, nisi: Post vnam correptionem",
+   "at": [
+    [
+     "t",
+     280,
+     292
+    ]
+   ],
+   "otherPassage": "olim in Græcis et in Latinis quibusdam non habebatur, nisi: Post unam correptionem",
+   "otherReadings": [
+    [
+     "t",
+     292,
+     " quibusdam"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 47",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n52/mode/1up"
+  },
+  {
+   "id": "v70.0083",
+   "unit": "XXII.19",
+   "type": "added by Bellarmine in 1608",
+   "content": "Vivès: “in hunc locum Apostoli, qui tamen S. Hieronymus magis approbat lectionem nostram eamque dicit magis placuisse S. Athanasio, ideo dico” (a passage Bellarmine added by hand in 1608 to his copy of Venice 1599, printed after his death; Tutino sets it in italic) (p. 47). Read on the page by Claude Sonnet.",
+   "placed": true,
+   "passage": "est quæ sit vera lectio. Dico præterea Apostolum non loqui de venia danda",
+   "otherPassage": "est quae sit vera lectio. Dico praeterea, in hunc locum Apostoli, qui tamen S. Hieronymus magis approbat lectionem nostram eamque dicit magis placuisse S. Athanasio, ideo dico Apostolum non loqui de venia danda",
+   "otherReadings": [
+    [
+     "t",
+     542,
+     " in hunc locum Apostoli, qui tamen S. Hieronymus magis approbat lectionem nostram eamque dicit magis placuisse S. Athanasio, ideo dico"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 47",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n52/mode/1up"
+  },
+  {
+   "id": "v70.0084",
+   "unit": "XXII.19",
+   "type": "changed in Vivès",
+   "content": "Vivès: “ut” for “ad” (p. 47). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "quos excommunicat, semper enim duas admonitiones ad minimum præmittit",
+   "at": [
+    [
+     "t",
+     817,
+     819
+    ]
+   ],
+   "otherPassage": "quos excommunicat, semper enim duas admonitiones ut minimum præmittit.",
+   "otherReadings": [
+    [
+     "t",
+     819,
+     " ut"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 47",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n52/mode/1up"
+  },
+  {
+   "id": "v70.0085",
+   "unit": "XXII.20",
+   "type": "changed in Vivès",
+   "content": "Vivès: “V” for “6” (p. 47). Read on the page by Claude Opus.",
+   "placed": true,
+   "passage": "nos de ijs, qui foris sunt Cor Respondeo, sunt extra Ecclesiam, sed cum",
+   "at": [
+    [
+     "t",
+     106,
+     107
+    ]
+   ],
+   "otherPassage": "nos de iis, qui foris sunt, I. Corinth. V. Respondeo, sunt extra Ecclesiam, sed cum",
+   "otherReadings": [
+    [
+     "t",
+     107,
+     " V"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 47",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n52/mode/1up"
+  },
+  {
+   "id": "v70.0086",
+   "unit": "XXII.22",
+   "type": "changed in Vivès",
+   "content": "Vivès: “at” for “&” (p. 47). Read on the page by Claude Sonnet and Claude Opus.",
+   "placed": true,
+   "passage": "liberum est vouere castitatem, intrare religionem & non est liberum frangere votum, egredi",
+   "at": [
+    [
+     "t",
+     181,
+     182
+    ]
+   ],
+   "otherPassage": "liberum est vovere castitatem, intrare religionem ; at non est liberum frangere votum, egredi",
+   "otherReadings": [
+    [
+     "t",
+     182,
+     " at"
+    ]
+   ],
+   "otherPages": "Vivès 1870, t. III, p. 47",
+   "otherLink": "https://archive.org/details/operaomnia03bell_0/page/n52/mode/1up"
+  }
+ ]
+}

@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "bellarmine-de-potestate-1610",
- "version": "1.0",
- "changed": "2026-12-22",
+ "version": "1.1",
+ "changed": "2026-12-31",
  "author": "Robert Bellarmine",
  "title": "Tractatus de potestate summi pontificis in rebus temporalibus adversus Gulielmum Barclaium",
  "short": "De potestate summi pontificis · 1610",
@@ -501,6 +501,20 @@
    "label": "English",
    "panelNote": "Robert Bellarmine, On Temporal and Spiritual Authority, edited and translated by Stefania Tutino (Indianapolis: Liberty Fund, 2012), from the Online Library of Liberty, p. {page}. Tutino translates the Vivès edition (Paris 1870–1874). Her introduction and notes are left out. Sentence alignment by machine.",
    "toggle": false
+  },
+  {
+   "id": "changes-1870",
+   "file": "layers/changes-1870.json",
+   "kind": "variants",
+   "label": "Vivès 1870",
+   "default": false,
+   "tooltip": "The Opera omnia (Paris: Vivès, 1870), the text the English translation follows, against this text: its other words, the words it lacks and the passages it has more, read on the page images. Red: words of this text that Vivès lacks or changes. Underlined: the Vivès words.",
+   "tag": "Vivès",
+   "otherTag": "Vivès",
+   "baseTag": "1610",
+   "otherLinkLabel": "Vivès page",
+   "otherTitle": "reading of Vivès 1870",
+   "otherLater": true
   },
   {
    "id": "glosses",

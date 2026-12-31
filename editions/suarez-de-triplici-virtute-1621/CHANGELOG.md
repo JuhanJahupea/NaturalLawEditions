@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.5 (2026-12-31)
+
+- Reuse table against Bellarmine's *De laicis* (`reuse/suarez-de-triplici-virtute-1621__bellarmine-de-laicis-1620.json`) and its pass (`passes/bellarmine-de-laicis-1620.json`): rows 9001 (XIII.1.4, Matthew 5:39) and 9004 (XIII.7.2, Luke 3:14) set from match to possible, label commonplace, confidence 0.4. Claude Sonnet read the match rows of the tables against the Bellarmine editions (`tools/transcription/bel_j25.py rows`, prompt `tools/transcription/READ_ROWS_PROMPT_BEL.md`): these two share only a verse of Scripture with *De laicis*. Each row's `review.edit` says so. The rows stay in the table. The other two match rows of this table are kept as they were. The table against the *Tractatus* (4 rows, all possible) was not read and does not change.
+
 ## 1.4 (2026-12-24)
 
 - Translation flags read a second time (`layers/english.json`): first reading Claude Sonnet, second Claude Opus (`tools/transcription/flags_second.py`, prompt `tools/transcription/FLAGS_SECOND_PROMPT.md`), each flag against its pair and the pairs before and after it. Of 46 flags read, 38 kept, 6 revised (type 2, severity 4, note only 0), 2 dropped (adequate 2). The layer had 46 flags and has 44.

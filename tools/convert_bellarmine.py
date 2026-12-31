@@ -3,7 +3,9 @@
 # Usage: python tools/convert_bellarmine.py <VOL> <data.json>
 # data.json is built from the page transcription by tools/transcription/bel_data.py (texts/<id>/<VOL>.json); edition.json by
 # tools/transcription/bel_edition.py. The English layer is written by tools/transcription/en_align_bel.py, after this script.
-# Reuse tables and divergences come from passes (editions/<id>/passes/).
+# Reuse tables and divergences come from passes (editions/<id>/passes/). The changes layers (layers/changes-1588.json,
+# layers/changes-1870.json) are written by tools/transcription/bel_changes.py layer --write, with their marks in data.json; this
+# script reads the marks back and checks them against the layers, and lists the layers in the manifest.
 import collections, html, json, os, re, sys
 from nle import ROOT, Split, dump, load, load_pass, provenance, update_catalogue, write_tables, write_text
 
@@ -31,8 +33,42 @@ def unit_head(s):
     if s.get('margin'): rec['margin'] = s['margin']
     return rec
 
-X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'])
+# ---------- the changes layers (tools/transcription/bel_changes.py layer --write, which writes their marks into data.json) ----------
+# De laicis: Ingolstadt 1588 and Vivès 1870 (t. III); the Tractatus: Vivès 1870 (t. XII). The marks of all items stand under the
+# first layer's title; the second layer's spans are then retitled. Here they are set back to the first title for the split.
+CH = {'LAI20': [('changes-1588', 'reading of 1588'), ('changes-1870', 'reading of Vivès 1870')],
+      'POT10': [('changes-1870', 'reading of Vivès 1870')]}[VOL]   # as bel_changes.LAY
+CL = [(lid, t, load(os.path.join(OUT, 'layers', lid + '.json'))) for lid, t in CH if os.path.exists(os.path.join(OUT, 'layers', lid + '.json'))]
+SEC = D['sections']
+# a data.json just written by bel_data.py has no marks yet: this run writes text.json only, for bel_changes.py to collate, and
+# leaves the changes layers out of the manifest; bel_changes.py layer --write and a second run put them back
+if CL and not any('class="d58"' in o['html'] for s in SEC for o in [s] + s['notes']):
+    print('no changes marks in data.json: changes layers left out (run bel_changes.py layer --write, then this again)'); CL = []
+if len(CL) > 1:
+    SEC = json.loads(json.dumps(SEC))
+    for lid, t, L in CL:
+        ids_l = {it['id'] for it in L['items']}
+        for s in SEC:
+            for o in [s] + s['notes']:
+                for m in re.finditer(r'<span class="d58" data-v="([^"]*)" title="%s"' % re.escape(t), o['html']): assert m.group(1) in ids_l, m.group(0)
+    for s in SEC:
+        for o in [s] + s['notes']:
+            for lid, t, L in CL[1:]: o['html'] = o['html'].replace('title="%s"' % t, 'title="%s"' % CL[0][1])
+X = Split(SEC, unit_head, MAN['viewer']['pageBreak'], CL[0][1] if CL else None)
 write_text(ED, titles, X.units)
+inputs = [('data.json', DATA)]
+chars = lambda segs: sorted((p, q) for p, a, b in segs for q in range(a, b))
+cover = collections.defaultdict(set)   # where two layers mark the same words, the later layer's mark stands (as the viewer shows it)
+ids_all = set()
+for lid, t, L in reversed(CL):
+    inputs.append((lid + '.json', os.path.join(OUT, 'layers', lid + '.json')))
+    for it in L['items']:
+        ids_all.add(it['id'])
+        assert chars(X.var_at.get(it['id'], [])) == [c for c in chars(it.get('at', [])) if c[1] not in cover[(it['unit'], c[0])]], (it['id'], X.var_at.get(it['id']), it.get('at'))
+        assert X.older.get(it['id'], []) == it.get('otherReadings', []), (it['id'], X.older.get(it['id']), it.get('otherReadings'))
+    for it in L['items']:
+        for p_, a, b in it.get('at', []): cover[(it['unit'], p_)].update(range(a, b))
+assert set(X.var_at) <= ids_all and set(X.older) <= ids_all and not X.whole, (set(X.var_at) | set(X.older)) - ids_all
 
 # ---------- divergences ----------
 div, div_sources = [], []
@@ -55,7 +91,7 @@ import source_dating   # the dating header of this edition's own tables (tools/l
 for c in cat_reuse:
     f = os.path.join(ROOT, c['path']); T = load(f)
     if source_dating.apply(T): dump(T, f)
-provenance(ED, 'texts/%s/%s.json via tools/transcription/bel_data.py' % (ED, VOL), [('data.json', DATA)])
+provenance(ED, 'texts/%s/%s.json via tools/transcription/bel_data.py' % (ED, VOL), inputs, script='convert_bellarmine')
 entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'authorShort': 'Bellarmine', 'title': MAN['title'], 'short': MAN['short'],
          'imprint': MAN['imprint'], 'date': MAN['date'], 'lang': MAN['lang'], 'status': 'working edition',
          'menu': {'LAI20': 'Bellarmine, De laicis 1620', 'POT10': 'Bellarmine, De potestate 1610'}[VOL]}
@@ -70,7 +106,24 @@ used_f = [k for k in FAMS if k == 'B' or k in {FAM[c['to']] for c in cat_reuse} 
 p = os.path.join(OUT, 'edition.json'); MAN = load(p)
 MAN['reuse'] = {'baseTag': 'Bellarmine', 'sourceLabel': 'source',
                 'families': [{'key': k, 'label': FAMS[k][0], 'color': FAMS[k][1], 'dark': FAMS[k][2]} for k in used_f]}
-MAN['layers'] = [l for l in MAN['layers'] if l['id'] != 'divergences']
+MAN['layers'] = [l for l in MAN['layers'] if l['id'] not in ('divergences', 'changes-1588', 'changes-1870')]
+BASE = {'LAI20': '1620', 'POT10': '1610'}[VOL]
+ENTRY = {
+    'changes-1588': {'label': '1588 edition', 'tag': '1620', 'otherTag': '1588', 'otherLinkLabel': '1588 column', 'otherTitle': 'reading of 1588',
+                     'tooltip': 'Ingolstadt 1588 (\u201cEditio secunda\u201d), against this text (Paris 1620, which follows Bellarmine\u2019s revision for Venice '
+                                '1599): the words changed, added or dropped after 1588, read on the page images. Green: words of 1620 that 1588 '
+                                'has otherwise or has not. Struck through: 1588 words that 1620 drops or changes.'},
+    'changes-1870': {'label': 'Vivès 1870', 'tag': 'Vivès', 'otherTag': 'Vivès', 'otherLinkLabel': 'Vivès page', 'otherTitle': 'reading of Vivès 1870',
+                     'otherLater': True,
+                     'tooltip': 'The Opera omnia (Paris: Vivès, 1870), the text the English translation follows, against this text: its other '
+                                'words, the words it lacks and the passages it has more, read on the page images. Red: words of this text that '
+                                'Vivès lacks or changes. Underlined: the Vivès words.'}}
+k0 = sum(1 for l in MAN['layers'] if l.get('kind') == 'translation')   # after the English layer
+for k, (lid, t, L) in enumerate(CL):
+    e = ENTRY[lid]
+    MAN['layers'].insert(k0 + k, {'id': lid, 'file': 'layers/%s.json' % lid, 'kind': 'variants', 'label': e['label'], 'default': False,
+                             'tooltip': e['tooltip'], 'tag': e['tag'], 'otherTag': e['otherTag'], 'baseTag': BASE,
+                             'otherLinkLabel': e['otherLinkLabel'], 'otherTitle': e['otherTitle'], **({'otherLater': True} if e.get('otherLater') else {})})
 if div:
     for d in div: d['family'] = FAM[d['text']]
     dump({**load(os.path.join(OUT, 'layers', 'divergences.json')), 'items': div}, os.path.join(OUT, 'layers', 'divergences.json'))
@@ -83,3 +136,4 @@ if div:
 with open(p, 'w', encoding='utf-8') as f: json.dump(MAN, f, ensure_ascii=False, indent=1); f.write('\n')
 print('units', len(X.units), dict(collections.Counter(u['div'] for u in X.units)), 'pb', sum(len(u.get('pb', [])) for u in X.units))
 print('divergences', len(div), 'tables', [(c['to'], c['rows']) for c in cat_reuse])
+print('changes layers', [(lid, len(L['items'])) for lid, t, L in CL])
