@@ -11,7 +11,8 @@
 #    one goes to the § that holds its lemma (from the § of the annotation before it on), else with the annotation before it; the
 #    Prolegomena's annotations go to the § that holds their lemma. Then the
 #    marginal citations of the text (mark "marg."), in order.
-#  - Reading text: as tools/transcription/off73_data.py (long s as s, hyphens joined, italics kept, catchwords dropped).
+#  - Reading text: as tools/transcription/off73_data.py (long s as s, hyphens joined, italics kept, catchwords dropped); a Greek word
+#    divided at a line end before a letter with tonos or a letter not read is joined too (greek_join).
 import sys, os, re, json, glob, collections, unicodedata, difflib
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from paths import ROOT, WORK
@@ -30,6 +31,11 @@ def _helpers():
         m = re.search(r'^def %s\(.*?(?=^\S)' % name, src, re.S | re.M); exec(m.group(0), ns)
     return ns['esc'], ns['reading'], ns['balance']
 esc, reading, balance = _helpers()
+GJOIN = re.compile(r'([\u0370-\u03ff\u1f00-\u1fff])- (?=[\u0370-\u03ff\u1f00-\u1fff]|\[\?\])')
+def greek_join(t):
+    """A Greek word divided at a line end that reading() leaves divided: before a letter with tonos (U+0386-03CE), which it does not
+    count as lower case, or before a letter not read ("[?]"). Prol.46, note: \"ἀδι- [?]ευστον\" (J15)."""
+    return GJOIN.sub(r'\1', t)
 def fold(s):
     s = re.sub(r'\[[^\]]*\]', ' ', re.sub(r'<[^>]+>', '', s.replace('ſ', 's'))).lower()
     s = s.replace('j', 'i').replace('w', 'uu').replace('v', 'u')
@@ -209,7 +215,7 @@ for x in secs:
             if re.search(r'(\w)-\s*(</i>)?\s*$', out): x['_hold'] = len(pbs) - 1
             else: out = out.rstrip() + ' \x00%d\x00 ' % (len(pbs) - 1)
             continue
-        t = balance(esc(reading(r[1])))
+        t = balance(esc(greek_join(reading(r[1]))))
         if '_hold' in x:
             k = x.pop('_hold'); m = re.search(r'(\w)-\s*(</i>)?\s*$', out)
             w = re.match(r'(<i>)?([\wàâçéèêëîïôûùüæœ̃]+)(.*)', t.lstrip(), re.S)
@@ -220,7 +226,7 @@ for x in secs:
         out += t if out.endswith(' ') or not out else ' ' + t
     out = re.sub(r'\s+', ' ', out).strip()
     x['html'] = re.sub(r'<i></i>', '', re.sub(r'\s*\x00(\d+)\x00\s*', lambda m: ' ' + pbs[int(m.group(1))], out))
-    x['notes'] = [{'mark': '*', 'html': balance(esc(reading(n['text']))).strip()} for n in x.pop('anns')]
+    x['notes'] = [{'mark': '*', 'html': balance(esc(greek_join(reading(n['text'])))).strip()} for n in x.pop('anns')]
     x['notes'] += [{'mark': 'marg.', 'html': esc(reading(t)).strip()} for t in x.pop('margins')]
     if x['kind'] == 'heading':
         plain = re.sub(r'<[^>]+>', '', re.sub(r'<span class="pb"[^>]*>.*?</span>', '', x['html'])).strip()

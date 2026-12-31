@@ -1,0 +1,7274 @@
+{
+ "format": "nle-citations/1",
+ "edition": "grotius-de-jure-belli-1646",
+ "date": "2026-12-30",
+ "description": "Every mention of Cicero and Seneca by name in De iure belli ac pacis (1646), text and notes (the gold set of tools/transcription/jbp_shared.py): the rows of passes/cicero-latin.json and seneca-latin.json that cover it, or the reader's verdict (tools/transcription/jbp_cite.py apply). verdict none, why: general (the author named without a passage), not found (no candidate held the passage), elder (Seneca the Elder, whose works the sources lack; not read), other.",
+ "citations": [
+  {
+   "unit": "Prol.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5000"
+   ]
+  },
+  {
+   "unit": "Prol.3",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7000"
+   ]
+  },
+  {
+   "unit": "Prol.8",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7001",
+    "seneca-latin 7002",
+    "seneca-latin 7003",
+    "seneca-latin 7004",
+    "seneca-latin 7005",
+    "seneca-latin 7006"
+   ]
+  },
+  {
+   "id": "m001",
+   "unit": "Prol.12",
+   "where": "note n2 (*)",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "Epistulae ad familiares",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Candidate 1 is Fam. 9.21, which reports the change from Papisius to Papirius.",
+   "rows": [
+    "cicero-latin 5196"
+   ]
+  },
+  {
+   "unit": "Prol.24",
+   "where": "note n0",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "Epistulae ad familiares",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5003"
+   ]
+  },
+  {
+   "id": "m002",
+   "unit": "Prol.41",
+   "where": "note n0 (*)",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Cicero's books are named only as Alexander Severus's reading, with no passage drawn on.",
+   "why": "general"
+  },
+  {
+   "id": "m003",
+   "unit": "Prol.43",
+   "where": "note n0 (*)",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Tertullian's remark that Seneca is often ours names the author without a passage.",
+   "why": "general"
+  },
+  {
+   "id": "m004",
+   "unit": "Prol.43",
+   "where": "note n0 (*)",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Cicero is named inside a quotation from Augustine, with no passage of Cicero.",
+   "why": "general"
+  },
+  {
+   "id": "m005",
+   "unit": "I.1.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The definition of war as contending by force (cf. Off. 1.34) is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "unit": "I.1.3",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5004"
+   ]
+  },
+  {
+   "unit": "I.1.3",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7008",
+    "seneca-latin 7009"
+   ]
+  },
+  {
+   "unit": "I.1.3",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7009"
+   ]
+  },
+  {
+   "unit": "I.1.7",
+   "where": "note n0",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5005",
+    "cicero-latin 5006"
+   ]
+  },
+  {
+   "unit": "I.1.7",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7010"
+   ]
+  },
+  {
+   "id": "m006",
+   "unit": "I.1.10",
+   "where": "note n0 (*)",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "De re publica",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The passage of De re publica III quoted by Lactantius VI.8 (the true law as right reason) is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "unit": "I.1.10",
+   "where": "note n1",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5007"
+   ]
+  },
+  {
+   "unit": "I.1.11",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5008"
+   ]
+  },
+  {
+   "unit": "I.1.11",
+   "where": "note n4",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De ira",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7011"
+   ]
+  },
+  {
+   "unit": "I.1.12",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5009"
+   ]
+  },
+  {
+   "unit": "I.1.12",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7012",
+    "seneca-latin 7013"
+   ]
+  },
+  {
+   "unit": "I.1.12",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7012",
+    "seneca-latin 7013"
+   ]
+  },
+  {
+   "unit": "I.2.1",
+   "where": "text",
+   "names": [
+    "Tullius"
+   ],
+   "author": "Cicero",
+   "work": "De finibus",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5010",
+    "cicero-latin 5011",
+    "cicero-latin 5012",
+    "cicero-latin 5013",
+    "cicero-latin 5017"
+   ]
+  },
+  {
+   "unit": "I.2.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De finibus",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5010",
+    "cicero-latin 5011",
+    "cicero-latin 5012",
+    "cicero-latin 5013",
+    "cicero-latin 5017"
+   ]
+  },
+  {
+   "unit": "I.2.1",
+   "where": "text",
+   "names": [
+    "Tullii"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5010",
+    "cicero-latin 5011",
+    "cicero-latin 5012",
+    "cicero-latin 5013",
+    "cicero-latin 5014",
+    "cicero-latin 5015",
+    "cicero-latin 5016",
+    "cicero-latin 5017"
+   ]
+  },
+  {
+   "unit": "I.2.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5010",
+    "cicero-latin 5011",
+    "cicero-latin 5012",
+    "cicero-latin 5013",
+    "cicero-latin 5014",
+    "cicero-latin 5015",
+    "cicero-latin 5016",
+    "cicero-latin 5017"
+   ]
+  },
+  {
+   "unit": "I.2.1",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7014",
+    "seneca-latin 7015",
+    "seneca-latin 7016"
+   ]
+  },
+  {
+   "unit": "I.2.1",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7014",
+    "seneca-latin 7015",
+    "seneca-latin 7016"
+   ]
+  },
+  {
+   "unit": "I.2.3",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5018",
+    "cicero-latin 5019",
+    "cicero-latin 5020"
+   ]
+  },
+  {
+   "unit": "I.2.3",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7017",
+    "seneca-latin 7018"
+   ]
+  },
+  {
+   "unit": "I.2.3",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7017",
+    "seneca-latin 7018"
+   ]
+  },
+  {
+   "unit": "I.2.7",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7019",
+    "seneca-latin 7020"
+   ]
+  },
+  {
+   "unit": "I.2.8",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De constantia sapientis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7021",
+    "seneca-latin 7022"
+   ]
+  },
+  {
+   "unit": "I.2.8",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7021",
+    "seneca-latin 7022",
+    "seneca-latin 7023",
+    "seneca-latin 7024",
+    "seneca-latin 7025"
+   ]
+  },
+  {
+   "unit": "I.2.8",
+   "where": "text",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "De finibus",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5021"
+   ]
+  },
+  {
+   "unit": "I.2.8",
+   "where": "note n13",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "De clementia",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7023",
+    "seneca-latin 7024"
+   ]
+  },
+  {
+   "unit": "I.2.8",
+   "where": "note n20",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7021",
+    "seneca-latin 7022",
+    "seneca-latin 7023",
+    "seneca-latin 7024",
+    "seneca-latin 7025"
+   ]
+  },
+  {
+   "unit": "I.2.8",
+   "where": "note n6",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7025"
+   ]
+  },
+  {
+   "unit": "I.3.3",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5022"
+   ]
+  },
+  {
+   "id": "m007",
+   "unit": "I.3.4",
+   "where": "note n0 (*)",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Octavia",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Grotius cites De vita beata 24, while all the candidates are from the Octavia.",
+   "why": "not found"
+  },
+  {
+   "id": "m008",
+   "unit": "I.3.5",
+   "where": "text",
+   "names": [
+    "Tullius",
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "No candidate defends Octavian and Decimus Brutus for arming on private counsel; Phil. 10.15 only praises their armies among others.",
+   "why": "not found"
+  },
+  {
+   "id": "m009",
+   "unit": "I.3.8",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The passage on men subjecting themselves to another's power (apparently Off. 2.22) is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "unit": "I.3.8",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7026",
+    "seneca-latin 7027"
+   ]
+  },
+  {
+   "unit": "I.3.8",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5023",
+    "cicero-latin 5024"
+   ]
+  },
+  {
+   "unit": "I.3.8",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5023",
+    "cicero-latin 5024"
+   ]
+  },
+  {
+   "unit": "I.3.8",
+   "where": "note n1",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De legibus",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5023",
+    "cicero-latin 5024"
+   ]
+  },
+  {
+   "unit": "I.3.8",
+   "where": "note n5",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7027"
+   ]
+  },
+  {
+   "id": "m010",
+   "unit": "I.3.8",
+   "where": "note n8 (*)",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "Epistulae ad familiares",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The letter meant is to his brother Quintus (on Caunus and Rhodes), and the candidates are all from Ad familiares.",
+   "why": "not found"
+  },
+  {
+   "unit": "I.3.12",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5025",
+    "cicero-latin 5026",
+    "cicero-latin 5027"
+   ]
+  },
+  {
+   "unit": "I.3.12",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7028",
+    "seneca-latin 7029"
+   ]
+  },
+  {
+   "unit": "I.3.12",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5025",
+    "cicero-latin 5026",
+    "cicero-latin 5027"
+   ]
+  },
+  {
+   "unit": "I.3.12",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5025",
+    "cicero-latin 5026",
+    "cicero-latin 5027"
+   ]
+  },
+  {
+   "unit": "I.3.12",
+   "where": "note n0",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "Epistulae ad familiares",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5027"
+   ]
+  },
+  {
+   "id": "m011",
+   "unit": "I.3.20",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "De re publica",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Rep. 2.54 states that there was appeal even from the kings, citing the pontifical books.",
+   "rows": [
+    "cicero-latin 5197"
+   ]
+  },
+  {
+   "id": "m012",
+   "unit": "I.3.20",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Ep. 108.31 is exactly the note of Seneca that Grotius reports.",
+   "rows": [
+    "seneca-latin 7228"
+   ]
+  },
+  {
+   "unit": "I.3.20",
+   "where": "text",
+   "names": [
+    "Tullius"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5028"
+   ]
+  },
+  {
+   "unit": "I.3.20",
+   "where": "note n3",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5028"
+   ]
+  },
+  {
+   "unit": "I.3.21",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5029"
+   ]
+  },
+  {
+   "unit": "I.4.2",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7030"
+   ]
+  },
+  {
+   "unit": "I.4.4",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7031"
+   ]
+  },
+  {
+   "unit": "I.4.4",
+   "where": "note n5",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5030"
+   ]
+  },
+  {
+   "id": "m013",
+   "unit": "I.4.6",
+   "where": "note n1 (*)",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "reader": "Claude Opus",
+   "reason": "Grotius cites the letter as a whole, and Ep. 58.9 makes animal a genus over species, which is itself a kind in the middle; this sentence fits better than the 'commune vinculum' one, though the actual words 'genera quidem sunt, sed specialia' come at 58.12, which is not among the candidates.",
+   "check": "revised",
+   "rows": [
+    "seneca-latin 7229"
+   ]
+  },
+  {
+   "unit": "I.4.7",
+   "where": "note n7",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De clementia",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7033",
+    "seneca-latin 7034",
+    "seneca-latin 7035",
+    "seneca-latin 7036",
+    "seneca-latin 7037"
+   ]
+  },
+  {
+   "id": "m014",
+   "unit": "I.4.10",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The line on obeying a father except where he would cease to be a father appears to come from the elder Seneca's Controversiae and is in none of the candidates.",
+   "why": "elder"
+  },
+  {
+   "id": "m015",
+   "unit": "I.4.15",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Cicero's view on the Sullan law about the sons of the proscribed comes from a lost speech known through Quintilian.",
+   "why": "other"
+  },
+  {
+   "id": "m016",
+   "unit": "I.4.19",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De re publica",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The rendering of Plato's maxim is in Fam. 1.9.18, not among the De re publica candidates.",
+   "why": "not found"
+  },
+  {
+   "unit": "I.4.19",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5031",
+    "cicero-latin 5032"
+   ]
+  },
+  {
+   "unit": "I.4.19",
+   "where": "text",
+   "names": [
+    "Ciceroni"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5031",
+    "cicero-latin 5032"
+   ]
+  },
+  {
+   "id": "m017",
+   "unit": "I.5.2",
+   "where": "note n1 (marg.)",
+   "names": [
+    "Cic."
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "reader": "Claude Opus",
+   "reason": "The book number (II) and the Panaetius attribution match Off. 2.16, where Panaetius says no general achieves anything without other men's help, which suits a chapter on who wages war and with whose aid; 2.35 names Panaetius only on popular usage about the virtues, but the main text is not shown, so the row stays possible.",
+   "check": "confirmed",
+   "rows": [
+    "cicero-latin 5198"
+   ]
+  },
+  {
+   "id": "m018",
+   "unit": "I.5.4",
+   "where": "note n2",
+   "names": [
+    "Sen."
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "unit": "II.1.1",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5033"
+   ]
+  },
+  {
+   "unit": "II.1.1",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7038",
+    "seneca-latin 7039",
+    "seneca-latin 7040"
+   ]
+  },
+  {
+   "unit": "II.1.1",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7038",
+    "seneca-latin 7039",
+    "seneca-latin 7040"
+   ]
+  },
+  {
+   "unit": "II.1.1",
+   "where": "note n5",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De ira",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7040"
+   ]
+  },
+  {
+   "unit": "II.1.1",
+   "where": "note n5",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7038",
+    "seneca-latin 7039",
+    "seneca-latin 7040"
+   ]
+  },
+  {
+   "id": "m019",
+   "unit": "II.1.1",
+   "where": "note n6 (*)",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The passage of Ben. 1.13 calling Alexander a brigand is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.1.2",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7041"
+   ]
+  },
+  {
+   "unit": "II.1.5",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5034"
+   ]
+  },
+  {
+   "unit": "II.1.5",
+   "where": "text",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5034",
+    "cicero-latin 5035"
+   ]
+  },
+  {
+   "id": "m020",
+   "unit": "II.1.7",
+   "where": "text",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The story of Marius's tribune killed by a soldier (apparently Mil. 9) is not in the candidate text, which stops at section 8.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.1.7",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7042"
+   ]
+  },
+  {
+   "id": "m021",
+   "unit": "II.1.7",
+   "where": "note n1 (*)",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The note refers to the same story of Marius's tribune, which no candidate contains.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.1.9",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7043",
+    "seneca-latin 7044"
+   ]
+  },
+  {
+   "unit": "II.1.9",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7043",
+    "seneca-latin 7044"
+   ]
+  },
+  {
+   "unit": "II.1.9",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7044"
+   ]
+  },
+  {
+   "unit": "II.2.2",
+   "where": "text",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "De finibus",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5036"
+   ]
+  },
+  {
+   "unit": "II.2.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5036",
+    "cicero-latin 5037",
+    "cicero-latin 5038",
+    "cicero-latin 5039",
+    "cicero-latin 5040"
+   ]
+  },
+  {
+   "unit": "II.2.2",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7046"
+   ]
+  },
+  {
+   "unit": "II.2.2",
+   "where": "note n10",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7045",
+    "seneca-latin 7049",
+    "seneca-latin 7050"
+   ]
+  },
+  {
+   "unit": "II.2.2",
+   "where": "note n11",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Naturales quaestiones",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7047",
+    "seneca-latin 7048"
+   ]
+  },
+  {
+   "unit": "II.2.2",
+   "where": "note n12",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7045",
+    "seneca-latin 7046",
+    "seneca-latin 7047",
+    "seneca-latin 7048",
+    "seneca-latin 7049",
+    "seneca-latin 7050"
+   ]
+  },
+  {
+   "unit": "II.2.2",
+   "where": "note n13",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7045",
+    "seneca-latin 7046",
+    "seneca-latin 7047",
+    "seneca-latin 7048",
+    "seneca-latin 7049",
+    "seneca-latin 7050"
+   ]
+  },
+  {
+   "unit": "II.2.2",
+   "where": "note n17",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5036",
+    "cicero-latin 5037",
+    "cicero-latin 5038",
+    "cicero-latin 5039",
+    "cicero-latin 5040"
+   ]
+  },
+  {
+   "unit": "II.2.2",
+   "where": "note n18",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5037",
+    "cicero-latin 5038",
+    "cicero-latin 5039",
+    "cicero-latin 5040"
+   ]
+  },
+  {
+   "unit": "II.2.2",
+   "where": "note n34",
+   "names": [
+    "Cic."
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5037",
+    "cicero-latin 5038",
+    "cicero-latin 5039",
+    "cicero-latin 5040"
+   ]
+  },
+  {
+   "unit": "II.2.2",
+   "where": "note n5",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7045",
+    "seneca-latin 7049",
+    "seneca-latin 7050"
+   ]
+  },
+  {
+   "id": "m022",
+   "unit": "II.2.3",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "unit": "II.2.6",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "Philippicae",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5041"
+   ]
+  },
+  {
+   "id": "m023",
+   "unit": "II.2.6",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "id": "m024",
+   "unit": "II.2.6",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "unit": "II.2.8",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5042"
+   ]
+  },
+  {
+   "id": "m025",
+   "unit": "II.2.11",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Off. 1.52 has the words on things useful to the receiver and not burdensome to the giver.",
+   "rows": [
+    "cicero-latin 5199"
+   ]
+  },
+  {
+   "id": "m026",
+   "unit": "II.2.11",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Ben. 4.29.2 denies that giving a light for a fire is called a benefit.",
+   "rows": [
+    "seneca-latin 7230"
+   ]
+  },
+  {
+   "id": "m027",
+   "unit": "II.2.14",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The remark about paying to cross on bridges is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.2.18",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7052",
+    "seneca-latin 7053"
+   ]
+  },
+  {
+   "unit": "II.3.4",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7055",
+    "seneca-latin 7056",
+    "seneca-latin 7057",
+    "seneca-latin 7058"
+   ]
+  },
+  {
+   "id": "m028",
+   "unit": "II.3.10",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "unit": "II.3.19",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7059",
+    "seneca-latin 7060"
+   ]
+  },
+  {
+   "unit": "II.4.2",
+   "where": "text",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5043",
+    "cicero-latin 5044"
+   ]
+  },
+  {
+   "unit": "II.4.8",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5045",
+    "cicero-latin 5046",
+    "cicero-latin 5047"
+   ]
+  },
+  {
+   "unit": "II.4.8",
+   "where": "note n3",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5045",
+    "cicero-latin 5046",
+    "cicero-latin 5047"
+   ]
+  },
+  {
+   "unit": "II.4.12",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7061"
+   ]
+  },
+  {
+   "id": "m029",
+   "unit": "II.5.1",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "unit": "II.5.7",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7062"
+   ]
+  },
+  {
+   "unit": "II.5.12",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Phaedra",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7063"
+   ]
+  },
+  {
+   "id": "m030",
+   "unit": "II.5.13",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The words on the marriages of the gods come from Seneca's lost De superstitione, known through Augustine.",
+   "why": "other"
+  },
+  {
+   "unit": "II.5.13",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5048"
+   ]
+  },
+  {
+   "id": "m031",
+   "unit": "II.5.18",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "id": "m032",
+   "unit": "II.5.18",
+   "where": "note n2",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "unit": "II.5.19",
+   "where": "note n0",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "Epistulae ad familiares",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5049"
+   ]
+  },
+  {
+   "unit": "II.5.19",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7064"
+   ]
+  },
+  {
+   "id": "m033",
+   "unit": "II.5.20",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "id": "m034",
+   "unit": "II.5.20",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "unit": "II.5.24",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5050",
+    "cicero-latin 5051"
+   ]
+  },
+  {
+   "unit": "II.5.28",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7066"
+   ]
+  },
+  {
+   "unit": "II.5.28",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7066"
+   ]
+  },
+  {
+   "unit": "II.5.29",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7067"
+   ]
+  },
+  {
+   "id": "m035",
+   "unit": "II.5.32",
+   "where": "note n2 (marg.)",
+   "names": [
+    "Cic."
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "No candidate is given for the citation of Pro Caecina.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.7.9",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5052",
+    "cicero-latin 5053"
+   ]
+  },
+  {
+   "unit": "II.7.9",
+   "where": "note n2",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7068",
+    "seneca-latin 7069"
+   ]
+  },
+  {
+   "unit": "II.7.10",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5054",
+    "cicero-latin 5055",
+    "cicero-latin 5056"
+   ]
+  },
+  {
+   "unit": "II.7.10",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5054",
+    "cicero-latin 5055",
+    "cicero-latin 5056"
+   ]
+  },
+  {
+   "unit": "II.7.10",
+   "where": "note n1",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5054",
+    "cicero-latin 5055",
+    "cicero-latin 5056"
+   ]
+  },
+  {
+   "unit": "II.8.9",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7070"
+   ]
+  },
+  {
+   "unit": "II.8.9",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5057"
+   ]
+  },
+  {
+   "id": "m036",
+   "unit": "II.8.9",
+   "where": "note n2 (*)",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Naturales quaestiones",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Nat. 3.25.8 describes the floating islands.",
+   "rows": [
+    "seneca-latin 7231"
+   ]
+  },
+  {
+   "id": "m037",
+   "unit": "II.8.25",
+   "where": "note n0 (*)",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Cicero appears only in the title of Boethius's commentary on the Topica.",
+   "why": "general"
+  },
+  {
+   "unit": "II.9.3",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7071",
+    "seneca-latin 7072",
+    "seneca-latin 7073"
+   ]
+  },
+  {
+   "unit": "II.9.3",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7071",
+    "seneca-latin 7072",
+    "seneca-latin 7073"
+   ]
+  },
+  {
+   "unit": "II.9.3",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7071",
+    "seneca-latin 7072",
+    "seneca-latin 7073"
+   ]
+  },
+  {
+   "unit": "II.9.3",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7071",
+    "seneca-latin 7072",
+    "seneca-latin 7073"
+   ]
+  },
+  {
+   "unit": "II.9.3",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7071",
+    "seneca-latin 7072",
+    "seneca-latin 7073"
+   ]
+  },
+  {
+   "id": "m038",
+   "unit": "II.9.3",
+   "where": "note n8 (marg.)",
+   "names": [
+    "Sen."
+   ],
+   "author": "Seneca",
+   "work": "De clementia",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "No candidate is given for De clementia 1.4.",
+   "why": "not found"
+  },
+  {
+   "id": "m039",
+   "unit": "II.9.4",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Consolationes",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "No candidate is the passage on peoples swallowed by earthquake or chasm.",
+   "why": "not found"
+  },
+  {
+   "id": "m040",
+   "unit": "II.9.4",
+   "where": "note n1 (*)",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Naturales quaestiones",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Candidate 2 is chapter 32 (of Book VI in modern numbering) on the sea taking Helice and Buris.",
+   "rows": [
+    "seneca-latin 7232"
+   ]
+  },
+  {
+   "id": "m041",
+   "unit": "II.9.6",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The words that no image of a commonwealth was left to Capua (apparently Leg. agr. 2.88) are not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "id": "m042",
+   "unit": "II.9.6",
+   "where": "note n5 (marg.)",
+   "names": [
+    "Cic."
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "No candidate clearly states the point on Capua for which the first speech against Rullus is cited.",
+   "why": "not found"
+  },
+  {
+   "id": "m043",
+   "unit": "II.9.10",
+   "where": "text",
+   "names": [
+    "Tullius"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Tullius here is King Tullus Hostilius as quoted by Dionysius, not Cicero.",
+   "why": "other"
+  },
+  {
+   "id": "m044",
+   "unit": "II.10.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "De officiis 3.73 tells of the forged will of Basilus and the shares taken by Crassus and Hortensius.",
+   "rows": [
+    "cicero-latin 5200"
+   ]
+  },
+  {
+   "unit": "II.10.2",
+   "where": "text",
+   "names": [
+    "Tullius"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5058"
+   ]
+  },
+  {
+   "unit": "II.11.1",
+   "where": "text",
+   "names": [
+    "Tullii"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5059"
+   ]
+  },
+  {
+   "unit": "II.11.1",
+   "where": "text",
+   "names": [
+    "Tullius"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5059"
+   ]
+  },
+  {
+   "id": "m045",
+   "unit": "II.11.4",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Grotius only says he will treat later what is adduced from Cicero, and no candidate holds that passage.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.11.4",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7074"
+   ]
+  },
+  {
+   "id": "m046",
+   "unit": "II.11.6",
+   "where": "text",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "De oratore",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The case of the will made in the false belief that the son was dead is De oratore 1.175; candidate 1 (1.245) only alludes to the soldier's suit without stating it.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.11.6",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7075"
+   ]
+  },
+  {
+   "id": "m047",
+   "unit": "II.11.7",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "unit": "II.12.9",
+   "where": "text",
+   "names": [
+    "Tullio"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5060",
+    "cicero-latin 5061",
+    "cicero-latin 5062"
+   ]
+  },
+  {
+   "unit": "II.12.9",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5060",
+    "cicero-latin 5061",
+    "cicero-latin 5062"
+   ]
+  },
+  {
+   "unit": "II.12.9",
+   "where": "note n4",
+   "names": [
+    "Cic."
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5060",
+    "cicero-latin 5061",
+    "cicero-latin 5062"
+   ]
+  },
+  {
+   "unit": "II.12.12",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5063"
+   ]
+  },
+  {
+   "id": "m048",
+   "unit": "II.12.13",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "No candidate contains Seneca's remark that some owe good faith and others guardianship.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.12.14",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "In Verrem",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5064"
+   ]
+  },
+  {
+   "unit": "II.12.14",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7076"
+   ]
+  },
+  {
+   "unit": "II.12.15",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7077"
+   ]
+  },
+  {
+   "unit": "II.12.15",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7077"
+   ]
+  },
+  {
+   "id": "m049",
+   "unit": "II.12.20",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Cicero is named among authors who spoke against usury, with no passage indicated.",
+   "why": "general"
+  },
+  {
+   "unit": "II.12.23",
+   "where": "note n0",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5065"
+   ]
+  },
+  {
+   "id": "m050",
+   "unit": "II.12.24",
+   "where": "note n0 (*)",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De finibus",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The passage on the pinna and pinoteres (apparently De finibus 3.63) is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.12.26",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7078",
+    "seneca-latin 7079"
+   ]
+  },
+  {
+   "unit": "II.13.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5066"
+   ]
+  },
+  {
+   "unit": "II.13.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5066"
+   ]
+  },
+  {
+   "unit": "II.13.3",
+   "where": "text",
+   "names": [
+    "Tullii"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5067",
+    "cicero-latin 5068"
+   ]
+  },
+  {
+   "unit": "II.13.3",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5067",
+    "cicero-latin 5068"
+   ]
+  },
+  {
+   "id": "m051",
+   "unit": "II.13.3",
+   "where": "note n4 (*)",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Naturales quaestiones",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Naturales quaestiones 2.37 is not among the candidate sections.",
+   "why": "not found"
+  },
+  {
+   "id": "m052",
+   "unit": "II.13.5",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "id": "m053",
+   "unit": "II.13.6",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "De officiis 3.95 gives Agamemnon's vow as a promise that should not have been kept.",
+   "rows": [
+    "cicero-latin 5201"
+   ]
+  },
+  {
+   "unit": "II.13.6",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7080"
+   ]
+  },
+  {
+   "id": "m054",
+   "unit": "II.13.14",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Grotius quotes the closing sentence of De officiis 3.112.",
+   "rows": [
+    "cicero-latin 5202"
+   ]
+  },
+  {
+   "id": "m055",
+   "unit": "II.13.14",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "De officiis 3.113 reports the ten prisoners sworn to return to Hannibal.",
+   "rows": [
+    "cicero-latin 5203"
+   ]
+  },
+  {
+   "unit": "II.13.15",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5069",
+    "cicero-latin 5070"
+   ]
+  },
+  {
+   "unit": "II.13.15",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5069",
+    "cicero-latin 5070"
+   ]
+  },
+  {
+   "unit": "II.13.20",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7081"
+   ]
+  },
+  {
+   "unit": "II.13.21",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5072",
+    "cicero-latin 5073",
+    "cicero-latin 5074",
+    "cicero-latin 5075"
+   ]
+  },
+  {
+   "unit": "II.13.21",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5072",
+    "cicero-latin 5073",
+    "cicero-latin 5074",
+    "cicero-latin 5075"
+   ]
+  },
+  {
+   "unit": "II.13.22",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5076"
+   ]
+  },
+  {
+   "unit": "II.13.22",
+   "where": "note n1",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5076"
+   ]
+  },
+  {
+   "id": "m056",
+   "unit": "II.15.3",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "id": "m057",
+   "unit": "II.15.3",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "id": "m058",
+   "unit": "II.15.9",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The passage on showing the way to strangers (apparently De officiis 1.51-52) is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "id": "m059",
+   "unit": "II.15.9",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "No candidate from Seneca mentions showing the way to strangers.",
+   "why": "not found"
+  },
+  {
+   "id": "m060",
+   "unit": "II.15.17",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "No candidate is from Pro Balbo, where the agreement with the people of Gades is discussed.",
+   "why": "not found"
+  },
+  {
+   "id": "m061",
+   "unit": "II.16.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The quoted maxim on good faith (apparently De officiis 1.40) is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "id": "m062",
+   "unit": "II.16.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Grotius repeats the words of De officiis 3.113 in indirect speech.",
+   "rows": [
+    "cicero-latin 5204"
+   ]
+  },
+  {
+   "unit": "II.16.3",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "Academica",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5077"
+   ]
+  },
+  {
+   "unit": "II.16.3",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5077"
+   ]
+  },
+  {
+   "unit": "II.16.8",
+   "where": "note n0",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5078"
+   ]
+  },
+  {
+   "id": "m063",
+   "unit": "II.16.12",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Grotius points to Pro Caecina's argument on being driven out, and no candidate is from that speech.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.16.20",
+   "where": "text",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5079",
+    "cicero-latin 5080",
+    "cicero-latin 5081",
+    "cicero-latin 5082"
+   ]
+  },
+  {
+   "unit": "II.16.20",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5079",
+    "cicero-latin 5080",
+    "cicero-latin 5081",
+    "cicero-latin 5082"
+   ]
+  },
+  {
+   "id": "m064",
+   "unit": "II.16.20",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "id": "m065",
+   "unit": "II.16.20",
+   "where": "note n1 (*)",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The note cites Arellius Fuscus in a Controversia of Seneca the Elder.",
+   "why": "elder"
+  },
+  {
+   "id": "m066",
+   "unit": "II.16.20",
+   "where": "note n2 (*)",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "De inventione",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The candidates are prefatory passages of De inventione 2 and do not give the point the note refers to.",
+   "why": "not found"
+  },
+  {
+   "id": "m067",
+   "unit": "II.16.26",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "id": "m068",
+   "unit": "II.16.27",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De constantia sapientis",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The quotation on keeping a promise only while circumstances are unchanged (apparently De beneficiis 4.35) is not in the De constantia candidates.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.16.27",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5083",
+    "cicero-latin 5084"
+   ]
+  },
+  {
+   "unit": "II.16.27",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5083",
+    "cicero-latin 5084"
+   ]
+  },
+  {
+   "unit": "II.16.27",
+   "where": "note n2",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7082",
+    "seneca-latin 7083",
+    "seneca-latin 7084",
+    "seneca-latin 7085"
+   ]
+  },
+  {
+   "id": "m069",
+   "unit": "II.16.29",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Cicero's rules on conflicting texts (De inventione 2.145 ff.) are not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "id": "m070",
+   "unit": "II.16.29",
+   "where": "note n0 (*)",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De inventione",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The section of De inventione 2 with the rules on conflicting laws is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "id": "m071",
+   "unit": "II.16.29",
+   "where": "note n1 (*)",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "In Verrem",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "No candidate from the Verrines compares a permitting law with a commanding one.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.17.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5085"
+   ]
+  },
+  {
+   "unit": "II.17.7",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "Philippicae",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5086"
+   ]
+  },
+  {
+   "id": "m072",
+   "unit": "II.17.12",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "id": "m073",
+   "unit": "II.17.12",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "id": "m074",
+   "unit": "II.17.19",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The distinction between a lawful enemy and pirates (apparently De officiis 3.107-108) is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.18.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5087",
+    "cicero-latin 5088"
+   ]
+  },
+  {
+   "unit": "II.18.1",
+   "where": "note n0",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "In Verrem",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5088"
+   ]
+  },
+  {
+   "unit": "II.18.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5089"
+   ]
+  },
+  {
+   "id": "m075",
+   "unit": "II.18.4",
+   "where": "text",
+   "names": [
+    "Tullius"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Grotius quotes Philippic 8.23 on the envoy C. Popilius.",
+   "rows": [
+    "cicero-latin 5205"
+   ]
+  },
+  {
+   "id": "m076",
+   "unit": "II.18.4",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The question whether a son should accuse a father who betrays his country (apparently De officiis 3.90) is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "id": "m077",
+   "unit": "II.18.6",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "In Verrem",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Verrines 2.1.85 says that envoys should be safe even among enemy weapons.",
+   "rows": [
+    "cicero-latin 5206"
+   ]
+  },
+  {
+   "unit": "II.18.6",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De ira",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7086"
+   ]
+  },
+  {
+   "unit": "II.18.10",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7087"
+   ]
+  },
+  {
+   "unit": "II.18.10",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7087"
+   ]
+  },
+  {
+   "id": "m078",
+   "unit": "II.18.11",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The passage on the ill-treated envoys as cause of war with Mithridates (apparently Pro lege Manilia 11) is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "id": "m079",
+   "unit": "II.19.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "No candidate speaks of burial as an act of humanity.",
+   "why": "not found"
+  },
+  {
+   "id": "m080",
+   "unit": "II.19.1",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Seneca's words on burial (the note points to De beneficiis 5.20) are not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "id": "m081",
+   "unit": "II.19.1",
+   "where": "note n18 (marg.)",
+   "names": [
+    "Sen."
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "De beneficiis 5.20 is not among the candidates, which are all from 5.1.",
+   "why": "not found"
+  },
+  {
+   "id": "m082",
+   "unit": "II.19.2",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "No candidate calls burial a public act of humanity.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.19.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5090",
+    "cicero-latin 5091"
+   ]
+  },
+  {
+   "unit": "II.19.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5090",
+    "cicero-latin 5091"
+   ]
+  },
+  {
+   "unit": "II.19.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De legibus",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5090"
+   ]
+  },
+  {
+   "unit": "II.19.2",
+   "where": "text",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "De inventione",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5091"
+   ]
+  },
+  {
+   "unit": "II.19.5",
+   "where": "note n2",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7088"
+   ]
+  },
+  {
+   "unit": "II.19.5",
+   "where": "note n6",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5092",
+    "cicero-latin 5093"
+   ]
+  },
+  {
+   "unit": "II.20.2",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De ira",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7089"
+   ]
+  },
+  {
+   "unit": "II.20.3",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7090"
+   ]
+  },
+  {
+   "unit": "II.20.4",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7091",
+    "seneca-latin 7092",
+    "seneca-latin 7093",
+    "seneca-latin 7094"
+   ]
+  },
+  {
+   "unit": "II.20.4",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7091",
+    "seneca-latin 7092",
+    "seneca-latin 7093",
+    "seneca-latin 7094"
+   ]
+  },
+  {
+   "unit": "II.20.4",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De ira",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7091",
+    "seneca-latin 7092",
+    "seneca-latin 7093",
+    "seneca-latin 7094"
+   ]
+  },
+  {
+   "id": "m083",
+   "unit": "II.20.5",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "No candidate says that pain is eased by punishment.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.20.5",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7095",
+    "seneca-latin 7096",
+    "seneca-latin 7097"
+   ]
+  },
+  {
+   "unit": "II.20.5",
+   "where": "note n2",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De ira",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7095",
+    "seneca-latin 7096",
+    "seneca-latin 7097"
+   ]
+  },
+  {
+   "unit": "II.20.5",
+   "where": "note n3",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De ira",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7095",
+    "seneca-latin 7096",
+    "seneca-latin 7097"
+   ]
+  },
+  {
+   "unit": "II.20.5",
+   "where": "note n5",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De ira",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7095",
+    "seneca-latin 7096",
+    "seneca-latin 7097"
+   ]
+  },
+  {
+   "unit": "II.20.6",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De ira",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7098",
+    "seneca-latin 7099"
+   ]
+  },
+  {
+   "id": "m084",
+   "unit": "II.20.7",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Seneca's words that it is sometimes in the interest of those who perish to perish are not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.20.8",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5095",
+    "cicero-latin 5096"
+   ]
+  },
+  {
+   "id": "m085",
+   "unit": "II.20.8",
+   "where": "note n19 (marg.)",
+   "names": [
+    "Sen."
+   ],
+   "author": "Seneca",
+   "work": "De clementia",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "A bare marginal reference to De clementia I with a page number and no candidate.",
+   "why": "not found"
+  },
+  {
+   "id": "m086",
+   "unit": "II.20.9",
+   "where": "text",
+   "names": [
+    "Tullius"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The saying that the wise man is never a private person, with Nasica's example (apparently Tusculans 4.51), is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.20.9",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7100",
+    "seneca-latin 7101"
+   ]
+  },
+  {
+   "unit": "II.20.10",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5097"
+   ]
+  },
+  {
+   "unit": "II.20.10",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5097"
+   ]
+  },
+  {
+   "unit": "II.20.12",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7102",
+    "seneca-latin 7103"
+   ]
+  },
+  {
+   "unit": "II.20.12",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7103"
+   ]
+  },
+  {
+   "unit": "II.20.13",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7104",
+    "seneca-latin 7105",
+    "seneca-latin 7106"
+   ]
+  },
+  {
+   "unit": "II.20.13",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7104",
+    "seneca-latin 7105",
+    "seneca-latin 7106"
+   ]
+  },
+  {
+   "id": "m087",
+   "unit": "II.20.16",
+   "where": "note n0 (*)",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De otio",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Grotius refers to the treatise on whether the wise man should take up public life, and this section states that question, though he may mean the work as a whole.",
+   "rows": [
+    "seneca-latin 7233"
+   ]
+  },
+  {
+   "unit": "II.20.19",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7107",
+    "seneca-latin 7108",
+    "seneca-latin 7109",
+    "seneca-latin 7110",
+    "seneca-latin 7111",
+    "seneca-latin 7112"
+   ]
+  },
+  {
+   "unit": "II.20.19",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7107",
+    "seneca-latin 7108",
+    "seneca-latin 7109",
+    "seneca-latin 7110",
+    "seneca-latin 7111",
+    "seneca-latin 7112"
+   ]
+  },
+  {
+   "unit": "II.20.19",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De ira",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7107",
+    "seneca-latin 7108",
+    "seneca-latin 7109",
+    "seneca-latin 7112"
+   ]
+  },
+  {
+   "unit": "II.20.19",
+   "where": "note n3",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De ira",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7107",
+    "seneca-latin 7108",
+    "seneca-latin 7109",
+    "seneca-latin 7112"
+   ]
+  },
+  {
+   "unit": "II.20.20",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7113",
+    "seneca-latin 7114",
+    "seneca-latin 7115",
+    "seneca-latin 7116",
+    "seneca-latin 7117"
+   ]
+  },
+  {
+   "unit": "II.20.20",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7113",
+    "seneca-latin 7114",
+    "seneca-latin 7115",
+    "seneca-latin 7116",
+    "seneca-latin 7117"
+   ]
+  },
+  {
+   "unit": "II.20.20",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7113",
+    "seneca-latin 7114",
+    "seneca-latin 7115",
+    "seneca-latin 7116",
+    "seneca-latin 7117"
+   ]
+  },
+  {
+   "unit": "II.20.20",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7113",
+    "seneca-latin 7114",
+    "seneca-latin 7115",
+    "seneca-latin 7116",
+    "seneca-latin 7117"
+   ]
+  },
+  {
+   "id": "m088",
+   "unit": "II.20.21",
+   "where": "text",
+   "names": [
+    "Tullii"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The Stoic denial of pardon in Pro Murena (about sections 61-62) is not among this item's candidates.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.20.21",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "De clementia",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7118"
+   ]
+  },
+  {
+   "unit": "II.20.22",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5098",
+    "cicero-latin 5099"
+   ]
+  },
+  {
+   "unit": "II.20.22",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7119"
+   ]
+  },
+  {
+   "unit": "II.20.22",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5098",
+    "cicero-latin 5099"
+   ]
+  },
+  {
+   "id": "m089",
+   "unit": "II.20.23",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De clementia",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The statement that clemency has free judgement (apparently De clementia 2.7) is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "id": "m090",
+   "unit": "II.20.23",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "reader": "Claude Opus",
+   "reason": "Lucullus 15 is the only candidate that says the Stoics' disputes are verbal (Tusc. 3.11 and Fin. 2.17 deal with other things), but Cicero says this often, especially in De finibus III-V, so this exact locus is uncertain.",
+   "check": "confirmed",
+   "rows": [
+    "cicero-latin 5207"
+   ]
+  },
+  {
+   "unit": "II.20.24",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7120"
+   ]
+  },
+  {
+   "id": "m091",
+   "unit": "II.20.28",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Grotius quotes this sentence of the letter to Brutus, adapting it to punishment alone.",
+   "rows": [
+    "cicero-latin 5208"
+   ]
+  },
+  {
+   "unit": "II.20.29",
+   "where": "note n4",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7121"
+   ]
+  },
+  {
+   "unit": "II.20.30",
+   "where": "note n2",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5100"
+   ]
+  },
+  {
+   "unit": "II.20.32",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7122"
+   ]
+  },
+  {
+   "unit": "II.20.35",
+   "where": "note n0",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5101"
+   ]
+  },
+  {
+   "unit": "II.20.36",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7123",
+    "seneca-latin 7124"
+   ]
+  },
+  {
+   "id": "m092",
+   "unit": "II.20.39",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "Pro Milone",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Pro Milone 19 has these words.",
+   "rows": [
+    "cicero-latin 5209"
+   ]
+  },
+  {
+   "unit": "II.20.39",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7125",
+    "seneca-latin 7126"
+   ]
+  },
+  {
+   "unit": "II.20.39",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5102"
+   ]
+  },
+  {
+   "unit": "II.20.39",
+   "where": "note n2",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7126"
+   ]
+  },
+  {
+   "unit": "II.20.40",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7127"
+   ]
+  },
+  {
+   "unit": "II.20.40",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7127"
+   ]
+  },
+  {
+   "unit": "II.20.44",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5103"
+   ]
+  },
+  {
+   "unit": "II.20.44",
+   "where": "note n4",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7128"
+   ]
+  },
+  {
+   "unit": "II.20.45",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Naturales quaestiones",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7129"
+   ]
+  },
+  {
+   "unit": "II.20.46",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5104"
+   ]
+  },
+  {
+   "unit": "II.20.46",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De natura deorum",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5104"
+   ]
+  },
+  {
+   "unit": "II.20.46",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7130",
+    "seneca-latin 7131"
+   ]
+  },
+  {
+   "unit": "II.20.46",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7130",
+    "seneca-latin 7131"
+   ]
+  },
+  {
+   "unit": "II.20.47",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5105"
+   ]
+  },
+  {
+   "unit": "II.20.50",
+   "where": "note n8",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7133"
+   ]
+  },
+  {
+   "unit": "II.20.51",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7134"
+   ]
+  },
+  {
+   "unit": "II.20.51",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7134"
+   ]
+  },
+  {
+   "unit": "II.21.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5106",
+    "cicero-latin 5107"
+   ]
+  },
+  {
+   "unit": "II.21.2",
+   "where": "text",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5106",
+    "cicero-latin 5107"
+   ]
+  },
+  {
+   "id": "m093",
+   "unit": "II.21.4",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "reader": "Claude Opus",
+   "reason": "Pro Caecina 98 states Cicero's view and makes acceptance the deciding point, so the passage should include the argument Grotius ascribes to him; the donatio/deditio wording itself is closer to Topica 37, which is not among the candidates.",
+   "check": "revised",
+   "rows": [
+    "cicero-latin 5210"
+   ]
+  },
+  {
+   "id": "m094",
+   "unit": "II.21.4",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The argument that surrender, like gift, cannot be understood without acceptance (apparently Topica 37) is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.21.5",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De inventione",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5108"
+   ]
+  },
+  {
+   "unit": "II.21.5",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5108"
+   ]
+  },
+  {
+   "id": "m095",
+   "unit": "II.21.10",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The passage on the children of Themistocles and Lepidus (apparently in the letters to Brutus, 1.12 or 1.15) is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.21.13",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7135"
+   ]
+  },
+  {
+   "unit": "II.21.13",
+   "where": "note n8",
+   "names": [
+    "Sen."
+   ],
+   "author": "Seneca",
+   "work": "De ira",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7135"
+   ]
+  },
+  {
+   "unit": "II.21.14",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5109"
+   ]
+  },
+  {
+   "unit": "II.21.19",
+   "where": "note n1",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De legibus",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5110"
+   ]
+  },
+  {
+   "id": "m096",
+   "unit": "II.22.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Plutarch's report of Cicero's charge against Antony points to the Second Philippic, which is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.22.2",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7136",
+    "seneca-latin 7137"
+   ]
+  },
+  {
+   "unit": "II.22.2",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7137"
+   ]
+  },
+  {
+   "unit": "II.22.3",
+   "where": "text",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5111",
+    "cicero-latin 5112",
+    "cicero-latin 5113"
+   ]
+  },
+  {
+   "unit": "II.22.3",
+   "where": "note n2",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7138"
+   ]
+  },
+  {
+   "unit": "II.22.17",
+   "where": "note n2",
+   "names": [
+    "Sen."
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7139"
+   ]
+  },
+  {
+   "unit": "II.23.2",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5114",
+    "cicero-latin 5115"
+   ]
+  },
+  {
+   "unit": "II.23.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5114",
+    "cicero-latin 5115"
+   ]
+  },
+  {
+   "unit": "II.23.3",
+   "where": "note n1",
+   "names": [
+    "Tullius"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5116"
+   ]
+  },
+  {
+   "unit": "II.23.3",
+   "where": "note n2",
+   "names": [
+    "Cic."
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5116"
+   ]
+  },
+  {
+   "unit": "II.23.7",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5118"
+   ]
+  },
+  {
+   "id": "m097",
+   "unit": "II.24.1",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "unit": "II.24.2",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5119"
+   ]
+  },
+  {
+   "unit": "II.24.2",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7141",
+    "seneca-latin 7142",
+    "seneca-latin 7143",
+    "seneca-latin 7144"
+   ]
+  },
+  {
+   "unit": "II.24.2",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De clementia",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7141",
+    "seneca-latin 7142",
+    "seneca-latin 7143"
+   ]
+  },
+  {
+   "unit": "II.24.2",
+   "where": "note n0",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7141",
+    "seneca-latin 7142",
+    "seneca-latin 7143",
+    "seneca-latin 7144"
+   ]
+  },
+  {
+   "unit": "II.24.2",
+   "where": "note n0",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5119"
+   ]
+  },
+  {
+   "unit": "II.24.2",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De clementia",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7141",
+    "seneca-latin 7142",
+    "seneca-latin 7143"
+   ]
+  },
+  {
+   "unit": "II.24.3",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7145",
+    "seneca-latin 7146",
+    "seneca-latin 7147"
+   ]
+  },
+  {
+   "unit": "II.24.3",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5120",
+    "cicero-latin 5121"
+   ]
+  },
+  {
+   "unit": "II.24.3",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5120",
+    "cicero-latin 5121"
+   ]
+  },
+  {
+   "unit": "II.24.3",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5120",
+    "cicero-latin 5121"
+   ]
+  },
+  {
+   "unit": "II.24.3",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7145",
+    "seneca-latin 7146",
+    "seneca-latin 7147"
+   ]
+  },
+  {
+   "unit": "II.24.5",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5122",
+    "cicero-latin 5123",
+    "cicero-latin 5124",
+    "cicero-latin 5125"
+   ]
+  },
+  {
+   "id": "m098",
+   "unit": "II.24.6",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The question put in Greek words (apparently in a letter to Atticus, 9.4) is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "id": "m099",
+   "unit": "II.24.6",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De inventione",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "De inventione 2.171 gives this very example of qualified necessity.",
+   "rows": [
+    "cicero-latin 5211"
+   ]
+  },
+  {
+   "unit": "II.24.8",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7148"
+   ]
+  },
+  {
+   "unit": "II.24.8",
+   "where": "text",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5126"
+   ]
+  },
+  {
+   "unit": "II.24.10",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7149"
+   ]
+  },
+  {
+   "unit": "II.25.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5127",
+    "cicero-latin 5128"
+   ]
+  },
+  {
+   "unit": "II.25.3",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5129",
+    "cicero-latin 5130",
+    "cicero-latin 5131"
+   ]
+  },
+  {
+   "unit": "II.25.6",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7150"
+   ]
+  },
+  {
+   "id": "m100",
+   "unit": "II.25.6",
+   "where": "note n0 (marg.)",
+   "names": [
+    "Cic."
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The note cites De officiis book II, and no candidate from that book is offered.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.25.7",
+   "where": "text",
+   "names": [
+    "Tullii"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5132"
+   ]
+  },
+  {
+   "unit": "II.25.7",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7151",
+    "seneca-latin 7152"
+   ]
+  },
+  {
+   "unit": "II.25.7",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7151",
+    "seneca-latin 7152"
+   ]
+  },
+  {
+   "unit": "II.25.8",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7153"
+   ]
+  },
+  {
+   "unit": "II.25.9",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Naturales quaestiones",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7154"
+   ]
+  },
+  {
+   "unit": "II.25.9",
+   "where": "note n2",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Naturales quaestiones",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7154"
+   ]
+  },
+  {
+   "id": "m101",
+   "unit": "II.26.3",
+   "where": "text",
+   "names": [
+    "Tullius"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The phrase 'sua sponte scelerata ac nefaria' does not occur in any candidate.",
+   "why": "not found"
+  },
+  {
+   "unit": "II.26.3",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7155"
+   ]
+  },
+  {
+   "unit": "II.26.3",
+   "where": "note n2",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7155"
+   ]
+  },
+  {
+   "id": "m102",
+   "unit": "II.26.4",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The maxim on the slave as minister and not censor of his master's command appears to come from the elder Seneca's Controversiae and is in no candidate.",
+   "why": "elder"
+  },
+  {
+   "id": "m103",
+   "unit": "II.26.4",
+   "where": "note n0 (*)",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The words 'In volente necessitas non est' are in none of the candidates.",
+   "why": "not found"
+  },
+  {
+   "id": "m104",
+   "unit": "II.26.4",
+   "where": "note n2",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "id": "m105",
+   "unit": "III.1.4",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The sentence on killing many indiscriminately (apparently De clementia 1.26) is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "id": "m106",
+   "unit": "III.1.4",
+   "where": "note n5 (marg.)",
+   "names": [
+    "Sen."
+   ],
+   "author": "Seneca",
+   "work": "De clementia",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "A bare reference to the end of De clementia II with no candidate.",
+   "why": "not found"
+  },
+  {
+   "unit": "III.1.5",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7156",
+    "seneca-latin 7157",
+    "seneca-latin 7158",
+    "seneca-latin 7159",
+    "seneca-latin 7160"
+   ]
+  },
+  {
+   "unit": "III.1.7",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5133"
+   ]
+  },
+  {
+   "unit": "III.1.7",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5133"
+   ]
+  },
+  {
+   "id": "m107",
+   "unit": "III.1.7",
+   "where": "note n5 (marg.)",
+   "names": [
+    "Cic."
+   ],
+   "author": "Cicero",
+   "work": "Pro Milone",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The bare marginal reference to Pro Milone gives no content by which to identify one of the candidates.",
+   "why": "not found"
+  },
+  {
+   "id": "m108",
+   "unit": "III.1.9",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Grotius says Cicero somewhere allows falsehood, and no candidate says so.",
+   "why": "not found"
+  },
+  {
+   "id": "m109",
+   "unit": "III.1.9",
+   "where": "note n1 (*)",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Pro Ligario 16 has the phrase.",
+   "rows": [
+    "cicero-latin 5212"
+   ]
+  },
+  {
+   "unit": "III.1.10",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5134"
+   ]
+  },
+  {
+   "id": "m110",
+   "unit": "III.1.11",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The reference of truth-telling to the foundations of justice (apparently De officiis 1.31) is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "id": "m111",
+   "unit": "III.1.13",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The words on hyperbole are from De beneficiis 7.23, which is not among this item's candidates.",
+   "why": "not found"
+  },
+  {
+   "id": "m112",
+   "unit": "III.1.13",
+   "where": "note n0 (*)",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "De beneficiis 7.23.2 has these words.",
+   "rows": [
+    "seneca-latin 7234"
+   ]
+  },
+  {
+   "unit": "III.1.17",
+   "where": "note n3",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7161"
+   ]
+  },
+  {
+   "unit": "III.2.1",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7162",
+    "seneca-latin 7163",
+    "seneca-latin 7164"
+   ]
+  },
+  {
+   "unit": "III.3.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5135"
+   ]
+  },
+  {
+   "id": "m113",
+   "unit": "III.3.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De re publica",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "De re publica 3.43 states this of the tyrant, and Grotius extends it to the optimates and the people.",
+   "rows": [
+    "cicero-latin 5213"
+   ]
+  },
+  {
+   "unit": "III.3.2",
+   "where": "text",
+   "names": [
+    "Ciceroni"
+   ],
+   "author": "Cicero",
+   "work": "De finibus",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5136"
+   ]
+  },
+  {
+   "unit": "III.3.2",
+   "where": "note n2",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "Epistulae ad familiares",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5137"
+   ]
+  },
+  {
+   "unit": "III.3.5",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5138"
+   ]
+  },
+  {
+   "id": "m114",
+   "unit": "III.3.11",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "De ira 3 has these words.",
+   "rows": [
+    "seneca-latin 7235"
+   ]
+  },
+  {
+   "unit": "III.4.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "Tusculanae disputationes",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5139"
+   ]
+  },
+  {
+   "unit": "III.4.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5139",
+    "cicero-latin 5140"
+   ]
+  },
+  {
+   "unit": "III.4.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5139",
+    "cicero-latin 5140"
+   ]
+  },
+  {
+   "id": "m115",
+   "unit": "III.4.2",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "id": "m116",
+   "unit": "III.4.2",
+   "where": "note n4",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "unit": "III.4.5",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5141",
+    "cicero-latin 5142"
+   ]
+  },
+  {
+   "unit": "III.4.5",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Troades",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7165"
+   ]
+  },
+  {
+   "id": "m117",
+   "unit": "III.4.7",
+   "where": "note n0 (*)",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "reader": "Claude Opus",
+   "reason": "The speech named matches, and Pro Lig. 2 opens the defence that Ligarius went out before any war was expected; the part about his being kept there comes in the following sections.",
+   "check": "confirmed",
+   "rows": [
+    "cicero-latin 5214"
+   ]
+  },
+  {
+   "unit": "III.4.10",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7168"
+   ]
+  },
+  {
+   "unit": "III.4.10",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7168"
+   ]
+  },
+  {
+   "id": "m118",
+   "unit": "III.4.12",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "In Verrem",
+   "verdict": "row",
+   "reader": "Claude Opus",
+   "reason": "Verr. 2.5.66 is in the fifth Verrine Grotius names and links the triumph with captives led to execution, so the source should include the word 'triumphus'; the explicit statement that leaders were killed on the day of the triumph is at 2.5.77, which is not among the candidates.",
+   "check": "revised",
+   "rows": [
+    "cicero-latin 5215"
+   ]
+  },
+  {
+   "id": "m119",
+   "unit": "III.4.15",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "De officiis 3.87 calls the use of poison in Fabricius's case a crime.",
+   "rows": [
+    "cicero-latin 5216"
+   ]
+  },
+  {
+   "id": "m120",
+   "unit": "III.4.18",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Pro Sestio 48 praises Mucius's attempt on Porsenna.",
+   "rows": [
+    "cicero-latin 5217"
+   ]
+  },
+  {
+   "unit": "III.4.18",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7169"
+   ]
+  },
+  {
+   "unit": "III.5.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5143",
+    "cicero-latin 5144"
+   ]
+  },
+  {
+   "unit": "III.5.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "In Verrem",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5145"
+   ]
+  },
+  {
+   "unit": "III.5.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5145"
+   ]
+  },
+  {
+   "unit": "III.5.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5145"
+   ]
+  },
+  {
+   "id": "m121",
+   "unit": "III.5.2",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "id": "m122",
+   "unit": "III.5.2",
+   "where": "note n4",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "unit": "III.6.1",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7170"
+   ]
+  },
+  {
+   "id": "m123",
+   "unit": "III.6.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "De officiis 1.21 says this; the Mytilene statement in the preceding sentence is not among the candidates.",
+   "rows": [
+    "cicero-latin 5218"
+   ]
+  },
+  {
+   "unit": "III.6.11",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5146"
+   ]
+  },
+  {
+   "unit": "III.6.16",
+   "where": "text",
+   "names": [
+    "Tullius"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5147"
+   ]
+  },
+  {
+   "id": "m124",
+   "unit": "III.6.17",
+   "where": "text",
+   "names": [
+    "Tullius"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "'rex Tullius' is the Roman king who received Ocrisia, not Cicero.",
+   "why": "other"
+  },
+  {
+   "unit": "III.6.18",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De inventione",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5148"
+   ]
+  },
+  {
+   "id": "m125",
+   "unit": "III.6.21",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Verr. 2.4.88 charges peculation for removing a statue taken from the enemy's spoil.",
+   "rows": [
+    "cicero-latin 5219"
+   ]
+  },
+  {
+   "unit": "III.6.23",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7171"
+   ]
+  },
+  {
+   "unit": "III.7.3",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7172"
+   ]
+  },
+  {
+   "id": "m126",
+   "unit": "III.8.1",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The controversia on the Olynthian is in Seneca the Elder's Controversiae.",
+   "why": "elder"
+  },
+  {
+   "id": "m127",
+   "unit": "III.8.4",
+   "where": "note n7 (marg.)",
+   "names": [
+    "Cic."
+   ],
+   "author": "Cicero",
+   "work": "Epistulae ad familiares",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The reference is to the letters to Brutus, and all candidates are from Ad familiares.",
+   "why": "not found"
+  },
+  {
+   "id": "m128",
+   "unit": "III.9.1",
+   "where": "note n4 (marg.)",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Grotius cites the Topica, but no candidate is from that work.",
+   "why": "not found"
+  },
+  {
+   "id": "m129",
+   "unit": "III.9.5",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The case of the Olynthian bought by Parrhasius is in Seneca the Elder's Controversiae.",
+   "why": "elder"
+  },
+  {
+   "id": "m130",
+   "unit": "III.9.5",
+   "where": "note n2",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "why": "elder",
+   "reader": ""
+  },
+  {
+   "unit": "III.9.10",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5149"
+   ]
+  },
+  {
+   "unit": "III.9.13",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "In Verrem",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5150"
+   ]
+  },
+  {
+   "id": "m131",
+   "unit": "III.9.14",
+   "where": "text",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "Topica",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Topica 36 lists the things that return by postliminium, with the pack mule and the mare that takes the bridle.",
+   "rows": [
+    "cicero-latin 5220"
+   ]
+  },
+  {
+   "id": "m132",
+   "unit": "III.9.14",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "Topica",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Grotius names the Topica only as the work Boethius was explaining, and points to no passage of Cicero's own.",
+   "why": "general"
+  },
+  {
+   "id": "m133",
+   "unit": "III.9.18",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De oratore",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "De oratore 1.182 puts exactly this question.",
+   "rows": [
+    "cicero-latin 5221"
+   ]
+  },
+  {
+   "unit": "III.10.1",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7173",
+    "seneca-latin 7174",
+    "seneca-latin 7175",
+    "seneca-latin 7176",
+    "seneca-latin 7177",
+    "seneca-latin 7178"
+   ]
+  },
+  {
+   "unit": "III.10.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5151",
+    "cicero-latin 5152"
+   ]
+  },
+  {
+   "unit": "III.10.1",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7173",
+    "seneca-latin 7174",
+    "seneca-latin 7175",
+    "seneca-latin 7176",
+    "seneca-latin 7177",
+    "seneca-latin 7178"
+   ]
+  },
+  {
+   "unit": "III.10.1",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7178"
+   ]
+  },
+  {
+   "unit": "III.10.1",
+   "where": "note n0",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5151",
+    "cicero-latin 5152"
+   ]
+  },
+  {
+   "unit": "III.10.2",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7179"
+   ]
+  },
+  {
+   "unit": "III.10.2",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Consolationes",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7179"
+   ]
+  },
+  {
+   "unit": "III.11.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5153"
+   ]
+  },
+  {
+   "unit": "III.11.1",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7180"
+   ]
+  },
+  {
+   "unit": "III.11.3",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5154",
+    "cicero-latin 5155"
+   ]
+  },
+  {
+   "unit": "III.11.4",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5156",
+    "cicero-latin 5157"
+   ]
+  },
+  {
+   "unit": "III.11.4",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De ira",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7181",
+    "seneca-latin 7182"
+   ]
+  },
+  {
+   "unit": "III.11.4",
+   "where": "note n6",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Naturales quaestiones",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7183"
+   ]
+  },
+  {
+   "unit": "III.11.6",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7184"
+   ]
+  },
+  {
+   "unit": "III.11.6",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5158"
+   ]
+  },
+  {
+   "unit": "III.11.6",
+   "where": "text",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5158",
+    "cicero-latin 5159",
+    "cicero-latin 5160",
+    "cicero-latin 5161",
+    "cicero-latin 5162",
+    "cicero-latin 5163"
+   ]
+  },
+  {
+   "unit": "III.11.6",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5158",
+    "cicero-latin 5159",
+    "cicero-latin 5160",
+    "cicero-latin 5161",
+    "cicero-latin 5162",
+    "cicero-latin 5163"
+   ]
+  },
+  {
+   "id": "m134",
+   "unit": "III.11.6",
+   "where": "note n8 (marg.)",
+   "names": [
+    "Cic."
+   ],
+   "author": "Cicero",
+   "work": "Epistulae ad familiares",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The reference is to the letters to Brutus, and all candidates are from Ad familiares.",
+   "why": "not found"
+  },
+  {
+   "id": "m135",
+   "unit": "III.11.7",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "In Verrem",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "None of the candidates speaks of enemy leaders being executed at the end of a triumph.",
+   "why": "not found"
+  },
+  {
+   "id": "m136",
+   "unit": "III.11.7",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "None of the candidates admits that the Romans were harsher in victory than was just.",
+   "why": "not found"
+  },
+  {
+   "unit": "III.11.7",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7185"
+   ]
+  },
+  {
+   "unit": "III.11.9",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7186",
+    "seneca-latin 7187",
+    "seneca-latin 7188",
+    "seneca-latin 7189",
+    "seneca-latin 7190"
+   ]
+  },
+  {
+   "unit": "III.11.9",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7186",
+    "seneca-latin 7187",
+    "seneca-latin 7188",
+    "seneca-latin 7189",
+    "seneca-latin 7190"
+   ]
+  },
+  {
+   "id": "m137",
+   "unit": "III.11.13",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The saying on Pyrrhus comes from Seneca's tragedy Troades, which is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "id": "m138",
+   "unit": "III.11.13",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "No candidate says that the nature of what is good and fair bids one spare captives.",
+   "why": "not found"
+  },
+  {
+   "unit": "III.11.14",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5164"
+   ]
+  },
+  {
+   "id": "m139",
+   "unit": "III.11.17",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Pro Cluentio 128 has the quoted words.",
+   "rows": [
+    "cicero-latin 5222"
+   ]
+  },
+  {
+   "unit": "III.11.17",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7191"
+   ]
+  },
+  {
+   "unit": "III.12.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5165"
+   ]
+  },
+  {
+   "unit": "III.12.2",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7192"
+   ]
+  },
+  {
+   "id": "m140",
+   "unit": "III.12.3",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "Epistulae ad Atticum",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Att. 9.9.2 condemns the plan to starve the fatherland.",
+   "rows": [
+    "cicero-latin 5223"
+   ]
+  },
+  {
+   "unit": "III.12.3",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7193"
+   ]
+  },
+  {
+   "unit": "III.12.5",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5166"
+   ]
+  },
+  {
+   "unit": "III.12.7",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "In Verrem",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5167"
+   ]
+  },
+  {
+   "unit": "III.13.4",
+   "where": "note n0",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "Epistulae ad Atticum",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5168"
+   ]
+  },
+  {
+   "unit": "III.14.2",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7194",
+    "seneca-latin 7195"
+   ]
+  },
+  {
+   "unit": "III.14.2",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7194",
+    "seneca-latin 7195"
+   ]
+  },
+  {
+   "id": "m141",
+   "unit": "III.14.2",
+   "where": "note n3 (marg.)",
+   "names": [
+    "Sen."
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "De beneficiis 3.22 is cited, and the candidates come only from chapters 1 and 2 of book 3.",
+   "why": "not found"
+  },
+  {
+   "unit": "III.14.3",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7196",
+    "seneca-latin 7197",
+    "seneca-latin 7198"
+   ]
+  },
+  {
+   "unit": "III.14.3",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7196",
+    "seneca-latin 7197",
+    "seneca-latin 7198"
+   ]
+  },
+  {
+   "id": "m142",
+   "unit": "III.14.3",
+   "where": "note n0 (*)",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Letter 47 is cited and is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "unit": "III.14.4",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7199",
+    "seneca-latin 7200"
+   ]
+  },
+  {
+   "unit": "III.14.5",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7201"
+   ]
+  },
+  {
+   "unit": "III.14.5",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7201"
+   ]
+  },
+  {
+   "unit": "III.14.5",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "Epistulae morales",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7201"
+   ]
+  },
+  {
+   "unit": "III.14.6",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5169"
+   ]
+  },
+  {
+   "unit": "III.14.6",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7202",
+    "seneca-latin 7203",
+    "seneca-latin 7204",
+    "seneca-latin 7205"
+   ]
+  },
+  {
+   "unit": "III.14.6",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7202",
+    "seneca-latin 7203",
+    "seneca-latin 7204",
+    "seneca-latin 7205"
+   ]
+  },
+  {
+   "unit": "III.14.6",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7202",
+    "seneca-latin 7203",
+    "seneca-latin 7204",
+    "seneca-latin 7205"
+   ]
+  },
+  {
+   "id": "m143",
+   "unit": "III.14.6",
+   "where": "note n1 (*)",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De tranquillitate animi",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "De tranquillitate animi has the quoted words.",
+   "rows": [
+    "seneca-latin 7236"
+   ]
+  },
+  {
+   "unit": "III.14.6",
+   "where": "note n5",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7202",
+    "seneca-latin 7203",
+    "seneca-latin 7204",
+    "seneca-latin 7205"
+   ]
+  },
+  {
+   "unit": "III.14.9",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5170",
+    "cicero-latin 5171",
+    "cicero-latin 5172",
+    "cicero-latin 5173"
+   ]
+  },
+  {
+   "unit": "III.15.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5174",
+    "cicero-latin 5175"
+   ]
+  },
+  {
+   "id": "m144",
+   "unit": "III.15.3",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De providentia",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The sentence on mixing the conquered with the conquerors is from De ira book 2, which is not among the candidates.",
+   "why": "not found"
+  },
+  {
+   "unit": "III.15.4",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7207",
+    "seneca-latin 7208",
+    "seneca-latin 7209"
+   ]
+  },
+  {
+   "unit": "III.15.4",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7207",
+    "seneca-latin 7208",
+    "seneca-latin 7209"
+   ]
+  },
+  {
+   "unit": "III.15.4",
+   "where": "note n3",
+   "names": [
+    "Sen."
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7207",
+    "seneca-latin 7208",
+    "seneca-latin 7209"
+   ]
+  },
+  {
+   "unit": "III.15.6",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5176"
+   ]
+  },
+  {
+   "unit": "III.15.12",
+   "where": "note n3",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "Epistulae ad Atticum",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5177"
+   ]
+  },
+  {
+   "unit": "III.15.12",
+   "where": "note n3",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "Epistulae ad Atticum",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5177"
+   ]
+  },
+  {
+   "id": "m145",
+   "unit": "III.16.1",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De brevitate vitae",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The maxim that no one can give what he does not have is not in any candidate and appears to come from De beneficiis.",
+   "why": "not found"
+  },
+  {
+   "unit": "III.16.2",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "In Verrem",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5178"
+   ]
+  },
+  {
+   "unit": "III.16.6",
+   "where": "note n1",
+   "names": [
+    "Cic."
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5179"
+   ]
+  },
+  {
+   "unit": "III.17.2",
+   "where": "text",
+   "names": [
+    "Tullius"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5180",
+    "cicero-latin 5181"
+   ]
+  },
+  {
+   "unit": "III.17.2",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5180",
+    "cicero-latin 5181"
+   ]
+  },
+  {
+   "unit": "III.17.2",
+   "where": "note n0",
+   "names": [
+    "Tullius"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5180",
+    "cicero-latin 5181"
+   ]
+  },
+  {
+   "id": "m146",
+   "unit": "III.18.1",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The remark on the soldier who ignores the signal for retreat is not in any candidate and appears to come from De ira book 1.",
+   "why": "not found"
+  },
+  {
+   "unit": "III.18.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5182"
+   ]
+  },
+  {
+   "unit": "III.19.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "De finibus",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5183"
+   ]
+  },
+  {
+   "unit": "III.19.2",
+   "where": "text",
+   "names": [
+    "Ciceronis"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5184"
+   ]
+  },
+  {
+   "unit": "III.19.2",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7211"
+   ]
+  },
+  {
+   "unit": "III.19.2",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7211"
+   ]
+  },
+  {
+   "unit": "III.19.3",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5185"
+   ]
+  },
+  {
+   "unit": "III.19.3",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5185"
+   ]
+  },
+  {
+   "unit": "III.19.6",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7212",
+    "seneca-latin 7213"
+   ]
+  },
+  {
+   "id": "m147",
+   "unit": "III.19.8",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "a speech",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Grotius cites Pro Balbo, and no candidate is from that speech.",
+   "why": "not found"
+  },
+  {
+   "unit": "III.19.11",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5186"
+   ]
+  },
+  {
+   "unit": "III.19.13",
+   "where": "note n3",
+   "names": [
+    "Cic."
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5187"
+   ]
+  },
+  {
+   "unit": "III.19.15",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7214",
+    "seneca-latin 7215",
+    "seneca-latin 7216"
+   ]
+  },
+  {
+   "unit": "III.19.15",
+   "where": "note n1",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7214",
+    "seneca-latin 7215",
+    "seneca-latin 7216"
+   ]
+  },
+  {
+   "unit": "III.19.16",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7217"
+   ]
+  },
+  {
+   "unit": "III.19.16",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7217"
+   ]
+  },
+  {
+   "unit": "III.19.17",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7218",
+    "seneca-latin 7219",
+    "seneca-latin 7220"
+   ]
+  },
+  {
+   "unit": "III.19.17",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7218",
+    "seneca-latin 7219",
+    "seneca-latin 7220"
+   ]
+  },
+  {
+   "unit": "III.19.19",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7223"
+   ]
+  },
+  {
+   "unit": "III.19.19",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7223"
+   ]
+  },
+  {
+   "unit": "III.20.3",
+   "where": "note n4",
+   "names": [
+    "Cic."
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5188"
+   ]
+  },
+  {
+   "unit": "III.20.16",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5189"
+   ]
+  },
+  {
+   "id": "m148",
+   "unit": "III.20.21",
+   "where": "note n1 (marg.)",
+   "names": [
+    "Cic."
+   ],
+   "author": "Cicero",
+   "work": "De officiis",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "The item has no candidate.",
+   "why": "not found"
+  },
+  {
+   "id": "m149",
+   "unit": "III.20.35",
+   "where": "note n1 (marg.)",
+   "names": [
+    "Sen."
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Grotius cites the Agamemnon, and the only candidate is from the Oedipus.",
+   "why": "not found"
+  },
+  {
+   "id": "m150",
+   "unit": "III.20.40",
+   "where": "text",
+   "names": [
+    "Tullii"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "Fam. 3.10.9 has a similar thought about error after reconciliation, but not the words Grotius quotes.",
+   "why": "not found"
+  },
+  {
+   "unit": "III.20.47",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7224"
+   ]
+  },
+  {
+   "unit": "III.20.50",
+   "where": "text",
+   "names": [
+    "Senecæ"
+   ],
+   "author": "Seneca",
+   "work": "De clementia",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7225"
+   ]
+  },
+  {
+   "id": "m151",
+   "unit": "III.21.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "Philippicae",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "Philippic 8.4 has the quoted words.",
+   "rows": [
+    "cicero-latin 5224"
+   ]
+  },
+  {
+   "unit": "III.21.1",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "De beneficiis",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7226"
+   ]
+  },
+  {
+   "unit": "III.21.1",
+   "where": "note n0",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7226"
+   ]
+  },
+  {
+   "id": "m152",
+   "unit": "III.21.9",
+   "where": "text",
+   "names": [
+    "Ciceronem"
+   ],
+   "author": "Cicero",
+   "work": "De inventione",
+   "verdict": "row",
+   "reader": "Claude Sonnet",
+   "reason": "De inventione 2.98 sets out the case of the beaked ship driven into port.",
+   "rows": [
+    "cicero-latin 5225"
+   ]
+  },
+  {
+   "unit": "III.23.6",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5193"
+   ]
+  },
+  {
+   "unit": "III.23.13",
+   "where": "text",
+   "names": [
+    "Ciceroni"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5194"
+   ]
+  },
+  {
+   "unit": "III.25.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5195"
+   ]
+  },
+  {
+   "unit": "III.25.1",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5195"
+   ]
+  },
+  {
+   "unit": "III.25.1",
+   "where": "text",
+   "names": [
+    "Seneca"
+   ],
+   "author": "Seneca",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "seneca-latin 7227"
+   ]
+  },
+  {
+   "unit": "III.25.1",
+   "where": "note n4",
+   "names": [
+    "Cic."
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "row",
+   "rows": [
+    "cicero-latin 5195"
+   ]
+  },
+  {
+   "id": "m153",
+   "unit": "III.25.7",
+   "where": "text",
+   "names": [
+    "Cicero"
+   ],
+   "author": "Cicero",
+   "work": "",
+   "verdict": "none",
+   "reader": "Claude Sonnet",
+   "reason": "None of the candidates has the saying about guarding friendships restored after enmity.",
+   "why": "not found"
+  }
+ ]
+}

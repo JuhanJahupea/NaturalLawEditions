@@ -42,10 +42,10 @@ Who wrote the appendix on the moral sphere is not settled here. The preface name
 
 - [x] 0. Witness: Cambridge 1672, Berkeley copy; check copy the EEBO microfilm of Cambridge 1672.
 - [x] 1. Transcription (Claude Sonnet, `lean-reader`): ELE72 scans 5, 7–370. QC against the OCR of both copies; second reading (Claude Opus) of every page. `texts/pufendorf-elementorum-1672/` (README there).
-- [x] 2. Units: dedication, preface by page (the readers marked no paragraphs), Definitions I–XXI by §, the appendix, Axioms I–II and Observations I–V by §; the index of definitions left out (it repeats the statements). Edition 1.0, 353 units.
+- [x] 2. Units: dedication, preface by page (the print sets the preface as one paragraph: Claude Opus checked the six page images on 2026-12-30, `tools/transcription/PRAEF_PARA_PROMPT_ELE.md`; the page breaks are the only division the print gives), Definitions I–XXI by §, the appendix, Axioms I–II and Observations I–V by §; the index of definitions left out (it repeats the statements). Edition 1.0, 353 units.
 - [x] 3. Sources. Pufendorf names few: Grotius once, in the preface (Praef.5: much of the book is taken "ex mirando illo opere de Jure belli & pacis Viri Incomparabilis Hugonis Grotii"); Hobbes's *De cive* in the same place; Aristotle twice (Praef.2); Seneca once (Def.13.18); Weigel's disputation *De duratione* (Leipzig 1652) in the appendix. Gold set: 2 mentions of texts the collection holds (Grotius, Seneca); the Seneca line is found, the Grotius mention names the whole work.
 - [x] 4. Reuse: against JBP46, Cicero, Seneca; OFF73 as a later text (`tools/transcription/ele_shared.py`, `ele_merge.py`). The collection holds no Digest. 233 candidates of shared wording; Claude Sonnet read 213 again (`LEAN_CHECK_PROMPT_ELE.md`) and dropped 39. Grotius 98 rows (95 match, 3 possible) in 36 units; *De officio* 95 (dated a later text in `tools/source_dating.py`); Seneca 1; the 6 Cicero candidates were stock phrases.
-- [x] 5. Divergences: Grotius. 74 pairs on 53 §§ screened by Claude Sonnet; 20 flagged; Claude Opus kept 15 (`tools/transcription/ele_div.py`).
+- [x] 5. Divergences: Grotius. 74 pairs on 53 §§ screened by Claude Sonnet; 20 flagged; Claude Opus kept 15 (`tools/transcription/ele_div.py`). Extended to every unit in 1.4 (2026-12-31): each unit against its closest Grotius section by vocabulary, 299 pairs screened by Claude Sonnet, 34 verified by Claude Opus (the 23 flagged and the 11 low-confidence `follows`), 19 kept; 34 items in all.
 - [x] 6. Incoming links. None: no table of the collection has the *Elementorum* as its source.
 - [x] 7. Build 1.1; glosses (11); catalogue; checks (`node tools/check_links.js`); changelog. English layer and translation flags in 1.2 (2026-12-15): `tools/transcription/en_extract_ele.py`, `en_align_ele.py`, `en_flags.py` with `TRANSLATE_CHECK_PROMPT_ELE.md`.
 - [x] Cost: agent calls and tokens per step (below). Budget about $50; spent $45.93.
@@ -71,7 +71,30 @@ Who wrote the appendix on the moral sphere is not settled here. The preface name
 | 7. Translation flags (24 batches) | 8 | Sonnet | $2.87 |
 | Total | 77 | | $45.93 |
 
+Version 1.4 (J34, 2026-12-30 and 31), costs estimated from the batch sizes at the rates of the first divergence round, not measured:
+
+| Step | Agents | Model | Cost |
+|---|---|---|---|
+| Preface paragraphs (6 page images) | 1 | Opus | ~$0.3 |
+| Divergence screen, all units (38 batches, 299 pairs) | 10 | Sonnet | ~$2.3 |
+| Divergence verify (5 batches, 34 pairs) | 2 | Opus | ~$2.9 |
+| Total | 13 | | ~$5.5 |
+
 ## Second reading of the translation flags (2026-12-24)
 
 - The flags were read twice, first by Claude Sonnet, then by Claude Opus: 110 flags read, 69 kept, 21 revised, 20 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/pufendorf-elementorum-1672/summary.json`, which git does not track).
 - The second reading stands in `layers/english.json` only. `tools/transcription/en_align_ele.py` rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.
+
+## Version 1.4 (2026-12-31): divergences over all units; the preface checked for paragraphs
+
+- Preface (open problem 31.2): Claude Opus read the six page images (`work/open_problems/j34/praef/`, git-ignored) and found one paragraph start, the first line after the heading. The units stay the six pages. The same reading gave one transcription slip: scan 12 "pravatrium" for "prava trium" (`FIXES` in `fix_ele72.py`).
+- Divergences (open problem 31.6): `ele_div.py screen work/ele_div2 8 --all --skip work/ele_div`; `ele_div.py verify work/ele_div2 work/ele_div_v2 0 --skip work/ele_div_v --follows 0.45`; `ele_div.py write work/ele_div_v,work/ele_div_v2 2026-12-31 --write`. Screen 299 pairs: other question 227, follows 49, partly 14, diverges 9. Verify: 19 of the 23 flagged pairs kept (83%), none of the 11 low-confidence `follows`.
+
+## Build order
+
+1. `python3 tools/transcription/fix_ele72.py --write` (idempotent), then `python3 tools/transcription/export_tr.py pufendorf-elementorum-1672 ELE72`.
+2. `python3 tools/transcription/ele72_data.py work/data/ele72_data.json`.
+3. Divergences: `python3 tools/transcription/ele_div.py write work/ele_div_v,work/ele_div_v2 <date> --write` (from the verify outputs; the screens and verifications are in `work/`).
+4. `python3 tools/convert_pufendorf_elementorum_1672.py work/data/ele72_data.json`. The converter rewrites this edition's reuse tables without the `toUnit`, `toScore` and `toUnits` that `tools/link_editions.py` added; put the linked copies back (`git show HEAD:<table>`) when the passes did not change. `tools/link_editions.py --to <text>` would also rewrite every other edition's table to the same text.
+5. After a correction of the text: `python3 tools/transcription/ele_migrate.py <copy of the old text.json> --write` moves the spans of the passes, glosses and English sentences (set `EXPECT` to the changed units).
+6. The English layer: `tools/transcription/en_align_ele.py` rebuilds it but drops the second reading's sentence from the description (above); it is not part of the routine build.

@@ -65,3 +65,40 @@ Archived 2026-12-09 in `docs/OPEN_PROBLEMS.md`; lists in `open.json`.
 
 - The flags were read twice, first by Claude Sonnet, then by Claude Opus: 211 flags read, 116 kept, 41 revised, 54 dropped (`tools/transcription/flags_second.py`, `tools/transcription/FLAGS_SECOND_PROMPT.md`; every verdict in `work/flags2/grotius-de-jure-belli-1646/summary.json`, which git does not track).
 - The second reading stands in `layers/english.json` only. `tools/transcription/en_align_jbp.py` rebuilds the layer and its description: it keeps the flags of a unit whose alignment does not change but writes its own description, without the sentence on the second reading. A rebuild would undo the second reading.
+
+## Version 1.5 (2026-12-30): J15 and the changes layer of 1631 and 1632
+
+- J15 (TRIAGE 34.1–34.4; `docs/handoff-open-problems/RESUME_J15.md`): the Greek and the marks of doubt read again on the page images (`tools/transcription/jbp_read.py`), the 1738 print at Prol.42 and II.20.20, the citations of Cicero and Seneca no row covered (`tools/transcription/jbp_cite.py`). Round 1: Claude Opus the Greek and 1738, Claude Sonnet the Latin and Hebrew doubts and the citations. Round 2: Claude Opus checked the doubts Claude Sonnet changed or could not read, and 6 citation verdicts.
+- Changes layer (job 20 of `docs/handoff-open-problems/CHANGES_LAYERS.md`; `tools/transcription/jbp_1631.py`): Amsterdam 1631 (archive.org bub_gb_VIRn0A4gKxwC) and 1632 (hugonisgrotiidei00grot) against the text. Modes in order: `tess`, `streams`, `collate`, `sort`, `batches` (round 1: Claude Sonnet, and Claude Opus on 50 confirmed places), `flag` (Claude Sonnet), `check` (round 2: Claude Opus), `write`. Round 1 ran without batches r32–r38 (171 places of the class single); round 2 ran s05–s14 and s17 of s01–s23, since the whole round would have cost over twice the plan. The words of 1646 the readers copied corrected 150 words of the transcription (`fix_jbp46.py`). Work files: `work/jbp_changes/` (base copies of the 1.4 text and glosses in `base/`, which `jbp_read.py glosses` and `jbp_1631.py write` read).
+- Build order:
+  ```
+  python3 -I tools/transcription/fix_jbp46.py --write
+  python3 -I tools/transcription/jbp_read.py apply --write
+  python3 tools/transcription/export_tr.py grotius-de-jure-belli-1646 JBP46
+  python3 -I tools/transcription/jbp46_data.py work/jbp46_data.json
+  python3 tools/convert_grotius_de_jure_belli_1646.py work/jbp46_data.json
+  python3 tools/transcription/remap_text.py grotius-de-jure-belli-1646 work/jbp_changes/base/text_1.4.json --write   # once, from the text of 1.4
+  python3 -I tools/transcription/jbp_read.py glosses --write
+  python3 -I tools/transcription/jbp_cite.py apply --write
+  python3 -I tools/transcription/jbp_open.py
+  python3 -I tools/transcription/jbp46_data.py work/jbp46_data.json
+  python3 -I tools/transcription/jbp_1631.py write --write   # the layer, and its marks into work/jbp46_data.json
+  python3 tools/convert_grotius_de_jure_belli_1646.py work/jbp46_data.json   # reads the marks back; the layer's entry in edition.json
+  ```
+  `jbp_1631.py write` writes its marks into the data.json it finds: run `jbp46_data.py` before it every time. Do not run `en_align_jbp.py` (it would undo the second reading of the flags). `remap_text.py` also moves `layers/english.json` unless `--layers` leaves it out; in 1.5 it was left out (the English layer's `fr` spans point to the text of 1.4; `work/jbp_changes/english_1.5.json` holds them moved).
+- Costs (measured, `python3 tools/agent_cost.py`, API-equivalent prices):
+
+| Step | Agents | Cost |
+|---|---|---|
+| J15 Greek, 201 places (Claude Opus) | 16 runs of 9 jobs | $22.53 |
+| J15 Latin and Hebrew doubts (Claude Sonnet) | 8 runs of 4 jobs | $0.88 |
+| J15 1738 (Claude Opus) | 2 runs of 1 job | $0.13 |
+| J15 citations (Claude Sonnet) | 8 runs of 4 jobs | $1.05 |
+| J15 round 2: doubts and 6 citations (Claude Opus) | 5 | $4.65 |
+| Changes round 1 (Claude Sonnet, 34 of 41 jobs) | 79 runs | $7.79 |
+| Changes round 1, confirmed places (Claude Opus) | 4 runs of 2 jobs | $1.24 |
+| Changes, flagged places (Claude Sonnet) | 5 | $1.09 |
+| Changes round 2 (Claude Opus, 11 of 23 jobs) | 11 | $7.59 |
+| Total | | $46.95 (J15 $29.24, changes $17.71; the plan was $9.0 for the changes) |
+
+Jobs were run more than once where a usage limit cut them off; the costs count every run.

@@ -1,7 +1,7 @@
 # ele72_data.py <out data.json>: Pufendorf, Elementorum jurisprudentiae universalis libri duo (Cambridge 1672), from the page
 # transcription (texts/pufendorf-elementorum-1672/ELE72.json, the Berkeley copy; work/tr/ELE72 before export) to a
 # working-edition data.json for tools/convert_pufendorf_elementorum_1672.py.
-#  - Units: Ded (the dedication); Praef.<n> (page n of the preface, scans 11–16; the readers marked no paragraphs); Def.<d>.0 (Definition d with the summary of its §§)
+#  - Units: Ded (the dedication); Praef.<n> (page n of the preface, scans 11–16; the print sets the preface as one paragraph, checked on the images 2026-12-30); Def.<d>.0 (Definition d with the summary of its §§)
 #    and Def.<d>.<n> (its § n); App.0 (the appendix on the moral sphere, printed after Definition XVIII); Ax.<a>.0 and
 #    Ax.<a>.<n> (Axioms I–II of Book II); Obs.<o>.0 and Obs.<o>.<n> (Observations I–V). Def.0.0 and Ax.0.0 are the headings
 #    of Books I and II. The index of definitions, axioms and observations and the index of things are left out.

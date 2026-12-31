@@ -1,8 +1,8 @@
 {
  "format": "nle-edition/1",
  "id": "grotius-de-jure-belli-1646",
- "version": "1.4",
- "changed": "2026-12-24",
+ "version": "1.5",
+ "changed": "2026-12-30",
  "author": "Hugo Grotius",
  "title": "De iure belli ac pacis libri tres",
  "short": "De iure belli ac pacis · 1646",
@@ -88,6 +88,18 @@
    "label": "Translations",
    "default": true,
    "tooltip": "English translations of the Greek in the Latin, in the text and the notes. Dotted underline in the text: hover to read; the list follows each section."
+  },
+  {
+   "id": "changes-1631-1632",
+   "file": "layers/changes-1631-1632.json",
+   "kind": "variants",
+   "label": "1631 and 1632 editions",
+   "default": false,
+   "tooltip": "The readings of the editions of 1631 and 1632 where their words differ from 1646, read on the page images, and the annotations Grotius added in 1642, which they lack. Green: the 1646 words that 1631 or 1632 has otherwise or has not; struck through: words of 1631 or 1632 that 1646 drops.",
+   "tag": "1646",
+   "otherTag": "1631/1632",
+   "otherLinkLabel": "page of the earlier print",
+   "otherTitle": "reading of 1631 or 1632 (the card names the print)"
   }
  ],
  "reuse": {

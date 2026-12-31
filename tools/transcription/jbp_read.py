@@ -6,9 +6,13 @@
 #        greek) and every line with a mark of doubt and Greek letters, each widened to the lines of every gloss on it; D, the other
 #        lines and margin notes with a mark of doubt ([?], [...], [word?], [Hebrew]), Latin and Hebrew, for Claude Sonnet
 #        (READ_PROMPT_JBP_DOUBT.md). Only the scans the edition uses (repeated scans left out).
-#   Not yet written (work/open_problems/RESUME_J15.md): check (after D, the lines Claude Sonnet changed or could not read, for
-#        Claude Opus); apply (the readings, as provenance/readings.json, into the page files work/tr/JBP46; then export_tr.py,
-#        jbp46_data.py, the converter, remap_text.py); glosses (the glosses layer after the corrections).
+#   python3 -I tools/transcription/jbp_read.py check   round 2 of D (work/jbp_read/in2): the lines Claude Sonnet changed or could
+#        not read, with its reading, for Claude Opus (CHECK_PROMPT_JBP_DOUBT.md).
+#   python3 -I tools/transcription/jbp_read.py apply [--write]   the accepted readings (G: Claude Opus; D: as Claude Opus checked
+#        them, an unsure line kept) into the page files work/tr/JBP46 and editions/grotius-de-jure-belli-1646/provenance/readings.json;
+#        then export_tr.py, jbp46_data.py, the converter, remap_text.py (version 1.5, 2026-12-30).
+#   python3 -I tools/transcription/jbp_read.py glosses [--write]   layers/glosses.json after the corrections, from the glosses of 1.4
+#        (work/jbp_changes/base/glosses_1.4.json on text_1.4.json) and the G readings; see glosses().
 # Lines on the image: the words of the scan's OCR layer (the PDF's text layer) are grouped into printed lines by height; the
 # printed lines of the page file (marker lines left out; the running head first) are aligned with them by their letters
 # (dynamic programming); a line the OCR does not match (Greek, mostly) is placed between its matched neighbours.
@@ -347,8 +351,315 @@ def write_batches(items, gitems):
                      'prompt': 'Read %s/tools/transcription/READ_PROMPT_JBP_GREEK.md and follow it. Your batch: read %s/in/%s.txt and write %s/out/%s.json.' % (ROOT, W, name, W, name)})
     json.dump(jobs, open(W + '/jobs_greek.json', 'w'), indent=1)
 
+def write_check():
+    """Round 2 of D (work/jbp_read/in2, out2): every D line with Claude Sonnet's reading (all 111 were changed or not read: read,
+    partly or blot), for Claude Opus (CHECK_PROMPT_JBP_DOUBT.md), on the same images."""
+    D = json.load(open(W + '/items.json'))['D']
+    first = {}
+    for f in sorted(glob.glob(W + '/out/d*.json')):
+        for r in json.load(open(f))['items']: first[r['id']] = r
+    items = [it for it in D if it['id'] in first and (first[it['id']]['text'] != it['old'] or first[it['id']]['status'] != 'read')]
+    os.makedirs(W + '/in2', exist_ok=True); os.makedirs(W + '/out2', exist_ok=True)
+    PER = 28; B = [items[k:k + PER] for k in range(0, len(items), PER)]
+    if len(B) > 1 and len(B[-1]) < 14: last = B.pop(); B[-1] = B[-1] + last
+    jobs = []
+    for k, part in enumerate(B):
+        name = 'k%02d' % (k + 1); txt = []
+        for it in part:
+            r = first[it['id']]
+            txt.append('ITEM %s\nIMAGE: %s' % (it['head'], it['image']))
+            for t, v in it['ctx']: txt.append('%s: %s' % (t, json.dumps(v, ensure_ascii=False) if t in ('LINE',) else v))
+            if it['zone'] == 'margin': txt.append('NOTE: %s' % json.dumps(it['old'], ensure_ascii=False))
+            for g in it['gloss']: txt.append('GLOSS: ' + gtext(g))
+            txt.append('FIRST READING: %s' % json.dumps({'text': r['text'], 'status': r['status'], 'remark': r.get('remark', '')}, ensure_ascii=False))
+            txt.append('')
+        open('%s/in2/%s.txt' % (W, name), 'w').write('\n'.join(txt))
+        jobs.append({'agent': len(jobs) + 1, 'model': 'Claude Opus', 'batch': name, 'items': len(part), 'images': len(part),
+                     'in': '%s/in2/%s.txt' % (W, name), 'out': '%s/out2/%s.json' % (W, name),
+                     'prompt': 'Read %s/tools/transcription/CHECK_PROMPT_JBP_DOUBT.md and follow it. Your batch: read %s/in2/%s.txt and write %s/out2/%s.json.' % (ROOT, W, name, W, name)})
+    json.dump(jobs, open(W + '/jobs_doubt_check.json', 'w'), indent=1)
+    print('D lines to check', len(items), 'batches', len(jobs), collections.Counter(first[i['id']]['status'] for i in items))
+
+READERS = {'G': 'Claude Opus', 'D': 'Claude Sonnet, checked by Claude Opus'}
+
+def accepted():
+    """The readings to apply: [(item id, scan, zone, line or k, old, new, reader, status, remark)]. G: Claude Opus's lines
+    (work/jbp_read/out/g*.json) that differ from the page file. D: Claude Sonnet's reading (out/d*.json) as Claude Opus checked it
+    (out2/k*.json): "right" and "corrected" give the checked text; "unsure" keeps the line as it is."""
+    I = json.load(open(W + '/items.json'))
+    out, kept = [], collections.Counter()
+    g = {}
+    for f in sorted(glob.glob(W + '/out/g*.json')):
+        for p in json.load(open(f))['places']: g[p['id']] = p
+    for it in I['G']:
+        new = {(l['scan'], l['line']): l['text'] for l in g[it['id']]['lines']}
+        for l in it['lines']:
+            t = new[(l['scan'], l['line'])]
+            if t != l['old']: out.append((it['id'], l['scan'], 'body', l['line'], l['old'], t, READERS['G'], '', g[it['id']].get('remark', '')))
+            else: kept['G unchanged'] += 1
+    d1, d2 = {}, {}
+    for f in sorted(glob.glob(W + '/out/d*.json')):
+        for r in json.load(open(f))['items']: d1[r['id']] = r
+    for f in sorted(glob.glob(W + '/out2/k*.json')):
+        for r in json.load(open(f))['items']: d2[r['id']] = r
+    for it in I['D']:
+        c = d2.get(it['id'])
+        if c is None or c['verdict'] not in ('right', 'corrected'): kept['D %s' % (c or {}).get('verdict', 'not checked')] += 1; continue
+        if c['text'] == it['old']: kept['D unchanged'] += 1; continue
+        ln = it['line'] if it['zone'] == 'body' else it['k']
+        out.append((it['id'], it['scan'], it['zone'], ln, it['old'], c['text'], READERS['D'], c.get('status', ''), c.get('remark', '')))
+    return out, kept
+
+def apply(write):
+    """The accepted readings into the page files (work/tr/JBP46/s*.json: a body line, or the whole text of a margin note, whose old
+    text must match exactly) and editions/<ed>/provenance/readings.json."""
+    out, kept = accepted(); done = collections.Counter(); skipped = []
+    pages = {}
+    # the single corrections of fix_jbp46.py, which runs after this: a line it has corrected since counts as applied
+    _ns = {}; exec(re.search(r'^FIXES = \[.*?^\]\n', open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fix_jbp46.py')).read(), re.S | re.M).group(0), _ns)
+    FIX = collections.defaultdict(list)
+    for f in _ns['FIXES']:
+        if f[1] == 'body': FIX[f[0]].append(f[2:4])
+    for iid, s, zone, ln, old, new, reader, st, rem in out:
+        p = pages.setdefault(s, json.load(open('%s/s%04d.json' % (TR, s))))
+        if zone == 'body':
+            L = p['body'].split('\n')
+            if L[ln - 1] == new: done['already'] += 1; continue
+            if L[ln - 1] != old:
+                b = '\n'.join(L[:ln - 1] + [new] + L[ln:])
+                for a, c in FIX[s]: b = b.replace(a, c, 1)
+                if b == p['body']: done['already, corrected since by fix_jbp46.py'] += 1; continue
+            if L[ln - 1] != old: skipped.append((iid, s, ln)); continue
+            L[ln - 1] = new; p['body'] = '\n'.join(L)
+        else:
+            m = p['margin'][ln]
+            if m['text'] == new: done['already'] += 1; continue
+            if m['text'] != old: skipped.append((iid, s, 'm%d' % ln)); continue
+            m['text'] = new
+        done[iid[0]] += 1
+    assert not skipped, skipped
+    assert all(ord(c) <= 0xFFFF for r in out for c in r[5])
+    rec = [{'id': iid, 'scan': s, 'zone': zone, ('line' if zone == 'body' else 'note'): ln, 'old': old, 'new': new, 'reader': reader,
+            **({'status': st} if st else {}), **({'remark': rem} if rem else {})} for iid, s, zone, ln, old, new, reader, st, rem in out]
+    M = re.compile(r'\[[^\]\n]{0,40}\]')
+    print('readings', len(out), dict(collections.Counter(r[0][0] for r in out)), 'applied', dict(done), 'kept', dict(kept),
+          'marks before', sum(len(M.findall(r[4])) for r in out), 'after', sum(len(M.findall(r[5])) for r in out))
+    if write:
+        for s, p in pages.items(): json.dump(p, open('%s/s%04d.json' % (TR, s), 'w', encoding='utf-8'), ensure_ascii=False)
+        with open(EDD + '/provenance/readings.json', 'w', encoding='utf-8') as f:
+            json.dump({'edition': ED, 'description': ('Lines of the page transcription (texts/grotius-de-jure-belli-1646/JBP46.json) read again '
+                       'on crops of the Naples scan (TRIAGE J15, 2026-12-30; tools/transcription/jbp_read.py): G, the lines of Greek with a mark of '
+                       'doubt or a gloss that called the Greek corrupt, read by Claude Opus; D, the other lines and margin notes with a mark of '
+                       'doubt, read by Claude Sonnet and checked by Claude Opus. old: the line before; new: the line after. A margin note is '
+                       'given whole (note: its index on the page).'), 'readings': rec}, f, ensure_ascii=False, indent=1)
+            f.write('\n')
+
+RUN = re.compile(r'(?:[Ͱ-Ͽἀ-῿][Ͱ-Ͽἀ-῿̀-ͯ’᾽\'·;:,.\s{}]*)+')   # as tools/transcription/jbp_gloss.py runs()
+
+def runs(T):
+    out = []
+    for u in T['units']:
+        for part, t in [('t', u.get('text', ''))] + [('n%d' % k, n['text']) for k, n in enumerate(u.get('notes', []))]:
+            for m in RUN.finditer(t):
+                s = m.group(); a = m.start() + len(s) - len(s.lstrip()); s = s.strip().rstrip(',:;·.').strip(); b = a + len(s)
+                if len(re.findall('[' + GR + ']', s)) < 3: continue
+                out.append({'unit': u['id'], 'part': part, 'at': [a, b], 'text': s})
+    return out
+
+def gnorm(s):
+    """Greek letters only, accents and breathings off, final sigma as sigma."""
+    s = unicodedata.normalize('NFD', s.lower())
+    return ''.join(c for c in s if 'α' <= c <= 'ω' or c == 'ς').replace('ς', 'σ')
+
+# Greek that the D lines first read (J15): four runs with no gloss, glossed by the builder (Claude Opus) instead of a Claude Sonnet batch
+SELF_GLOSS = {
+    'προφυλακὴν': {'translation': 'safeguard, fence (Grotius: "præmunimentum")'},
+    'γάμου': {'translation': 'of marriage'},
+    'εὕρετρον': {'translation': "a finder's reward (Grotius: \"præmium inventionis\")"},
+    'εὐχερέστερόν γε ἄνθρωπος τὰς περὶ ἄλλα συνηθείας, κἂν δυσαποσπάστως αὐτῶν ἔχῃ, καταλείψαι ἂν, ἢ τὰς περὶ τὰ δόγματα':
+        {'translation': 'A man would more easily give up his habits in other things, even if he holds to them in a way hard to tear away, '
+                        'than those concerning doctrines.', 'source': 'Origen'},
+}
+
+def base_glosses(T):
+    """The glosses of version 1.4 (work/jbp_changes/base/glosses_1.4.json, on text_1.4.json), their ranges moved to the text as it is
+    now through a character diff of each part, as remap_text.py moves them: so that a second run starts from the same glosses."""
+    B = os.path.join(WORK, 'jbp_changes', 'base')
+    O = {u['id']: u for u in json.load(open(B + '/text_1.4.json'))['units']}; N = {u['id']: u for u in T['units']}
+    def txt(X, u, p): return X[u]['text'] if p == 't' else X[u]['notes'][int(p[1:])]['text']
+    maps = {}
+    def mv(u, p, x, end):
+        if (u, p) not in maps:
+            a, b = txt(O, u, p), txt(N, u, p)
+            maps[(u, p)] = difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes() if a != b else [('equal', 0, len(a), 0, len(a))]
+        ops = maps[(u, p)]
+        for tag, i1, i2, j1, j2 in ops:
+            if tag == 'equal' and ((i1 < x <= i2) if end else (i1 <= x < i2)): return j1 + x - i1
+        for tag, i1, i2, j1, j2 in ops:
+            if tag == 'equal' and i1 <= x <= i2: return j1 + x - i1
+            if i1 <= x <= i2 and tag != 'equal': return j2 if end else j1
+        raise ValueError((u, p, x))
+    out = []
+    for o in json.load(open(B + '/glosses_1.4.json'))['items']:
+        o = dict(o); o['at'] = [[p, mv(o['unit'], p, a, False), mv(o['unit'], p, b, True)] for p, a, b in o['at']]; out.append(o)
+    return out
+
+def glosses(write):
+    """layers/glosses.json after the corrections. The Greek runs of the new text (as jbp_gloss.py runs()); a run in the unit of a G
+    place (any unit for a place that had no gloss) whose Greek is that of a passage Claude Opus glossed there (letters, accents aside,
+    85% alike or more) takes that gloss; another run keeps the gloss whose range (moved by remap_text.py) it overlaps, if their Greek is
+    60% alike or more, else the gloss of the same Greek in the unit (or the only one in the book): its text is read from the new range.
+    A passage of a G place may stand as several runs (a mark of doubt splits a run): the gloss then spans them; passages glossed
+    apart that stand as one run share it, their English joined; a run that holds most of a passage takes its gloss. A passage that
+    is only part of a longer run leaves the run its old gloss.
+    A run with none takes SELF_GLOSS, else is listed (to be glossed by Claude Sonnet, GLOSS_PROMPT_JBP.md). Ids renumbered as jbp_gloss.py numbers them."""
+    T = json.load(open(EDD + '/text.json')); U = {u['id']: u for u in T['units']}
+    L = json.load(open(os.path.join(WORK, 'jbp_changes', 'base', 'glosses_1.4.json'))); old = base_glosses(T)   # the layer of 1.4: its description and glosses
+    I = json.load(open(W + '/items.json'))['G']
+    g = {}
+    for f in sorted(glob.glob(W + '/out/g*.json')):
+        for p in json.load(open(f))['places']: g[p['id']] = p
+    new = []
+    for it in I:
+        us = {o['unit'] for o in it['glosses']}   # the units of the place's glosses (none known for a place without one)
+        for x in g[it['id']]['glosses']:
+            if gnorm(x['greek']): new.append(dict(x, place=it['id'], units=us, n=gnorm(x['greek'])))
+    byold = collections.defaultdict(list)
+    for o in old: byold[(o['unit'], o['at'][0][0])].append(o)
+    R = runs(T); items = []; st = collections.Counter(); none = []; used = set(); taken = set()
+    seq = collections.defaultdict(list)   # the runs of each part in order
+    for k, r in enumerate(R): seq[(r['unit'], r['part'])].append(k)
+    def ptext(r): u = U[r['unit']]; return u['text'] if r['part'] == 't' else u['notes'][int(r['part'][1:])]['text']
+    def spans(units):
+        """Stretches of 1-6 runs of a part with no Latin letter between them (a mark of doubt splits a run): (run indices, letters)."""
+        for key, ks in seq.items():
+            if units and key[0] not in units: continue
+            for i in range(len(ks)):
+                n = ''
+                for j in range(i, min(i + 6, len(ks))):
+                    if j > i and re.search(r'[A-Za-zſæœ]', ptext(R[ks[j]])[R[ks[j - 1]]['at'][1]:R[ks[j]]['at'][0]]): break
+                    n += gnorm(R[ks[j]]['text']); yield ks[i:j + 1], n
+    def score(a, b):
+        sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
+        return sm.ratio() if sm.quick_ratio() >= 0.85 else 0
+    def put(ks, xs):
+        r0, r1 = R[ks[0]], R[ks[-1]]; t = ptext(r0)
+        it = {'unit': r0['unit'], 'at': [[r0['part'], r0['at'][0], r1['at'][1]]], 'lang': 'grc', 'text': t[r0['at'][0]:r1['at'][1]],
+              'translation': ' '.join(x['translation'].strip() for x in xs)}
+        src = '; '.join(dict.fromkeys(x['source'].strip() for x in xs if (x.get('source') or '').strip()))
+        note = ' '.join(x['note'].strip() for x in xs if (x.get('note') or '').strip())
+        if src: it['source'] = src
+        if note: it['note'] = note
+        items.append(it); taken.update(ks)
+    # 1. each passage Claude Opus glossed: the stretch of runs whose Greek it is
+    cand = []
+    for k, x in enumerate(new):
+        for ks, n in spans(x['units']):
+            v = score(n, x['n'])
+            if v >= 0.85: cand.append((v, k, tuple(ks)))
+    for v, k, ks in sorted(cand, key=lambda c: (-c[0], c[1])):
+        if k in used or taken & set(ks): continue
+        used.add(k); put(list(ks), [new[k]]); st['from the G readings'] += 1
+    # 2. passages glossed apart (in one place or in places that follow each other) that stand as one run: two to four glosses, in
+    #    order, on one stretch
+    cand = []
+    for i in range(len(new)):
+        for j in range(i + 2, min(i + 5, len(new) + 1)):
+            grp = list(range(i, j))
+            if used & set(grp): continue
+            us = set().union(*[new[k]['units'] for k in grp]) if all(new[k]['units'] for k in grp) else set()
+            n = ''.join(new[k]['n'] for k in grp)
+            for ks, m in spans(us):
+                if taken & set(ks): continue
+                v = score(m, n)
+                if v >= 0.85: cand.append((v, tuple(grp), tuple(ks)))
+    for v, grp, ks in sorted(cand, key=lambda c: -c[0]):
+        if used & set(grp) or taken & set(ks): continue
+        used.update(grp); put(list(ks), [new[k] for k in grp]); st['from the G readings, joined'] += 1
+    # 2b. a run that holds most of a passage but not all of it (the rest cut off by a mark of doubt or a hyphen): the passage's gloss
+    for k, x in enumerate(new):
+        if k in used: continue
+        best = None
+        for key, ks in seq.items():
+            if x['units'] and key[0] not in x['units']: continue
+            for q in ks:
+                if q in taken: continue
+                rn = gnorm(R[q]['text'])
+                if len(rn) < 6 or len(rn) < 0.6 * len(x['n']) or len(rn) > len(x['n']): continue
+                m = sum(b.size for b in difflib.SequenceMatcher(None, rn, x['n'], autojunk=False).get_matching_blocks())
+                if m >= 0.9 * len(rn) and (best is None or m > best[0]): best = (m, q)
+        if best: used.add(k); put([best[1]], [x]); st['from the G readings, run shorter'] += 1
+    # 2c. a passage still not placed: where its Greek stands as printed once in its units, on no run (a word broken by marks of
+    #     doubt, too short for a run), it is glossed there; where it opens or closes a run whose rest is an old gloss's Greek
+    #     (I.5.2: two sentences now one run), the run is split between the two glosses
+    def gl(x): return {q: x[q].strip() for q in ('translation', 'source', 'note') if (x.get(q) or '').strip()}
+    for k, x in enumerate(new):
+        if k in used: continue
+        g = x['greek'].strip().rstrip(',:;·.').strip()
+        hits = [(uid, part, m.start()) for uid in (x['units'] or U) for part, t in
+                [('t', U[uid].get('text', ''))] + [('n%d' % j, n['text']) for j, n in enumerate(U[uid].get('notes', []))]
+                for m in re.finditer(re.escape(g), t)]
+        if len(hits) != 1: continue
+        uid, part, a = hits[0]; b = a + len(g)
+        on = [q for q in seq.get((uid, part), []) if R[q]['at'][0] < b and a < R[q]['at'][1]]
+        t = ptext(R[on[0]]) if on else (U[uid]['text'] if part == 't' else U[uid]['notes'][int(part[1:])]['text'])
+        if not on:
+            items.append(dict({'unit': uid, 'at': [[part, a, b]], 'lang': 'grc', 'text': g}, **gl(x))); used.add(k); st['from the G readings, no run'] += 1
+            continue
+        if len(on) != 1 or on[0] in taken: continue
+        r = R[on[0]]; ra, rb = r['at']
+        if a == ra and b < rb: rest = (b, rb)
+        elif b == rb and a > ra: rest = (ra, a)
+        else: continue
+        m0 = re.search(r'\S.*\S', t[rest[0]:rest[1]].strip(' .,:;·'))
+        if not m0: continue
+        rs = t.find(m0.group(), rest[0]); re_ = rs + len(m0.group())
+        o = [o for o in byold[(uid, part)] if difflib.SequenceMatcher(None, gnorm(m0.group()), gnorm(o['text']), autojunk=False).ratio() >= 0.85]
+        if len(o) != 1: continue
+        items.append(dict({'unit': uid, 'at': [[part, a, b]], 'lang': 'grc', 'text': g}, **gl(x)))
+        items.append(dict({'unit': uid, 'at': [[part, rs, re_]], 'lang': 'grc', 'text': t[rs:re_]}, **gl(o[0])))
+        used.add(k); taken.add(on[0]); st['from the G readings, run split'] += 1
+    # 3. the other runs keep their gloss
+    for k, r in enumerate(R):
+        if k in taken: continue
+        rn = gnorm(r['text'])
+        it = {'unit': r['unit'], 'at': [[r['part'], r['at'][0], r['at'][1]]], 'lang': 'grc', 'text': r['text']}
+        ov = [o for o in byold[(r['unit'], r['part'])] if o['at'][0][1] < r['at'][1] and r['at'][0] < o['at'][0][2]
+              and difflib.SequenceMatcher(None, rn, gnorm(o['text']), autojunk=False).ratio() >= 0.6]
+        if not ov:   # a note that moved (I.1.16: its first annotation, whose lemma is now read, went to I.1.9): the same Greek
+            ov = [o for o in old if o['unit'] == r['unit'] and gnorm(o['text']) == rn] or \
+                 [o for o in old if gnorm(o['text']) == rn and sum(gnorm(q['text']) == rn for q in old) == 1]
+            if ov: st['kept, found by its Greek'] += 1
+        if not ov and r['text'] in SELF_GLOSS:
+            it.update(SELF_GLOSS[r['text']]); items.append(it); st['glossed by the builder'] += 1; continue
+        if not ov: none.append(r); st['no gloss'] += 1; continue
+        o = max(ov, key=lambda o: min(o['at'][0][2], r['at'][1]) - max(o['at'][0][1], r['at'][0]) if o['at'][0][0] == r['part'] else 0)
+        for q in ('translation', 'source', 'note'):
+            if o.get(q): it[q] = o[q]
+        st['kept' if o['text'] == r['text'] else 'kept, text re-read'] += 1
+        items.append(it)
+    order = {u['id']: i for i, u in enumerate(T['units'])}
+    items.sort(key=lambda g: (order[g['unit']], g['at'][0][0] != 't', g['at'][0][0], g['at'][0][1]))
+    items = [dict({'id': 'g%d' % (i + 1)}, **{k: v for k, v in x.items() if k != 'by'}) for i, x in enumerate(items)]
+    unplaced = [x for k, x in enumerate(new) if k not in used]
+    print('runs', len(R), dict(st), 'glosses', len(items), 'before', len(old), '| G glosses not placed', len(unplaced))
+    for x in unplaced[:40]: print('  not placed', x['place'], repr(x['greek'][:70]))
+    for r in none: print('  no gloss', r['unit'], r['part'], repr(r['text'][:70]))
+    if write:
+        L['date'] = '2026-12-30'
+        L['description'] = L['description'].replace('Found by script; translated by Claude Sonnet; not checked by hand.',
+            'Found by script; translated by Claude Sonnet; not checked by hand. The Greek of 201 places in doubt (TRIAGE J15) was read again on '
+            'the page images by Claude Opus, who glossed it anew; four passages of Greek first read in lines with a mark of doubt were '
+            'glossed by Claude Opus too (2026-12-30; tools/transcription/jbp_read.py glosses).')
+        L['items'] = items
+        with open(EDD + '/layers/glosses.json', 'w', encoding='utf-8') as f: json.dump(L, f, ensure_ascii=False, separators=(',', ':'))
+    return none
+
 if __name__ == '__main__':
     PAGES.update(load_pages())
+    if sys.argv[1] == 'check': write_check(); sys.exit()
+    if sys.argv[1] == 'apply': apply('--write' in sys.argv); sys.exit()
+    if sys.argv[1] == 'glosses': glosses('--write' in sys.argv); sys.exit()
     if sys.argv[1] == 'batches':
         T, GI, items, gitems = batches(); write_batches(items, gitems)
         print('D lines', len(items), 'marks', sum(len(MARK.findall(i['old'])) for i in items), '| G places', len(gitems), 'glosses',

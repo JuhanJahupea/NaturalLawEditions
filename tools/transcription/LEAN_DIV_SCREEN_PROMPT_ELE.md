@@ -12,7 +12,7 @@ Not a divergence: the same answer in other words; a different topic; a citation 
 
 ## Input (a text file, path given)
 
-Items, one per Pufendorf §: "ITEM n: <unit>" (Def.12.5 = Definitio XII, § 5; Def.12.0 = the definition itself with the summary of its §§; Ax.1.3 = Axioma I, § 3; Obs.4.14 = Observatio IV, § 14; App.0 = the appendix on the moral sphere; Praef.2 = page 2 of the preface), the LATIN §, then the candidate Grotius sections: "SEGMENT <key>" (JBP46:II.2.2 = Grotius II.2.2; JBP46:Prol.41 = his Prolegomena § 41), with why it is a candidate: "cited" (Pufendorf cites the section), "cited: chapter" (he cites the chapter; the section shares most words with his §), "reuse" (shared wording found) or "vocabulary" (no citation; the section of Grotius with the most words in common). Most "vocabulary" pairs treat different questions.
+Items, one per Pufendorf §: "ITEM n: <unit>" (Def.12.5 = Definitio XII, § 5; Def.12.0 = the definition itself with the summary of its §§; Ax.1.3 = Axioma I, § 3; Obs.4.14 = Observatio IV, § 14; App.0 = the appendix on the moral sphere; Ded = the dedication; Praef = the whole preface; Praef.2 = page 2 of the preface, in the first screen), the LATIN §, then the candidate Grotius sections: "SEGMENT <key>" (JBP46:II.2.2 = Grotius II.2.2; JBP46:Prol.41 = his Prolegomena § 41), with why it is a candidate: "cited" (Pufendorf cites the section), "cited: chapter" (he cites the chapter; the section shares most words with his §), "reuse" (shared wording found) or "vocabulary" (no citation; the section of Grotius with the most words in common). Most "vocabulary" pairs treat different questions.
 
 ## For each item
 
