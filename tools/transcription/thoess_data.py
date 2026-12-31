@@ -138,7 +138,9 @@ for p in P:
             else:
                 titles[hkey] = titles.get(hkey, '') + '\n' + ln; continue
         if mode == 'H1':   # the first line after the marker is the unit's heading ("Kurtzer Begriff der Vorrede.", "Inhalt.", "SUMMARIA.")
-            if re.match(r'(Kurtzer Begriff|Inhalt|SUMMARIA)', re.sub(r'<[^>]+>', '', st)):
+            # "Jnhalt." as well (J27, 2026-12-31: the heading of MIT05 chapter II was printed "Jnhalt." and stood in the text of H.2.0;
+            # chapter I takes "Jnhalt." too, read on the image)
+            if re.match(r'(Kurtzer Begriff|[IJ]nhalt|SUMMARIA)', re.sub(r'<[^>]+>', '', st)):
                 if hkey: titles[hkey] = ln
                 mode = 'TEXT'; continue
             mode = 'TEXT'

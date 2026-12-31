@@ -15,6 +15,7 @@ Scan = archive.org page image n + 1 (https://archive.org/download/<item>/page/n<
 - Checks (`tools/transcription/qc_thoess.py MIT05`): every scan has a file; printed pages in sequence; the markers in order; § numbers in sequence; catchwords; side notes, footnotes and marks of doubt. Share of a page's 8-letter sequences found in archive.org's djvu OCR of the same scan: median 0.17, lowest 0.03.
 - 45 § markers. The sequence breaks where a series begins (the II. Hauptstück, the Erinnerung, the Zugabe) and at scans 172, 176 and 209. 14 marks of doubt on 9 scans.
 - Catchwords: one differs (scan 164, "Mu-" before "mit Muſic").
+- J27 (2026-12-31), open problem 25.7: every word in "I" (`tools/transcription/thoess_ij.py`) was read for its face by Claude Opus on a crop of the page image (`tools/transcription/IJ_PROMPT_THOESS.md`). 1 word in "I" corrected to "J" (the heading "Jnhalt.", scan 80); 32 roman "I" stay (scan 211 read on a crop cut again a line higher, not by Claude Opus). "Item" on scan 116 prints like "Irem" (a broken t?) and stays "Item". Corrections recorded in `tools/transcription/thoess_fix.py`. Words in "J" were not read.
 
 ## The print
 

@@ -2,6 +2,13 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.1 (2026-12-31)
+
+- English of the Summaria (open problem 25.4). Liberty Fund sets each item of the Summaria as the side note of its thesis, so the unit Sum had no English. It now has these 56 side notes as its English, one for each item, aligned item by item (`tools/transcription/en_align_thoess.py MAG01`). The Latin of the Summaria is split into its 56 items by the "§. n." after each summary (the print sets the number after the summary: "INtroitus. §. I."). Item n goes with the side note of thesis n. The heading "SVMMARIA." has no English. The `page` of the unit is the page of the first side note (p. 207).
+- How it was found: by script. The 56 items and the 56 side notes pair one to one; each thesis has one side note. The misprinted number "§. IV." for LIV stays in the text; it is the 54th item.
+- The side notes stay as the notes of the theses. The text, the alignment of the theses and the other layers are unchanged.
+- Check: the 56 pairs were read in a list, and each English note renders its Latin item. Liberty Fund's English of item 12 ("proponitur.", "Added by us.") stands as printed.
+
 ## 1.0 (2026-12-22)
 
 First version. Built by `tools/transcription/thoess_data.py` and `tools/convert_thomasius_essays.py`.

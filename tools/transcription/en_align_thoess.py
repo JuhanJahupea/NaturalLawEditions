@@ -11,6 +11,11 @@
 #    The German and Latin title pages, the Kurtzer Begriff of 1707 (the translation sets its heads as the side notes of the
 #    paragraphs), the Summaria of 1701 and the letters of the praeses of 1697 and 1701 have no English.
 #  - The English has no page marks of the originals. page: the page of the 2007 edition where the English unit starts.
+#  - Essay 5 (MAG01): Liberty Fund sets each item of the Summaria of 1701 as the side note of its thesis. The Summaria unit (Sum)
+#    takes these side notes as its English, one sentence for each item: its Latin is split into the 56 items, each the summary
+#    with the "§. n." that follows it (the print sets the number after the summary: "INtroitus. §. I."), and item n is aligned
+#    with the side note of thesis n. The heading "SVMMARIA." has no English. The side notes stay as the notes of the theses too
+#    (open problem 25.4, J27, 2026-12-31).
 import collections, json, os, re, sys, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from praedae_align import align, tidy, la_sentences, en_sentences
@@ -39,8 +44,9 @@ def footnote(m):
     st['editors\' notes left out'] += 1; return ''
 X = re.sub(r'<note type="footnote"[^>]*>(.*?)</note>', footnote, X, flags=re.S)
 X = re.sub(r'<ref type="footnote"[^>]*>.*?</ref>', '', X, flags=re.S)
+MARG = set()   # the indices in NOTES of the side notes
 def margin(m):
-    st['side notes'] += 1; return keep(text(re.sub(r'\x03\d+\x03', '', m.group(1))))
+    st['side notes'] += 1; k = keep(text(re.sub(r'\x03\d+\x03', '', m.group(1)))); MARG.add(len(NOTES) - 1); return k
 X = re.sub(r'<note type="margin"[^>]*>(.*?)</note>', margin, X, flags=re.S)
 # ---------- the essay ----------
 starts = [X.find('id="lfThomasius_label_%s"' % k) for k in ('025', '057', '118', '127', '140', '197')] + [X.find('id="lfThomasius_head_033"')]
@@ -61,13 +67,14 @@ for m in TOK.finditer(X, A, B):
     last = re.findall(r'<pb\b[^>]*\bn="([^"]+)"', body)
     if last: page = last[-1]
     notes = [NOTES[int(k)] for k in re.findall(r'\x03(\d+)\x03', body)]
+    side = [NOTES[int(k)] for k in re.findall(r'\x03(\d+)\x03', body) if int(k) in MARG]
     body = re.sub(r'\x03\d+\x03', ' ', body)
     lab = re.match(r'\s*<label[^>]*>(.*?)</label>', body, re.S)
     t = text(body)
     if speaker and m.group(6) == 'p' and not inlist: t = speaker + ': ' + t; speaker = None
     if not t and not notes: continue
     P.append({'kind': 'item' if inlist else m.group(6), 'text': t, 'page': pg, 'label': text(lab.group(1)) if lab else '',
-              'centred': 'indent="center"' in (m.group(7) or ''), 'notes': notes})
+              'centred': 'indent="center"' in (m.group(7) or ''), 'notes': notes, 'side': side})
 ROM = {'I': 1, 'II': 2, 'III': 3, 'IV': 4, 'V': 5, 'VI': 6, 'VII': 7, 'VIII': 8, 'IX': 9, 'X': 10, 'XI': 11, 'XII': 12}
 def num(lab):
     lab = lab.strip().lstrip('§').rstrip('.').strip()
@@ -141,6 +148,25 @@ for key, U, PS in SECTIONS:
                 'align': g, 'flags': []}
     st['units'] += 1; st['groups'] += len(g); st['1-1'] += sum(1 for a, b in g if len(a) == 1 and len(b) == 1)
     st['source sents'] += len(Fu); st['en sents'] += len(E); st['notes'] += len(notes)
+SUM_NOTE = ''
+if VOL == 'MAG01':   # the Summaria: item n of the Latin with the side note of thesis n
+    sx = next(u['text'] for u in T['units'] if u['id'] == 'Sum')
+    hd = re.match(r'\s*SVMMARIA\.', sx)
+    fr = [[hd.end() - len('SVMMARIA.'), hd.end()]] if hd else []
+    prev = hd.end() if hd else 0
+    for m in re.compile(r'§\s*\.?\s*([IVXLC]+|\d+)\s*[.,]?').finditer(sx, prev):
+        a = prev + len(sx[prev:m.start()]) - len(sx[prev:m.start()].lstrip())
+        fr.append([a, m.start() + len(m.group(0).rstrip())]); prev = m.end()
+    assert not sx[prev:].strip(), 'text after the last item of the Summaria'
+    off = 1 if hd else 0; n = len(fr) - off
+    side = [[s for q in G.get('S.%d' % k, []) for s in q['side']] for k in range(1, n + 1)]
+    assert n == 56 and all(len(s) == 1 for s in side), 'the items of the Summaria and the side notes of the theses do not pair'
+    layer['Sum'] = {'page': layer['S.1']['page'], 'sents': [s[0] for s in side], 'notes': [], 'fr': fr,
+                    'align': ([[[0], []]] if hd else []) + [[[k + off], [k]] for k in range(n)], 'flags': []}
+    layer = {u: layer[u] for u in units if u in layer}
+    st['Summaria items aligned with side notes'] = n
+    SUM_NOTE = (" The Summaria (Sum) have no English of their own: Liberty Fund sets each item as the side note of its thesis. Their"
+                " English is these side notes, one for each item, aligned item by item; page: the page of the first.")
 p = os.path.join(ROOT, 'editions', ED, 'layers', 'english.json')
 old = json.load(open(p))['units'] if os.path.exists(p) else {}
 for k, u in layer.items():
@@ -160,7 +186,7 @@ L = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'english', 'kind': 'transl
                % (ESSAY, WHAT),
      'description': 'page: page of the 2007 edition where the English unit starts. sents: English sentences. notes: Thomasius\'s side notes '
                     'and lettered notes in English. fr: spans of the %s sentences in the unit text. align: groups [[%s sentence indices], '
-                    '[English sentence indices]], by sentence length. flags: translation problems.' % (LANG, LANG),
+                    '[English sentence indices]], by sentence length. flags: translation problems.' % (LANG, LANG) + SUM_NOTE,
      'units': layer}
 os.makedirs(os.path.dirname(p), exist_ok=True)
 with open(p, 'w', encoding='utf-8') as f: json.dump(L, f, ensure_ascii=False, separators=(',', ':')); f.write('\n')

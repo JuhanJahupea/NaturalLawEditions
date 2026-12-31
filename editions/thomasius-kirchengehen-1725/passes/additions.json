@@ -1,0 +1,38 @@
+{
+ "format": "nle-additions/1",
+ "edition": "thomasius-kirchengehen-1725",
+ "date": "2026-12-31",
+ "description": "Incoming links to the six Thomasius essays (step IL): places where this edition cites one of the essays or repeats its words.",
+ "steps": {
+  "IL": "Incoming links to the six Thomasius essays (J27, open problem 25.10): Thomasius's name, the titles of the essays and their shared wording (rare word 4-grams, then word alignment) screened in the later texts of the collection (tools/transcription/thoess_links.py); each candidate read by Claude Sonnet against the essay (tools/transcription/LINKS_PROMPT_THOESS.md); a row only where the reader found a citation or a reuse"
+ },
+ "rows": [
+  {
+   "id": 4100,
+   "table": "thomasius-mitteldingen-1705",
+   "unit": "S.2",
+   "at": [
+    [
+     "t",
+     8110,
+     8266
+    ]
+   ],
+   "family": "T",
+   "work": "Thomasius, Recht evangelischer Fürsten in Mittel-Dingen (1705)",
+   "locus": "H.1.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "IL",
+   "passage": "durch die Entfernung von dem äuserlichen öffentlichen Gottesdienst weder mein Neben-Christ geärgert, noch das Band der menschlichen Societät getrennet wird.",
+   "source": "Wir haltens mit denen/ die da sagen/ daß die Natürliche Religion keinen äuserlichen Gottesdieust erfodere/",
+   "toUnit": "H.1.1",
+   "reason": "The place cites § 1 of the adiaphora disputation for the point that staying away from external public worship does not break the bond of human society. H.1.1 holds that natural religion, which enjoins furthering society, requires no external worship; the unit text is cut off, so the match rests on the part shown.",
+   "links": [],
+   "citation": "Thomasius de Jure Princ. circa adiap. §. 1."
+  }
+ ]
+}

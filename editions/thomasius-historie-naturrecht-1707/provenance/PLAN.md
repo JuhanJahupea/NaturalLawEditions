@@ -41,6 +41,19 @@ Liberty Fund's texts: Essays 1, 3 and 6 were first printed in German. Essays 2, 
 - 6. Glosses of the Greek: HAE97 14, MIT05 2, REL24 2, KIR25 1, MAG01 1. HNR07 has no Greek.
 - 7. Changelogs 1.0; catalogue; checks.
 
+## J27 (2026-12-31): open problems 25.4, 25.7, 25.10
+
+- 25.4, the Summaria of *De crimine magiae*: `tools/transcription/en_align_thoess.py MAG01` splits the Summaria (Sum) into its 56 items and aligns each with the English side note of its thesis. MAG01 1.1.
+- 25.7, "I" and "J" in the Fraktur essays. Build order:
+  1. `python3 tools/transcription/thoess_ij.py list`: every word in "I" in HNR07, MIT05, KIR25 and REL24 (70 places on 60 scans) into `work/open_problems/thoess_ij/places.json`.
+  2. `thoess_ij.py crops`: crops of the page images and 2 batches (`work/open_problems/thoess_ij/in/`); Claude Opus reads them by `tools/transcription/IJ_PROMPT_THOESS.md` (jobs: `work/open_problems/readers/thomasius_j27.json`).
+  3. `thoess_ij.py fixes`: the Fraktur readings as lines for FIXES in `tools/transcription/thoess_fix.py`; a place the crop missed is cut again and read before it goes in.
+  4. `python3 tools/transcription/thoess_fix.py --write`, then `thoess_fix.py --check` (rows whose passage or source holds a corrected word).
+  5. For each changed volume: `thoess_data.py <VOL> <data.json>`, `cd tools && python3 convert_thomasius_essays.py <VOL> <data.json>`, `en_align_thoess.py <VOL>`.
+  Result: 11 corrections (KIR25 8, HNR07 2, MIT05 1); 58 roman or italic capitals stay; REL24's decorated initial stays "ICh". `thoess_data.py` takes "Jnhalt." as a heading, which takes the heading out of the text of MIT05 H.2.0. HNR07 1.1, KIR25 1.1, MIT05 1.2; REL24 unchanged.
+- 25.10, incoming links: `python3 tools/transcription/thoess_links.py screen` (names, titles and shared wording of the six in the later texts), `thoess_links.py batches` (Claude Sonnet, `tools/transcription/LINKS_PROMPT_THOESS.md`), `thoess_links.py rows`. 50 citing editions, no shared wording beyond stock phrases, 3 candidates, 1 row (KIR25 S.2 to MIT05 H.1.1). A citing essay takes its rows into its own `passes/additions.json` (step IL), and its converter adds them to its table: KIR25's table against MIT05 has 3 rows. Rows of other citing editions would wait in `work/thomasius_links/rows/<citing edition>.json`; there are none.
+- Readers: 3 agents (Claude Opus 2, Claude Sonnet 1), about $2.3.
+
 ## Checklist
 
 - [x] 0. Witness: base print, scans, page count, Liberty Fund's texts
@@ -52,3 +65,4 @@ Liberty Fund's texts: Essays 1, 3 and 6 were first printed in German. Essays 2, 
 - [x] 6. Glosses
 - [x] 7. Changelog, catalogue, checks, PR
 - [x] Cost: $55.11, 56 agents (transcription $11.56, second reading $41.34, divergences $2.14, glosses $0.07)
+- [x] J27: 25.4 Summaria aligned; 25.7 I and J read (11 corrections); 25.10 incoming links screened (1 row, in KIR25's table against MIT05)

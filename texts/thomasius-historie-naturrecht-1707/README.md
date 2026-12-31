@@ -15,6 +15,7 @@ Scan = archive.org page image n + 1 (https://archive.org/download/<item>/page/n<
 - Checks (`tools/transcription/qc_thoess.py HNR07`): every scan has a file; printed pages in sequence; the markers in order; § numbers in sequence; catchwords; side notes, footnotes and marks of doubt. Share of a page's 8-letter sequences found in archive.org's djvu OCR of the same scan: median 0.31, lowest 0.12.
 - 31 § markers, 1–31, in sequence. 32 side notes. No footnotes. No marks of doubt.
 - Catchwords: none differ from the next first word.
+- J27 (2026-12-31), open problem 25.7: every word in "I" (`tools/transcription/thoess_ij.py`) was read for its face by Claude Opus on a crop of the page image (`tools/transcription/IJ_PROMPT_THOESS.md`). 2 words in "I" corrected to "J" (Jtalien, scans 37 and 38; scan 37 read on a crop cut again a line higher, not by Claude Opus); 9 roman "I" stay. Corrections recorded in `tools/transcription/thoess_fix.py`. Words in "J" were not read.
 
 ## The print
 

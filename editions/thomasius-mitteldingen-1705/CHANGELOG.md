@@ -2,6 +2,15 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-31)
+
+- Correction to the transcription (open problem 25.7): the heading of chapter I (scan 80), transcribed "Inhalt.", is set in Fraktur and now reads "Jnhalt.". It is recorded in `tools/transcription/thoess_fix.py`; the page file is rebuilt.
+- Headings: `tools/transcription/thoess_data.py` now takes "Jnhalt." as the heading of a chapter's Inhalt, as it took "Inhalt.". The heading of chapter II (scan 141), printed "Jnhalt.", had stood at the head of the text of H.2.0. It now stands as the heading only, like that of chapter I. H.2.0 is 8 characters shorter at its start; no unit id changes. No row of a pass or table and no gloss stands on H.2.0. The English layer was built again: only the spans (fr) and the alignment of H.2.0 change, where "Jnhalt." had been a sentence of its own.
+- How found: `tools/transcription/thoess_ij.py` lists every word in "I" in the four Fraktur essays: 70 places on 60 scans. Claude Opus read each on a crop of the page image (`tools/transcription/IJ_PROMPT_THOESS.md`) and named its face: Fraktur, roman, italic or a decorated initial. "I" becomes "J" only where the image shows the Fraktur capital, by the transcription rule ("J" for the one I/J capital of Fraktur). Roman and italic capitals and misprints stay as printed.
+- Error measured: 1 of the 33 words in "I" in this essay was the Fraktur capital; 32 are roman and stay. The crop of scan 211 ("Iuriſtiſcher", Z.7) began a line below the word; a crop cut again a line higher was read in the same job and shows roman type. Across the four Fraktur essays, 11 of 70. 10 of Claude Opus's readings, in four essays, were read again on the crops; all 10 agree.
+- Unsure: "Item" on scan 116 (H.1.9) prints like "Irem" in roman type; the second letter may be a broken t. It stays "Item".
+- Not compared: words in "J" (a "J" where the print has a roman I) were not listed or read. Nothing else in the text changed beyond the heading of H.2.0.
+
 ## 1.1 (2026-12-30)
 
 - Citation rows (`passes/additions.json`, step CG; `tools/transcription/cg_rows.py`): 2 rows labelled citation, in 2 units. Each is a place the edition names in another text of the collection, read against the cited unit and found to hold the point.

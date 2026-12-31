@@ -32,7 +32,8 @@ The work on `docs/OPEN_PROBLEMS.md` stopped here at the user's request. This fol
 | J15, changes | Grotius, De iure belli ac pacis: the Greek and the marks of doubt read again (103 left), the 1738 English at Prol.42 and II.20.20, 39 citation rows; the 1631 and 1632 changes layer (1,894 items, 304 in the text) (2026-12-30) | 1.5 | #138 |
 | J34 | Pufendorf, Elementorum: the preface read for paragraphs (one paragraph; units kept), every unit screened for divergences from Grotius (34 items) (2026-12-31) | 1.4 | #138 |
 | Changes 16 | Millar, Ranks: the readings of 1771 and 1773 joined with those of 1779 in one layer, `changes-1771-1779` (1,798 items) (2026-12-31) | 1.2 | #139 |
-| J25, changes 18, 23 | Bellarmine: the doubts supplied from Venice 1599, four misalignments set by hand, two Suárez rows set to possible; changes layers against 1588 (67 items) and Vivès (86 and 142) (2026-12-31) | 1.2, 1.1; Suárez 1.5 | this PR |
+| J25, changes 18, 23 | Bellarmine: the doubts supplied from Venice 1599, four misalignments set by hand, two Suárez rows set to possible; changes layers against 1588 (67 items) and Vivès (86 and 142) (2026-12-31) | 1.2, 1.1; Suárez 1.5 | #140 |
+| J27 | Thomasius, six essays: 11 words in "I" read as the Fraktur "J"; the *De crimine magiae* Summaria aligned with the English side notes; incoming links screened, 1 row (2026-12-31) | 1.1, 1.1, 1.1, 1.2 | this PR |
 
 ## Stopped, with reader rounds prepared
 
@@ -48,7 +49,7 @@ The reader jobs below were written to files in `work/`. In a new container, rebu
 
 ## Not started
 
-J01, J02, J04, J08, J12, J14, J18, J21, J23, J24, J26, J27, J30–J32, J35 (see `TRIAGE.md`, "Jobs"). J12 was held until the De statu 1706 work was done; it is done now. J14 and J21 wait for the System re-base. J01, J02, J08 and J35 touch many editions and should run alone. The errata of J26 and J28 become corrections layers (`DECISIONS.md`). J18 takes the 1708 translator's notes (22.8).
+J01, J02, J04, J08, J12, J14, J18, J21, J23, J24, J26, J30–J32, J35 (see `TRIAGE.md`, "Jobs"). J12 was held until the De statu 1706 work was done; it is done now. J14 and J21 wait for the System re-base. J01, J02, J08 and J35 touch many editions and should run alone. The errata of J26 and J28 become corrections layers (`DECISIONS.md`). J18 takes the 1708 translator's notes (22.8).
 
 ## Things to know
 
