@@ -4,7 +4,7 @@ Input (one text file, path given): flagged pairs. Each ITEM gives the Pufendorf 
 
 Source: `JBP46` Grotius, *De iure belli ac pacis* (Amsterdam 1646, Latin). Pufendorf takes much of his matter and wording from Grotius without naming him. Hobbes is not in the collection, and a difference from Hobbes alone does not count. Copied wording with the same rule is not a divergence.
 
-The first reader's judgement is to be checked against the texts. Do not trust it.
+The first reader's judgement is to be checked against the texts. Do not trust it. Some items carry the relation `follows` with a low confidence and no answers: the first reader was unsure. Decide them the same way.
 
 ## What the layer records
 

@@ -162,3 +162,116 @@ if __name__ == '__main__' and sys.argv[1] == 'batches':
                      'in': '%s/in/%s.txt' % (W, name), 'out': '%s/out/%s.json' % (W, name),
                      'prompt': 'Read %s/tools/transcription/CITE_PROMPT_JBP.md and follow it. Your batch: read %s/in/%s.txt and write %s/out/%s.json.' % (ROOT, W, name, W, name)})
     json.dump(jobs, open(W + '/jobs_read.json', 'w'), indent=1); print(len(B), 'batches', [len(b) for b in B], W + '/jobs_read.json')
+
+if __name__ == '__main__' and sys.argv[1] == 'check':
+    # round 2: the rows the first reader gave at confidence 0.4 ("possible"), with its reading, for Claude Opus
+    # (CITE_CHECK_PROMPT_JBP.md): work/jbp_cite/in2/k01.txt, jobs file work/jbp_cite/jobs_check.json.
+    first = {}
+    for f in sorted(glob.glob(W + '/out/c*.json')):
+        for r in json.load(open(f))['items']: first[r['id']] = r
+    blocks = {}
+    for f in sorted(glob.glob(W + '/in/c*.txt')):
+        for b in re.split(r'\n(?=ITEM )', open(f).read()):
+            if b.startswith('ITEM '): blocks[b.split(' ', 2)[1]] = b.rstrip('\n')
+    pick = [i for i, r in first.items() if r.get('verdict') == 'row' and r.get('confidence') == 0.4]
+    os.makedirs(W + '/in2', exist_ok=True); os.makedirs(W + '/out2', exist_ok=True)
+    txt = []
+    for i in pick:
+        r = first[i]
+        txt.append(blocks[i] + '\n  FIRST READING: ' + json.dumps({k: r[k] for k in ('verdict', 'cand', 'passage', 'source', 'label', 'confidence', 'reason') if k in r}, ensure_ascii=False) + '\n')
+    open(W + '/in2/k01.txt', 'w').write('\n'.join(txt))
+    jobs = [{'agent': 1, 'model': 'Claude Opus', 'batch': 'k01', 'items': len(pick), 'images': 0, 'in': W + '/in2/k01.txt', 'out': W + '/out2/k01.json',
+             'prompt': 'Read %s/tools/transcription/CITE_CHECK_PROMPT_JBP.md and follow it. Your batch: read %s/in2/k01.txt and write %s/out2/k01.json.' % (ROOT, W, W)}]
+    json.dump(jobs, open(W + '/jobs_check.json', 'w'), indent=1); print('rows at 0.4', len(pick), pick)
+
+if __name__ == '__main__' and sys.argv[1] == 'apply':
+    # apply [--write] (2026-12-30, version 1.5): the readers' rows into the two pass tables, step C; every mention into
+    # provenance/citations.json. The item ids are those of `batches` (the mentions are found again in the text as it is now: the
+    # same items, in the same order, some at other offsets after the corrections of 1.5). A row at confidence 0.4 takes Claude
+    # Opus's reading (work/jbp_cite/out2/k01.json: confirmed or revised) in place of Claude Sonnet's.
+    WRITE = '--write' in sys.argv; TODAY = '2026-12-30'
+    _rows = rows
+    def rows(): return [r for r in _rows() if r.get('step') != 'C']   # coverage as the readers had it: a second run gives the same items
+    IT = {it['id']: it for it in items()}
+    SEG = json.load(open(os.path.join(WORK, 'latlib', 'segments.json')))
+    IN = {}
+    for f in sorted(glob.glob(W + '/in/c*.json')):
+        for it in json.load(open(f)): IN[it['id']] = it
+    for i, o in IN.items(): assert (IT[i]['unit'], IT[i]['part'], IT[i]['src'], IT[i]['work']) == (o['unit'], o['part'], o['src'], o['work']), i
+    first, check = {}, {}
+    for f in sorted(glob.glob(W + '/out/c*.json')):
+        for r in json.load(open(f))['items']: first[r['id']] = r
+    for r in json.load(open(W + '/out2/k01.json'))['items']: check[r['id']] = r
+    assert set(first) == set(IN) and set(check) <= set(first)
+    STEP_C = {'CIC': 'Near each mention of Cicero that no S or F row covers, the four sections of the named work (of all his works where it names none) '
+                     'that share the most rare word stems with Grotius\'s words around it, read by Claude Sonnet (CITE_PROMPT_JBP.md); the rows at '
+                     'confidence 0.4 checked by Claude Opus (CITE_CHECK_PROMPT_JBP.md; tools/transcription/jbp_cite.py)',
+              'SEN': 'Near each mention of Seneca that no S or F row covers, the four sections of the named work (of all his works where it names none) '
+                     'that share the most rare word stems with Grotius\'s words around it, read by Claude Sonnet (CITE_PROMPT_JBP.md); the rows at '
+                     'confidence 0.4 checked by Claude Opus (CITE_CHECK_PROMPT_JBP.md; tools/transcription/jbp_cite.py)'}
+    tables = {au: json.load(open(os.path.join(EDD, 'passes', f + '.json'))) for au, f in PASS.items()}
+    for au, d in tables.items(): d['rows'] = [r for r in d['rows'] if r.get('step') != 'C']   # a second run replaces its rows
+    nid = {au: max(r['id'] for r in d['rows']) + 1 for au, d in tables.items()}
+    def place(it, passage):
+        """The passage in the part, the occurrence nearest the mention; a passage of the 1.4 text found by its words where 1.5 corrected one."""
+        t = ptext(it['unit'], it['part'])
+        occ = [m.start() for m in re.finditer(re.escape(passage), t)]
+        if not occ:   # the same words with the spaces and the corrected letters allowed to differ
+            ws = re.findall(r'\w+', passage)
+            rx = r'\W+'.join(r'\w{%d,%d}' % (max(1, len(w) - 2), len(w) + 2) if k in (0, len(ws) - 1) else re.escape(w) for k, w in enumerate(ws))
+            cand = [(m.start(), m.end()) for m in re.finditer(rx, t)]
+            if not cand: return None
+            a, b = min(cand, key=lambda c: abs(c[0] - it['at'])); return a, b
+        a = min(occ, key=lambda p: abs(p - it['at'])); return a, a + len(passage)
+    out, cites, st = collections.defaultdict(list), [], collections.Counter()
+    for i in sorted(IN):
+        it, r = IT[i], first[i]; k = check.get(i)
+        use = dict(k) if k else r
+        cite = {'id': i, 'unit': it['unit'], 'where': 'text' if it['part'] == 't' else 'note %s (%s)' % (it['part'], U[it['unit']]['notes'][int(it['part'][1:])].get('mark', '')),
+                'names': it['names'], 'author': AUTH[it['src']], 'work': it['work'], 'verdict': use['verdict'] if use['verdict'] in ('row', 'none') else 'row',
+                'reader': 'Claude Opus' if k else 'Claude Sonnet', 'reason': use.get('reason', '')}
+        if k: cite['check'] = k['verdict']
+        if use['verdict'] == 'none':
+            cite['why'] = use.get('why', ''); cites.append(cite); st['none: ' + cite['why']] += 1; continue
+        c = IN[i]['cands'][use['cand'] - 1]; seg = SEG[c['seg']]
+        assert re.sub(r'\s+', ' ', use['source']).strip(' .…') in re.sub(r'\s+', ' ', seg['text']), (i, 'source not in the candidate')
+        pa = place(it, use['passage'])
+        assert pa, (i, 'passage not in the part', use['passage'])
+        t = ptext(it['unit'], it['part'])
+        work, locus = seg['work'], seg['locus']
+        m = re.match(r'(.*) (\d+)$', work)
+        if m: work, locus = m.group(1), m.group(2) + ' ' + locus
+        conf = use['confidence']
+        row = {'id': nid[it['src']], 'unit': it['unit'], 'at': [[it['part'], pa[0], pa[1]]], 'family': it['src'][0], 'work': AUTH[it['src']] + ', ' + work,
+               'locus': locus, 'page': '', 'inNote': it['part'] != 't', 'label': use['label'], 'confidence': conf,
+               'status': 'match' if conf >= 0.5 else 'possible', 'step': 'C', 'passage': t[pa[0]:pa[1]], 'source': use['source'],
+               'reason': r['reason'] if not k else 'Claude Sonnet: ' + r['reason'],
+               'links': [['Perseus' if 'perseus' in seg['url'] else 'The Latin Library', seg['url']]] if seg.get('url') else []}
+        if k: row['review'] = {'step': 'C', 'verdict': {'confirmed': 'keep', 'revised': 'keep'}[k['verdict']], 'confidence': k['confidence'],
+                               'reason': 'Claude Opus (%s): %s' % (k['verdict'], k['reason']), 'date': TODAY}
+        nid[it['src']] += 1; out[it['src']].append(row)
+        cite['rows'] = ['%s %d' % (PASS[it['src']], row['id'])]; cites.append(cite)
+        st['row %s' % row['status']] += 1
+        if t[pa[0]:pa[1]] != use['passage']: st['passage found by its words'] += 1; print('  passage as now:', i, repr(use['passage'][:60]), '->', repr(t[pa[0]:pa[1]][:60]))
+    # the mentions a row of S or F covers, and the Seneca the Elder ones (no reader): listed too, so that the file has every mention
+    for g in mentions():
+        if g['covered']: cites.append({'unit': g['unit'], 'where': 'text' if g['part'] == 't' else 'note ' + g['part'], 'names': [g['name']],
+                                       'author': AUTH[g['src']], 'work': g['work'], 'verdict': 'row', 'rows': ['%s %d' % (PASS[g['src']], x) for x in g['covered']]})
+    for i, it in IT.items():
+        if it['elder']: cites.append({'id': i, 'unit': it['unit'], 'where': 'text' if it['part'] == 't' else 'note ' + it['part'], 'names': it['names'],
+                                     'author': 'Seneca', 'work': it['work'], 'verdict': 'none', 'why': 'elder', 'reader': ''}); st['elder, not read'] += 1
+    order = {u['id']: n for n, u in enumerate(T['units'])}
+    cites.sort(key=lambda c: (order[c['unit']], c['where'] != 'text', c['where']))
+    print(dict(st), {au: len(v) for au, v in out.items()}, 'mentions listed', len(cites))
+    if WRITE:
+        for au, d in tables.items():
+            d['rows'] += out[au]; d['table']['steps']['C'] = STEP_C[au]; d['date'] = TODAY
+            json.dump(d, open(os.path.join(EDD, 'passes', PASS[au] + '.json'), 'w'), ensure_ascii=False, indent=1)
+        json.dump({'format': 'nle-citations/1', 'edition': ED, 'date': TODAY,
+                   'description': "Every mention of Cicero and Seneca by name in De iure belli ac pacis (1646), text and notes (the gold set of "
+                                  "tools/transcription/jbp_shared.py): the rows of passes/cicero-latin.json and seneca-latin.json that cover it, or "
+                                  "the reader's verdict (tools/transcription/jbp_cite.py apply). verdict none, why: general (the author named without a "
+                                  "passage), not found (no candidate held the passage), elder (Seneca the Elder, whose works the sources lack; not "
+                                  "read), other.",
+                   'citations': cites}, open(os.path.join(EDD, 'provenance', 'citations.json'), 'w'), ensure_ascii=False, indent=1)
+        print('written')

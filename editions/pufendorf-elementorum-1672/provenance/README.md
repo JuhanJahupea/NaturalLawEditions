@@ -4,4 +4,4 @@ Converted by `tools/convert_pufendorf_elementorum_1672.py` from `texts/pufendorf
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 866831 | `6306d06a2abf835fb2c2bd75d1774e5d8ce77093b71098c34f978ea9ea0d482e` |
+| `data.json` | 866832 | `3258ddf00f0c3760cef36df0b8001fa226b5d6b42562c8cb92207ae9ca352a78` |

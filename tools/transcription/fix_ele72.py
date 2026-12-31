@@ -2,7 +2,7 @@
 # before the second reading (CHECK_PROMPT_ELE72.md):
 # - the foot line the first readers copied into the body: a last body line that is the catchword, the signature, or both;
 # - a space before a comma (TRANSCRIBE_PROMPT_ELE72.md: "Do not keep an irregular space before a comma");
-# - FIXES: single corrections checked against the image.
+# - FIXES: single corrections checked against the image (also later ones: the run is idempotent).
 # A page is marked "footfix" once its foot line is handled, so a second run deletes nothing more.
 import os, json, glob, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -26,7 +26,12 @@ FIXES = [
     (163, 'exem[?]li', 'exem{p}li'), (182, 'ca[?]u debuerit', 'ca{ſ}u debuerit'), (222, 'in[?]uirere', 'in{q}uirere'),
     (189, '[κοινὰς συνθήκας?]', 'κοινὰς συνθή{κας}'),   # printed "κοινὰ: συνθή" and a broken sort
     (249, 'παρ: ργῳ', 'παρ{έ}ργῳ'),   # a broken sort in place of the epsilon
+    # J34 (2026-12-31): the preface read again on the image by Claude Opus; the print sets a narrow space (archive.org OCR "prava  trium")
+    (12, 'aluit pravatrium\n', 'aluit prava trium\n'),
 ]
+
+# scan, old, new: the reader's notes on the page that a later reading settled
+NOTE_FIXES = [(12, "'pravatrium' read as printed (uncertain)", "'prava trium': a narrow space (J34, 2026-12-31)")]
 
 n = {'foot': 0, 'comma': 0, 'fix': 0}
 for f in sorted(glob.glob(WORK + '/tr/ELE72/s*.json')):
@@ -39,5 +44,7 @@ for f in sorted(glob.glob(WORK + '/tr/ELE72/s*.json')):
     k = len(re.findall(r' +,', p['body'])); p['body'] = re.sub(r' +,', ',', p['body']); n['comma'] += k
     for s, old, new in FIXES:
         if p['scan'] == s and old in p['body']: p['body'] = p['body'].replace(old, new); n['fix'] += 1
+    for s, old, new in NOTE_FIXES:
+        if p['scan'] == s and old in p.get('notes_scan', ''): p['notes_scan'] = p['notes_scan'].replace(old, new); n['fix'] += 1
     if write and (p['body'] != b0 or True): json.dump(p, open(f, 'w', encoding='utf-8'), ensure_ascii=False)
 print(n)

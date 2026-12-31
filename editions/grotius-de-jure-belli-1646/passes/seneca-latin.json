@@ -2,14 +2,15 @@
  "format": "nle-pass/1",
  "edition": "grotius-de-jure-belli-1646",
  "text": "seneca-latin",
- "date": "2026-12-08",
+ "date": "2026-12-30",
  "textLayer": "Perseus Digital Library (PerseusDL/canonical-latinLit, TEI, CC BY-SA 4.0): tragedies, De beneficiis, De clementia, Epistulae; the Dialogi and Naturales quaestiones from The Latin Library. Fetched and cut into sections by tools/transcription/latin_sources.py; not kept in the repository.",
  "table": {
   "pass": "editions/grotius-de-jure-belli-1646/passes/seneca-latin.json",
   "steps": {
    "S": "Shared wording, Latin against Latin: rare word 4-grams, then word alignment; a run of four matched words or more (tools/transcription/jbp_shared.py)",
    "F": "Near each mention of Seneca that no S row covers, word stems against the named work (tools/transcription/jbp_shared.py); every F row read by the second reader",
-   "K": "Read again by Claude Sonnet (every F row, every S row of fewer than eight matched words, a sample of the others): keep, weak (possible) or drop"
+   "K": "Read again by Claude Sonnet (every F row, every S row of fewer than eight matched words, a sample of the others): keep, weak (possible) or drop",
+   "C": "Near each mention of Seneca that no S or F row covers, the four sections of the named work (of all his works where it names none) that share the most rare word stems with Grotius's words around it, read by Claude Sonnet (CITE_PROMPT_JBP.md); the rows at confidence 0.4 checked by Claude Opus (CITE_CHECK_PROMPT_JBP.md; tools/transcription/jbp_cite.py)"
   },
   "description": "Grotius's quotations and paraphrases of Seneca in De iure belli ac pacis (1646): the text, the annotations (notes *) and the marginal citations (notes marg.). status match: confidence >= 0.5; possible: 0.3-0.5.",
   "sourceLabel": "source (Seneca)"
@@ -917,8 +918,8 @@
    "at": [
     [
      "t",
-     1369,
-     1473
+     1371,
+     1475
     ]
    ],
    "family": "S",
@@ -1018,8 +1019,8 @@
    "at": [
     [
      "t",
-     2899,
-     2974
+     2896,
+     2971
     ]
    ],
    "family": "S",
@@ -1450,7 +1451,7 @@
    "confidence": 0.86,
    "status": "match",
    "step": "S",
-   "passage": "reddi sibi penates suos noluerunt clade communi: quia satius erat duos unico malo affisi, quam omnes publico",
+   "passage": "reddi sibi penates suos noluerunt clade communi: quia satius erat duos unico malo affici, quam omnes publico",
    "source": "reddi sibi penates suos noluerunt clade communi, quia satius erat duos iniquo malo adfici quam omnes publico",
    "reason": "14 words shared in a run (coverage 0.82).",
    "links": [
@@ -2044,8 +2045,8 @@
    "at": [
     [
      "t",
-     4102,
-     4162
+     4103,
+     4163
     ]
    ],
    "family": "S",
@@ -2290,8 +2291,8 @@
    "at": [
     [
      "t",
-     968,
-     986
+     967,
+     985
     ]
    ],
    "family": "S",
@@ -2326,8 +2327,8 @@
    "at": [
     [
      "t",
-     1047,
-     1087
+     1046,
+     1086
     ]
    ],
    "family": "S",
@@ -2391,8 +2392,8 @@
    "at": [
     [
      "t",
-     1644,
-     1691
+     1640,
+     1687
     ]
    ],
    "family": "S",
@@ -2600,8 +2601,8 @@
    "at": [
     [
      "t",
-     1465,
-     1549
+     1468,
+     1552
     ]
    ],
    "family": "S",
@@ -2774,8 +2775,8 @@
    "at": [
     [
      "t",
-     583,
-     608
+     601,
+     626
     ]
    ],
    "family": "S",
@@ -3331,8 +3332,8 @@
    "at": [
     [
      "t",
-     850,
-     1016
+     849,
+     1015
     ]
    ],
    "family": "S",
@@ -3360,8 +3361,8 @@
    "at": [
     [
      "t",
-     1332,
-     1436
+     1331,
+     1435
     ]
    ],
    "family": "S",
@@ -4885,8 +4886,8 @@
    "at": [
     [
      "t",
-     2691,
-     2727
+     2694,
+     2730
     ]
    ],
    "family": "S",
@@ -5268,8 +5269,8 @@
    "at": [
     [
      "t",
-     1901,
-     1929
+     1920,
+     1948
     ]
    ],
    "family": "S",
@@ -5304,8 +5305,8 @@
    "at": [
     [
      "t",
-     1955,
-     1996
+     1974,
+     2015
     ]
    ],
    "family": "S",
@@ -5448,8 +5449,8 @@
    "at": [
     [
      "t",
-     2268,
-     2300
+     2269,
+     2301
     ]
    ],
    "family": "S",
@@ -5578,8 +5579,8 @@
    "at": [
     [
      "t",
-     2485,
-     2692
+     2484,
+     2691
     ]
    ],
    "family": "S",
@@ -5614,8 +5615,8 @@
    "at": [
     [
      "t",
-     2846,
-     3009
+     2845,
+     3008
     ]
    ],
    "family": "S",
@@ -5643,8 +5644,8 @@
    "at": [
     [
      "t",
-     3020,
-     3112
+     3019,
+     3111
     ]
    ],
    "family": "S",
@@ -6177,8 +6178,8 @@
    "at": [
     [
      "t",
-     2408,
-     2520
+     2407,
+     2519
     ]
    ],
    "family": "S",
@@ -7218,8 +7219,8 @@
    "at": [
     [
      "t",
-     3531,
-     3661
+     3551,
+     3681
     ]
    ],
    "family": "S",
@@ -7305,6 +7306,274 @@
     "reason": "Seneca named; Ep. 88 'Fides sanctissimum humani pectoris bonum'.",
     "date": "2026-12-08"
    }
+  },
+  {
+   "id": 7228,
+   "unit": "I.3.20",
+   "at": [
+    [
+     "t",
+     5186,
+     5344
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "17_18.108.31",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "in causis quibusdam provocationem ad populum à regibus fuisse ex Ciceronis de Republica libris, ex pontificalibus quoque libris & Fenestella annotavit Seneca.",
+   "source": "provocationem ad populum etiam a regibus fuisse; id ita in pontificalibus libris esse et alii quiqui putant et Fenestella.",
+   "reason": "Ep. 108.31 is exactly the note of Seneca that Grotius reports.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:17_18.108.31/"
+    ]
+   ]
+  },
+  {
+   "id": 7229,
+   "unit": "I.4.6",
+   "at": [
+    [
+     "n1",
+     0,
+     58
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "6.58.9",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.4,
+   "status": "possible",
+   "step": "C",
+   "passage": "Species intermedia ] genus speciale Senecæ epistola LVIII.",
+   "source": "Ergo genus esse coepit horum omnium, quae modo rettuli, hominis, equi, canis, animal.",
+   "reason": "Claude Sonnet: Candidate 4 is in Ep. 58 on genus and species, though the precise section for the intermediate kind may lie further on.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi015.perseus-lat2:6.58.9/"
+    ]
+   ],
+   "review": {
+    "step": "C",
+    "verdict": "keep",
+    "confidence": 0.4,
+    "reason": "Claude Opus (revised): Grotius cites the letter as a whole, and Ep. 58.9 makes animal a genus over species, which is itself a kind in the middle; this sentence fits better than the 'commune vinculum' one, though the actual words 'genera quidem sunt, sed specialia' come at 58.12, which is not among the candidates.",
+    "date": "2026-12-30"
+   }
+  },
+  {
+   "id": 7230,
+   "unit": "II.2.11",
+   "at": [
+    [
+     "t",
+     173,
+     241
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.29.2",
+   "page": "",
+   "inNote": false,
+   "label": "close paraphrase",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "Ideo Seneca beneficium negat dici posse ignis accendendi potestatem.",
+   "source": "Quis beneficium dixit quadram panis aut stipem aeris abiecti aut ignis accendendi factam potestatem ?",
+   "reason": "Ben. 4.29.2 denies that giving a light for a fire is called a benefit.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:4.29.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7231,
+   "unit": "II.8.9",
+   "at": [
+    [
+     "n2",
+     22,
+     85
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Naturales quaestiones",
+   "locus": "3 § 104",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "Descriptio natantium insularum apud Senecam Naturalium III, 25.",
+   "source": "Ipse ad Cutilias natantem insulam uidi, et alia in Uadimonis lacu uehitur",
+   "reason": "Nat. 3.25.8 describes the floating islands.",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.qn3.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7232,
+   "unit": "II.9.4",
+   "at": [
+    [
+     "n1",
+     62,
+     154
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Naturales quaestiones",
+   "locus": "6 § 140",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "Helicen & Burin apud Pausaniam, Strabonem,Senecam Naturalium quæstionum libro V, c. 23 & 32.",
+   "source": "Helicen Burinque totas mare accepit",
+   "reason": "Candidate 2 is chapter 32 (of Book VI in modern numbering) on the sea taking Helice and Buris.",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.qn6.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7233,
+   "unit": "II.20.16",
+   "at": [
+    [
+     "n0",
+     76,
+     145
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De otio",
+   "locus": "§ 6",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "C",
+   "passage": "An sapienti capessenda sit respublica vide Senecam de otio sapientis.",
+   "source": "Epicurus ait: 'non accedet ad rem publicam sapiens, nisi si quid interuenerit'; Zenon ait: 'accedet ad rem publicam, nisi si quid inpedierit.'",
+   "reason": "Grotius refers to the treatise on whether the wise man should take up public life, and this section states that question, though he may mean the work as a whole.",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.otio.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7234,
+   "unit": "III.1.13",
+   "at": [
+    [
+     "n0",
+     26,
+     91
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.23.2",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "Incredibilia affirmat, ut ad credibilia perveniat. Seneca ibidem.",
+   "source": "incredibilia adfirmat, ut ad credibilia perveniat.",
+   "reason": "De beneficiis 7.23.2 has these words.",
+   "links": [
+    [
+     "Perseus",
+     "https://scaife.perseus.org/reader/urn:cts:latinLit:phi1017.phi013.perseus-lat2:7.23.2/"
+    ]
+   ]
+  },
+  {
+   "id": 7235,
+   "unit": "III.3.11",
+   "at": [
+    [
+     "t",
+     545,
+     622
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "3 § 3",
+   "page": "",
+   "inNote": false,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "Ideo Seneca distincte dixit : Indicta bella finitimis, aut gesta cum civibus.",
+   "source": "indicta finitimis bella aut gesta cum ciuibus",
+   "reason": "De ira 3 has these words.",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.ira3.shtml"
+    ]
+   ]
+  },
+  {
+   "id": 7236,
+   "unit": "III.14.6",
+   "at": [
+    [
+     "n1",
+     9,
+     69
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De tranquillitate animi",
+   "locus": "§ 20",
+   "page": "",
+   "inNote": true,
+   "label": "verbatim",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "C",
+   "passage": "Idem de Tranquillitate : Familia vestiarium petit victumque.",
+   "source": "Familia petit uestiarium uictumque",
+   "reason": "De tranquillitate animi has the quoted words.",
+   "links": [
+    [
+     "The Latin Library",
+     "https://www.thelatinlibrary.com/sen/sen.tranq.shtml"
+    ]
+   ]
   }
  ]
 }
