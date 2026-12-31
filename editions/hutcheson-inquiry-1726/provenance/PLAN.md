@@ -16,7 +16,7 @@ Options:
 
 - Base: Leidhold's text in the Online Library of Liberty XML, title 2462 (`Hutcheson_1458.xml`, from `oll-resources.s3.us-east-2.amazonaws.com/oll3/store/titles/2462/`), saved in `work/inquiry/oll/` with the PDF (`Hutcheson_1458_EBk_v7.0.pdf`). The XML keeps the 1726 page breaks (`<pb ed="1726">`), Hutcheson's notes, his marginal titles, Leidhold's explanatory notes (roman numerals) and his textual notes (1,216, arabic numerals, with `∥` bars and superscript letters in the text).
 - Check copy and page links: London 1726, Boston Public Library (John Adams's copy), archive.org `inquiryintoorigi1726hutc`, 342 leaves; djvu OCR in `work/inquiry/ia/`. Leaf (0-based) = p. + 33 in the text; the front pages are mapped by hand (`tools/transcription/inq_front_leaves.json`).
-- Other copies of 1726 on archive.org: `bim_eighteenth-century_an-inquiry-into-the-orig_hutcheson-francis_1726` (ECCO film). Of 1725, 1729 and 1738: `bim_eighteenth-century_…_1725`, `…_1729`, `…_1738`, `aninquiryintothe00hutcuoft` (1738). Not collated: the variants are Leidhold's.
+- Other copies of 1726 on archive.org: `bim_eighteenth-century_an-inquiry-into-the-orig_hutcheson-francis_1726` (ECCO film). Of 1725, 1729 and 1738: `bim_eighteenth-century_…_1725`, `…_1729`, `…_1738`, `aninquiryintothe00hutcuoft` (1738). Collated with Leidhold's notes at step 8.
 - Left out: Leidhold's introduction, note on the text, acknowledgments, explanatory notes and index.
 
 ## Step 1: the extraction (2026-12-20)
@@ -52,6 +52,21 @@ Options:
 - Glosses: `tools/transcription/sys_gloss.py --ed hutcheson-inquiry-1726` finds 29 runs and cuts the quotations; `tools/transcription/inq_gloss.py` lists 21 whole passages by hand. Claude Sonnet translated them (GLOSS_PROMPT_INQ.md). Sources set by hand: 15, of which 6 Hutcheson names.
 - Checks: `node tools/check_edition.js hutcheson-inquiry-1726 work/inquiry/data.json` OK; viewer smoke test without errors; `node tools/check_links.js` OK.
 
+## Step 8: the variants checked against the prints (2026-12-30)
+
+Changes job 19: Leidhold's readings checked and completed, as the Passions layer was (version 1.2). Script: `tools/transcription/inq_changes.py`. It imports `mil_collate` and `pas_1742` as they are.
+
+- Copies (archive.org, downloaded to `work/inquiry/films/` and `work/inquiry/changes_img/`): 1725 ECCO film (A); 1729 ECCO film (C) and the Michigan copy (Cm, `aninquiryintoor00hutcgoog`); 1738 ECCO film (D: D3, but D1 on pp. 29–38), the Toronto copy (Dt, D3, `aninquiryintothe00hutcuoft`, with the appendix on leaves 338–344, pp. 305–311) and the Boston copy (Db, D1, `inquiryintoorigi00hutc`); the *Alterations and Additions* (ECCO film); the errata of 1726 (p. xxvi) in the Boston copy of 1726. No copy of D2, A2 or A3.
+- `parse`: Leidhold's notes into 1,640 claims (`work/inquiry/changes/claims.json`), one for each print or version a note names: read, omit, insert, footnote, paragraphing, numbers, the lists (Alt, Be, Dc).
+- `round1` (after `tess`, `lists`, `streams`, `margins`): the djvu OCR of each copy aligned with the 1726 text as Leidhold gives it for that copy. 1,382 claims confirmed by script (`settled.json`). The places left (545) went to Claude Sonnet on crops and pages, 80 to Claude Opus (samples and double readings) (`places.json`, `READ_PROMPT_INQ.md`). `qc1` scores them.
+- `round2`: Claude Opus read the places round 1 left unread, a third of the readings that differ from Leidhold or from 1726 (the cap of $1.5), the margins on whole pages and the appendix of 1738 (108 places, `round2.json`).
+- `pages`: the page table (`page_table.json`): each unit's words looked up in each copy's OCR stream, every 25th word, in windows of 20. It corrects the pages of 1729, Treatise II, Sect. 2–3, where 1729 recasts the openings (II.2.3 leaves 158–160; II.2.11 186–187; II.3.10 206–208, pp. 183–185; II.3.11 208–213, pp. 185–190). Round 2 had shown six paragraphs of 1729 off their pages there.
+- `round3` was not run: the 64 margins whose paragraph runs on, with both pages, came to $2.01, over the cap of $1.5. They are not compared.
+- `verdicts` lists the final verdict of each place; `write` puts the readings of all rounds together (Claude Opus over Claude Sonnet), applies the hand tables (`HAND1`, `HAND2`, `HANDL`, `NEW2`) and writes the layer into `data.json` (`varsEd`) with its marks (`mil_collate.mark_data`). `rows` counts the rows of the *System* and the Burnet letters on changed words.
+- Build order: `python3 -I tools/transcription/inq_data.py work/inquiry/oll/Hutcheson_1458.xml work/inquiry`, then `python3 -I tools/transcription/inq_changes.py write`, then `python3 tools/convert_hutcheson_inquiry_1726.py ../work/inquiry/data.json` from `tools/`. The converter reads the marks back and asserts that they are those of the layer's items.
+- Results: 1,220 of Leidhold's items: 1,197 as he gives them, 5 corrected, 5 unconfirmed, 7 in part, 6 not compared; 17 new items (CHANGELOG 1.1).
+- Readers: round 1, 28 × Claude Sonnet and 5 × Claude Opus; round 2, 8 × Claude Opus. About $5.3 at the rates of `docs/handoff-open-problems/CHANGES_LAYERS.md`.
+
 ## Cost
 
 5 agents, $2.96: divergence screen 3 × Claude Sonnet ($1.13), verification 1 × Claude Opus ($1.77), glosses 1 × Claude Sonnet ($0.06). No transcription: the text is Leidhold's.
@@ -66,3 +81,4 @@ Options:
 - [x] 5. Divergences
 - [x] 6. Glosses
 - [x] 7. Changelog, catalogue, checks, PR
+- [x] 8. Variants checked against the prints (version 1.1)

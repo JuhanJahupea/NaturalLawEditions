@@ -62,6 +62,7 @@ class Para:
 OPENS = {'n0237'}             # margin "Probability, Simily∥, Metaphor": the bar before "Simily" is missing
 CLOSE_AT_PARA_END = {'n0789'}  # "∥: Or thus, in advantageous Virtue ... becomes positive." (omitted in D2, D3): no closing bar
 COUNT = collections.Counter()  # characters each variant covers
+POINT = set()   # notes without bars (a place where another edition adds words): 'point' in vars (tools/transcription/inq_changes.py)
 
 
 def parse(xml, where, outer=()):
@@ -96,7 +97,7 @@ def parse(xml, where, outer=()):
         v = vstack.pop(idx)
         if not COUNT[v[0]]:   # nothing between the bars: a place, like a number without bars
             if cur[0] is None: para()
-            cur[0].items.append(('ins', v[0]))
+            cur[0].items.append(('ins', v[0])); POINT.add(v[0])
 
     toks = TOK.findall(xml); k = 0
     while k < len(toks):
@@ -161,7 +162,7 @@ def parse(xml, where, outer=()):
                     if k + 1 < len(toks) and toks[k] == '<hi rend="sup">' and re.fullmatch(r'[a-z]', toks[k + 1]):
                         report['letter after a number without bars'].append((vid, toks[k + 1])); k += 3
                     if cur[0] is None: para()
-                    cur[0].items.append(('ins', vid))
+                    cur[0].items.append(('ins', vid)); POINT.add(vid)
                 continue
             if tag == 'hi':
                 if close:
@@ -456,7 +457,7 @@ ESC = {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#x27;'}
 def tidy(h): return h
 
 
-sections = []; vars_ = []; seen = set()
+sections = []; vars_ = []; seen = set(); CONT = collections.Counter()
 for u in units:
     items = []
     margins = []; unplaced = list(u['unplaced']); notes = []
@@ -518,8 +519,8 @@ for u in units:
             report['two notes on the same words'].append((v, same[v]))
             continue
         if v in seen:
-            # a variant that runs on into the next unit: a second item, marked as continued
-            v2 = v + '.2'
+            # a variant that runs on into the next unit: a second item, marked as continued (a third unit: .3)
+            CONT[v] += 1; v2 = v + '.%d' % (CONT[v] + 1)
             rec['html'] = rec['html'].replace('data-v="%s"' % v, 'data-v="%s"' % v2)
             for nr in rec['notes']: nr['html'] = nr['html'].replace('data-v="%s"' % v, 'data-v="%s"' % v2)
             report['variant in two units'].append(v)
@@ -534,6 +535,8 @@ for u in units:
         vars_.append({'id': v, 'unit': u['id'], 'type': vtype(TN[v]['text']), 'content': 'Leidhold, textual note %s: %s' % (TN[v]['n'], TN[v]['text']),
                       'placed': False})
 
+for v in vars_:
+    if v['id'] in POINT: v['point'] = True
 missing = sorted(set(TN) - seen)
 report['textual notes not placed'] = missing
 data = {'sections': sections, 'titles': titles, 'rows': [], 'vars': vars_}
