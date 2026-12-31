@@ -92,7 +92,7 @@ LAYER = {'format': 'nle-layer/1', 'edition': ED, 'layer': 'editions', 'kind': 'v
                         "%d quotations, mean share of words found %.2f (tools/transcription/klt_qc.py). His readings of 1776 were not "
                         "checked: no copy of 1776 was found on archive.org." % (len(older_qc), sum(older_qc.values()) / max(1, len(older_qc))),
          'items': items}
-VERSION = ('1.2', '2026-12-30')   # CHANGELOG.md
+VERSION = ('1.3', '2026-12-30')   # CHANGELOG.md
 if COL:
     k = CC['kept']; n = CC['counts']
     LAYER['other'] = 'Edinburgh 1758, 1761 and 1776, as Harris reports them; 1758 from the keyed text, 1761 from its OCR'
@@ -118,7 +118,9 @@ dump(LAYER, os.path.join(OUT, 'layers', 'editions.json'))
 
 # ---------- reuse tables, provenance, catalogue ----------
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
-cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
+sys.path.insert(0, os.path.join(ROOT, 'tools', 'transcription')); import cg_tables
+TX, EXTRA = cg_tables.texts(ED, TX, EXTRA)   # the texts that only the citation rows name (passes/additions.json, step CG)
+cat_reuse, replaced = write_tables(ED, {}, TX, {}, cg_tables.DESCRIPTION, EXTRA)   # the description of a table with no pass: the citation rows
 import source_dating   # the dating header of this edition's own tables (tools/link_editions.py is not run: docs/OPEN_PROBLEMS.md)
 for c in cat_reuse:
     f = os.path.join(ROOT, c['path']); T = load(f)
@@ -135,7 +137,7 @@ p = os.path.join(OUT, 'edition.json'); MAN = load(p)
 FAM = [{'key': 'R', 'label': 'Roman law', 'color': '#7a5c1e', 'dark': '#d9b872', 'sourceLabel': 'source (Justinian)'},
        {'key': 'A', 'label': 'Tacitus and Caesar', 'color': '#2c4f86', 'dark': '#8fb0ea'},
        {'key': 'C', 'label': 'Cicero', 'color': '#8a3b2e', 'dark': '#e39a8c'}]   # the reuse families of the texts in TEXTS (klt_reuse.py)
-if TEXTS: MAN['reuse'] = {'baseTag': 'Kames', 'sourceLabel': 'source', 'families': FAM}
+if TEXTS: MAN['reuse'] = {'baseTag': 'Kames', 'sourceLabel': 'source', 'families': cg_tables.families(ED, FAM)}   # and the families of the citation rows
 lay = [l for l in MAN.get('layers', []) if l['id'] not in ('editions', 'glosses')]
 lay.insert(0, {'id': 'editions', 'file': 'layers/editions.json', 'kind': 'variants', 'label': '1758, 1761 and 1776 editions', 'default': False,
                'tooltip': "The differences of the earlier editions (1758, 1761, 1776): Harris's notes, and a collation of the keyed text of "

@@ -1,0 +1,63 @@
+{
+ "format": "nle-additions/1",
+ "edition": "kames-law-tracts-1792",
+ "date": "2026-12-30",
+ "description": "Citation rows: places of other texts of the collection that the edition names and that hold the point it cites them for (step CG).",
+ "steps": {
+  "CG": "The citation graph (tools/transcription/cg_extract.py, cg_targets.py, cg_sources.py): the explicit citations of the edition, resolved to a unit of the cited text; each read by Claude Sonnet against the citing passage and the cited unit, a third and every unsure case read again by Claude Opus (CG_CHECK_PROMPT.md, CG_CHECK_PROMPT_FULL.md, CG_CHECK_PROMPT_R2.md); a row only where the last reading found that the unit holds the point (tools/transcription/cg_rows.py)"
+ },
+ "rows": [
+  {
+   "id": 7600,
+   "table": "codex-latin",
+   "unit": "T1.13",
+   "at": [
+    [
+     "t",
+     442,
+     528
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 9.47.22",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "CG",
+   "passage": "Of this the following statute of the Emperors Arcadius and Honorius is clear evidence.",
+   "source": "Sancimus ibi esse poenam, ubi et noxa est. Propinquos notos familiares procul a calumnia submovemus",
+   "reason": "A statute of Arcadius and Honorius shows that punishment had long been extended to the offender's kin. This is the statute of 399 that confines punishment to the guilty.",
+   "links": [],
+   "citation": "L. 22. C. De poenis."
+  },
+  {
+   "id": 7601,
+   "table": "digest-latin",
+   "unit": "T7.31",
+   "at": [
+    [
+     "t",
+     806,
+     977
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 44.7.21",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.98,
+   "status": "match",
+   "step": "CG",
+   "passage": "this place only is regarded, and not the place of the covenant; according to the maxim, “Contraxisse unusquisque in eo loco intelligitur, in quo ut solveret se obligavit.”",
+   "source": "Contraxisse unusquisque in eo loco intellegitur, in quo ut solveret se obligavit.",
+   "reason": "Source of the maxim that a man is held to have contracted where he bound himself to pay. D. 44.7.21 is the maxim Kames quotes, word for word.",
+   "links": [],
+   "citation": "l. 21. De obligat. et action."
+  }
+ ]
+}

@@ -78,7 +78,9 @@ with open(os.path.join(OUT, 'edition.json'), 'w', encoding='utf-8') as f: json.d
 
 # ---------- reuse tables, provenance, catalogue ----------
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
-cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
+sys.path.insert(0, os.path.join(ROOT, 'tools', 'transcription')); import cg_tables
+TX, EXTRA = cg_tables.texts(ED, TX, EXTRA)   # the texts that only the citation rows name (passes/additions.json, step CG)
+cat_reuse, replaced = write_tables(ED, {}, TX, {}, cg_tables.DESCRIPTION, EXTRA)   # the description of a table with no pass: the citation rows
 provenance(ED, 'texts/pufendorf-jus-feciale-1695/JFD95.json via tools/transcription/jfd95_data.py', [('data.json', DATA)],
            note="`english_dorrington.json`: Dorrington's English (The Divine Feudal Law, 1703) from the Online Library of Liberty XML, "
                 "with the slips set right on the 1703 print and the 1703 page breaks, written by `tools/transcription/jfd_english.py`; "

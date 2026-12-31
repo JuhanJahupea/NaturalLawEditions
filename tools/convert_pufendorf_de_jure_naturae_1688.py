@@ -70,7 +70,9 @@ if div:
                          "Machine judgements, not checked by hand." % '; '.join(div_sources),
           'items': div}, os.path.join(ROOT, 'editions', ED, 'layers', 'divergences.json'))
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
-cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
+sys.path.insert(0, os.path.join(ROOT, 'tools', 'transcription')); import cg_tables
+TX, EXTRA = cg_tables.texts(ED, TX, EXTRA)   # the texts that only the citation rows name (passes/additions.json, step CG)
+cat_reuse, replaced = write_tables(ED, {}, TX, {}, cg_tables.DESCRIPTION, EXTRA)   # the description of a table with no pass: the citation rows
 provenance(ED, 'texts/pufendorf-de-jure-naturae-1688/DJN88.json via tools/transcription/djn_data.py', [('data.json', DATA)],
            note="`PLAN.md`: the choice of base and witnesses, the units, the steps. `kept_as_printed.json`: the readings of 1688 kept as printed "
                 "after the slip check (`tools/transcription/djn_slipcheck.py`). The English layer and `english_*` are the Kennett builder's "

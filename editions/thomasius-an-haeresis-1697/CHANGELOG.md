@@ -2,6 +2,13 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-30)
+
+- Citation rows (`passes/additions.json`, step CG; `tools/transcription/cg_rows.py`): 1 rows labelled citation, in 1 units. Each is a place the edition names in another text of the collection, read against the cited unit and found to hold the point.
+- By table: Pufendorf, *De jure naturae et gentium* (1688) 1 (a new table).
+- Method: the citations were found and resolved by script (`tools/transcription/cg_extract.py`, `cg_targets.py`, `cg_sources.py`). Claude Sonnet read each against the citing passage and the cited unit; Claude Opus read a third of them again, and the cases Claude Sonnet called unsure (`CG_CHECK_PROMPT.md`, `CG_CHECK_PROMPT_R2.md`, `CG_CHECK_PROMPT_FULL.md`). A row stands only where the last reading found that the unit holds the point. `passage` is the reader's citing passage, found in the unit (in the note of the citation, or in the text it is called from); `source` is the reader's words from the cited unit. `toUnit`, for a table against an edition, is the cited unit.
+- Left out: a citation whose place a row of the table already holds, and a second citation of the same place in the same part of a unit.
+
 ## 1.1 (2026-12-30)
 
 - New translation layer `layers/german.json`: Thomasius's German of 1705, "Ob Ketzerey ein straffbares Verbrechen sey?", no. III of his *Auserlesene und in Deutsch noch nie gedruckte Schriften* (Halle 1705), pp. 211–307. Munich copy, archive.org 11129540bsb, scans 214–311. Aligned with the Latin unit by unit and sentence by sentence (`tools/transcription/hae_de.py layer`), as the French layer of *De officio*. All 15 units have German: the section title with the title page (Tit), §§ I–XII (S.1–S.12), the "Inhalt dieses Tractats" with the Summaria (Sum), and the "Erinnerung des Herrn PRÆSIDIS an den Respondenten" with the letter (Ep).

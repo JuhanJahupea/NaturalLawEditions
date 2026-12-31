@@ -63,7 +63,7 @@ for v in V['items']:
         if v.get(k): it[k] = v[k]
     if older: it['otherReadings'] = older
     items.append(it)
-VERSION = ('1.2', '2026-12-30')   # CHANGELOG.md
+VERSION = ('1.3', '2026-12-30')   # CHANGELOG.md
 HREAD = sum(1 for v in V['items'] if 'Read on the page images: ' in v['content'] and '+' not in v['id'])   # tools/transcription/ksk_data.py HREAD
 COL, CC = collation(X, DATA, 'c74')   # the readings of 1774 from the keyed text and the OCR (tools/transcription/kames_collate.py ksk)
 known = {v['id'] for v in V['items']} | {i['id'] for i in COL}
@@ -117,7 +117,9 @@ for t in TEXTS:
 
 # ---------- reuse tables, provenance, catalogue ----------
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
-cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
+sys.path.insert(0, os.path.join(ROOT, 'tools', 'transcription')); import cg_tables
+TX, EXTRA = cg_tables.texts(ED, TX, EXTRA)   # the texts that only the citation rows name (passes/additions.json, step CG)
+cat_reuse, replaced = write_tables(ED, {}, TX, {}, cg_tables.DESCRIPTION, EXTRA)   # the description of a table with no pass: the citation rows
 import source_dating   # the dating header of this edition's own tables (tools/link_editions.py is not run: docs/OPEN_PROBLEMS.md)
 for c in cat_reuse:
     f = os.path.join(ROOT, c['path']); T = load(f)
@@ -137,7 +139,7 @@ FAM = [{'key': 'E', 'label': 'Kames, Essays', 'color': '#2f5d7a', 'dark': '#8cc0
        {'key': 'R', 'label': 'Roman law', 'color': '#7a5c1e', 'dark': '#d9b872', 'sourceLabel': 'source (Justinian)'},
        {'key': 'A', 'label': 'Tacitus and Caesar', 'color': '#2c4f86', 'dark': '#8fb0ea'},
        {'key': 'C', 'label': 'Cicero', 'color': '#8a3b2e', 'dark': '#e39a8c'}]   # the reuse families of the texts in TEXTS (ksk_reuse.py)
-MAN['reuse'] = {'baseTag': 'Kames', 'sourceLabel': 'source', 'families': FAM}
+MAN['reuse'] = {'baseTag': 'Kames', 'sourceLabel': 'source', 'families': cg_tables.families(ED, FAM)}   # and the families of the citation rows
 lay = [l for l in MAN.get('layers', []) if l['id'] != 'editions']
 lay.insert(0, {'id': 'editions', 'file': 'layers/editions.json', 'kind': 'variants', 'label': '1774 and 1778 editions', 'default': False,
                'tooltip': "Changes between the editions of 1774, 1778 and 1788: Harris's notes, and a collation of the keyed text of 1774 "

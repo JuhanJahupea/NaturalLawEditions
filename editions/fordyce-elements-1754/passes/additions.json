@@ -1,0 +1,38 @@
+{
+ "format": "nle-additions/1",
+ "edition": "fordyce-elements-1754",
+ "date": "2026-12-30",
+ "description": "Citation rows: places of other texts of the collection that the edition names and that hold the point it cites them for (step CG).",
+ "steps": {
+  "CG": "The citation graph (tools/transcription/cg_extract.py, cg_targets.py, cg_sources.py): the explicit citations of the edition, resolved to a unit of the cited text; each read by Claude Sonnet against the citing passage and the cited unit, a third and every unsure case read again by Claude Opus (CG_CHECK_PROMPT.md, CG_CHECK_PROMPT_FULL.md, CG_CHECK_PROMPT_R2.md); a row only where the last reading found that the unit holds the point (tools/transcription/cg_rows.py)"
+ },
+ "rows": [
+  {
+   "id": 100,
+   "table": "hutcheson-institutio-1745",
+   "unit": "B2.3.19",
+   "at": [
+    [
+     "t",
+     38,
+     189
+    ]
+   ],
+   "family": "H",
+   "work": "Hutcheson, Institutio (1745)",
+   "locus": "III.3.2",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "CG",
+   "passage": "it is barbarous and inhuman to make perpetual Slaves of them, unless some peculiar and aggravated Circumstances of Guilt have attended their Hostility.",
+   "source": "Deterior longe istiusmodi servorum conditio, qui ob grave damnum a se datum, quod alia nequeunt pensare ratione, aut qui ob delictum atrox, poenae nomine, ad perpetuas operas addicuntur.",
+   "toUnit": "III.3.2",
+   "reason": "Captives of war should not be made perpetual slaves unless aggravated guilt has attended their hostility. III.3.2 allows perpetual servitude only as a penalty for grave damage or atrocious crime, and says even such slaves keep their other rights; what it says of captives is probably in the cut part.",
+   "links": [],
+   "citation": "Hutches. Moral Instit. Phil. Lib. iii. Cap. 3"
+  }
+ ]
+}

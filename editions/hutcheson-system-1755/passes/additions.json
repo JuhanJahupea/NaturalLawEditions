@@ -1,0 +1,386 @@
+{
+ "format": "nle-additions/1",
+ "edition": "hutcheson-system-1755",
+ "date": "2026-12-30",
+ "description": "Citation rows: places of other texts of the collection that the edition names and that hold the point it cites them for (step CG).",
+ "steps": {
+  "CG": "The citation graph (tools/transcription/cg_extract.py, cg_targets.py, cg_sources.py): the explicit citations of the edition, resolved to a unit of the cited text; each read by Claude Sonnet against the citing passage and the cited unit, a third and every unsure case read again by Claude Opus (CG_CHECK_PROMPT.md, CG_CHECK_PROMPT_FULL.md, CG_CHECK_PROMPT_R2.md); a row only where the last reading found that the unit holds the point (tools/transcription/cg_rows.py)"
+ },
+ "rows": [
+  {
+   "id": 21200,
+   "table": "hutcheson-inquiry-1726",
+   "unit": "I.2.2",
+   "at": [
+    [
+     "t",
+     1623,
+     1706
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "I.7.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "CG",
+   "passage": "others may like or dislike through some *associations of ideas; of which hereafter.",
+   "source": "When the Prejudice arises from Associations of Ideas without any natural Connection, we must frequently force our selves to bear Representations of those Objects, or the Use of them when separated from the disagreeable Idea",
+   "toUnit": "I.7.4",
+   "reason": "The Inquiry is cited for liking or disliking forms through associations of ideas. The call is the asterisk at 'associations of ideas'. I.7.4 treats dislikes that arise from associations of ideas with no natural connection, and I.7.3 starts on the same subject.",
+   "links": [],
+   "citation": "Inquiry into Beauty. b. i. c. 7. §. 4"
+  },
+  {
+   "id": 21201,
+   "table": "hutcheson-inquiry-1726",
+   "unit": "I.2.3",
+   "at": [
+    [
+     "t",
+     461,
+     582
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "II.2.9",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "CG",
+   "passage": "without any artful views of advantage to accrue to us from giving relief, or of loss we shall sustain by these sufferings",
+   "source": "some Determination of our Nature to study the Good of others; or some Instinct, antecedent to all Reason from Interest, which influences us to the Love of others",
+   "toUnit": "II.2.9",
+   "reason": "The Inquiry's second section is cited to show that pity and the wish to relieve others arise without any view of our own advantage. Section 2 argues that the benevolent affections are disinterested, and II.2.9 sets out an instinct prior to interest. The passage on compassion is likely II.2.8 par. 2 (II.5.8 refers to it), but that part is cut.",
+   "links": [],
+   "citation": "Inquiry into Virtue sect. 2"
+  },
+  {
+   "id": 21202,
+   "table": "hutcheson-inquiry-1726",
+   "unit": "I.5.5",
+   "at": [
+    [
+     "t",
+     1603,
+     1710
+    ]
+   ],
+   "family": "Hu",
+   "work": "Hutcheson, Inquiry (1726)",
+   "locus": "II.6.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "from indications of some sweet affections, or morally esteemable abilities, as it appears by almost all the",
+   "source": "Now it is some apprehended Morality, some natural or imagin’d Indication of concomitant Virtue, which gives it this powerful Charm above all other kinds of Beauty.",
+   "toUnit": "II.6.3",
+   "reason": "The Inquiry is cited for the claim that the beauty of the face and of behaviour comes from signs of good affections and virtues. II.6.3 says the beauty of countenances lies in signs of virtue, and II.6.4 extends this to air and motion.",
+   "links": [],
+   "citation": "Inquiry into Beauty &c. § vi"
+  },
+  {
+   "id": 21203,
+   "table": "aurelius-meditations-1742",
+   "unit": "II.2.5",
+   "at": [
+    [
+     "t",
+     1428,
+     1620
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "II.10",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "or from some high provocation to anger, does what brings superior detriment to society, the guilt is much more extenuated, than if he had been induced to the same conduct by the highest bribes",
+   "source": "these are greater, which men are incited to, by lust, or desire of pleasure, than those which flow from anger",
+   "toUnit": "II.10",
+   "reason": "Antoninus is cited for the claim that wrongs done from anger are less guilty than those done for gain or pleasure. II.10 gives Theophrastus' judgment that crimes done from lust are worse than crimes done from anger, which is the comparison Hutcheson makes.",
+   "links": [],
+   "citation": "Antonin. l. ii. c. 10"
+  },
+  {
+   "id": 21204,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "II.3.2",
+   "at": [
+    [
+     "n1",
+     73,
+     206
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.2.1",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "he deduces the notion of right from these two; first, the initia naturae, or the natural desires, which do not alone constitute right",
+   "source": "sequitur in examinando jure naturæ primum videndum quid illis naturæ initiis congruat, deinde veniendum ad illud, quod quanquam post oritur, dignius tamen est",
+   "toUnit": "I.2.1",
+   "reason": "Hutcheson uses the place for Grotius's two grounds of right, the first things of nature and agreement with rational and social nature, and I.2.1 sets out both.",
+   "links": [],
+   "citation": "de J. B. et P. l. i. c. 2. §i"
+  },
+  {
+   "id": 21205,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "II.3.3",
+   "at": [
+    [
+     "n0",
+     48,
+     227
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.2.1",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "CG",
+   "passage": "the distinction of Civilians of the jus naturale into the primarium and secundarium: the former unalterable, and the latter variable according to the prudence of civilized nations",
+   "source": "esse quædam prima naturæ, Græcis τὰ πρῶτα κατὰ φύσιν, quædam consequentia, sed quæ illis primis præferenda sint",
+   "toUnit": "I.2.1",
+   "reason": "The reference seems to mean the place just cited (loco citato, sections 1 and 2), and I.2.1 gives the distinction of first and later things of nature, though not in the Civilians' terms.",
+   "links": [],
+   "citation": "Grot. l. c. 1, 2"
+  },
+  {
+   "id": 21206,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "II.3.8",
+   "at": [
+    [
+     "t",
+     1403,
+     1626
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "Prol.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "CG",
+   "passage": "there is another and primary way by which God discovers his will concerning our conduct, and likeways proposes the most interesting motives, even by the constitution of nature, and the powers of reason, and moral perception",
+   "source": "(ut omnes aliæ conclusiones naturaliter cognoscibiles) duobus modis investigari possunt. Nempe vel è manifestis quibusdam effectis indè prognatis,vel è causis è quibus ipsæ nascuntur. Nos in posteriore hac modo illas quærendi operam hanc nostram collocavimus.",
+   "toUnit": "Prol.1",
+   "reason": "Cumberland is cited for the claim that God makes his law known through the constitution of nature and through reason, not only through words. Prol.1 treats the laws of nature as known by nature and traced from their causes, and Prol.2 begins on how knowledge of them is produced in the mind. Divine will and sanctions are not in the shown text, and chapter 1 is not shown.",
+   "links": [],
+   "citation": "Cumberland de Leg. Nat. Prolegom. et. c. i"
+  },
+  {
+   "id": 21207,
+   "table": "pufendorf-de-jure-naturae-1688",
+   "unit": "II.10.2",
+   "at": [
+    [
+     "t",
+     105,
+     326
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De jure naturae et gentium (1688)",
+   "locus": "IV.1.12",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "some of them either by natural similitude and connexion, or by custom, intimate to the observer a proposition, or give him occasion to infer it, without his imagining that the person who used these signs had any intention",
+   "source": "Distinguit quoque Grotius d. l. §. 8. inter signa illa, quæ sunt reperta ad significandum μετὰ συνθήκης seu cum mutua obligatione, & inter res alias, circa quas ejusmodi conventio non intercessit",
+   "toUnit": "IV.1.12",
+   "reason": "Pufendorf is cited for the distinction between signs used by convention to tell our mind and other things from which an observer may infer something. IV.1.12 gives Grotius's distinction between signs used by agreement and other things that carry no such agreement, and IV.1.2 separates natural from conventional signs.",
+   "links": [],
+   "citation": "de J. N. et G. lib. iv. c. 1"
+  },
+  {
+   "id": 21208,
+   "table": "locke-two-treatises-1764",
+   "unit": "III.8.3",
+   "at": [
+    [
+     "t",
+     1546,
+     1607
+    ]
+   ],
+   "family": "Lo",
+   "work": "Locke, Two Treatises of Government (London 1764)",
+   "locus": "I.116",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.72,
+   "status": "match",
+   "step": "CG",
+   "passage": "but the laws themselves have no natural foundation of justice",
+   "source": "it can only prove, against our author, that the assignment of dominion to the eldest is not by divine institution, which would then be unalterable",
+   "toUnit": "I.116",
+   "reason": "Locke is cited for the claim that rules of succession have no natural or divine foundation. Locke's chapter 11 argues that Filmer gives no rule for who the heir is, and I.116 concludes that giving dominion to the eldest is not by divine institution. I.110 and I.115 make the same case.",
+   "links": [],
+   "citation": "Locke on Government, book i. ch. 11"
+  },
+  {
+   "id": 21209,
+   "table": "locke-two-treatises-1764",
+   "unit": "III.8.3",
+   "at": [
+    [
+     "t",
+     4211,
+     4365
+    ]
+   ],
+   "family": "Lo",
+   "work": "Locke, Two Treatises of Government (London 1764)",
+   "locus": "I.116",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "CG",
+   "passage": "human contrivance; either some old deed of a people conveying civil power to a prince and his heirs, according to the usages received in other successions",
+   "source": "for if it prove any thing, it can only prove, against our author, that the assignment of dominion to the eldest is not by divine institution",
+   "toUnit": "I.116",
+   "reason": "Locke is cited for the claim that what fixes the line of succession is human contrivance, not nature. Chapter 11 denies any natural or divine rule of descent. I.116 says this directly, and I.113 notes that Filmer's own example rests the right on compact.",
+   "links": [],
+   "citation": "Locke on Government, book i. ch. xi"
+  },
+  {
+   "id": 21210,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "III.10.1",
+   "at": [
+    [
+     "n1",
+     27,
+     166
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.3.4",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "CG",
+   "passage": "thus justum et purum duellum is ascribed to both sides, tho’ other wars are as lawful. So justae nuptiae are not the safe lawful marriages.",
+   "source": "Solenne quod hîc voco, plerumque justum dici solet eo sensu quo justum testamentum codicillis, justæ nuptiæ servili contubernio opponuntur",
+   "toUnit": "I.3.4",
+   "reason": "Hutcheson uses the place for the sense of justum as formal rather than alone lawful, and I.3.4 says this of war and marriage.",
+   "links": [],
+   "citation": "Grot. l. i. c. 3. § 4"
+  },
+  {
+   "id": 21211,
+   "table": "cicero-latin",
+   "unit": "II.5.5",
+   "at": [
+    [
+     "t",
+     2984,
+     3046
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.46",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "the more virtuous should be preferred to those of less virtue.",
+   "source": "colendum autem esse ita quemque maxime, ut quisque maxime virtutibus his lenioribus erit ornatus, modestia, temperantia",
+   "reason": "In beneficence gratitude and virtue should direct the preference among persons. The chapters treat the order of beneficence, with virtue at 1.45-46 and gratitude from 1.47.",
+   "links": [],
+   "citation": "de offic. l. i. c. 14, 15, 16, 17, 18"
+  },
+  {
+   "id": 21212,
+   "table": "cicero-latin",
+   "unit": "II.13.3",
+   "at": [
+    [
+     "t",
+     248,
+     304
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.31",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "must restore the goods upon the demand of the proprietor",
+   "source": "ut reddere depositum, facere promissum quaeque pertinent ad veritatem et ad fidem, ea migrare interdum et non servare fit iustum.",
+   "reason": "Cicero judges too generally when a deposit need not be restored. Section 31, in chapter 10, says it is sometimes just not to return a deposit.",
+   "links": [],
+   "citation": "De Offic. l. i. c. 10"
+  },
+  {
+   "id": 21213,
+   "table": "institutes-latin",
+   "unit": "II.15.1",
+   "at": [
+    [
+     "t",
+     372,
+     452
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Institutes",
+   "locus": "Inst. 4.9.pr",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "CG",
+   "passage": "or by culpable negligence;  whether * by acting or omitting contrary to our duty",
+   "source": "Animalium nomine, quae ratione carent, si quidem lascivia aut fervore aut feritate pauperiem fecerint, noxalis actio lege duodecim tabularum prodita est",
+   "reason": "One can do injury by omission or negligence, as an owner answers for harm his beast or slave does (noxal actions and pauperies). The note's mark stands at 'whether * by acting or omitting'. Inst. 4.9.pr gives the owner's noxal liability for harm his animal does, though it calls this damage without wrong.",
+   "links": [],
+   "citation": "Instit. l. iv. tit. 9. "
+  }
+ ]
+}

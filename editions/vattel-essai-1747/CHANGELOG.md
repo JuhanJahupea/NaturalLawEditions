@@ -2,6 +2,14 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.8 (2026-12-30)
+
+- Citation rows (`passes/additions.json`, step CG; `tools/transcription/cg_rows.py`): 2 rows labelled citation, in 2 units. Each is a place the edition names in another text of the collection, read against the cited unit and found to hold the point.
+- By table: Cicero 2 (a new table).
+- Method: the citations were found and resolved by script (`tools/transcription/cg_extract.py`, `cg_targets.py`, `cg_sources.py`). Claude Sonnet read each against the citing passage and the cited unit; Claude Opus read a third of them again, and the cases Claude Sonnet called unsure (`CG_CHECK_PROMPT.md`, `CG_CHECK_PROMPT_R2.md`, `CG_CHECK_PROMPT_FULL.md`). A row stands only where the last reading found that the unit holds the point. `passage` is the reader's citing passage, found in the unit (in the note of the citation, or in the text it is called from); `source` is the reader's words from the cited unit. `toUnit`, for a table against an edition, is the cited unit.
+- Left out: a citation whose place a row of the table already holds, and a second citation of the same place in the same part of a unit.
+- New source families in `edition.json`: Cicero (C).
+
 ## 1.7 (2026-12-30)
 
 Built by `tools/transcription/essai_1863.py`, `tools/transcription/essai_data.py` and `tools/convert_vattel_essai_1747.py` (order in `provenance/PLAN.md`, new).

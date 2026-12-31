@@ -1,0 +1,169 @@
+{
+ "format": "nle-additions/1",
+ "edition": "kames-equity-1778",
+ "date": "2026-12-30",
+ "description": "Citation rows: places of other texts of the collection that the edition names and that hold the point it cites them for (step CG).",
+ "steps": {
+  "CG": "The citation graph (tools/transcription/cg_extract.py, cg_targets.py, cg_sources.py): the explicit citations of the edition, resolved to a unit of the cited text; each read by Claude Sonnet against the citing passage and the cited unit, a third and every unsure case read again by Claude Opus (CG_CHECK_PROMPT.md, CG_CHECK_PROMPT_FULL.md, CG_CHECK_PROMPT_R2.md); a row only where the last reading found that the unit holds the point (tools/transcription/cg_rows.py)"
+ },
+ "rows": [
+  {
+   "id": 9700,
+   "table": "kames-sketches-1788",
+   "unit": "I1c1.1.1",
+   "at": [
+    [
+     "t",
+     1460,
+     1570
+    ]
+   ],
+   "family": "S",
+   "work": "Kames, Sketches of the History of Man (1774; the edition of 1788)",
+   "locus": "III2.3.2",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.72,
+   "status": "match",
+   "step": "CG",
+   "passage": "the first is, That the exercising my right will not justify me in doing any action that directly harms another",
+   "source": "object all the innocent part of mankind. It is the duty that prohibits us to hurt others: than which no law is more clearly dictated by the moral sense",
+   "toUnit": "III2.3.2",
+   "reason": "The Sketches are cited for the first branch of the rule: exercising a right never justifies directly harming another. The call was not found. Vol. 4 p. 31 holds III2.3.2, which states the duty not to hurt the innocent, the moral ground of the first branch.",
+   "links": [],
+   "citation": "Sketches of the History of Man, vol. 4. p. 31. 32"
+  },
+  {
+   "id": 9701,
+   "table": "kames-sketches-1788",
+   "unit": "IIC.10",
+   "at": [
+    [
+     "t",
+     567,
+     731
+    ]
+   ],
+   "family": "S",
+   "work": "Kames, Sketches of the History of Man (1774; the edition of 1788)",
+   "locus": "III2.3.2",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "CG",
+   "passage": "if even self-preservation will not justify any wrong done by a private person, much less will public utility justify any wrong done or enforced by a court of equity",
+   "source": "It is the duty that prohibits us to hurt others: than which no law is more clearly dictated by the moral sense; nor is the transgression of any other law more deeply stamped with the character of wrong",
+   "toUnit": "III2.3.2",
+   "reason": "The Sketches are cited for the claim that not even self-preservation justifies doing wrong to another. III2.3.2 makes the duty not to hurt others the strictest law, but the shown text does not name self-preservation.",
+   "links": [],
+   "citation": "Sketches of the History of Man, vol. 4. p. 31"
+  },
+  {
+   "id": 9702,
+   "table": "codex-latin",
+   "unit": "I1c3.2a3.3",
+   "at": [
+    [
+     "t",
+     754,
+     896
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 2.18.24",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.98,
+   "status": "match",
+   "step": "CG",
+   "passage": "this author was of a different opinion, where the management of a man’s affairs was continued against his will; for there no action was given.",
+   "source": "si contradixerit dominus et eum res suas administrare prohibuerit, secundum iuliani sententiam nullam esse adversus eum contrariam actionem",
+   "reason": "Julian held that no action lies for management continued against the owner's will. The constitution follows Julian and denies the action after the owner's prohibition.",
+   "links": [],
+   "citation": "l. ult, C. De negot. gest"
+  },
+  {
+   "id": 9703,
+   "table": "codex-latin",
+   "unit": "I1c4.6.3",
+   "at": [
+    [
+     "t",
+     512,
+     635
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 2.4.42",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "on supposition of a claim that has no foundation, as in the case of a forged deed, he will be relieved from the transaction",
+   "source": "Si ex falsis instrumentis transactiones vel pactiones initae fuerint, quamvis iusiurandum his interpositum sit, etiam civiliter falso revelato eas retractari praecipimus",
+   "reason": "A transaction made on the strength of a forged deed is set aside. The law revokes transactions entered into on forged instruments.",
+   "links": [],
+   "citation": "l. 42. Cod. De transact."
+  },
+  {
+   "id": 9704,
+   "table": "codex-latin",
+   "unit": "I2c1.11",
+   "at": [
+    [
+     "t",
+     475,
+     540
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 5.14.7",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "A man’s stipulation in favour of his grandchildren profited them.",
+   "source": "Pater, pro filia dotem datam genero ea prius in matrimonio defuncta nepotibus pactus restitui, licet his actionem quaerere non potuit, tamen utilis eis ex aequitate accommodabitur actio.",
+   "reason": "In Roman equity a man's stipulation in favour of his grandchildren gave them an action. C. 5.14.7 gives the grandchildren an equitable action on the father's pact that the dowry be restored to them.",
+   "links": [],
+   "citation": "l. 7. C. De pactis conven."
+  },
+  {
+   "id": 9705,
+   "table": "codex-latin",
+   "unit": "I2c1.11",
+   "at": [
+    [
+     "t",
+     541,
+     638
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 8.54.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Where there was a rei interventus, an utilis actio was given to the absent person whoever he was.",
+   "source": "qui stipulatus non sit utilem actionem iuxta donatoris voluntatem competere admiserint",
+   "reason": "Where something had already passed, an utilis actio was given to the absent beneficiary. The law gives the third party who did not stipulate an utilis actio on a donation made to be passed on to him.",
+   "links": [],
+   "citation": "l. 3. C. De donat. quae sub modo."
+  }
+ ]
+}

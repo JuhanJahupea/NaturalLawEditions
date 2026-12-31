@@ -180,7 +180,9 @@ if L46:
 
 # ---------- reuse tables, provenance, catalogue ----------
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
-cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
+sys.path.insert(0, os.path.join(ROOT, 'tools', 'transcription')); import cg_tables
+TX, EXTRA = cg_tables.texts(ED, TX, EXTRA)   # the texts that only the citation rows name (passes/additions.json, step CG)
+cat_reuse, replaced = write_tables(ED, {}, TX, {}, cg_tables.DESCRIPTION, EXTRA)   # the description of a table with no pass: the citation rows
 for c in cat_reuse:   # the `dating` header of a table whose source is dated after the edition (tools/source_dating.py)
     f = os.path.join(ROOT, c['path']); T = load(f)
     if source_dating.apply(T): dump(T, f)
@@ -192,7 +194,7 @@ entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'author
 used = {c['to'] for c in cat_reuse}
 update_catalogue(entry, [t for t in TX if t['id'] in used], cat_reuse)
 p = os.path.join(OUT, 'edition.json'); MAN = load(p)
-fams = [FAMILIES[k] for k in dict.fromkeys(t[8] for t in TEXTS if t[1] in used)]
+fams = cg_tables.families(ED, [FAMILIES[k] for k in dict.fromkeys(t[8] for t in TEXTS if t[1] in used)])   # and the families of the citation rows
 if fams: MAN['reuse'] = {'baseTag': 'Mackintosh', 'sourceLabel': 'source', 'families': fams}
 else: MAN.pop('reuse', None)
 lay = [l for l in lay if l['id'] != 'glosses']

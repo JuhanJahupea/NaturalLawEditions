@@ -2,6 +2,14 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.7 (2026-12-30)
+
+- Citation rows (`passes/additions.json`, step CG; `tools/transcription/cg_rows.py`): 83 rows labelled citation, in 65 units. Each is a place the edition names in another text of the collection, read against the cited unit and found to hold the point.
+- By table: Grotius, *De iure belli ac pacis* (1646) 71; Locke, *Two Treatises of Government* (1764) 7 (a new table); the Institutes 3 (a new table); Cumberland, *De legibus naturae* (1672) 1; the Codex 1 (a new table).
+- Method: the citations were found and resolved by script (`tools/transcription/cg_extract.py`, `cg_targets.py`, `cg_sources.py`). Claude Sonnet read each against the citing passage and the cited unit; Claude Opus read a third of them again, and the cases Claude Sonnet called unsure (`CG_CHECK_PROMPT.md`, `CG_CHECK_PROMPT_R2.md`, `CG_CHECK_PROMPT_FULL.md`). A row stands only where the last reading found that the unit holds the point. `passage` is the reader's citing passage, found in the unit (in the note of the citation, or in the text it is called from); `source` is the reader's words from the cited unit. `toUnit`, for a table against an edition, is the cited unit.
+- Left out: a citation whose place a row of the table already holds, and a second citation of the same place in the same part of a unit.
+- New source families in `edition.json`: Locke (Lo), Roman law (R).
+
 ## 1.6 (2026-12-29)
 
 - Reuse table against Pufendorf, *De jure naturae et gentium*, the Amsterdam print of 1688 (`passes/pufendorf-de-jure-naturae-1688.json`, version 1.3 of that edition's text), Latin against Latin: 86 rows (73 match, 13 possible) in 65 units. Only Carmichael's own words were searched: his preface, the Supplementa, the observations and the Appendix. The text of *De officio* that he prints is left alone.

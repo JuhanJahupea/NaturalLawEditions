@@ -1,0 +1,1168 @@
+{
+ "format": "nle-additions/1",
+ "edition": "heineccius-elementa-1738",
+ "date": "2026-12-30",
+ "description": "Citation rows: places of other texts of the collection that the edition names and that hold the point it cites them for (step CG).",
+ "steps": {
+  "CG": "The citation graph (tools/transcription/cg_extract.py, cg_targets.py, cg_sources.py): the explicit citations of the edition, resolved to a unit of the cited text; each read by Claude Sonnet against the citing passage and the cited unit, a third and every unsure case read again by Claude Opus (CG_CHECK_PROMPT.md, CG_CHECK_PROMPT_FULL.md, CG_CHECK_PROMPT_R2.md); a row only where the last reading found that the unit holds the point (tools/transcription/cg_rows.py)"
+ },
+ "rows": [
+  {
+   "id": 9600,
+   "table": "aurelius-meditations-1742",
+   "unit": "I.18",
+   "at": [
+    [
+     "n0",
+     1031,
+     1110
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "VII.74",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.98,
+   "status": "match",
+   "step": "CG",
+   "passage": "Nam ὠφέλεια πρᾶξις κατὰ φύσιν, emolumentum est omnis actio, naturae consentanea",
+   "source": "No man is tired of what is gainful to him. Your gain consists in acting according to nature.",
+   "toUnit": "VII.74",
+   "reason": "The unit says that gain lies in acting according to nature.",
+   "links": [],
+   "citation": "Marcus Antoninus Imp. εἰς ἑαυτόν. VII, 74"
+  },
+  {
+   "id": 9601,
+   "table": "pufendorf-de-officio-1673",
+   "unit": "I.46",
+   "at": [
+    [
+     "t",
+     40,
+     185
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "I.1.6",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "dubia adhuc, et inter contrarias sententias misere fluctuante conscientia, suspendendam esse actionem tantisper, dum res ad liquidum perducta sit",
+   "source": "quamdiu in ancipiti hæret judicium, bonum quid sit, an malum, actio erit suspendenda.",
+   "toUnit": "I.1.6",
+   "reason": "The unit gives the rule on doubtful conscience that Titius's note on this place attacks and Heineccius defends.",
+   "links": [],
+   "citation": "Pusend. de offic. hom. et ciu. Lib. I. Cap. I. §. VI"
+  },
+  {
+   "id": 9602,
+   "table": "aurelius-meditations-1742",
+   "unit": "I.110",
+   "at": [
+    [
+     "n0",
+     3,
+     125
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "II.10",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "CG",
+   "passage": "Facilius enim, ceu aliquoties recte obseruauit Aristoteles, voluptati ac libidini, quam tristiori adfectui, resistit homo.",
+   "source": "these are greater, which men are incited to, by lust, or desire of pleasure, than those which flow from anger.",
+   "toUnit": "II.10",
+   "reason": "The unit compares wrongs done from pleasure with those done from anger or pain and judges the former worse.",
+   "links": [],
+   "citation": "M. Antonin. εἰς ἑαυτόν. II, 10"
+  },
+  {
+   "id": 9603,
+   "table": "pufendorf-de-jure-naturae-1688",
+   "unit": "I.212",
+   "at": [
+    [
+     "t",
+     566,
+     669
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De jure naturae et gentium (1688)",
+   "locus": "III.1.7",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quod exemplis homicidii, vulnerationis, mutilationis, adulterii, stupri, similiumque criminum illustrat",
+   "source": "Homicida injustus tenetur solvere impensas, si quæ factæ sunt in medicos; & iis, quos occisus alere ex officio",
+   "toUnit": "III.1.7",
+   "reason": "The unit begins the examples of reparation with homicide, and the following sections continue them.",
+   "links": [],
+   "citation": "Pufendorffius de iure nat. et gent. III, 1, 7. sequ."
+  },
+  {
+   "id": 9604,
+   "table": "pufendorf-de-jure-naturae-1688",
+   "unit": "I.275",
+   "at": [
+    [
+     "t",
+     316,
+     389
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De jure naturae et gentium (1688)",
+   "locus": "IV.9.6",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "CG",
+   "passage": "vix tamen probabile est, hanc subtilitatem probare ius naturae et gentium",
+   "source": "dominium quandoque consideratur, prout præscindit à possessione: aliquando velut cum eadem conjunctum intelligitur",
+   "toUnit": "IV.9.6",
+   "reason": "The unit answers the question whether natural law requires delivery by saying that ownership can be considered apart from possession.",
+   "links": [],
+   "citation": "Pufendorff. de iure nat. et gent. IIII, 9, 6"
+  },
+  {
+   "id": 9605,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "I.313",
+   "at": [
+    [
+     "n0",
+     109,
+     210
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.8.23",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "CG",
+   "passage": "Enimuero quum et industriales sint fundi accessio, et talis quidem, cuius de domino iam satis constat",
+   "source": "Bonæ fidei possessor, ut fructus omnes ex re suos faciat quos percepit, naturale itidem non est",
+   "toUnit": "II.8.23",
+   "reason": "The unit denies that natural law gives the possessor in good faith the fruits as his own, which is the point Heineccius says Grotius concedes.",
+   "links": [],
+   "citation": "Grotius de iure belli et pac. II, 8, 23. et II, 10, 4"
+  },
+  {
+   "id": 9606,
+   "table": "pufendorf-de-jure-naturae-1688",
+   "unit": "I.353",
+   "at": [
+    [
+     "n0",
+     220,
+     355
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De jure naturae et gentium (1688)",
+   "locus": "V.5.3",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "Aequissimum enim illi videtur, vt ante elapsum terminum res sit periculo venditoris: elapso vero termino, ob moram eadem emtori pereat.",
+   "source": "Sic & venditoris erit damnum, si rem debitam justo tempore tradere neglexit. Ubi vero emtor in mora fuit, quo minus rem venditam acceperit, æquum fuerit ipsius periculo rem perire.",
+   "toUnit": "V.5.3",
+   "reason": "Pufendorf makes the risk of a thing sold but not delivered depend on delay: the seller bears it before or by his own delay, the buyer after the term by his delay. V.5.3 sets out this distinction by delay; Heineccius puts it as a fixed term, and the passage the PRINTINGS line marks as added in 1684 is not the point.",
+   "links": [],
+   "citation": "Puffendorffii de iure nat. et gent. V, 5, 3"
+  },
+  {
+   "id": 9607,
+   "table": "pufendorf-de-officio-1673",
+   "unit": "II.11",
+   "at": [
+    [
+     "t",
+     49,
+     136
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De officio hominis et civis (1673)",
+   "locus": "II.1.9",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "quantumuis ab Hobbesio, ipsoque Pufendorffio, hic status, tamquam miserrimus depingatur",
+   "source": "in statu naturali quisq; propriis tantum viribus protegitur; in civitate omnium: ibi fructus ab industria sua nemini certus",
+   "toUnit": "II.1.9",
+   "reason": "The unit paints the natural state as full of hardships, which is the passage Titius's note is attached to.",
+   "links": [],
+   "citation": "Pufend. de offic. hom. et ciu. II, 1, 9"
+  },
+  {
+   "id": 9608,
+   "table": "pufendorf-de-jure-naturae-1688",
+   "unit": "II.52",
+   "at": [
+    [
+     "n0",
+     721,
+     814
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De jure naturae et gentium (1688)",
+   "locus": "VI.2.4",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "CG",
+   "passage": "eam partim ex vitae socialis natura, partim ex praesumto liberorum consensu, explicare voluit",
+   "source": "Deinde parentum imperium ipsorum quoque liberorum præsumto consensu, adeoque pacto tacito niti videtur.",
+   "toUnit": "VI.2.4",
+   "reason": "The unit founds parental power on social nature and on the presumed consent of the children.",
+   "links": [],
+   "citation": "Pufendorffius satisfacit, qui Lib. VI. de iur. nat. et gent. Cap. II. §. IIII"
+  },
+  {
+   "id": 9609,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "II.104",
+   "at": [
+    [
+     "n0",
+     235,
+     393
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "Prol.20",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "qui denique infirmitatem familiarum segregum homines putant subegisse, vt libertatem illam naturalem cum statu ciuili permutarent, quod in mentem venit Grotio",
+   "source": "sicut multi per se infirmi, ne à validioribus opprimerentur, conspirarunt ad instituenda ac communibus viribus tuenda judicia, ut quibus singuli pares non erant, his universi prævalerent.",
+   "toUnit": "Prol.20",
+   "reason": "Grotius holds that the weakness of single families drove men to join in civil society for protection. Heineccius's § 19 is read as Prol.20, where the weak unite against the stronger to set up and defend courts; the exact phrase on single families stands in I.4.7, which he also cites.",
+   "links": [],
+   "citation": "de iure belli et pacis proleg. §. XVIIII"
+  },
+  {
+   "id": 9610,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "II.145",
+   "at": [
+    [
+     "t",
+     206,
+     325
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.6.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "non adeo firmo talo stare distinctionem inter imperia PATRIMONIALIA et VSVFRVCTVARIA. Quamuis enim eam primus inuenerit",
+   "source": "à rege, si imperium in patrimonio habeat: alioquin * à populo,sed accedente regis consensu; quia is quoque jus aliquod habet,quale usufructuarius",
+   "toUnit": "II.6.3",
+   "reason": "Heineccius credits Grotius with the split between patrimonial and usufructuary rule, and II.6.3 draws it. The second place, I.3.12, was not shown.",
+   "links": [],
+   "citation": "Grotius de iure belli et pac. II, 6, 3. et I, 3, 12"
+  },
+  {
+   "id": 9611,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "II.152",
+   "at": [
+    [
+     "n0",
+     102,
+     208
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "Prol.14",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "vbi praemiorum promissionem non minus ad integritatem legis pertinere, statuit, quam comminationem poenae.",
+   "source": "paulò laxiore sensu verbum sumere visum est, ut etiam præmia complectatur quæ lex pollicetur obedientiam præstantibus",
+   "toUnit": "Prol.14",
+   "reason": "Heineccius disputes Cumberland's view that rewards belong to the sanction of law, and Prol.14 states that view.",
+   "links": [],
+   "citation": "Cumberlandum de leg. nat. proleg. Cap. XIIII"
+  },
+  {
+   "id": 9612,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "II.219",
+   "at": [
+    [
+     "n0",
+     1005,
+     1100
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.20.52",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Pace rupta, obsides in vinculis haberi libertateque et bonis spoliari posse, quamuis durius sit",
+   "source": "Accessiones pactionum sunt obsides & pignora. * Obsides diximus dari aut sua voluntate, aut ejus qui imperium habet.",
+   "toUnit": "III.20.52",
+   "reason": "The reference is for more on hostages from III.20.52 onward, and that section opens the treatment of hostages.",
+   "links": [],
+   "citation": "Grotius de iure belli et pac. III, 20, 52. sequ."
+  },
+  {
+   "id": 9613,
+   "table": "cicero-latin",
+   "unit": "I.44",
+   "at": [
+    [
+     "t",
+     329,
+     407
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Pro Roscio Amerino",
+   "locus": "67",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "CG",
+   "passage": "mala REMORDENS, quam lanienam veteres Furiarum facibus aequiparare soliti sunt",
+   "source": "suae malae cogitationes conscientiaeque animi terrent; hae sunt impiis adsiduae domesticaeque Furiae",
+   "reason": "Heineccius cites Cicero for the image of remorse of conscience as the torches of the Furies. Section 67 of the chapter explains the Furies' torches as the terrors of a guilty conscience.",
+   "links": [],
+   "citation": "Cicero pro Sex. Rosc. Amer. Cap. XXIV"
+  },
+  {
+   "id": 9614,
+   "table": "cicero-latin",
+   "unit": "I.75",
+   "at": [
+    [
+     "n0",
+     3,
+     105
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.50",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Societatis custodiam, tamquam verum iustitiae fontem, iurisque naturalis principium iam olim laudarunt",
+   "source": "quae naturae principia sint communitatis et societatis humanae, repetendum videtur altius; est enim primum, quod cernitur in universi generis humani societate",
+   "reason": "Heineccius cites Cicero as an early supporter of preserving society as the source of justice and principle of natural law. The chapter treats the natural principles of human society and the duties that keep it.",
+   "links": [],
+   "citation": "de Offic. I, 16. sequ."
+  },
+  {
+   "id": 9615,
+   "table": "seneca-latin",
+   "unit": "I.75",
+   "at": [
+    [
+     "n0",
+     3,
+     105
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.18.2",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.92,
+   "status": "match",
+   "step": "CG",
+   "passage": "Societatis custodiam, tamquam verum iustitiae fontem, iurisque naturalis principium iam olim laudarunt",
+   "source": "nudum et infirmum societas munit. Duas deus res dedit, quae illum obnoxium validissimum facerent, rationem et societatem",
+   "reason": "Heineccius cites Seneca as an early supporter of sociability as a principle of natural law. The chapter praises society as what protects mankind and gives it mastery.",
+   "links": [],
+   "citation": "de Benefic. IIII, 18"
+  },
+  {
+   "id": 9616,
+   "table": "digest-latin",
+   "unit": "I.107",
+   "at": [
+    [
+     "n0",
+     632,
+     777
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 48.19.38",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "Parum ergo aequa est sententia Areopagitarum apud Aristot. Magn. moral. I, 17. absoluentium feminam, quae adolescentem, oblato philtro, occiderat",
+   "source": "Qui abortionis aut amatorium poculum dant, etsi dolo non faciant, tamen quia mali exempli res est, humiliores in metallum",
+   "reason": "Heineccius quotes Paul for punishing those who give abortive or love potions even without intent. The quoted words stand in the cited law.",
+   "links": [],
+   "citation": "l. 38. §. 5. D. de poen."
+  },
+  {
+   "id": 9617,
+   "table": "seneca-latin",
+   "unit": "I.113",
+   "at": [
+    [
+     "n0",
+     3,
+     90
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.18.1",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Sic quidquid boni fit cognato, id veteres vocabant officium; quod extraneo, beneficium.",
+   "source": "beneficium esse, quod alienus det (alienus est, qui potuit sine reprehensione cessare) ; officium esse filii, uxoris",
+   "reason": "Heineccius cites Seneca for calling a good deed to kin a duty and to a stranger a benefit. Section 1 of the chapter draws this distinction between benefit and duty.",
+   "links": [],
+   "citation": "de Benefic. III, 18"
+  },
+  {
+   "id": 9618,
+   "table": "cicero-latin",
+   "unit": "I.120",
+   "at": [
+    [
+     "t",
+     229,
+     338
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De finibus",
+   "locus": "3.58",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "quod cur factum sit, probabilis ratio reddi possit, vel ὅσον λόγος αἱρεῖ ποιεῖν, quae ratio facienda suaserit",
+   "source": "est autem officium, quod ita factum est, ut eius facti probabilis ratio reddi possit.",
+   "reason": "Heineccius gives the Stoic definition of duty as an act for which a probable reason can be given, or which reason prescribes. Section 58 gives the definition in Cicero's words and adds that what is done by reason is called a duty.",
+   "links": [],
+   "citation": "de Fin. III, 17"
+  },
+  {
+   "id": 9619,
+   "table": "seneca-latin",
+   "unit": "I.224",
+   "at": [
+    [
+     "n0",
+     326,
+     416
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "1.13.1",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.98,
+   "status": "match",
+   "step": "CG",
+   "passage": "Hinc risisse Alexandrum M. nouimus beneficium, quum illi ius ciuitatis offerrent Corinthii",
+   "source": "Cum risisset hoc Alexander officii genus, unus ex legatis : \" Nulli,\" inquit, \" civitatem umquam dedimus alii quam tibi et Herculi.\"",
+   "reason": "Heineccius cites Seneca for Alexander laughing at the Corinthians' offer of citizenship. The anecdote stands in section 1 of the chapter.",
+   "links": [],
+   "citation": "de Benef. I, 13"
+  },
+  {
+   "id": 9620,
+   "table": "seneca-latin",
+   "unit": "I.225",
+   "at": [
+    [
+     "n0",
+     320,
+     419
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "2.11.1",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.99,
+   "status": "match",
+   "step": "CG",
+   "passage": "recte exprobrauit benefactori suo, nihil se illi debere; si seruauerit, vt haberet, quem ostenderet",
+   "source": "Nihil tibi debeo, si me servasti, ut haberes, quem ostenderes.",
+   "reason": "Heineccius cites Seneca for the proscribed man who said he owed nothing to a saviour who kept him to show off. The anecdote and its words stand in section 1.",
+   "links": [],
+   "citation": "de Benef. II, 11"
+  },
+  {
+   "id": 9621,
+   "table": "tacitus-latin",
+   "unit": "I.237",
+   "at": [
+    [
+     "n0",
+     325,
+     438
+    ]
+   ],
+   "family": "A",
+   "work": "Tacitus, Germania",
+   "locus": "26",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Plurium sane gentium, quae initio totas prouincias communiter pro indiuiso possederint, mentionem faciunt veteres",
+   "source": "Agri pro numero cultorum ab universis in vices occupantur, quos mox inter se secundum dignationem partiuntur",
+   "reason": "Heineccius cites Tacitus to show that the Germans first held whole territories in common. Chapter 26 says the community takes up the lands together and then divides them.",
+   "links": [],
+   "citation": "Tacit. Germ. Cap. XXVI"
+  },
+  {
+   "id": 9622,
+   "table": "digest-latin",
+   "unit": "I.246",
+   "at": [
+    [
+     "n0",
+     3,
+     157
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 41.1.5",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Sed ea in re magna semper fuerunt sententiarum diuortia, et hinc leges gentium diuersissimae. De Trebatii aliorumque iurisconsultorum dissensu videnda est",
+   "source": "Illud quaesitum est, an fera bestia, quae ita vulnerata sit, ut capi possit, statim nostra esse intellegatur. trebatio placuit statim nostram esse et eo usque nostram videri, donec eam persequamur",
+   "reason": "Heineccius sends the reader to the dispute of Trebatius and other jurists over whether a wounded wild beast already belongs to the hunter. The law gives Trebatius's view and the majority's contrary view that the beast is ours only once taken.",
+   "links": [],
+   "citation": "l. 5. D. de adqu. rer. dom."
+  },
+  {
+   "id": 9623,
+   "table": "digest-latin",
+   "unit": "I.247",
+   "at": [
+    [
+     "t",
+     79,
+     179
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 41.2.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "qua personas aeque ac res hostium, iusto bello captas, ipso gentium iure capientium fieri contendunt",
+   "source": "item bello capta et insula in mari enata et gemmae lapilli margaritae in litoribus inventae eius fiunt, qui primus eorum possessionem nanctus est",
+   "reason": "Heineccius cites the law for the view that what is captured in war becomes the captor's. Paragraph 1 of the law says that things taken in war belong to the first possessor.",
+   "links": [],
+   "citation": "l. 1. §. 1. D. de adqu. vel amitt. poss."
+  },
+  {
+   "id": 9624,
+   "table": "digest-latin",
+   "unit": "I.255",
+   "at": [
+    [
+     "n0",
+     605,
+     717
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 41.2.30",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.99,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quis enim tributis ac pensionibus oneret res, in quibus proprietas, vsusfructus, possessio, et iter amissa sunt?",
+   "source": "Item quod mari aut flumine occupatum sit, possidere nos desinimus",
+   "reason": "Heineccius cites the law to show that possession is lost when the sea or a river covers the thing. Paragraph 3 of the law states this rule.",
+   "links": [],
+   "citation": "l. 30. §. 3. D. de adqu. possess."
+  },
+  {
+   "id": 9625,
+   "table": "digest-latin",
+   "unit": "I.275",
+   "at": [
+    [
+     "t",
+     553,
+     674
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 41.1.9",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "nihil tam conueniens sit naturali aequitati, quam voluntatem domini, volentis rem suam in alium transferre, ratam haberi.",
+   "source": "nihil enim tam conveniens est naturali aequitati quam voluntatem domini volentis rem suam in alium transferre ratam",
+   "reason": "Nothing suits natural equity so well as giving effect to an owner's will to transfer his thing to another. The law states the maxim in almost the same words.",
+   "links": [],
+   "citation": "l. 9. D. de adqu. rer. dom."
+  },
+  {
+   "id": 9626,
+   "table": "codex-latin",
+   "unit": "I.415",
+   "at": [
+    [
+     "t",
+     360,
+     443
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 5.37.26",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "qui administratorio nomine contraxit, finita administratione, non amplius teneatur.",
+   "source": "Invenimus autem generaliter definitum post officium depositum omnes actiones, quas tutor vel curator ex necessitate officii subierit, in quondam pupillum vel adultum transferri.",
+   "reason": "One who contracted in the name of an office is no longer bound once the office ends. C. 5.37.26 says that once the office is laid down, the actions a tutor or curator took on in his office pass to the former ward.",
+   "links": [],
+   "citation": "l. 26. C. de adm. tut."
+  },
+  {
+   "id": 9627,
+   "table": "seneca-latin",
+   "unit": "II.5",
+   "at": [
+    [
+     "n0",
+     3,
+     132
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "5.47.10",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "Mutuatos haec iureconsultos esse a Stoicis, obseruat Merillius Obseru. I, 15. Et passim sane similes Stoicorum sententiae exstant",
+   "source": "Vis tu cogitare istum, quem servum tuum vocas, ex isdem seminibus ortum eodem frui caelo, aeque spirare, aeque vivere, aeque mori!",
+   "reason": "Stoic sayings that slaves are men of the same nature as free men, a principle the Roman jurists borrowed. Letter 47 says throughout that slaves are men ('Servi sunt. Immo homines'). 47.10 says most plainly that a slave is born of the same seeds and lives and dies alike, though the sentence that calls the note is cut.",
+   "links": [],
+   "citation": "Senecam Epist. XXXXVII"
+  },
+  {
+   "id": 9628,
+   "table": "seneca-latin",
+   "unit": "II.5",
+   "at": [
+    [
+     "n0",
+     3,
+     132
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.22.4",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "CG",
+   "passage": "Mutuatos haec iureconsultos esse a Stoicis, obseruat Merillius Obseru. I, 15. Et passim sane similes Stoicorum sententiae exstant",
+   "source": "Immo homo ab homine. Denique, quod in illius potestate fuit, fecit : beneficium domino dedit",
+   "reason": "Stoic sayings that slaves are men of the same nature as free men, a principle the Roman jurists borrowed. De beneficiis 3.22 holds that a slave can do his master a kindness and suffer wrong from him. 3.22.4 answers that the kindness passes from man to man.",
+   "links": [],
+   "citation": "de benef. III, 22"
+  },
+  {
+   "id": 9629,
+   "table": "institutes-latin",
+   "unit": "II.6",
+   "at": [
+    [
+     "n0",
+     483,
+     583
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Institutes",
+   "locus": "Inst. 1.3.pr",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "Addidit illustris Thomasius in Not. ad Inst. p. 13. tertiam libertatis speciem, puta NATVRALEM, quae",
+   "source": "Et libertas quidem est, ex qua etiam liberi vocantur, naturalis facultas eius quod cuique facere libet, nisi si quid aut vi aut iure prohibetur.",
+   "reason": "Thomasius's third kind of liberty, natural liberty, is the one defined in the Institutes. The definition of liberty as a natural faculty stands in the unit shown as Inst. 1.3.pr. In this text that unit runs on into the paragraphs after the opening.",
+   "links": [],
+   "citation": "§. 2. Inst. de iure pers. definitur."
+  },
+  {
+   "id": 9630,
+   "table": "cicero-latin",
+   "unit": "II.17",
+   "at": [
+    [
+     "n0",
+     542,
+     614
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.54",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "ex plurium consociatione maiores et magis compositas nasci, necesse est.",
+   "source": "prima societas in ipso coniugio est, proxima in liberis, deinde una domus, communia omnia; id autem est principium urbis et quasi seminarium rei publicae.",
+   "reason": "Larger composite societies such as cities and states arise from the union of smaller ones such as the family. Chapter 17 traces society from marriage and household to city and state.",
+   "links": [],
+   "citation": "de offic. I, 17"
+  },
+  {
+   "id": 9631,
+   "table": "tacitus-latin",
+   "unit": "II.18",
+   "at": [
+    [
+     "n0",
+     506,
+     583
+    ]
+   ],
+   "family": "A",
+   "work": "Tacitus, Annales",
+   "locus": "1 9",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "discordantis patriae plerumque non aliud remedium est, quam vt ab vno regatur",
+   "source": "non aliud discordantis patriae remedium fuisse quam [ut] ab uno regeretur.",
+   "reason": "The wiser men judged that the only remedy for the divided Roman state under Augustus was rule by one man. The chapter gives this judgment in nearly the same words.",
+   "links": [],
+   "citation": "Tacit. Annal. I, 9"
+  },
+  {
+   "id": 9632,
+   "table": "cicero-latin",
+   "unit": "II.19",
+   "at": [
+    [
+     "n0",
+     31,
+     154
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.56",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "obseruat, per omnem amicitiam, adeoque et societatem, ex pluribus fieri vnum, idque ideo, quod omnes vnum et idem sentiant.",
+   "source": "eaedem voluntates, in iis fit ut aeque quisque altero delectetur ac se ipso, efficiturque id, quod Pythagoras vult in amicitia, ut unus fiat",
+   "reason": "In every friendship, and so in society, one is made out of many because all are of one mind. The section says that shared aims and wills make one out of many.",
+   "links": [],
+   "citation": "de Offic. I, 17"
+  },
+  {
+   "id": 9633,
+   "table": "seneca-latin",
+   "unit": "II.27",
+   "at": [
+    [
+     "n0",
+     13,
+     89
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.30.4",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "CG",
+   "passage": "aliquando satius esset, non procreare liberos, quam procreatos male educare.",
+   "source": "si ad bene vivendum minima portio est vivere et id tribuisti, quod cum feris mihi et animalibus quibusdam minimis",
+   "reason": "Merely begetting children is of little worth compared with raising them well. The chapter says that giving life alone is a very small part of living well, which supports the added reference.",
+   "links": [],
+   "citation": "de Benef. III, 30"
+  },
+  {
+   "id": 9634,
+   "table": "caesar-latin",
+   "unit": "II.45",
+   "at": [
+    [
+     "t",
+     336,
+     421
+    ]
+   ],
+   "family": "A",
+   "work": "Caesar, De bello Gallico VI",
+   "locus": "6 19",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "consistere in iure vitae et necis, quod leges quorumdam populorum maritis indulserunt",
+   "source": "Viri in uxores, sicuti in liberos, vitae necisque habent potestatem",
+   "reason": "The laws of some peoples gave husbands the power of life and death over their wives. Caesar reports this power among the Gauls.",
+   "links": [],
+   "citation": "de bell. Gall. VI, 19"
+  },
+  {
+   "id": 9635,
+   "table": "codex-latin",
+   "unit": "II.49",
+   "at": [
+    [
+     "n0",
+     309,
+     358
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 5.27.3",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Vnde et inaequale coniugium vocatur concubinatus.",
+   "source": "sit ei liberum susceptam ex inaequali coniugio subolem cuiuscumque civitatis decurionibus immiscere",
+   "reason": "Concubinage is also called an unequal marriage. The law calls the union that produced the natural children an unequal marriage.",
+   "links": [],
+   "citation": "l. 3. C. de natur. lib."
+  },
+  {
+   "id": 9636,
+   "table": "institutes-latin",
+   "unit": "II.56",
+   "at": [
+    [
+     "t",
+     427,
+     540
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Institutes",
+   "locus": "Inst. 1.9.pr",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "vere docuisse Iustinianum, nullos esse alios homines, qui tali in liberos potestate vtantur, qua vsi sint Romani.",
+   "source": "nulli enim alii sunt homines qui talem in liberos habeant potestatem qualem nos habemus.",
+   "reason": "Justinian says no other people have such power over their children as the Romans. The unit states this directly.",
+   "links": [],
+   "citation": "§. 2. Inst. de patr. pot."
+  },
+  {
+   "id": 9637,
+   "table": "caesar-latin",
+   "unit": "II.78",
+   "at": [
+    [
+     "n0",
+     539,
+     578
+    ]
+   ],
+   "family": "A",
+   "work": "Caesar, De bello Gallico VI",
+   "locus": "6 13",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "nec non de Gallis, de quibus Iul. Caes.",
+   "source": "Plerique, cum aut aere alieno aut magnitudine tributorum aut iniuria potentiorum premuntur, sese in servitutem dicant nobilibus",
+   "reason": "Among the Gauls people gave themselves into servitude out of necessity. The chapter reports Gauls pressed by debt or taxes binding themselves to nobles as slaves.",
+   "links": [],
+   "citation": "de bello Gall. VI, 13"
+  },
+  {
+   "id": 9638,
+   "table": "seneca-latin",
+   "unit": "II.84",
+   "at": [
+    [
+     "n0",
+     726,
+     815
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "5.47.5",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "adhuc spirare videntur hostilem animum, adeo, vt de his seruis vel maxime verum sit illud",
+   "source": "Deinde eiusdem arrogantiae proverbium iactatur, totidem hostes esse quot servos.",
+   "reason": "The saying that a man has as many enemies as slaves applies especially to captured slaves who keep a hostile mind. The section quotes the proverb, although Seneca goes on to reject it.",
+   "links": [],
+   "citation": "Senecae Epist. XXXXVII"
+  },
+  {
+   "id": 9639,
+   "table": "cicero-latin",
+   "unit": "II.104",
+   "at": [
+    [
+     "n0",
+     138,
+     201
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "2.73",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "qui, vt sua tenerent, homines ciuitates constituisse contendunt",
+   "source": "Hanc enim ob causam maxime, ut sua tenerentur, res publicae civitatesque constitutae sunt.",
+   "reason": "Cicero holds that men founded states in order to keep their property. The section says this in nearly the same words.",
+   "links": [],
+   "citation": "de Offic. II, 21"
+  },
+  {
+   "id": 9640,
+   "table": "codex-latin",
+   "unit": "II.127",
+   "at": [
+    [
+     "n0",
+     509,
+     564
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 8.17.4",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "quamuis inreconsulti municipia saepe vocent respublicas",
+   "source": "Cum rem publicam heliopolitanorum propter emolumentum sententiae in rerum tam heredis quam hereditariarum possessionem missam esse proponas",
+   "reason": "The jurists and laws often call a municipality a republic, as with that of the Heliopolitans. The law speaks of the res publica of the Heliopolitans.",
+   "links": [],
+   "citation": "l. 4. C. qui pot. in pign."
+  },
+  {
+   "id": 9641,
+   "table": "seneca-latin",
+   "unit": "II.166",
+   "at": [
+    [
+     "n0",
+     159,
+     234
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.4.2",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "quod Grotius de iure belli et pac. I, 1, 6. primus vocauit dominium eminens",
+   "source": "ad regem enim potestas omnium pertinet, ad singulos proprietates.",
+   "reason": "Seneca more correctly called the ruler's right over subjects' goods a power, as distinct from ownership. The section has the quoted words.",
+   "links": [],
+   "citation": "de benef. VII, 4"
+  },
+  {
+   "id": 9642,
+   "table": "tacitus-latin",
+   "unit": "II.170",
+   "at": [
+    [
+     "n0",
+     256,
+     309
+    ]
+   ],
+   "family": "A",
+   "work": "Tacitus, Annales",
+   "locus": "1 75",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "qui et Romanos id principium sequutos esse, probat ex",
+   "source": "Pius Aurelius senator questus mole publicae viae ductuque aquarum labefactas aedis suas, auxilium patrum invocabat. resistentibus aerarii praetoribus subvenit Caesar pretiumque aedium Aurelio tribuit",
+   "reason": "The Romans followed the principle that one who loses his property for the public good is paid for it from public funds. Annales 1.75 tells how Tiberius paid Aurelius the price of a house damaged by a public road and an aqueduct, though the treasury officials resisted.",
+   "links": [],
+   "citation": "Tacito Annal. I, 75"
+  },
+  {
+   "id": 9643,
+   "table": "digest-latin",
+   "unit": "II.219",
+   "at": [
+    [
+     "n0",
+     750,
+     867
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 49.14.31",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "nec bona mortuorum , tamquam intestabilium, fisco posse vindicari, quamuis duro illo ac aspero iure vterentur Romani.",
+   "source": "Divus commodus rescripsit obsidum bona sicut captivorum omnimodo in fiscum esse cogenda:",
+   "reason": "By a harsh rule the Romans claimed the goods of dead hostages for the fisc. D. 49.14.31 gives Commodus's rescript that hostages' goods, like captives', go to the fisc.",
+   "links": [],
+   "citation": "l. 31. D. de iure fisci."
+  }
+ ]
+}

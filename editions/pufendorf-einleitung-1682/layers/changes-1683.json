@@ -1,0 +1,4661 @@
+{
+ "format": "nle-layer/1",
+ "edition": "pufendorf-einleitung-1682",
+ "layer": "changes-1683",
+ "kind": "variants",
+ "base": "Frankfurt am Main 1682, the first edition",
+ "other": "Frankfurt am Main 1683 (BSB Eur. 612, archive.org 10618375bsb) and 1684 (archive.org 11246842bsb), \"Zum andernmal gedruckt und verbessert\"",
+ "description": "The prints of 1683 (BSB Eur. 612, archive.org 10618375bsb) and 1684 (BSB, archive.org 11246842bsb), both \"Zum andernmal gedruckt und verbessert\", against this text (1682). They are two new settings, page for page with 1682, of one revised text: words changed, added and dropped, names and facts corrected, the Errata of 1682 applied. A third copy dated 1683 (BSB Eur. 611, archive.org 10408178bsb) is the sheets of 1682 under a new title page: where 1683 and 1684 agree against 1682, its OCR reads 1682 at 114 places and the revised words at 0. Method (tools/transcription/pei_1683.py): the djvu OCR of the two prints and of a copy of 1682 (11343463bsb) aligned word by word with each unit; words folded (umlauts, long s and s, u and v, i and j, the tildes written out). An item is a place where the OCR of both prints reads the same other words, words of the collection's German texts, against the text. The first run found 247 such places. Claude Opus read a random sample of 40 of them blind on crops of the lines of the three prints: the OCR's words were the print's at 37, wrong at 2, and 1 place was cut off in the crops. Of the 37, 5 differ from 1682 in spelling only. Of the 2, one was a slip of the transcription (the word order in C.8.7, now corrected), one an abbreviation \"A.\" the script had cut as a signature. The script now counts such spellings and abbreviations as spelling and keeps single letters that stand in the text. The second run: 226 places; left out are 21 where the OCR is in doubt (a side note in the OCR 7; the OCR has single letters there 5; the word stands near by in the OCR (a side note, or the OCR's order) 4; a gap in the transcription 2; a short word the collection has seldom 1; a catchword 1; a single letter the OCR may lose 1). The layer: 205 places in 204 items (places no more than two words apart are one item); 33 of them read by Claude Opus. at: the 1682 words; otherReadings: the words of 1683 (from its OCR; where the OCR's spelling is not found in the collection's German texts, the spelling they give the word most often; the reader's words for the places read), after the words they replace or at their place; otherPassage: the 1682 words around the place with the 1683 words in it. Where an item falls on words the Errata of 1682 correct, the words are marked in the layer \"Errata of 1682\" and this item gives only the 1683 words. Not listed: differences of spelling, abbreviation and word division (4642 places); differences in one print only, the other reading 1682 (8020 places: compositors' changes or faults of the OCR); places where the OCR of the two prints reads different words, or one print's OCR fails (251 places that would need a reading on the images, not read), figures (16 places where both OCRs read the same other figure, not read; the OCR of figures is poor); stretches where the OCR of a print fails over more than four words (1771); the side notes (their OCR was left out). The spelling of 1683 and 1684 is not given. Each item links the 1683 page on archive.org.",
+ "items": [
+  {
+   "id": "1683~001",
+   "unit": "C.1.10",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “begunte”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "vermerckten/ daß sich Philippus ziemlich begunte hervor zu thun/ und Griechenland",
+   "otherPassage": "vermerckten/ daß sich Philippus ziemlich hervor zu thun/ und Griechenland",
+   "otherPages": "1683, p. 22; 1684, p. 22",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n51/mode/1up",
+   "at": [
+    [
+     "t",
+     1708,
+     1715
+    ]
+   ]
+  },
+  {
+   "id": "1683~002",
+   "unit": "C.1.13",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Gut verliehret” for “Guth verbahret”. The OCR of both prints reads it. The Errata of 1682 ask for it (layer “Errata of 1682”, E3).",
+   "placed": true,
+   "passage": "in seinem Uberlauffen sein gewisses Guth verbahret/ aber nicht weis/ wz",
+   "otherPassage": "in seinem Uberlauffen sein gewisses Gut verliehret/ aber nicht weis/ wz",
+   "otherPages": "1683, p. 30; 1684, p. 30",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n63/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     1437,
+     " Gut verliehret"
+    ]
+   ]
+  },
+  {
+   "id": "1683~003",
+   "unit": "C.1.14",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “ihrẽ”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "sie wohl von der Griechẽ ihrẽ Aberglauben entsproßen/ war sie doch",
+   "otherPassage": "sie wohl von der Griechẽ Aberglauben entsproßen/ war sie doch",
+   "otherPages": "1683, p. 32; 1684, p. 32",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n65/mode/1up",
+   "at": [
+    [
+     "t",
+     115,
+     119
+    ]
+   ]
+  },
+  {
+   "id": "1683~004",
+   "unit": "C.1.16",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “von” for “von von”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "zu druckẽ/ u. ihre Gemüther von von sich abwendete/ war es Bruto",
+   "otherPassage": "zu druckẽ/ u. ihre Gemüther von sich abwendete/ war es Bruto",
+   "otherPages": "1683, p. 40; 1684, p. 40",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n73/mode/1up",
+   "at": [
+    [
+     "t",
+     920,
+     927
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     927,
+     " von"
+    ]
+   ]
+  },
+  {
+   "id": "1683~005",
+   "unit": "C.1.16",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Gelegenheit wordurch” for “Mittel/ worvon”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "und zweytens/ daß er ihm Mittel/ worvon es sich ernehren könte/ an",
+   "otherPassage": "und zweytens/ daß er ihm Gelegenheit wordurch es sich ernehren könte/ an",
+   "otherPages": "1683, p. 41; 1684, p. 41",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n74/mode/1up",
+   "at": [
+    [
+     "t",
+     2935,
+     2949
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2949,
+     " Gelegenheit wordurch"
+    ]
+   ]
+  },
+  {
+   "id": "1683~006",
+   "unit": "C.1.16",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “ihm” for “ihnen”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "ehe wiederumb hinein wolte/ biß ihnen der Rath/ im Fall der",
+   "otherPassage": "ehe wiederumb hinein wolte/ biß ihm der Rath/ im Fall der",
+   "otherPages": "1683, p. 42; 1684, p. 42",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n75/mode/1up",
+   "at": [
+    [
+     "t",
+     4027,
+     4032
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     4032,
+     " ihm"
+    ]
+   ]
+  },
+  {
+   "id": "1683~007",
+   "unit": "C.1.17",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “die Rathsschlüsse” for “des Rathsschlüsse”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "auch an durch ihr Gegensprechen des Rathsschlüsse ungültig zu machen. Ja sie",
+   "otherPassage": "auch an durch ihr Gegensprechen die Rathsschlüsse ungültig zu machen. Ja sie",
+   "otherPages": "1683, p. 44; 1684, p. 44",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n77/mode/1up",
+   "at": [
+    [
+     "t",
+     1210,
+     1227
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1227,
+     " die Rathsschlüsse"
+    ]
+   ]
+  },
+  {
+   "id": "1683~008",
+   "unit": "C.1.18",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “daß er” for “dz sie”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "alten Adel im Hertzen verdroß/ dz sie einem einzigen solte zu Gebotte",
+   "otherPassage": "alten Adel im Hertzen verdroß/ daß er einem einzigen solte zu Gebotte",
+   "otherPages": "1683, p. 47; 1684, p. 47",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n80/mode/1up",
+   "at": [
+    [
+     "t",
+     2016,
+     2022
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2022,
+     " daß er"
+    ]
+   ]
+  },
+  {
+   "id": "1683~009",
+   "unit": "C.1.20",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Narses” for “Naeser”. The OCR of both prints reads it. The Errata of 1682 ask for it (layer “Errata of 1682”, E8).",
+   "placed": true,
+   "passage": "der Wandalen in Africa/ und Naeser der Gothen in Jtalien (welche",
+   "otherPassage": "der Wandalen in Africa/ und Narses der Gothen in Jtalien (welche",
+   "otherPages": "1683, p. 50; 1684, p. 50",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n83/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     589,
+     " Narses"
+    ]
+   ]
+  },
+  {
+   "id": "1683~010",
+   "unit": "C.1.4",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “einschläffern” for “einschläffen”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "Wollüste und Faulheit sich laßen einschläffen/ und nicht zuweilen durch",
+   "otherPassage": "Wollüste und Faulheit sich laßen einschläffern/ und nicht zuweilen durch",
+   "otherPages": "1683, p. 7; 1684, p. 7",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n36/mode/1up",
+   "at": [
+    [
+     "t",
+     2300,
+     2312
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2312,
+     " einschläffern"
+    ]
+   ]
+  },
+  {
+   "id": "1683~011",
+   "unit": "C.1.6",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “unter” for “in”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "geschwächet/ nachgehends ihre gantze Flotte in Thracien verlohren. Darauff die Spartaner",
+   "otherPassage": "geschwächet/ nachgehends ihre gantze Flotte unter Thracien verlohren. Darauff die Spartaner",
+   "otherPages": "1683, p. 11; 1684, p. 11",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n40/mode/1up",
+   "at": [
+    [
+     "t",
+     1319,
+     1321
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1321,
+     " unter"
+    ]
+   ]
+  },
+  {
+   "id": "1683~012",
+   "unit": "C.1.6",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “handthierten” for “handirten”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "das Schwerdt geschonet/ sehr grausam handirten/ welche aber Thrasibulus durch",
+   "otherPassage": "das Schwerdt geschonet/ sehr grausam handthierten/ welche aber Thrasibulus durch",
+   "otherPages": "1683, p. 12; 1684, p. 12",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n41/mode/1up",
+   "at": [
+    [
+     "t",
+     1498,
+     1507
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1507,
+     " handthierten"
+    ]
+   ]
+  },
+  {
+   "id": "1683~013",
+   "unit": "C.1.8",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “entstund” for “gab es”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "unerfahrnen Volcks/ je grössere Unordnung gab es/ wenn es ans treffen",
+   "otherPassage": "unerfahrnen Volcks/ je grössere Unordnung entstund/ wenn es ans treffen",
+   "otherPages": "1683, p. 18; 1684, p. 18",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n47/mode/1up",
+   "at": [
+    [
+     "t",
+     1130,
+     1136
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1136,
+     " entstund"
+    ]
+   ]
+  },
+  {
+   "id": "1683~014",
+   "unit": "C.1.8",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Wie auch” for “Und hatte”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "wenn es ans treffen gieng. Und hatte Darius die Kunst den Krieg",
+   "otherPassage": "wenn es ans treffen gieng. Wie auch Darius die Kunst den Krieg",
+   "otherPages": "1683, p. 18; 1684, p. 18",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n47/mode/1up",
+   "at": [
+    [
+     "t",
+     1165,
+     1174
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1174,
+     " Wie auch"
+    ]
+   ]
+  },
+  {
+   "id": "1683~015",
+   "unit": "C.10.12",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “er” for “Cossacken”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "zu rächen/ conjungirten sich die Cossacken mit den Tartarn/ und fielen",
+   "otherPassage": "zu rächen/ conjungirten sich die er mit den Tartarn/ und fielen",
+   "otherPages": "1683, p. 690; 1684, p. 690",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n727/mode/1up",
+   "at": [
+    [
+     "t",
+     1234,
+     1243
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1243,
+     " er"
+    ]
+   ]
+  },
+  {
+   "id": "1683~016",
+   "unit": "C.10.12",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “König in” for “König die”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "wollen/ uñ erbot sich der König die Polen so lang aufzuhalten/ biß",
+   "otherPassage": "wollen/ uñ erbot sich der König in Polen so lang aufzuhalten/ biß",
+   "otherPages": "1683, p. 693; 1684, p. 693",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n730/mode/1up",
+   "at": [
+    [
+     "t",
+     4359,
+     4368
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     4368,
+     " König in"
+    ]
+   ]
+  },
+  {
+   "id": "1683~017",
+   "unit": "C.10.18",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “er” for “es”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "doch weiset die Erfahrung/ daß es in Gesellschafft mit andern Polen",
+   "otherPassage": "doch weiset die Erfahrung/ daß er in Gesellschafft mit andern Polen",
+   "otherPages": "1683, p. 706; 1684, p. 706",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n743/mode/1up",
+   "at": [
+    [
+     "t",
+     3063,
+     3065
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     3065,
+     " er"
+    ]
+   ]
+  },
+  {
+   "id": "1683~018",
+   "unit": "C.10.18",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “merckliche” for “gute”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "zu stehen/ und können einander gute Dienste gegẽ Moscau thun. Mit",
+   "otherPassage": "zu stehen/ und können einander merckliche Dienste gegẽ Moscau thun. Mit",
+   "otherPages": "1683, p. 707; 1684, p. 707",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n744/mode/1up",
+   "at": [
+    [
+     "t",
+     3703,
+     3707
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     3707,
+     " merckliche"
+    ]
+   ]
+  },
+  {
+   "id": "1683~019",
+   "unit": "C.10.4",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “darzu” for “dazu bewegen”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Polen Casimirum mit grosser Bitte dazu bewegen/ daß er ausm Kloster",
+   "otherPassage": "Polen Casimirum mit grosser Bitte darzu/ daß er ausm Kloster",
+   "otherPages": "1683, p. 664; 1684, p. 664",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n701/mode/1up",
+   "at": [
+    [
+     "t",
+     1316,
+     1328
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1328,
+     " darzu"
+    ]
+   ]
+  },
+  {
+   "id": "1683~020",
+   "unit": "C.10.8",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “sie”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "beym König in Polen. Der sie auf keine andere Weise annehmen",
+   "otherPassage": "beym König in Polen. Der auf keine andere Weise annehmen",
+   "otherPages": "1683, p. 674; 1684, p. 674",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n711/mode/1up",
+   "at": [
+    [
+     "t",
+     2446,
+     2449
+    ]
+   ]
+  },
+  {
+   "id": "1683~021",
+   "unit": "C.11.4",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “eroberte” for “nahm”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "1656. in Liefland ein/ und nahm Dörpt/ Kakenhusen/ und andere geringe",
+   "otherPassage": "1656. in Liefland ein/ und eroberte Dörpt/ Kakenhusen/ und andere geringe",
+   "otherPages": "1683, p. 714; 1684, p. 714",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n751/mode/1up",
+   "at": [
+    [
+     "t",
+     464,
+     468
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     468,
+     " eroberte"
+    ]
+   ]
+  },
+  {
+   "id": "1683~022",
+   "unit": "C.11.8",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “er” for “es”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "nicht wenig Händel machen/ wenn es zugleich mit dessen Feinden loß",
+   "otherPassage": "nicht wenig Händel machen/ wenn er zugleich mit dessen Feinden loß",
+   "otherPages": "1683, p. 721; 1684, p. 721",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n758/mode/1up",
+   "at": [
+    [
+     "t",
+     2533,
+     2535
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2535,
+     " er"
+    ]
+   ]
+  },
+  {
+   "id": "1683~023",
+   "unit": "C.12.10",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Und” for “Denn”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "der Obrigkeit Gewalt nicht erstrecken. Denn gleich wie ein jeder sich",
+   "otherPassage": "der Obrigkeit Gewalt nicht erstrecken. Und gleich wie ein jeder sich",
+   "otherPages": "1683, p. 745; 1684, p. 745",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n784/mode/1up",
+   "at": [
+    [
+     "t",
+     1949,
+     1953
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1953,
+     " Und"
+    ]
+   ]
+  },
+  {
+   "id": "1683~024",
+   "unit": "C.12.14",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “diese Souverainetät” for “die Souverainität”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "und je mit grösserm Eifer die Souverainität von einem angefochten/ von andern",
+   "otherPassage": "und je mit grösserm Eifer diese Souverainetät von einem angefochten/ von andern",
+   "otherPages": "1683, p. 757; 1684, p. 757",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n796/mode/1up",
+   "at": [
+    [
+     "t",
+     614,
+     631
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     631,
+     " diese Souverainetät"
+    ]
+   ]
+  },
+  {
+   "id": "1683~025",
+   "unit": "C.12.21",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “setzen” for “richten”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "ihr Vorhaben ins Werck zu richten/ funden sie die Zeiten",
+   "otherPassage": "ihr Vorhaben ins Werck zu setzen/ funden sie die Zeiten",
+   "otherPages": "1683, p. 787; 1684, p. 787",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n826/mode/1up",
+   "at": [
+    [
+     "t",
+     964,
+     971
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     971,
+     " setzen"
+    ]
+   ]
+  },
+  {
+   "id": "1683~026",
+   "unit": "C.12.22",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “hatten”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "benenneten; die aber nirgends verbotten hatten Könige abzusetzen; wäre auch nicht",
+   "otherPassage": "benenneten; die aber nirgends verbotten Könige abzusetzen; wäre auch nicht",
+   "otherPages": "1683, p. 794; 1684, p. 794",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n833/mode/1up",
+   "at": [
+    [
+     "t",
+     3442,
+     3448
+    ]
+   ]
+  },
+  {
+   "id": "1683~027",
+   "unit": "C.12.23",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “seine” for “eine”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "gestellet/ und ohne welche er eine Sache von sothaner Natur nicht",
+   "otherPassage": "gestellet/ und ohne welche er seine Sache von sothaner Natur nicht",
+   "otherPages": "1683, p. 800; 1684, p. 800",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n839/mode/1up",
+   "at": [
+    [
+     "t",
+     5168,
+     5172
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     5172,
+     " seine"
+    ]
+   ]
+  },
+  {
+   "id": "1683~028",
+   "unit": "C.12.26",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Personen” for “Leute”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "favorisirten. Seine Gegenpart waren solche Leute/ über welcher Thorheit und",
+   "otherPassage": "favorisirten. Seine Gegenpart waren solche Personen/ über welcher Thorheit und",
+   "otherPages": "1683, p. 811; 1684, p. 811",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n856/mode/1up",
+   "at": [
+    [
+     "t",
+     560,
+     565
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     565,
+     " Personen"
+    ]
+   ]
+  },
+  {
+   "id": "1683~029",
+   "unit": "C.12.27",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Ligue” for “Lige”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "setzte/ auch in Franckreich der Lige dermassen den Rücken hielt/ daß",
+   "otherPassage": "setzte/ auch in Franckreich der Ligue dermassen den Rücken hielt/ daß",
+   "otherPages": "1683, p. 821; 1684, p. 823",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n868/mode/1up",
+   "at": [
+    [
+     "t",
+     3397,
+     3401
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     3401,
+     " Ligue"
+    ]
+   ]
+  },
+  {
+   "id": "1683~030",
+   "unit": "C.12.27",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “VI” for “IV”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "den Rücken hielt/ daß Henricus IV. im Fall er die",
+   "otherPassage": "den Rücken hielt/ daß Henricus VI. im Fall er die",
+   "otherPages": "1683, p. 821; 1684, p. 823",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n868/mode/1up",
+   "at": [
+    [
+     "t",
+     3443,
+     3445
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     3445,
+     " VI"
+    ]
+   ]
+  },
+  {
+   "id": "1683~031",
+   "unit": "C.12.29",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “aus”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "die Spanier aus Jtalien/ sonderlich aus Napoli ausgetrieben wären. Allein es",
+   "otherPassage": "die Spanier aus Jtalien/ sonderlich Napoli ausgetrieben wären. Allein es",
+   "otherPages": "1683, p. 832; 1684, p. 332",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n879/mode/1up",
+   "at": [
+    [
+     "t",
+     3431,
+     3434
+    ]
+   ]
+  },
+  {
+   "id": "1683~032",
+   "unit": "C.12.30",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Titel” for “Titul”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Einen sothanen klaren und wohlgegründeten Titul der Päbstlichen Gewalt zu finden/",
+   "otherPassage": "Einen sothanen klaren und wohlgegründeten Titel der Päbstlichen Gewalt zu finden/",
+   "otherPages": "1683, p. 835; 1684, p. 335",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n882/mode/1up",
+   "at": [
+    [
+     "t",
+     2165,
+     2170
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2170,
+     " Titel"
+    ]
+   ]
+  },
+  {
+   "id": "1683~033",
+   "unit": "C.12.31",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Gestalten” for “Jnmassen”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Päbstlichen Stuhls Autorität sehr schwächten; Jnmassen auch dardurch lange Interregna verhindert",
+   "otherPassage": "Päbstlichen Stuhls Autorität sehr schwächten; Gestalten auch dardurch lange Interregna verhindert",
+   "otherPages": "1683, p. 843; 1684, p. 843",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n890/mode/1up",
+   "at": [
+    [
+     "t",
+     4737,
+     4745
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     4745,
+     " Gestalten"
+    ]
+   ]
+  },
+  {
+   "id": "1683~034",
+   "unit": "C.12.31",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Pabst” for “Cardinal”. The OCR of both prints reads it. The Errata of 1682 ask for it (layer “Errata of 1682”, E63).",
+   "placed": true,
+   "passage": "bestehet darinnen/ daß sie einen Cardinal wehlen/ und zwar einen aus",
+   "otherPassage": "bestehet darinnen/ daß sie einen Pabst wehlen/ und zwar einen aus",
+   "otherPages": "1683, p. 846; 1684, p. 346",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n893/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     8107,
+     " Pabst"
+    ]
+   ]
+  },
+  {
+   "id": "1683~035",
+   "unit": "C.12.32",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “gefunden” for “gehabt”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "weitem nicht so reiche Erndte gehabt haben/ weñ es das Ansehen",
+   "otherPassage": "weitem nicht so reiche Erndte gefunden haben/ weñ es das Ansehen",
+   "otherPages": "1683, p. 851; 1684, p. 851",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n898/mode/1up",
+   "at": [
+    [
+     "t",
+     1758,
+     1764
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1764,
+     " gefunden"
+    ]
+   ]
+  },
+  {
+   "id": "1683~036",
+   "unit": "C.12.33",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “die”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "aus der Clerisey gezehlet/ meistens die mit Erfindung neuer Scheinheiligkeit/ oder",
+   "otherPassage": "aus der Clerisey gezehlet/ meistens mit Erfindung neuer Scheinheiligkeit/ oder",
+   "otherPages": "1683, p. 861; 1684, p. 861",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n908/mode/1up",
+   "at": [
+    [
+     "t",
+     9874,
+     9877
+    ]
+   ]
+  },
+  {
+   "id": "1683~037",
+   "unit": "C.12.34",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “So war auch”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "den andern wäre unterdruckt worden. So war auch die Theologie und Philosophie, die",
+   "otherPassage": "den andern wäre unterdruckt worden. die Theologie und Philosophie, die",
+   "otherPages": "1683, p. 862; 1684, p. 862",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n909/mode/1up",
+   "at": [
+    [
+     "t",
+     1325,
+     1336
+    ]
+   ]
+  },
+  {
+   "id": "1683~038",
+   "unit": "C.12.34",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “so” for “die”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "auch die Theologie und Philosophie, die man auf selbigen Academien lehrete/",
+   "otherPassage": "auch die Theologie und Philosophie, so man auf selbigen Academien lehrete/",
+   "otherPages": "1683, p. 862; 1684, p. 862",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n909/mode/1up",
+   "at": [
+    [
+     "t",
+     1368,
+     1371
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1371,
+     " so"
+    ]
+   ]
+  },
+  {
+   "id": "1683~039",
+   "unit": "C.12.34",
+   "type": "added in 1683 and 1684",
+   "content": "1683 and 1684 add “war”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "man auf selbigen Academien lehrete/ gar nicht dahin angesehen/",
+   "otherPassage": "man auf selbigen Academien lehrete war/ gar nicht dahin angesehen/",
+   "otherPages": "1683, p. 862; 1684, p. 862",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n909/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     1406,
+     " war"
+    ]
+   ]
+  },
+  {
+   "id": "1683~040",
+   "unit": "C.12.37",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Sachen” for “Dingen”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "die ohne dem an extravaganten Dingen Beliebung trägt/ selbige Dinge in",
+   "otherPassage": "die ohne dem an extravaganten Sachen Beliebung trägt/ selbige Dinge in",
+   "otherPages": "1683, p. 870; 1684, p. 870",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n927/mode/1up",
+   "at": [
+    [
+     "t",
+     1326,
+     1332
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1332,
+     " Sachen"
+    ]
+   ]
+  },
+  {
+   "id": "1683~041",
+   "unit": "C.12.37",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “darzu gesetzet” for “darzu geflicket”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "die Clerisey ihres Nutzens halber darzu geflicket. Wenn sie nun den",
+   "otherPassage": "die Clerisey ihres Nutzens halber darzu gesetzet. Wenn sie nun den",
+   "otherPages": "1683, p. 870; 1684, p. 870",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n927/mode/1up",
+   "at": [
+    [
+     "t",
+     1573,
+     1588
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1588,
+     " darzu gesetzet"
+    ]
+   ]
+  },
+  {
+   "id": "1683~042",
+   "unit": "C.12.37",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “ferner” for “auch”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "als vor diesem. Es finden auch ein groß Theil der Leute",
+   "otherPassage": "als vor diesem. Es finden ferner ein groß Theil der Leute",
+   "otherPages": "1683, p. 871; 1684, p. 871",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n928/mode/1up",
+   "at": [
+    [
+     "t",
+     2191,
+     2195
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2195,
+     " ferner"
+    ]
+   ]
+  },
+  {
+   "id": "1683~043",
+   "unit": "C.12.4",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “es”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "zu diesem allen dienlich/ indem es alle Gebote des Natürlichen Gesetzes/",
+   "otherPassage": "zu diesem allen dienlich/ indem alle Gebote des Natürlichen Gesetzes/",
+   "otherPages": "1683, p. 729; 1684, p. 729",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n766/mode/1up",
+   "at": [
+    [
+     "t",
+     2635,
+     2637
+    ]
+   ]
+  },
+  {
+   "id": "1683~044",
+   "unit": "C.12.40",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “alles das jenige” for “alle dasjenige”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "Daß aber die Protestanten solten alle dasjenige/ was sie bißhero wider",
+   "otherPassage": "Daß aber die Protestanten solten alles das jenige/ was sie bißhero wider",
+   "otherPages": "1683, p. 883; 1684, p. 883",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n944/mode/1up",
+   "at": [
+    [
+     "t",
+     2009,
+     2023
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2023,
+     " alles das jenige"
+    ]
+   ]
+  },
+  {
+   "id": "1683~045",
+   "unit": "C.12.41",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “wohl” for “Wahl”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "darauff/ daß einjeder innerlich dieselbe Wahl zu erhalten sich befleisse. Worzu",
+   "otherPassage": "darauff/ daß einjeder innerlich dieselbe wohl zu erhalten sich befleisse. Worzu",
+   "otherPages": "1683, p. 891; 1684, p. 891",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n952/mode/1up",
+   "at": [
+    [
+     "t",
+     8230,
+     8234
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     8234,
+     " wohl"
+    ]
+   ]
+  },
+  {
+   "id": "1683~046",
+   "unit": "C.12.41",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “wann” for “daß man”. The OCR of both prints reads it. The Errata of 1682 ask for it (layer “Errata of 1682”, E68).",
+   "placed": true,
+   "passage": "es solte sehr gut seyn/ daß man die zwey Haupt-partheyen unter den",
+   "otherPassage": "es solte sehr gut seyn/ wann die zwey Haupt-partheyen unter den",
+   "otherPages": "1683, p. 892; 1684, p. 892",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n953/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     9083,
+     " wann"
+    ]
+   ]
+  },
+  {
+   "id": "1683~047",
+   "unit": "C.12.41",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “kein”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "in den Lehrpuncten sonsten durch kein widriges interesse, so aus der",
+   "otherPassage": "in den Lehrpuncten sonsten durch widriges interesse, so aus der",
+   "otherPages": "1683, p. 892; 1684, p. 892",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n953/mode/1up",
+   "at": [
+    [
+     "t",
+     9199,
+     9203
+    ]
+   ]
+  },
+  {
+   "id": "1683~048",
+   "unit": "C.12.41",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “wann” for “daß”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "kein besser Mittel vorzuschlagen/ als daß man diese Sache Gott heimstelle/",
+   "otherPassage": "kein besser Mittel vorzuschlagen/ als wann man diese Sache Gott heimstelle/",
+   "otherPages": "1683, p. 894; 1684, p. 894",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n955/mode/1up",
+   "at": [
+    [
+     "t",
+     11239,
+     11242
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     11242,
+     " wann"
+    ]
+   ]
+  },
+  {
+   "id": "1683~049",
+   "unit": "C.12.41",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “es”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "mit ihnen meynet/ sie mögen es mit Luthero oder Calvino halten.",
+   "otherPassage": "mit ihnen meynet/ sie mögen mit Luthero oder Calvino halten.",
+   "otherPages": "1683, p. 894; 1684, p. 894",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n955/mode/1up",
+   "at": [
+    [
+     "t",
+     11608,
+     11610
+    ]
+   ]
+  },
+  {
+   "id": "1683~050",
+   "unit": "C.2.10",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “gefuget” for “gestutzet”. Read on the page images by Claude Opus. The Errata of 1682 ask for it (layer “Errata of 1682”, E18).",
+   "placed": true,
+   "passage": "Hause das Glück bißhero sehr gestutzet/ hatte sein plus ultra",
+   "otherPassage": "Hause das Glück bißhero sehr gefuget/ hatte sein plus ultra",
+   "otherPages": "1683, p. 86; 1684, p. 86",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n119/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     986,
+     " gefuget"
+    ]
+   ]
+  },
+  {
+   "id": "1683~051",
+   "unit": "C.2.10",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Twente und” for “Treente uñ”. The OCR of both prints reads it. The Errata of 1682 ask for it (layer “Errata of 1682”, E20).",
+   "placed": true,
+   "passage": "Hand Geldern/ Zutphen/ Gröningen/ die Treente uñ Trente an ihn gefallen. A.",
+   "otherPassage": "Hand Geldern/ Zutphen/ Gröningen/ die Twente und Trente an ihn gefallen. A.",
+   "otherPages": "1683, p. 91; 1684, p. 91",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n124/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     6664,
+     " Twente und"
+    ]
+   ]
+  },
+  {
+   "id": "1683~052",
+   "unit": "C.2.10",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “folgendem” for “folgenden”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "Ja es wagete auch im folgenden Jahr der Keyser den Weg",
+   "otherPassage": "Ja es wagete auch im folgendem Jahr der Keyser den Weg",
+   "otherPages": "1683, p. 92; 1684, p. 92",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n125/mode/1up",
+   "at": [
+    [
+     "t",
+     8019,
+     8028
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     8028,
+     " folgendem"
+    ]
+   ]
+  },
+  {
+   "id": "1683~053",
+   "unit": "C.2.11",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “gegeben” for “geben”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Spanischen Macht den ersten Stoß geben/ daß Carolus V. die",
+   "otherPassage": "Spanischen Macht den ersten Stoß gegeben/ daß Carolus V. die",
+   "otherPages": "1683, p. 99; 1684, p. 99",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n132/mode/1up",
+   "at": [
+    [
+     "t",
+     368,
+     373
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     373,
+     " gegeben"
+    ]
+   ]
+  },
+  {
+   "id": "1683~054",
+   "unit": "C.2.11",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “die” for “bey den”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "hätte zu behalten. Der auch bey den Teutschen Ständen sehr beliebt war/",
+   "otherPassage": "hätte zu behalten. Der auch die Teutschen Ständen sehr beliebt war/",
+   "otherPages": "1683, p. 99; 1684, p. 99",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n132/mode/1up",
+   "at": [
+    [
+     "t",
+     885,
+     892
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     892,
+     " die"
+    ]
+   ]
+  },
+  {
+   "id": "1683~055",
+   "unit": "C.2.11",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Philippus” for “Philppus”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "ausgeschlagen/ Ursach war/ theils weil Philppus aus unzeitiger Liebe in Spanien",
+   "otherPassage": "ausgeschlagen/ Ursach war/ theils weil Philippus aus unzeitiger Liebe in Spanien",
+   "otherPages": "1683, p. 100; 1684, p. 100",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n133/mode/1up",
+   "at": [
+    [
+     "t",
+     1394,
+     1402
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1402,
+     " Philippus"
+    ]
+   ]
+  },
+  {
+   "id": "1683~056",
+   "unit": "C.2.11",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Gestalten” for “Jnmassen”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "als überwundene Völcker tractiret seyn. Jnmassen auch als Philippus bey seiner",
+   "otherPassage": "als überwundene Völcker tractiret seyn. Gestalten auch als Philippus bey seiner",
+   "otherPages": "1683, p. 101; 1684, p. 101",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n134/mode/1up",
+   "at": [
+    [
+     "t",
+     3267,
+     3275
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     3275,
+     " Gestalten"
+    ]
+   ]
+  },
+  {
+   "id": "1683~057",
+   "unit": "C.2.11",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “keine Adeliche Familie” for “kein Adelich Hauß”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "nach Hause/ so daß damahls kein Adelich Hauß in Spanien ware/ das nicht",
+   "otherPassage": "nach Hause/ so daß damahls keine Adeliche Familie in Spanien ware/ das nicht",
+   "otherPages": "1683, p. 103; 1684, p. 103",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n136/mode/1up",
+   "at": [
+    [
+     "t",
+     5403,
+     5420
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     5420,
+     " keine Adeliche Familie"
+    ]
+   ]
+  },
+  {
+   "id": "1683~058",
+   "unit": "C.2.11",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “die” for “das”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "Adelich Hauß in Spanien ware/ das nicht dardürch Trauer bekahm. Wiewohl",
+   "otherPassage": "Adelich Hauß in Spanien ware/ die nicht dardürch Trauer bekahm. Wiewohl",
+   "otherPages": "1683, p. 103; 1684, p. 103",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n136/mode/1up",
+   "at": [
+    [
+     "t",
+     5438,
+     5441
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     5441,
+     " die"
+    ]
+   ]
+  },
+  {
+   "id": "1683~059",
+   "unit": "C.2.11",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “auf einmahl”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "dem Sprichwort: Wer zwey Hasen auf einmahl zugleich hetzen will/ der fänget",
+   "otherPassage": "dem Sprichwort: Wer zwey Hasen zugleich hetzen will/ der fänget",
+   "otherPages": "1683, p. 104; 1684, p. 104",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n137/mode/1up",
+   "at": [
+    [
+     "t",
+     7227,
+     7238
+    ]
+   ]
+  },
+  {
+   "id": "1683~060",
+   "unit": "C.2.12",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “hielte” for “nahm”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "der Reformirten Religion zugethan/ Parthey nahm/ damit sie wieder zu",
+   "otherPassage": "der Reformirten Religion zugethan/ Parthey hielte/ damit sie wieder zu",
+   "otherPages": "1683, p. 111; 1684, p. 111",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n144/mode/1up",
+   "at": [
+    [
+     "t",
+     2798,
+     2802
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2802,
+     " hielte"
+    ]
+   ]
+  },
+  {
+   "id": "1683~061",
+   "unit": "C.2.13",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Frantzösische Pro” for “Frantzösischen”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Christophorum Churfürsten von Trier/ der Frantzösischen protection angenommen/ gefangen/ und sich",
+   "otherPassage": "Christophorum Churfürsten von Trier/ der Frantzösische Pro protection angenommen/ gefangen/ und sich",
+   "otherPages": "1683, p. 114; 1684, p. 114",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n147/mode/1up",
+   "at": [
+    [
+     "t",
+     4005,
+     4019
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     4019,
+     " Frantzösische Pro"
+    ]
+   ]
+  },
+  {
+   "id": "1683~062",
+   "unit": "C.2.13",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “empören” for “entpören”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "in Portugal an sich zu entpören: Die aber bald wiederumb",
+   "otherPassage": "in Portugal an sich zu empören: Die aber bald wiederumb",
+   "otherPages": "1683, p. 117; 1684, p. 117",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n150/mode/1up",
+   "at": [
+    [
+     "t",
+     7547,
+     7555
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     7555,
+     " empören"
+    ]
+   ]
+  },
+  {
+   "id": "1683~063",
+   "unit": "C.2.13",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “an” for “auff”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "und Don Louys de Haro auff dem Pyreneischen Gebirge geschlossen ward/",
+   "otherPassage": "und Don Louys de Haro an dem Pyreneischen Gebirge geschlossen ward/",
+   "otherPages": "1683, p. 120; 1684, p. 120",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n153/mode/1up",
+   "at": [
+    [
+     "t",
+     10781,
+     10785
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     10785,
+     " an"
+    ]
+   ]
+  },
+  {
+   "id": "1683~064",
+   "unit": "C.2.15",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “deß Span” for “des Sp”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "wir nun die vornehmstẽ geschichte des Sp. Reichs kürtzlich durchgangen/ wollẽ",
+   "otherPassage": "wir nun die vornehmstẽ geschichte deß Span. Reichs kürtzlich durchgangen/ wollẽ",
+   "otherPages": "1683, p. 123; 1684, p. 123",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n156/mode/1up",
+   "at": [
+    [
+     "t",
+     50,
+     56
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     56,
+     " deß Span"
+    ]
+   ]
+  },
+  {
+   "id": "1683~065",
+   "unit": "C.2.15",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “auch” for “noch”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Leibern zugeschrieben wird. Es sind noch viel Oerter mitten im Lande",
+   "otherPassage": "Leibern zugeschrieben wird. Es sind auch viel Oerter mitten im Lande",
+   "otherPages": "1683, p. 125; 1684, p. 125",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n158/mode/1up",
+   "at": [
+    [
+     "t",
+     2963,
+     2967
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2967,
+     " auch"
+    ]
+   ]
+  },
+  {
+   "id": "1683~066",
+   "unit": "C.2.16",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “in”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "giebt es dar/ aber nicht in allzugrosser Menge/ und die kaum",
+   "otherPassage": "giebt es dar/ aber nicht allzugrosser Menge/ und die kaum",
+   "otherPages": "1683, p. 127; 1684, p. 127",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n160/mode/1up",
+   "at": [
+    [
+     "t",
+     502,
+     504
+    ]
+   ]
+  },
+  {
+   "id": "1683~067",
+   "unit": "C.2.17",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “auch” for “noch”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "lächerlich für; sondern es haben noch die Barbaren/ sich darüber gar",
+   "otherPassage": "lächerlich für; sondern es haben auch die Barbaren/ sich darüber gar",
+   "otherPages": "1683, p. 129; 1684, p. 129",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n162/mode/1up",
+   "at": [
+    [
+     "t",
+     1381,
+     1385
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1385,
+     " auch"
+    ]
+   ]
+  },
+  {
+   "id": "1683~068",
+   "unit": "C.2.17",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “auch” for “noch”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "ziehen. Vor diesem gab es noch in America viel Smaragden. Es",
+   "otherPassage": "ziehen. Vor diesem gab es auch in America viel Smaragden. Es",
+   "otherPages": "1683, p. 135; 1684, p. 135",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n168/mode/1up",
+   "at": [
+    [
+     "t",
+     7677,
+     7681
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     7681,
+     " auch"
+    ]
+   ]
+  },
+  {
+   "id": "1683~069",
+   "unit": "C.2.19",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “kan”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "groß Geld kostet/ sondern man kan sich auch niemals so sicher",
+   "otherPassage": "groß Geld kostet/ sondern man sich auch niemals so sicher",
+   "otherPages": "1683, p. 139; 1684, p. 139",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n172/mode/1up",
+   "at": [
+    [
+     "t",
+     1537,
+     1540
+    ]
+   ]
+  },
+  {
+   "id": "1683~070",
+   "unit": "C.2.19",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “auch” for “noch”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Gelde zu züchtigen. Es hat noch Spanien nach Philippi II. Zeiten",
+   "otherPassage": "Gelde zu züchtigen. Es hat auch Spanien nach Philippi II. Zeiten",
+   "otherPages": "1683, p. 141; 1684, p. 141",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n174/mode/1up",
+   "at": [
+    [
+     "t",
+     3434,
+     3438
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     3438,
+     " auch"
+    ]
+   ]
+  },
+  {
+   "id": "1683~071",
+   "unit": "C.2.2",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Enge bey Gibraltar” for “Straß”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "von Spanien/ so nächst der Straß gelegen/ welcher diesen Schimpff zu",
+   "otherPassage": "von Spanien/ so nächst der Enge bey Gibraltar gelegen/ welcher diesen Schimpff zu",
+   "otherPages": "1683, p. 55; 1684, p. 35",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n88/mode/1up",
+   "at": [
+    [
+     "t",
+     2474,
+     2479
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2479,
+     " Enge bey Gibraltar"
+    ]
+   ]
+  },
+  {
+   "id": "1683~072",
+   "unit": "C.2.2",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “wider” for “wid”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "zu rächen anfangs viel Unterthanen wid’ den König aufwickelte/ hernach",
+   "otherPassage": "zu rächen anfangs viel Unterthanen wider’ den König aufwickelte/ hernach",
+   "otherPages": "1683, p. 55; 1684, p. 35",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n88/mode/1up",
+   "at": [
+    [
+     "t",
+     2548,
+     2551
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2551,
+     " wider"
+    ]
+   ]
+  },
+  {
+   "id": "1683~073",
+   "unit": "C.2.2",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Rodericus” for “Julianus”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "grössern Hauffen auß Africa/ weil Julianus die gantze Macht seines Reichs/",
+   "otherPassage": "grössern Hauffen auß Africa/ weil Rodericus die gantze Macht seines Reichs/",
+   "otherPages": "1683, p. 55; 1684, p. 35",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n88/mode/1up",
+   "at": [
+    [
+     "t",
+     2924,
+     2932
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2932,
+     " Rodericus"
+    ]
+   ]
+  },
+  {
+   "id": "1683~074",
+   "unit": "C.2.2",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Gallicien” for “Gallien”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Asturien/ Biscayen/ ein Theil von Gallien/ und was nächst den",
+   "otherPassage": "Asturien/ Biscayen/ ein Theil von Gallicien/ und was nächst den",
+   "otherPages": "1683, p. 56; 1684, p. 36",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n89/mode/1up",
+   "at": [
+    [
+     "t",
+     3786,
+     3793
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     3793,
+     " Gallicien"
+    ]
+   ]
+  },
+  {
+   "id": "1683~075",
+   "unit": "C.2.20",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “zumal” for “weil”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "selbiger Creyß mit eingewickelt wird/ weil in denselben beyde einander am",
+   "otherPassage": "selbiger Creyß mit eingewickelt wird/ zumal in denselben beyde einander am",
+   "otherPages": "1683, p. 149; 1684, p. 149",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n182/mode/1up",
+   "at": [
+    [
+     "t",
+     7710,
+     7714
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     7714,
+     " zumal"
+    ]
+   ]
+  },
+  {
+   "id": "1683~076",
+   "unit": "C.2.3",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “den schändlichen” for “das schändliche”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Reich geruffen/ An. 791. welcher das schändliche Tribut der Jungfrauen abschaffete/ u.",
+   "otherPassage": "Reich geruffen/ An. 791. welcher den schändlichen Tribut der Jungfrauen abschaffete/ u.",
+   "otherPages": "1683, p. 58; 1684, p. 38",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n91/mode/1up",
+   "at": [
+    [
+     "t",
+     1541,
+     1556
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1556,
+     " den schändlichen"
+    ]
+   ]
+  },
+  {
+   "id": "1683~077",
+   "unit": "C.2.3",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Frantzösischen” for “Frantzischen”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Geschichtschreiber/ mit denen aber die Frantzischen nicht allerdings überein stim̃en. Alfonsus",
+   "otherPassage": "Geschichtschreiber/ mit denen aber die Frantzösischen nicht allerdings überein stim̃en. Alfonsus",
+   "otherPages": "1683, p. 58; 1684, p. 38",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n91/mode/1up",
+   "at": [
+    [
+     "t",
+     2229,
+     2241
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2241,
+     " Frantzösischen"
+    ]
+   ]
+  },
+  {
+   "id": "1683~078",
+   "unit": "C.2.3",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “zu”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "sind aber nebenst diesem Königreich zu Oviedo auch verschiedene andere Herrschafften",
+   "otherPassage": "sind aber nebenst diesem Königreich Oviedo auch verschiedene andere Herrschafften",
+   "otherPages": "1683, p. 59; 1684, p. 39",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n92/mode/1up",
+   "at": [
+    [
+     "t",
+     3410,
+     3412
+    ]
+   ]
+  },
+  {
+   "id": "1683~079",
+   "unit": "C.2.6",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “ehe” for “bevor”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "dessen in aller Eil versichert/ bevor ihm sein Vater Alfonsus zuvor",
+   "otherPassage": "dessen in aller Eil versichert/ ehe ihm sein Vater Alfonsus zuvor",
+   "otherPages": "1683, p. 69; 1684, p. 69",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n102/mode/1up",
+   "at": [
+    [
+     "t",
+     2238,
+     2243
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2243,
+     " ehe"
+    ]
+   ]
+  },
+  {
+   "id": "1683~080",
+   "unit": "C.2.7",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Tariffa” for “Taritta”. The OCR of both prints reads it. The Errata of 1682 ask for it (layer “Errata of 1682”, E11).",
+   "placed": true,
+   "passage": "Castilianer einẽ herrlichen Sieg bey Taritta befochten A. 1340. darin sollen",
+   "otherPassage": "Castilianer einẽ herrlichen Sieg bey Tariffa befochten A. 1340. darin sollen",
+   "otherPages": "1683, p. 73; 1684, p. 73",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n106/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     2764,
+     " Tariffa"
+    ]
+   ]
+  },
+  {
+   "id": "1683~081",
+   "unit": "C.2.8",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “schwere” for “grosse”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "regieren ließ/ gegen welchen eine grosse Abgunst unter den Grossen entstund.",
+   "otherPassage": "regieren ließ/ gegen welchen eine schwere Abgunst unter den Grossen entstund.",
+   "otherPages": "1683, p. 76; 1684, p. 76",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n109/mode/1up",
+   "at": [
+    [
+     "t",
+     2111,
+     2117
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2117,
+     " schwere"
+    ]
+   ]
+  },
+  {
+   "id": "1683~082",
+   "unit": "C.2.9",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Kinder” for “Kind”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "sonderlich hart ist/ daß die Kind’ der Eltern entgelten müssen/",
+   "otherPassage": "sonderlich hart ist/ daß die Kinder’ der Eltern entgelten müssen/",
+   "otherPages": "1683, p. 79; 1684, p. 79",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n112/mode/1up",
+   "at": [
+    [
+     "t",
+     1463,
+     1467
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1467,
+     " Kinder"
+    ]
+   ]
+  },
+  {
+   "id": "1683~083",
+   "unit": "C.2.9",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Mazalquivir” for “Mazalquivis”. The OCR of both prints reads it. The Errata of 1682 ask for it (layer “Errata of 1682”, E14).",
+   "placed": true,
+   "passage": "der Zeit nahm er auch Mazalquivis, Oran, Pennon de Velez",
+   "otherPassage": "der Zeit nahm er auch Mazalquivir, Oran, Pennon de Velez",
+   "otherPages": "1683, p. 80; 1684, p. 80",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n113/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     2833,
+     " Mazalquivir"
+    ]
+   ]
+  },
+  {
+   "id": "1683~084",
+   "unit": "C.2.9",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Ritterorden” for “Ritterschafft”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "auch die Meisterschafft über die Ritterschafft in Spaniẽ an sich zog/",
+   "otherPassage": "auch die Meisterschafft über die Ritterorden in Spaniẽ an sich zog/",
+   "otherPages": "1683, p. 80; 1684, p. 80",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n113/mode/1up",
+   "at": [
+    [
+     "t",
+     3103,
+     3116
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     3116,
+     " Ritterorden"
+    ]
+   ]
+  },
+  {
+   "id": "1683~085",
+   "unit": "C.3.4",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Länger” for “Tanger”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Cüste von Africa eingenommen/ als Tanger, Arcilla, Alcassar, und andere.",
+   "otherPassage": "Cüste von Africa eingenommen/ als Länger, Arcilla, Alcassar, und andere.",
+   "otherPages": "1683, p. 161; 1684, p. 161",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n194/mode/1up",
+   "at": [
+    [
+     "t",
+     1249,
+     1255
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1255,
+     " Länger"
+    ]
+   ]
+  },
+  {
+   "id": "1683~086",
+   "unit": "C.3.4",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “verschiedene” for “einige”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "bemächtigte; es fielen ihm auch einige Grossen von Castilien zu. So",
+   "otherPassage": "bemächtigte; es fielen ihm auch verschiedene Grossen von Castilien zu. So",
+   "otherPages": "1683, p. 161; 1684, p. 161",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n194/mode/1up",
+   "at": [
+    [
+     "t",
+     1894,
+     1900
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1900,
+     " verschiedene"
+    ]
+   ]
+  },
+  {
+   "id": "1683~087",
+   "unit": "C.3.5",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “sie”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Sicherheit für sich funden/ huben sie an hier und dar an",
+   "otherPassage": "Sicherheit für sich funden/ huben an hier und dar an",
+   "otherPages": "1683, p. 165; 1684, p. 165",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n198/mode/1up",
+   "at": [
+    [
+     "t",
+     2086,
+     2089
+    ]
+   ]
+  },
+  {
+   "id": "1683~088",
+   "unit": "C.3.5",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “die” for “der”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "und Handelplätze nicht allein auf der Westseite von Africa/ auf Mauritania,",
+   "otherPassage": "und Handelplätze nicht allein auf die Westseite von Africa/ auf Mauritania,",
+   "otherPages": "1683, p. 165; 1684, p. 165",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n198/mode/1up",
+   "at": [
+    [
+     "t",
+     2846,
+     2849
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2849,
+     " die"
+    ]
+   ]
+  },
+  {
+   "id": "1683~089",
+   "unit": "C.3.5",
+   "type": "added in 1683 and 1684",
+   "content": "1683 and 1684 add “aber”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "mit ihnen umbgangen. Es starb dieser König Anno 1557.",
+   "otherPassage": "mit ihnen umbgangen. Es starb aber dieser König Anno 1557.",
+   "otherPages": "1683, p. 166; 1684, p. 166",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n199/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     3987,
+     " aber"
+    ]
+   ]
+  },
+  {
+   "id": "1683~090",
+   "unit": "C.3.6",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “dero” for “derer”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "verstattete. Denn bißhero hatte sich derer Schiffarth nicht weiter als dahin",
+   "otherPassage": "verstattete. Denn bißhero hatte sich dero Schiffarth nicht weiter als dahin",
+   "otherPages": "1683, p. 169; 1684, p. 169",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n202/mode/1up",
+   "at": [
+    [
+     "t",
+     3200,
+     3205
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     3205,
+     " dero"
+    ]
+   ]
+  },
+  {
+   "id": "1683~091",
+   "unit": "C.3.6",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “biß” for “als”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "sich derer Schiffarth nicht weiter als dahin erstrecket/ von dannen sie",
+   "otherPassage": "sich derer Schiffarth nicht weiter biß dahin erstrecket/ von dannen sie",
+   "otherPages": "1683, p. 169; 1684, p. 169",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n202/mode/1up",
+   "at": [
+    [
+     "t",
+     3230,
+     3233
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     3233,
+     " biß"
+    ]
+   ]
+  },
+  {
+   "id": "1683~092",
+   "unit": "C.3.6",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Cüste” for “West-Cüste”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "auch verschiedene plätze auf der West-Cüste von Africa weggenommen. Zu welchem",
+   "otherPassage": "auch verschiedene plätze auf der Cüste von Africa weggenommen. Zu welchem",
+   "otherPages": "1683, p. 170; 1684, p. 170",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n203/mode/1up",
+   "at": [
+    [
+     "t",
+     4248,
+     4258
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     4258,
+     " Cüste"
+    ]
+   ]
+  },
+  {
+   "id": "1683~093",
+   "unit": "C.3.6",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “für sich”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "haben/ wenn Portugal ein Reich für sich allein blieben wäre.",
+   "otherPassage": "haben/ wenn Portugal ein Reich allein blieben wäre.",
+   "otherPages": "1683, p. 170; 1684, p. 170",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n203/mode/1up",
+   "at": [
+    [
+     "t",
+     4389,
+     4397
+    ]
+   ]
+  },
+  {
+   "id": "1683~094",
+   "unit": "C.3.7",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “und” for “auch”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "sich mit einander zu bereden/ auch die Schwerigkeitẽ sahen/ darinnen damahls",
+   "otherPassage": "sich mit einander zu bereden/ und die Schwerigkeitẽ sahen/ darinnen damahls",
+   "otherPages": "1683, p. 170; 1684, p. 170",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n203/mode/1up",
+   "at": [
+    [
+     "t",
+     330,
+     334
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     334,
+     " und"
+    ]
+   ]
+  },
+  {
+   "id": "1683~095",
+   "unit": "C.3.7",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “von”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Welcher A. 1666. die Regierung von seiner Mutter an sich riß/",
+   "otherPassage": "Welcher A. 1666. die Regierung seiner Mutter an sich riß/",
+   "otherPages": "1683, p. 173; 1684, p. 173",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n206/mode/1up",
+   "at": [
+    [
+     "t",
+     3119,
+     3122
+    ]
+   ]
+  },
+  {
+   "id": "1683~096",
+   "unit": "C.3.7",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “eine Princessin” for “die Hertzogin”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "darauff starb/) und sich an die Hertzogin von Nemours auß dem Hause",
+   "otherPassage": "darauff starb/) und sich an eine Princessin von Nemours auß dem Hause",
+   "otherPages": "1683, p. 173; 1684, p. 173",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n206/mode/1up",
+   "at": [
+    [
+     "t",
+     3193,
+     3206
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     3206,
+     " eine Princessin"
+    ]
+   ]
+  },
+  {
+   "id": "1683~097",
+   "unit": "C.3.9",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “und”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Länder verführet wird. Jtẽ Oel/ und etwas wenig wein. Die andere",
+   "otherPassage": "Länder verführet wird. Jtẽ Oel/ etwas wenig wein. Die andere",
+   "otherPages": "1683, p. 175; 1684, p. 175",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n208/mode/1up",
+   "at": [
+    [
+     "t",
+     499,
+     502
+    ]
+   ]
+  },
+  {
+   "id": "1683~098",
+   "unit": "C.3.9",
+   "type": "added in 1683 and 1684",
+   "content": "1683 and 1684 add “in”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "zu machen. Es giebt auch Brasilien Jnguer/ Baumwolle/ Jndigo/ und",
+   "otherPassage": "zu machen. Es giebt auch in Brasilien Jnguer/ Baumwolle/ Jndigo/ und",
+   "otherPages": "1683, p. 176; 1684, p. 176",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n209/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     1269,
+     " in"
+    ]
+   ]
+  },
+  {
+   "id": "1683~099",
+   "unit": "C.3.9",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Und kam dieses” for “welches”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "hatte/) sehr wol dran wäre/ welches denen ohne das argwöhnischen Japponesern",
+   "otherPassage": "hatte/) sehr wol dran wäre/ Und kam dieses denen ohne das argwöhnischen Japponesern",
+   "otherPages": "1683, p. 178; 1684, p. 178",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n211/mode/1up",
+   "at": [
+    [
+     "t",
+     3999,
+     4006
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     4006,
+     " Und kam dieses"
+    ]
+   ]
+  },
+  {
+   "id": "1683~100",
+   "unit": "C.4.1",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “so” for “die”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "einem beständigen Kriegsheer beleget worden/ die in folgenden Zeiten ein Volck",
+   "otherPassage": "einem beständigen Kriegsheer beleget worden/ so in folgenden Zeiten ein Volck",
+   "otherPages": "1683, p. 183; 1684, p. 183",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n216/mode/1up",
+   "at": [
+    [
+     "t",
+     1147,
+     1150
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1150,
+     " so"
+    ]
+   ]
+  },
+  {
+   "id": "1683~101",
+   "unit": "C.4.10",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “ihnen” for “diesen”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Mann 100000. Engeländer schlugen/ und diesen eine solche Furcht einjageten/ daß",
+   "otherPassage": "Mann 100000. Engeländer schlugen/ und ihnen eine solche Furcht einjageten/ daß",
+   "otherPages": "1683, p. 215; 1684, p. 215",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n248/mode/1up",
+   "at": [
+    [
+     "t",
+     421,
+     427
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     427,
+     " ihnen"
+    ]
+   ]
+  },
+  {
+   "id": "1683~102",
+   "unit": "C.4.15",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “damit” for “darauf”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "de Somerset abgeschaffet haben. Richtet darauf eine Armee auf/ und hält",
+   "otherPassage": "de Somerset abgeschaffet haben. Richtet damit eine Armee auf/ und hält",
+   "otherPages": "1683, p. 235; 1684, p. 235",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n268/mode/1up",
+   "at": [
+    [
+     "t",
+     6678,
+     6684
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     6684,
+     " damit"
+    ]
+   ]
+  },
+  {
+   "id": "1683~103",
+   "unit": "C.4.17",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Bretagne” for “Britaigne”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "von Richemond, so damahls in Britaigne im Elend sich auffhielt/ zum",
+   "otherPassage": "von Richemond, so damahls in Bretagne im Elend sich auffhielt/ zum",
+   "otherPages": "1683, p. 242; 1684, p. 242",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n275/mode/1up",
+   "at": [
+    [
+     "t",
+     1437,
+     1446
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1446,
+     " Bretagne"
+    ]
+   ]
+  },
+  {
+   "id": "1683~104",
+   "unit": "C.4.17",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Bretagne” for “Britaigne”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Petri Landois des Hertzogs von Britaigne Schatzmeisters Verrätherey/ der von Richardo",
+   "otherPassage": "Petri Landois des Hertzogs von Bretagne Schatzmeisters Verrätherey/ der von Richardo",
+   "otherPages": "1683, p. 242; 1684, p. 242",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n275/mode/1up",
+   "at": [
+    [
+     "t",
+     2152,
+     2161
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2161,
+     " Bretagne"
+    ]
+   ]
+  },
+  {
+   "id": "1683~105",
+   "unit": "C.4.19",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “diese” for “sie”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "Englischen keinen Succurs sendete/ kehrten sie unverrichter Sache wieder nach Hause.",
+   "otherPassage": "Englischen keinen Succurs sendete/ kehrten diese unverrichter Sache wieder nach Hause.",
+   "otherPages": "1683, p. 247; 1684, p. 247",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n280/mode/1up",
+   "at": [
+    [
+     "t",
+     821,
+     824
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     824,
+     " diese"
+    ]
+   ]
+  },
+  {
+   "id": "1683~106",
+   "unit": "C.4.19",
+   "type": "added in 1683 and 1684",
+   "content": "1683 and 1684 add “vergeblich”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Gesandtẽ umb Erörterung der Sachen ersuchet; ließ der König die",
+   "otherPassage": "Gesandtẽ umb Erörterung der Sachen vergeblich ersuchet; ließ der König die",
+   "otherPages": "1683, p. 251; 1684, p. 251",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n284/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     5750,
+     " vergeblich"
+    ]
+   ]
+  },
+  {
+   "id": "1683~107",
+   "unit": "C.4.19",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Päbstliche” for “Päbstische”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "von den Evangelischen/ so die Päbstische Gegenwart des Leibes Christi im",
+   "otherPassage": "von den Evangelischen/ so die Päbstliche Gegenwart des Leibes Christi im",
+   "otherPages": "1683, p. 253; 1684, p. 253",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n286/mode/1up",
+   "at": [
+    [
+     "t",
+     8061,
+     8071
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     8071,
+     " Päbstliche"
+    ]
+   ]
+  },
+  {
+   "id": "1683~108",
+   "unit": "C.4.2",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Wallis” for “Walles”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "ab biß auf die Provintz Walles/ so sie wegen der",
+   "otherPassage": "ab biß auf die Provintz Wallis/ so sie wegen der",
+   "otherPages": "1683, p. 186; 1684, p. 186",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n219/mode/1up",
+   "at": [
+    [
+     "t",
+     1865,
+     1871
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1871,
+     " Wallis"
+    ]
+   ]
+  },
+  {
+   "id": "1683~109",
+   "unit": "C.4.20",
+   "type": "added in 1683 and 1684",
+   "content": "1683 and 1684 add “An laß”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "zu viel Unruhe im Lande gab/ die doch endlich glücklich",
+   "otherPassage": "zu viel Unruhe im Lande An laß gab/ die doch endlich glücklich",
+   "otherPages": "1683, p. 256; 1684, p. 256",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n289/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     708,
+     " An laß"
+    ]
+   ]
+  },
+  {
+   "id": "1683~110",
+   "unit": "C.4.24",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “die”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "und Holland den Rücken hielte/ die Macht ihres erschrecklichen Nachbarn zu",
+   "otherPassage": "und Holland den Rücken hielte/ Macht ihres erschrecklichen Nachbarn zu",
+   "otherPages": "1683, p. 276; 1684, p. 276",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n309/mode/1up",
+   "at": [
+    [
+     "t",
+     1988,
+     1991
+    ]
+   ]
+  },
+  {
+   "id": "1683~111",
+   "unit": "C.4.24",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “durch”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "sehr gram war/ vermeynte er durch dieses Mittel/ selbige in Schottland",
+   "otherPassage": "sehr gram war/ vermeynte er dieses Mittel/ selbige in Schottland",
+   "otherPages": "1683, p. 279; 1684, p. 279",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n312/mode/1up",
+   "at": [
+    [
+     "t",
+     5379,
+     5384
+    ]
+   ]
+  },
+  {
+   "id": "1683~112",
+   "unit": "C.4.25",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “der”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "ein neu Parlament zuberuffen. Allein der König kehrte sich an nichts/",
+   "otherPassage": "ein neu Parlament zuberuffen. Allein König kehrte sich an nichts/",
+   "otherPages": "1683, p. 281; 1684, p. 281",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n314/mode/1up",
+   "at": [
+    [
+     "t",
+     1654,
+     1657
+    ]
+   ]
+  },
+  {
+   "id": "1683~113",
+   "unit": "C.4.28",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “solchen” for “diesem”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "und damit allen Schwärmern unter diesem Nahmẽ Unterschleif gaben. Diese nun",
+   "otherPassage": "und damit allen Schwärmern unter solchen Nahmẽ Unterschleif gaben. Diese nun",
+   "otherPages": "1683, p. 293; 1684, p. 293",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n326/mode/1up",
+   "at": [
+    [
+     "t",
+     431,
+     437
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     437,
+     " solchen"
+    ]
+   ]
+  },
+  {
+   "id": "1683~114",
+   "unit": "C.4.28",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Aus Bund von” for “Ausbund vō”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "war von diesen Independenten, ein Ausbund vō einem durchtriebenen Fuchs; von dero",
+   "otherPassage": "war von diesen Independenten, ein Aus Bund von einem durchtriebenen Fuchs; von dero",
+   "otherPages": "1683, p. 293; 1684, p. 293",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n326/mode/1up",
+   "at": [
+    [
+     "t",
+     997,
+     1007
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1007,
+     " Aus Bund von"
+    ]
+   ]
+  },
+  {
+   "id": "1683~115",
+   "unit": "C.4.29",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “und” for “Der”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "ein König in Engeland gewesen. Der sich absonderlich der Religion meisterlich",
+   "otherPassage": "ein König in Engeland gewesen. und sich absonderlich der Religion meisterlich",
+   "otherPages": "1683, p. 301; 1684, p. 301",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n334/mode/1up",
+   "at": [
+    [
+     "t",
+     5141,
+     5144
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     5144,
+     " und"
+    ]
+   ]
+  },
+  {
+   "id": "1683~116",
+   "unit": "C.4.3",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Mercie” for “Merue”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "König Ethelred zum Hertzog von Merue erhoben/ und ihm seine Tochter",
+   "otherPassage": "König Ethelred zum Hertzog von Mercie erhoben/ und ihm seine Tochter",
+   "otherPages": "1683, p. 189; 1684, p. 189",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n222/mode/1up",
+   "at": [
+    [
+     "t",
+     2848,
+     2853
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2853,
+     " Mercie"
+    ]
+   ]
+  },
+  {
+   "id": "1683~117",
+   "unit": "C.4.3",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Edmunds” for “Edmunde”. The OCR of both prints reads it. The Errata of 1682 ask for it (layer “Errata of 1682”, E43).",
+   "placed": true,
+   "passage": "dem Sueno in Plünderung St. Edmunde Kloster in Suffolk von einem",
+   "otherPassage": "dem Sueno in Plünderung St. Edmunds Kloster in Suffolk von einem",
+   "otherPages": "1683, p. 189; 1684, p. 189",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n222/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     3058,
+     " Edmunds"
+    ]
+   ]
+  },
+  {
+   "id": "1683~118",
+   "unit": "C.4.3",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “sich”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "gutẽ Streich versetzet hatte/ ließ sich der gute Edmund bereden das",
+   "otherPassage": "gutẽ Streich versetzet hatte/ ließ der gute Edmund bereden das",
+   "otherPages": "1683, p. 190; 1684, p. 190",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n223/mode/1up",
+   "at": [
+    [
+     "t",
+     3736,
+     3740
+    ]
+   ]
+  },
+  {
+   "id": "1683~119",
+   "unit": "C.4.32",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “ihr”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "sie auch sehr fruchtbar/ und ihr Land sie nicht alle bequem",
+   "otherPassage": "sie auch sehr fruchtbar/ und Land sie nicht alle bequem",
+   "otherPages": "1683, p. 308; 1684, p. 308",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n341/mode/1up",
+   "at": [
+    [
+     "t",
+     1160,
+     1163
+    ]
+   ]
+  },
+  {
+   "id": "1683~120",
+   "unit": "C.4.33",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “gar”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "verwegene und schlimme Gesellen; und gar träge etwas zu arbeiten/ aber",
+   "otherPassage": "verwegene und schlimme Gesellen; und träge etwas zu arbeiten/ aber",
+   "otherPages": "1683, p. 310; 1684, p. 310",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n343/mode/1up",
+   "at": [
+    [
+     "t",
+     88,
+     91
+    ]
+   ]
+  },
+  {
+   "id": "1683~121",
+   "unit": "C.4.34",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Wallis” for “Walles”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Jahr 940. dem Printzen von Walles an statt des Tributs auffgeleget",
+   "otherPassage": "Jahr 940. dem Printzen von Wallis an statt des Tributs auffgeleget",
+   "otherPages": "1683, p. 311; 1684, p. 311",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n344/mode/1up",
+   "at": [
+    [
+     "t",
+     890,
+     896
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     896,
+     " Wallis"
+    ]
+   ]
+  },
+  {
+   "id": "1683~122",
+   "unit": "C.4.35",
+   "type": "added in 1683 and 1684",
+   "content": "1683 and 1684 add “Städten und”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "aber die Abgeordnete von den zwey und fünffzig Grafschafften/ darein",
+   "otherPassage": "aber die Abgeordnete von den Städten und zwey und fünffzig Grafschafften/ darein",
+   "otherPages": "1683, p. 316; 1684, p. 316",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n349/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     436,
+     " Städten und"
+    ]
+   ]
+  },
+  {
+   "id": "1683~123",
+   "unit": "C.4.35",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “extraordinaire” for “extraordinarie”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "König zusammen ruffen/ wenn er extraordinarie Schatzung auflegen (denn diesem König",
+   "otherPassage": "König zusammen ruffen/ wenn er extraordinaire Schatzung auflegen (denn diesem König",
+   "otherPages": "1683, p. 317; 1684, p. 317",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n350/mode/1up",
+   "at": [
+    [
+     "t",
+     2083,
+     2097
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2097,
+     " extraordinaire"
+    ]
+   ]
+  },
+  {
+   "id": "1683~124",
+   "unit": "C.4.5",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Schatzung” for “Schutz”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "König zwung auch Walles ihm Schutz zugeben; es muste ihm auch",
+   "otherPassage": "König zwung auch Walles ihm Schatzung zugeben; es muste ihm auch",
+   "otherPages": "1683, p. 197; 1684, p. 197",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n230/mode/1up",
+   "at": [
+    [
+     "t",
+     4398,
+     4404
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     4404,
+     " Schatzung"
+    ]
+   ]
+  },
+  {
+   "id": "1683~125",
+   "unit": "C.4.6",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “ihn um” for “ihm”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Unruh/ weil sein Bruder Robert ihm die Cron ansprach/ auch viel",
+   "otherPassage": "Unruh/ weil sein Bruder Robert ihn um die Cron ansprach/ auch viel",
+   "otherPages": "1683, p. 198; 1684, p. 198",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n231/mode/1up",
+   "at": [
+    [
+     "t",
+     93,
+     96
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     96,
+     " ihn um"
+    ]
+   ]
+  },
+  {
+   "id": "1683~126",
+   "unit": "C.4.6",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “in Verwahrung” for “gefangen”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Hielt ihn auch sein Lebenlang gefangen/ und stach ihm endlich",
+   "otherPassage": "Hielt ihn auch sein Lebenlang in Verwahrung/ und stach ihm endlich",
+   "otherPages": "1683, p. 200; 1684, p. 200",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n233/mode/1up",
+   "at": [
+    [
+     "t",
+     2504,
+     2512
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2512,
+     " in Verwahrung"
+    ]
+   ]
+  },
+  {
+   "id": "1683~127",
+   "unit": "C.4.7",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “zu lassen”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "an seinen Sohn Henricum krönen zu lassen/ und ihn nebenst sich",
+   "otherPassage": "an seinen Sohn Henricum krönen / und ihn nebenst sich",
+   "otherPages": "1683, p. 204; 1684, p. 204",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n237/mode/1up",
+   "at": [
+    [
+     "t",
+     2230,
+     2239
+    ]
+   ]
+  },
+  {
+   "id": "1683~128",
+   "unit": "C.5.1",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “fielen” for “thaten”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "von Gallien eingenommen. Absonderlich aber thaten die Franci einen Einfall dahin/",
+   "otherPassage": "von Gallien eingenommen. Absonderlich aber fielen die Franci einen Einfall dahin/",
+   "otherPages": "1683, p. 325; 1684, p. 325",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n358/mode/1up",
+   "at": [
+    [
+     "t",
+     1688,
+     1694
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1694,
+     " fielen"
+    ]
+   ]
+  },
+  {
+   "id": "1683~129",
+   "unit": "C.5.10",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “auch”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Verwirrung König Carl von Navarra auch nicht wenig halff/ der in",
+   "otherPassage": "Verwirrung König Carl von Navarra nicht wenig halff/ der in",
+   "otherPages": "1683, p. 359; 1684, p. 359",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n392/mode/1up",
+   "at": [
+    [
+     "t",
+     1532,
+     1536
+    ]
+   ]
+  },
+  {
+   "id": "1683~130",
+   "unit": "C.5.10",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Chartres” for “Chartroc”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "zu Bretigny, eine Meile von Chartroc, darinne Franckreich an die",
+   "otherPassage": "zu Bretigny, eine Meile von Chartres, darinne Franckreich an die",
+   "otherPages": "1683, p. 359; 1684, p. 359",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n392/mode/1up",
+   "at": [
+    [
+     "t",
+     1993,
+     2001
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2001,
+     " Chartres"
+    ]
+   ]
+  },
+  {
+   "id": "1683~131",
+   "unit": "C.5.11",
+   "type": "added in 1683 and 1684",
+   "content": "1683 and 1684 add “der Käyser”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Bretaigne. A. 1379. gab ihme Carolus IV. eine Visite zu",
+   "otherPassage": "Bretaigne. A. 1379. gab ihme der Käyser Carolus IV. eine Visite zu",
+   "otherPages": "1683, p. 363; 1684, p. 363",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n396/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     3348,
+     " der Käyser"
+    ]
+   ]
+  },
+  {
+   "id": "1683~132",
+   "unit": "C.5.12",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “der”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Theil gehabt hatte. Denn als der Connestable d’ Armignac sich der",
+   "otherPassage": "Theil gehabt hatte. Denn als Connestable d’ Armignac sich der",
+   "otherPages": "1683, p. 368; 1684, p. 368",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n401/mode/1up",
+   "at": [
+    [
+     "t",
+     5694,
+     5697
+    ]
+   ]
+  },
+  {
+   "id": "1683~133",
+   "unit": "C.5.14",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Nachtheil” for “Schimpff”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "darauß er sich nicht ohne Schimpff seiner bekandten Listigkeit ausgewickelt. Nach",
+   "otherPassage": "darauß er sich nicht ohne Nachtheil seiner bekandten Listigkeit ausgewickelt. Nach",
+   "otherPages": "1683, p. 378; 1684, p. 378",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n411/mode/1up",
+   "at": [
+    [
+     "t",
+     1898,
+     1906
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1906,
+     " Nachtheil"
+    ]
+   ]
+  },
+  {
+   "id": "1683~134",
+   "unit": "C.5.16",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “belief als” for “belief/ sondern”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "ihre Forderung sich so hoch belief/ sondern weil er sich von diesen",
+   "otherPassage": "ihre Forderung sich so hoch belief als weil er sich von diesen",
+   "otherPages": "1683, p. 388; 1684, p. 388",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n421/mode/1up",
+   "at": [
+    [
+     "t",
+     4559,
+     4574
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     4574,
+     " belief als"
+    ]
+   ]
+  },
+  {
+   "id": "1683~135",
+   "unit": "C.5.17",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “den” for “das”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "es lief wieder seinen Eydt/ das er zu Reims gethan; das",
+   "otherPassage": "es lief wieder seinen Eydt/ den er zu Reims gethan; das",
+   "otherPages": "1683, p. 395; 1684, p. 395",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n428/mode/1up",
+   "at": [
+    [
+     "t",
+     6028,
+     6031
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     6031,
+     " den"
+    ]
+   ]
+  },
+  {
+   "id": "1683~136",
+   "unit": "C.5.17",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “also” for “demnach”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "ruptur vorgelauffen waren. Fiel ihm demnach auf den Halß/ und nahm",
+   "otherPassage": "ruptur vorgelauffen waren. Fiel ihm also auf den Halß/ und nahm",
+   "otherPages": "1683, p. 398; 1684, p. 398",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n431/mode/1up",
+   "at": [
+    [
+     "t",
+     8778,
+     8785
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     8785,
+     " also"
+    ]
+   ]
+  },
+  {
+   "id": "1683~137",
+   "unit": "C.5.17",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “und”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "ein groß Schrecken gab; und und war grosse Gefahr obhanden/ wo",
+   "otherPassage": "ein groß Schrecken gab; und war grosse Gefahr obhanden/ wo",
+   "otherPages": "1683, p. 401; 1684, p. 401",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n434/mode/1up",
+   "at": [
+    [
+     "t",
+     12409,
+     12412
+    ]
+   ]
+  },
+  {
+   "id": "1683~138",
+   "unit": "C.5.17",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “zugeben”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "zweiten Sohn Duc d’ Orleans zugeben/ und zum Brautschatz Meyland",
+   "otherPassage": "zweiten Sohn Duc d’ Orleans / und zum Brautschatz Meyland",
+   "otherPages": "1683, p. 401; 1684, p. 401",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n434/mode/1up",
+   "at": [
+    [
+     "t",
+     12800,
+     12807
+    ]
+   ]
+  },
+  {
+   "id": "1683~139",
+   "unit": "C.5.20",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “so” for “die”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "die man deßwegen Triumviros nennete; die auch den König von Navarra",
+   "otherPassage": "die man deßwegen Triumviros nennete; so auch den König von Navarra",
+   "otherPages": "1683, p. 412; 1684, p. 412",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n445/mode/1up",
+   "at": [
+    [
+     "t",
+     715,
+     718
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     718,
+     " so"
+    ]
+   ]
+  },
+  {
+   "id": "1683~140",
+   "unit": "C.5.21",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “eher” for “eh”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Finger/ in Hoffnung dadurch desto eh die Hugenottẽ zu unterdrucken. Ja",
+   "otherPassage": "Finger/ in Hoffnung dadurch desto eher die Hugenottẽ zu unterdrucken. Ja",
+   "otherPages": "1683, p. 420; 1684, p. 420",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n453/mode/1up",
+   "at": [
+    [
+     "t",
+     2332,
+     2334
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2334,
+     " eher"
+    ]
+   ]
+  },
+  {
+   "id": "1683~141",
+   "unit": "C.5.21",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Ligue” for “Lige”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "gehen solten/ damit ihm die Lige nicht zu mächtig würde. Man",
+   "otherPassage": "gehen solten/ damit ihm die Ligue nicht zu mächtig würde. Man",
+   "otherPages": "1683, p. 421; 1684, p. 421",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n454/mode/1up",
+   "at": [
+    [
+     "t",
+     3497,
+     3501
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     3501,
+     " Ligue"
+    ]
+   ]
+  },
+  {
+   "id": "1683~142",
+   "unit": "C.5.21",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Ligue” for “Lige”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "und mehr Städte zu der Lige fielen/ und der König sich",
+   "otherPassage": "und mehr Städte zu der Ligue fielen/ und der König sich",
+   "otherPages": "1683, p. 424; 1684, p. 424",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n457/mode/1up",
+   "at": [
+    [
+     "t",
+     6287,
+     6291
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     6291,
+     " Ligue"
+    ]
+   ]
+  },
+  {
+   "id": "1683~143",
+   "unit": "C.5.21",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Ligue” for “Lige”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Cardinal niedermachen. Damit ward die Lige vollend rasend/ und rufte auf",
+   "otherPassage": "Cardinal niedermachen. Damit ward die Ligue vollend rasend/ und rufte auf",
+   "otherPages": "1683, p. 425; 1684, p. 425",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n458/mode/1up",
+   "at": [
+    [
+     "t",
+     7125,
+     7129
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     7129,
+     " Ligue"
+    ]
+   ]
+  },
+  {
+   "id": "1683~144",
+   "unit": "C.5.21",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Ligue” for “Lige”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Franckreich/ und Haupt über die Lige; welcher auch wiewohl vergeblich",
+   "otherPassage": "Franckreich/ und Haupt über die Ligue; welcher auch wiewohl vergeblich",
+   "otherPages": "1683, p. 425; 1684, p. 425",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n458/mode/1up",
+   "at": [
+    [
+     "t",
+     7449,
+     7453
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     7453,
+     " Ligue"
+    ]
+   ]
+  },
+  {
+   "id": "1683~145",
+   "unit": "C.5.21",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Ligue” for “Lige”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "überrumpeln trachtete/ diese Gewalt der Lige, und weil der Pabst",
+   "otherPassage": "überrumpeln trachtete/ diese Gewalt der Ligue, und weil der Pabst",
+   "otherPages": "1683, p. 425; 1684, p. 425",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n458/mode/1up",
+   "at": [
+    [
+     "t",
+     7549,
+     7553
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     7553,
+     " Ligue"
+    ]
+   ]
+  },
+  {
+   "id": "1683~146",
+   "unit": "C.5.22",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Ligue” for “Lige”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "die so es mit der Lige hielten zwar der gröste Theil/",
+   "otherPassage": "die so es mit der Ligue hielten zwar der gröste Theil/",
+   "otherPages": "1683, p. 427; 1684, p. 427",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n460/mode/1up",
+   "at": [
+    [
+     "t",
+     1600,
+     1604
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1604,
+     " Ligue"
+    ]
+   ]
+  },
+  {
+   "id": "1683~147",
+   "unit": "C.5.22",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Ligue” for “Lige”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "Klugen schlechte Hoffnung von der Lige Glück. Hingegen kunte der König",
+   "otherPassage": "Klugen schlechte Hoffnung von der Ligue Glück. Hingegen kunte der König",
+   "otherPages": "1683, p. 428; 1684, p. 428",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n461/mode/1up",
+   "at": [
+    [
+     "t",
+     2456,
+     2460
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2460,
+     " Ligue"
+    ]
+   ]
+  },
+  {
+   "id": "1683~148",
+   "unit": "C.5.22",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “der” for “welcher”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Guise einen grossen appetit bekahm/ welcher umb selbige Zeit aus dem",
+   "otherPassage": "Guise einen grossen appetit bekahm/ der umb selbige Zeit aus dem",
+   "otherPages": "1683, p. 429; 1684, p. 429",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n462/mode/1up",
+   "at": [
+    [
+     "t",
+     4047,
+     4054
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     4054,
+     " der"
+    ]
+   ]
+  },
+  {
+   "id": "1683~149",
+   "unit": "C.5.22",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Ligue” for “Lige”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "that/ zumahl das Fundament der Lige nunmehr gehoben war/ daß Henricus",
+   "otherPassage": "that/ zumahl das Fundament der Ligue nunmehr gehoben war/ daß Henricus",
+   "otherPages": "1683, p. 431; 1684, p. 431",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n464/mode/1up",
+   "at": [
+    [
+     "t",
+     5899,
+     5903
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     5903,
+     " Ligue"
+    ]
+   ]
+  },
+  {
+   "id": "1683~150",
+   "unit": "C.5.22",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Ligue” for “Liga”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Millionen/ die er auf die Liga spendiret hatte. Jm Anfang desselben",
+   "otherPassage": "Millionen/ die er auf die Ligue spendiret hatte. Jm Anfang desselben",
+   "otherPages": "1683, p. 432; 1684, p. 432",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n465/mode/1up",
+   "at": [
+    [
+     "t",
+     7255,
+     7259
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     7259,
+     " Ligue"
+    ]
+   ]
+  },
+  {
+   "id": "1683~151",
+   "unit": "C.5.22",
+   "type": "added in 1683 and 1684",
+   "content": "1683 and 1684 add “de”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "seiner kräfftig annehmen/ oder Mareschal Biron; mit dem er in",
+   "otherPassage": "seiner kräfftig annehmen/ oder Mareschal de Biron; mit dem er in",
+   "otherPages": "1683, p. 434; 1684, p. 434",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n467/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     9829,
+     " de"
+    ]
+   ]
+  },
+  {
+   "id": "1683~152",
+   "unit": "C.5.24",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “er”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "er zum Reich kahm/ war er nur fünff Jahr alt/ und",
+   "otherPassage": "er zum Reich kahm/ war nur fünff Jahr alt/ und",
+   "otherPages": "1683, p. 445; 1684, p. 445",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n478/mode/1up",
+   "at": [
+    [
+     "t",
+     45,
+     47
+    ]
+   ]
+  },
+  {
+   "id": "1683~153",
+   "unit": "C.5.24",
+   "type": "added in 1683 and 1684",
+   "content": "1683 and 1684 add “Hause”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "dieser aber solches als seinem unanständig ausschlug/ nach dem er",
+   "otherPassage": "dieser aber solches als seinem Hause unanständig ausschlug/ nach dem er",
+   "otherPages": "1683, p. 447; 1684, p. 447",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n480/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     2202,
+     " Hause"
+    ]
+   ]
+  },
+  {
+   "id": "1683~154",
+   "unit": "C.5.24",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “an” for “auf”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "und Don Louys de Haro auf den Pyrenæischen Gebirgen Friede geschlossen/",
+   "otherPassage": "und Don Louys de Haro an den Pyrenæischen Gebirgen Friede geschlossen/",
+   "otherPages": "1683, p. 452; 1684, p. 452",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n487/mode/1up",
+   "at": [
+    [
+     "t",
+     7576,
+     7579
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     7579,
+     " an"
+    ]
+   ]
+  },
+  {
+   "id": "1683~155",
+   "unit": "C.5.24",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “der Frantzoß” for “Franckreich”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Beaufort einbüsseten. Anno 1665. hetzte Franckreich die Englischen und Holländer zusammen/",
+   "otherPassage": "Beaufort einbüsseten. Anno 1665. hetzte der Frantzoß die Englischen und Holländer zusammen/",
+   "otherPages": "1683, p. 455; 1684, p. 455",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n490/mode/1up",
+   "at": [
+    [
+     "t",
+     10563,
+     10574
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     10574,
+     " der Frantzoß"
+    ]
+   ]
+  },
+  {
+   "id": "1683~156",
+   "unit": "C.5.24",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “half die” for “halff/ welche”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Schweden/ Engeland/ und Holland viel halff/ welche zu Erhaltung der Spanischen Niederlanden",
+   "otherPassage": "Schweden/ Engeland/ und Holland viel half die zu Erhaltung der Spanischen Niederlanden",
+   "otherPages": "1683, p. 455; 1684, p. 455",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n490/mode/1up",
+   "at": [
+    [
+     "t",
+     11426,
+     11439
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     11439,
+     " half die"
+    ]
+   ]
+  },
+  {
+   "id": "1683~157",
+   "unit": "C.5.26",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “auch”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Gräntzen zu bekommen/ welches ihnen auch im letzten Krieg nach Wunsch",
+   "otherPassage": "Gräntzen zu bekommen/ welches ihnen im letzten Krieg nach Wunsch",
+   "otherPages": "1683, p. 464; 1684, p. 464",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n499/mode/1up",
+   "at": [
+    [
+     "t",
+     1186,
+     1190
+    ]
+   ]
+  },
+  {
+   "id": "1683~158",
+   "unit": "C.5.27",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “sie” for “den König”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "im Stand war sich gegen den König zu wehren. Aber mit Eroberung",
+   "otherPassage": "im Stand war sich gegen sie zu wehren. Aber mit Eroberung",
+   "otherPages": "1683, p. 469; 1684, p. 469",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n504/mode/1up",
+   "at": [
+    [
+     "t",
+     1617,
+     1626
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1626,
+     " sie"
+    ]
+   ]
+  },
+  {
+   "id": "1683~159",
+   "unit": "C.5.28",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Weil” for “angesehen”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "und denselben unverdrossen ausführen solten: angesehen es unmüglich/ daß alle und",
+   "otherPassage": "und denselben unverdrossen ausführen solten: Weil es unmüglich/ daß alle und",
+   "otherPages": "1683, p. 474; 1684, p. 474",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n509/mode/1up",
+   "at": [
+    [
+     "t",
+     4205,
+     4214
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     4214,
+     " Weil"
+    ]
+   ]
+  },
+  {
+   "id": "1683~160",
+   "unit": "C.5.29",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 leave out “solten”; read “wolten” for “wollen”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Teutschland/ und sonderlich Protestirender Religion solten darzu helffen wollen/ daß Franckreich für Oesterreich",
+   "otherPassage": "Teutschland/ und sonderlich Protestirender Religion darzu helffen wolten/ daß Franckreich für Oesterreich",
+   "otherPages": "1683, p. 475; 1684, p. 475",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n510/mode/1up",
+   "at": [
+    [
+     "t",
+     1000,
+     1006
+    ],
+    [
+     "t",
+     1021,
+     1027
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1027,
+     " wolten"
+    ]
+   ]
+  },
+  {
+   "id": "1683~161",
+   "unit": "C.5.3",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “solches” for “das Theilen”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "dem auch unter dero Söhnẽ das Theilen im̃er fortgieng/ worauß eine greuliche",
+   "otherPassage": "dem auch unter dero Söhnẽ solches im̃er fortgieng/ worauß eine greuliche",
+   "otherPages": "1683, p. 330; 1684, p. 330",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n363/mode/1up",
+   "at": [
+    [
+     "t",
+     414,
+     425
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     425,
+     " solches"
+    ]
+   ]
+  },
+  {
+   "id": "1683~162",
+   "unit": "C.5.3",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Albert” for “Aribert”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "vom Reich an seinen Bruder Aribert überlassen/ auch selbst seine Portion",
+   "otherPassage": "vom Reich an seinen Bruder Albert überlassen/ auch selbst seine Portion",
+   "otherPages": "1683, p. 330; 1684, p. 330",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n363/mode/1up",
+   "at": [
+    [
+     "t",
+     989,
+     996
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     996,
+     " Albert"
+    ]
+   ]
+  },
+  {
+   "id": "1683~163",
+   "unit": "C.5.5",
+   "type": "added in 1683 and 1684",
+   "content": "1683 and 1684 add “ohne Leibs”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Nach dem des Lotharii Söhne Erben abgangen/ ward dessen Portion",
+   "otherPassage": "Nach dem des Lotharii Söhne ohne Leibs Erben abgangen/ ward dessen Portion",
+   "otherPages": "1683, p. 337; 1684, p. 337",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n370/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     2672,
+     " ohne Leibs"
+    ]
+   ]
+  },
+  {
+   "id": "1683~164",
+   "unit": "C.6.1",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “ferner” for “aber”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Bundsgenossen/ als Unterthanen waren. Als aber im fünfften Seculo nach Christi",
+   "otherPassage": "Bundsgenossen/ als Unterthanen waren. Als ferner im fünfften Seculo nach Christi",
+   "otherPages": "1683, p. 477; 1684, p. 477",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n512/mode/1up",
+   "at": [
+    [
+     "t",
+     566,
+     570
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     570,
+     " ferner"
+    ]
+   ]
+  },
+  {
+   "id": "1683~165",
+   "unit": "C.6.1",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “mächtiger Staat” for “mächtige Republicq”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "darauß endlich eine neue und mächtige Republicq in Europa erwachsen. Welche weil",
+   "otherPassage": "darauß endlich eine neue und mächtiger Staat in Europa erwachsen. Welche weil",
+   "otherPages": "1683, p. 480; 1684, p. 480",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n515/mode/1up",
+   "at": [
+    [
+     "t",
+     3423,
+     3441
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     3441,
+     " mächtiger Staat"
+    ]
+   ]
+  },
+  {
+   "id": "1683~166",
+   "unit": "C.6.10",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Ligue” for “Liga”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Parma mit einer Armee der Liga in Franckreich zu Hülffe schickte/",
+   "otherPassage": "Parma mit einer Armee der Ligue in Franckreich zu Hülffe schickte/",
+   "otherPages": "1683, p. 506; 1684, p. 506",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n541/mode/1up",
+   "at": [
+    [
+     "t",
+     890,
+     894
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     894,
+     " Ligue"
+    ]
+   ]
+  },
+  {
+   "id": "1683~167",
+   "unit": "C.6.12",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “auf”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "bemächtigte; zogen hingegẽ die Holländer auf Brandenburg zu/ und legten Besatzung",
+   "otherPassage": "bemächtigte; zogen hingegẽ die Holländer Brandenburg zu/ und legten Besatzung",
+   "otherPages": "1683, p. 513; 1684, p. 513",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n548/mode/1up",
+   "at": [
+    [
+     "t",
+     641,
+     644
+    ]
+   ]
+  },
+  {
+   "id": "1683~168",
+   "unit": "C.6.14",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Duyns” for “Duns”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "eine grosse Spanische Flotte in Duns von Martin Tromp gäntzlich ruiniret;",
+   "otherPassage": "eine grosse Spanische Flotte in Duyns von Martin Tromp gäntzlich ruiniret;",
+   "otherPages": "1683, p. 518; 1684, p. 318",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n553/mode/1up",
+   "at": [
+    [
+     "t",
+     2403,
+     2407
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2407,
+     " Duyns"
+    ]
+   ]
+  },
+  {
+   "id": "1683~169",
+   "unit": "C.6.14",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “bald”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Spanischen Parthey Gunst gehabt. Aber bald nach dem Frieden brach die",
+   "otherPassage": "Spanischen Parthey Gunst gehabt. Aber nach dem Frieden brach die",
+   "otherPages": "1683, p. 519; 1684, p. 519",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n554/mode/1up",
+   "at": [
+    [
+     "t",
+     3649,
+     3653
+    ]
+   ]
+  },
+  {
+   "id": "1683~170",
+   "unit": "C.6.18",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Brandenburg” for “Brandeburg”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "und die Clevischen Städte Chur-Brandeburg verblieben. Dieser Krieg hat auch",
+   "otherPassage": "und die Clevischen Städte Chur-Brandenburg verblieben. Dieser Krieg hat auch",
+   "otherPages": "1683, p. 527; 1684, p. 27",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n562/mode/1up",
+   "at": [
+    [
+     "t",
+     1577,
+     1587
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1587,
+     " Brandenburg"
+    ]
+   ]
+  },
+  {
+   "id": "1683~171",
+   "unit": "C.6.20",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “an” for “auf”. Read on the page images by Claude Opus.",
+   "placed": true,
+   "passage": "haben auch unlängst einige Colonien auf Guiana, und an den grossen",
+   "otherPassage": "haben auch unlängst einige Colonien an Guiana, und an den grossen",
+   "otherPages": "1683, p. 535; 1684, p. 535",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n570/mode/1up",
+   "at": [
+    [
+     "t",
+     4499,
+     4502
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     4502,
+     " an"
+    ]
+   ]
+  },
+  {
+   "id": "1683~172",
+   "unit": "C.6.21",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “zu”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "grosse Städte wider ihren Willen zu zwingen. Denn Casteele und Garnisonen",
+   "otherPassage": "grosse Städte wider ihren Willen zwingen. Denn Casteele und Garnisonen",
+   "otherPages": "1683, p. 540; 1684, p. 540",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n575/mode/1up",
+   "at": [
+    [
+     "t",
+     4355,
+     4357
+    ]
+   ]
+  },
+  {
+   "id": "1683~173",
+   "unit": "C.6.3",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “wäre”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "zwar weg/ aber sein Geist wäre noch zurück blieben. So daß",
+   "otherPassage": "zwar weg/ aber sein Geist noch zurück blieben. So daß",
+   "otherPages": "1683, p. 487; 1684, p. 487",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n522/mode/1up",
+   "at": [
+    [
+     "t",
+     1582,
+     1586
+    ]
+   ]
+  },
+  {
+   "id": "1683~174",
+   "unit": "C.6.3",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “deswegen” for “hernach”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "berühmt worden; und gebrauchten sie hernach einen Bettel-Sack als ein sonderlich",
+   "otherPassage": "berühmt worden; und gebrauchten sie deswegen einen Bettel-Sack als ein sonderlich",
+   "otherPages": "1683, p. 489; 1684, p. 489",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n524/mode/1up",
+   "at": [
+    [
+     "t",
+     3795,
+     3802
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     3802,
+     " deswegen"
+    ]
+   ]
+  },
+  {
+   "id": "1683~175",
+   "unit": "C.6.4",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “solcher” for “dieser”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Rath durch/ man solte sich dieser Gelegenheit bedienen den Niederländern das",
+   "otherPassage": "Rath durch/ man solte sich solcher Gelegenheit bedienen den Niederländern das",
+   "otherPages": "1683, p. 490; 1684, p. 490",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n525/mode/1up",
+   "at": [
+    [
+     "t",
+     241,
+     247
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     247,
+     " solcher"
+    ]
+   ]
+  },
+  {
+   "id": "1683~176",
+   "unit": "C.6.9",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “schloß” for “machte”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "selbige nicht annehmen wolte. Jedoch machte sie ein genauer Bündnüs mit",
+   "otherPassage": "selbige nicht annehmen wolte. Jedoch schloß sie ein genauer Bündnüs mit",
+   "otherPages": "1683, p. 504; 1684, p. 504",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n539/mode/1up",
+   "at": [
+    [
+     "t",
+     803,
+     809
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     809,
+     " schloß"
+    ]
+   ]
+  },
+  {
+   "id": "1683~177",
+   "unit": "C.6.9",
+   "type": "added in 1683 and 1684",
+   "content": "1683 and 1684 add “den Hertzog von”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Folgendes Jahr versuchte Leycester vergeblich Parma von Sluys in Flandern",
+   "otherPassage": "Folgendes Jahr versuchte Leycester vergeblich den Hertzog von Parma von Sluys in Flandern",
+   "otherPages": "1683, p. 505; 1684, p. 505",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n540/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     2029,
+     " den Hertzog von"
+    ]
+   ]
+  },
+  {
+   "id": "1683~178",
+   "unit": "C.7.2",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Brun” for “Bern”. The OCR of both prints reads it. The Errata of 1682 ask for it (layer “Errata of 1682”, E58).",
+   "placed": true,
+   "passage": "Eydt befestigten; welcher datiret ist Bern den 7. Decembr. Anno 1320.",
+   "otherPassage": "Eydt befestigten; welcher datiret ist Brun den 7. Decembr. Anno 1320.",
+   "otherPages": "1683, p. 553; 1684, p. 553",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n588/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     1241,
+     " Brun"
+    ]
+   ]
+  },
+  {
+   "id": "1683~179",
+   "unit": "C.7.6",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “ihre” for “die”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "fierté ziemlich erloschen/ theils weil die andere Nationen ihre infanterie viel",
+   "otherPassage": "fierté ziemlich erloschen/ theils weil ihre andere Nationen ihre infanterie viel",
+   "otherPages": "1683, p. 559; 1684, p. 559",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n594/mode/1up",
+   "at": [
+    [
+     "t",
+     1748,
+     1751
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1751,
+     " ihre"
+    ]
+   ]
+  },
+  {
+   "id": "1683~180",
+   "unit": "C.8.1",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “dem”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "für sich besasse/ ohne von dem ältisten Bruder/ viel weniger von",
+   "otherPassage": "für sich besasse/ ohne von ältisten Bruder/ viel weniger von",
+   "otherPages": "1683, p. 566; 1684, p. 566",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n601/mode/1up",
+   "at": [
+    [
+     "t",
+     1501,
+     1504
+    ]
+   ]
+  },
+  {
+   "id": "1683~181",
+   "unit": "C.8.10",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “er” for “ihm”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "mitten in solchem Werck ward ihm von einem Münch in der",
+   "otherPassage": "mitten in solchem Werck ward er von einem Münch in der",
+   "otherPages": "1683, p. 588; 1684, p. 588",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n623/mode/1up",
+   "at": [
+    [
+     "t",
+     483,
+     486
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     486,
+     " er"
+    ]
+   ]
+  },
+  {
+   "id": "1683~182",
+   "unit": "C.8.13",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “solte”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "zum Käyser kommen war/ länger solte in Verhaft seyn. Gieng darneben",
+   "otherPassage": "zum Käyser kommen war/ länger in Verhaft seyn. Gieng darneben",
+   "otherPages": "1683, p. 596; 1684, p. 596",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n631/mode/1up",
+   "at": [
+    [
+     "t",
+     3407,
+     3412
+    ]
+   ]
+  },
+  {
+   "id": "1683~183",
+   "unit": "C.8.13",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “derhalben” for “darneben”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "solte in Verhaft seyn. Gieng darneben mit einer Armee so geschwind",
+   "otherPassage": "solte in Verhaft seyn. Gieng derhalben mit einer Armee so geschwind",
+   "otherPages": "1683, p. 596; 1684, p. 596",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n631/mode/1up",
+   "at": [
+    [
+     "t",
+     3436,
+     3444
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     3444,
+     " derhalben"
+    ]
+   ]
+  },
+  {
+   "id": "1683~184",
+   "unit": "C.8.15",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “das” for “der”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "auch Franckreich sich bearbeitete/ als der gar nicht gerne sahe/ daß",
+   "otherPassage": "auch Franckreich sich bearbeitete/ als das gar nicht gerne sahe/ daß",
+   "otherPages": "1683, p. 602; 1684, p. 602",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n637/mode/1up",
+   "at": [
+    [
+     "t",
+     1399,
+     1402
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1402,
+     " das"
+    ]
+   ]
+  },
+  {
+   "id": "1683~185",
+   "unit": "C.8.16",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “möchte”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "helffen/ oder eine unglückliche Action möchte den Nutz ihrer Victorien verderben.",
+   "otherPassage": "helffen/ oder eine unglückliche Action den Nutz ihrer Victorien verderben.",
+   "otherPages": "1683, p. 607; 1684, p. 607",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n642/mode/1up",
+   "at": [
+    [
+     "t",
+     3261,
+     3267
+    ]
+   ]
+  },
+  {
+   "id": "1683~186",
+   "unit": "C.8.17",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Brandenburg” for “Brandeburg”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "entstünde. Es beklagte sich auch Brandeburg/ daß seine Clevische Lande",
+   "otherPassage": "entstünde. Es beklagte sich auch Brandenburg/ daß seine Clevische Lande",
+   "otherPages": "1683, p. 609; 1684, p. 609",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n644/mode/1up",
+   "at": [
+    [
+     "t",
+     1439,
+     1449
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1449,
+     " Brandenburg"
+    ]
+   ]
+  },
+  {
+   "id": "1683~187",
+   "unit": "C.8.21",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “unterm Fuß brachte” for “untern Fußbrächte”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "verhindert/ daß keiner den andern untern Fußbrächte/ auch kein solch Vortheil",
+   "otherPassage": "verhindert/ daß keiner den andern unterm Fuß brachte/ auch kein solch Vortheil",
+   "otherPages": "1683, p. 617; 1684, p. 617",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n654/mode/1up",
+   "at": [
+    [
+     "t",
+     3064,
+     3081
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     3081,
+     " unterm Fuß brachte"
+    ]
+   ]
+  },
+  {
+   "id": "1683~188",
+   "unit": "C.8.21",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “und andern” for “uñ anderm”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Mittel könten ausgefunden werden diesem uñ anderm Unheil kräftig zubegegnen; so befinden",
+   "otherPassage": "Mittel könten ausgefunden werden diesem und andern Unheil kräftig zubegegnen; so befinden",
+   "otherPages": "1683, p. 619; 1684, p. 619",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n656/mode/1up",
+   "at": [
+    [
+     "t",
+     6226,
+     6235
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     6235,
+     " und andern"
+    ]
+   ]
+  },
+  {
+   "id": "1683~189",
+   "unit": "C.8.22",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “es” for “er”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "seyn/ und Dennemarck zulassen/ daß er sich Meister von Hamburg und",
+   "otherPassage": "seyn/ und Dennemarck zulassen/ daß es sich Meister von Hamburg und",
+   "otherPages": "1683, p. 625; 1684, p. 625",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n662/mode/1up",
+   "at": [
+    [
+     "t",
+     3303,
+     3305
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     3305,
+     " es"
+    ]
+   ]
+  },
+  {
+   "id": "1683~190",
+   "unit": "C.8.4",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “auch”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Unruhen in Teutschland und Jtalien auch viel zu thun gemacht/ die",
+   "otherPassage": "Unruhen in Teutschland und Jtalien viel zu thun gemacht/ die",
+   "otherPages": "1683, p. 573; 1684, p. 573",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n608/mode/1up",
+   "at": [
+    [
+     "t",
+     312,
+     316
+    ]
+   ]
+  },
+  {
+   "id": "1683~191",
+   "unit": "C.8.4",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “auch”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "glücklich gestillet. Es ließ ihm auch Rudolf der letzte König von",
+   "otherPassage": "glücklich gestillet. Es ließ ihm Rudolf der letzte König von",
+   "otherPages": "1683, p. 573; 1684, p. 573",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n608/mode/1up",
+   "at": [
+    [
+     "t",
+     384,
+     388
+    ]
+   ]
+  },
+  {
+   "id": "1683~192",
+   "unit": "C.8.4",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “auch”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "starb/ selbiges Reich/ welches er auch eingenommen/ und mit Teutschland verknüpffet/",
+   "otherPassage": "starb/ selbiges Reich/ welches er eingenommen/ und mit Teutschland verknüpffet/",
+   "otherPages": "1683, p. 573; 1684, p. 573",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n608/mode/1up",
+   "at": [
+    [
+     "t",
+     488,
+     492
+    ]
+   ]
+  },
+  {
+   "id": "1683~193",
+   "unit": "C.8.5",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “sehr”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "geschwächet/ der Päbste Macht hingegen sehr vermehret worden. Dieser Keyser starb",
+   "otherPassage": "geschwächet/ der Päbste Macht hingegen vermehret worden. Dieser Keyser starb",
+   "otherPages": "1683, p. 578; 1684, p. 578",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n613/mode/1up",
+   "at": [
+    [
+     "t",
+     1120,
+     1124
+    ]
+   ]
+  },
+  {
+   "id": "1683~194",
+   "unit": "C.8.6",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “zum” for “zu”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Ruhe setzte/ darnach auch Jtalien zu Gehorsam brachte; welches doch nicht",
+   "otherPassage": "Ruhe setzte/ darnach auch Jtalien zum Gehorsam brachte; welches doch nicht",
+   "otherPages": "1683, p. 579; 1684, p. 579",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n614/mode/1up",
+   "at": [
+    [
+     "t",
+     178,
+     180
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     180,
+     " zum"
+    ]
+   ]
+  },
+  {
+   "id": "1683~195",
+   "unit": "C.8.9",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “Brandenburg” for “Brandeburg”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Sachsen/ und Otto Marggraf zu Brandeburg verheyrathet. Nach dem Todt Marggraf",
+   "otherPassage": "Sachsen/ und Otto Marggraf zu Brandenburg verheyrathet. Nach dem Todt Marggraf",
+   "otherPages": "1683, p. 585; 1684, p. 585",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n620/mode/1up",
+   "at": [
+    [
+     "t",
+     356,
+     366
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     366,
+     " Brandenburg"
+    ]
+   ]
+  },
+  {
+   "id": "1683~196",
+   "unit": "C.8.9",
+   "type": "added in 1683 and 1684",
+   "content": "1683 and 1684 add “Ertz”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Rheinstrom ankommen war/ ruffte der Bischoff von Mäyntz etzliche Churfürsten",
+   "otherPassage": "Rheinstrom ankommen war/ ruffte der Ertz Bischoff von Mäyntz etzliche Churfürsten",
+   "otherPages": "1683, p. 587; 1684, p. 587",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n622/mode/1up",
+   "otherReadings": [
+    [
+     "t",
+     2464,
+     " Ertz"
+    ]
+   ]
+  },
+  {
+   "id": "1683~197",
+   "unit": "C.9.1",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “soll dem” for “sol der”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "König der Wandaln genennet. Gotricus sol der Sachsen König Witikind grosse Hülffe",
+   "otherPassage": "König der Wandaln genennet. Gotricus soll dem Sachsen König Witikind grosse Hülffe",
+   "otherPages": "1683, p. 629; 1684, p. 629",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n666/mode/1up",
+   "at": [
+    [
+     "t",
+     912,
+     919
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     919,
+     " soll dem"
+    ]
+   ]
+  },
+  {
+   "id": "1683~198",
+   "unit": "C.9.3",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “im” for “un”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "die Geistlichen/ wie man meynt/ un Sacrament mit Gift vergeben/ Anno",
+   "otherPassage": "die Geistlichen/ wie man meynt/ im Sacrament mit Gift vergeben/ Anno",
+   "otherPages": "1683, p. 634; 1684, p. 634",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n671/mode/1up",
+   "at": [
+    [
+     "t",
+     840,
+     842
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     842,
+     " im"
+    ]
+   ]
+  },
+  {
+   "id": "1683~199",
+   "unit": "C.9.4",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “und” for “welche”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "zum Mitgenossen des Reichs zufügete/ welche bald mit König Alberto von",
+   "otherPassage": "zum Mitgenossen des Reichs zufügete/ und bald mit König Alberto von",
+   "otherPages": "1683, p. 636; 1684, p. 636",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n673/mode/1up",
+   "at": [
+    [
+     "t",
+     1198,
+     1204
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     1204,
+     " und"
+    ]
+   ]
+  },
+  {
+   "id": "1683~200",
+   "unit": "C.9.6",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “beystehen” for “beyhen”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "ihm mit Nachdruck nicht konte beyhen. Endlich kam er selbst",
+   "otherPassage": "ihm mit Nachdruck nicht konte beystehen. Endlich kam er selbst",
+   "otherPages": "1683, p. 643; 1684, p. 643",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n680/mode/1up",
+   "at": [
+    [
+     "t",
+     2358,
+     2364
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2364,
+     " beystehen"
+    ]
+   ]
+  },
+  {
+   "id": "1683~201",
+   "unit": "C.9.9",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “kahm” for “langete”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Truppen: fuhr darauf fort/ und langete über Langeland/ Laland und Falster",
+   "otherPassage": "Truppen: fuhr darauf fort/ und kahm über Langeland/ Laland und Falster",
+   "otherPages": "1683, p. 647; 1684, p. 647",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n684/mode/1up",
+   "at": [
+    [
+     "t",
+     543,
+     550
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     550,
+     " kahm"
+    ]
+   ]
+  },
+  {
+   "id": "1683~202",
+   "unit": "Vorr",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “dem habe” for “dem hat”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Wissenschafft keinen Geschmack findet/ von dem hat man wenig oder keine Hoffnung",
+   "otherPassage": "Wissenschafft keinen Geschmack findet/ von dem habe man wenig oder keine Hoffnung",
+   "otherPages": "1683, p. 3; 1684, p. 1",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n22/mode/1up",
+   "at": [
+    [
+     "t",
+     533,
+     540
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     540,
+     " dem habe"
+    ]
+   ]
+  },
+  {
+   "id": "1683~203",
+   "unit": "Vorr",
+   "type": "changed in 1683 and 1684",
+   "content": "1683 and 1684 read “vor” for “für”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "Volscis geführet haben. Hingegen was für einen Vorschub es giebet/ wenn",
+   "otherPassage": "Volscis geführet haben. Hingegen was vor einen Vorschub es giebet/ wenn",
+   "otherPages": "1683, p. 5; 1684, p. 3",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n24/mode/1up",
+   "at": [
+    [
+     "t",
+     2019,
+     2022
+    ]
+   ],
+   "otherReadings": [
+    [
+     "t",
+     2022,
+     " vor"
+    ]
+   ]
+  },
+  {
+   "id": "1683~204",
+   "unit": "Vorr",
+   "type": "dropped in 1683 and 1684",
+   "content": "1683 and 1684 leave out “es”. The OCR of both prints reads it.",
+   "placed": true,
+   "passage": "in die Hände fallen/ der es so unvollkommen und impolt mir",
+   "otherPassage": "in die Hände fallen/ der so unvollkommen und impolt mir",
+   "otherPages": "1683, p. 6; 1684, p. 3",
+   "otherLink": "https://archive.org/details/10618375bsb/page/n25/mode/1up",
+   "at": [
+    [
+     "t",
+     2959,
+     2961
+    ]
+   ]
+  }
+ ]
+}

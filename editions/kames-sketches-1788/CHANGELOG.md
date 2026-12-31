@@ -2,6 +2,14 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.3 (2026-12-30)
+
+- Citation rows (`passes/additions.json`, step CG; `tools/transcription/cg_rows.py`): 22 rows labelled citation, in 22 units. Each is a place the edition names in another text of the collection, read against the cited unit and found to hold the point.
+- By table: Kames, *Elements of Criticism* (1785) 15; Tacitus 4; Caesar 2; Grotius, *De iure belli ac pacis* (1646) 1 (a new table).
+- Method: the citations were found and resolved by script (`tools/transcription/cg_extract.py`, `cg_targets.py`, `cg_sources.py`). Claude Sonnet read each against the citing passage and the cited unit; Claude Opus read a third of them again, and the cases Claude Sonnet called unsure (`CG_CHECK_PROMPT.md`, `CG_CHECK_PROMPT_R2.md`, `CG_CHECK_PROMPT_FULL.md`). A row stands only where the last reading found that the unit holds the point. `passage` is the reader's citing passage, found in the unit (in the note of the citation, or in the text it is called from); `source` is the reader's words from the cited unit. `toUnit`, for a table against an edition, is the cited unit.
+- Left out: a citation whose place a row of the table already holds, and a second citation of the same place in the same part of a unit.
+- New source families in `edition.json`: Grotius (G).
+
 ## 1.2 (2026-12-30)
 
 - Harris's items: Claude Opus read on whole pages of the Edinburgh prints of 1774 and 1778 (the ECCO films) the 29 items that the screen of the OCR did not confirm; five were read again on further pages of 1778. What the pages show is added to content ("Read on the page images", HREAD in `ksk_data.py`). Harris's note stays as he wrote it.

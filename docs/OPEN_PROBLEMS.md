@@ -2,7 +2,7 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
-## Pufendorf, *De jure naturae et gentium* (rank 42, version 1.3, 2026-12-28)
+## Pufendorf, *De jure naturae et gentium* (rank 42, version 1.4, 2026-12-30)
 
 - (Closed 2026-12-28, version 1.3) The English layer's Latin spans were carried over the slips by script. I.3.11, IV.8.11 and V.4.7 are now split afresh on the corrected Latin and aligned again; 13 flags were carried to their new groups by their quotes. Every flag quotes Latin that stands in its pair.
 - Frankfurt 1694 is not checked. Simons calls it revised by the author. No scan is reachable here.
@@ -36,7 +36,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Units with n "0" in a section (XIII.4.0, XIII.6.0) are cited "sect. 4, § 0" and labelled "XIII.4 § 0": the division's `unitLabel` and `cite` have no form for text before § 1.
 - Transcription: the flags quote two word breaks left in the Latin, "consuetu dini" (*De legibus* VII.4.7) and "RegioDo minio" (*Defensio fidei* III.23.9). Others of the kind may remain.
 
-## Pufendorf, *Jus feciale divinum* 1695 (version 1.1, 2026-12-23)
+## Pufendorf, *Jus feciale divinum* 1695 (version 1.3, 2026-12-30)
 
 - The English layer is Dorrington's translation (1703) as Liberty Fund prints it (OLL XML). No keyed text of Dorrington exists. The XML was checked against a Tesseract OCR of the ECCO film, not against a transcription. 8 slips were set right on the images. About 1,200 single-reading OCR differences (inserts, deletes, near-identical words) were not read, so one-letter and punctuation slips may remain. Liberty Fund's silent changes of Bible references, § labels and capitals stay.
 - The 1703 page breaks are placed from the OCR of the first lines of each page. 82 of 365 were read on the images: 76 exact, 6 one word off. The print misnumbers p. 255 (245), p. 308 (208) and pp. 338–351 (the inner forme of the sheet pp. 337–352, one too low). The English page markers take digits only, so the layer counts the pages in order and the misprints are listed in `provenance/english_dorrington.json`. Leaf 221 (p. 202) may print "203".
@@ -44,7 +44,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The alignment is by machine. Dorrington leaves out clauses and lists of Bible references (S.37, S.41, S.46, S.77, Epitome entries 17, 22, 51, 70); their Latin has no English.
 - 279 translation flags, read twice (Claude Sonnet, then Claude Opus, 2026-12-24): 163 kept, 71 revised, 45 dropped. 234 remain. The 38 omission flags and the 27 of severity 3 of the first reading were checked against the alignment; 35 omission flags and 16 of severity 3 remain. Three flags of severity 3 mark English that reverses the Latin (S.54, S.77, S.79). The 1703 print has the same words.
 
-## Mackintosh, *Vindiciae Gallicae* 1791, *Letter to Pitt* 1792, *Discourse* 1799, *State of France* 1815 (versions 1.2, 1.1, 1.2 and 1.1, 2026-12-30)
+## Mackintosh, *Vindiciae Gallicae* 1791, *Letter to Pitt* 1792, *Discourse* 1799, *State of France* 1815 (versions 1.2, 1.1, 1.3 and 1.1, 2026-12-30)
 
 - One Liberty Fund volume is four editions, one per writing (reasons in `editions/mackintosh-vindiciae-1791/provenance/PLAN.md`). Winch's introduction and chronologies, which tie the four together, are not in the collection.
 - The Discourse is the second edition (1799), not the text Liberty Fund prints: that is the *Miscellaneous Works* (1846), revised by Mackintosh's son. The layer "1846 Works" gives the son's changes: 114 items, from Winch's keyed text checked on the OCR of 1846, with the places the OCR does not settle and a sample read by Claude Opus. The layer "1800 edition" gives the third edition as read on its one copy, the ECCO film: 190 changes of wording and 17 additions. Unsure: three marks in the Greek of note 23 (a comma after "ουν", the grave of "τὼν", a stray mark between "αυτην" and "ακριβειαν"), read as the layer has them by Claude Opus, who was not sure.
@@ -62,7 +62,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - 7 items "dropped in the 3rd edition" are single words that the 3rd lacks and the 1st and 2nd have ("But it may urged", S4.7; "of which he is member", S4.2; also S1.8, S1.61, S2.10, S5.1, S5.28). They may be misprints of the 3rd or slips of Winch's XML. They were not checked on the base film.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Principles of Equity* 1778 (version 1.2, 2026-12-29)
+## Kames, *Principles of Equity* 1778 (version 1.3, 2026-12-30)
 
 - The base is 1778 (Liberty Fund's copy text, Kames's last revision), not 1760 as the plan's row had it. No copy of 1760 was found. 1760 is present only as Lobban's notes and appendix report it. The contents of 1760 have no witness.
 - The variants layer has Lobban's 90 items and a collation of the ECCO-TCP keyed text of 1767 (3154 items, 2922 placed). The 1767 order is shown by "moved" items: the longest chain of the units' places, weighted by words; where two passages changed places, the shorter is called moved. Each item was looked up in the OCR of the 1767 and 1778 films. A random sample of 50 read on the 1767 film had no false item (at most about 6 per cent at 95 per cent confidence). Items without 1767 words (notes added, titles, the 47 units not found) were not sampled. 11 units that share only phrases with 1767 count as not found. 1760 is not compared.
@@ -75,7 +75,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The writers Kames cites most (Stair, Dirleton, Fountainhall, Voet, Bacon, the English reports) are not in the collection.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Sketches of the History of Man* 1788 (version 1.2, 2026-12-30)
+## Kames, *Sketches of the History of Man* 1788 (version 1.3, 2026-12-30)
 
 - The base is 1788 (Liberty Fund's copy text, the edition with Kames's last additions, published after his death), not 1774 as the plan's row had it. The variants layer has Harris's notes and a collation of the keyed text of 1774 (3901 items), dated by the OCR of 1778; 731 cannot be dated by the OCR and were not read. A Claude Opus sample of 50 items on the Edinburgh film of 1774 found no wrong words; at 3 the Dublin reprint differs in stops or spelling.
 - The collation's text of 1774 is the Dublin reprint (ECCO-TCP). Each difference was looked up in the OCR of two copies of the Edinburgh print, and 455 readings of the reprint only are left out. Harris's items were screened against the OCR of 1774 and 1778: 242 agree. Claude Opus read the other 29 on the page images; what the pages show is in content. At 5 the pages do not bear out Harris's type, or not in full (I7~1, II1~2, II8~8; II1~17 and I6~11 in part). These rest on one reader.
@@ -102,7 +102,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Kames's later books repeat passages of this one. Those passages are tables of `kames-sketches-1788` and `kames-equity-1778`, not of this edition.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Historical Law-Tracts* 1792 (version 1.2, 2026-12-30)
+## Kames, *Historical Law-Tracts* 1792 (version 1.3, 2026-12-30)
 
 - The base is 1792 (Liberty Fund's copy text, Kames's last revision), not 1758 as the plan's row had it. A collation of the keyed text of 1758 adds the differences of 1758 to Harris's notes (2181 items), dated by the OCR of 1761; 442 cannot be dated by the OCR and were not read. 1776 is present only as Harris's notes report it. The 14 places where the OCR of 1761 read a third wording are misreadings of the OCR. A Claude Opus sample of 50 items found 2 wrong, both by the "&" of the keyed text; the script now handles it.
 - No scan of 1776 was found. Harris's readings of 1776 are not checked.
@@ -114,7 +114,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The glosses were translated on the text before the last corrections and moved by script (`klt_glossfix.py`). They are not checked by hand.
 - `tools/link_editions.py` was not run.
 
-## Pufendorf, *De statu imperii Germanici* "Veronae" 1667 (version 1.2, 2026-12-24)
+## Pufendorf, *De statu imperii Germanici* "Veronae" 1667 (version 1.3, 2026-12-30)
 
 - The base is not the first printing. "Genevae, apud Petrum Columesium" 1667 (The Hague: Vlacq) was not reachable: archive.org has no copy, and MDZ, HathiTrust, Google Books and the Deutsche Digitale Bibliothek refuse this session. The Berlin printing ("Veronae, apud Franciscum Giulium" 1667) agrees with the first at the two places checked (III.2 "feudum", VIII.7 "sana"). Its place among the 1667 printings is not known.
 - VI.6 (p. 161): the print reads "liberalitate" under a blot (read twice on the image). The 1668 reprint, the German translation of 1667 and Bohun read "libertate". Kept as printed; probably a misprint.
@@ -155,7 +155,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The merge's source check dropped 35 gloss sources where Turnbull abbreviates the author. The converter puts them back by its own rule.
 - `tools/link_editions.py` was not run.
 
-## Millar, *An Historical View of the English Government* 1803 (version 1.1, 2026-12-28)
+## Millar, *An Historical View of the English Government* 1803 (version 1.2, 2026-12-30)
 
 - The base is 1803 (Liberty Fund's copy text), not 1787 as the plan's row had it. Books I and II stand in the form of 1803. The readings of 1787 and 1790 are a variants layer (`changes-1787-1790`, 279 items), found by a collation of the OCR and read on the page images. Not in it: places where neither print's OCR differs from the text, differences the rules set aside as OCR noise (about 6,000 places, not scanned by eye), and differences of more than twelve words. Capitals, punctuation, italics and word division are not compared. 1787 and 1790 share one layer; the card names the print. 18 items give 1787's wording for a longer 1803 passage; some of these readings cover only part of the span (II.1.66).
 - The text is Phillips and Smith's (OLL XML), checked against the OCR of two copies of 1803. Only the places where both OCRs agree against the text, and the readers' proposals, were read on the images. A slip that the OCR of either copy shares stays.
@@ -176,14 +176,17 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The Greek (Herodotus, Aristotle, Homer) is printed with few or faulty accents, and is kept as printed.
 - `tools/link_editions.py` was not run.
 
-## Pufendorf, *Einleitung zu der Historie der vornehmsten Reiche und Staaten* 1682 (version 1.0, 2026-12-22)
+## Pufendorf, *Einleitung zu der Historie der vornehmsten Reiche und Staaten* 1682 (version 1.1, 2026-12-30)
 
 - The licence: the TEI header of the DTA text (2025-02-28) gives CC BY-SA 4.0; the DTA's OAI record for the same text gives CC BY-NC 3.0. The edition follows the TEI header and distributes the text and the page transcription under CC BY-SA 4.0. The collection is for non-commercial academic use, which the NC licence also allows. The DTA was not asked.
-- The 1684 edition ("zum andern mal gedruckt und verbessert") was not collated. Its OCR (archive.org 11246842bsb) runs page for page with 1682, and a screen of it finds no events of 1683 or 1684. The revision, if any, is not identified. A collation needs the 1684 images.
+- The prints of 1683 (BSB Eur. 612) and 1684 are two new settings, page for page with 1682, of one revised text: words, names and facts changed, most of the Errata applied. The plan's first account of the 1684 print (provenance/PLAN.md, step 0, item 2) and Seidler's report of no difference hold for omissions and additions of passages only, not for wording. The layer "1683 and 1684 editions" has 204 items where the OCR of both prints agrees. Not read: 251 places where the two OCRs disagree or one fails, and 16 figures. Not compared: 8,020 places where one print differs, the side notes, and spelling.
 - Three §§ are numbered wrong in the print: "§. 1." for II § 12 (C.2.12), "§. 12." for VIII § 17 (C.8.17), "§. 19." for XII § 16 (C.12.16). The ids follow the sequence; the text keeps the print. Six page numbers are misprinted (142 for 242, 282 for 382, 578 for 575, 566 for 596, 790 for 799, 790 for 816); the edition gives "142 [242]".
-- The side notes come from the DTA. The second reading replaced the notes of 137 pages. Elsewhere some notes keep a space where the DTA lost a line-end hyphen ("deß mensch lichen"). The notes stand as the margin text of their §, joined with " | "; their lines are kept only in the page files.
-- The English layer leaves out Crull's dedication and his chapter XIII (Sweden), which have no German counterpart. Seidler's marks were removed by script. The alignment is by machine, and no translation flags were set.
-- The Errata are not applied. The Register keeps the DTA's spacing ("Bauren-Kriegin Teutschland").
+- The side notes come from the DTA. The second reading replaced the notes of 137 pages. 17 line ends without a hyphen were read on the images and joined (`tools/transcription/pei_fix.py`); two of them are not sure (scans 31, 551). The notes stand as the margin text of their §, joined with " | "; their lines are kept only in the page files.
+- The English layer leaves out Crull's dedication and his chapter XIII (Sweden), which have no German counterpart. Seidler's marks were removed by script. The alignment is by machine. 1,242 translation flags: Claude Opus checked those of severity 3; the 1,149 of severity 1 and 2 have one reader. Crull may follow the revised text of 1683 and 1684; 12 flags on changed words say so, and the places not read may hide more.
+- The Errata stand as the layer "Errata of 1682". At 3 (pp. 300, 317, 389) this copy prints the right reading; the BSB copy of 1682 reads "Pomingo" at p. 300, perhaps a correction made during the press run. The script's placements were not read on the images.
+- The English layer follows Seidler's text, which misreads the 1695 print at least once: "of no final consequence" (C.3.9), where 1695 reads "of no ſmall conſequence" (EEBO-TCP A56253).
+- Two gaps of the transcription are filled in 1683 and 1684 but not read on the 1682 images: "Tha[?]en" (Vorr, "Thaten") and "d[?]" (C.1.11, "da"). Seven suspect forms of the transcription were not read (Niederläd, bereden, we[?], Partey, Eunvohner, emblösset, weñ).
+- The 172 items of "1683 and 1684 editions" taken from the OCR alone rest on both OCRs agreeing; only the sample before the rules were refined measured them (2 of 39 wrong). Items on an erratum give the 1683 words without a struck span (C.1.13 reads "Guth verbahret 1683 Gut verliehret").
 - `tools/link_editions.py` was not run.
 
 ## Collection (2026-12-23)
@@ -218,7 +221,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Four gloss source labels were dropped by the merge, where the note names the author in short ("Virg.", "HOR.") or not at all.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Essays on the Principles of Morality and Natural Religion* 1779 (version 1.2, 2026-12-30)
+## Kames, *Essays on the Principles of Morality and Natural Religion* 1779 (version 1.3, 2026-12-30)
 
 - The base is 1779 (Liberty Fund's copy text), not 1751 as the plan's row had it. A collation of the keyed text of 1751 adds the differences of 1751 to Moran's appendix (2242 items), dated by the OCR of 1758; 359 cannot be dated by the OCR and were not read. A Claude Opus sample of 50 items on the 1751 film found no error.
 - No copy of 1779 was found (archive.org has 1751 and 1758 only; HathiTrust and Google Books refuse this session). The XML could be checked only where Kames did not revise. A slip in a revised passage that the two readers missed stays.
@@ -229,7 +232,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Kames argues with Hume, Clarke, Wollaston, Butler, Locke and Shaftesbury; none of the works he uses is in the collection.
 - `tools/link_editions.py` was not run (see the entry below).
 
-## Fordyce, *Elements of Moral Philosophy* 1754 (version 1.0, 2026-12-22)
+## Fordyce, *Elements of Moral Philosophy* 1754 (version 1.1, 2026-12-30)
 
 - The text is Kennedy's (OLL XML), checked against the OCR of two copies. Only places where an OCR reads a real word against the text were read on the images; a slip that both OCRs miss stays.
 - B1.4.3: Kennedy prints "repelled by such as are salutary"; 1754 has "repel such are salutary". The print is restored, defective as it stands. The line between a printer's error corrected and a rewording restored is a judgement.
@@ -250,7 +253,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The 12 rows towards Turnbull's *Miracles* (8) and *Ancient Painting* (4) (version 1.1) are all the candidates Claude Opus kept. No error rate was measured.
 - `tools/link_editions.py` was not run (see the entry below).
 
-## Bayle, *Commentaire philosophique* 1686–1688 (version 1.0, 2026-12-22)
+## Bayle, *Commentaire philosophique* 1686–1688 (version 1.1, 2026-12-30)
 
 - The Toronto tome I repeats pp. 26–27 and lacks pp. 28–29. Those two pages come from the EEBO copy (microfilm, stained).
 - Letters lost in the gutter (Suplément pp. 74 and 366) and under a stain (tome II p. 255) come from the edition of Rotterdam 1713. It is posthumous; the supplied letters rest on its agreement with the visible ones.
@@ -290,7 +293,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - 1640 misnumbers pp. 421–429 as 411–419 and pp. 520–529 as 510–519. The layer gives the printed number where the running heads show it; a few numbers next to these runs may be off by up to ten pages (leaf 453 is given p. 408, the print likely 418). The page links go to the right leaf.
 - `tools/link_editions.py` was not run (see the entry below). The `dating` header of the table against *De iure belli ac pacis* was set by `tools/source_dating.py` alone.
 
-## Thomasius, six essays on church and state, 1697–1725 (version 1.0, 2026-12-22; *An haeresis* 1.1, 2026-12-30)
+## Thomasius, six essays on church and state, 1697–1725 (version 1.0, 2026-12-22; *An haeresis* 1.2, *Mitteldingen* 1.1, 2026-12-30)
 
 - The *Mittel-Dingen* rests on the German of 1705. Liberty Fund's Essay 2 translates the Latin disputation *De jure principis circa adiaphora* (Halle 1695) with the German. No copy of the Latin is on archive.org; HathiTrust, Google Books and MDZ are closed to this session.
 - The German of *De crimine magiae* (1704) is not transcribed. The translators drew on it; their notes on the differences are left out with the other editors' notes. The German of *An haeresis* (no. III of the *Auserlesene und in Deutsch noch nie gedruckte Schriften*, Halle 1705, pp. 211–307) is a translation layer from version 1.1.
@@ -337,7 +340,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - On ten dark pages of the *Logic* film archive.org's OCR holds no words, so the shingle check says nothing there. Those pages rest on the two readings alone.
 - `tools/link_editions.py` was not run. Run now, it would also rewrite 26 older tables: it adds `toScore`; it drops 27 `toUnit` links that the passes set, all in the *System*'s tables against the *Inquiry* and the *Essay*; it changes 19 more in five tables (those two, Culverwell against Suárez, DIBP against *De jure praedae*, Thomasius against the *Elementorum*). The dating headers of the two new tables against the *Institutio* are set by the converter.
 
-## Hutcheson, *A System of Moral Philosophy* 1755 (version 1.1, 2026-12-16)
+## Hutcheson, *A System of Moral Philosophy* 1755 (version 1.2, 2026-12-30)
 
 - The base is the Liberty Fund text from its PDF, not a print. It was checked against the 1755 OCR (93.2% of the words match), not read word by word. The PDF text has no italics.
 - The manuscript readings are the editors'. They were not checked against Glasgow University Library MS Gen. 110.
@@ -365,7 +368,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Diss. § 41 says the canons of I.1 §§ 66-77 come from DJN I.5, but two have no counterpart in that chapter: § 72 (the error of a third) and § 75 (just and unjust fear). They may come from another chapter (fear in pacts is III.6); not searched.
 - The Digest, which Thomasius cites, was not compared. The collection holds Book I only.
 
-## Hutcheson, *Philosophiae moralis institutio compendiaria* 1745 (version 1.0, 2026-12-15)
+## Hutcheson, *Philosophiae moralis institutio compendiaria* 1745 (version 1.2, 2026-12-30)
 
 - The base is Turco's text from the OLL PDF, not a print. No scan of 1745 was found. The text was checked against the Dublin reprint of 1787 by OCR collation, not read word by word.
 - The 1742 readings are Turco's. They were not checked against a 1742 copy (Boston copy, archive.org philosophiaemora00hutc). Turco leaves most changes of style unmarked.
@@ -376,7 +379,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Reuse finds shared wording only. Hutcheson paraphrases Carmichael and Pufendorf more than he copies them; most of that debt is not in the tables.
 - Translation flags may mark places where the 1747 translator follows the 1742 Latin.
 
-## Carmichael, *Supplementa et observationes* 1724 (version 1.6, 2026-12-29)
+## Carmichael, *Supplementa et observationes* 1724 (version 1.7, 2026-12-30)
 
 - The 1724 print heads the observation on I.7 § 3 (the golden rule) "§ II.", so the edition keeps it under § 2 as its second observation. Silverthorne numbers it I.7.3.i. Moving it would change a note index that other layers may cite.
 - Silverthorne's numbers that do not match the Latin, read as: "[I.3.5.i]" in the chapter on parents and children = II.3.5 (1); the second "[II.2.4.i]" = II.2.4 (2); "[I.9.6.i and ii]" = one English text for I.9.6 (1) and (2). Thesis "XXXXVIII." of the OLL text is corrected to XXXVIII.
@@ -408,7 +411,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Divergences (version 1.4): 26, all against Grotius. 14 record one disagreement over I.1.10, the mark of a law of nature, each where Cumberland makes it. The §§ without English (the Dedication and the Alloquium) were not screened. Machine judgements, not checked by hand.
 - Lists regenerated by `python3 tools/transcription/jbp_open.py cumberland-de-legibus-1672`.
 
-## Heineccius, *Elementa iuris naturae et gentium* 1738 (version 1.4, 2026-12-29)
+## Heineccius, *Elementa iuris naturae et gentium* 1738 (version 1.5, 2026-12-30)
 
 - (Closed 2026-12-29, version 1.4.) The 6 marks of doubt were read on crops of the Getty and Naples copies and resolved (`tools/transcription/fix_hei38.py`). Under the ink blot of scan 147 the Naples copy reads "ſaeuiunt: non" and "inferunt". The Hebrew of scan 198 is read "שבועות"; at this resolution the print could also read שבעות.
 - (2026-12-29, version 1.4) The 16 glosses were read on the images of both copies. Six places had errors of the transcription, now corrected (I.100, I.116, I.238, I.257, I.357, II.129); in I.238 "δρα," was the catchword of p. 189. 11 are misprints of 1738 and stay as printed (I.35 only in the Getty copy). In I.293 the images do not settle "φερῶν" or "φερεῖν". List: `editions/heineccius-elementa-1738/provenance/open.json`, `greek` (the 11). The gloss of g134 still renders the misprint κλῆσιν literally; the note gives κτῆσιν.
@@ -459,7 +462,6 @@ Cases left open when an edition was finished. None has been worked on since. New
 - Two Hebrew words are misprinted in 1764 (I § 25 חרמשת, I § 27 דרמש) and stay as printed. The glosses give the intended forms.
 - The Latin and French glosses are by Claude Sonnet and have no second reader. Locke does not name the source of the Greek gloss at I § 6 (1 Peter 2.13); the source is given from own knowledge.
 - Divergences cover the First Treatise against Filmer only. The Second Treatise's answers to Filmer (chapter VI, of paternal power) are not screened.
-- `cg_lex.py` and `cg_sources.py` resolve citations of the *Two Treatises* to `locke-two-treatises-1690`, which is no longer a catalogue text.
 
 ## Sidney, *Discourses Concerning Government* 1698 (version 1.0, 2026-12-30)
 
@@ -511,7 +513,7 @@ Cases left open when an edition was finished. None has been worked on since. New
 - 11 continuations of notes the first items give as added are marked whole because no OCR of 1758 has them. No reader looked for them: Prelim.6 n1, I.50 n2, I.154 n3, I.242 n1, II.58 n1, II.64 n1, III.150 n1, III.155 n4, IV.101 n3, IV.124 n1, IV.125 n1.
 - `tools/convert_vattel_1773.py` was not run: the working edition is outside this repository. `tools/transcription/vat_1758.py mark` writes the record into its data.json. It was tested on stand-ins made from the viewer, in both numberings of the notes.
 
-## Vattel, *Essai sur le fondement du droit naturel* and *Dissertation* 1747, *Dialogue* 1765 (version 1.7, 2026-12-30)
+## Vattel, *Essai sur le fondement du droit naturel* and *Dissertation* 1747, *Dialogue* 1765 (version 1.8, 2026-12-30)
 
 - The layer "1863 reprint" compares 1747 with Pradier-Fodéré's reprint (Paris 1863), the text Liberty Fund's English translates. 1863 reprints the Paris text of 1838 (d'Hauterive; Hoffmanns 1835 and 1838). Whether Vattel revised the Essai after 1747 is not known, nor which print first made the changes. The texts of 1838 and the prints between 1747 and 1838 were not compared.
 - Three words of the base may be slips of the 1747 transcription: "présérer" (E.26), "disférens" (Diss.14) and "a plupart" (Diss.14; 1863 "La plupart"). The layer lists them as 1863 changes. They were not checked against a page image of 1747, because the PDF is not in `work/`. The Essai was compared with the Zürich copy, so "présérer" may be as printed.
@@ -521,6 +523,18 @@ Cases left open when an edition was finished. None has been worked on since. New
 - `tools/check_edition.js` reports 30 page mismatches and 5 HTML mismatches in Dial units (Dial.21, 26, 34, 44 and 48 open with a paragraph mark). They predate 1.7. `tools/check_all.sh` builds the data without the Amusemens, so it has no Dial units.
 - `tools/link_editions.py` was not run.
 
+## Burlamaqui, *Principes du droit politique* 1751 (version 1.4, 2026-12-30)
+
+- The 8 citation rows (step CG) point to the Latin Grotius and Pufendorf. Burlamaqui read them in Barbeyrac's French.
+
 ## Collection
 
 - (Closed 2026-12-14, `wolff-jus-gentium-1749` 1.4.) The two Wolff tables both numbered rows from 0: 344 duplicate ids. The *Institutiones* rows now have ids 2000–2343. A link that cited one of the old ids 0–343 for an *Institutiones* row now opens the Grotius row. The check had printed only its first 40 problems, all duplicates; it now counts each kind first. Behind the duplicates it found 807 viewer errors (fixed in `go()`) and 3 Vattel rows on a heading unit (removed, `vattel-1773` 1.20).
+- Citation graph (2026-12-30): 397 checked citation rows are written in 20 editions (step CG, `tools/transcription/cg_rows.py`). 168 more are checked but not written (`work/cite_graph/rows/`). Wolff *Jus gentium* 75: `work/mdz_jg_manifest.json` is missing, and a rerun of the converter drops the MDZ page numbers. Burlamaqui 1747 28 and Vattel 1773 15: the converters' source folders are not on this machine. Editions open in other jobs 50: Grotius DJBP 16, the Suárez editions 25, Millar *Ranks* 7, Bellarmine *De potestate* 2.
+- Citation graph: only the citations between editions (471) and a sample (398) of the full plan (1,511) are read. Most rows have one reader, Claude Sonnet: 220 of the 340 between editions. In the sample, Claude Opus read 132 again and gave the same verdict at 115.
+- `institutes-latin` (The Latin Library) numbers and merges the paragraphs of a title its own way (2.1 has pr–14; standard 2.1.39 is its 2.1.13). 62 citations of a numbered § resolve to the whole title.
+- `cicero-latin`: the *Tusculanae*, *De natura deorum* and *De inventione* mark sections only. 43 chapter citations are not placed.
+- `wolff-philosophia-practica-1738` is part 1 of the *Philosophia practica universalis*. 20 citations of parts 2 and 3 are not placed.
+- Not in the collection: the commentaries on the Roman law (Baldus, Bartolus, the Gloss and others; 77 citations, no row) and Tacitus's *Histories* (45).
+- Citation graph: Seneca's old chapter numbers (*De ira*) and letter numbers are not mapped. Ambrose's *De officiis* is in places read as Cicero's.
+- check_edition fails at HEAD, before the citation rows, for `pufendorf-de-statu-imperii-1667` (html of all 109 units) and `burlamaqui-droit-politique-1751` (chap, para, margin, html, citedBy and pages of the units; notes of P4.2.9), as for `vattel-essai-1747`.

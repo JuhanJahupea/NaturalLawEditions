@@ -45,7 +45,9 @@ for t in TEXTS:
 
 # ---------- reuse tables, provenance, catalogue ----------
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
-cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
+sys.path.insert(0, os.path.join(ROOT, 'tools', 'transcription')); import cg_tables
+TX, EXTRA = cg_tables.texts(ED, TX, EXTRA)   # the texts that only the citation rows name (passes/additions.json, step CG)
+cat_reuse, replaced = write_tables(ED, {}, TX, {}, cg_tables.DESCRIPTION, EXTRA)   # the description of a table with no pass: the citation rows
 import source_dating   # the dating header of this edition's own tables (tools/link_editions.py is not run: docs/OPEN_PROBLEMS.md)
 for c in cat_reuse:
     f = os.path.join(ROOT, c['path']); T = load(f)
@@ -57,8 +59,8 @@ entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'author
 used = {c['to'] for c in cat_reuse} | {d['text'] for d in div}
 update_catalogue(entry, [t for t in TX if t['id'] in used], cat_reuse)
 p = os.path.join(OUT, 'edition.json'); MAN = load(p)
-MAN['reuse'] = {'baseTag': 'Bayle', 'sourceLabel': 'source', 'families': [{'key': 'B', 'label': 'Bayle', 'color': '#2f5d50', 'dark': '#8fd1bd'},
-    {'key': 'Bb', 'label': 'Barbeyrac', 'color': '#8a5a00', 'dark': '#e3b65a'}, {'key': 'G', 'label': 'Grotius', 'color': '#2f6b4f', 'dark': '#7cc4a0'}]}
+MAN['reuse'] = {'baseTag': 'Bayle', 'sourceLabel': 'source', 'families': cg_tables.families(ED, [{'key': 'B', 'label': 'Bayle', 'color': '#2f5d50', 'dark': '#8fd1bd'},
+    {'key': 'Bb', 'label': 'Barbeyrac', 'color': '#8a5a00', 'dark': '#e3b65a'}, {'key': 'G', 'label': 'Grotius', 'color': '#2f6b4f', 'dark': '#7cc4a0'}])}   # and the families of the citation rows
 with open(p, 'w', encoding='utf-8') as f: json.dump(MAN, f, ensure_ascii=False, indent=1); f.write('\n')
 print('units', len(X.units), dict(collections.Counter(u['div'] for u in X.units)), 'pb', sum(len(u.get('pb', [])) for u in X.units),
       'notes', sum(len(u.get('notes', [])) for u in X.units))
