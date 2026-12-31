@@ -51,7 +51,7 @@ def unit_head(s):
     rec['pages'] = [{k: p[k] for k in ('vol', 'scan', 'printed', 'leaf') if k in p} for p in s['pages']]
     return rec
 
-VERSION = ('1.2', '2026-12-29')        # the edition's version and date (CHANGELOG.md); keq_edition.py keeps them
+VERSION = ('1.3', '2026-12-30')        # the edition's version and date (CHANGELOG.md); keq_edition.py keeps them
 OLD_TITLE = 'reading of 1760 or 1767'   # the layer's otherTitle: the title of the struck-through words of 1767 in data.json
 X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'], OLD_TITLE)
 write_text(ED, titles, X.units)
@@ -142,7 +142,9 @@ dump(LAYER, os.path.join(OUT, 'layers', 'editions.json'))
 
 # ---------- reuse tables, provenance, catalogue ----------
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
-cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
+sys.path.insert(0, os.path.join(ROOT, 'tools', 'transcription')); import cg_tables
+TX, EXTRA = cg_tables.texts(ED, TX, EXTRA)   # the texts that only the citation rows name (passes/additions.json, step CG)
+cat_reuse, replaced = write_tables(ED, {}, TX, {}, cg_tables.DESCRIPTION, EXTRA)   # the description of a table with no pass: the citation rows
 import source_dating   # the dating header of this edition's own tables (tools/link_editions.py is not run: docs/OPEN_PROBLEMS.md)
 for c in cat_reuse:
     f = os.path.join(ROOT, c['path']); T = load(f)
@@ -156,7 +158,7 @@ entry = {'id': ED, 'path': 'editions/%s/' % ED, 'author': MAN['author'], 'author
 used = {c['to'] for c in cat_reuse}
 update_catalogue(entry, [t for t in TX if t['id'] in used], cat_reuse)
 p = os.path.join(OUT, 'edition.json'); MAN = load(p)
-MAN['reuse'] = {'baseTag': 'Kames', 'sourceLabel': 'source', 'families': FAMILIES}
+MAN['reuse'] = {'baseTag': 'Kames', 'sourceLabel': 'source', 'families': cg_tables.families(ED, FAMILIES)}   # and the families of the citation rows
 lay = [l for l in MAN.get('layers', []) if l['id'] != 'editions']
 lay.insert(0, {'id': 'editions', 'file': 'layers/editions.json', 'kind': 'variants', 'label': '1760 and 1767 editions', 'default': False,
                'tooltip': "Readings of the first two editions (1760, 1767): Lobban's notes and the extracts of his appendix, and a "

@@ -2,6 +2,14 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.5 (2026-12-30)
+
+- Citation rows (`passes/additions.json`, step CG; `tools/transcription/cg_rows.py`): 44 rows labelled citation, in 39 units. Each is a place the edition names in another text of the collection, read against the cited unit and found to hold the point.
+- By table: Seneca 9; Cicero 6; the Digest 6 (a new table); Pufendorf, *De jure naturae et gentium* (1688) 4; Grotius, *De iure belli ac pacis* (1646) 4; Tacitus 3 (a new table); the Codex 3 (a new table); Marcus Aurelius, *The Meditations, tr. Hutcheson and Moor* (1742) 2 (a new table); Pufendorf, *De officio* (1673) 2; the Institutes 2 (a new table); Caesar 2 (a new table); Cumberland, *De legibus naturae* (1672) 1 (a new table).
+- Method: the citations were found and resolved by script (`tools/transcription/cg_extract.py`, `cg_targets.py`, `cg_sources.py`). Claude Sonnet read each against the citing passage and the cited unit; Claude Opus read a third of them again, and the cases Claude Sonnet called unsure (`CG_CHECK_PROMPT.md`, `CG_CHECK_PROMPT_R2.md`, `CG_CHECK_PROMPT_FULL.md`). A row stands only where the last reading found that the unit holds the point. `passage` is the reader's citing passage, found in the unit (in the note of the citation, or in the text it is called from); `source` is the reader's words from the cited unit. `toUnit`, for a table against an edition, is the cited unit.
+- Left out: a citation whose place a row of the table already holds, and a second citation of the same place in the same part of a unit.
+- New source families in `edition.json`: Marcus Aurelius (Au), Cumberland (Cu), Roman law (R), Tacitus and Caesar (A).
+
 ## 1.4 (2026-12-29)
 
 - Reuse against Pufendorf, *De iure naturae et gentium*, in the Latin of 1688 (`pufendorf-de-jure-naturae-1688`, version 1.3): a new table of 151 rows (63 match, 88 possible).

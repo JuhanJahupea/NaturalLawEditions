@@ -1,0 +1,65 @@
+{
+ "format": "nle-additions/1",
+ "edition": "thomasius-mitteldingen-1705",
+ "date": "2026-12-30",
+ "description": "Citation rows: places of other texts of the collection that the edition names and that hold the point it cites them for (step CG).",
+ "steps": {
+  "CG": "The citation graph (tools/transcription/cg_extract.py, cg_targets.py, cg_sources.py): the explicit citations of the edition, resolved to a unit of the cited text; each read by Claude Sonnet against the citing passage and the cited unit, a third and every unsure case read again by Claude Opus (CG_CHECK_PROMPT.md, CG_CHECK_PROMPT_FULL.md, CG_CHECK_PROMPT_R2.md); a row only where the last reading found that the unit holds the point (tools/transcription/cg_rows.py)"
+ },
+ "rows": [
+  {
+   "id": 100,
+   "table": "pufendorf-de-statu-imperii-1667",
+   "unit": "H.1.3",
+   "at": [
+    [
+     "t",
+     5858,
+     5954
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De statu imperii Germanici · 1667 (1667)",
+   "locus": "VIII.7",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "Lutherus und seine Gehülffen behielten einige Anstalten des äuserlichen Gottesdiensts/ damit sie",
+   "source": "Neque displicet inania quedam ceremoniarum, & aliquem publici cultus adparatum relicta, divertendis simpliciorum animis, quorum captum nudæ pietatis meditatio fere superat.",
+   "toUnit": "VIII.7",
+   "reason": "The text says the Lutherans kept some ceremonies to occupy simple people, which VIII.7 says.",
+   "links": [],
+   "citation": "Monzambano meinet Cap. 8. §. 7"
+  },
+  {
+   "id": 101,
+   "table": "pufendorf-de-jure-naturae-1688",
+   "unit": "H.1.4",
+   "at": [
+    [
+     "t",
+     1853,
+     2015
+    ]
+   ],
+   "family": "P",
+   "work": "Pufendorf, De jure naturae et gentium (1688)",
+   "locus": "I.3.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "wenn man eines jedweden Menschen Phantasey die Krafft eines Gesetzes zueignen wolte/ womit alle menschliche Verrichtungen in die höchste Unordnung gerathen würdeu",
+   "source": "quibuslibet hominum phantasiis vim legum tribuit, & summam confusionem negotiis humanis inducit",
+   "toUnit": "I.3.4",
+   "reason": "The text takes from I.3.4 that giving conscience its own power would make every fancy a law.",
+   "links": [],
+   "citation": "Pufendorff gar recht urtheilet de jur. natur. & Gent. lib. 1. c. 3. §. 4"
+  }
+ ]
+}

@@ -1,0 +1,599 @@
+{
+ "format": "nle-additions/1",
+ "edition": "kames-sketches-1788",
+ "date": "2026-12-30",
+ "description": "Citation rows: places of other texts of the collection that the edition names and that hold the point it cites them for (step CG).",
+ "steps": {
+  "CG": "The citation graph (tools/transcription/cg_extract.py, cg_targets.py, cg_sources.py): the explicit citations of the edition, resolved to a unit of the cited text; each read by Claude Sonnet against the citing passage and the cited unit, a third and every unsure case read again by Claude Opus (CG_CHECK_PROMPT.md, CG_CHECK_PROMPT_FULL.md, CG_CHECK_PROMPT_R2.md); a row only where the last reading found that the unit holds the point (tools/transcription/cg_rows.py)"
+ },
+ "rows": [
+  {
+   "id": 9100,
+   "table": "kames-criticism-1785",
+   "unit": "PD.2",
+   "at": [
+    [
+     "t",
+     873,
+     1029
+    ]
+   ],
+   "family": "K",
+   "work": "Kames, Elements of Criticism (1762; the edition of 1785)",
+   "locus": "C25.7",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "we are endued with an innate conviction, that each kind has properties peculiar to itself; and that these properties belong to every individual of the kind.",
+   "source": "We have a sense or conviction of a common nature, not only in our own species, but in every species of animals: and our conviction is verified by experience",
+   "toUnit": "C25.7",
+   "reason": "The innate conviction that each kind of animal has a common nature shared by every individual of the kind. C25.7 states the conviction of a common nature in every species of animals and the uniformity among creatures of the same kind.",
+   "links": [],
+   "citation": "Elements of Criticism, vol. 2. p. 490"
+  },
+  {
+   "id": 9101,
+   "table": "kames-criticism-1785",
+   "unit": "I4.2.1",
+   "at": [
+    [
+     "t",
+     167,
+     416
+    ]
+   ],
+   "family": "K",
+   "work": "Kames, Elements of Criticism (1762; the edition of 1785)",
+   "locus": "C2.p2.11",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "CG",
+   "passage": "Perfection in the moral sense consists in perceiving the minutest differences between right and wrong: perfection in taste consists in perceiving the minutest differences between beauty and deformity; and such perfection is termed delicacy of taste.",
+   "source": "Should an author of such a taste attempt to describe all those varieties in pleasant and painful emotions which he himself feels",
+   "toUnit": "C2.p2.11",
+   "reason": "Taste as a sense that perceives fine differences in feeling, whose perfection is delicacy of taste. C2.p2.10 and C2.p2.11 treat a refined taste that feels the many fine variations of pleasure and pain, but the end of C2.p2.10, where that taste is described, is cut.",
+   "links": [],
+   "citation": "Elements of Criticism, vol. 1. p. 112"
+  },
+  {
+   "id": 9102,
+   "table": "kames-criticism-1785",
+   "unit": "I4.2.4",
+   "at": [
+    [
+     "t",
+     536,
+     694
+    ]
+   ],
+   "family": "K",
+   "work": "Kames, Elements of Criticism (1762; the edition of 1785)",
+   "locus": "C2.p5.11",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "CG",
+   "passage": "The more supernatural the facts related are, the more is wonder raised; and in proportion to the degree of wonder, is the tendency to belief among the vulgar.",
+   "source": "That easiness of belief with respect to wonders and prodigies, even the most absurd and ridiculous, is a strange phenomenon",
+   "toUnit": "C2.p5.11",
+   "reason": "Wonder raised by strange and supernatural events, and the vulgar's readiness to believe them. C2.p5.11 treats how easily people believe wonders and prodigies, even the most absurd.",
+   "links": [],
+   "citation": "Elements of Criticism, vol. 1. p. 163"
+  },
+  {
+   "id": 9103,
+   "table": "kames-criticism-1785",
+   "unit": "I4.2.5",
+   "at": [
+    [
+     "t",
+     117,
+     330
+    ]
+   ],
+   "family": "K",
+   "work": "Kames, Elements of Criticism (1762; the edition of 1785)",
+   "locus": "C19.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "a remaining bias, however, for wonder paved the way to bombast language, turgid similes, and forced metaphors. The Song of Solomon, and many other Asiatic compositions, afford examples without end of such figures.",
+   "source": "Thus, in the early poems of every nation, we find metaphors and similes founded on slight and distant resemblances, which, losing their grace with their novelty, wear gradually out of repute",
+   "toUnit": "C19.3",
+   "reason": "In early writing, figures are carried to extravagance, for example the similes of the Song of Solomon. C19.3 says that early nations carry similes and metaphors beyond moderation and quotes the Song of Solomon; the second page, p. 284, probably holds the specimen of metaphors and is not shown.",
+   "links": [],
+   "citation": "Elements of Criticism, vol. 2. pp. 184. 284"
+  },
+  {
+   "id": 9104,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "I6.13",
+   "at": [
+    [
+     "t",
+     201,
+     344
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.5.9",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "St. Augustin and other fathers admit, that polygamy is not prohibited by the law of nature; and the learned Grotius professes the same opinion.",
+   "source": "Nec aliud ut conjugium subsistat natura videtur requirere, sed nec divina lex amplius videtur exegisse ante Euangelii propagationem.",
+   "toUnit": "II.5.9",
+   "reason": "Grotius's view that the law of nature does not forbid polygamy. II.5.9 holds that neither nature nor divine law before the Gospel required one wife, and its note quotes Augustine on the blameless custom of several wives.",
+   "links": [],
+   "citation": "De jure belli ac pacis, lib. 2. cap. 5. § 9"
+  },
+  {
+   "id": 9105,
+   "table": "kames-criticism-1785",
+   "unit": "II1.15",
+   "at": [
+    [
+     "t",
+     457,
+     597
+    ]
+   ],
+   "family": "K",
+   "work": "Kames, Elements of Criticism (1762; the edition of 1785)",
+   "locus": "C15.19",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "CG",
+   "passage": "fear, the first passion discovered in an infant, is raised by every new face; the infant shrinks and hides itself in the bosom of its nurse.",
+   "source": "an infant is remarkably affected with the passions of its nurse expressed on her countenance; a smile chears it, a frown makes it afraid: but fear cannot be without apprehending danger",
+   "toUnit": "C15.19",
+   "reason": "Fear appears very early in an infant, in its dealings with its nurse. C15.19 treats an infant's early fear and its sense of danger from its nurse's face; it does not speak of fear of strangers, so the match is only partial.",
+   "links": [],
+   "citation": "Elements of Criticism, Vol. i. p. 441"
+  },
+  {
+   "id": 9106,
+   "table": "kames-criticism-1785",
+   "unit": "II1.29",
+   "at": [
+    [
+     "t",
+     250,
+     456
+    ]
+   ],
+   "family": "K",
+   "work": "Kames, Elements of Criticism (1762; the edition of 1785)",
+   "locus": "C2.p4.26",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Opposite principles or passions cannot, at the same instant, be exerted upon the same object; but they may be exerted at the same instant upon different objects, and at different times upon the same object.",
+   "source": "When two such passions coexist in the same breast, the opposition of their aim prevents any sort of union; and accordingly, they are not felt otherwise than in succession",
+   "toUnit": "C2.p4.26",
+   "reason": "Opposite passions directed to the same object cannot be felt at the same instant, only one after the other. C2.p4.26 says that opposite passions toward the same object are felt only in succession.",
+   "links": [],
+   "citation": "Elements of Criticism, vol. 1. p. 143"
+  },
+  {
+   "id": 9107,
+   "table": "kames-criticism-1785",
+   "unit": "II1.36",
+   "at": [
+    [
+     "t",
+     243,
+     358
+    ]
+   ],
+   "family": "K",
+   "work": "Kames, Elements of Criticism (1762; the edition of 1785)",
+   "locus": "C9.16",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "Nature has, for wise purposes, impressed upon us a taste for variety: without it, life would be altogether insipid.",
+   "source": "Nature therefore, to secure a just distribution corresponding to the variety of human affairs, has made too great uniformity or too great variety in the course of perceptions, equally unpleasant",
+   "toUnit": "C9.16",
+   "reason": "Nature gave us a taste for variety, and too much uniformity is unpleasant. C9.16 gives the final cause of our taste for variety and says that too great uniformity is unpleasant.",
+   "links": [],
+   "citation": "Elements of Criticism, vol. 1. p. 320"
+  },
+  {
+   "id": 9108,
+   "table": "kames-criticism-1785",
+   "unit": "II7.3",
+   "at": [
+    [
+     "t",
+     0,
+     119
+    ]
+   ],
+   "family": "K",
+   "work": "Kames, Elements of Criticism (1762; the edition of 1785)",
+   "locus": "C2.p2.13",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "Social passions and affections, beside being much more agreeable than selfish, are those only which command our esteem.",
+   "source": "The social affections are conceived by all to be more refined than the selfish. Sympathy and humanity are universally esteemed the finest temper of mind",
+   "toUnit": "C2.p2.13",
+   "reason": "Social affections are more agreeable and more esteemed than selfish ones. C2.p2.13 ranks social affections above selfish ones as more refined and esteemed, and C2.p2.15 adds their advantage in pain.",
+   "links": [],
+   "citation": "Elements of Criticism, vol. 1. p. 113"
+  },
+  {
+   "id": 9109,
+   "table": "kames-criticism-1785",
+   "unit": "III1.2.20",
+   "at": [
+    [
+     "t",
+     94,
+     272
+    ]
+   ],
+   "family": "K",
+   "work": "Kames, Elements of Criticism (1762; the edition of 1785)",
+   "locus": "C2.p5.11",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "Any strange or unaccountable event rouses the attention, and enflames the mind: we suck it in greedily, wish it to be true, and believe it to be true upon the slightest evidence.",
+   "source": "That easiness of belief with respect to wonders and prodigies, even the most absurd and ridiculous, is a strange phenomenon",
+   "toUnit": "C2.p5.11",
+   "reason": "People are inclined to believe strange and wonderful events on the slightest evidence. C2.p5.11 treats how easily people believe wonders and prodigies, and C2.p5.9 how greedily they swallow news on slender evidence.",
+   "links": [],
+   "citation": "Elements of Criticism, vol. 1. p. 163"
+  },
+  {
+   "id": 9110,
+   "table": "kames-criticism-1785",
+   "unit": "III2.2.2",
+   "at": [
+    [
+     "t",
+     371,
+     466
+    ]
+   ],
+   "family": "K",
+   "work": "Kames, Elements of Criticism (1762; the edition of 1785)",
+   "locus": "C3.16",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Beauty and ugliness are qualities of the latter sort: they have no existence but when perceived",
+   "source": "Beauty therefore, which for its existence depends on the percipient as much as on the object perceived, cannot be an inherent property in either.",
+   "toUnit": "C3.16",
+   "reason": "Beauty is a secondary quality, which exists only when it is perceived. C3.16 applies the distinction of primary and secondary qualities and concludes that beauty depends on the percipient.",
+   "links": [],
+   "citation": "Elements of Criticism, vol. 1. p. 207"
+  },
+  {
+   "id": 9111,
+   "table": "kames-criticism-1785",
+   "unit": "III2.2.22",
+   "at": [
+    [
+     "t",
+     61,
+     257
+    ]
+   ],
+   "family": "K",
+   "work": "Kames, Elements of Criticism (1762; the edition of 1785)",
+   "locus": "C25.7",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "CG",
+   "passage": "Were there no standard of right and wrong for determining endless controversies about matters of interest, the strong would have recourse to force, the weak to cunning, and society would dissolve.",
+   "source": "This common nature is conceived to be a model or standard for each individual that belongs to the kind.",
+   "toUnit": "C25.7",
+   "reason": "The standard of right and wrong, grounded in our conviction of a common nature, and why society needs it. C25.7 sets out the conviction of a common nature as a standard and refers to the Essays for the standard of morals, but the final cause in society is not in the part shown.",
+   "links": [],
+   "citation": "Elements of Criticism, vol. 2. p. 490"
+  },
+  {
+   "id": 9112,
+   "table": "kames-criticism-1785",
+   "unit": "III2.3.11",
+   "at": [
+    [
+     "t",
+     765,
+     948
+    ]
+   ],
+   "family": "K",
+   "work": "Kames, Elements of Criticism (1762; the edition of 1785)",
+   "locus": "C2.p7.7",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "CG",
+   "passage": "a virtuous person in distress commands our pity: a vicious person in distress has much less influence; and if by vice he have brought on the distress, indignation is raised, not pity.",
+   "source": "An envious, a malicious, or a cruel action, being disagreeable, raiseth in the spectator the painful emotion of resentment, which frequently swells into a passion",
+   "toUnit": "C2.p7.7",
+   "reason": "A virtuous person in distress raises pity, but a vicious one raises indignation. C2.p7.7 says that wickedness raises indignation and a desire to punish; C2.p7.6, next to it, treats pity for persons in distress, the other half of the point.",
+   "links": [],
+   "citation": "Elements of Criticism, vol. 1. p. 187"
+  },
+  {
+   "id": 9113,
+   "table": "kames-criticism-1785",
+   "unit": "III3.3s1.1",
+   "at": [
+    [
+     "t",
+     810,
+     935
+    ]
+   ],
+   "family": "K",
+   "work": "Kames, Elements of Criticism (1762; the edition of 1785)",
+   "locus": "C2.p6.6",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "CG",
+   "passage": "for devotion is communicative, like joy or grief; and by mutual communication in a numerous assembly, is greatly invigorated.",
+   "source": "Grief as well as joy are infectious: the emotions they raise in a spectator resemble them perfectly. Fear is equally infectious",
+   "toUnit": "C2.p6.6",
+   "reason": "Devotion, like joy or grief, spreads from person to person and grows stronger in company. C2.p6.6 says that grief, joy and fear are infectious, and C2.p6.5 that emotions raised by actions resemble their cause.",
+   "links": [],
+   "citation": "Elements of Criticism, vol. 1. p. 180"
+  },
+  {
+   "id": 9114,
+   "table": "kames-criticism-1785",
+   "unit": "III3.3s2.8",
+   "at": [
+    [
+     "t",
+     815,
+     985
+    ]
+   ],
+   "family": "K",
+   "work": "Kames, Elements of Criticism (1762; the edition of 1785)",
+   "locus": "C25.11",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "CG",
+   "passage": "which for ages miserably afflicted the Christian church, and engendered the bitterest enmity, productive of destruction and slaughter among brethren of the same religion.",
+   "source": "No particular in human nature is more universal, than the uneasiness a man feels when in matters of importance his opinions are rejected by others",
+   "toUnit": "C25.11",
+   "reason": "Differences of opinion on matters of importance breed uneasiness and enmity, as in the religious controversies. C25.11 explains the aversion to those who differ in opinion on matters of moment; the note's sentence is not certain, since the end of the citing unit is cut.",
+   "links": [],
+   "citation": "Elements of Criticism, vol. 2. p. 493"
+  },
+  {
+   "id": 9115,
+   "table": "kames-criticism-1785",
+   "unit": "III3.3s2.34",
+   "at": [
+    [
+     "t",
+     393,
+     534
+    ]
+   ],
+   "family": "K",
+   "work": "Kames, Elements of Criticism (1762; the edition of 1785)",
+   "locus": "C25.11",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "every man thinks himself in the right, especially in matters of consequence; and, for that reason, he is happy to find others of his opinion.",
+   "source": "the pleasure we take in those who espouse the same principles and opinions with ourselves, as well as the aversion we have at those who differ from us",
+   "toUnit": "C25.11",
+   "reason": "Every man thinks himself in the right on matters of consequence and is glad to find others who share his opinion. C25.11 traces the pleasure in those who share our opinions on matters of moment to the conviction of a common standard.",
+   "links": [],
+   "citation": "Elements of Criticism, vol. 2. p. 493"
+  },
+  {
+   "id": 9116,
+   "table": "tacitus-latin",
+   "unit": "I4.2.26",
+   "at": [
+    [
+     "t",
+     62,
+     134
+    ]
+   ],
+   "family": "A",
+   "work": "Tacitus, Germania",
+   "locus": "2",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.98,
+   "status": "match",
+   "step": "CG",
+   "passage": "Tacitus says, that the songs of the German bards were their only annals.",
+   "source": "Celebrant carminibus antiquis, quod unum apud illos memoriae et annalium genus est",
+   "reason": "The songs of the German bards were their only annals. Tacitus says ancient songs were their only kind of record and annals.",
+   "links": [],
+   "citation": "De Moribus Germanorum, cap. 2"
+  },
+  {
+   "id": 9117,
+   "table": "caesar-latin",
+   "unit": "I6.31",
+   "at": [
+    [
+     "t",
+     1410,
+     1549
+    ]
+   ],
+   "family": "A",
+   "work": "Caesar, De bello Gallico VI",
+   "locus": "6 19",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.98,
+   "status": "match",
+   "step": "CG",
+   "passage": "Caesar says, “Viri quantas pecunias ab uxoribus dotis nomine acceperunt, tantas ex suis bonis, aestimatione facta, cum dotibus communicant.",
+   "source": "Viri, quantas pecunias ab uxoribus dotis nomine acceperunt, tantas ex suis bonis aestimatione facta cum dotibus communicant.",
+   "reason": "Source of Caesar's words that among the Gauls husbands put a sum equal to the dowry into a common fund. The words Kames quotes stand in BG 6.19.1-2.",
+   "links": [],
+   "citation": "Lib. 6. cap. 19. De bello Gallico"
+  },
+  {
+   "id": 9118,
+   "table": "tacitus-latin",
+   "unit": "I6.42",
+   "at": [
+    [
+     "t",
+     1341,
+     1448
+    ]
+   ],
+   "family": "A",
+   "work": "Tacitus, Germania",
+   "locus": "19",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.99,
+   "status": "match",
+   "step": "CG",
+   "passage": "An adulteress was deprived of her hair, expelled from her husband’s house, and whipped through the village.",
+   "source": "abscisis crinibus nudatam coram propinquis expellit domo maritus ac per omnem vicum verbere agit",
+   "reason": "Adultery was rare among the Germans and the adulteress was shorn, expelled and whipped. The unit states the rarity of adultery and this punishment.",
+   "links": [],
+   "citation": "De moribus Germanorum, Cap. 19"
+  },
+  {
+   "id": 9119,
+   "table": "caesar-latin",
+   "unit": "II1.17",
+   "at": [
+    [
+     "t",
+     1886,
+     1962
+    ]
+   ],
+   "family": "A",
+   "work": "Caesar, De bello Gallico VI",
+   "locus": "6 23",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.99,
+   "status": "match",
+   "step": "CG",
+   "passage": "Latrocinia nullam habent infamiam quae extra fines cujusque civitatis fiunt.",
+   "source": "Latrocinia nullam habent infamiam, quae extra fines cuiusque civitatis fiunt",
+   "reason": "The Germans held robbery outside their own state to be no disgrace. The quoted words stand in the unit.",
+   "links": [],
+   "citation": "Lib. 6. c. 23. de bello Gallico"
+  },
+  {
+   "id": 9120,
+   "table": "tacitus-latin",
+   "unit": "III3.2.7",
+   "at": [
+    [
+     "n0",
+     0,
+     53
+    ]
+   ],
+   "family": "A",
+   "work": "Tacitus, Germania",
+   "locus": "39",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "Regnator omnium Deus, caetera subjecta atque parentia",
+   "source": "ibi regnator omnium deus, cetera subiecta atque parentia.",
+   "reason": "The note gives the source of the Latin words on one god who rules all, with the rest subject to him. The quoted words stand in chapter 39.",
+   "links": [],
+   "citation": "de moribus Germanorum, cap. 39"
+  },
+  {
+   "id": 9121,
+   "table": "tacitus-latin",
+   "unit": "III3.3s1.22",
+   "at": [
+    [
+     "t",
+     0,
+     173
+    ]
+   ],
+   "family": "A",
+   "work": "Tacitus, Germania",
+   "locus": "9",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "The ancient Germans, a sober and sensible people, had no notion of representing their gods by statues, or of building temples to them. They worshipped in consecrated groves.",
+   "source": "Ceterum nec cohibere parietibus deos neque in ullam humani oris speciem adsimulare ex magnitudine caelestium arbitrantur: lucos ac nemora consecrant deorumque nominibus appellant",
+   "reason": "The Germans had no statues or temples of their gods and worshipped in sacred groves. Germania 9 says that the Germans neither shut their gods within walls nor give them human form, and that they consecrate groves.",
+   "links": [],
+   "citation": "De moribus Germanorum, cap. 9"
+  }
+ ]
+}

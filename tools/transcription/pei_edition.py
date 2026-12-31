@@ -1,6 +1,7 @@
 # pei_edition.py: write editions/pufendorf-einleitung-1682/edition.json for Pufendorf's Einleitung zu der Historie der
 # vornehmsten Reiche und Staaten (Frankfurt am Main 1682): the fixed fields below, the divisions, the go-to patterns and the
-# layers. An existing file keeps its version and date.
+# layers. The version and its date are set here (1.1, 2026-12-30: the layers of the changes of 1683 and 1684 and of the Errata,
+# the corrections of tools/transcription/pei_fix.py).
 import os, json
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ED = 'pufendorf-einleitung-1682'
@@ -8,7 +9,7 @@ PREFIX = 'Pufendorf, Einleitung zu der Historie der vornehmsten Reiche und Staat
 DTA = ('Deutsches Textarchiv, pufendorf_einleitung_1682 (https://www.deutschestextarchiv.de/pufendorf_einleitung_1682; DTAID 20463, '
        'urn:nbn:de:kobv:b4-20463-5)')
 ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII']
-E = {'format': 'nle-edition/1', 'id': ED, 'version': '1.0', 'changed': '2026-12-22',
+E = {'format': 'nle-edition/1', 'id': ED, 'version': '1.1', 'changed': '2026-12-30',
      'author': 'Samuel Pufendorf',
      'title': 'Einleitung zu der Historie der Vornehmsten Reiche und Staaten/ so itziger Zeit in Europa sich befinden',
      'short': 'Einleitung zu der Historie · 1682',
@@ -23,12 +24,15 @@ E = {'format': 'nle-edition/1', 'id': ED, 'version': '1.0', 'changed': '2026-12-
                  'note': 'The first edition. Page = scan − 30 from p. 1. Six page numbers are misprinted; the edition gives the printed '
                          'number with the right one after it ("142 [242]"). Three §§ carry a wrong number in the print: "§. 1." for § 12 '
                          'of chapter II (p. 109), "§. 12." for § 17 of chapter VIII (p. 608), "§. 19." for § 16 of chapter XII (p. 765); '
-                         'the units follow the sequence, the text keeps the print. The Errata are printed as a unit and not applied. '
+                         'the units follow the sequence, the text keeps the print. The Errata are printed as a unit; the layer "Errata of '
+                         '1682" sets each on the words it corrects, and the text keeps the print. The prints of 1683 and 1684 ("Zum '
+                         'andernmal gedruckt und verbessert") are compared in the layer "1683 and 1684 editions". '
                          'Page links open the DTA image of the page.'},
      'transcription': ('The Deutsches Textarchiv\'s double-keyed transcription of this copy (TEI of 2025-02-28), converted to page files '
                        '(texts/pufendorf-einleitung-1682/PEI82.json) and read again against the page images: Claude Sonnet listed the '
                        'differences on every page, Claude Opus decided each of them on the image; 226 corrections and 137 pages of side notes '
-                       'replaced, one correction by hand. Reading text with long s as s, line-end hyphens joined (a hyphen before a capital '
+                       'replaced, one correction by hand. Later checks corrected 17 side-note words divided at a line end, two Register '
+                       'entries run together and one word order (C.8.7), in tools/transcription/pei_fix.py. Reading text with long s as s, line-end hyphens joined (a hyphen before a capital '
                        'kept), no space before a comma, colon, semicolon, question or exclamation mark or before a virgule; spelling, '
                        'misprints, umlauts, tildes, "ꝛc." and italics as printed; roman type among Fraktur is not marked. Running heads, '
                        'signatures and catchwords are left out; headings stand as titles. Side notes stand as the unit\'s margin text. '
@@ -69,10 +73,19 @@ LAYERS = [{'id': 'english', 'file': 'layers/english.json', 'kind': 'translation'
            'toggle': False},
           {'id': 'glosses', 'file': 'layers/glosses.json', 'kind': 'glosses', 'label': 'Translations', 'default': True,
            'tooltip': 'English translations of the Latin and French phrases in the German. Dotted underline in the text: hover to read; '
-                      'the list follows each section.'}]
+                      'the list follows each section.'},
+          {'id': 'changes-1683', 'file': 'layers/changes-1683.json', 'kind': 'variants', 'label': '1683 and 1684 editions',
+           'default': False,
+           'tooltip': 'Where the revised prints of 1683 and 1684 read other words: found by the OCR of both prints, a sample read on '
+                      'the images. Struck through: the 1682 words they change or drop; after them, the words of 1683. Spelling is '
+                      'not compared.',
+           'tag': '1683', 'otherTag': '1683, 1684', 'baseTag': '1682', 'otherLinkLabel': '1683 page',
+           'otherTitle': 'reading of 1683 and 1684', 'otherLater': True},
+          {'id': 'corrections', 'file': 'layers/corrections.json', 'kind': 'variants', 'label': 'Errata of 1682', 'default': False,
+           'tooltip': 'The Errata printed at the end of the book, on the words they correct. The text keeps the print.',
+           'tag': 'Errata', 'otherTag': 'Errata', 'baseTag': '1682', 'otherLinkLabel': '', 'otherTitle': 'reading of the Errata'}]
 p = os.path.join(ROOT, 'editions', ED, 'edition.json')
 old = json.load(open(p)) if os.path.exists(p) else {}
-if old: E['version'], E['changed'] = old['version'], old['changed']
 E['reuse'] = old.get('reuse') or {'baseTag': 'Pufendorf', 'sourceLabel': 'source', 'families': []}
 E['viewer'] = VIEW; E['divisions'] = DIV
 E['layers'] = [l for l in LAYERS] + [l for l in old.get('layers', []) if l['id'] not in {x['id'] for x in LAYERS}]

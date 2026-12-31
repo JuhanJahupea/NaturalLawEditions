@@ -13,9 +13,13 @@
 #    colon, semicolon, question or exclamation mark or before a virgule, one space after; "ꝛc.", umlauts, tildes, the print's
 #    spelling and misprints and italics as printed; roman type among Fraktur not marked. Running heads, signatures and
 #    catchwords left out. The Register: a paragraph for each entry (a line that ends in a page number ends the entry).
+#  - Fixes: tools/transcription/pei_fix.py apply() on each page as it is read (17 side-note words divided at a line end without
+#    a hyphen, two Register entries run together, one word order in C.8.7).
 #  - Pages: printed page numbers; a wrong one with the right number after it ("142 [242]"); the unnumbered front matter by its
 #    scan in brackets ("[9]"). Links to the DTA's image of the page.
 import sys, os, re, json, glob, collections, html
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import pei_fix   # corrections the open problems settled (2026-12-30): side-note line ends, the Register's spaces, a word order
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = sys.argv[1]
 TID = 'pufendorf-einleitung-1682'
@@ -46,7 +50,7 @@ def pages():
     f = os.path.join(ROOT, 'texts', TID, VOL + '.json')
     P = json.load(open(f))['pages'] if os.path.exists(f) else \
         [json.load(open(x)) for x in sorted(glob.glob(os.path.join(ROOT, 'work', 'pufendorf_einleitung', 'tr', VOL, 's*.json')))]
-    return sorted(P, key=lambda p: int(p['scan']))
+    return [pei_fix.apply(p) for p in sorted(P, key=lambda p: int(p['scan']))]
 problems = []
 blocks = collections.OrderedDict(); titles = {}; margins = collections.defaultdict(list); order = []
 def printed_of(p):

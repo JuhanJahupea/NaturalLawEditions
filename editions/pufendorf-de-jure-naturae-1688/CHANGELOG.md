@@ -2,6 +2,14 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.4 (2026-12-30)
+
+- Citation rows (`passes/additions.json`, step CG; `tools/transcription/cg_rows.py`): 179 rows labelled citation, in 160 units. Each is a place the edition names in another text of the collection, read against the cited unit and found to hold the point.
+- By table: Grotius, *De iure belli ac pacis* (1646) 89; Cumberland, *De legibus naturae* (1672) 22; the Digest 20; Marcus Aurelius, *The Meditations, tr. Hutcheson and Moor* (1742) 16 (a new table); Seneca 13; the Codex 10; Tacitus 6 (a new table); the Institutes 2; Cicero 1.
+- Method: the citations were found and resolved by script (`tools/transcription/cg_extract.py`, `cg_targets.py`, `cg_sources.py`). Claude Sonnet read each against the citing passage and the cited unit; Claude Opus read a third of them again, and the cases Claude Sonnet called unsure (`CG_CHECK_PROMPT.md`, `CG_CHECK_PROMPT_R2.md`, `CG_CHECK_PROMPT_FULL.md`). A row stands only where the last reading found that the unit holds the point. `passage` is the reader's citing passage, found in the unit (in the note of the citation, or in the text it is called from); `source` is the reader's words from the cited unit. `toUnit`, for a table against an edition, is the cited unit.
+- Left out: a citation whose place a row of the table already holds, and a second citation of the same place in the same part of a unit.
+- New source families in `edition.json`: Marcus Aurelius (Au), Tacitus and Caesar (A).
+
 ## 1.3 (2026-12-28)
 
 - The 1684 changes (`layers/additions-1684.json`, layer "1684 changes", off by default). The layer marks the passages of this text that the first edition (Lund 1672) lacks: Pufendorf's additions of 1684, which the 1688 print reprints without marking them. Where the 1672 wording was read, the layer also gives it, struck through. Found by a collation of the text with the OCR of the Lund 1672 scan (archive.org samuelispufendor1672pufe, the Boston Public Library copy; `tools/transcription/djn_1672.py`). 1,561 items: 1,519 additions, 15 whole §§ added, 17 places where 1684 changed the wording of 1672, and 10 where it dropped words of 1672. The additions cover 356,317 letters.

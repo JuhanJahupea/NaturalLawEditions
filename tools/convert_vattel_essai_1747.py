@@ -92,7 +92,9 @@ KEEP_HEAD = ('toUnits', 'repeatsNote', 'dating'); KEEP_ROW = ('toUnit', 'toScore
 OLD_TABLES = {os.path.basename(f): load(f) for f in glob.glob(os.path.join(ROOT, 'reuse', ED + '__*.json'))}
 OLD_CAT = {c['path']: c for c in load(os.path.join(ROOT, 'catalogue.json'))['reuse'] if c['from'] == ED}
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
-cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
+sys.path.insert(0, os.path.join(ROOT, 'tools', 'transcription')); import cg_tables
+TX, EXTRA = cg_tables.texts(ED, TX, EXTRA)   # the texts that only the citation rows name (passes/additions.json, step CG)
+cat_reuse, replaced = write_tables(ED, {}, TX, {}, cg_tables.DESCRIPTION, EXTRA)   # the description of a table with no pass: the citation rows
 assert replaced == 0
 kept = collections.Counter()
 for c in cat_reuse:

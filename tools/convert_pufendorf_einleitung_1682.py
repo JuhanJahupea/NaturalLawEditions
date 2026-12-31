@@ -1,10 +1,12 @@
 # Convert Pufendorf's Einleitung zu der Historie der vornehmsten Reiche und Staaten (Frankfurt am Main 1682) into the collection
 # format (docs/FORMAT.md).
-# Usage: python tools/convert_pufendorf_einleitung_1682.py <data.json>
+# Usage: python tools/convert_pufendorf_einleitung_1682.py <data.json> [--unmarked]
+# --unmarked: the first pass of the build, on a data.json that pei_1683.py write has not marked yet (provenance/PLAN.md, step 9).
 # data.json is built from the page transcription by tools/transcription/pei_data.py (texts/pufendorf-einleitung-1682/PEI82.json,
 # the Deutsches Textarchiv's text of the SLUB Dresden copy, CC BY-SA 4.0, read again against the images). edition.json is written
 # by tools/transcription/pei_edition.py (with the entries of both layers), the English layer by tools/transcription/pei_en.py and
-# the glosses by tools/transcription/pei_gloss.py merge, after this script. Reuse tables would come from passes
+# the glosses by tools/transcription/pei_gloss.py merge, after this script. tools/transcription/pei_1683.py write marks the two
+# variants layers in data.json before this script (see provenance/PLAN.md for the order). Reuse tables would come from passes
 # (editions/pufendorf-einleitung-1682/passes/, tools/transcription/pei_reuse.py); none was kept.
 import collections, os, sys
 from nle import ROOT, Split, load, provenance, update_catalogue, write_tables, write_text
@@ -25,7 +27,24 @@ def unit_head(s):
     if s.get('margin'): rec['margin'] = s['margin']
     return rec
 
-X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'])
+# the variants layers (tools/transcription/pei_1683.py write: the changes of 1683 and 1684, and the Errata of 1682 from
+# tools/transcription/pei_errata.py): their marks in data.json (spans v73 and d58) are read back and must be those of their items;
+# the text holds none of them
+OLD_TITLE = 'reading of 1683 and 1684'
+X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'], OLD_TITLE)
+_ids = set()
+if '--unmarked' in sys.argv:   # the first pass of the build, before pei_1683.py write marks data.json: no marks at all
+    assert not X.var_at and not X.older
+    print('variants layers: data.json not marked yet (first pass); run pei_1683.py write and this script again')
+for _l in ('changes-1683', 'corrections') if '--unmarked' not in sys.argv else ():
+    _vp = os.path.join(OUT, 'layers', _l + '.json')
+    if not os.path.exists(_vp): continue
+    _vi = load(_vp)['items']; _ids |= {_it['id'] for _it in _vi}
+    for _it in _vi:
+        assert X.var_at.get(_it['id'], []) == _it.get('at', []), _it['id']
+        assert X.older.get(_it['id'], []) == _it.get('otherReadings', []), _it['id']
+    print('variants layer %s: %d items, their marks in data.json as the items give them' % (_l, len(_vi)))
+assert set(X.var_at) | set(X.older) <= _ids
 write_text(ED, D['titles'], X.units)
 
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]

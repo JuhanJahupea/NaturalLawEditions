@@ -1,0 +1,37 @@
+{
+ "format": "nle-additions/1",
+ "edition": "pufendorf-de-statu-imperii-1667",
+ "date": "2026-12-30",
+ "description": "Citation rows: places of other texts of the collection that the edition names and that hold the point it cites them for (step CG).",
+ "steps": {
+  "CG": "The citation graph (tools/transcription/cg_extract.py, cg_targets.py, cg_sources.py): the explicit citations of the edition, resolved to a unit of the cited text; each read by Claude Sonnet against the citing passage and the cited unit, a third and every unsure case read again by Claude Opus (CG_CHECK_PROMPT.md, CG_CHECK_PROMPT_FULL.md, CG_CHECK_PROMPT_R2.md); a row only where the last reading found that the unit holds the point (tools/transcription/cg_rows.py)"
+ },
+ "rows": [
+  {
+   "id": 100,
+   "table": "tacitus-latin",
+   "unit": "I.3",
+   "at": [
+    [
+     "t",
+     703,
+     858
+    ]
+   ],
+   "family": "A",
+   "work": "Tacitus, Germania",
+   "locus": "28",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "CG",
+   "passage": "ex Gallia magnam hominum multitudinem sese quondam trans Rhenum in Germaniam effudisse, tractúmque circa Mœnum fluvium ad Sylvam usque Hercyniam insedisse.",
+   "source": "Igitur inter Hercyniam silvam Rhenumque et Moenum amnes Helvetii, ulteriora Boii, Gallica utraque gens, tenuere.",
+   "reason": "Witness for the view that Gauls once crossed into Germany and settled around the Main up to the Hercynian forest. The chapter reports Gallic peoples living in that region.",
+   "links": [],
+   "citation": "de Moribus Germanorum c. 28"
+  }
+ ]
+}

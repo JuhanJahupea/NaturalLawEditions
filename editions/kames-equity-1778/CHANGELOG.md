@@ -2,6 +2,13 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.3 (2026-12-30)
+
+- Citation rows (`passes/additions.json`, step CG; `tools/transcription/cg_rows.py`): 6 rows labelled citation, in 5 units. Each is a place the edition names in another text of the collection, read against the cited unit and found to hold the point.
+- By table: the Codex 4; Kames, *Sketches of the History of Man* (1788) 2.
+- Method: the citations were found and resolved by script (`tools/transcription/cg_extract.py`, `cg_targets.py`, `cg_sources.py`). Claude Sonnet read each against the citing passage and the cited unit; Claude Opus read a third of them again, and the cases Claude Sonnet called unsure (`CG_CHECK_PROMPT.md`, `CG_CHECK_PROMPT_R2.md`, `CG_CHECK_PROMPT_FULL.md`). A row stands only where the last reading found that the unit holds the point. `passage` is the reader's citing passage, found in the unit (in the note of the citation, or in the text it is called from); `source` is the reader's words from the cited unit. `toUnit`, for a table against an edition, is the cited unit.
+- Left out: a citation whose place a row of the table already holds, and a second citation of the same place in the same part of a unit.
+
 ## 1.2 (2026-12-29)
 
 - Variants layer `editions`: a collation of the second edition (Edinburgh 1767) with the whole text is added after Lobban's 90 items: 3154 items, c67.0001 to c67.3154, 2922 placed (`tools/transcription/keq_collate.py`). Source: the ECCO-TCP keyed text of 1767 (K057664.000), unit by unit, by the method of the other Kames editions (`kames_collate.py`). Each item links to its page of the 1767 film on archive.org. Types: changed in 1778 2071, dropped in 1778 698, added in 1778 225, moved in 1778 75, note moved in 1778 24, note added in 1778 23, title changed in 1778 23, note dropped in 1778 12, this edition, not the 1778 print 3.

@@ -1,0 +1,199 @@
+{
+ "format": "nle-additions/1",
+ "edition": "hutcheson-institutio-1745",
+ "date": "2026-12-30",
+ "description": "Citation rows: places of other texts of the collection that the edition names and that hold the point it cites them for (step CG).",
+ "steps": {
+  "CG": "The citation graph (tools/transcription/cg_extract.py, cg_targets.py, cg_sources.py): the explicit citations of the edition, resolved to a unit of the cited text; each read by Claude Sonnet against the citing passage and the cited unit, a third and every unsure case read again by Claude Opus (CG_CHECK_PROMPT.md, CG_CHECK_PROMPT_FULL.md, CG_CHECK_PROMPT_R2.md); a row only where the last reading found that the unit holds the point (tools/transcription/cg_rows.py)"
+ },
+ "rows": [
+  {
+   "id": 5100,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "II.1.3",
+   "at": [
+    [
+     "t",
+     455,
+     527
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "Prol.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "CG",
+   "passage": "sive dictata practica, vim legis a Deo jussae, sancitae, et promulgatae.",
+   "source": "Illæ autem (ut omnes aliæ conclusiones naturaliter cognoscibiles) duobus modis investigari possunt. Nempe vel è manifestis quibusdam effectis indè prognatis,vel è causis è quibus ipsæ nascuntur.",
+   "toUnit": "Prol.1",
+   "reason": "The whole question of how the practical dictates of right reason have the force of law given by God, against Hobbes. Prol.1 sets out Cumberland's plan to derive the laws of nature from their causes, and Prol.2 speaks of the causes that bring knowledge of them into human minds; the full argument stands in later sections and chapter I, which are not shown.",
+   "links": [],
+   "citation": "Cumberlandi prolegomena, et caput I"
+  },
+  {
+   "id": 5101,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "II.4.2",
+   "at": [
+    [
+     "t",
+     497,
+     554
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.2.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Primò, igitur, spectanda sunt naturae cujusque principia:",
+   "source": "sequitur in examinando jure naturæ primum videndum quid illis naturæ initiis congruat, deinde veniendum ad illud, quod quanquam post oritur, dignius tamen est",
+   "toUnit": "I.2.1",
+   "reason": "In judging private rights one first looks to the first principles of nature, then to right reason and the good of others. I.2.1 gives the same order: first what fits the first things of nature, then what right reason and the nature of society require.",
+   "links": [],
+   "citation": "de J. B. et P. I. 2. 1"
+  },
+  {
+   "id": 5102,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "II.10.2",
+   "at": [
+    [
+     "t",
+     108,
+     239
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.1.8",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "duplex est usus: unus, ubi is qui signis utitur, neutiquam profiteri intelligitur, se animi sui sententiam cum aliis communicaturum",
+   "source": "Voces ergo & nutus & notæ, quas diximus, reperta sunt ad significandum cum mutua obligatione, quod Aristoteles dixit κατὰ συνθήκην : res aliæ non item.",
+   "toUnit": "III.1.8",
+   "reason": "Signs signify by nature or by institution, and they have two uses: with or without a profession of sharing one's mind. III.1.8 sets signs that signify by nature beside signs that signify by institution, and parts signs used with a mutual obligation from things one may use even if another is deceived.",
+   "links": [],
+   "citation": "de J. B. et P. l. III. 1. 8"
+  },
+  {
+   "id": 5103,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "II.15.9",
+   "at": [
+    [
+     "t",
+     2663,
+     2769
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.20.43",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "justum esse potest, ab altera saltem parte, certamen sponte susceptum; ubi scil. hostis publicus potentior",
+   "source": "Vna res est quæ tale certamen justum ac pium potest reddere ex una duntaxat parte, si alioqui omnino expectandum sit, ut qui injustam causam fovet, victor sit futurus cum magna innocentium strage.",
+   "toUnit": "III.20.43",
+   "reason": "A combat by agreement can be just on one side only, when otherwise the unjust side would win with great slaughter. III.20.43 gives the single case in which an agreed combat is just on one side, as Hutcheson says.",
+   "links": [],
+   "citation": "Grot. de J. B. III.20.43"
+  },
+  {
+   "id": 5104,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "III.1.6",
+   "at": [
+    [
+     "n0",
+     0,
+     75
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.5.12",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "CG",
+   "passage": "Levit. xviii. Tacit. Annal. 12.5. ff. 33. t.2. l. 17. ult. et L. 39. l. 53.",
+   "source": "De conjugiis eorum qui sanguine aut affinitate junguntur satis gravis est quæstio, & non raro magnis motibus agitata.",
+   "toUnit": "II.5.12",
+   "reason": "The list of authorities points to forbidden marriages between kin, which II.5.12 treats.",
+   "links": [],
+   "citation": "Grot. II.5, 12"
+  },
+  {
+   "id": 5105,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "III.7.10",
+   "at": [
+    [
+     "t",
+     322,
+     493
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.3.12",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.72,
+   "status": "match",
+   "step": "CG",
+   "passage": "populo potentiori se suaque omnia dedat, solum hoc stipulatus, ut contra calamitatem imminentem protegatur; nihilo tamen magis ea pactione regnum patrimoniale constituitur",
+   "source": "Quod autem dixi, quædam imperia esse in pleno jure proprietatis, id est in patrimonia imperantis ; quidam viri eruditi hoc argumento oppugnant",
+   "toUnit": "I.3.12",
+   "reason": "The note names Grotius as a target of the attack on writers who hold that some kingdoms are patrimonial and may be alienated. I.3.12 defends Grotius's claim that some empires are held in full property and may be alienated, mostly with examples won by victory. The case of a people that gives itself up to escape a greater evil is not in the shown text; it likely stands in I.3.11, whose start is cut.",
+   "links": [],
+   "citation": "Grot. vid. Lib. I.c.iii.12"
+  },
+  {
+   "id": 5106,
+   "table": "cicero-latin",
+   "unit": "II.17.2",
+   "at": [
+    [
+     "t",
+     885,
+     1000
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, De officiis",
+   "locus": "1.33",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "CG",
+   "passage": "aut adeo manifesta arbitrii iniquitas, ut dolum plane prodat: qualis arbitrii Romani inter Nolanos et Neapolitanos.",
+   "source": "arbitrum Nolanis et Neapolitanis de finibus a senatu datum, cum ad locum venisset, cum utrisque separatim locutum",
+   "reason": "The Roman arbitration between Nola and Naples is an example of a plainly unjust award. Section 33, within chapter 10, tells of the arbitrator who gave the disputed land to the Roman people.",
+   "links": [],
+   "citation": "de offic. I. 10"
+  }
+ ]
+}

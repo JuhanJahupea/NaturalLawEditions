@@ -31,7 +31,9 @@ X = Split(D['sections'], unit_head, MAN['viewer']['pageBreak'])
 write_text(ED, titles, X.units)
 
 TX = [{'id': t[1], 'sigla': [t[0]], 'author': t[2], 'title': t[3], 'imprint': t[4], 'date': t[5], 'lang': t[6], 'layer': t[7]} for t in TEXTS]
-cat_reuse, replaced = write_tables(ED, {}, TX, {}, '', EXTRA)
+sys.path.insert(0, os.path.join(ROOT, 'tools', 'transcription')); import cg_tables
+TX, EXTRA = cg_tables.texts(ED, TX, EXTRA)   # the texts that only the citation rows name (passes/additions.json, step CG)
+cat_reuse, replaced = write_tables(ED, {}, TX, {}, cg_tables.DESCRIPTION, EXTRA)   # the description of a table with no pass: the citation rows
 provenance(ED, 'texts/pufendorf-de-statu-imperii-1667/PSI67.json via tools/transcription/psi_data.py', [('data.json', DATA)],
            note="`english_bohun.json`: Bohun's English (The Present State of Germany, 1696) from the Online Library of Liberty XML, "
                 "written by `tools/transcription/psi_english.py`; the input of `tools/transcription/psi_en_align.py` (`layers/english.json`). "

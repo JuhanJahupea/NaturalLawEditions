@@ -1,0 +1,4792 @@
+{
+ "format": "nle-additions/1",
+ "edition": "pufendorf-de-jure-naturae-1688",
+ "date": "2026-12-30",
+ "description": "Citation rows: places of other texts of the collection that the edition names and that hold the point it cites them for (step CG).",
+ "steps": {
+  "CG": "The citation graph (tools/transcription/cg_extract.py, cg_targets.py, cg_sources.py): the explicit citations of the edition, resolved to a unit of the cited text; each read by Claude Sonnet against the citing passage and the cited unit, a third and every unsure case read again by Claude Opus (CG_CHECK_PROMPT.md, CG_CHECK_PROMPT_FULL.md, CG_CHECK_PROMPT_R2.md); a row only where the last reading found that the unit holds the point (tools/transcription/cg_rows.py)"
+ },
+ "rows": [
+  {
+   "id": 9100,
+   "table": "aurelius-meditations-1742",
+   "unit": "Praef1",
+   "at": [
+    [
+     "t",
+     13037,
+     13110
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "VI.21",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quomodo enim cuipiam cordato erubescendum sit, adplicare sibi illud Marci",
+   "source": "If any one can convince me, or shew me, that my sentiments, or conduct, has been wrong; I will joyfully alter them.",
+   "toUnit": "VI.21",
+   "reason": "Pufendorf quotes Marcus on willingness to be corrected, and the quoted words stand in this unit.",
+   "links": [],
+   "citation": "Antonini l 6. §. 21"
+  },
+  {
+   "id": 9101,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "I.2.5",
+   "at": [
+    [
+     "t",
+     1406,
+     1589
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "IV.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "Nec ad rem facit, quod aliqui de actionibus humanis liquidum posse ferri judicium negent ob varietatem circumstantiarum, quarum vel unica aliam actioni affectionem conciliare videatur",
+   "source": "Ubi observandum censeo ejus certitudinem non magìs labefactari,aut usum minui; eò quòd in operationibus externis circa materiam multiplici circumstantiarum varietate intricatam nos præcisas determinationes non possumus assequi",
+   "toUnit": "IV.4",
+   "reason": "The variety of circumstances does not stop certain principles and demonstration in moral matters. Point (1) of IV.4 holds that moral science loses no certainty because the variety of circumstances keeps us from precise determinations, as in geometry.",
+   "links": [],
+   "citation": "Cumberland de leg. nat. c.4. §.4. n.1"
+  },
+  {
+   "id": 9102,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "I.2.10",
+   "at": [
+    [
+     "t",
+     3500,
+     3629
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "VIII.14",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "CG",
+   "passage": "ista tamen tam præcisa determinatio non tam ex ipsis rebus, aut temporum momentis, quam ex impositione & placito hominum provenit",
+   "source": "Sed limites quosdam finis natura determinat, quanquam Intellectus noster ad ἀκρίβειαν mathematicam in his assignandis non perveniat.",
+   "toUnit": "VIII.14",
+   "reason": "Pufendorf adds Cumberland on the lack of exact quantities in morals, and this unit says nature sets limits that the mind cannot fix with mathematical exactness.",
+   "links": [],
+   "citation": "Cumberland. de leg. nat. c. 8. §. 14"
+  },
+  {
+   "id": 9103,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "I.3.2",
+   "at": [
+    [
+     "t",
+     413,
+     523
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "II.9",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "objecto considerando acriter incumbere, & accurata meditatione rationes bonitatis & malitiæ exactius trutinare",
+   "source": "cavendum esse non modò à Paralogismis ubi discurrimus , verùm præcipuè à temerariis judiciis, quibus aliquid tanquam luce suâ evidenter verum admittimus absq; ulla probatione",
+   "toUnit": "II.9",
+   "reason": "Pufendorf cites Cumberland on careful examination before judging, which this unit requires for right reason.",
+   "links": [],
+   "citation": "Cumberland de leg. nat. c.2. § 9"
+  },
+  {
+   "id": 9104,
+   "table": "aurelius-meditations-1742",
+   "unit": "I.3.11",
+   "at": [
+    [
+     "t",
+     623,
+     678
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "IX.42",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quisquis delinquit, à proposito aberrat, & deceptus est",
+   "source": "Now, every one who does wrong misses his aim, and has wandered.",
+   "toUnit": "IX.42",
+   "reason": "Pufendorf quotes Marcus Aurelius's saying that every wrongdoer misses his aim and has gone astray, and the translation of IX.42 gives the same sentence.",
+   "links": [],
+   "citation": "Antonini l. IX. c 42"
+  },
+  {
+   "id": 9105,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "I.4.4",
+   "at": [
+    [
+     "t",
+     2183,
+     2242
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "III.2",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "ubi quos Hobbes circa indolem boni tradit errores, refellit",
+   "source": "In his autem duobus turpiter sæpe erravit Hobbius ( licèt quandoque sibi contradicens vera scribat ;)",
+   "toUnit": "III.2",
+   "reason": "Pufendorf cites the chapter for its refutation of Hobbes on the nature of good, which III.2 begins and III.3 and III.4 continue.",
+   "links": [],
+   "citation": "Cumberland de leg. nat. c. 3"
+  },
+  {
+   "id": 9106,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "I.5.3",
+   "at": [
+    [
+     "t",
+     2838,
+     2989
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.1.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quicquid sua natura malum est, ita ut nunquam bonum fieri possit; illud per accidens sequi potest ad usum aut defensionem mei juris extra peccati labem",
+   "source": "ad jus agendi multa consequi indirecte & extra agentis propositum, ad quæ per se jus non esset.",
+   "toUnit": "III.1.4",
+   "reason": "Pufendorf says Grotius gives a similar rule on unintended effects of using one's right and limits it, and both are in this section.",
+   "links": [],
+   "citation": "Grotius l. 3. c. 1. §. 4"
+  },
+  {
+   "id": 9107,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "I.5.10",
+   "at": [
+    [
+     "t",
+     4874,
+     4957
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.11.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quo pertinet egregius locus Aristot. Nicom. l. V. c. 10. quem vertit, & illustravit",
+   "source": "Aristoteles huic generi nomen posuit ἁμάρτημα : Latine culpam aliquam liceat dicere. Sic enim ille Moralium libro quinto capite decimo",
+   "toUnit": "III.11.4",
+   "reason": "Pufendorf says Grotius translated and explained the passage of Aristotle on fault, which this section does.",
+   "links": [],
+   "citation": "Grot. l. 3. c. 11. §. 4"
+  },
+  {
+   "id": 9108,
+   "table": "aurelius-meditations-1742",
+   "unit": "I.5.13",
+   "at": [
+    [
+     "t",
+     674,
+     743
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "IV.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "neque enim volentem quenquam errare, sed perturbatione aliqua coactum",
+   "source": "and that, “all mistakes and errors are involuntary,”",
+   "toUnit": "IV.3",
+   "reason": "Pufendorf says Marcus holds that no one errs willingly, and IV.3, the first of the places cited, says so.",
+   "links": [],
+   "citation": "Antoninum l. 4. §. 3. l. 7. §. 22. 63. l. 8. §. 14. l. 11. §. 18"
+  },
+  {
+   "id": 9109,
+   "table": "aurelius-meditations-1742",
+   "unit": "I.5.14",
+   "at": [
+    [
+     "t",
+     385,
+     421
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "VIII.56",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "Nemo ex alieno facto cladem accipit.",
+   "source": "yet the governing part of each one has its own proper power: otherways, the vice of another might become my proper evil or misery",
+   "toUnit": "VIII.56",
+   "reason": "Pufendorf quotes this unit to show that another's act does not of itself harm or bind a person.",
+   "links": [],
+   "citation": "Marc. Antoninus l. 8. §. 56"
+  },
+  {
+   "id": 9110,
+   "table": "aurelius-meditations-1742",
+   "unit": "I.6.11",
+   "at": [
+    [
+     "t",
+     2807,
+     2926
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "VI.44",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Si Dii de nulla prorsus re consilia ineunt, quod tamen impium est credere, quorsum tunc immolemus, supplicemus, juremus",
+   "source": "If, indeed, they take no counsel about any thing; which it would be impious to believe; for, then, we might quit sacrifising, prayers, and swearing by them, and all acts of devotion;",
+   "toUnit": "VI.44",
+   "reason": "Pufendorf quotes Marcus Aurelius's point that if the gods took no counsel, sacrifice, prayer and oaths would be pointless, and VI.44 says the same.",
+   "links": [],
+   "citation": "Marcus Antoninus l. VI. § 44"
+  },
+  {
+   "id": 9111,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "I.7.2",
+   "at": [
+    [
+     "t",
+     1714,
+     1789
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.4.2",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quin aliquando illa licere dicuntur, quæ omnium confessione turpissima sunt",
+   "source": "Alias vero licere aliquid dicitur, non quod salva pietate & officiorum regulis fieri potest, sed quod apud homines pœnæ non subjacet.",
+   "toUnit": "III.4.2",
+   "reason": "Pufendorf adds Grotius on the sense of lawful as merely unpunished by men, which this section sets out.",
+   "links": [],
+   "citation": "Grot. l. 3. c. 4 §. 2. & "
+  },
+  {
+   "id": 9112,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "I.7.13",
+   "at": [
+    [
+     "t",
+     4306,
+     4382
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.17.2",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "beneficio, utpote indebito, non accepto damnum proprie dictum non accipiatur",
+   "source": "At ex sola aptitudine,quod jus minus proprie dicitur, & ab assignatrice justitia spectatur, non oritur verum dominium, ac proinde restitutionis obligatio",
+   "toUnit": "II.17.2",
+   "reason": "Pufendorf cites Grotius to show that missing a benefit not owed is no damage in the proper sense, which this section teaches.",
+   "links": [],
+   "citation": "Grot. l.2. c. 17.§.2"
+  },
+  {
+   "id": 9113,
+   "table": "aurelius-meditations-1742",
+   "unit": "I.7.15",
+   "at": [
+    [
+     "t",
+     195,
+     237
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "IX.5",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "vel ut denegetur, quod ipse debebat habere",
+   "source": "Men are often unjust by omissions, as well as by actions.",
+   "toUnit": "IX.5",
+   "reason": "Pufendorf quotes Marcus that one can be unjust by not doing something, and the unit says so.",
+   "links": [],
+   "citation": "Marcus Antoninus l. IX. §. 5"
+  },
+  {
+   "id": 9114,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "II.1.3",
+   "at": [
+    [
+     "t",
+     2155,
+     2256
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "VII.6",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "CG",
+   "passage": "Etsi illud manifestum sit, libertatem isthanc divinam infinitis modis conditionem mortalium excedere.",
+   "source": "Nemo certè sanæ mentis cogitare potest Primam causam legibus ullis subjici",
+   "toUnit": "VII.6",
+   "reason": "Pufendorf adds the place on how God's freedom goes beyond the human condition, and the section says God is not subject to laws as creatures are and is spoken of by analogy.",
+   "links": [],
+   "citation": "Cumberland de leg. nat. c. 7: §. 6"
+  },
+  {
+   "id": 9115,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "II.1.5",
+   "at": [
+    [
+     "t",
+     1869,
+     1960
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "II.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quorum motuum exiguus usus, aut nullus in vita exlege, brutali, ac insociabili intelligitur",
+   "source": "Mentem autem longè majorem esse, & ad majora creatam quàm ut unius animalculi tantùm vitæ tuendæ deserviat",
+   "toUnit": "II.4",
+   "reason": "The section argues that the powers of the human mind are made for more than bare survival and fit man for society.",
+   "links": [],
+   "citation": "Cumberland de leg. nat. c.2.§. 4"
+  },
+  {
+   "id": 9116,
+   "table": "aurelius-meditations-1742",
+   "unit": "II.2.7",
+   "at": [
+    [
+     "t",
+     4243,
+     4333
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "IX.9",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.98,
+   "status": "match",
+   "step": "CG",
+   "passage": "ubi argumentum de similitudine naturæ ad conciliationem mutuam faciente prolixius deducit.",
+   "source": "whatever partakes of the common intellectual nature, hastens, in like manner, or rather more, to mingle with, and adhere to what is a-kin to it.",
+   "toUnit": "IX.9",
+   "reason": "The section argues at length that likeness of nature draws beings, and men above all, to union.",
+   "links": [],
+   "citation": "Marcus Antoninus l. 9. §. 9"
+  },
+  {
+   "id": 9117,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "II.2.7",
+   "at": [
+    [
+     "t",
+     4138,
+     4208
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "II.18",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Publica omnium mortalium, quippe sub uno parente naturæ, cognatio est.",
+   "source": "Naturarum similitudinem notam aliquid facere ad benevolentiam inter similes conciliandam",
+   "toUnit": "II.18",
+   "reason": "Pufendorf adds the place for the point that likeness of nature breeds goodwill, which the section states.",
+   "links": [],
+   "citation": "Cumberland de leg. nat. c. 2. §. 18"
+  },
+  {
+   "id": 9118,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "II.2.10",
+   "at": [
+    [
+     "t",
+     3601,
+     3691
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.15.5",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "consuetudine jam receptum erat, ut in eos, qui nullo essent fœdere juncti, ita statuerent.",
+   "source": "ita ut latrocinari & prædas agere in externos nullo bello indicto, pro licito haberetur",
+   "toUnit": "II.15.5",
+   "reason": "The section describes the old custom of treating peoples without a treaty as fair prey, with the same Roman rule on captives.",
+   "links": [],
+   "citation": "Grotius l. 2. c. 15. §. 5"
+  },
+  {
+   "id": 9119,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "II.3.5",
+   "at": [
+    [
+     "t",
+     2219,
+     2318
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "Prol.6",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "difficile tamen erit probatu, legem naturalem ita ad sanctitatem & justitiam divinam esse expressam",
+   "source": "à nobis necessariò priùs cognosci quid sit Justitia, atque ideo quæ sint Leges in quarum observatione ea tota consistit, quàm distinctè scire possimus Justitiam Deo attribuendam esse",
+   "toUnit": "Prol.6",
+   "reason": "The section rejects deriving natural law from a prior pattern of divine justice, since we know what justice is before we can ascribe it to God.",
+   "links": [],
+   "citation": "Cumberland de legibus naturæ prolegom. §. 6. & "
+  },
+  {
+   "id": 9120,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "II.3.5",
+   "at": [
+    [
+     "t",
+     5808,
+     5927
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.10",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.98,
+   "status": "match",
+   "step": "CG",
+   "passage": "Igitur proprie non est dispensatio de lege naturæ, quando homo per expressum Dei mandatum exsequitur jus Dei in homines",
+   "source": "Ita si quem Deus occidi præcipiat, si res alicujus auferri, non licitum fiet homicidium aut furtum",
+   "toUnit": "I.1.10",
+   "reason": "The section says natural law does not change when God commands killing or taking, because the matter changes, and gives the same creditor example.",
+   "links": [],
+   "citation": "Grotius l. 1. c. 1. §. 10"
+  },
+  {
+   "id": 9121,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "II.3.10",
+   "at": [
+    [
+     "t",
+     4751,
+     4965
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "II.29",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "longe certiorem spem utilitatis ab aliis sibi accessuræ concipere posse, qui legem naturalem observando alios sibi demereri studet, quam qui potentiæ suæ confisus quælibet quibus libet pro lubitu inferre instituit.",
+   "source": "Innocentiâ, humanitate, præstando pacta de tuendo communi bono, aliis prodesse possum, mihi interim, si ritè expendantur omnia, nihil detrahitur ; immò hæc ipsa faciendo internè magìs convalesco, & delector, & spes seritur non ingrati proventûs ab aliis redituri",
+   "toUnit": "II.29",
+   "reason": "Pufendorf says the man who serves others under natural law has a surer hope of gain than the man who harms them, and part 2 of Cumberland II.29 argues that helping others costs nothing and brings hope of a return.",
+   "links": [],
+   "citation": "Cumberland de leg. Nat. c. 2. §. 29. n. 2"
+  },
+  {
+   "id": 9122,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "II.3.13",
+   "at": [
+    [
+     "t",
+     690,
+     847
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "Prol.5",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "vix necessarium arbitramur præfracte contendere, animis hominum ab ipsa nativitate congenita, & velut impressa esse juris naturalis saltem generalia præcepta",
+   "source": "Nec visum est consultum totam Religionis Naturalis & Morum doctrinam illi hypothesi superstruere",
+   "toUnit": "Prol.5",
+   "reason": "The section declines to rest natural law on innate ideas, which is Pufendorf's point.",
+   "links": [],
+   "citation": "Cumberland de legibus Naturæ, prolegom. §. 5"
+  },
+  {
+   "id": 9123,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "II.3.13",
+   "at": [
+    [
+     "t",
+     1437,
+     1593
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "Prol.7",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "CG",
+   "passage": "clare demonstrat, etsi congenitæ illæ propositiones abnuantur, revera tamen notitiam legis naturalis ab ipso Deo tanquam primo motore animis hominum imprimi",
+   "source": "Hoc enim nihil aliud significat quàm motus Corporum omnium à vi impressâ primi motoris primùm cieri, & ab eadem permanente, secundùm leges Motûs, perpetuò determinari.",
+   "toUnit": "Prol.7",
+   "reason": "Cumberland shows that, even without innate propositions, the knowledge of natural law is impressed on men's minds by God as first mover. The citation names §§ 7 and 8: Prol.7 lays down that all natural motions come from the will of God as first mover, and Prol.8 goes on to say that the motions impressed on the senses, by which the mind judges, come from the First Cause.",
+   "links": [],
+   "citation": "d. l. §. 7. 8"
+  },
+  {
+   "id": 9124,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "II.3.13",
+   "at": [
+    [
+     "t",
+     3283,
+     3436
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "IV.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "quod intellectui humano ea sit facultas, ut ex contemplatione conditionis humanæ liquido perspicere possit, ad normam ejus legis sibi necessario vivendum",
+   "source": "Terminos Legum naturalium in hac rerum compage hominum animis satìs obviè exponi.",
+   "toUnit": "IV.3",
+   "reason": "The section argues that nature sufficiently teaches its law to human minds, even to those who do not form the propositions expressly.",
+   "links": [],
+   "citation": "Cumberland de leg. nat. c. 4. §. 3"
+  },
+  {
+   "id": 9125,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "II.3.14",
+   "at": [
+    [
+     "t",
+     4724,
+     4802
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "I.14",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "vicissim singuli in aliorum usus multa possunt præstare, quibus ipsi non egent",
+   "source": "Sentiunt insuper omnes Benevolentiam hanc suam non se tantùm aut paucos, sed & valdè multos juvare posse, partim consilio, partim etiam viribus, & industriâ",
+   "toUnit": "I.14",
+   "reason": "Section 14 says men can help many others and receive help in return; section 18, also cited, is not shown.",
+   "links": [],
+   "citation": "Cumberland de leg. Nat. c. 1. §. 14. 18"
+  },
+  {
+   "id": 9126,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "II.3.15",
+   "at": [
+    [
+     "t",
+     5924,
+     6013
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "I.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.98,
+   "status": "match",
+   "step": "CG",
+   "passage": "de studio communis boni, & exhibenda erga omnes benevolentia quantum fieri potest maxima.",
+   "source": "ac proinde,Commune bonum erit suprema lex.",
+   "toUnit": "I.4",
+   "reason": "The section states Cumberland's basic law of the greatest benevolence toward all and the common good.",
+   "links": [],
+   "citation": "Cumberland de leg. nat. cap. 1. §. 4"
+  },
+  {
+   "id": 9127,
+   "table": "aurelius-meditations-1742",
+   "unit": "II.3.19",
+   "at": [
+    [
+     "t",
+     1337,
+     1439
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "VI.44",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.98,
+   "status": "match",
+   "step": "CG",
+   "passage": "Si de nulla re nostra consilia Dii ineunt, quod tamen impium est credere; quidni egomet mihi consulam?",
+   "source": "but grant they took no thought about our affairs; yet, certainly, I may deliberate about myself.",
+   "toUnit": "VI.44",
+   "reason": "Pufendorf quotes this passage, and it stands in the section.",
+   "links": [],
+   "citation": "Antonini l. VI. §. 44"
+  },
+  {
+   "id": 9128,
+   "table": "aurelius-meditations-1742",
+   "unit": "II.3.20",
+   "at": [
+    [
+     "t",
+     2906,
+     3046
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "IX.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "CG",
+   "passage": "Qui enim alicui pro imperio injungit finem, censetur quoque eundem obligasse ad usurpanda illa media, sine quibus finis non potest obtineri.",
+   "source": "since the nature of the whole has formed the rational animals for one another; each for being useful to the other according to his merit, and never hurtful; he who transgresses this her will, is thus guilty of impiety",
+   "toUnit": "IX.1",
+   "reason": "The section holds that the end set by universal nature obliges men, so that acting against it is impiety.",
+   "links": [],
+   "citation": "M. Antoninus l. 9. §. 1"
+  },
+  {
+   "id": 9129,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "II.3.20",
+   "at": [
+    [
+     "t",
+     8260,
+     8427
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "I.10",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "Eo ipso autem, quod propositiones legem naturalem repræsentantes, ex contemplatione naturæ rerum animis hominum insinuantur, eo ipso ad autorem naturæ Deum referuntur.",
+   "source": "Quòd autem à Deo authore evidens adeò veritas imprimatur, brevissimè ostenditur ex illa Physiologia, quæ impressiones omnes in sensus nostros fieri",
+   "toUnit": "I.10",
+   "reason": "Pufendorf says the propositions of natural law, learned from the nature of things, go back to God as author of nature, and Cumberland I.10 argues that such truths are impressed by God through nature.",
+   "links": [],
+   "citation": "Cumberland de Leg. Nat. c 1. §. 10"
+  },
+  {
+   "id": 9130,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "II.3.21",
+   "at": [
+    [
+     "t",
+     7737,
+     7941
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "V.25",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "valde probabile est, Deum alia via malitiam istorum multaturum; præsertim cum morsus conscientiæ & defectus securitatis, in quo facinorosi versantur, magnitudinem scelerum aliquando exæquare non videantur",
+   "source": "verùm etiam quòd ipse similiter judicet de actibus pariter nocivis qui homines latent, aut quibus puniendis vires illis non suppetunt",
+   "toUnit": "V.25",
+   "reason": "It is very probable that God punishes in another way the wicked whose crimes escape their natural effects and human punishment. Near its end V.25 argues that God judges and punishes harmful acts that are hidden from men or that men lack the power to punish.",
+   "links": [],
+   "citation": "Cumberland de leg. nat. cap. 5. §. 25"
+  },
+  {
+   "id": 9131,
+   "table": "aurelius-meditations-1742",
+   "unit": "II.4.4",
+   "at": [
+    [
+     "t",
+     1438,
+     1526
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "II.11",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "Dii, ne in ea, quæ vere mala sunt, incidat quispiam, in ipsius arbitrio prorsus posuere.",
+   "source": "have put it wholly in our power, that we should not fall into what is truly evil.",
+   "toUnit": "II.11",
+   "reason": "The citing text quotes the line that the gods put it in our power not to fall into real evil, and the unit says this.",
+   "links": [],
+   "citation": "Marcus Antoninus l. 2. c. 11"
+  },
+  {
+   "id": 9132,
+   "table": "aurelius-meditations-1742",
+   "unit": "II.4.5",
+   "at": [
+    [
+     "t",
+     1014,
+     1133
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "X.6",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "se denique non solum, nec sibi soli natum, sed partem esse generis humani, adversus quod sociabilem se teneatur gerere.",
+   "source": "and that I am in some manner socially connected with the parts which are of the same kind with myself.",
+   "toUnit": "X.6",
+   "reason": "The place is used for man being a part of a whole and bound to be sociable, which the unit argues.",
+   "links": [],
+   "citation": "Marcus Antoninus l. 10. §. 6"
+  },
+  {
+   "id": 9133,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "II.5.1",
+   "at": [
+    [
+     "t",
+     3021,
+     3149
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.2.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "Neque vero lex naturæ, in salutem utique hominis instituta, tali quoque paci favere est censenda, quæ præsentem ipsius perniciem",
+   "source": "Cajus Iurisconsultus : adversus periculum naturalis ratio permittit se defendere.",
+   "toUnit": "I.2.3",
+   "reason": "The chapter is cited for natural law allowing forcible self-defence, and section 3 states it from the consent of nations and the wise.",
+   "links": [],
+   "citation": "Grotius l. 1. c. 2"
+  },
+  {
+   "id": 9134,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "II.5.1",
+   "at": [
+    [
+     "t",
+     2914,
+     3020
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.3.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Sic ut violentam sui defensionem plane proscribere, hautquidquam paci, sed exitio generis humani conducat.",
+   "source": "Sed opposita sententia sicut receptior est, ita verior nobis videtur, ut talis patientia non sit in obligatione",
+   "toUnit": "I.3.3",
+   "reason": "The section holds that even the Gospel does not oblige a man to let himself be killed rather than defend himself.",
+   "links": [],
+   "citation": "cap. 3. §. 3"
+  },
+  {
+   "id": 9135,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "II.5.3",
+   "at": [
+    [
+     "t",
+     3837,
+     3898
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.2.8",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quo pertinet interpretatio dicti apud Matth 5.17. quam adfert",
+   "source": "vult Christus ad exercendam patientiam nostram, de rebus quæ facile sunt recuperabiles, ut tunica, aut cum tunica, si opus sit, pallium, non contendi judicio",
+   "toUnit": "I.2.8",
+   "reason": "The section interprets the sayings of Matthew 5 as asking patience with small and reparable wrongs; the verse number 5.17 in the citing text may be a slip.",
+   "links": [],
+   "citation": "Grotius l. 1. c. 2. § 8"
+  },
+  {
+   "id": 9136,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "II.5.14",
+   "at": [
+    [
+     "t",
+     1821,
+     1949
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.2.8",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "CG",
+   "passage": "Sic enim semper pii homines nefariis latronibus cogerentur jugulum præbere, ne dum resistunt, isti damnationem æternam incurrant",
+   "source": "Atqui non hoc dicunt verba. neque enim magistratus hic alloquitur Christus, sed eos qui impetuntur ; nec de quavis agit injuria",
+   "toUnit": "I.2.8",
+   "reason": "Section 8 denies that the Gospel forbids all resistance, but the point about the attacker's damnation is answered in I.3.3, the second place cited, which the script did not show for this item.",
+   "links": [],
+   "citation": "Grotius l. 1. c.2. §.8.&c.3.§.3"
+  },
+  {
+   "id": 9137,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "II.5.16",
+   "at": [
+    [
+     "t",
+     4193,
+     4297
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.1.11",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "adeo simus soliciti de exæquatione rei raptæ, & vitæ, raptoris per favorem defensoris, & odium raptoris.",
+   "source": "nam quæ inter rem & vitam est inæqualitas, ea favore innocentis & raptoris odio compensatur",
+   "toUnit": "II.1.11",
+   "reason": "The citing text takes up Grotius's balancing of goods against the robber's life, which stands in this section.",
+   "links": [],
+   "citation": "Grotio l. 2. c. 1. §. 11"
+  },
+  {
+   "id": 9138,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "III.2.2",
+   "at": [
+    [
+     "t",
+     4493,
+     4556
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "II.7",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "quod juris quis in alium statuit, eo ipsum uti maxime convenit.",
+   "source": "ut judicet eadem aliis licere in simili casu, quæ ipse sibi licere verè existmat.",
+   "toUnit": "II.7",
+   "reason": "The place is used for equal judgment of one's own and others' rights, which the section argues from right reason.",
+   "links": [],
+   "citation": "Cumberland de leg. nat. c. 2. §. 7"
+  },
+  {
+   "id": 9139,
+   "table": "aurelius-meditations-1742",
+   "unit": "III.3.1",
+   "at": [
+    [
+     "t",
+     2326,
+     2443
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "III.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "cognatum est rationale omne; & naturæ ipsius humanæ ratio ab unoquoque hoc exigit, ut hominum quorumvis curam habeat.",
+   "source": "Remember, that, whatever is rational, is a-kin to thee, and that it suits human nature to take care of every thing human.",
+   "toUnit": "III.4",
+   "reason": "The quoted words stand in the unit.",
+   "links": [],
+   "citation": "Marcus Antoninus l. 3. §. 4"
+  },
+  {
+   "id": 9140,
+   "table": "aurelius-meditations-1742",
+   "unit": "III.3.1",
+   "at": [
+    [
+     "t",
+     2498,
+     2537
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "IV.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "homines alter alterius causa nati sunt.",
+   "source": "when you recollect the maxim, that “all rational beings were formed for each other”",
+   "toUnit": "IV.3",
+   "reason": "The quoted words stand in the unit.",
+   "links": [],
+   "citation": "Idem l. 4. §. 3"
+  },
+  {
+   "id": 9141,
+   "table": "aurelius-meditations-1742",
+   "unit": "III.3.1",
+   "at": [
+    [
+     "t",
+     2498,
+     2537
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "IV.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "homines alter alterius causa nati sunt.",
+   "source": "If so, we have all a common law. If so, we are all fellow-citizens: and if so, we have a common city.",
+   "toUnit": "IV.4",
+   "reason": "The place is added in support of the kinship of all men, and the unit says all rational beings share one law and one city.",
+   "links": [],
+   "citation": "Idem l. 4. § 4"
+  },
+  {
+   "id": 9142,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "III.3.8",
+   "at": [
+    [
+     "t",
+     114,
+     232
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.2.15",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "ut liceat prætervehentibus ad littus paulisper accedere, ibique morari, valetudinis, aquandi, aut alia justa de causa.",
+   "source": "Morari quoque aliquantisper prætervehentibus aut prætereuntibus, valetudinis, aut alia qua justa de causa, licere debet.",
+   "toUnit": "II.2.15",
+   "reason": "The section states the right of passers-by to stay a while for health or another just cause.",
+   "links": [],
+   "citation": "Grotio l. 2. cap. 2. §. 15"
+  },
+  {
+   "id": 9143,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "III.3.9",
+   "at": [
+    [
+     "t",
+     7230,
+     7303
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.2.19",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quin & quod probabilis istos expellendi causa fames sit, civitatem urgens",
+   "source": "ne in tali quidem necessitate expelli posse admissos semel peregrinos, sed commune malum communiter tolerandum, ostendit indicato jam loco Ambrosius.",
+   "toUnit": "II.2.19",
+   "reason": "Grotius follows Ambrose in denying that famine justifies expelling admitted foreigners.",
+   "links": [],
+   "citation": "Grotius d. l. §. 19"
+  },
+  {
+   "id": 9144,
+   "table": "aurelius-meditations-1742",
+   "unit": "III.3.17",
+   "at": [
+    [
+     "t",
+     3742,
+     3810
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "IX.42",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quando tanquam ingratum incusas aliquem, in temet censuram converte.",
+   "source": "when you blame any one as faithless, or ungrateful, turn to yourself",
+   "toUnit": "IX.42",
+   "reason": "The quoted words stand in the unit.",
+   "links": [],
+   "citation": "Marcus Antoninus l. 9. §. 42"
+  },
+  {
+   "id": 9145,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "III.6.15",
+   "at": [
+    [
+     "t",
+     1466,
+     1565
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.16.32",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quod si promissor alterius rogationi simpliciter annuerit, rogatio illa tacite repetita censebitur.",
+   "source": "Nam si per affirmationem respiciant verba offerentis, tunc ea ipsa ex natura vocum relativarum repetira in promissione videbuntur.",
+   "toUnit": "II.16.32",
+   "reason": "The section treats Plutarch's question and says a bare assent repeats the words of the offer.",
+   "links": [],
+   "citation": "Grotius l. 2. c 16 §. 32"
+  },
+  {
+   "id": 9146,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "III.7.7",
+   "at": [
+    [
+     "t",
+     1181,
+     1324
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.11.9",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "ideo promissionem seu mercedem sponsam v. g. homicidii causa vitiosam esse tradit; quia ad hoc adhibetur, ut alter ad malum facinus impellatur.",
+   "source": "ut si quid promittatur homicidii perpetrandi causa. Hic ipsam promissionem vitiosam esse satis apparet: in hoc enim adhibetur, ut alter impellatur ad malum facinus.",
+   "toUnit": "II.11.9",
+   "reason": "Pufendorf reports Grotius's view that a promise made for a murder is vicious because it pushes the other to a crime, and Grotius II.11.9 says exactly that.",
+   "links": [],
+   "citation": "Grotius l. 2. c. 11. §. 9"
+  },
+  {
+   "id": 9147,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "III.9.3",
+   "at": [
+    [
+     "t",
+     887,
+     1015
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.11.17",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "Nam tabellarius non est proprie causa instrumentalis obligationis contrahendæ, sed est duntaxat perlator instrumenti obligatorii",
+   "source": "Aliud in tabellario qui non est instrumentum obligationis, sed perlator instrumenti obligatorii.",
+   "toUnit": "II.11.17",
+   "reason": "The section distinguishes the letter carrier from the messenger in the same words.",
+   "links": [],
+   "citation": "Grotius l. 2. c. 11. §. 17"
+  },
+  {
+   "id": 9148,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.1.5",
+   "at": [
+    [
+     "t",
+     1749,
+     1892
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.4.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "effectus juris consensum hominis consequentur, prout eundem signa repræsentant, licet forte intrinseca voluntatis destinatio à signis discrepet",
+   "source": "ideo quod sufficienter indicatum est, pro vero habetur adversus eum qui indicavit.",
+   "toUnit": "II.4.3",
+   "reason": "The section says that what signs sufficiently show is held as true against the one who showed it.",
+   "links": [],
+   "citation": "Grot. l. 2. c. 4. §. 3"
+  },
+  {
+   "id": 9149,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.1.9",
+   "at": [
+    [
+     "t",
+     921,
+     999
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.1.9",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "illud καθ' αὑτὸ explicat, communiter, sive respectata sepositis circumstantiis",
+   "source": "cujus illud καθ' αὐτὸ quod diximus exponi potest communiter, sive re spectata sepositis circumstantiis.",
+   "toUnit": "III.1.9",
+   "reason": "The section gives this reading of Aristotle's words.",
+   "links": [],
+   "citation": "Grotii, qui l. 3 c. 1 § 9"
+  },
+  {
+   "id": 9150,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.1.10",
+   "at": [
+    [
+     "t",
+     1581,
+     1725
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.1.11",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "statim quoque homines mutua se obligatione adstrinxisse, ut iisdem ita uterentur, quo exinde possent judicare de sensu ejus, quicum colloquuntur",
+   "source": "Hæc enim, nec alia est, mutua illa obligatio quam homines introduci voluerant, simul atque sermone notisque similibus uti instituerunt.",
+   "toUnit": "III.1.11",
+   "reason": "The section grounds the right violated by lying in a tacit mutual obligation made when speech was introduced.",
+   "links": [],
+   "citation": "Grotii d. l. §. 11"
+  },
+  {
+   "id": 9151,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.2.1",
+   "at": [
+    [
+     "t",
+     602,
+     728
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.13.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "gravissima perjuros pœna manere crederetur, quæ ad posteros quoque pertingeret & ubi sola voluntas sine facto pœnam arcesseret",
+   "source": "Ita ut posteritas etiam majorum delicta lueret, quod non nisi de gravissimis criminibus creditum : & sine facto voluntas quoque pœnam in se accerseret",
+   "toUnit": "II.13.1",
+   "reason": "The section says the punishment of perjury was believed to reach posterity and to fall on the bare will.",
+   "links": [],
+   "citation": "Grot. l. 2. c. 13. §. 1"
+  },
+  {
+   "id": 9152,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.2.3",
+   "at": [
+    [
+     "t",
+     11090,
+     11181
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.13.11",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Atrides sibi quod nunquam tactam Briseida jurat Per sceptrum: sceptrum non putat esse Deos.",
+   "source": "opinione quadam non dissimili illius qui dixit, Sceptrum non putat esse Deos, ostendit & hæc esse vera juramenta",
+   "toUnit": "II.13.11",
+   "reason": "Men swore by created things such as the sceptre, as in Ovid's line on Atrides swearing by the sceptre. II.13.11 treats oaths by other things and persons, names the oath by the sceptre, and quotes the same line of Ovid.",
+   "links": [],
+   "citation": "Grot. d. l. §. 11"
+  },
+  {
+   "id": 9153,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.2.4",
+   "at": [
+    [
+     "t",
+     1252,
+     1335
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.13.12",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "An tamen huc quadret exemplum à Grotio d. l. §. 12. ex Gen. 32. 53. allatum dubito.",
+   "source": "ab illis autem juramentum accipientes quale haberi poterat.Exemplum est in Iacobo & Labane Gen.xxxi, 53.",
+   "toUnit": "II.13.12",
+   "reason": "Pufendorf doubts whether Grotius's example from Genesis (Jacob and Laban) fits the case of oaths taken by false gods. II.13.12 treats oaths by false gods and gives the example of Jacob and Laban at Gen. 31:53; Pufendorf's Gen. 32 is a slip for 31.",
+   "links": [],
+   "citation": "Grotio d. l. §. 12"
+  },
+  {
+   "id": 9154,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.2.7",
+   "at": [
+    [
+     "t",
+     663,
+     824
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.13.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Si dubium sit, an non aliquis idem juraturus fuerit, etiamsi in isto errore non hæsisset, standum erit juramento; quia simplicitas quam maxime juramento competit",
+   "source": "At si dubium sit, an non etiam sine eo idem fuisset juraturus, standum erit verbis, quia simplicitas quam maxima juramento convenit.",
+   "toUnit": "II.13.4",
+   "reason": "If it is doubtful whether a man would have sworn the same without the error, the oath stands, because an oath calls for simplicity. Grotius II.13.4 gives this very rule, which Pufendorf paraphrases.",
+   "links": [],
+   "citation": "Grotius d. l. §. 4"
+  },
+  {
+   "id": 9155,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.5.6",
+   "at": [
+    [
+     "t",
+     1751,
+     1860
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.3.7",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "quando flumina, & partes maris in proprietatem ire vult, modo illa, & hæ comparatione terræ quid sint exiguum",
+   "source": "Sufficit enim quod major pars, id est latera clausa sunt ripis, & quod comparatione terrarum exiguum quid est flumen.",
+   "toUnit": "II.3.7",
+   "reason": "Section 7 gives the condition for rivers, and section 8, shown next to it, gives it for parts of the sea.",
+   "links": [],
+   "citation": "Grotii l. 2. c. 3. §. 7. 8"
+  },
+  {
+   "id": 9156,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.6.3",
+   "at": [
+    [
+     "t",
+     2897,
+     3040
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.2.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.6,
+   "status": "match",
+   "step": "CG",
+   "passage": "Sic & Apalchitæ in commune laborant, & ex communi granario singulis patribus familias pro numero suæ familiæ singulis pleniluniis distribuitur.",
+   "source": "Quòd si quid universim occupatum in singulos dominos descriptum non est, non ideo vacuum censeri debet. manet enim in dominio primi occupatoris",
+   "toUnit": "II.2.4",
+   "reason": "The examples of common farming are compared with the section on land occupied by a people as a whole and not divided among owners.",
+   "links": [],
+   "citation": "Grot. l. 2. c. 2. §. 4"
+  },
+  {
+   "id": 9157,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.6.4",
+   "at": [
+    [
+     "t",
+     3096,
+     3180
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.3.5",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "lege lata impedire poterit, ne ad talia adquirenda rem ipsius alteri adhibere liceat",
+   "source": "jus occupandi res mobiles anteverti posse lege civili supra diximus. Est enim hoc jus ex jure naturæ permittente, non præcipiente",
+   "toUnit": "II.3.5",
+   "reason": "The place says that civil law can forestall the right to occupy movables, which is the point. The '19' in the citation was not checked.",
+   "links": [],
+   "citation": "Grotius l. 2. c. 3. §. 5. 19"
+  },
+  {
+   "id": 9158,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.6.6",
+   "at": [
+    [
+     "t",
+     2614,
+     2735
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.8.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "distinctione facta inter jus naturæ præceptivum, & permissivum, & explicata diversa significatione vocabuli juris gentium",
+   "source": "Hoc autem non est jus illud gentium proprie dictum ; neque enim pertinet ad mutuam gentium inter se societatem, sed ad cujusque populi tranquillitatem",
+   "toUnit": "II.8.1",
+   "reason": "The place explains the different senses of the law of nations in the Roman jurists and says occupation is natural only while no law provides otherwise.",
+   "links": [],
+   "citation": "Grot. l 2. c. 8. §. 1"
+  },
+  {
+   "id": 9159,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.6.7",
+   "at": [
+    [
+     "t",
+     4215,
+     4315
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.2.5",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "peregrinum quoque teneri ejusmodi legibus, licet forte in ipsius civitate venatio omnibus sit libera",
+   "source": "atque hac lege teneri etiam exteros. Ratio est,quia ad gubernationem populi moraliter necessarium est, ut qui ei vel ad tempus se admiscent",
+   "toUnit": "II.2.5",
+   "reason": "The place says foreigners are bound by hunting laws and gives the same reason.",
+   "links": [],
+   "citation": "Grotius l. 2. c. 2 §. 5"
+  },
+  {
+   "id": 9160,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.6.13",
+   "at": [
+    [
+     "t",
+     1965,
+     2033
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.8.7",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Cæterum super hac re diversæ apud diversos leges positivæ occurrunt.",
+   "source": "Neque tamen id obstat quo minus * legibus aut moribus aliud constitui possit. Plato magistratibus indicium fieri vult, & oraculum consuli",
+   "toUnit": "II.8.7",
+   "reason": "Pufendorf says different peoples have different positive laws on treasure, and Grotius II.8.7 lists the different laws of Plato, the Hebrews, the Romans and the Germans.",
+   "links": [],
+   "citation": "Grot. l. 2. c. 8. §. 7"
+  },
+  {
+   "id": 9161,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.7.12",
+   "at": [
+    [
+     "t",
+     6184,
+     6288
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.8.8",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "sin vero insulam fecisset, a cujus agro fecisset, id possideret, ac si ex communi quisque suum reciperet",
+   "source": "ut & insulæ in flumine natæ sint eorundem. Tum vero in fluminis inundatione distinguunt, ut levis quidem dominium non auferat, major auferat.",
+   "toUnit": "II.8.8",
+   "reason": "This section and those after it treat river floods, lost land and new islands.",
+   "links": [],
+   "citation": "Grotius l. 2. c. 8. §. 8. seqq."
+  },
+  {
+   "id": 9162,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.8.6",
+   "at": [
+    [
+     "t",
+     454,
+     512
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.1.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "quædam alicui obvenit, quatenus certi prædii est possessor",
+   "source": "ut servitutes prædiorum quæ jura realia dicuntur comparatione facta ad alia mere personalia: non quia non ipsa quoque personæ competant, sed quia non alii competunt quam qui rem certam habeat.",
+   "toUnit": "I.1.4",
+   "reason": "The place says real servitudes also belong to persons, but only to whoever holds a certain thing.",
+   "links": [],
+   "citation": "Grotius l. 1. c. 1. §. 4"
+  },
+  {
+   "id": 9163,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.9.5",
+   "at": [
+    [
+     "t",
+     307,
+     422
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.8.25",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "etiam solis pactis jure naturali dominium posse transferri: traditionem autem duntaxat requiri jure civili positivo",
+   "source": "Atqui supra diximus ad dominii translationem * naturaliter traditionem non requiri",
+   "toUnit": "II.8.25",
+   "reason": "The place says delivery is not required by nature to transfer ownership.",
+   "links": [],
+   "citation": "Grotius l. 2. c. 8. § 25"
+  },
+  {
+   "id": 9164,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.9.7",
+   "at": [
+    [
+     "t",
+     2899,
+     2986
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.8.25",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "etsi leges civiles efficere possint, ut ipso jure dominium in aliquem transeat hactenus",
+   "source": "imo etiam ante adeptam possessionem nonnullis casibus nunc quoque transit dominium, ut d hereditatis, e legatorum, f rei donatæ ecclesiis",
+   "toUnit": "II.8.25",
+   "reason": "The place lists cases where ownership passes before possession is taken.",
+   "links": [],
+   "citation": "Grotio allegantur l. 2. c. 8. §. 25"
+  },
+  {
+   "id": 9165,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.11.1",
+   "at": [
+    [
+     "t",
+     765,
+     877
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.7.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "In dubio autem præsumitur quemque id voluisse, quod naturali inclinationi simul ac officio quam maxime congruit.",
+   "source": "Creditur autem in dubio id quisque voluisse quod æquissimum atque honestissimum est.",
+   "toUnit": "II.7.3",
+   "reason": "The place grounds intestate succession in the presumed will of the deceased.",
+   "links": [],
+   "citation": "Grot. l. 2. c. 7. §. 3"
+  },
+  {
+   "id": 9166,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "IV.12.7",
+   "at": [
+    [
+     "t",
+     2864,
+     2946
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.4.9",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "CG",
+   "passage": "Multi præscriptionem juri naturali non repugnare, æquitatem naturalem secum habere",
+   "source": "Ac forte non improbabiliter dici potest non esse hanc rem in sola præsumtione positam, sed * jure gentium voluntario inductam hanc legem",
+   "toUnit": "II.4.9",
+   "reason": "The place treats prescription beyond memory as brought in by the voluntary law of nations rather than by nature alone.",
+   "links": [],
+   "citation": "Grotius l 2 c.4. §. 9"
+  },
+  {
+   "id": 9167,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "V.1.10",
+   "at": [
+    [
+     "t",
+     3678,
+     3753
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.12.14",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "dies est pars pretii, & plus est statim aliquid dare, quam post intervallum",
+   "source": "Ejus quoque damni aut lucri cessantis ratio haberi potest, quod ex pretii solutione dilata aut anticipata nascitur.",
+   "toUnit": "II.12.14",
+   "reason": "The place says delayed or early payment may be counted in the price.",
+   "links": [],
+   "citation": "Grotius l. 2. c. 12. §. 14"
+  },
+  {
+   "id": 9168,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "V.3.3",
+   "at": [
+    [
+     "t",
+     1323,
+     1394
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.8.7",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "CG",
+   "passage": "heic enim si de thesauro indicasset emtor, tam parvo agrum non emisset.",
+   "source": "Apud Hebræos receptum, * ut domino agri thesaurus cederet, videtur colligi posse ex Christi parabola, quæ extat Matthæi XIII.",
+   "toUnit": "II.8.7",
+   "reason": "The place treats treasure and reads the same parable of Matthew 13.",
+   "links": [],
+   "citation": "Grotius l. 2. cap. 8. § 7"
+  },
+  {
+   "id": 9169,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "V.6.4",
+   "at": [
+    [
+     "t",
+     34,
+     228
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.12.19",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "an, si eadem opera mea, puta itineris susceptio, pluribus simul possit esse utilis, & ego eam uni pro justa æquipollente mercede addixero, ab altero aut pluribus æqualem mercedem possim exigere?",
+   "source": "Quod si una opera pluribus utilis esse possit, ut itineris susceptio, & locator pluribus se in solidum singulis obstrinxerit, poterit de singulis mercedem pacisci quam ab uno exigeret, ubi lex non obstat",
+   "toUnit": "II.12.19",
+   "reason": "The text reports Grotius's view that full pay may be taken from each of several who benefit from one service, and the unit says so.",
+   "links": [],
+   "citation": "Grotius l. 2. c. 12. §. 19"
+  },
+  {
+   "id": 9170,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "V.9.3",
+   "at": [
+    [
+     "t",
+     59,
+     170
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.20.42",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "CG",
+   "passage": "ubi totius belli finis in eventum pugnæ integrorum exercituum, aut duorum pluriumvè utrinque lectorum confertur",
+   "source": "Sortis aleæ subjici belli exitus licite non semper potest, sed tum demum quoties de re agitur in quam plenum habemus dominium.",
+   "toUnit": "III.20.42",
+   "reason": "The text refers here for agreements that stake the end of a war on an uncertain event; the unit treats this, and III.20.43 next to it treats combats of chosen fighters.",
+   "links": [],
+   "citation": "Grotius l. 3. c. 20. §. 42"
+  },
+  {
+   "id": 9171,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "V.11.9",
+   "at": [
+    [
+     "t",
+     1008,
+     1121
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.19.14",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Hæc autem locum habent, si iste suum non præstiterit, qui priore loco præstare debebat, aut qui simul cum altero.",
+   "source": "Et huc referendus casus, si prior alter non impleret, quod ex sua parte implere tenebatur. Nam unius ejusdemque contractus capita singula alia aliis inesse videntur per modum conditionis",
+   "toUnit": "III.19.14",
+   "reason": "The text uses the place for the rule that one party is free when the other fails to perform, since the terms are mutual conditions.",
+   "links": [],
+   "citation": "Grotius l. 3. c. 19. §. 14"
+  },
+  {
+   "id": 9172,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "V.12.1",
+   "at": [
+    [
+     "t",
+     323,
+     412
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.16.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "maximopere est necessarium, nosse certas regulas, quibus genuinus eorundem sensus eruatur",
+   "source": "ipsa dictante naturali ratione jus est ei, cui quid promissum est, promissorem cogere ad id, quod recta interpretatio suggerit.",
+   "toUnit": "II.16.1",
+   "reason": "The text says it follows Grotius's chapter on interpretation, and II.16.1 opens that chapter with the need for right interpretation.",
+   "links": [],
+   "citation": "Grotium l. 2. c. 16"
+  },
+  {
+   "id": 9173,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "V.13.3",
+   "at": [
+    [
+     "t",
+     588,
+     729
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.23.7",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Inde primo omnium conandum, an per amicam disceptationem, congressis inter se partibus, aut earundem mandatariis, controversia componi queat.",
+   "source": "Primum est colloquium : Cum duo sint genera disceptandi, ait Cicero, unum per disceptationem, alterum per vim",
+   "toUnit": "II.23.7",
+   "reason": "The text says a friendly conference must be tried first, and the unit names conference as the first way to avoid war.",
+   "links": [],
+   "citation": "Grotius l. 2. c. 23. §. 7"
+  },
+  {
+   "id": 9174,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "V.13.3",
+   "at": [
+    [
+     "t",
+     916,
+     1000
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.23.9",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Ubi negotii natura, & partium facilitas fert, sors facillime liti finem dare potest.",
+   "source": "Tertia ratio est * per sortem : quam in hoc commendat Dion Chrysostomus oratione in Fortunam altera",
+   "toUnit": "II.23.9",
+   "reason": "The text uses the place for ending a dispute by lot, which the unit names as the third way.",
+   "links": [],
+   "citation": "Idem d. l. §. 9"
+  },
+  {
+   "id": 9175,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VI.1.23",
+   "at": [
+    [
+     "t",
+     2105,
+     2235
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.5.9",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "semper quidem ab initio DEO placuisse, ut matrimonium esset perpetuum: sub veteri tamen fœdere homines non fuisse ad hoc obligatos",
+   "source": "Deo gratissimum esse, ut perpetua sit ea conjunctio : non tamen eo evincitur à Deo * jam tunc imperatum ne qua de causa fœdus illud solveretur.",
+   "toUnit": "II.5.9",
+   "reason": "The text reports Grotius's view on the permanence of marriage before and after Christ, and the unit states it.",
+   "links": [],
+   "citation": "Grotius l. 2. c. 5 §. 9"
+  },
+  {
+   "id": 9176,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "VI.1.28",
+   "at": [
+    [
+     "t",
+     2347,
+     2434
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "VIII.9",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Priorem rationem de latius spargendis amicitiis per affinitates etiam probat Augustinus",
+   "source": "conjugia prohibere inter personas quæ sanguine se mutuò proximè contingerent, ut amicitiæ, &  necessitudines arctiores contraherentur inter familias à seinvicem longiùs disjunctas",
+   "toUnit": "VIII.9",
+   "reason": "Pufendorf says Cumberland agrees that marriage between close kin is forbidden so that friendship spreads wider through marriage ties, and Cumberland VIII.9 gives that reason.",
+   "links": [],
+   "citation": "Cumberland de leg. nat. c 8. §. 9"
+  },
+  {
+   "id": 9177,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "VI.1.34",
+   "at": [
+    [
+     "t",
+     2306,
+     2392
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "VIII.9",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "CG",
+   "passage": "Igitur utique ex positiva lege interdictum istiusmodi connubiorum videtur descendisse.",
+   "source": "Nuptiæ inter fratres & sorores dictatis rationis Communi hominum bono consulentis per latiorem sparsionem amicitiæ ex affinitate orituræ nunc prohibentur, quæ in Mundi primordiis licitæ fuerunt",
+   "toUnit": "VIII.9",
+   "reason": "Pufendorf says the ban on brother-sister marriage is not from the first order of things, and Cumberland VIII.9 says such marriages were lawful at the world's start and are banned now, though he grounds the ban in reason rather than positive law.",
+   "links": [],
+   "citation": "Cumberland de leg. nat. c. 8. §. 9"
+  },
+  {
+   "id": 9178,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VI.2.1",
+   "at": [
+    [
+     "t",
+     275,
+     339
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.5.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "idem oriri ex generatione, qua parentes quodammodo Deum referant",
+   "source": "Generatione parentibus jus acquiritur in liberos : utrique inquam parentum, patri, ac matri",
+   "toUnit": "II.5.1",
+   "reason": "The text uses the place for paternal power arising from generation, which the unit states.",
+   "links": [],
+   "citation": "Grotius l. 2. c. 5. §. 1"
+  },
+  {
+   "id": 9179,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "VII.1.3",
+   "at": [
+    [
+     "t",
+     2535,
+     2666
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "II.2",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "homines adulta ætate, & rationis usu gaudentes supponere soleamus, quando inquiritur, quid homini natura competat, aut non competat",
+   "source": "semper intelligere, seu supponere Naturam humanam ætatis jam adultæ, ubi mens est Sana in corpore Sano",
+   "toUnit": "II.2",
+   "reason": "The text uses the place for assuming adults with the use of reason when asking what is natural to man.",
+   "links": [],
+   "citation": "Cumberland. de leg. nat. c 2. § 2"
+  },
+  {
+   "id": 9180,
+   "table": "aurelius-meditations-1742",
+   "unit": "VII.2.4",
+   "at": [
+    [
+     "t",
+     2153,
+     2197
+    ]
+   ],
+   "family": "Au",
+   "work": "Marcus Aurelius, The Meditations, tr. Hutcheson and Moor · 1742 (1742)",
+   "locus": "VI.54",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quod examini non conducit, nec api conducit.",
+   "source": "What is not the interest of the hive, is not the interest of the bee.",
+   "toUnit": "VI.54",
+   "reason": "The citation gives the source of the quoted saying about the hive and the bee.",
+   "links": [],
+   "citation": "Marcus Antoninus l. 6. §. 54"
+  },
+  {
+   "id": 9181,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VII.5.9",
+   "at": [
+    [
+     "t",
+     2242,
+     2347
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.3.9",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "CG",
+   "passage": "Denique hautquaquam omnes actus, circa quos spei nostræ eventus non examussim respondet, licet retractare",
+   "source": "Sunt alii qui mutuam quandam subjectionem sibi fingunt, ut populus universus regi recte imperanti parere debeat, rex autem male imperans populo subjiciatur.",
+   "toUnit": "I.3.9",
+   "reason": "The text adds this place against taking back power from a degenerate king, and the unit rejects the people's power over a king who rules badly.",
+   "links": [],
+   "citation": "Grotius l. 1. c. 3. § 9"
+  },
+  {
+   "id": 9182,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VII.5.17",
+   "at": [
+    [
+     "t",
+     2038,
+     2175
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.3.12",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "si rex aliquis, libera populi voluntate constitutus, armis sibi subjiciat alium populum, proprio nomine ac periculo, propriisque sumtibus",
+   "source": "Evenire ergo potest ut rex * in quosdam populos imperium habeat proprio jure ; ita ut alienare etiam possit.",
+   "toUnit": "I.3.12",
+   "reason": "The text uses the place to show against Hotman that a king may conquer a people in his own right and at his own cost.",
+   "links": [],
+   "citation": "Grotius l. 1. cap. 3. §. 12"
+  },
+  {
+   "id": 9183,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VII.5.18",
+   "at": [
+    [
+     "t",
+     3715,
+     3807
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.3.21",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "Super jure tamen vitæ & necis scrupulus potest oriri ex l. 7. §. 1. D. de captiv. & postlim.",
+   "source": "Scimus quid ad hanc quæstionem Proculus responderit, scilicet liberum esse populum qui nullius alterius potestati subjectus sit, etiamsi in fœdere comprehensum sit",
+   "toUnit": "I.3.21",
+   "reason": "Pufendorf says Grotius tries to remove a doubt from the law of Proculus, and I.3.21 treats that law, though the answer to the doubt itself falls in the cut part.",
+   "links": [],
+   "citation": "Grotius l. 1. c. 3. §. 21"
+  },
+  {
+   "id": 9184,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VII.5.21",
+   "at": [
+    [
+     "t",
+     2081,
+     2183
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.3.21",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "CG",
+   "passage": "quando imbecilliores validiori permanentem aliquam prælationem deferunt, & inæqualiter fœderati fiunt.",
+   "source": "sed quod ex ipsa vi pactionis manentem prælationem quandam alteri donat ; hoc est ubi quis tenetur alterius imperium, ac majestatem conservare",
+   "toUnit": "I.3.21",
+   "reason": "The unit defines the unequal league by lasting pre-eminence, but the end of the section that Pufendorf points to is cut.",
+   "links": [],
+   "citation": "Grot. l. 1. c. 3. §. 21"
+  },
+  {
+   "id": 9185,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VII.6.4",
+   "at": [
+    [
+     "t",
+     1061,
+     1200
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.3.7",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "subjectum summæ potestatis faciunt commune, vel proprium, quorum illud sit civitas, hoc unus homo, aut concilium universorum, vel paucorum.",
+   "source": "ita summæ potestatis subjectum commune est civitas, quam perfectum cœtum esse supra diximus.",
+   "toUnit": "I.3.7",
+   "reason": "The unit makes the distinction between the common and the proper subject of sovereignty.",
+   "links": [],
+   "citation": "Grotius l. 1. cap. 3. §. 7"
+  },
+  {
+   "id": 9186,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VII.6.16",
+   "at": [
+    [
+     "t",
+     2873,
+     2958
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.3.12",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quæ contra regna patrimonialia disputat Franc. Hotomannus quæst. illustr. 1. resolvit",
+   "source": "Quod autem dixi, quædam imperia esse in pleno jure proprietatis, id est in patrimonia imperantis ; quidam viri eruditi hoc argumento oppugnant, quod liberi homines in commercio non sint.",
+   "toUnit": "I.3.12",
+   "reason": "The unit answers the objection made against patrimonial kingdoms.",
+   "links": [],
+   "citation": "Grotius l. 1. c. 3. §. 12"
+  },
+  {
+   "id": 9187,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VII.7.4",
+   "at": [
+    [
+     "t",
+     3031,
+     3141
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.4.14",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "CG",
+   "passage": "ejus vitium ne diuturnitate quidem temporis, quæ alias ad præscriptionem sufficere judicatur, purgari videtur.",
+   "source": "Nam & quæ vi parta primum sunt imperia, possunt ex voluntate tacita jus firmum accipere",
+   "toUnit": "II.4.14",
+   "reason": "Pufendorf sends the reader to compare the unit, which treats whether rule won by force can become firm with time and tacit consent.",
+   "links": [],
+   "citation": "Grotius l. 2. c. 4. §. 14. & "
+  },
+  {
+   "id": 9188,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VII.7.14",
+   "at": [
+    [
+     "t",
+     333,
+     427
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.7.24",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Talem modum succedendi quondam in Numidia fuisse usitatum, colligitur ex Livio l. XXIX. c. 29.",
+   "source": "ut qui sibi quoque tempore futuri sunt proximi succedant in regnum, sicut apud Numidas olim, puto tali ex causa, fratres liberis ultimi possessoris præferebantur.",
+   "toUnit": "II.7.24",
+   "reason": "The unit describes the same mode of succession with the examples of Numidia, Morocco and Fez.",
+   "links": [],
+   "citation": "Grot. l. 2. c. 7 §. 24"
+  },
+  {
+   "id": 9189,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VII.8.5",
+   "at": [
+    [
+     "t",
+     1744,
+     1868
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.4.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "CG",
+   "passage": "Imo & sibi ipsi consulit, qui potentiorum injurias mussitat potius, quam intempestivis querelis graviora sibi mala arcessit.",
+   "source": "qui in bello contra ducem seditiose se gerit, facit hoc cum suæ salutis periculo.",
+   "toUnit": "I.4.4",
+   "reason": "A man serves his own interest by bearing the wrongs of the powerful rather than bringing worse evils on himself by resisting; Grotius cites sayings to this effect. I.4.4 argues against resisting rulers and cites Pericles, Livy, Plato, Xenophon and Iamblichus to show that a private person's safety depends on public order and that sedition endangers the rebel himself.",
+   "links": [],
+   "citation": "Grotio l. 1. c. 4. §. 4"
+  },
+  {
+   "id": 9190,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VII.8.10",
+   "at": [
+    [
+     "t",
+     2372,
+     2482
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.6.5",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "CG",
+   "passage": "Et sane omnino præsumendum; quemlibet principem ea humanitate esse, ut malit cives suos quocunque modo servari",
+   "source": "Sic vicissim parti jus non est à corpore recedere,* nisi evidenter se aliter servare non possit",
+   "toUnit": "II.6.5",
+   "reason": "Pufendorf adds the place for the right of citizens to save themselves when they cannot otherwise, which the unit grants to a part of the state.",
+   "links": [],
+   "citation": "Idem l. 2. cap. 6. §. 5"
+  },
+  {
+   "id": 9191,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VII.8.10",
+   "at": [
+    [
+     "t",
+     3768,
+     3907
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.7.6",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "ubi si admittitur jus & dominium externum, non video, quare non aliqua quoque obligatio externa, quæ conscientiam non tangit, admitti queat",
+   "source": "cum multa sint jura quæ tantum exterius judicium spectant, qualia sunt hæc belli jura quæ nunc exponimus.",
+   "toUnit": "III.7.6",
+   "reason": "The unit admits an external right and ownership that do not bind the conscience.",
+   "links": [],
+   "citation": "Grot. l. 3. cap. 7. §. 6"
+  },
+  {
+   "id": 9192,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.2.6",
+   "at": [
+    [
+     "t",
+     4239,
+     4345
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.11.18",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "apud Guntherum Ligurino libro decimo, extant de obsidibus Cremensium, quos Fridericus machinis adpenderat.",
+   "source": "Atque ideo Narseti bono duci atrox visum de innoxiis obsidibus supplicium sumere narrat Agathias",
+   "toUnit": "III.11.18",
+   "reason": "Pufendorf compares the case of hostages with the unit, which treats the killing of innocent hostages.",
+   "links": [],
+   "citation": "Grotius lib. III. cap. 11. §. 18. cap. 20. §. 52. seqq."
+  },
+  {
+   "id": 9193,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.3.8",
+   "at": [
+    [
+     "t",
+     2693,
+     2822
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.20.5",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Rector civitatis damnatum cum dedecore & traductione vita exigit: non, quia delectetur ullius pœna, sed ut documentum omnium sint",
+   "source": "ergo ab homine hominem non recte puniri tantum puniendi causa. quæ ergo utilitates rectam faciant pœnam videamus.",
+   "toUnit": "II.20.5",
+   "reason": "The unit argues that one man may not punish another merely to delight in his pain or for punishment's own sake.",
+   "links": [],
+   "citation": "Grot. d. l. §. 5"
+  },
+  {
+   "id": 9194,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "VIII.3.24",
+   "at": [
+    [
+     "t",
+     1203,
+     1369
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "V.39",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "ubi incommoda aut oblectamenta ex vitio aliquo provenientia damno & dolori per pœnam conciliando præponderant, haudquidquam animum hominis sat valide à vitiis averti.",
+   "source": "Hinc etiam necesse esse dictat Ratio ut omnis pœnas evadendi spes multùm superetur, partim earum frequentiâ, partim acerbitate",
+   "toUnit": "V.39",
+   "reason": "The unit says punishments must be frequent and severe enough to outweigh the hope of gain or escape.",
+   "links": [],
+   "citation": "Cumberland de leg. nat. c. V. § 39"
+  },
+  {
+   "id": 9195,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.3.26",
+   "at": [
+    [
+     "t",
+     1538,
+     1565
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.2.5",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Neque illa explicatio, quam",
+   "source": "Quod vero sequitur de sanguine vicissim effundendo, videtur mihi non factum nudum, sed jus continere. Rem ita explico.",
+   "toUnit": "I.2.5",
+   "reason": "The text refers to Grotius's explanation of Genesis 9:6, and that explanation stands in this section.",
+   "links": [],
+   "citation": "Grotius l. 1. c. 2. §. 5"
+  },
+  {
+   "id": 9196,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.3.26",
+   "at": [
+    [
+     "t",
+     2796,
+     2889
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.1.14",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quo loco etiam tangi debent, quæ à multis anxiæ contra capitalia furum supplicia disputantur.",
+   "source": "Nam primum lex jus necis non habet in omnes cives ex quovis delicto, sed demum ex delicto tam gravi ut mortem mereatur.",
+   "toUnit": "II.1.14",
+   "reason": "The text sends the reader to Grotius's view against putting thieves to death, and the section states it.",
+   "links": [],
+   "citation": "Grotii l. 2. c. 1. §. 14"
+  },
+  {
+   "id": 9197,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.4.19",
+   "at": [
+    [
+     "t",
+     954,
+     1068
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.3.10",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Sic quod Turcarum monarcha vulgo dicitur imperator Persarum, rex, id in se nullam isti præ hoc eminentiam tribuit.",
+   "source": "Prima cautio hæc sit, ne decipiamur ambiguo nominis sono, aut rerum externarum specie.",
+   "toUnit": "I.3.10",
+   "reason": "The text says that titles add nothing to sovereign power, and the section warns against being misled by names.",
+   "links": [],
+   "citation": "Grotius l. 1. c. 3. §. 10"
+  },
+  {
+   "id": 9198,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.4.25",
+   "at": [
+    [
+     "t",
+     2212,
+     2336
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.7.8",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "difficillimum sit futurum probatu, abs prima stirpis origine intaminatum, & citra alieni mixturam sanguinem ad sese demissum",
+   "source": "at de patre hujus gradus certitudo haberi non potest, quod Homerus indicat dicens",
+   "toUnit": "II.7.8",
+   "reason": "The text says an unmixed descent is very hard to prove, and the section says that fatherhood cannot be known with certainty.",
+   "links": [],
+   "citation": "Grotius l. 2. c. 7. §. 8"
+  },
+  {
+   "id": 9199,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.5.9",
+   "at": [
+    [
+     "t",
+     365,
+     481
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "I.4.10",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "nihil agere regem, qui regnum in alium propria autoritate transferre aggreditur, nec subditos isto actu regis teneri",
+   "source": "Nam talis actus, si regnum electione aut successoria lege deferatur, nullus est : quæ autem nulla sunt, nullum habent juris effectum.",
+   "toUnit": "I.4.10",
+   "reason": "The text uses the place on a king's alienating a kingdom, and the section says such an act is void.",
+   "links": [],
+   "citation": "Grot. l. 1. c. 4. §. 10. & "
+  },
+  {
+   "id": 9200,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.6.4",
+   "at": [
+    [
+     "t",
+     536,
+     645
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.23.7",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "triplici potissimum via tentandum, ne res in arma erumpat; colloquio inter partes aut eorum mandatarios inito",
+   "source": "Primum est colloquium : Cum duo sint genera disceptandi, ait Cicero, unum per disceptationem, alterum per vim",
+   "toUnit": "II.23.7",
+   "reason": "The text gives three ways to avoid war, and Grotius treats them from this section on, beginning with talks.",
+   "links": [],
+   "citation": "Grotius l. 2. c. 23. §. 7. 11"
+  },
+  {
+   "id": 9201,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.6.4",
+   "at": [
+    [
+     "t",
+     868,
+     966
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.24.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Sed utut liquida sit belli causa, cordato tamen viro, antequam in arma ruat, probe sunt expendenda",
+   "source": "ne quis existimet ubi jus satis compertum est, statim aut oportere bellum suscipi, aut semper etiam licere.",
+   "toUnit": "II.24.1",
+   "reason": "The text cites the chapter on weighing matters before war even with a clear cause, which is the chapter's subject.",
+   "links": [],
+   "citation": "Grotius l. 2. c. 24"
+  },
+  {
+   "id": 9202,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.6.5",
+   "at": [
+    [
+     "t",
+     6,
+     39
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.22.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Injustas bellorum causas recenset",
+   "source": "Alii causas quasi justificas adferunt, quæ expensæ ad rectam rationem injustæ reperiuntur",
+   "toUnit": "II.22.4",
+   "reason": "The text cites the chapter for its list of unjust causes of war, which this chapter gives.",
+   "links": [],
+   "citation": "Grot. l. 2. c. 22"
+  },
+  {
+   "id": 9203,
+   "table": "cumberland-de-legibus-1672",
+   "unit": "VIII.6.5",
+   "at": [
+    [
+     "t",
+     2563,
+     2742
+    ]
+   ],
+   "family": "Cu",
+   "work": "Cumberland, De legibus naturae (1672)",
+   "locus": "II.15",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "CG",
+   "passage": "gliscens nimium vicini potentia in deliberationibus super bello magnum habet momentum: cum experientia compertum sit, plerisqus una cum viribus etiam dominandi libidinem crescere.",
+   "source": "ut hoc modo ita librentur vires singulorum quibus se adversùs aliorum vim tueantur, ut nullus ab alio quovis, in totius periculum aut detrimentum, absorberi possit",
+   "toUnit": "II.15",
+   "reason": "A neighbour's excessive growth in power weighs heavily in deliberating on war, since the wish to dominate grows with strength. At the end of II.15, which Pufendorf names ('in fine'), Cumberland says that the forces of each must be balanced so that no one can be swallowed by another; the unit is cut just after this.",
+   "links": [],
+   "citation": "Cumberland de leg nat. Cap. 2. §. 15"
+  },
+  {
+   "id": 9204,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.6.7",
+   "at": [
+    [
+     "t",
+     2417,
+     2538
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.11.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "quæ hosti inferuntur mala temperentur ad eum modum. quem in taxandis delictis; aliisque litibus forum civile solet sequi.",
+   "source": "Sunt quædam officia etiam adversus eos servanda à quibus injuriam acceperis. * Est enim ulciscendi & puniendi modus.",
+   "toUnit": "III.11.1",
+   "reason": "The text cites the chapters from here on for moderation toward an enemy, and this chapter opens that treatment.",
+   "links": [],
+   "citation": "Grot. l. 3. c. 11. seqq."
+  },
+  {
+   "id": 9205,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.6.9",
+   "at": [
+    [
+     "t",
+     1077,
+     1183
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.3.2",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "Neque cœtus latronum civitatis dignationem sortitur, licet ipsi inter se speciem quandam justitiæ servent.",
+   "source": "nec cœtus piratarum aut latronum civitas est, etiamsi forte æqualitatem quandam inter se servent sine qua nullus cœtus posset consistere.",
+   "toUnit": "III.3.2",
+   "reason": "The text says a band of robbers is not a state although it keeps some justice within, and the section says the same.",
+   "links": [],
+   "citation": "Grotius l. 3. c. 3. §. 2"
+  },
+  {
+   "id": 9206,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.6.13",
+   "at": [
+    [
+     "t",
+     7,
+     131
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.2.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "De repressaliis, sive violentis exsecutionibus in cives aut bona civium alterius reip., quæ justitiam administrare detrectat",
+   "source": "Alia exsecutionis violentæ species est ἐνεχυρασμὸς sive * pignoratio inter populos diversos; quod jus repressaliarum vocant recentiores jurisconsulti",
+   "toUnit": "III.2.4",
+   "reason": "The text cites the chapter for reprisals, which the chapter treats and this section names.",
+   "links": [],
+   "citation": "Grotius l. 3. c. 2"
+  },
+  {
+   "id": 9207,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.6.14",
+   "at": [
+    [
+     "t",
+     4873,
+     4969
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.25.8",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "Sed an & quis arma potest capere pro alienis subditis, ut ab ipsis injuriæ imperantis arceantur?",
+   "source": "Est & illud controversum, an justa sit belli causa pro subditis alienis, ut ab eis arceatur imperantis injuria.",
+   "toUnit": "II.25.8",
+   "reason": "The text refers to Grotius on taking arms for another ruler's subjects, and the section treats exactly that question.",
+   "links": [],
+   "citation": "Grotii l. 2. c. 25. §. 8"
+  },
+  {
+   "id": 9208,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.6.18",
+   "at": [
+    [
+     "t",
+     885,
+     954
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.1.21",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Priorum operam per mores gentium recte adhiberi, posteriorum non item",
+   "source": "quicquid alicui facere non licet,ad id eum impellere aut sollicitare non liceat.",
+   "toUnit": "III.1.21",
+   "reason": "Section 21 forbids soliciting enemy subjects to wrongdoing, and section 22, also cited, allows the use of those who offer themselves.",
+   "links": [],
+   "citation": "Grotius l. 3. c. 1. §. 21. 22"
+  },
+  {
+   "id": 9209,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.6.20",
+   "at": [
+    [
+     "t",
+     7,
+     139
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.6.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Adquirere jure naturali, ac salva conscientia justo bello ex rebus hostium ea quis potest, quæ ipsi debentur, aut debitis paria sunt",
+   "source": "jure naturæ quidem bello justo ea nobis acquiruntur, * quæ aut paria sunt ei quod cum nobis sit debitum aliter consequi non possumus",
+   "toUnit": "III.6.1",
+   "reason": "Section 1 gives the natural-law limit on acquisition in war, and section 2 gives the unlimited acquisition by the law of nations.",
+   "links": [],
+   "citation": "Grotius l. 3. c. 6 §. 1. 2. seqq."
+  },
+  {
+   "id": 9210,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.6.22",
+   "at": [
+    [
+     "t",
+     1439,
+     1514
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.7.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Marito aut patre capto, non statim potestas in uxorem & liberos adquiritur.",
+   "source": "Excipienda tamen sunt ea quæ ex singulari personæ proprietate fluunt ac proinde inalienabilia sunt ut jus patrium.",
+   "toUnit": "III.7.4",
+   "reason": "The text says capturing a person does not give power over wife and children, and the section excepts such personal rights from acquisition by war.",
+   "links": [],
+   "citation": "Grot. l. 3. c. 7. §. 4"
+  },
+  {
+   "id": 9211,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.7.6",
+   "at": [
+    [
+     "t",
+     44,
+     131
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.21.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "si post illas elapsas ad arma iterum sit redeundum, nova indictione belli opus non esse",
+   "source": "Quare nec nova indictione opus erit : nam sublato impedimento temporali ipso jure se exserit status belli non mortuus sed sopitus",
+   "toUnit": "III.21.3",
+   "reason": "Pufendorf says no new declaration of war is needed when a truce ends, and Grotius III.21.3 says the same.",
+   "links": [],
+   "citation": "Grotius l. 3. c. 21. §. 3"
+  },
+  {
+   "id": 9212,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.7.15",
+   "at": [
+    [
+     "t",
+     7,
+     61
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.22.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "De pactis ducum, & quid circa illa observandum, tradit",
+   "source": "INter publicas conventiones Vlpianus & hanc speciem posuit,quoties inter se duces belli quædam paciscuntur.",
+   "toUnit": "III.22.1",
+   "reason": "Pufendorf sends the reader to Grotius's chapter on the pacts of generals, which opens in III.22.1 with the pacts that generals make; his remark on §. 8 answers III.22.8, Inducias dare ducum est.",
+   "links": [],
+   "citation": "Grot. l. 3. c. 22"
+  },
+  {
+   "id": 9213,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.7.16",
+   "at": [
+    [
+     "t",
+     7,
+     75
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.23.5",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Denique quousque privati in bello cum hostibus pacisci queant, docet",
+   "source": "At quousque se extendat privatorum in paciscendo potestas difficilior inspectio est.",
+   "toUnit": "III.23.5",
+   "reason": "Pufendorf cites the chapter on private faith in war for how far private men may make pacts with the enemy, and III.23.5 asks that very question.",
+   "links": [],
+   "citation": "Idem l. 3. c. 23"
+  },
+  {
+   "id": 9214,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.8.1",
+   "at": [
+    [
+     "t",
+     0,
+     62
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.20.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "DE pactis, queis bellum plane finitur, ita plene exsecutus est",
+   "source": "In his quæ bellum finiunt spectantur principalia & accessiones. Principalia sunt ipsa quæ bellum finiunt, sive actu suo, ut pactiones",
+   "toUnit": "III.20.1",
+   "reason": "Pufendorf cites the whole chapter on the public faith by which war is ended, and III.20.1 lays out that treatment, starting with the pacts that end war.",
+   "links": [],
+   "citation": "Grotius l. 3. c. 20"
+  },
+  {
+   "id": 9215,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.8.2",
+   "at": [
+    [
+     "t",
+     42,
+     131
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "III.19.6",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "an pax & transactio cum civilibus rebellibus à civitate, eorumvé rectoribus sit servanda?",
+   "source": "Tamen si quasi cum desertoribus aut rebellibus actum sit, pœna promisso opponi non potest secundum ea quæ modo diximus.",
+   "toUnit": "III.19.6",
+   "reason": "The text says Grotius affirms that faith must be kept with rebels, and III.19.6 begins that argument.",
+   "links": [],
+   "citation": "Grotius l. 3. c. 19. §. 6. seqq."
+  },
+  {
+   "id": 9216,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.9.9",
+   "at": [
+    [
+     "t",
+     31,
+     149
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.16.17",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "si rex, qui cum fœdus fuit initum, à subditis suis fuerit pulsus, utrum fœderatus teneatur illi ferre auxilia promissa",
+   "source": "Sane cum rege initum fedus manet, etiamsi rex idem aut successor regno à subditis sit pulsus. Ius enim regni penes ipsum manet, utcunque possessionem amiserit",
+   "toUnit": "II.16.17",
+   "reason": "The text reports that the treaty holds for a king driven out by his subjects, which II.16.17 states.",
+   "links": [],
+   "citation": "Grotius d. l. §. 17"
+  },
+  {
+   "id": 9217,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.9.12",
+   "at": [
+    [
+     "t",
+     551,
+     696
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.15.16",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "neque ad istam sponsionem ratihabendam, neque ad rem in priorem statum restituendam tenebatur S. P. Q. Romanus; sed sufficiebat sponsores dedere.",
+   "source": "Ergo nec ad id quod interest, nec ad restitutionem populus tenebatur",
+   "toUnit": "II.15.16",
+   "reason": "The text says Rome was not bound by the Caudine pledge in strict law, which II.15.16 argues.",
+   "links": [],
+   "citation": "Grot. l. 2. c. 15. §. 16"
+  },
+  {
+   "id": 9218,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.9.13",
+   "at": [
+    [
+     "t",
+     30,
+     143
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.15.17",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "si summa potestas noverit à ministro suo sponsionem factam, & siluerit, an inde colligatur hanc ab ipsa adprobari",
+   "source": "Altera quæstio est, an sponsio obliget summam potestatem ex notitia & silentio.",
+   "toUnit": "II.15.17",
+   "reason": "The text asks whether knowledge and silence approve a pledge, which II.15.17 answers.",
+   "links": [],
+   "citation": "Grotius d. l. §. 17"
+  },
+  {
+   "id": 9219,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.10.4",
+   "at": [
+    [
+     "t",
+     373,
+     538
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.14.2",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "si scientes volentesque contractum aliquem ineant, qui alias per leges civiles invalidus erat; censentur contractum istum abs vi legum civilium, si qua est, exemisse",
+   "source": "Poterit tamen rex ut aliorum ita suos actus his legibus solvere ; quod an facere voluerit, ex circumstantiis erit æstimandum. Si fecerit, judicanda res erit ex mero jure naturali.",
+   "toUnit": "II.14.2",
+   "reason": "The added reference supports the point on how civil laws apply to a king's own contracts, which II.14.2 treats.",
+   "links": [],
+   "citation": "Grot. l. 2. c. 14. §. 2"
+  },
+  {
+   "id": 9220,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.10.5",
+   "at": [
+    [
+     "t",
+     213,
+     307
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.14.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "Nam quæ hoc modo resciduntur, jam antea hanc conditionem in se hebebant; nî superior noluerit.",
+   "source": "Nam quæ consequenter irrita redduntur, jam antea exceptionem in se habebant, nisi superior noluerit.",
+   "toUnit": "II.14.3",
+   "reason": "The text says a king cannot annul his own oath as he annuls his subjects' oaths, which II.14.3 states.",
+   "links": [],
+   "citation": "Grotius d. l. §. 3"
+  },
+  {
+   "id": 9221,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.11.2",
+   "at": [
+    [
+     "t",
+     3800,
+     3920
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.5.24",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "ne quis invitus civitate mutetur, nevè in civitate maneat invitus. Hæc sunt enim fundamenta firmissima nostræ libertatis",
+   "source": "Cicero pro Balbo laudat jus illud, ne quis in civitate maneat invitus, & fundamentum vocat libertatis, sui quemque juris & retinendi & dimittendi esse dominum.",
+   "toUnit": "II.5.24",
+   "reason": "The text uses the place for the freedom to leave one's state, which II.5.24 discusses with the same words of Cicero.",
+   "links": [],
+   "citation": "Grot. l. 2. c. 5. §. 24"
+  },
+  {
+   "id": 9222,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.11.8",
+   "at": [
+    [
+     "t",
+     263,
+     355
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.6.5",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "sed & integris urbibus, ac provinciis licere, quando alia salutis expediendæ via non adparet",
+   "source": "Sic vicissim parti jus non est à corpore recedere,* nisi evidenter se aliter servare non possit",
+   "toUnit": "II.6.5",
+   "reason": "The text says towns and provinces may submit to an enemy when they cannot otherwise be saved, which II.6.5 states.",
+   "links": [],
+   "citation": "Grot. l. 2. c. 6. §. 5"
+  },
+  {
+   "id": 9223,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.12.4",
+   "at": [
+    [
+     "t",
+     211,
+     321
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.9.8",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "respondet, eundem civitati post mutationem locum deberi, quem antea ipsa, ejusvè caput in conventibus habebat.",
+   "source": "quo loco in conventibus sedere debeat qui summum imperium in populum ante liberum accepit; eodem nimirum quo ipse populus",
+   "toUnit": "II.9.8",
+   "reason": "Pufendorf reports Grotius's answer on the seat in assemblies after a change of government, and the end of II.9.8 gives that answer: the new king takes the seat the people had, and the reverse.",
+   "links": [],
+   "citation": "Grot. l. 2. c. 9. §. 8"
+  },
+  {
+   "id": 9224,
+   "table": "seneca-latin",
+   "unit": "I.4.7",
+   "at": [
+    [
+     "t",
+     1913,
+     2101
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De ira",
+   "locus": "2 § 6",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Sed & primos illos motus, quos philosophi comparant oculorum nictibus, ne aut durent diu aut invalescant, diligenti attentione & exercitatione, ante omnia vero Dei Spiritu obtineri solere.",
+   "source": "ne oculi ad intentationem subitam digitorum comprimantur: ista non potest ratio uincere, consuetudo fortasse et adsidua obseruatio extenuat.",
+   "reason": "The first motions of passion, which philosophers compare to blinking, are involuntary and are kept in check by attention and practice. The unit shown, though headed §6, is the passage of II.4 on the involuntary first motion. It compares that motion to the eyes closing at a sudden gesture and says habit and attention weaken it.",
+   "links": [],
+   "citation": "Seneca de ira II. 4"
+  },
+  {
+   "id": 9225,
+   "table": "digest-latin",
+   "unit": "I.5.14",
+   "at": [
+    [
+     "t",
+     7419,
+     7509
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 49.16.6",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Sic recte imputabitur incendium vigili, qui cum illud exoriens prohibere posset, neglexit.",
+   "source": "Qui praepositum suum non protexit, cum posset, in pari causa factori habendus est",
+   "reason": "A person who fails to prevent harm that he could prevent is classed with the wrongdoer. The law treats a soldier who did not protect his commander, when he could, like the doer.",
+   "links": [],
+   "citation": "l. 6. §. 8. D. de re militari."
+  },
+  {
+   "id": 9226,
+   "table": "digest-latin",
+   "unit": "I.5.14",
+   "at": [
+    [
+     "t",
+     13793,
+     13844
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 2.10.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "quod quis per alium facit, ejus autor ipse censetur",
+   "source": "Fecisse autem dolo malo non tantum is putatur, qui suis manibus vel per suos retinuerit",
+   "reason": "What a person does through another is counted as his own act. The law holds liable both the one who detains by his own people and the one who asks others to do it.",
+   "links": [],
+   "citation": "l. 1. §. 1. D. de eo per quem factum erit"
+  },
+  {
+   "id": 9227,
+   "table": "codex-latin",
+   "unit": "II.4.18",
+   "at": [
+    [
+     "t",
+     2209,
+     2351
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 3.34.6",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "CG",
+   "passage": "& contrarium non obscure suadent hominum communis illa inclinatio, & omni exceptione majores testes; qui proximum sibi quemque esse admittunt.",
+   "source": "cum sit durum et crudelitati proximum ex tuis praediis aquae agmen ortum sitientibus agris tuis ad aliorum usum vicinorum iniuria propagari.",
+   "reason": "The law shows that no one must prefer another's good to his own, since each is nearest to himself. The rescript says it is harsh and near cruelty that water rising on your land should serve the neighbours while your own fields thirst, so a man may put his own good first.",
+   "links": [],
+   "citation": "l. 6 C. de servitut."
+  },
+  {
+   "id": 9228,
+   "table": "digest-latin",
+   "unit": "II.5.3",
+   "at": [
+    [
+     "t",
+     3020,
+     3171
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 4.7.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "Hoc autem revera ridiculum, philosophiam professos inter se litigare, cum oporteret, licet magni momenti esset, controversias amice inter se componere.",
+   "source": "non tamen eius factum improbat praetor, qui tanti habuit re carere, ne propter eam saepius litigaret ( haec enim verecunda cogitatio eius, qui lites exsecratur, non est vituperanda)",
+   "reason": "The law praises the man who gives up a thing rather than go to law, in support of settling disputes amicably. D. 4.7.4 says the praetor does not blame one who would rather lose a thing than litigate often, since hatred of lawsuits is not to be blamed.",
+   "links": [],
+   "citation": "l. 4. §. 1. D. de alienat. jud. mut."
+  },
+  {
+   "id": 9229,
+   "table": "codex-latin",
+   "unit": "II.5.17",
+   "at": [
+    [
+     "t",
+     3156,
+     3234
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 3.27.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "ut isti mortem, quam minabantur, excipiant, & id, quod intendebant, incurrant.",
+   "source": "mortem quam minabatur excipiat et id quod intendebat incurrat",
+   "reason": "The law permitting anyone to resist night plunderers in the fields is read as concerning violent robbers, who receive the death they threatened. The cited law gives the permission and the quoted reason.",
+   "links": [],
+   "citation": "l. 1. C. quando lic. unicuiq"
+  },
+  {
+   "id": 9230,
+   "table": "digest-latin",
+   "unit": "II.6.8",
+   "at": [
+    [
+     "t",
+     1186,
+     1271
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 43.24.7",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "CG",
+   "passage": "ubi incendium pervenisset ad ædes, quæ dejectæ sunt, eum qui dejecit esse absolvendum",
+   "source": "si tamen quid vi aut clam factum sit neque ignis usque eo pervenisset, simpli litem aestimandam: si pervenisset, absolvi eum oportere",
+   "reason": "One who pulls down a house to stop a fire is absolved if the fire had reached the house pulled down. The law states the rule in these words, on the opinion of Servius.",
+   "links": [],
+   "citation": "l. 7. §. 4 D. quod vi aut clam. statuat"
+  },
+  {
+   "id": 9231,
+   "table": "tacitus-latin",
+   "unit": "III.1.7",
+   "at": [
+    [
+     "t",
+     5024,
+     5227
+    ]
+   ],
+   "family": "A",
+   "work": "Tacitus, Germania",
+   "locus": "21",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "CG",
+   "passage": "ut ejusmodi homicidam involuntarium vindex sanguinis, extra asyli terminos deprehensum, impune occidere potuerit, nondum satis dispicimus, nî implacabili ejus populi genio aliquid indultum fuisse dicamus",
+   "source": "Suscipere tam inimicitias seu patris seu propinqui quam amicitias necesse est; nec implacabiles durant: luitur enim etiam homicidium certo armentorum ac pecorum numero recipitque satisfactionem universa domus",
+   "reason": "Compare the Germans' blood feud taken up by kin with the implacable Hebrew avenger of blood. Tacitus says kinsmen must take up a relative's feud, but that it is not implacable, since homicide is atoned with cattle; this is the comparison the text draws.",
+   "links": [],
+   "citation": "Tacit. Germ. c. 21"
+  },
+  {
+   "id": 9232,
+   "table": "seneca-latin",
+   "unit": "III.1.8",
+   "at": [
+    [
+     "t",
+     5422,
+     5484
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "5.24.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "CG",
+   "passage": "in bello acceptorum vulnerum cicatrices opinio virtutis tegit.",
+   "source": "postea ad Mundam in acie oculus mihi effossus est et in capite lecta ossa.",
+   "reason": "Disfigurement matters less when the wounds were received in war, because they are taken as proof of courage. Seneca tells of a veteran disfigured in battle whom Caesar did not recognise and then rewarded, which fits the point only as an example.",
+   "links": [],
+   "citation": "de benefic. l. V, c. 24. l. 13"
+  },
+  {
+   "id": 9233,
+   "table": "seneca-latin",
+   "unit": "III.2.3",
+   "at": [
+    [
+     "t",
+     1817,
+     1900
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Ad Marciam de consolatione §",
+   "locus": "19",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "CG",
+   "passage": "sed pro occulto consilio providentiæ suæ diversos per diversa casuum genera raptet.",
+   "source": "tota flebilis uita est: urgebunt noua incommoda, priusquam ueteribus satis feceris.",
+   "reason": "Human affairs are unstable and exposed to all kinds of misfortune. The unit, which is chapter XI in the usual numbering, treats the frailty of the human condition.",
+   "links": [],
+   "citation": "Seneca consol. ad Marciam c. XI"
+  },
+  {
+   "id": 9234,
+   "table": "institutes-latin",
+   "unit": "III.2.8",
+   "at": [
+    [
+     "t",
+     5787,
+     5913
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Institutes",
+   "locus": "Inst. 1.5.pr",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "CG",
+   "passage": "Cum uno communi nomine omnes homines adpellaruntur, Iure gentium tria hominum genera esse cœperunt; liberi, servi & libertini.",
+   "source": "cum uno naturali nomine homines appellaremur, iure gentium tria genera hominum esse coeperunt",
+   "reason": "Before slavery was introduced all men had one common name, and the law of nations then made three kinds. The opening of the title has the quoted sentence.",
+   "links": [],
+   "citation": "Inst. de libertin."
+  },
+  {
+   "id": 9235,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "III.3.11",
+   "at": [
+    [
+     "t",
+     239,
+     322
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.2.18",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "idque non impediat vel lege lata, vel illicita aliqua conspiratione, aut monopolio.",
+   "source": "tantum ne id aut lege lata, aut conspiratione impedire liceat.",
+   "toUnit": "II.2.18",
+   "reason": "Each person must let others acquire by price, work or exchange the things that make life convenient, without hindering this by law or conspiracy. Section 18 states the common right to acts of acquiring, and section 19 adds buying at a fair price.",
+   "links": [],
+   "citation": "Grotius d. l. §. 18. 19"
+  },
+  {
+   "id": 9236,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "III.3.12",
+   "at": [
+    [
+     "t",
+     7,
+     85
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.2.20",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Verum ut quis ad alterius res emendas teneatur, id nullo jure constitui tradit",
+   "source": "Ad sua autem vendenda non æquum jus est. nam cuilibet liberum est statuere quid velit acquirere aut non.",
+   "toUnit": "II.2.20",
+   "reason": "Grotius is cited for the rule that no law obliges anyone to buy another's goods. Grotius II.2.20 says there is no equal right to sell one's goods, since each is free to decide what he will acquire.",
+   "links": [],
+   "citation": "Grotius d. l. §. 20"
+  },
+  {
+   "id": 9237,
+   "table": "tacitus-latin",
+   "unit": "III.3.13",
+   "at": [
+    [
+     "t",
+     1170,
+     1352
+    ]
+   ],
+   "family": "A",
+   "work": "Tacitus, Annales",
+   "locus": "1 55",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "auctis privatim odiis, quod Arminius filiam ejus alii pactam rapuerat. Gener invisus, inimici soceri; quæque apud concordes vincula caritatis, incitamenta irarum apud infensos erant.",
+   "source": "auctis privatim odiis, quod Arminius filiam eius alii pactam rapuerat: gener invisus inimici soceri; quaeque apud concordes vincula caritatis, incitamenta irarum apud inrensos erant.",
+   "reason": "Tacitus shows that the rape of a betrothed girl bred hatred, not friendship, between Arminius and Segestes. Annals 1.55 holds the quoted words on Segestes and Arminius word for word.",
+   "links": [],
+   "citation": "Tacit. An. I. 55"
+  },
+  {
+   "id": 9238,
+   "table": "seneca-latin",
+   "unit": "III.5.9",
+   "at": [
+    [
+     "t",
+     3355,
+     3473
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.35.2",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "ut si constitueris te cuipiam advocatum in rem præsentem esse venturum, atque interim graviter ægrotare filius cœperit",
+   "source": "in rem praesentem venturus fui : sed aeger filius, sed puerpera uxor tenet.",
+   "reason": "A promise need not be kept when circumstances have changed, for instance when a son's illness keeps one from appearing as promised. Chapter 35 gives the rule and the same example; chapter 39 is not shown.",
+   "links": [],
+   "citation": "de beneficiis l. IV. c. 35. 39"
+  },
+  {
+   "id": 9239,
+   "table": "codex-latin",
+   "unit": "III.6.2",
+   "at": [
+    [
+     "t",
+     4170,
+     4304
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 2.3.2",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "CG",
+   "passage": "Juri autem Romano ambages heic, & pactum de non petendo comminisci placuit, ne obligatio, re contracta, nudo consensu tolli videretur.",
+   "source": "si creditores contra emptores actiones suas movisse probare potueris eosque eas spontanea suscepisse voluntate, exceptione taciti pacti non inutiliter defenderis.",
+   "reason": "The law is a further example of Roman law resting a defence on a tacit pact. C. 2.3.2 gives the seller of an inheritance an exception of tacit pact when the creditors sued the buyers and the buyers accepted the actions.",
+   "links": [],
+   "citation": "l. 2. C. de pactis"
+  },
+  {
+   "id": 9240,
+   "table": "seneca-latin",
+   "unit": "III.6.9",
+   "at": [
+    [
+     "t",
+     6591,
+     6709
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.27.5",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "CG",
+   "passage": "Etsi ubi quis cum eo, à quo semel fuit deceptus, denuo paciscatur citra peculiarem cautionem, imprudenter sane faciat.",
+   "source": "malus pater familiae habebitur, qui negotiorum gestorum damnato patrimonii sui curam mandaverit, quomodo dementissime testabitur, qui tutorem filio reliquerit pupillorum spoliatorem",
+   "reason": "Seneca shows it is folly to trust a man known to be faithless, so one once deceived should not contract again without caution. The end of the chapter, 4.27.5, calls it folly to entrust one's estate to a man condemned for mismanagement or a son to a known robber of wards.",
+   "links": [],
+   "citation": "de benefic. l. 4. c. 27"
+  },
+  {
+   "id": 9241,
+   "table": "digest-latin",
+   "unit": "III.6.11",
+   "at": [
+    [
+     "t",
+     1795,
+     1865
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 4.2.14",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "CG",
+   "passage": "recte pronunciant leges Romanæ, nihil interesse, quis metum incusserit",
+   "source": "In hac actione non quaeritur, utrum is qui convenitur an alius metum fecit",
+   "reason": "It does not matter who caused the fear. Paragraph 3 of the law states the rule.",
+   "links": [],
+   "citation": "l. 14. § 3. D. quod metus causa."
+  },
+  {
+   "id": 9242,
+   "table": "seneca-latin",
+   "unit": "III.6.16",
+   "at": [
+    [
+     "t",
+     4265,
+     4320
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "7.10.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.98,
+   "status": "match",
+   "step": "CG",
+   "passage": "syngraphas minus recte vocari inania habendi simulacra.",
+   "source": "Video istic diplomata et syngraphas et cautiones, vacua habendi simulacra",
+   "reason": "Seneca called written bonds empty images of possession, which the author thinks not quite right. The words stand in the unit, with vacua where the citing text has inania.",
+   "links": [],
+   "citation": "de benef. l. 7. c. 10"
+  },
+  {
+   "id": 9243,
+   "table": "digest-latin",
+   "unit": "III.8.4",
+   "at": [
+    [
+     "t",
+     695,
+     873
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 18.1.7",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "At vero inutilem esse ab initio promissionem statuunt, quando conditio est collata in arbitrium rei promittendi, seu ejus, qui promisit, v. g. dabo tibi decem, si mihi placuerit.",
+   "source": "quemadmodum si quis ita vendiderit, si voluerit, vel stipulanti sic spondeat \" si voluero, decem dabo\": neque enim debet in arbitrium rei conferri, an sit obstrictus.",
+   "reason": "The law shows that a promise under a condition left to the promisor's mere will is void. D. 18.1.7 says a sale or a promise 'si voluero, decem dabo' is void, since whether one is bound cannot be left to the debtor's will.",
+   "links": [],
+   "citation": "l. 7. princ. D. de contrah. emptione"
+  },
+  {
+   "id": 9244,
+   "table": "codex-latin",
+   "unit": "III.9.7",
+   "at": [
+    [
+     "t",
+     456,
+     507
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 8.54.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.99,
+   "status": "match",
+   "step": "CG",
+   "passage": "Sed perfecta donatio conditiones non amplius capit.",
+   "source": "Perfecta donatio condiciones postea non capit.",
+   "reason": "A completed gift cannot receive new conditions. The law states the rule in nearly the same words.",
+   "links": [],
+   "citation": "l. 4. C de donat. quæ sub modo."
+  },
+  {
+   "id": 9245,
+   "table": "seneca-latin",
+   "unit": "IV.1.18",
+   "at": [
+    [
+     "t",
+     4833,
+     4919
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Thyestes",
+   "locus": "320-328",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quanquam ars sit non paucis usurpata, ut fallant eos, per quos fallere alios cogitant.",
+   "source": "Ipsosque per quos fallere alium cogitas falles? Vt ipsi crimine et culpa vacent, quid enim necesse est liberos sceleri meos inserere?",
+   "reason": "Seneca's Thyestes is cited for the art of deceiving the very people through whom one means to deceive others. Line 320 asks whether Atreus will deceive the very men through whom he plans to deceive another.",
+   "links": [],
+   "citation": "Senec. Thyeste v. 320"
+  },
+  {
+   "id": 9246,
+   "table": "digest-latin",
+   "unit": "IV.1.20",
+   "at": [
+    [
+     "t",
+     2393,
+     2480
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 48.3.13",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "non adparere, quare non quovis modo, citra tamen injuriam tertii, eam liceat declinare.",
+   "source": "qui, cum recepti essent in carcerem, conspiraverint, ut ruptis vinculis et effracto carcere evadant",
+   "reason": "The place is set against the view that a person may evade punishment by any means that does not injure a third party. The law punishes prisoners who conspire to break out, even if innocent of the original charge.",
+   "links": [],
+   "citation": "l. 13. D. de custodia & exhibitione reorum."
+  },
+  {
+   "id": 9247,
+   "table": "digest-latin",
+   "unit": "IV.2.2",
+   "at": [
+    [
+     "t",
+     3310,
+     3386
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 12.2.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "CG",
+   "passage": "quod leges Romanæ permiserunt contra mulierem jurari, quod non sit prægnans.",
+   "source": "Unde Marcellus scribit etiam de eo iurari posse, an praegnas sit mulier vel non sit, et iuriiurando standum",
+   "reason": "Roman law allowed an oath to be sworn against a woman that she was not pregnant. The unit says an oath may be taken on whether a woman is pregnant, including one sworn against her.",
+   "links": [],
+   "citation": "l. 3. §. 3. D de jurejur."
+  },
+  {
+   "id": 9248,
+   "table": "tacitus-latin",
+   "unit": "IV.6.3",
+   "at": [
+    [
+     "t",
+     1303,
+     1447
+    ]
+   ],
+   "family": "A",
+   "work": "Tacitus, Germania",
+   "locus": "26",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Agri pro numero cultorum ab universis per vicos (sic enim legit Grotius pro vices) occupantur, quos mox inter se secundum dignationem partiuntur",
+   "source": "Agri pro numero cultorum ab universis in vices occupantur, quos mox inter se secundum dignationem partiuntur; facilitatem partiendi camporum spatia praestant. Arva per annos mutant, et superest ager.",
+   "reason": "Tacitus is quoted for the Germans' common occupation of land, later divided among them by rank. Germania 26 holds the quoted words; the text reads 'in vices' where the citing text follows Grotius's 'per vicos'.",
+   "links": [],
+   "citation": "Tacitus German. c. 26"
+  },
+  {
+   "id": 9249,
+   "table": "digest-latin",
+   "unit": "IV.11.13",
+   "at": [
+    [
+     "t",
+     7,
+     106
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 5.2.15",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Deficientibus liberis primi & ulteriorum graduum, successionem deferri adscendentibus rationis erat",
+   "source": "turbato tamen ordine mortalitatis non minus parentibus quam liberis pie relinqui debet.",
+   "reason": "When children are lacking or die first, succession should rightly go to the ascendants. The unit says that when the order of death is upset, parents are owed an inheritance no less than children.",
+   "links": [],
+   "citation": "l. 15. D. de inoffic. testam."
+  },
+  {
+   "id": 9250,
+   "table": "seneca-latin",
+   "unit": "IV.13.5",
+   "at": [
+    [
+     "t",
+     2275,
+     2381
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "4.10.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quam tamen alias exceptionem lex de restituendo deposito ex certis circumstantiis habeat, passim traditur.",
+   "source": "Depositum reddere per se res expetenda est; non tamen semper reddam nec quolibet loco nec quolibet tempore.",
+   "reason": "The duty to return a deposit admits exceptions in certain circumstances. Section 4.10.1 states that a deposit is not always to be returned.",
+   "links": [],
+   "citation": "de beneficiis l. 4 c. 10"
+  },
+  {
+   "id": 9251,
+   "table": "digest-latin",
+   "unit": "IV.13.13",
+   "at": [
+    [
+     "t",
+     3303,
+     3395
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 11.7.14",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "Cæterum æquitatem istius restitutionis in similibus quoque casibus consideravit jus Romanum.",
+   "source": "Haec actio quae funeraria dicitur ex bono et aequo oritur: continet autem funeris causa tantum impensam",
+   "reason": "Roman law recognised the equity of repaying expenses laid out for another in similar cases. The unit gives an equitable action to recover funeral expenses laid out for another.",
+   "links": [],
+   "citation": "l. 14 §. 13. D. de religios. & sumptibus funer."
+  },
+  {
+   "id": 9252,
+   "table": "seneca-latin",
+   "unit": "V.1.13",
+   "at": [
+    [
+     "t",
+     1161,
+     1273
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "5.14.4",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "Sic corium, charta, aut simile quid, certo signo impressum, numi vicem non semel subiit in magnis necessitatibus",
+   "source": "Aes alienum habere dicitur et qui aureos debet et qui corium forma publica percussum, quale apud Lacedaemonios fuit, quod usum numeratae pecuniae praestat.",
+   "reason": "Seneca is cited for stamped leather serving as money in place of coin. De beneficiis 5.14.4, near the end of the chapter, names leather stamped with a public mark that served as money among the Spartans.",
+   "links": [],
+   "citation": "de beneficiis l. V. c. 14"
+  },
+  {
+   "id": 9253,
+   "table": "digest-latin",
+   "unit": "V.4.6",
+   "at": [
+    [
+     "t",
+     3545,
+     3653
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 13.6.18",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "CG",
+   "passage": "eamque compendii sui causa perire passus fuerit commodatarius, non est quare commodans illud damnum sentiat.",
+   "source": "talis diligentia praestanda est, qualem quisque diligentissimus pater familias suis rebus adhibet, ita ut tantum eos casus non praestet, quibus resisti non possit",
+   "reason": "A borrower who could have saved the thing and let it perish must bear the loss. The unit states the general rule of strictest diligence, excusing only irresistible accidents, though the case of preferring one's own goods is not in it.",
+   "links": [],
+   "citation": "l. 18. princ. D. commodati."
+  },
+  {
+   "id": 9254,
+   "table": "digest-latin",
+   "unit": "V.4.7",
+   "at": [
+    [
+     "t",
+     2800,
+     2911
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 44.7.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "CG",
+   "passage": "Et ob posteriorem rationem in deposito à culpa excusatur, qui in eo custodiendo ad suum modum curam præstiterit",
+   "source": "neglegentiae vero nomine ideo non tenetur, quia qui neglegenti amico rem custodiendam committit, de se queri debet.",
+   "reason": "A depositary is excused if he took the care he usually takes, since the depositor chose a careless friend. The unit says the depositary is not liable for negligence because the depositor chose a negligent friend.",
+   "links": [],
+   "citation": "l. 1. §. 5. D. de obligat. & action."
+  },
+  {
+   "id": 9255,
+   "table": "digest-latin",
+   "unit": "V.5.4",
+   "at": [
+    [
+     "t",
+     833,
+     1011
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 18.2.2",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "vel ut perfecta sit emtio, sed sub conditione, ubi scil. melior sit oblata occasio, resolvatur: vel si id fuerit actum, ut non adparente conditione, demum contractus perficiatur.",
+   "source": "nam si quidem hoc actum est, ut meliore allata condicione discedatur, erit pura emptio, quae sub condicione resolvitur: sin autem hoc actum est, ut perficiatur emptio, nisi melior condicio offeratur, erit emptio condicionalis.",
+   "reason": "The law is cited for the two forms of in diem addictio: a pure sale resolved on a condition, or a conditional sale. D. 18.2.2 makes the same distinction between a pure sale resolved on a condition and a conditional sale.",
+   "links": [],
+   "citation": "l. 2. D. de in diem addict."
+  },
+  {
+   "id": 9256,
+   "table": "digest-latin",
+   "unit": "V.7.11",
+   "at": [
+    [
+     "t",
+     1374,
+     1488
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 20.2.8",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Sic nihil vitii habere judicatur antichresis, qua quis interea fructus ex pignore pro mutuo data pecunia percipit.",
+   "source": "Cum debitor gratuita pecunia utatur, potest creditor de fructibus rei sibi pigneratae ad modum legitimum usuras retinere.",
+   "reason": "The law shows that antichresis, taking the fruits of a pledge in place of interest on a loan, is allowed. D. 20.2.8 lets a creditor who lent without interest keep lawful interest out of the fruits of the pledge.",
+   "links": [],
+   "citation": "l. 8. D. in quibus caus. pignus tacite contrah."
+  },
+  {
+   "id": 9257,
+   "table": "digest-latin",
+   "unit": "V.10.9",
+   "at": [
+    [
+     "t",
+     1346,
+     1434
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 3.3.51",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.65,
+   "status": "match",
+   "step": "CG",
+   "passage": "Par quoque est, ut exceptiones debitoris, ex ipso negotio fluentes, fidejussori prosint.",
+   "source": "defensor mariti in amplius quam maritus facere possit non est condemnandus.",
+   "reason": "Defences of the principal debtor that arise from the transaction should also serve the one who stands in for him. The unit gives the husband's defender the husband's limit of liability, though it speaks of a defender and not of a surety.",
+   "links": [],
+   "citation": "l. 51. D. de procurator."
+  },
+  {
+   "id": 9258,
+   "table": "tacitus-latin",
+   "unit": "VI.1.8",
+   "at": [
+    [
+     "t",
+     2710,
+     2777
+    ]
+   ],
+   "family": "A",
+   "work": "Tacitus, Germania",
+   "locus": "20",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "licebit legi civili tempus ætatemque connubio jungendorum definire.",
+   "source": "Sera iuvenum venus, eoque inexhausta pubertas. Nec virgines festinantur; eadem iuventa, similis proceritas",
+   "reason": "A further authority on the fitting age for marriage. The chapter says the Germans married late, both sexes at a like mature age.",
+   "links": [],
+   "citation": "Tacitus Germ. c 20"
+  },
+  {
+   "id": 9259,
+   "table": "tacitus-latin",
+   "unit": "VI.1.11",
+   "at": [
+    [
+     "t",
+     3654,
+     3705
+    ]
+   ],
+   "family": "A",
+   "work": "Tacitus, Germania",
+   "locus": "19",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.99,
+   "status": "match",
+   "step": "CG",
+   "passage": "Apud Germanos maritis adulterii pœna fuit permissa.",
+   "source": "Paucissima in tam numerosa gente adulteria, quorum poena praesens et maritis permissa",
+   "reason": "Among the Germans husbands were allowed to punish adultery. The chapter says this in the same words.",
+   "links": [],
+   "citation": "Tacit. German. c. 19"
+  },
+  {
+   "id": 9260,
+   "table": "codex-latin",
+   "unit": "VI.1.23",
+   "at": [
+    [
+     "t",
+     2971,
+     3068
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 5.17.8",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "ne inter antiquissimos quidem Christianos divortia penitus fuisse illicita extra causam adulterii",
+   "source": "si latronem vel latronum susceptorem vel abactorem aut plagiarium",
+   "reason": "A Christian emperor's law shows that divorce was allowed for causes other than adultery. The law lists many lawful grounds of repudiation besides adultery.",
+   "links": [],
+   "citation": "l. 8. C. de repudiis"
+  },
+  {
+   "id": 9261,
+   "table": "digest-latin",
+   "unit": "VI.2.6",
+   "at": [
+    [
+     "t",
+     1841,
+     1953
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 48.19.39",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "hautquidquam potestatem patriam se eousque extendere, ut prolem vel intra materna viscera hærentem queat elidere",
+   "source": "si qua visceribus suis post divortium, quod praegnas fuit, vim intulerit, ne iam inimico marito filium procrearet, ut temporali exilio coerceatur",
+   "reason": "A father's or mother's power does not extend to destroying a child still in the womb. The law punishes abortion; the citation is of Grotius's remark on this law, which is not shown.",
+   "links": [],
+   "citation": "l. 39. D. de pœnis."
+  },
+  {
+   "id": 9262,
+   "table": "institutes-latin",
+   "unit": "VI.2.12",
+   "at": [
+    [
+     "t",
+     922,
+     983
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Institutes",
+   "locus": "Inst. 1.9.pr",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "CG",
+   "passage": "Circa quod jus, quale alios non habere profitetur Justinianus",
+   "source": "nulli enim alii sunt homines qui talem in liberos habeant potestatem qualem nos habemus.",
+   "reason": "Justinian says no other people have such paternal power as the Romans. The sentence stands in the unit as shown, which includes the older section 2.",
+   "links": [],
+   "citation": "§. 2. Instit. de patr. potestate"
+  },
+  {
+   "id": 9263,
+   "table": "seneca-latin",
+   "unit": "VII.1.4",
+   "at": [
+    [
+     "t",
+     6746,
+     6794
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, Epistulae morales",
+   "locus": "17_18.103.2",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "millies plura mala homo quam bestia perpetraret.",
+   "source": "nisi quod illarum perniciosus est primus incursus; quos transiere, non quaerunt. Numquam enim illas ad nocendum nisi necessitas incitat",
+   "reason": "A bad man does far more harm than a beast. The letter says beasts harm only from need, while man takes pleasure in destroying man.",
+   "links": [],
+   "citation": "Seneca epist. CIII"
+  },
+  {
+   "id": 9264,
+   "table": "tacitus-latin",
+   "unit": "VII.2.3",
+   "at": [
+    [
+     "t",
+     401,
+     574
+    ]
+   ],
+   "family": "A",
+   "work": "Tacitus, Annales",
+   "locus": "1 32",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.75,
+   "status": "match",
+   "step": "CG",
+   "passage": "Aut si maxime aliquando in unam actionem spe victoriæ, prædæ, aut vindictæ, impetu vel consilio sic satis consentiant; (id quod quandoque in plebe furibunda quoque cernitur,",
+   "source": "repente lymphati destrictis gladiis in centuriones invadunt: ea vetustissima militaribus odiis materies et saeviendi principium.",
+   "reason": "Tacitus is cited for a furious crowd that sometimes acts together on one impulse. Annals 1.32 tells how the mutinous legions fell together on their centurions in sudden frenzy; the sentence on their acting as one is cut.",
+   "links": [],
+   "citation": "Tacit. Ann. 1. c. 32. v. 6. 7"
+  },
+  {
+   "id": 9265,
+   "table": "digest-latin",
+   "unit": "VII.2.18",
+   "at": [
+    [
+     "t",
+     676,
+     794
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 42.1.38",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "Sic qui in XX. condemnant, & qui in X. conjungentur in X. contra sententiam absolventem, & reus condemnabitur in decem",
+   "source": "Si diversis summis condemnent iudices, minimam spectandam esse iulianus scribit.",
+   "reason": "The law is cited for joining votes that differ only in amount, so that the defendant is condemned in the smaller sum. D. 42.1.38 § 1 says that when judges condemn in different sums, the smallest sum is to be followed.",
+   "links": [],
+   "citation": "l. 38. §. 1. D. de re judicata"
+  },
+  {
+   "id": 9266,
+   "table": "seneca-latin",
+   "unit": "VIII.1.6",
+   "at": [
+    [
+     "t",
+     5882,
+     5987
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "2.21.5",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "CG",
+   "passage": "Hinc merito laudatur Julius Græcinus, qui Marcum Silanum accusare jussus, & quia abnuerat interfectus est",
+   "source": "utamur Graecini Iulii, viri egregii, quem C. Caesar occidit ob hoc unum, quod melior vir erat, quam esse quemquam tyranno expedit.",
+   "reason": "Seneca gives high praise to Julius Graecinus. The unit praises Graecinus and records that the emperor killed him.",
+   "links": [],
+   "citation": "de benef. II. 21"
+  },
+  {
+   "id": 9267,
+   "table": "seneca-latin",
+   "unit": "VIII.3.9",
+   "at": [
+    [
+     "t",
+     268,
+     393
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De clementia",
+   "locus": "1.22.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.97,
+   "status": "match",
+   "step": "CG",
+   "passage": "In pœnis respici vel utilitatem ejus, qui peccavit, vel ejus, cujus intererat non esse peccatum, vel indistincte quorumlibet.",
+   "source": "aut ut eum, quem punit, emendet, aut ut poena eius ceteros meliores reddat, aut ut sublatis malis securiores ceteri vivant.",
+   "reason": "Punishment aims at correcting the offender, improving others, or making others safer. The unit states the same three ends of punishment.",
+   "links": [],
+   "citation": "Seneca de Clement. lib. 1. cap. 22"
+  },
+  {
+   "id": 9268,
+   "table": "digest-latin",
+   "unit": "VIII.3.25",
+   "at": [
+    [
+     "t",
+     219,
+     391
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 47.17.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "respiciendam esse personam ipsius delinquentis, & in eadem illas qualitates, quæ sensum pœnæ ex ætate, sexu, statu, opibus, viribus, & similibus minuere aut augere possint.",
+   "source": "sed si telo se fures defendunt vel effractores vel ceteri his similes nec quemquam percusserunt, metalli poena vel honestiores relegationis adficiendi erunt.",
+   "reason": "The law is one of many cited to show that punishment must be fitted to the person and rank of the offender. D. 47.17.1 gives thieves who defend themselves the mines, but men of higher rank relegation, so the penalty follows the person.",
+   "links": [],
+   "citation": "l. 1. D. de fur. balnear."
+  },
+  {
+   "id": 9269,
+   "table": "codex-latin",
+   "unit": "VIII.3.27",
+   "at": [
+    [
+     "t",
+     2852,
+     2899
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 9.46.10",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Pro talione quoque allegatur Deuteron. XIX. 19.",
+   "source": "Quisquis crimen intendit, non impunitam fore noverit licentiam mentiendi, cum calumniantes ad vindictam poscat similitudo supplicii.",
+   "reason": "The law is cited for the talion, the false accuser suffering the punishment he sought for another. C. 9.46.10, the last law of the title, says false accusers are punished with a like penalty.",
+   "links": [],
+   "citation": "l. ult. C. de calumniat."
+  },
+  {
+   "id": 9270,
+   "table": "codex-latin",
+   "unit": "VIII.3.33",
+   "at": [
+    [
+     "t",
+     711,
+     785
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 9.47.22",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "Cui consequens est, liberos innoxios non debere puniri ob delicta majorum.",
+   "source": "Sancimus ibi esse poenam, ubi et noxa est. Propinquos notos familiares procul a calumnia submovemus, quos reos sceleris societas non facit",
+   "reason": "The law shows that innocent children and kin are not to be punished for another's crime. C. 9.47.22 says punishment lies where the guilt is and keeps kin and friends free of the charge.",
+   "links": [],
+   "citation": "l. 22. C. de pœnis."
+  },
+  {
+   "id": 9271,
+   "table": "codex-latin",
+   "unit": "VIII.4.22",
+   "at": [
+    [
+     "t",
+     739,
+     813
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 12.43.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "naturalem inter socios hunc esse ordinem, prout quisq; in societatem venit",
+   "source": "Tirones in scholis loco semper posteriore ponantur. nec enim patimur quemquam celsiorem gradum obtinere, nisi cui et laborum adsiduitas et stipendiorum prolixitas suffragatur.",
+   "reason": "Among associates the natural order of place follows the order in which each was received. The law puts recruits always in the last place and ranks by length of service, an example of order by reception.",
+   "links": [],
+   "citation": "l. ult. C. de tiron."
+  },
+  {
+   "id": 9272,
+   "table": "codex-latin",
+   "unit": "VIII.4.22",
+   "at": [
+    [
+     "t",
+     611,
+     666
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 12.5.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.93,
+   "status": "match",
+   "step": "CG",
+   "passage": "ut secundum ordinem receptionis locus cuique assignetur",
+   "source": "ut in sedibus et in concessu is eis ordo servetur, quem ordo provectionis ostenderit",
+   "reason": "Places in a body follow the order in which members came in. The law orders seating among equals by the order of promotion.",
+   "links": [],
+   "citation": "l. 1. C. de præpos. sacri cubiculi."
+  },
+  {
+   "id": 9273,
+   "table": "cicero-latin",
+   "unit": "VIII.4.28",
+   "at": [
+    [
+     "t",
+     3180,
+     3288
+    ]
+   ],
+   "family": "C",
+   "work": "Cicero, Epistulae ad familiares",
+   "locus": "7.29.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.7,
+   "status": "match",
+   "step": "CG",
+   "passage": "Quæ cum in hæredes transirent non sine onere, quomodo per coëmtiones extincta sint, docet Cicero pro Murena.",
+   "source": "quod quidem si inter senes comptionalis venale proscripserit, egerit non multum.",
+   "reason": "The reader is sent to Godefroy's note on this letter for how family sacra were put an end to by coemptions. The letter names the senes coemptionales, the phrase Godefroy explains; his note itself is not shown.",
+   "links": [],
+   "citation": "Ciceronis epist. famil. VII. 29"
+  },
+  {
+   "id": 9274,
+   "table": "seneca-latin",
+   "unit": "VIII.4.31",
+   "at": [
+    [
+     "t",
+     1364,
+     1426
+    ]
+   ],
+   "family": "S",
+   "work": "Seneca, De beneficiis",
+   "locus": "3.28.1",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "non debere nobiles solo sanguine, sed multo magis virtute niti",
+   "source": "Eadem omnibus principia eademque origo ; nemo altero nobilior, nisi cui rectius ingenium et artibus bonis aptius.",
+   "reason": "Nobility should rest on virtue rather than on blood alone. Seneca says all have the same origin and no one is nobler except by better character; 3.28.2 adds the same about family pedigrees.",
+   "links": [],
+   "citation": "de beneficiis l. 3. c. 28"
+  },
+  {
+   "id": 9275,
+   "table": "digest-latin",
+   "unit": "VIII.6.8",
+   "at": [
+    [
+     "t",
+     314,
+     419
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 4.2.13",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.95,
+   "status": "match",
+   "step": "CG",
+   "passage": "aut si quid sibi debitum denegatur propria violentia extorquere; sed super hisce magistratus est adeundus",
+   "source": "vis est et tunc, quotiens quis id, quod deberi sibi putat, non per iudicem reposcit.",
+   "reason": "In a state a private person may not take by his own force what is owed him but must go to the magistrate. The decree of Marcus calls it force to claim what one thinks owed without a judge, and takes away the creditor's right.",
+   "links": [],
+   "citation": "l. 13. D. quod metus causa."
+  },
+  {
+   "id": 9276,
+   "table": "grotius-de-jure-belli-1646",
+   "unit": "VIII.6.12",
+   "at": [
+    [
+     "t",
+     1777,
+     1878
+    ]
+   ],
+   "family": "G",
+   "work": "Grotius, De iure belli ac pacis (1646)",
+   "locus": "II.21.3",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.9,
+   "status": "match",
+   "step": "CG",
+   "passage": "quatenus civitas causam belli contra se præbeat recipiendo & defendendo eos, qui in alios deliquerunt",
+   "source": "Hoc ergo jus civitas apud quem nocens degit ejusve rector impedire non debet.",
+   "toUnit": "II.21.3",
+   "reason": "Grotius treats how far a state gives cause of war by receiving and protecting those who offended others. II.21.3 opens the question of receiving offenders against punishment, and II.21.4 goes on to the duty to punish or surrender them.",
+   "links": [],
+   "citation": "Grotius d. l. §. 3. 4. 5. 6"
+  },
+  {
+   "id": 9277,
+   "table": "codex-latin",
+   "unit": "VIII.10.8",
+   "at": [
+    [
+     "t",
+     1668,
+     1722
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Codex",
+   "locus": "C. 2.4.12",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.85,
+   "status": "match",
+   "step": "CG",
+   "passage": "sed sufficit si probabilem rationem facti sui habuerit",
+   "source": "nam priore casu ratam manere transactionem iubebit, posteriore nocere civitati gratiam non sinet.",
+   "reason": "Acts of administrators bind the city when there was reasonable ground for them and they are not plainly unfair. A compromise by city administrators on a doubtful claim stands, but a gratuitous remission does not.",
+   "links": [],
+   "citation": "l. 12. C. de transact."
+  },
+  {
+   "id": 9278,
+   "table": "digest-latin",
+   "unit": "VIII.12.7",
+   "at": [
+    [
+     "t",
+     3593,
+     3626
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 46.3.98",
+   "page": "",
+   "inNote": false,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "CG",
+   "passage": "etsi huic legi repugnare videatur",
+   "source": "nec simili argumento usus est, ut, si navem, quam tu promisisti",
+   "reason": "This law seems to contradict the view that a thing stays the same while its parts are gradually replaced, as with a ship. The ship example begins at the end of the last paragraph; its conclusion is cut.",
+   "links": [],
+   "citation": "l. 98 §. ult D. de solution"
+  }
+ ]
+}

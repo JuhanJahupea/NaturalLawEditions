@@ -1,0 +1,64 @@
+{
+ "format": "nle-additions/1",
+ "edition": "mackintosh-discourse-1799",
+ "date": "2026-12-30",
+ "description": "Citation rows: places of other texts of the collection that the edition names and that hold the point it cites them for (step CG).",
+ "steps": {
+  "CG": "The citation graph (tools/transcription/cg_extract.py, cg_targets.py, cg_sources.py): the explicit citations of the edition, resolved to a unit of the cited text; each read by Claude Sonnet against the citing passage and the cited unit, a third and every unsure case read again by Claude Opus (CG_CHECK_PROMPT.md, CG_CHECK_PROMPT_FULL.md, CG_CHECK_PROMPT_R2.md); a row only where the last reading found that the unit holds the point (tools/transcription/cg_rows.py)"
+ },
+ "rows": [
+  {
+   "id": 7100,
+   "table": "vattel-1773",
+   "unit": "D.4",
+   "at": [
+    [
+     "n1",
+     0,
+     43
+    ]
+   ],
+   "family": "V",
+   "work": "Vattel, Le droit des gens (1773 text; the passage stands in 1758)",
+   "locus": "Prelim.6",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 0.8,
+   "status": "match",
+   "step": "CG",
+   "passage": "This remark is suggested by an objection of",
+   "source": "Une société civile, un état , est un sujet bien différent d'un individu humain : d'où résultent , en vertu des loix naturelles même , des obligations & des droits bien différens en beaucoup de cas",
+   "toUnit": "Prelim.6",
+   "reason": "Mackintosh points to Vattel's objection, and this section argues that the law of nations is not simply the law of nature with nations put in place of individuals.",
+   "links": [],
+   "citation": "Vattel, which is more specious than solid.—See his Prelim. § 6"
+  },
+  {
+   "id": 7101,
+   "table": "digest-latin",
+   "unit": "D.4",
+   "at": [
+    [
+     "n0",
+     190,
+     257
+    ]
+   ],
+   "family": "R",
+   "work": "Justinian, Digest",
+   "locus": "D. 1.1.1",
+   "page": "",
+   "inNote": true,
+   "label": "citation",
+   "confidence": 1.0,
+   "status": "match",
+   "step": "CG",
+   "passage": "Jus naturale,” says Ulpian, “est quod natura omnia animalia docuit.",
+   "source": "Ius naturale est, quod natura omnia animalia docuit",
+   "reason": "The note gives the source of Ulpian's definition of natural law. The quoted words stand in D. 1.1.1.",
+   "links": [],
+   "citation": "D. 1. 1. 1. 3"
+  }
+ ]
+}
