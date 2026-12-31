@@ -111,6 +111,17 @@ def load_latin(tid):
             if ch: m.setdefault((None, str(ch)), []).append('§ %d' % n)
             if sm: m.setdefault(('sect', sm.group(1)), []).append('§ %d' % n)
         CHAP[(src, title)] = m
+def in_text(T, seg, work, loci):
+    """The units of the text for the sections of a chapter map: the section as named, else the one unit of the work that ends
+    with it (the map of In Verrem has no actio: "4.96" is "2.4.96"); a section the text lacks is left out (De officiis 1.40)."""
+    out = []
+    for x in loci:
+        l = '%s %s' % (work, x)
+        if l not in T:
+            e = [u for u in seg if u.endswith('.' + x) and u[len(work) + 1:].count('.') == x.count('.') + 1]
+            l = e[0] if len(e) == 1 else None
+        if l and l not in out: out.append(l)
+    return out
 def stack_book(stack):
     b = [x[1] for x in stack if x[0] == 'book']
     return b[-1] if b else None
@@ -197,8 +208,8 @@ def res_latin(c, tid):
             sec = next((v for kk, v in rest[1:] if kk in ('sect', '')), None)
             one = '%s %d.%d.%d' % (work, b, n, sec) if sec else None
             return ([one], 'unit', '') if one in T else (three, 'chapter', '')
-        loci = m.get((str(b), str(n)), [])
-        if loci: return (['%s %s' % (work, x) for x in loci], 'chapter', '' if k == 'chap' else 'the number read as a chapter')
+        loci = in_text(T, seg, work, m.get((str(b), str(n)), []))
+        if loci: return (loci, 'chapter', '' if k == 'chap' else 'the number read as a chapter')
         if src == 'CIC' and not m: return None, None, 'the text of %s marks sections, not chapters: chapter %d.%d is not placed' % (work, b, n)
         l = '%s %d.%d' % (work, b, n)
         return ([l], 'unit', 'the number read as a section') if l in T else (None, None, 'no chapter %d.%d' % (b, n))
@@ -206,8 +217,8 @@ def res_latin(c, tid):
     if k == 'sect':
         l = '%s %d' % (work, n)
         return ([l], 'unit', '') if l in T else (None, None, 'no § %d' % n)
-    loci = m.get((None, str(n)), [])
-    if loci: return (['%s %s' % (work, x) for x in loci], 'chapter', '' if k == 'chap' else 'the number read as a chapter')
+    loci = in_text(T, seg, work, m.get((None, str(n)), []))
+    if loci: return (loci, 'chapter', '' if k == 'chap' else 'the number read as a chapter')
     if src == 'CIC' and not m: return None, None, 'the text of %s marks sections, not chapters: chapter %d is not placed' % (work, n)
     l = '%s %d' % (work, n)
     return ([l], 'unit', 'the number read as a section') if l in T else (None, None, 'no chapter %d' % n)

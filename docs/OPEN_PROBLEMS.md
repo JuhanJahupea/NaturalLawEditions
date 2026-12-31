@@ -2,7 +2,7 @@
 
 Cases left open when an edition was finished. None has been worked on since. Newest first.
 
-## Pufendorf, *De jure naturae et gentium* (rank 42, version 1.4, 2026-12-30)
+## Pufendorf, *De jure naturae et gentium* (rank 42, version 1.5, 2026-12-31)
 
 - (Closed 2026-12-28, version 1.3) The English layer's Latin spans were carried over the slips by script. I.3.11, IV.8.11 and V.4.7 are now split afresh on the corrected Latin and aligned again; 13 flags were carried to their new groups by their quotes. Every flag quotes Latin that stands in its pair.
 - Frankfurt 1694 is not checked. Simons calls it revised by the author. No scan is reachable here.
@@ -75,7 +75,9 @@ Cases left open when an edition was finished. None has been worked on since. New
 - The writers Kames cites most (Stair, Dirleton, Fountainhall, Voet, Bacon, the English reports) are not in the collection.
 - `tools/link_editions.py` was not run.
 
-## Kames, *Sketches of the History of Man* 1788 (version 1.3, 2026-12-30)
+## Kames, *Sketches of the History of Man* 1788 (version 1.4, 2026-12-31)
+
+- (Closed 2026-12-31, version 1.4.) Two citation rows of 1.3 (9117 in I6.31 and 9119 in II1.17, Caesar 6.19 and 6.23) stood on places that the quotation rows 7500 and 7501 already hold. They are removed. The check had compared the loci as written ("6.19", "6 19").
 
 - The base is 1788 (Liberty Fund's copy text, the edition with Kames's last additions, published after his death), not 1774 as the plan's row had it. The variants layer has Harris's notes and a collation of the keyed text of 1774 (3901 items), dated by the OCR of 1778; 731 cannot be dated by the OCR and were not read. A Claude Opus sample of 50 items on the Edinburgh film of 1774 found no wrong words; at 3 the Dublin reprint differs in stops or spelling.
 - The collation's text of 1774 is the Dublin reprint (ECCO-TCP). Each difference was looked up in the OCR of two copies of the Edinburgh print, and 455 readings of the reprint only are left out. Harris's items were screened against the OCR of 1774 and 1778: 242 agree. Claude Opus read the other 29 on the page images; what the pages show is in content. At 5 the pages do not bear out Harris's type, or not in full (I7~1, II1~2, II8~8; II1~17 and I6~11 in part). These rest on one reader.
@@ -547,11 +549,11 @@ Cases left open when an edition was finished. None has been worked on since. New
 ## Collection
 
 - (Closed 2026-12-14, `wolff-jus-gentium-1749` 1.4.) The two Wolff tables both numbered rows from 0: 344 duplicate ids. The *Institutiones* rows now have ids 2000–2343. A link that cited one of the old ids 0–343 for an *Institutiones* row now opens the Grotius row. The check had printed only its first 40 problems, all duplicates; it now counts each kind first. Behind the duplicates it found 807 viewer errors (fixed in `go()`) and 3 Vattel rows on a heading unit (removed, `vattel-1773` 1.20).
-- Citation graph (2026-12-30): 397 checked citation rows are written in 20 editions (step CG, `tools/transcription/cg_rows.py`). 168 more are checked but not written (`work/cite_graph/rows/`). Wolff *Jus gentium* 75: `work/mdz_jg_manifest.json` is missing, and a rerun of the converter drops the MDZ page numbers. Burlamaqui 1747 28 and Vattel 1773 15: the converters' source folders are not on this machine. Editions open in other jobs 50: Grotius DJBP 16, the Suárez editions 25, Millar *Ranks* 7, Bellarmine *De potestate* 2.
-- Citation graph: only the citations between editions (471) and a sample (398) of the full plan (1,511) are read. Most rows have one reader, Claude Sonnet: 220 of the 340 between editions. In the sample, Claude Opus read 132 again and gave the same verdict at 115.
+- Citation graph (2026-12-31): 397 checked citation rows are written in 20 editions (step CG, `tools/transcription/cg_rows.py`). 173 more are checked but not written (`work/cite_graph/rows/`). Wolff *Jus gentium* 75: `work/mdz_jg_manifest.json` is missing, and a rerun of the converter drops the MDZ page numbers. Burlamaqui 1747 28 and Vattel 1773 15: the converters' source folders are not on this machine. Editions open in other jobs 55: Grotius DJBP 17, the Suárez editions 29, Millar *Ranks* 7, Bellarmine *De potestate* 2.
+- Citation graph: only the citations between editions (471) and a sample (398) of the full plan (1,511) are read. Most rows have one reader, Claude Sonnet: 220 of the 340 between editions. In the sample, Claude Opus read 132 again and gave the same verdict at 115. It read 32 of the 33 unsure cases again: 9 hold, 3 nearby, 14 not, 6 still unsure. R1147 has no reading. The sample ends at holds 253, not 103, nearby 27, unsure 14, note 1.
 - `institutes-latin` (The Latin Library) numbers and merges the paragraphs of a title its own way (2.1 has pr–14; standard 2.1.39 is its 2.1.13). 62 citations of a numbered § resolve to the whole title.
 - `cicero-latin`: the *Tusculanae*, *De natura deorum* and *De inventione* mark sections only. 43 chapter citations are not placed.
 - `wolff-philosophia-practica-1738` is part 1 of the *Philosophia practica universalis*. 20 citations of parts 2 and 3 are not placed.
-- Not in the collection: the commentaries on the Roman law (Baldus, Bartolus, the Gloss and others; 77 citations, no row) and Tacitus's *Histories* (45).
+- Not in the collection: the commentaries on the Roman law and on Thomas (Baldus, Bartolus, the Gloss, Cajetan, the expositors of Thomas and others; 85 citations, no row) and Tacitus's *Histories* (45).
 - Citation graph: Seneca's old chapter numbers (*De ira*) and letter numbers are not mapped. Ambrose's *De officiis* is in places read as Cicero's.
 - check_edition fails at HEAD, before the citation rows, for `pufendorf-de-statu-imperii-1667` (html of all 109 units) and `burlamaqui-droit-politique-1751` (chap, para, margin, html, citedBy and pages of the units; notes of P4.2.9), as for `vattel-essai-1747`.

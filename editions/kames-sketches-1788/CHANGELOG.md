@@ -2,6 +2,10 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.4 (2026-12-31)
+
+- Removed: 2 citation rows of 1.3 whose place an S row of the same table already holds (row 9117 in I6.31, Caesar 6 19, held by row 7500; row 9119 in II1.17, Caesar 6 23, held by row 7501). The rule of 1.3 leaves such a citation out; its check missed these because the S rows write the locus another way ("6.19" for "6 19").
+
 ## 1.3 (2026-12-30)
 
 - Citation rows (`passes/additions.json`, step CG; `tools/transcription/cg_rows.py`): 22 rows labelled citation, in 22 units. Each is a place the edition names in another text of the collection, read against the cited unit and found to hold the point.

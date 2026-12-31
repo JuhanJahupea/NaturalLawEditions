@@ -510,6 +510,9 @@ def annotation(t, s, q):
     b = COM_BEFORE.search(t[max(0, s - 45):s])   # "Cajet. ad. Thom. 2. 2. q. 40": Cajetan's commentary on the Summa
     if b and re.search(r'(?:ad|in|super|sup)\.?\s*(?:d(?:ict)?[.ao]?\s*)?$', b.group(0)):
         return {'by': [com_name(b.group('n'))], 'how': 'the commentary on the place', 'words': b.group(0).strip()}
+    b = EXPOS.search(t[max(0, s - 40):s])
+    if b and (b.group('p') != '.' or GEN_NAME.match(t, s)):
+        return {'by': ['the commentators'], 'how': 'the commentary on the place', 'words': b.group(0).strip()}
     return None
 
 AQ_TAIL = re.compile(r'\s*[.,]?\s*(?:ar(?:t(?:ic(?:ul(?:o|us|um)|\.)?|\.)?)?\.?\s*(?P<a>\d+|[IVX]+)\b\s*[.,]?\s*)?(?:(?:in\s+)?(?:resp(?:ons\w*)?\.?\s*)?ad\s*(?P<ad>\d+|[IVX]+\b|prim\w*|secund\w*|terti\w*|quart\w*|quint\w*|sext\w*)(?:\s*m\b)?\.?)?', re.I)
@@ -522,7 +525,13 @@ COM_NAME = {'bald': 'Baldus', 'bal': 'Baldus', 'bart': 'Bartolus', 'bar': 'Barto
             'sali': 'Salicetus', 'accu': 'Accursius', 'gl': 'the Gloss', 'glos': 'the Gloss', 'otto': 'Otto', 'vinn': 'Vinnius', 'cuia': 'Cujas', 'cuja': 'Cujas', 'done': 'Donellus',
             'duar': 'Duarenus', 'hoto': 'Hotman', 'goth': 'Godefroy', 'cova': 'Covarruvias', 'feli': 'Felinus', 'imol': 'Imola', 'ripa': 'Ripa', 'zas': 'Zasius', 'zasi': 'Zasius',
             'host': 'Hostiensis', 'dd': 'the doctors', 'doct': 'the doctors', 'theo': 'Theophilus', 'alci': 'Alciato', 'paul': 'Paulus de Castro', 'cast': 'Paulus de Castro', 'deci': 'Decius'}
-COM_BEFORE = re.compile(r'(?<![' + LETTER + r'])(?P<n>' + COMMENT + r')\s*,?\s*(?:ver[oò]\s+)?(?:(?:ad\.?|in|super|sup\.)\s*(?:d(?:ict)?[.ao]?\s*)?)?(?:§\.?\s*[A-Za-z][^,;§]{0,30}?,?\s*)?$')
+COM_WITH = r'(?:(?:cum|&|et)\s+al(?:ii|ij|iis|ijs|ios|ijs|ys)\s*,?\s*(?:not(?:antur|ant|at)\s+)?)?'   # "Bald. cum alijs in l. 2.", "Bart. & alios notantur in l. 2."
+COM_BEFORE = re.compile(r'(?<![' + LETTER + r'])(?P<n>' + COMMENT + r')\s*,?\s*' + COM_WITH + r'(?:ver[oò]\s+)?(?:(?:ad\.?|in|super|sup\.)\s*(?:d(?:ict)?[.ao]?\s*)?)?(?:§\.?\s*[A-Za-z][^,;§]{0,30}?,?\s*)?$')
+# "Barth. in dicta l. De quibus, & dicta l. 2. C. Quae sit long. consuet.": a law named by its first words, joined by "&" to this one
+COM_PAIR = re.compile(r'(?<![' + LETTER + r'])(?P<n>' + COMMENT + r')\s*,?\s*' + COM_WITH + r'(?:ad\.?|in)\s*(?:d(?:ict)?[.ao]?\s*)?(?:l(?:eg)?\.|lege)\s*[A-Z][^;.§]{0,25}?,?\s*(?:et|&|ac)\s*(?:(?:in|ad)\s+)?(?:d(?:ict)?[.ao]?\s*)?$')
+# "plures ex modernis expositoribus D. Thomae sequuntur in 1. 2. q. 97": the commentators on an author, not the author
+EXPOS = re.compile(r'(?<![' + LETTER + r'])(?:expositor(?:es|um|ibus|is)?|interpret(?:es|um|ibus)|commentator(?:es|um|ibus|is|s)?|scholiast(?:es|a|ae|æ)?)(?![' + LETTER + r'])\s*(?P<p>[.,])?\s*$', re.I)
+GEN_NAME = re.compile(r'(?:(?:D|S|Div|Sanct)\w*\.?\s*)?[A-Z][' + LETTER + r']*(?:æ|ae|i|is)(?![' + LETTER + r'])')
 def com_name(n): return COM_NAME.get(re.sub(r'[^a-z]', '', n.lower())[:4], COM_NAME.get(re.sub(r'[^a-z]', '', n.lower())[:3], n))
 def commentary(t, s, e, prev):
     """A citation of a commentary on a law: the commentator named before it ("Bal. ad l. 2. C. de serv.", "Barthol. in leg. 1. C."),
@@ -530,6 +539,8 @@ def commentary(t, s, e, prev):
     b = COM_BEFORE.search(t[max(0, s - 45):s])
     if b and (re.search(r'(?:ad|in|super|sup)\.?\s*(?:d(?:ict)?[.ao]?\s*)?(?:§[^;]*)?$', b.group(0)) or re.match(r'(?:Joh?|Io)\.', b.group('n'))):
         return {'by': [com_name(b.group('n'))], 'how': "the commentary on the law", 'words': b.group(0).strip()}
+    b = COM_PAIR.search(t[max(0, s - 75):s])
+    if b: return {'by': [com_name(b.group('n'))], 'how': "the commentary on the law", 'words': b.group(0).strip()}
     if (re.search(r'(?<![a-z])n(?:um)?\.?\s*$', t[s:e]) and re.match(r'\s*\d', t[e:e + 5])) or re.match(r'\s*n(?:um)?\.\s*\d', t[e:e + 10]):
         if prev and prev.get('annotation') and re.fullmatch(r'[\s\d.,&;]*(?:et|&|ac)?\s*(?:in|ad)\s*(?:d(?:ict)?[.ao]?\s*)?(?:leg\.?|l\.)?\s*', t[prev['at'][1]:s][-40:] or ''):
             return dict(prev['annotation'], words='')

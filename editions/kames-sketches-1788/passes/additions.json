@@ -1,7 +1,7 @@
 {
  "format": "nle-additions/1",
  "edition": "kames-sketches-1788",
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "description": "Citation rows: places of other texts of the collection that the edition names and that hold the point it cites them for (step CG).",
  "steps": {
   "CG": "The citation graph (tools/transcription/cg_extract.py, cg_targets.py, cg_sources.py): the explicit citations of the edition, resolved to a unit of the cited text; each read by Claude Sonnet against the citing passage and the cited unit, a third and every unsure case read again by Claude Opus (CG_CHECK_PROMPT.md, CG_CHECK_PROMPT_FULL.md, CG_CHECK_PROMPT_R2.md); a row only where the last reading found that the unit holds the point (tools/transcription/cg_rows.py)"
@@ -466,32 +466,6 @@
    "citation": "De Moribus Germanorum, cap. 2"
   },
   {
-   "id": 9117,
-   "table": "caesar-latin",
-   "unit": "I6.31",
-   "at": [
-    [
-     "t",
-     1410,
-     1549
-    ]
-   ],
-   "family": "A",
-   "work": "Caesar, De bello Gallico VI",
-   "locus": "6 19",
-   "page": "",
-   "inNote": false,
-   "label": "citation",
-   "confidence": 0.98,
-   "status": "match",
-   "step": "CG",
-   "passage": "Caesar says, “Viri quantas pecunias ab uxoribus dotis nomine acceperunt, tantas ex suis bonis, aestimatione facta, cum dotibus communicant.",
-   "source": "Viri, quantas pecunias ab uxoribus dotis nomine acceperunt, tantas ex suis bonis aestimatione facta cum dotibus communicant.",
-   "reason": "Source of Caesar's words that among the Gauls husbands put a sum equal to the dowry into a common fund. The words Kames quotes stand in BG 6.19.1-2.",
-   "links": [],
-   "citation": "Lib. 6. cap. 19. De bello Gallico"
-  },
-  {
    "id": 9118,
    "table": "tacitus-latin",
    "unit": "I6.42",
@@ -516,32 +490,6 @@
    "reason": "Adultery was rare among the Germans and the adulteress was shorn, expelled and whipped. The unit states the rarity of adultery and this punishment.",
    "links": [],
    "citation": "De moribus Germanorum, Cap. 19"
-  },
-  {
-   "id": 9119,
-   "table": "caesar-latin",
-   "unit": "II1.17",
-   "at": [
-    [
-     "t",
-     1886,
-     1962
-    ]
-   ],
-   "family": "A",
-   "work": "Caesar, De bello Gallico VI",
-   "locus": "6 23",
-   "page": "",
-   "inNote": false,
-   "label": "citation",
-   "confidence": 0.99,
-   "status": "match",
-   "step": "CG",
-   "passage": "Latrocinia nullam habent infamiam quae extra fines cujusque civitatis fiunt.",
-   "source": "Latrocinia nullam habent infamiam, quae extra fines cuiusque civitatis fiunt",
-   "reason": "The Germans held robbery outside their own state to be no disgrace. The quoted words stand in the unit.",
-   "links": [],
-   "citation": "Lib. 6. c. 23. de bello Gallico"
   },
   {
    "id": 9120,
