@@ -4,4 +4,4 @@ Converted by `tools/convert_millar_ranks.py` from `work/millar_ranks/oll/Millar_
 
 | File | Bytes | SHA-256 |
 |---|---|---|
-| `data.json` | 924542 | `17a2fb65586c6c9b9689709396a903b13bf4cd7c4c3946e8a5e14a3929f55fe6` |
+| `data.json` | 1065362 | `5a4f719bbad6b2d4656b5e82e559da991439402580ab64cca75ccf6e37c0f14f` |

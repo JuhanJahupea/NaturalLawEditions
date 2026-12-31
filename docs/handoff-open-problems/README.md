@@ -29,8 +29,9 @@ The work on `docs/OPEN_PROBLEMS.md` stopped here at the user's request. This fol
 | 27.1 (step 1) | Hutcheson, System: the 1755 print transcribed and checked (`texts/hutcheson-system-1755/`) | edition unchanged | this PR |
 | J13, J33 | Turnbull: the *Observations*' quotation marks read on the film (63 of Moore's left out); the *Principles*' contents heads as 1740 prints them and 5 divergences from Hutcheson (2026-12-31) | 1.1, 1.2 | this PR |
 | J28, J36 | Pufendorf, Einleitung: the 1683 and 1684 changes layer (204 items), the Errata of 1682 as a corrections layer (69 items), 20 corrections, 1,242 translation flags (2026-12-30) | 1.1 | #134 |
-| J15, changes | Grotius, De iure belli ac pacis: the Greek and the marks of doubt read again (103 left), the 1738 English at Prol.42 and II.20.20, 39 citation rows; the 1631 and 1632 changes layer (1,894 items, 304 in the text) (2026-12-30) | 1.5 | this PR |
-| J34 | Pufendorf, Elementorum: the preface read for paragraphs (one paragraph; units kept), every unit screened for divergences from Grotius (34 items) (2026-12-31) | 1.4 | this PR |
+| J15, changes | Grotius, De iure belli ac pacis: the Greek and the marks of doubt read again (103 left), the 1738 English at Prol.42 and II.20.20, 39 citation rows; the 1631 and 1632 changes layer (1,894 items, 304 in the text) (2026-12-30) | 1.5 | #138 |
+| J34 | Pufendorf, Elementorum: the preface read for paragraphs (one paragraph; units kept), every unit screened for divergences from Grotius (34 items) (2026-12-31) | 1.4 | #138 |
+| Changes 16 | Millar, Ranks: the readings of 1771 and 1773 joined with those of 1779 in one layer, `changes-1771-1779` (1,798 items) (2026-12-31) | 1.2 | this PR |
 
 ## Stopped, with reader rounds prepared
 

@@ -2,6 +2,17 @@
 
 Versions are MAJOR.MINOR. MAJOR goes up when a unit id is retired or takes a new meaning. MINOR goes up for any other change to the text, its layers or its reuse tables. Unit ids are the stable part of a citation. A retired id gets an entry in `aliases` in `edition.json`, and the viewer resolves it.
 
+## 1.2 (2026-12-31)
+
+Built by the same scripts and `tools/transcription/mro_r71.py write`, which takes the place of `mro_r79.py write`. No unit id changed. The text is unchanged.
+
+- The layer `changes-1779` becomes `changes-1771-1779` (variants, off by default): the readings of London 1771 (the first edition), London 1773 (the second) and London 1779 where they differ from this text. Each card names the print and its page, and links to the page of the film. 1,798 items.
+- The 179 items of 1779 (c79) are those of 1.1; the build asserts it. 117 of them gain a sentence on 1771 and 1773: 1771 has the reading of 1779 at 28, other words at 6, 1773 alone differs at 2, and 81 stand inside a longer item of 1771.
+- 1,619 items of 1771 and 1773 (c71): 799 where 1771 has other words (648 also in 1773, 66 changed in 1773, 26 changed in 1773 and again in 1779, 55 where 1773 was not read, 4 where 1779 keeps the reading of 1771); 484 where 1771 lacks words of 1806 (among them Int.3 to Int.14, new in 1779); 286 where 1771 has words that 1806 drops; 45 where 1773 alone differs; and 5 cards not placed in the text: four paragraphs of the Introduction that stand, worded otherwise, in the Preface of 1771 (the appendix, P71), and the order after C4.2.13, where 1771 does not have the feudal incidents (C4.2.14 to C4.2.22).
+- How found: the OCR of the Dublin reprint of 1771 (another setting), of the two copies of 1773 (the ECCO film and the Michigan copy) and of the 1779 film was aligned word by word with each paragraph and note. Where the Dublin reprint agrees on real words with 1773 or with the OCR of the London film, the script took the reading: 1,298 items, whose cards end in "(OCR)". Claude Sonnet read 558 places and 64 passages on crops of the London 1771 film and of 1773. Claude Opus checked a sample of 30 of these readings and read 16 whole pages of the London film for 73 places the first reading did not find. The edges of an item come from a word diff of each stretch read, so a rewritten passage gives several cards. The write step drops differences the OCR alone may have made: 27 of 1773 alone, 27 whose 1771 words stand in 1806 nearby, 7 that an OCR misreading explains and 3 where the Dublin OCR has its lines out of order.
+- Error measured: of the 30 readings checked, 27 were right, 2 were corrected without a change to any word the layer uses, and 1 stayed unsure and is left out (q0465). That is 0 wrong words in 29 (the upper 95% bound is about 10%). Of 15 places the script settled, 13 were read and all 13 confirm it. Of 20 places set aside as OCR noise, at least 3 hold a reading of 1771. Of the 73 places of the second reading, 46 (63%) were not on its pages.
+- Not compared: capitals, accents, punctuation, italics, word division and section headings; the Introduction against the Preface; the order of paragraphs, but for C4.2.13; 631 places set aside as OCR noise; 167 word places where the Dublin OCR has no reading and 1773 has this text; 145 places not read, read only in part, or left unsure (`docs/OPEN_PROBLEMS.md`). Misprints of every print stay as printed.
+
 ## 1.1 (2026-12-28)
 
 Built by the same scripts and `tools/transcription/mro_r79.py write`. No unit id changed.
