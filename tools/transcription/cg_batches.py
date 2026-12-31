@@ -53,6 +53,10 @@ def row_place(r, to):
     w = (r.get('work') or '').split(', ', 1)
     loc = r.get('locus') or ''
     if to in ('cicero-latin', 'seneca-latin') and len(w) > 1: return re.sub(r'\s+\d+$', '', w[1]) + ' ' + loc if not re.search(r'\d$', w[1]) else w[1] + ' ' + loc
+    if to == 'tacitus-latin' and len(w) > 1: return w[1] + ' ' + loc   # "Tacitus, Germania", "7": the unit "Germania 7"
+    if to == 'caesar-latin' and len(w) > 1:   # "6.23", "23" or "6 23" of book VI: the unit "De bello Gallico 6 23"
+        n = re.sub(r'[.\s]+', ' ', loc).strip()
+        return 'De bello Gallico ' + (n if ' ' in n else '6 ' + n)
     return loc
 def covered(ed, c):
     T = c['target']; to = T['id']

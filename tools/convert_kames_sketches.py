@@ -63,7 +63,7 @@ for v in V['items']:
         if v.get(k): it[k] = v[k]
     if older: it['otherReadings'] = older
     items.append(it)
-VERSION = ('1.3', '2026-12-30')   # CHANGELOG.md
+VERSION = ('1.4', '2026-12-31')   # CHANGELOG.md
 HREAD = sum(1 for v in V['items'] if 'Read on the page images: ' in v['content'] and '+' not in v['id'])   # tools/transcription/ksk_data.py HREAD
 COL, CC = collation(X, DATA, 'c74')   # the readings of 1774 from the keyed text and the OCR (tools/transcription/kames_collate.py ksk)
 known = {v['id'] for v in V['items']} | {i['id'] for i in COL}
